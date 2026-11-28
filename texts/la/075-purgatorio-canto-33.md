@@ -183,7 +183,7 @@ In quo, scilicet tempore, [erit] unum quingentesimum decem et quinque, nuntius D
 <!-- p. 809 (0863) -->
 
 16 E forse che la mia narration buia,\
-&emsp;Qual Temi e Spingi, e metti persuade,\
+&emsp;Qual Temi e Spingi, e men ti persuade,\
 &emsp;Perch'al lor modo lo 'ntellecto actuia;
 
 16 Et forsan quod narratio mea obscura,\

@@ -1427,7 +1427,11 @@ back removed from `misprints.tsv` with their marks, their `readcheck.tsv` rows n
   which the Latin `huc` … `ultra` puts in place of `entra`) were listed only, the wording
   not certain; both lines read as printed, and the rows were removed, their `readcheck.tsv`
   rows now `printed`. 0138 `morirer`, in the Latin, stays listed.
-- `misprints.tsv` has 828 rows, 827 marked; `ocr/scripts/misprints.py ocr/la` reports no
+- **0863 marked again** (2026-11-29): `e metti persuade` does not read (two finite verbs
+  with no subject or link); the Latin `minus te persuadet` and the commentary `minus tibi
+  persuadet` on the same page give `men ti`. Only `metti` is marked (`{{metti|men ti}}`);
+  the `e` before it is kept, as the line reads with it.
+- `misprints.tsv` has 829 rows, 828 marked; `ocr/scripts/misprints.py ocr/la` reports no
   problem.
 
 ## Work items 1–10 (all done)

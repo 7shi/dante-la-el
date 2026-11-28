@@ -120,9 +120,12 @@ its page and gets its row in `misprints.tsv` at once.
   that reads; the other five texts were reviewed on it (their DONE.md, "The author's
   errors back to the print"). The rows of `misprints.tsv` outside the Italian verse (the
   prose, the Latin, the notes; `source` `other`, and `edition` rows resting on outside
-  facts) are still to be reviewed on this rule. Held while `commentary/en-la-it/` and
-  `commentary/en-la-la/` are being worked on, since a reverted mark changes their source
-  lines.
+  facts) are still to be reviewed on this rule. Among them are the marks of the Latin
+  verse whose fix rests on the Italian alone, with no support from the commentary (0085,
+  0113, 0227, 0530, 0606, 0615, 0639, 0744, 0810, 0816); a change there changes
+  `commentary/en-la-la/` and `translations/en/la/` as well. Held (the user, 2026-11-29)
+  until the `la` translation of `translations/` is done, since a reverted mark changes the
+  source lines of `commentary/en-la-la/` and `commentary/en-la-it/`.
 
 ## Standing rules
 
