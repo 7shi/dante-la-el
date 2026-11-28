@@ -130,7 +130,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   between the lines of a tercet (often in Japanese), and in `039` the English tercet numbers
   skip 22 while the Japanese text is shifted.
 - **Decision**: the verse is checked line by line in `commentary/en-la-la/` first (see
-  [commentary/PLAN.md](../commentary/PLAN.md)), and the verse of `translations/en/la/` is
+  [commentary/DONE.md](../commentary/DONE.md)), and the verse of `translations/en/la/` is
   taken from it as it is: the Latin tercets have no gloss markers (`(1)` stands in the
   Italian only, as in the trial `008`), so none are added. The prose (summaries, commentary,
   essays, front and back matter) is translated anew, and the delegate is shown the prose only,
