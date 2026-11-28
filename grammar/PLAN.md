@@ -17,7 +17,7 @@ Serravalle's Latin translation (`texts/la/`) of all three canticles, printed lin
 - **(it, en)**: the Italian of this edition with a new English translation of it, line by line. The Italian differs widely from the modern text and from Oelsner's (see [texts/la/README.md](../texts/la/README.md)), so no existing English renders it: `commentary/en-la-it/`.
 - **(la, en)**: the Latin with a literal English translation of it, `commentary/en-la-la/`.
 - The two sources of `commentary/scripts/source.py` and both English translations are made and checked first (see [commentary/DONE.md](../commentary/DONE.md)): the sources are in place, and `commentary/en-la-la/` has been taken from a draft for all three canticles and checked with `check-lines`; `commentary/en-la-it/` has been generated for all three canticles and checked with `check-lines` in the same way. This step can begin with the Inferno.
-- The mode of `grammar.py` is to follow the one made for `grammar/grc/` in step 3; the details are settled after that step has been tried.
+- The mode of `grammar.py` follows the one made for `grammar/grc/` in step 3: `make grammar CANTICLE=inferno SOURCE=la-la`, into `la/` (see [README.md](README.md#scriptsgrammarpy)). The Italian and the Latin are attached block by block (about 12 lines, cut where a sentence of the Italian ends), each line with its literal English; the model writes ranges `[a–b]` with bullets on how the Latin renders the Italian and on the grammar of the Latin, and the script writes both quote blocks. It is first tried on Inferno 1; the prompt is tuned there before the rest of the Inferno.
 - The Purgatorio and the Paradiso are done as in step 2: the Inferno first, then the other two canticles.
 
 ## Later

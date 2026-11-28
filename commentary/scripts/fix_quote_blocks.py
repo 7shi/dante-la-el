@@ -15,7 +15,12 @@ skipped entirely and reported once. A source printed with a prose
 translation of its own (en, en-oelsner, en-purgatorio, en-paradiso) has no
 .txt: its commentaries, named as its files in texts/ (as 007-canto-01.md),
 quote the originals alone, `> N original` with the two-space hard break, and
-only these are rebuilt.
+only these are rebuilt. The commentaries on Serravalle's Latin (-s la-la,
+grammar/la/), named as the files of texts/la/ (as
+008-inferno-canto-01.md), quote the Italian and the Latin of a range in two
+blocks, each line with its English; a block is taken as Italian or Latin by
+the source its first line is closer to, and rebuilt from that source and
+commentary/en-la-it/ or commentary/en-la-la/.
 
 For each quote block (a maximal run of lines starting with ">") in a file
 that has a sibling .txt:
@@ -39,6 +44,7 @@ the source text, is left as-is and reported as a warning.
 import argparse
 import re
 import sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from source import SOURCES, en_grc_lines, oelsner_lines, source_lines
@@ -52,6 +58,10 @@ TRANS_RE = re.compile(r"^>\s*\((.*)\)[,.;:!?·»”’]*\s*$")
 PATH_RE = re.compile(r"(?:^|/)(inferno|purgatorio|paradiso)/(\d+)\.md$")
 # A commentary on a source printed with a prose translation, named as in texts/
 TEXT_NAME_RE = re.compile(r"-canto-(\d+)\.md$")
+# A commentary on Serravalle's Latin, named as in texts/la/
+LA_NAME_RE = re.compile(r"-(inferno|purgatorio|paradiso)-canto-(\d+)\.md$")
+# The literal English translations of texts/la
+COMMENTARY_DIR = Path(__file__).resolve().parents[1]
 
 SEPARATOR = ">"
 
@@ -139,11 +149,46 @@ def rebuild_lines(path: Path, lines: list[str], originals: dict[int, str],
     return out
 
 
+def normalize_la(path: Path, dry_run: bool) -> bool:
+    """Rewrite the Italian and Latin quote blocks of a commentary of
+    grammar/la/; True if changed."""
+    m = LA_NAME_RE.search(path.name)
+    if not m:
+        print(f"{path}: can't resolve canticle/canto from path, file left as-is",
+              file=sys.stderr)
+        return False
+    canticle, number = m.group(1), int(m.group(2))
+    sides = {}
+    for source in ("la-it", "la-la"):
+        originals = {line.no: line.text for line in source_lines(source, canticle, number)}
+        txt = COMMENTARY_DIR / f"en-{source}" / canticle / f"{number:02d}.txt"
+        sides[source] = (originals, txt.read_text(encoding="utf-8").splitlines())
+    lines = path.read_text().splitlines()
+    out = list(lines)
+    for start, end in reversed(find_blocks(lines)):
+        block = lines[start:end]
+        if not (first := ORIG_RE.match(block[0])):
+            continue
+        no, text = int(first.group(1)), first.group(2)
+        source = max(sides, key=lambda s: SequenceMatcher(
+            None, text, sides[s][0].get(no, "")).ratio())
+        rebuilt = rebuild_block(path, *sides[source], block)
+        if rebuilt is not None:
+            out[start:end] = rebuilt
+    if out == lines:
+        return False
+    if not dry_run:
+        path.write_text("\n".join(out) + "\n")
+    return True
+
+
 def normalize_file(path: Path, source: str, trans_dir: Path | None,
                    dry_run: bool) -> bool:
     """Rewrite the quote blocks of one commentary from the source + its .txt.
     True if changed; False (with a warning) if the file has no .txt or its
     canticle/canto can't be resolved from its path."""
+    if source == "la-la" and trans_dir is None:
+        return normalize_la(path, dry_run)
     grc_en = source == "grc" and trans_dir is None and bool(TEXT_NAME_RE.search(path.name))
     if "prose" in SOURCES[source] or grc_en:
         m = TEXT_NAME_RE.search(path.name)
@@ -229,7 +274,8 @@ def main():
                         help="Report the changes without writing them back")
     args = parser.parse_args()
 
-    if "prose" in SOURCES[args.source] or (args.source == "grc" and args.translations is None):
+    if "prose" in SOURCES[args.source] or (args.source in ("grc", "la-la")
+                                           and args.translations is None):
         paths = [path for dir in args.dirs for path in sorted(dir.glob("*-canto-*.md"))]
     else:
         paths = [

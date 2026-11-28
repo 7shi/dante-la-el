@@ -58,6 +58,23 @@ fails is sent back to be corrected too). These comparisons have no translation
 notes: the translation is a printed text, not one to be corrected. The
 commentary takes the name of the file of texts/ it explains: texts/en/
 007-canto-01.md is explained in <out>/007-canto-01.md.
+
+Serravalle's Latin (-s la-la, grammar/la/) is explained against the Italian
+printed with it (la-it), in blocks of about --size lines (12 by default) cut
+where a sentence of the Italian ends, as the sections above. Each block is
+one call (LA_BLOCK_PROMPT), with the Italian in <italian> and the Latin in
+<latin>, every line followed by its literal English (commentary/en-la-it/,
+commentary/en-la-la/). The model writes a title, then a range `[a–b]` for
+every sentence or clause, each followed by bullets on how the Latin renders
+the Italian and on the grammar of the Latin. An answer is checked for the
+ranges (every line once, in order) and for bullets under every range. The
+script writes, for each range, the quote blocks of the Italian and of the
+Latin, each line with its English, then the bullets; the closing summary is
+asked for with LA_SUMMARY_PROMPT. Where a translation misreads its line, the
+model writes a bullet opening with `Translation note:`; these are listed by
+--notes as the paragraphs of the other modes. The commentary takes the name
+of the file of texts/la/: texts/la/008-inferno-canto-01.md is explained in
+<out>/008-inferno-canto-01.md.
 """
 
 import argparse
@@ -75,8 +92,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "commentary" / "scr
 
 from fix_quote_blocks import ORIG_RE, TRANS_RE, rebuild_lines
 from generate import CANTICLE_NAMES, LANGUAGES, same_line
-from source import (OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks, en_grc_lines,
-                    grc_lines, oelsner_passages, source_lines, text_path)
+from source import (LA_DIR, OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks,
+                    en_grc_lines, grc_lines, oelsner_passages, source_lines, text_path)
+
+# The literal English translations of texts/la (Step 5: grammar/la/)
+COMMENTARY_DIR = Path(__file__).resolve().parents[2] / "commentary"
+LA_TRANSLATIONS = {"la-it": COMMENTARY_DIR / "en-la-it", "la-la": COMMENTARY_DIR / "en-la-la"}
 
 # The blocks of a source printed with a prose translation: lines of the
 # source and the part of the translation that renders exactly them (for
@@ -95,6 +116,12 @@ FOCUS = {
                      "the optative, the uses of the particles), and where the "
                      "translator's Greek follows the Italian construction "
                      "rather than Classical usage",
+    "Latin": "the medieval forms and spelling (*e* for *ae*, *michi*, *nichil*, "
+             "*-ci-* for *-ti-*, doubled or simplified consonants), and where the "
+             "translator's Latin follows the Italian construction or word rather "
+             "than Classical usage (prepositions for cases, *quod* clauses for the "
+             "accusative and infinitive, *unus* or a pronoun for the article, "
+             "compound tenses, words taken over from the Italian)",
 }
 
 PROMPT = """
@@ -212,12 +239,40 @@ Attached are the {italian_source} (with the {prose}) and the {source} (with its 
 Write, in English and in Markdown, the closing section of that commentary: the heading `## Summary — <a short title>`, followed by a few paragraphs that sum up how Musurus translates the Italian into Ancient Greek in this canto (the forms, constructions, particles, and turns of phrase that recur, where he departs from a literal rendering or follows the Italian syntax, and any notable readings), with a few examples. Quote no lines and do not explain the content (story, allegory, background, meter). Write Greek and Italian words in italics and literal glosses in single quotation marks (‘…’). Output only this section.
 """.strip()
 
+LA_BLOCK_PROMPT = """
+Attached are lines {start}–{end} of canto {number} of Dante's Divine Comedy, {canticle}: in <italian> the {italian_source}, and in <latin> the {source}, which renders it line for line. Each line has its number and is followed in parentheses by a literal English translation of it. The texts and translations are fixed: they are not to be changed.
+
+Write, in English and in Markdown, a commentary on the Latin translation and its grammar and usage against the Italian: how Serravalle translated the Italian into Latin, and the forms and constructions of his Latin.
+
+- On the first line, write a short title naming what these lines say, in a few words in Title Case, and nothing else.
+- Then go through the lines in order, one sentence or clause at a time (one to four lines). For each, write a line `[a–b]` (or `[a]` for a single line) with nothing else on it. The ranges must cover every line from {start} to {end} once, in order.
+- After each such line, explain the Latin of lines a to b against the Italian in flat Markdown bullets (`- ...`, no nested bullets): cover how the Latin renders the Italian (word order, choice of words, words supplied or left out, changes of construction, part of speech, tense, mood, voice, or case, and where the Latin follows another reading or interpretation of the Italian), and the grammar and usage of the Latin words that need it (the form — tense, mood, voice, person, case, number, and dictionary form — the syntax, participles, infinitives, gerunds, subordinate clauses, agreement, particles and conjunctions, and {focus}).
+- The Italian is that of this manuscript, which often differs from the modern text in its readings and spelling: explain the Latin against the Italian as given. Explain an Italian form only where the comparison needs it.
+- Write Latin and Italian words in italics, your own literal glosses in single quotation marks (‘…’), and quotations of the English translations in double quotation marks (“…”).
+- Do not explain the content: no story, allegory, background, sources, or meter. Write no headings and no quote blocks (the script writes the Italian and Latin quote blocks from `[a–b]`).
+- Do not rewrite the translations. If an English translation misreads its line (its construction, or the meaning of a word), add a bullet opening with `Translation note:` that says which translation (of the Italian or of the Latin) is wrong and what the line means. Write no note on a nuance that the translation could only render more closely.
+
+For example, for lines 1–3 of canto 1 of the Inferno:
+
+[1–3]
+- *In medio itineris vite nostre* ‘in the middle of the journey of our life’ renders *Nel mezzo del camin di nostra vita*: the articulated preposition *nel* becomes *in* with the ablative *medio*, as Latin has no article, and *camin* is rendered by *itineris* (gen. sg. of *iter*); *vite nostre* is the medieval spelling of *vitae nostrae*.
+- *Reperi me in una silva obscura* renders *Mi trovai per una selva oscura*: the reflexive is kept, with the accusative *me* after the verb; *reperi* (1st sg. perf. ind. act. of *reperio*) renders the passato remoto; *per* becomes *in* with the ablative, and *una* renders the Italian indefinite article, which Classical Latin would leave out.
+- *Cuius recta via erat devia* ‘whose straight way was astray’ renders *Che la dritta via era smarrita*: Serravalle takes *che* as a relative and makes it the genitive *cuius*, and renders the participle *smarrita* by the adjective *devia*.
+""".strip()
+
+LA_SUMMARY_PROMPT = """
+Attached are the {italian_source} and the {source} of canto {number} of Dante's Divine Comedy, {canticle}, block by block, each line followed in parentheses by a literal English translation, and a commentary on the Latin translation against the Italian.
+
+Write, in English and in Markdown, the closing section of that commentary: the heading `## Summary — <a short title>`, followed by a few paragraphs that sum up how Serravalle translates the Italian into Latin in this canto (the forms, constructions, particles, and turns of phrase that recur, the medieval forms and spelling, where he departs from a literal rendering or follows the Italian syntax and words, and any notable readings), with a few examples. Quote no lines and do not explain the content (story, allegory, background, meter). Write Latin and Italian words in italics and literal glosses in single quotation marks (‘…’). Output only this section.
+""".strip()
+
 # The layout of the attachment, in SUMMARY_PROMPT
 LAYOUT = "each line followed by its translation into {lang} in parentheses"
 
 SECTION_RE = re.compile(r"^## Lines (\d+)\s*[–-]\s*(\d+)\b")
 SUMMARY_HEADING = "## Summary"
-NOTE_RE = re.compile(r"^Translation note:")
+# A translation note: a paragraph, or (in grammar/la/) a bullet
+NOTE_RE = re.compile(r"^(?:- )?Translation note:")
 # A sentence ends at the end of a line with one of these, before any closing
 # quote marks; the Greek ; is a question mark
 SENTENCE_END = {
@@ -407,6 +462,58 @@ def render_block(text: str, block: Passage,
     return "\n".join(rows)
 
 
+def la_block_text(start: int, end: int, italian: list[Line], latin: list[Line],
+                  english: dict[str, list[str]]) -> str:
+    """Lines start to end of the Italian and the Latin, as attached: every
+    line followed by its English in parentheses."""
+    def side(lines: list[Line], trans: list[str]) -> str:
+        return "\n".join(f"{line.no} {line.text}\n({trans[line.no - 1]})"
+                         for line in lines[start - 1:end])
+    return (f"<italian>\n{side(italian, english['la-it'])}\n</italian>\n"
+            f"<latin>\n{side(latin, english['la-la'])}\n</latin>")
+
+
+def check_la_block(text: str, start: int, end: int) -> list[str]:
+    """The problems of one answer to LA_BLOCK_PROMPT; [] if it can be kept."""
+    title, ranges, problems = parse_block(text)
+    if not ranges:
+        return problems + ["no ranges `[a–b]`"]
+    expected = start
+    for first, last, _, _ in ranges:
+        if first != expected or last < first:
+            problems.append(f"the ranges are {[f'{a}-{b}' for a, b, _, _ in ranges]}, "
+                            f"not lines {start}–{end} once each in order")
+            break
+        expected = last + 1
+    else:
+        if expected != end + 1:
+            problems.append(f"the ranges end at line {expected - 1}, not {end}")
+    for first, last, rest, bullets in ranges:
+        where = f"[{first}–{last}]" if last > first else f"[{first}]"
+        if rest:
+            problems.append(f"{where}: text after the range; write `{where}` alone on its line")
+        if not bullets:
+            problems.append(f"{where}: no bullets")
+    return problems
+
+
+def render_la_block(text: str, start: int, end: int, italian: list[Line],
+                    latin: list[Line], english: dict[str, list[str]]) -> str:
+    """The section of a checked answer to LA_BLOCK_PROMPT: the heading, then
+    for every range the Italian and the Latin quote blocks, each line with
+    its English, and the bullets."""
+    title, ranges, _ = parse_block(text)
+    rows = [f"## Lines {start}–{end} — {title}"]
+
+    def quote(lines: list[Line], trans: list[str], first: int, last: int) -> str:
+        return "\n>\n".join(f"> {no} {lines[no - 1].text}  \n> ({trans[no - 1]})"
+                             for no in range(first, last + 1))
+    for first, last, _, bullets in ranges:
+        rows += ["", quote(italian, english["la-it"], first, last),
+                 "", quote(latin, english["la-la"], first, last), ""] + bullets
+    return "\n".join(rows)
+
+
 def quoted_pairs(text: str) -> list[tuple[int, str, str | None]]:
     """(line number, original, translation or None) of every quoted line."""
     md = text.splitlines()
@@ -548,11 +655,20 @@ def is_grc_el(source: str, lang_code: str | None) -> bool:
     return source == "grc" and lang_code == "el"
 
 
+def is_la(source: str) -> bool:
+    """Whether source is Serravalle's Latin, explained against the Italian
+    printed with it (Step 5: grammar/la/)."""
+    return source == "la-la"
+
+
 def commentary_path(out: Path, source: str, canticle: str, canto: int,
                     lang_code: str | None = None) -> Path:
     """The commentary on a canto: <out>/<canticle>/<NN>.md, or, for a source
-    printed with a prose translation (or grc with en), <out>/ and the name of
-    its file of texts/ (as <out>/007-canto-01.md)."""
+    printed with a prose translation (or grc with en, or la-la), <out>/ and
+    the name of its file of texts/ (as <out>/007-canto-01.md)."""
+    if is_la(source):
+        (path,) = LA_DIR.glob(f"*-{canticle}-canto-{canto:02d}.md")
+        return out / path.name
     if "prose" in SOURCES[source] or is_grc_en(source, lang_code):
         return out / text_path(source, canto).name
     return out / canticle / f"{canto:02d}.md"
@@ -565,6 +681,8 @@ def explain(client: Client, canticle: str, canto: int, args: argparse.Namespace)
         return compare(client, canticle, canto, args)
     if is_grc_en(args.source, args.lang_code):
         return compare_grc(client, canticle, canto, args)
+    if is_la(args.source):
+        return compare_la(client, canticle, canto, args)
     lines = source_lines(args.source, canticle, canto)
     names = dict(
         source=source["name"], language=source["language"],
@@ -670,6 +788,61 @@ def compare_grc(client: Client, canticle: str, canto: int, args: argparse.Namesp
     return True
 
 
+def compare_la(client: Client, canticle: str, canto: int, args: argparse.Namespace) -> bool:
+    """Write or continue the commentary on Serravalle's Latin (grammar/la/)
+    against the Italian printed with it, block by block; False if a block
+    failed."""
+    italian = source_lines("la-it", canticle, canto)
+    latin = source_lines("la-la", canticle, canto)
+    english = {}
+    for name, folder in LA_TRANSLATIONS.items():
+        path = folder / canticle / f"{canto:02d}.txt"
+        english[name] = path.read_text().splitlines()
+        if len(english[name]) != len(italian) or not all(english[name]):
+            print(f"{path}: not one translation per line of the source, skipped",
+                  file=sys.stderr)
+            return False
+    if len(latin) != len(italian):
+        print(f"{canticle} {canto}: {len(italian)} Italian lines, {len(latin)} Latin",
+              file=sys.stderr)
+        return False
+    names = dict(
+        source=SOURCES["la-la"]["name"], italian_source=SOURCES["la-it"]["name"],
+        canticle=CANTICLE_NAMES[canticle], number=canto, focus=FOCUS["Latin"],
+    )
+    out_path = commentary_path(args.out, args.source, canticle, canto)
+    if (saved := open_commentary(out_path, canticle, canto)) is None:
+        return True
+    done = done_sections(saved)
+    blocks = sections(italian, "Italian", args.size or 12)
+
+    for start, end in blocks:
+        if end in done:
+            continue
+        print(f"\n--- canto {canto}, lines {start}-{end} ---")
+        prompt = LA_BLOCK_PROMPT.format(**names, start=start, end=end)
+        answer = ask(client, [la_block_text(start, end, italian, latin, english), prompt],
+                     lambda answer: check_la_block(answer, start, end),
+                     args.tries, f"canto {canto}, lines {start}-{end}", repair=True)
+        if answer is None:
+            print(f"\ncanto {canto}, lines {start}-{end}: no answer passed, "
+                  f"canto left unfinished", file=sys.stderr)
+            return False
+        saved = save(out_path, saved,
+                     render_la_block(answer, start, end, italian, latin, english))
+
+    print(f"\n--- canto {canto}, summary ---")
+    text = "\n\n".join(la_block_text(start, end, italian, latin, english)
+                        for start, end in blocks)
+    prompt = LA_SUMMARY_PROMPT.format(**names)
+    if (answer := summarize(client, [text, saved, prompt], args.tries, canto,
+                            repair=True)) is None:
+        print(f"\ncanto {canto}: no summary passed", file=sys.stderr)
+        return False
+    saved = save(out_path, saved, answer)
+    return True
+
+
 def compare(client: Client, canticle: str, canto: int, args: argparse.Namespace) -> bool:
     """Write or continue the commentary (commentary_path) on a source printed
     with a prose translation, block by block; False if a block failed."""
@@ -760,8 +933,8 @@ def main():
                         help="Output directory for <canticle>/<NN>.md, or for the "
                              "files named as in texts/ for a source with its own "
                              "prose translation")
-    parser.add_argument("--size", type=int, default=30,
-                        help="Lines per section, roughly (default: 30)")
+    parser.add_argument("--size", type=int,
+                        help="Lines per section, roughly (default: 30; 12 for la-la)")
     parser.add_argument("-t", "--tries", type=int, default=3,
                         help="Answers asked for one section before giving up (default: 3)")
     parser.add_argument("-n", "--notes", action="store_true",
@@ -780,7 +953,8 @@ def main():
     if args.notes:
         list_notes(args.canticle, cantos, args.out, args.source, args.lang_code)
         return
-    if "prose" in SOURCES[args.source] or is_grc_en(args.source, args.lang_code):
+    if "prose" in SOURCES[args.source] or is_grc_en(args.source, args.lang_code) \
+            or is_la(args.source):
         required = ["model"]
     else:
         required = ["model", "lang_code", "dir"]
@@ -790,6 +964,9 @@ def main():
 
     if args.model.startswith(("openai:", "gpt-")) or args.save_usage:
         USAGE_PATH = find_usage_file()
+
+    if args.size is None and not is_la(args.source):
+        args.size = 30
 
     client = Client(
         model=args.model,

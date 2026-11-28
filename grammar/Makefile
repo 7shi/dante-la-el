@@ -17,11 +17,16 @@ PROSE_SOURCES = en en-oelsner en-purgatorio en-paradiso
 PROSE = $(filter $(PROSE_SOURCES),$(SOURCE))
 # Musurus's Greek explained against Oelsner's Italian/English + translations/en/grc/
 GRC_EN = $(if $(filter grc,$(SOURCE)),$(filter en,$(LANG_CODE)))
-BLOCK_MODE = $(or $(PROSE),$(GRC_EN))
+# Serravalle's Latin explained against the Italian of texts/la, both with the
+# literal English of ../commentary/en-la-la/ and en-la-it/ (takes no LANG)
+LA = $(filter la-la,$(SOURCE))
+BLOCK_MODE = $(or $(PROSE),$(GRC_EN),$(LA))
+NO_LANG = $(or $(PROSE),$(LA))
 # The translations quoted, in ../commentary/ (see its Makefile)
 DIR = ../commentary/$(if $(filter it,$(SOURCE)),$(LANG_CODE),$(LANG_CODE)-$(SOURCE))
-# The output: <lang>-<source>, or <source> for a block-mode source (prose or grc with LANG=en)
-OUT = $(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE))
+# The output: <lang>-<source>, or <source> for a block-mode source (prose or grc with LANG=en),
+# or la for la-la
+OUT = $(if $(LA),la,$(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE)))
 
 .PHONY: help grammar grammar-notes fix-grammar-quotes
 
@@ -35,6 +40,8 @@ help:
 	@echo "       every target also takes SOURCE=en (the Italian of Carlyle's Inferno) or"
 	@echo "       SOURCE=en-oelsner, en-purgatorio, en-paradiso (that of the Temple Classics),"
 	@echo "       explained against the English printed with it (without LANG), in <source>/"
+	@echo "       SOURCE=la-la explains Serravalle's Latin against the Italian of texts/la"
+	@echo "       (both with their literal English from ../commentary/), in la/ (without LANG)"
 	@echo ""
 	@echo "  grammar      Write $(OUT)/<canticle>/NN.md (for en, the Temple Classics, and"
 	@echo "               SOURCE=grc LANG=en, named as in ../texts/<source>/), a grammar"
@@ -47,13 +54,13 @@ grammar:
 ifndef CANTICLE
 	$(error CANTICLE is required: inferno, purgatorio, or paradiso)
 endif
-	uv run scripts/grammar.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -m $(MODEL) $(if $(PROSE),,-l $(LANG_CODE)) $(if $(BLOCK_MODE),,-d $(DIR)) -s $(SOURCE) -o $(OUT)
+	uv run scripts/grammar.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -m $(MODEL) $(if $(NO_LANG),,-l $(LANG_CODE)) $(if $(BLOCK_MODE),,-d $(DIR)) -s $(SOURCE) -o $(OUT)
 
 grammar-notes:
 ifndef CANTICLE
 	$(error CANTICLE is required: inferno, purgatorio, or paradiso)
 endif
-	uv run scripts/grammar.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -n $(if $(PROSE),,-l $(LANG_CODE)) -s $(SOURCE) -o $(OUT)
+	uv run scripts/grammar.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -n $(if $(NO_LANG),,-l $(LANG_CODE)) -s $(SOURCE) -o $(OUT)
 
 fix-grammar-quotes:
 	uv run ../commentary/scripts/fix_quote_blocks.py -d $(OUT) -s $(SOURCE) $(if $(BLOCK_MODE),,-t $(DIR))
