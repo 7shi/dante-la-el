@@ -414,7 +414,7 @@
 > (And he, who understood my veiled words,)
 >
 > 52 Michi dixit: Ego eram novus in isto statu,  
-> (replied to me: I was new to this state)
+> (Replied to me: I was new to this state)
 
 - *Et ipse, qui* renders *E quei, che*: the demonstrative *quei* becomes the nominative masculine singular *ipse*, the subject of *dixit*, while the relative *qui*, also nominative masculine singular, is the subject of *intellexit* (3rd sg. perfect indicative active of *intellego*).
 - *Meum sermonem coopertum* follows the order of *’l mio parlar coperto*. The substantivized infinitive *parlar* becomes the noun *sermonem* (acc. sg. of *sermo*), the object of *intellexit*; the article drops out. Both the possessive *meum* and the perfect passive participle *coopertum* (from *cooperio*) agree with *sermonem*.
