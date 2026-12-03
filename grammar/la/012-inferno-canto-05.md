@@ -560,7 +560,7 @@
 > (Shades he showed me and named with his finger,)
 >
 > 69 Quas amor a nostra vita separavit.  
-> (Whom love had parted from our life.)
+> (Whom love parted from our life.)
 
 - *Umbras* (acc. pl. of *umbra*) completes *plusquam mille umbras*, the fronted object of both *monstravit* and *nominavit* (3rd sg. perf. ind. act. of *monstro* and *nomino*). Italian attaches *-mi* to each verb in *mostrommi e nominommi*; Latin supplies the dative *michi* just once after *monstravit*, leaving it understood with *nominavit*. *Michi* is a medieval spelling of *mihi*.
 - *Digito* (abl. sg. of *digitus*) renders *a dito* by a bare ablative of instrument. Although it stands after *nominavit*, it supplies the gesture accompanying the showing and naming, not a means of pronouncing the names.
@@ -1139,7 +1139,7 @@
 > (While the one spirit said this,)
 
 > 139 Interim quod unus spiritus istud dixit,  
-> (While one spirit spoke thus,)
+> (While one spirit said this,)
 
 - *Interim quod* introduces a temporal clause, ‘while’, following *Mentre che*. The conjunction *quod* completes the medieval conjunctional phrase; it does not introduce a statement of what was said. Classical Latin would more usually use *dum* for ‘while’.
 - *Unus spiritus* is nominative singular. *Unus* renders *l’uno* as the first member of the pair ‘one … the other’, answered by *alter* in 140; it is not simply an indefinite article. *Istud* is the neuter accusative singular of *iste*, direct object of *dixit* (3rd sg. perfect indicative active of *dico*), just as *questo* is the object of *disse*.

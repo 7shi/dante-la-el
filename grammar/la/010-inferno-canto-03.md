@@ -230,7 +230,7 @@
 > (Ever in that air stained beyond time,)
 
 > 28 Faciebant unum tumultum, qui circuitur  
-> (Made a tumult that whirled)
+> (Made a tumult that goes round)
 >
 > 29 Semper in illo aiere sine tempore tincto,  
 > (Always in that air, stained without time,)
@@ -337,7 +337,7 @@
 > (For the wicked would have some glory from them.)
 
 > 41 Neque profundum Inferni eos recipit,  
-> (Nor does deep Hell receive them,)
+> (Nor does the depth of Hell receive them,)
 >
 > 42 Quia aliquam gloriam rei haberent de ipsis.  
 > (For the guilty would have some glory from them.)
@@ -748,7 +748,7 @@
 > (A lighter craft must carry you.)
 
 > 90 Et postquam vidit quod ego non recedebam,  
-> (But when he saw that I did not leave,)
+> (And after he saw that I was not withdrawing,)
 >
 > 91 Dixit: Per aliam viam, per alios portus,  
 > (He said: By another way and other harbors)

@@ -133,7 +133,7 @@
 > (clothed already with the rays of the planet)
 
 > 16 Respexi in altum, et vidi illius terga  
-> (I looked on high, and saw its shoulders)
+> (I looked on high, and saw its back)
 >
 > 17 Vestita iam radiis planete,  
 > (Already clothed with the rays of the planet)
@@ -681,7 +681,7 @@
 > (may the long study and the great love avail me)
 >
 > 84 Che fatto m'ha cercar el tuo volume.  
-> (that have made me search your volume.)
+> (that has made me search your volume.)
 
 > 82 O aliorum poetarum honor et lumen,  
 > (O honor and light of the other poets,)

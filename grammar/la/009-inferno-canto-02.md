@@ -41,7 +41,7 @@
 > (Of the journey and of pity alike,)
 >
 > 6 Quam retractabit mens, que non errat.  
-> (Which the unwavering mind will recount.)
+> (Which the mind that does not err will recount.)
 
 - *Me preparabam* completes the clause begun with *ego*: *me* is the reflexive accusative, and *preparabam* (1st sg. imperfect indicative active of *preparo*, classical *praeparo*) keeps the construction and tense of *M’apparecchiava*. For *a sostener*, Latin has *ad sustinendum*, a purpose construction with the accusative of the gerund of *sustineo*.
 - *Guerram* (acc. sg. of medieval *guerra*) takes over the Italian word *guerra* rather than substituting classical *bellum*. It is the direct object of the gerund *sustinendum*, not a noun with which *sustinendum* agrees: classical prose would normally prefer the agreeing gerundive here, *ad sustinendam guerram*.
@@ -674,7 +674,7 @@
 > (But tell me the reason why you)
 >
 > 83 Non caves a descendendo inferius in istud centrum,  
-> (Do not fear to descend here below, into this center,)
+> (Do not guard against descending lower into this center,)
 >
 > 84 Ab amplo loco, ad quem redire tu ardes.  
 > (From the spacious place to which you burn to return.)

@@ -114,7 +114,7 @@ The mountain, up which it is difficult to climb, is penance, and figures the way
 
 <!-- p. 29 (0083) -->
 
-6 I looked on high, and saw its shoulders\
+6 I looked on high, and saw its back\
 &emsp;Already clothed with the rays of the planet\
 &emsp;Which leads everyone straight along every path.
 

@@ -58,7 +58,7 @@
 > (which gathers the thunder of infinite woes.)
 
 > 7 Verum est quod in prora me reperi  
-> (It is true that I found myself on the brink)
+> (It is true that I found myself on the prow)
 >
 > 8 Vallis abyssus dolorose,  
 > (Of the valley of the sorrowful abyss,)
@@ -498,7 +498,7 @@
 > (human spirits had not been saved.)
 
 > 62 Et volo quod scias quod, ante ipsos,  
-> (But I want you to know that before them)
+> (And I want you to know that before them)
 >
 > 63 Spiritus humani non erant salvati.  
 > (No human spirits had been saved.)
@@ -765,10 +765,10 @@
 > (Thus I saw the fair school gather)
 >
 > 95 Di quei signor dell'altissimo canto,  
-> (of that lord of the most exalted song,)
+> (of those lords of the most exalted song,)
 >
 > 96 Che sopra gl'altri., com'aquila, vola.  
-> (who above the others, like an eagle, flies.)
+> (which above the others, like an eagle, flies.)
 
 > 94 Sic vidi adunari pulchram scolam  
 > (So I saw the beautiful company gather,)
@@ -1026,7 +1026,7 @@
 > (On the other side I saw King Latinus,)
 >
 > 126 Qui cum Lavina sua filia sedebat.  
-> (Seated with his daughter Lavinia.)
+> (Who sat with Lavinia his daughter.)
 
 - *Vidi* keeps the Italian verb in its opening position. In Latin it is the first-person singular perfect active indicative of *video*, with two feminine accusative singular objects, *Cammillam et Pantasileam*. The names take Latin case endings; *et* renders *e*, and there is no equivalent for the article *la*. The spelling *Cammillam* has a doubled *m* beside Italian *Camilla*; *Pantasileam* has *i* where *Pantasylea* has *y*.
 - *Ex alia parte* closely follows *Dall'altra parte*: *ex* governs the ablative singular *parte* (from *pars*), with *alia* agreeing. The phrase stands between the two occurrences of *vidi* in both languages. The supplied English versions attach it differently: the English of the Italian takes it with the preceding sight of the two women, that of the Latin with the following sight of the king. The Latin word order itself leaves both attachments possible.
