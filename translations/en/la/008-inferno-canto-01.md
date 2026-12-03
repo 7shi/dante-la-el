@@ -177,7 +177,7 @@ Here it must be noted that when a man wishes to repent of his sins, there comes 
 
 14 First set in motion those fair things;\
 &emsp;So that cause to hope well was given me\
-&emsp;By the pleasant skin of that wild beast,
+&emsp;Of the pleasant skin of that wild beast,
 
 15 The hour of the time, and the sweet season:\
 &emsp;Yet not so, but that fear was given me\
@@ -275,7 +275,7 @@ She, namely the she-wolf, laid so much heaviness upon the author that he almost 
 &emsp;Which is the beginning and cause of all joy?
 
 27 Oh, are you then that Virgil, and that fount\
-&emsp;Which pours forth so broad a river of eloquence?\
+&emsp;Who pour forth so broad a river of eloquence?\
 &emsp;I answered him with bashful brow.
 
 A separated soul has no organs except in the manner that will be treated in *Purgatorio*, and as was touched upon in the sixth preamble. He confesses that he is now not a man, though once he was. And to make himself better known to Dante, as to his people he says that he is from Lombardy, which is in Italy and was formerly called Cisalpine Gaul; as to his native place he says he is from Mantua—yet he was not born in the city, but in a village near the city, named Pietole, as was said in one of the preambles. He also makes himself known by the time in which he was born, namely under Julius Cæsar, Gaius Julius the dictator, who had so great a struggle with the consul Pompey.
@@ -388,7 +388,7 @@ Some say *humble Italy*: *humble*, that is, fertile, mild, tangible, abundant; b
 
 37 He shall hunt her through every town,\
 &emsp;Until he has driven her back into Hell,\
-&emsp;Whence envy first set her loose.
+&emsp;Whence envy first separated her.
 
 38 Wherefore I for your better good think and discern\
 &emsp;That you should follow me, and I will be your guide,\
