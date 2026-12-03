@@ -19,7 +19,7 @@ only these are rebuilt. The commentaries on Serravalle's Latin (-s la-la,
 grammar/la/), named as the files of texts/la/ (as
 008-inferno-canto-01.md), quote the Italian and the Latin of a range in two
 blocks, each line with its English; a block is taken as Italian or Latin by
-the source its first line is closer to, and rebuilt from that source and
+the source its numbered lines are closer to, and rebuilt from that source and
 commentary/en-la-it/ or commentary/en-la-la/.
 
 For each quote block (a maximal run of lines starting with ">") in a file
@@ -167,11 +167,14 @@ def normalize_la(path: Path, dry_run: bool) -> bool:
     out = list(lines)
     for start, end in reversed(find_blocks(lines)):
         block = lines[start:end]
-        if not (first := ORIG_RE.match(block[0])):
+        if not ORIG_RE.match(block[0]):
             continue
-        no, text = int(first.group(1)), first.group(2)
-        source = max(sides, key=lambda s: SequenceMatcher(
-            None, text, sides[s][0].get(no, "")).ratio())
+        # All the numbered lines, not the first alone: a range may open with
+        # a line the same in both sources (a Latin hymn as Inferno 34.1)
+        quoted = [(int(m.group(1)), m.group(2))
+                  for m in map(ORIG_RE.match, block) if m]
+        source = max(sides, key=lambda s: sum(SequenceMatcher(
+            None, text, sides[s][0].get(no, "")).ratio() for no, text in quoted))
         rebuilt = rebuild_block(path, *sides[source], block)
         if rebuilt is not None:
             out[start:end] = rebuilt
