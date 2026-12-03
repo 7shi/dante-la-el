@@ -555,7 +555,7 @@
 
 - *Ita essem ego adhuc cum eo coopertus* preserves the sequence of *Così fuss’io ancor con lui coperto*. *Ita*, literally ‘so’, echoes the wish-opening *Così* rather than replacing it with *utinam*. *Essem* (1st sg. imperfect subjunctive of *sum*) expresses an unfulfilled wish about the present. *Coopertus*, the perfect passive participle of *cooperio*, agrees with *ego* in the masculine nominative singular and describes the wished-for state. The sense is ‘were still covered’, not ‘had been covered’.
 - *Adhuc* renders *ancor* in its temporal sense, ‘still’, unlike *etiam* in line 62. *Cum eo* takes the ablative of accompaniment for *con lui*.
-- *Quia* interprets *Ch’* as causal, giving the reason for the wish. Latin supplies a second *ego*, then renders the conditional *temerei* by *timerem* (1st sg. imperfect subjunctive active of *timeo*), the consequence of the implied condition. *Non … unguem neque uncum* keeps the negation but uses only one negative coordinator for *non … nè unghia nè uncino*. *Ungu​em* (from *unguis*) and *uncum* (from *uncus*) are accusative singular objects of *timerem*.
+- *Quia* interprets *Ch’* as causal, giving the reason for the wish. Latin supplies a second *ego*, then renders the conditional *temerei* by *timerem* (1st sg. imperfect subjunctive active of *timeo*), the consequence of the implied condition. *Non … unguem neque uncum* keeps the negation but uses only one negative coordinator for *non … nè unghia nè uncino*. *Unguem* (from *unguis*) and *uncum* (from *uncus*) are accusative singular objects of *timerem*.
 
 > 70 E Lybicoccho: Troppo haven sofferto,  
 > (And Libicocco: Too much have we borne,)
