@@ -135,7 +135,7 @@
 > (As, so their memory may remain,)
 >
 > 17 Super sepultis tumbe terranee  
-> (Earthly tombs above the buried)
+> (Above the buried, earthen tombs)
 >
 > 18 Portant signatum id quod prius erat;  
 > (Bear marks of what they once were;)
@@ -201,7 +201,7 @@
 > (Flashing like lightning, descend on one side.)
 
 > 25 Videbam illum qui fuit nobilis creatus  
-> (I saw him who was nobly created,)
+> (I saw him who was created noble)
 >
 > 26 Plusquam alia creatura, sursum de celo ad inf[e]ra  
 > (More than any other creature, from heaven above to the depths below,)
@@ -229,7 +229,7 @@
 > (I saw Briareus, pierced by the dart)
 >
 > 29 Celestiali, stare ab alia parte,  
-> (From heaven, lying on the other side,)
+> (From heaven, remaining on the other side,)
 >
 > 30 Gravem terre propter mortale gelu.  
 > (Heavy on earth in deathly chill.)
@@ -276,7 +276,7 @@
 > (I saw Nimrod at the foot of the great work,)
 >
 > 35 Quasi territum, et respicere gentes  
-> (As if bewildered, and looking at the people)
+> (As if frightened, and looking at the people)
 >
 > 36 Que in Sennaar cum eo superbe fuerunt.  
 > (Who shared his pride in Shinar.)
@@ -348,10 +348,10 @@
 > (O foolish Arachne, so I saw you,)
 >
 > 44 Iam semiaraneam, tristem super stratia  
-> (Already half a spider, grieving over the torn)
+> (Already half a spider, grieving over the shreds)
 >
 > 45 Opere que male per te fuit facta.  
-> (Work made by you to your harm.)
+> (Of the work that was made ill through you.)
 
 - *O follis Aragnes* takes over the wording of *O folle Aragne*: *follis* is used adjectivally in the Romance sense ‘foolish’, and *Aragnes* is the form of the name used in direct address. *Sic videbam ego te* reproduces *sì vedea io te* word for word, including the expressed *ego* after the imperfect.
 - *Iam semiaraneam* compresses *già mezzo ragno* into *iam* and a feminine compound, ‘half-spider’. Both *semiaraneam* and *tristem* are predicative accusatives referring to *te*: the former says what the speaker saw her as, the latter in what state. *Tristem* thus retains the adjectival construction of *trista*.
@@ -399,7 +399,7 @@
 > (The hard pavement also showed)
 >
 > 50 Quomodo Almeon sue matri fecit carum  
-> (How Alcmæon made precious to his mother)
+> (How Alcmæon made dear to his mother)
 >
 > 51 Apparere infortunatum ornamentum.  
 > (Appear the unhappy ornament.)
@@ -690,7 +690,7 @@
 > (I was well accustomed to his warning,)
 >
 > 86 Solum de non perdere tempus, ita quod in illa  
-> (Especially not to waste time, so on this)
+> (Only not to waste time, so on this)
 
 - *Ego eram bene de sua admonitione usus* keeps the order of *Io era ben del suo ammonir uso*, including the explicit subject *ego*. The Italian substantivized infinitive *ammonir* becomes the noun *admonitio*, with *de sua admonitione* (abl. sg.) reproducing *del suo ammonir*. The reflexive possessive *sua* refers to the giver of the warning rather than to the subject *ego*, following Italian *suo*.
 - *Usus* (nom. masc. sg.) is predicative, ‘accustomed’, like *uso*. Although *usus eram* can be the pluperfect indicative of the deponent *utor*, ‘I had used’, here *eram* is an imperfect copula: the construction describes a state. The preposition *de* follows Italian *di* rather than the bare ablative normally governed by *utor*.
@@ -772,7 +772,7 @@
 > (O human race, born to fly upward,)
 >
 > 96 Quare ad paucum tempus ita cadis!  
-> (Why do you fall thus at a slight breeze?)
+> (Why in a short time do you thus fall!)
 
 - *O gens humana* reproduces *O gente humana* as a vocative feminine singular. *Nata* (perfect participle of deponent *nascor*, ‘born’) agrees with *gens*, retaining its position after the phrase expressing purpose.
 - *Pro volando sursum* follows *per volar su*: *pro* with the ablative gerund *volando* of *volo*, ‘fly’, replaces *per* with the infinitive, while *sursum* renders the directional adverb *su*. The choice of *pro* for purpose reflects Italian *per*; a more usual Classical construction would be *ad volandum*.
@@ -794,7 +794,7 @@
 > (There he brushed my forehead with his wings,)
 
 > 98 Ibi michi percussit cum alis frontem,  
-> (There he brushed my forehead with his wings,)
+> (There he struck my forehead with his wings,)
 
 - *Ibi michi percussit* puts *quivi* first and detaches the pronoun from *Bactemmi*. *Michi* is the medieval spelling of *mihi*, dative singular of *ego*: it marks the person affected, hence the possessor of the forehead. *Percussit* (3rd sg. perfect indicative active of *percutio*) means ‘struck’.
 - Serravalle exchanges the constructions of the two nouns. In *l'hale per la fronte* the wings are the object of the verb and the forehead is introduced by *per*; in *cum alis frontem*, *frontem* (acc. sg. of *frons*) is the direct object and *cum alis* expresses the instrument. This use of *cum* with the ablative plural of *ala* corresponds to ‘with the wings’; ordinary Classical usage for the instrument alone would be the bare ablative.
@@ -843,13 +843,13 @@
 > (When the ledger and the stave were safe;)
 
 > 103 Rumpitur propter ascensum audax fuga,  
-> (The bold climb is broken for the ascent)
+> (The bold rush is broken because of the ascent)
 >
 > 104 Per scalas que facte fuerunt ad etatem  
 > (By stairs built in the age)
 >
 > 105 Qua erat securus quaternus et doga;  
-> (Of honest ledgers and measures;)
+> (In which the ledger and the stave were safe;)
 
 - *Rumpitur ... audax fuga* preserves the delayed subject of *Si rompe ... l'ardita foga*. *Rumpitur* (3rd sg. present indicative passive of *rumpo*) makes the passive sense of *si rompe* explicit; *audax* is nominative feminine singular agreeing with *fuga*. In choosing *fuga* ‘flight, rush’, Serravalle echoes the sound of *foga* but shifts the noun from impetuosity to rapid movement.
 - *Propter ascensum*, placed between verb and subject like *del montar*, replaces the substantivized Italian infinitive with *ascensum*, accusative singular of the verbal noun *ascensus*. The relation changes: rather than making the rush that ‘of the ascent’, *propter* gives the ascent as a reason, ‘on account of the ascent’.
@@ -891,7 +891,7 @@
 > (Then we turned our bodies there,)
 
 > 109 Nos volvimus nostras personas,  
-> (We turned our steps,)
+> (We turned our bodies,)
 
 - *Nos volvimus nostras personas* closely follows *volgemo … le nostre persone*, but supplies the emphatic subject *nos* and leaves out both *Poi* ‘then’ and *ivi* ‘there’. *Volvimus* is 1st pl. perfect indicative active of *volvo*, corresponding to the Italian past tense; *nostras personas* is its accusative plural object, ‘our persons’, in the bodily sense of *le nostre persone*.
 - Translation note: The Latin translation’s “We turned our steps” substitutes steps for the object *nostras personas*: the phrase means ‘we turned our bodies’.
@@ -922,7 +922,7 @@
 > (One enters, and down there to fierce laments.)
 
 > 112 Ay! quantum sunt diverse ille voces  
-> (Ah, how different those voices were)
+> (Ah, how different those voices are)
 >
 > 113 Ab infernalibus, quas ibi per cantus  
 > (From those of Hell, which here in songs)
@@ -1017,7 +1017,7 @@
 > (But it will be their delight to be driven upward.)
 
 > 124 Erunt tui pedes a bono velle ita vincti,  
-> (Your feet will be so bound to good will)
+> (Your feet will be so bound by good will)
 >
 > 125 Quod non solum laborem non sentient,  
 > (That they will not merely feel no effort,)
@@ -1046,7 +1046,7 @@
 > (With something on their head, unknown to them,)
 >
 > 129 Nisi quod signa aliorum suspicari faciunt;  
-> (Though others' signs make them suspect it;)
+> (Except that others' signs make them suspect it;)
 
 - *Tunc feci ego* keeps even the expressed and postposed subject of *Allor fec’io*: *feci* is 1st sg. perfect indicative active of *facio*. *Sicut illi qui vadunt* closely matches *come color che vanno*: nominative plural *illi* is the antecedent of *qui*, subject of *vadunt* (3rd pl. present indicative active of *vado*).
 - *Cum re in capite* distinguishes the accompanying thing (*cum* with ablative singular *re*, from *res*) from its location (*in* with ablative singular *capite*, from *caput*). *Ab eis ignota* follows *non da lor saputa* in retaining a personal agent, *ab eis*, but absorbs the negation into *ignota* ‘unknown’, ablative feminine singular agreeing with *re*.
@@ -1063,13 +1063,13 @@
 > (Which cannot be fulfilled by sight;)
 
 > 130 Propter quod manus ad accertandum se adiuvant,  
-> (So they use their hands to help themselves check,)
+> (So the hands help themselves to check,)
 >
 > 131 Et querunt et inveniunt, et illud officium adimplent  
 > (And search and find, and perform the task)
 >
 > 132 Quod non potest fulciri cum visione;  
-> (That sight cannot complete;)
+> (That cannot be supported by sight;)
 
 - *Propter quod* ‘on account of which’ picks up the preceding clause and renders causal *Perchè*. *Ad accertandum* is *ad* with an accusative gerund expressing purpose. The Italianate verb *accertare* ‘ascertain’ gives a different sense from this manuscript’s *accerchiar*, ‘feel round’: the Latin names the purpose of the movement rather than its shape.
 - Italian has a singular subject throughout, *la mano … s’aiuta, / E cerca e trova … adempie*. In Latin *manus* (from fourth-declension *manus*) is nominative plural, as the verbs show: *se adiuvant*, then *querunt et inveniunt* and *adimplent*, all 3rd pl. present indicative active. *Se* is reflexive, following the Italian *s’*. *Querunt* is medieval spelling for *quaerunt*, from *quaero*; *illud officium*, accusative neuter singular, is the object of *adimplent* ‘fulfil’.

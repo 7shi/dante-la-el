@@ -50,10 +50,10 @@
 - *Neque ad sentiendum* reproduces *Nè a sentir* with *ad* and the accusative gerund of *sentio*, ‘to the touch’, rather than an infinitive. *Ita asperi pili* renders *di così aspero pelo* by a genitive of quality, with *velum* still understood. *Pili* is genitive singular of *pilus*; *asperi* agrees with it, and *ita* qualifies *asperi*.
 
 > 7 Che l'ochio star aperto nol sofferse:  
-> (For the eye could not bear to stay open:)
+> (That the eye could not bear to stay open:)
 
 > 7 Quod oculus stare apertus non sustulit:  
-> (For the eye could not endure to stay open:)
+> (That the eye could not endure to stay open:)
 
 - *Quod* renders *Che*, linking the degree just expressed (*ita asperi*, *così aspero*) to its consequence. This is a finite clause with *quod* and the indicative where a Classical Latin result clause would normally have *ut* and the subjunctive.
 - *Oculus stare apertus non sustulit* keeps the Italian order. *Oculus* is the nominative subject of *sustulit* (3rd sg. perfect indicative active of *suffero*, ‘endure’). *Stare*, present active infinitive of *sto*, is its complement; *apertus* is predicative, nominative masculine singular because it describes the subject *oculus*. Latin keeps the negation in *nol* but does not separately translate its pronominal element *lo*: the infinitive itself expresses what the eye could not endure.
@@ -137,7 +137,7 @@
 > (To pray for peace and mercy)
 >
 > 18 Angelum Dei, qui peccata lavat.  
-> (To the Angel of God, who takes away sins.)
+> (To the Angel of God, who washes away sins.)
 
 - *Ego sentiebam voces* reproduces *Io sentia voci* in order. *Sentiebam* (1st sg. imperf. ind. act. of *sentio*) has the auditory sense of *sentia* here; *voces* is its accusative plural object. *Et quelibet apparebat* keeps *e ciascuna pare[v]a* as a personal construction: *quelibet* (Classical *quaelibet*) is nominative feminine singular, picking out each of the *voces*, and *apparebat* (3rd sg. imperf. ind. act. of *appareo*) means ‘seemed’.
 - *Precari* (pres. inf. of the deponent *precor*, passive in form but active in meaning) completes *apparebat*, with *quelibet* still the understood subject. *Pro pace et pro misericordia* retains the repeated *per* of *per pace e per misericordia*, using *pro* with two ablatives for the things prayed for. The person entreated is the direct object *Angelum Dei*, delayed until after the phrase with *pro*, just as *L’Agnel di Dio* follows the phrase with *per*.
@@ -159,7 +159,7 @@
 > (So that among them there seemed to be complete concord.)
 
 > 20 Unum verbum erat in omnibus et unus modus,  
-> (One word was on every tongue, in one manner,)
+> (One word was in all and one manner,)
 >
 > 21 Ita quod apparebat inter ipsos omnis concordia.  
 > (So that complete harmony seemed to reign among them.)
@@ -174,7 +174,7 @@
 > (Are those spirits, master, that I hear?)
 
 > 22 Illuc sunt spiritus, magister, quos ego audio?  
-> (Are those spirits, Master, whom I hear?)
+> (Are there spirits there, Master, whom I hear?)
 
 - *Illuc sunt spiritus* renders *Quei sono spirti*, but *illuc* is not a nominative plural corresponding to *quei*. It is an adverb, classically ‘to that place’, used here with *sunt* in the local sense ‘there’. Where the Italian asks whether ‘those’ are spirits, the Latin asks whether there are spirits there.
 - *Spiritus* is nominative plural of the fourth-declension noun *spiritus*, subject of *sunt* (3rd pl. present indicative of *sum*). *Magister* is vocative singular. In *quos ego audio*, *quos* is masculine accusative plural: it agrees with *spiritus* in gender and number but takes its case as the object of *audio* (1st sg. present indicative active of *audio*). The order of relative, explicit subject, and verb follows *ch’i’ odo*.
@@ -224,7 +224,7 @@
 > (Thus by one voice it was said.)
 
 > 28 Sic per unam vocem dictum fuit.  
-> (Thus one voice spoke.)
+> (Thus it was said through one voice.)
 
 - *Sic per unam vocem dictum fuit* follows the order of *Così per una voce detto fue* throughout. *Per unam vocem* keeps *per* with the accusative to express the medium, ‘through one voice’; *unam* (from *unus*) agrees with *vocem* (from *vox*) and can retain the numerical force of *una*.
 - *Dictum fuit* is impersonal: *dictum*, the perfect passive participle of *dico*, stands in the neuter singular. Medieval Latin uses the participle with *fuit* (3rd sg. perfect indicative of *sum*) for a completed passive where classical Latin would ordinarily have *dictum est*. The form of the auxiliary closely matches *fue*.
@@ -287,7 +287,7 @@
 > (He replied; and if smoke bars our sight,)
 >
 > 36 Loquutio tenebit nos coniunctos.  
-> (Our hearing will keep us joined.)
+> (Speech will keep us joined.)
 
 - *Ego te sequar quantum michi licet* keeps the order of *Io ti seguiterò quanto mi lece*, including the explicit subject *ego*. *Sequar* is here 1st sg. future indicative of the deponent *sequor*: passive in form but active in sense, it takes *te* as its accusative object. The Italian future settles the sense of a form that could also be present subjunctive.
 - *Quantum* is adverbial, ‘as far as’; *licet* is impersonal (3rd sg. present indicative), with a dative of the person to whom something is permitted, as in *mi lece*. *Michi* is the medieval spelling of *mihi*, here and in lines 43–44.
@@ -387,7 +387,7 @@
 > (I knew the world, and loved that virtue)
 >
 > 48 Ad quem nunc quilibet distendit arcum.  
-> (At which everyone now has unstrung his bow;)
+> (At which everyone now draws his bow;)
 
 - *De mundo scivi* follows *Del mondo seppi* in placing the topic first: *de* takes the ablative *mundo*, ‘concerning the world’. *Scivi* is the first-person singular perfect indicative active of *scio*, matching the tense of *seppi*.
 - *Et illum valorem amans* keeps the object of *e quel valor amai* before the verb. *Illum* renders the demonstrative *quel* and agrees with *valorem*, the accusative singular of medieval *valor*, ‘worth’. But *amans* is not a finite verb like *amai*: it is the present active participle of *amo*, nominative singular, describing the speaker. The *et* leads into a participial phrase, ‘and loving that worth’, rather than a second perfect indicative.
@@ -525,7 +525,7 @@
 > (He first sent forth, and then began: Brother,)
 
 > 64 Altum suspirium, quia dolor strinxit in eum,  
-> (A deep sigh, pressed from him by grief,)
+> (A deep sigh, because grief pressed into him,)
 >
 > 65 Misit extra prius, et postea incepit: Frater,  
 > (He gave forth first, then began: Brother,)
@@ -684,7 +684,7 @@
 > (And I shall now be your true informant about it.)
 
 > 84 Et ego tibi de hoc ero nunc explorator.  
-> (And I shall now be your guide in this.)
+> (And I shall now be a scout to you about this.)
 
 - *Et ego tibi de hoc ero nunc explorator* keeps the emphatic subject *io* as *ego*. It resolves *te ne* into the dative singular *tibi* and *de hoc* ‘about this’, with the demonstrative in the ablative neuter singular. *Ero* (first-person singular future indicative of *sum*) and *nunc* follow the order of *sarò hor*.
 - *Explorator* ‘scout, one who finds things out’ is a masculine predicate nominative referring to *ego*. It renders *spia* without an adjective corresponding to *vera*.
@@ -809,7 +809,7 @@
 > (No one; for the shepherd who leads)
 >
 > 99 Ruminari potest, sed non habet ungulas fixas.  
-> (Can chew the cud, but lacks the cloven hoof.)
+> (Can chew the cud, but has not fixed hooves.)
 
 - *Nullus* answers *quis* as *Nullo* answers *chi*: the masculine nominative singular adjective stands alone, ‘no one’, with the verb understood. *Eo quia* renders causal *però che*: the ablative *eo*, ‘for this reason’, points forward to the reason introduced by *quia*.
 - In *pastor qui precedit*, *pastor* is the subject of both *potest* and *habet*, while nominative *qui* is the subject of *precedit* (third-person singular present indicative active of *precedo*, Classically *praecedo*). The relative clause follows *che precede* in both construction and position.
@@ -976,7 +976,7 @@
 > (Now there may pass through it in safety)
 >
 > 119 Quicumque dimicteret, propter verecundiam  
-> (Whoever, through shame, would have avoided)
+> (Whoever, through shame, would avoid)
 >
 > 120 Ratiocinandi cum bonis vel appropinquari.  
 > (Speaking with the good or drawing near them.)
@@ -1091,10 +1091,10 @@
 > (As a reproach to this savage age?)
 
 > 133 Sed ille Gherardus quis est? est ille quem tu, pro sapiente, dicis  
-> (But who is that Gerard? Is he the one you call wise,)
+> (But who is that Gerard? Is he the one whom you, as wise, say)
 >
 > 134 Quod remansit de gente extincta,  
-> (Who remains from the vanished people,)
+> (Has remained from the vanished people,)
 >
 > 135 In improperium seculi silvestris?  
 > (A reproach to this wild age?)
@@ -1140,7 +1140,7 @@
 > (By no other surname do I know him,)
 >
 > 140 Nisi ego illum tollerem a filia sua Gaya.  
-> (Unless I take it from his daughter Gaia.)
+> (Unless I were to take it from his daughter Gaia.)
 
 - *Per aliud cognomen* keeps *per altro sopranome* at the head of the sentence. *Per* governs the accusative *cognomen* (neuter singular), with which *aliud*, from *alius*, agrees. The phrase gives the means of identification: ‘by another surname’.
 - *Ego illum non cognosco* renders *io nol cognosco*. The subject pronoun *ego*, unnecessary to mark the person of *cognosco* (1st sg. pres. ind. act. of *cognosco*), retains the explicit *io*. Latin separates the two elements of *nol* and reverses their order: *illum* (masc. acc. sg. of *ille*) is the object ‘him’, and *non* negates the verb.

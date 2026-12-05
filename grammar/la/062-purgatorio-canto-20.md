@@ -6,7 +6,7 @@
 > (Against a better will, will strives ill;)
 
 > 1 Contra melius velle, velle male pugnat;  
-> (Against the better will, the worse will fights;)
+> (Against a better will, will fights badly;)
 
 - *Contra melius velle* keeps the order of *Contra miglor voler*. The present active infinitive *velle* (of *volo*) serves as a neuter noun, ‘willing’ or ‘will’. After *contra* it stands in the accusative, though its form does not change; *melius*, the neuter singular comparative of *bonus*, renders *miglor*.
 - The second *velle* is the subject of *pugnat* (3rd sg. pres. ind. act. of *pugno*). *Male* ‘ill, to little effect’ is an adverb modifying *pugnat*, just as *mal* modifies *pugna*. The repetition *voler, voler* survives as *velle, velle*.
@@ -109,7 +109,7 @@
 > (When will he come through whom this beast shall depart?)
 
 > 13 O celum, in cuius motu apparet quod credatur  
-> (O heaven, in whose turning it seems that one may believe)
+> (O heaven, in whose turning it appears that it is believed)
 >
 > 14 Conditiones inferiores transmutari,  
 > (The conditions here below to be changed,)
@@ -132,7 +132,7 @@
 > (Piteously weeping and lamenting;)
 
 > 16 Nos ibamus cum passibus lentis et raris,  
-> (We walked with slow and measured steps,)
+> (We walked with slow and sparse steps,)
 >
 > 17 Et ego attentus ad umbras quas sentiebam  
 > (While I listened to the shades I heard)
@@ -228,7 +228,7 @@
 > (These words had pleased me so)
 >
 > 29 Quod ego me traxi ultra, ut haberem notitiam  
-> (That I drew nearer, to gain knowledge)
+> (That I drew farther on, to gain knowledge)
 >
 > 30 Illius spiritus a quo apparebant venisse.  
 > (Of that spirit from whom they seemed to come.)
@@ -296,13 +296,13 @@
 > (Of that life which flies to its end.)
 
 > 37 Non erit sine mercede tuum verbum,  
-> (Your words will not go unrewarded,)
+> (Your word will not go unrewarded,)
 >
 > 38 Si ego redeo ad complendum iter curtum  
 > (If I return to complete the brief journey)
 >
 > 39 Illius vite que ad terminum volat.  
-> (Of this life that flies toward its end.)
+> (Of that life that flies toward its end.)
 
 - *Non erit sine mercede tuum verbum* keeps the order of *Non fie senza mercè la tua parola*: negated verb, phrase of reward, then subject. *Erit* is the 3rd sg. future indicative of *sum*; *sine* governs *mercede*, abl. sg. of *merces*. *Tuum verbum* is neuter nom. sg.; the possessive precedes its noun as in Italian, but the article has no Latin counterpart.
 - *Si ego redeo* retains both the expressed subject and the present indicative of *S’io ritorn’*. *Redeo* (1st sg. pres. ind. act. of *redeo*) states the condition on which the future *erit* depends. For *a fornir* Serravalle uses *ad complendum iter curtum* ‘to complete the short journey’: *complendum* is the gerundive of *compleo*, agreeing with *iter curtum* in the neuter acc. sg. after *ad*. The construction expresses purpose, not obligation.
@@ -444,7 +444,7 @@
 > (Of the kingdom's rule, and such power)
 >
 > 57 Nove acquisitionis, et ita amicis plenum,  
-> (Newly acquired, and such a wealth of friends,)
+> (Newly acquired, and so full of friends,)
 
 - *Reperi* (1st sg. perfect indicative active of *reperio*) renders *Trovami* without an expressed equivalent of reflexive *-mi*. *Strictum*, perfect passive participle of *stringo*, agrees with the delayed accusative object *frenum*: the Latin construction is ‘I found the rein held tight’, not ‘I held the rein tight’. *In manibus meis* keeps *ne le mani* between participle and noun, with the ablative plural for location; *meis* makes the possessor explicit.
 - *Gubernationis regni* reproduces *del governo del regno* with successive genitives: the first depends on *frenum*, the second on *gubernationis*. *Et tantam potentiam* gives *reperi* a second accusative object corresponding to *e tanta possa*. *Nove acquisitionis* (Classical *novae acquisitionis*) follows *di nuovo acquisto* as a genitive phrase qualifying *potentiam*. *Nove* is an adjective agreeing with *acquisitionis*, not an adverb modifying the verb.
@@ -634,7 +634,7 @@
 > (I see selling his daughter and bargaining,)
 >
 > 81 Sicut pirate de aliis sclavis faciunt.  
-> (As pirates do with others' slaves.)
+> (As pirates do with other slaves.)
 
 - *Alium* is the masculine accusative subject of the infinitives dependent on *video*. Like *L'altro*, it stands before both the relative clause and the verb of seeing; the Latin needs no article. In *qui exivit iam captus de navi*, *qui* is masculine nominative singular, subject of *exivit* (3rd sg. perf. ind. act. of *exeo*). *Iam* renders *già* but follows the verb.
 - *Captus* (perf. pass. participle of *capio*, masc. nom. sg.) agrees with *qui* and describes his state when he left, just as *preso* qualifies the subject of *uscì*. *De navi* ‘from the ship’ follows *di nave*, with *de* governing the ablative singular of *navis*.
@@ -821,10 +821,10 @@
 > (His desire, greedy for gold, made;)
 
 > 103 Nos repetimus Pigmalionem tunc,  
-> (At night we recall Pygmalion,)
+> (We recall Pygmalion then,)
 >
 > 104 Quem proditorem et latronem et patricidam  
-> (Whom traitor, thief, and murderer of his own kin)
+> (Whom traitor, thief, and slayer of his father)
 >
 > 105 Fecit voluntas sua auri avida;  
 > (His will, greedy for gold, made;)
@@ -850,7 +850,7 @@
 > (Which followed his grasping request,)
 >
 > 108 Propter quod convenit quod semper rideatur.  
-> (For which he must forever be mocked.)
+> (For which it is fitting that one always laugh.)
 
 - *Et miseriam avari Mide* continues the construction of *repetimus*: *miseriam* is a second accusative object alongside *Pigmalionem*, just as *la miseria* continues *ripetiam*. *Mide* stands for *Midae*, genitive singular of *Midas*, with *e* for *ae*; *avari* is the agreeing masculine genitive singular of *avarus*. The genitive phrase replaces *dell’avaro Mida* without a preposition or article.
 - *Que secuta est* renders *che seguì*. *Que* (for *quae*) is nominative feminine singular, referring back to the accusative *miseriam*. *Secuta est* is the 3rd sg. perfect indicative of the deponent *sequor*: its participle agrees with *que*, and its meaning is active despite the passive form. *Ad suam petitionem importunam* follows *a la sua domanda ingorda* in using a preposition where Classical *sequor* could take a direct accusative. *Importunam* characterizes the request as importunate or unreasonable rather than literally greedy; *suam* again follows Italian *sua*, referring to the man rather than to the grammatical subject *que*.
@@ -905,10 +905,10 @@
 > (Polymnestor, who slew Polydorus.)
 
 > 114 Et in infamiam totus mundus girat;  
-> (And the whole world circles in infamy)
+> (And into infamy the whole world carries around)
 >
 > 115 Polimestorem qui occidit Pollidorum.  
-> (For Polymnestor, who killed Polydorus.)
+> (Polymnestor, who killed Polydorus.)
 
 - Serravalle keeps the Italian word order but changes the case relations. In *tutto il mondo gira Polynestor*, the delayed *Polynestor* is the subject who goes about the whole world. In *totus mundus girat Polimestorem*, *totus mundus* is unmistakably nominative singular and *Polimestorem* accusative singular: it is the world that carries Polymnestor around. *Girat* (3rd sg. present indicative active of *giro*) takes up *gira* itself, but is now transitive. *In infamiam* has the accusative of direction or result, ‘into infamy’, rather than an ablative describing a state.
 - *Qui occidit Pollidorum* follows *ch’ancise Polydoro*. Although its antecedent *Polimestorem* is accusative, *qui* is nominative masculine singular as subject of the relative clause. *Occidit* is here the 3rd sg. perfect indicative active of *occido* ‘kill’, corresponding to *ancise*; *Pollidorum* is the accusative singular of the name, with doubled *l* and *i* for *y* against the Italian spelling.
@@ -947,7 +947,7 @@
 > (According to the feeling that urges us to speak,)
 >
 > 120 Aliquando ad maiorem aliquando ad minorem passum.  
-> (Now with a stronger, now with a weaker step.)
+> (Now at a greater, now at a lesser pace.)
 
 - *Aliquando loquitur unus alte* closely follows *Thalor parla l’un alto*. *Loquitur* (3rd sg. present indicative of the deponent *loquor*) is active in meaning; substantival *unus* (nom. masc. sg.) means ‘one’, paired with *alter* ‘the other’. *Alte* is an adverb modifying the manner of speaking. In *et alter aliquando submisse*, *loquitur* is understood: Serravalle repeats *aliquando* where the Italian has no second *Thalor*, and uses the adverb *submisse* ‘in a lowered voice’ for *basso*.
 - *Secundum affectionem* keeps the prepositional construction of *Secondo l’affection*: *secundum* governs *affectionem* (acc. sg. of *affectio*). *Que* is medieval *quae*, with *e* for *ae*: it agrees with *affectionem* in gender and number but is nominative as subject of *incitat* (3rd sg. present indicative active of *incito*). *Ad dicendum* uses *ad* with the accusative singular gerund of *dico* for *a dir*; Serravalle places it before *nos*, the accusative object corresponding to *ci*.
@@ -1093,7 +1093,7 @@
 > (They cried, as I understood from those nearby,)
 >
 > 138 Unde intelligi clamor potuit.  
-> (By whom the shout could be made out.)
+> (Whence the shout could be made out.)
 
 - *Gloria in excelsis … Deo* is already Latin in the Italian line. *Gloria* is nominative singular in a formula without an expressed verb; *in excelsis* has the substantivized neuter ablative plural of *excelsus*, ‘in the heights’, and *Deo* is dative singular, ‘to God’.
 - *Omnes* translates *tucti* and preserves its striking placement between *excelsis* and *Deo*. It belongs grammatically not to the quoted words but to *dicebant* (3rd pl. imperfect indicative active of *dico*), as its nominative plural subject, just as *tucti* belongs to *Dicean*.
@@ -1178,7 +1178,7 @@
 > (As I seemed to myself then in my thoughts to feel:)
 
 > 148 Quantum apparebat michi nunc cogitando habere:  
-> (As I then seemed to myself, in thinking, to have it;)
+> (As I now seemed to myself, in thinking, to have it;)
 
 - *Quantum* takes up *tanta guerra*, but differs in form from *Quanta*: the Italian feminine recalls the noun *guerra* directly, whereas the Latin neuter expresses amount or degree, ‘how much’.
 - *Apparebat michi* renders *pariemi*, ‘it seemed to me’. *Apparebat* is the 3rd sg. imperfect indicative active of *appareo*; *michi* is the medieval spelling of *mihi*, the dative of the person to whom something seemed so. The Latin keeps the infinitive *habere* for *havere*, with the speaker understood as the one who has the struggle.
@@ -1189,7 +1189,7 @@
 > (Nor, because of our haste, did I dare to ask,)
 
 > 149 Nec propter festinantiam petere eram ausus,  
-> (Nor dared I ask, because of the haste,)
+> (Nor had I dared to ask, because of the haste,)
 
 - *Nec propter festinantiam* follows *Nè per la frecta*: *nec* begins the first of two coordinated negatives, and causal *per* becomes *propter* governing the accusative singular *festinantiam* ‘haste’, without an article.
 - *Petere eram ausus* keeps the order of *domandar era oso*, with the complementary present active infinitive *petere* (from *peto*, here ‘ask’) first. *Ausus* is the masculine nominative singular perfect participle of the semi-deponent *audeo*; with *eram* (1st sg. imperfect indicative of *sum*) it forms a pluperfect indicative, passive in form but active in sense.

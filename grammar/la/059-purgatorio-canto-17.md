@@ -18,7 +18,7 @@
 > (A mist came over you, through which you could see)
 >
 > 3 Non aliter, quam per pellem talpa;  
-> (No more than through a mole's skin;)
+> (No otherwise than a mole through skin;)
 
 - *Recorderis, lector* renders *Ricorditi, lector*. *Recorderis* is the second-person singular present subjunctive of the deponent *recordor*, passive in form but active in meaning. The subjunctive serves as an injunction, ‘remember’; there is no separate Latin pronoun for Italian *-ti*. *Lector* is vocative singular in both texts.
 - *Si unquam in alpibus* follows *se mai nell’alpe* in order. *Unquam* is a spelling of *umquam*, ‘ever’; *in* takes the ablative of place. The singular *alpe* becomes *alpibus*, the plural form usual in Latin for the Alps.
@@ -109,10 +109,10 @@
 > (Though a thousand trumpets sound around one,)
 
 > 13 O ymaginativa, que nobis rubas  
-> (O power of imagination, that steals us)
+> (O power of imagination, that steals from us)
 >
 > 14 Aliquando ita extra, quod homo non perpendit,  
-> (Sometimes so far from ourselves that one does not notice,)
+> (Sometimes so far outside that one does not notice,)
 >
 > 15 Quamquam extra sonent mille tube,  
 > (Though a thousand trumpets sound around us,)
@@ -127,7 +127,7 @@
 > (Who moves you, if the senses offer you nothing?)
 
 > 16 Quid movet te, si sensus tibi non porrigit?  
-> (Who moves you, if the senses do not supply you?)
+> (What moves you, if the senses do not supply you?)
 
 - *Quid movet te* changes personal *chi* ‘who?’ to neuter interrogative *quid* ‘what?’, nominative subject of *movet* (third singular present indicative active of *movere*). The object *te* remains after the verb, as in *muove te*.
 - *Si sensus tibi non porrigit* follows the Italian condition and its present indicative. *Sensus* is nominative singular of fourth-declension *sensus*, rendering *’l senno* as ‘sense’; the singular *porrigit* (from *porrigere*) confirms the number. *Tibi* is the dative recipient, like *ti*. What sense ‘holds out’ is left unexpressed in both texts.
@@ -160,7 +160,7 @@
 > (In my imagination appeared the trace;)
 
 > 19 Impietatis illius, que mutavit formam  
-> (Of the anger of that woman who changed her form)
+> (Of the impiety of that woman who changed her form)
 >
 > 20 In avem que ad cantandum plus delectatur,  
 > (Into the bird that most delights in singing,)
@@ -209,10 +209,10 @@
 > (In his look, and so he was dying.)
 
 > 25 Postea pluit intra altam fantasiam  
-> (Then into the lofty fantasy came)
+> (Then there rained into the lofty fantasy)
 >
 > 26 Unus crucifixus despectosus et ferus  
-> (A man crucified, contemptible and fierce)
+> (A man crucified, scornful and fierce)
 >
 > 27 In sua apparentia, et talis moriebatur.  
 > (In his appearance, and he was dying so.)
@@ -494,7 +494,7 @@
 > (Now let us suit our step to so great an invitation:)
 
 > 61 Ergo concordemus cum tanto invito pedem:  
-> (Let us therefore set our feet to this great invitation.)
+> (Let us therefore set our foot to this great invitation.)
 
 - *Ergo* ‘therefore’ takes *Hor* as marking an inference rather than simply a point in time. *Concordemus* (1st pl. present subjunctive active of *concordo*) is hortatory, like *accordiamo*. Serravalle keeps *pedem* (acc. sg. of *pes*) as its direct object and in final position: the construction ‘let us bring the foot into accord’ follows the Italian transitive use of *accordare*.
 - Italian *a* becomes *cum* with the ablative, ‘in accord with’. *Invito* is used as an ablative noun for Italian *invito* ‘invitation’, not as the ordinary Latin adjective *invitus* ‘unwilling’; *tanto* agrees with it.
@@ -510,7 +510,7 @@
 > (Let us hasten upward before it grows dark,)
 >
 > 63 Quia postea non posset, si dies non redit.  
-> (For afterward we could not, until daylight returns.)
+> (For afterward we could not, if day does not return.)
 
 - *Procuremus ascendere* closely matches *Procacciàn di salir*. *Procuremus* (1st pl. present subjunctive active of *procuro*) continues the exhortation; *ascendere* is a complementary present active infinitive, with nothing corresponding to *di*.
 - *Priusquam* introduces the anticipated limit expressed by *pria che*. *Obscuretur* (3rd sg. present subjunctive passive of *obscuro*) is used without an expressed subject, ‘before it grows dark’; the Latin passive answers to Italian *s’abbui*.
@@ -550,7 +550,7 @@
 > (And as soon as I reached its first step,)
 >
 > 67 Sensi me prope quasi per unum motum ale,  
-> (I felt myself, close by, as if by a movement of wings,)
+> (I felt myself, close by, as if by a movement of a wing,)
 >
 > 68 Eventari in visum, et dicere: Beati  
 > (Fanned upon the face, and heard it said: Blessed)
@@ -583,7 +583,7 @@
 > (The last rays followed by night,)
 >
 > 72 Ita quod stelle apparebant a pluribus lateribus.  
-> (That stars appeared on every side.)
+> (That stars appeared on several sides.)
 
 - *Iam erant supra [nos] tantum elevati* keeps the order of *Già eran sovra noi tanto levati*, down to the postponement of the subject *ultimi radii* ‘the last rays’. *Supra* takes the accusative *[nos]*, corresponding to *noi*; *tantum* is adverbial, ‘to such a degree’. *Elevati* is the perfect passive participle of *elevo*, nominative masculine plural agreeing with *radii*: with *erant* it gives a pluperfect passive, ‘had been raised’, with the emphasis here on the resulting height.
 - *Quos nox sequitur* makes the relations in *che la nocte segue* explicit by case: *quos* is accusative masculine plural, referring to *radii*, and *nox* is nominative singular, the subject. *Sequitur* is the third-person singular present indicative of the deponent *sequor*, passive in form but active in meaning.
@@ -625,7 +625,7 @@
 > (We were where one climbed no farther)
 >
 > 77 Scala sursum, et eramus affixi,  
-> (Up the stairway, and we sat there,)
+> (Up the stairway, and we were fixed,)
 
 - *Nos eramus* preserves both the expressed subject *Noi* and the first-person plural imperfect of *sum*. *Ubi* introduces a clause of place corresponding to *dove*, and *plus non* follows the order of *più non*, ‘no farther’.
 - Where *saliva / La scala su* makes *la scala* the subject of ‘rose’, *ascendebatur* is impersonal: third-person singular imperfect indicative passive of *ascendo*, ‘one climbed’. On this construction *scala* is ablative singular, indicating the way by which one climbed; *sursum* retains the Italian *su*.
@@ -699,7 +699,7 @@
 > (Of what it owes, is restored right here;)
 
 > 85 Et ipse ad me: Amor, honor, boni diminuti  
-> (And he answered me: Love, honor of the good, deficient)
+> (And he answered me: Love, honor, of the good diminished)
 >
 > 86 De suo debito, hic restauratur,  
 > (In what it owes, is restored here;)
@@ -767,7 +767,7 @@
 > (The natural is always without error;)
 
 > 94 Naturalis fuit semper sine errore;  
-> (Natural love is always without error;)
+> (Natural love was always without error;)
 
 - *Naturalis* is nominative masculine singular, with *amor* understood; Italian marks the corresponding substantivized adjective with the article *lo*. *Fuit semper sine errore* keeps *sempre senza errore* as adverb plus prepositional phrase (*errore*, abl. sg. of *error*), but repeats the perfect *fuit* of line 92 instead of using *est* for Italian *è*.
 - Translation note: The translation of the Latin gives “is always without error,” the tense of the Italian. *Fuit semper* means ‘was always’ or ‘has always been.’
@@ -800,7 +800,7 @@
 > (It cannot be the cause of evil delight;)
 
 > 97 Dum est in prima bona directus,  
-> (While it is directed to the first good)
+> (While it is directed to the first goods)
 >
 > 98 Et in secunda bona seipsum mensurat,  
 > (And measures itself in the second goods,)
@@ -824,7 +824,7 @@
 > (Against its maker works his creature.)
 
 > 100 Sed quando ad malum torquetur, et cum maiori cura,  
-> (But when it twists toward evil, or with greater care)
+> (But when it twists toward evil, and with greater care)
 >
 > 101 Vel minori quam debeat, currit in bonum,  
 > (Or less than it should pursues the good,)
@@ -907,7 +907,7 @@
 > (From hating that first being every affection is cut off.)
 
 > 111 Ab illo odire omnis effectus est decisus.  
-> (Every affection is barred from hating Him.)
+> (Every effect is barred from hating Him.)
 
 - *Ab illo odire* closely imitates *Da quel odiar*. *Ab* marks what is cut off; *illo* points back to *primo* but takes the ablative after *ab*, though its Italian counterpart *quel* supplies the object of ‘hate’. The phrase thus conveys ‘from hating him’ without giving the infinitive an accusative object. *Odire* is a medieval present active infinitive in place of the classical defective *odi*, whose perfect forms have present meaning.
 - *Omnis effectus* is the nom. masc. sg. subject: *omnis* renders *ogni*, but *effectus* (‘effect’, ‘result’) differs from the manuscript’s *affecto*, for which the corresponding Latin noun would be *affectus*. *Est decisus* follows *è deciso*: *decisus* (perf. pass. participle of *decido*, ‘cut off’, from *de* and *caedo*) agrees with *effectus*. With *est* it has the form of a perfect passive and describes the resulting state.
@@ -928,7 +928,7 @@
 > (Love is born in three ways in your clay.)
 
 > 113 Quod malum quod amatur est proximi, et ipse  
-> (That the evil one loves is in one's neighbor; and this)
+> (That the evil one loves is the neighbor's; and this)
 >
 > 114 Amor nascitur in tribus modis in vestro limo.  
 > (Love arises in three ways in your clay.)
@@ -1073,7 +1073,7 @@
 > (After due repentance, torments you for it.)
 
 > 130 Si lentus amor ad videndum illud nos trahit,  
-> (If sluggish love draws you to see it)
+> (If sluggish love draws us to see it)
 >
 > 131 Vel ad illud acquirendum, ista cornix,  
 > (Or to attain it, this cornice)

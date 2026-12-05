@@ -91,7 +91,7 @@
 > (So greatly by your light that I clearly discern)
 >
 > 12 Quanto tua ratio portet vel discernat:  
-> (Whatever your reasoning bears or describes:)
+> (Whatever your reasoning bears or discerns:)
 
 - *Unde ego* follows *Ond’io*, leaving the verb of speaking unexpressed in both languages. *Magister* is vocative singular, formally identical to the nominative. In *meum videre*, as in *el mio veder*, the present active infinitive functions as a noun, ‘my seeing’; it is the subject, takes the neuter possessive *meum*, and needs no Latin equivalent of the article *el*.
 - *Vivificatur* (3rd sg. pres. ind. pass. of *vivifico*) renders the Italian pronominal verb *s’avviva* by a passive, ‘is quickened’. *Ita in tuo lumine* keeps both the position of *Sì nel tuo lume* after the verb and its prepositional construction: *lumine* is ablative singular of *lumen*, with *tuo* in agreement.
@@ -212,7 +212,7 @@
 > (Which through pleasure binds itself anew in you.)
 
 > 26 Illud placere est amor, illud est natura  
-> (That inclination is love; it is a nature)
+> (That pleasing is love; it is a nature)
 >
 > 27 Que propter placere de novo in vobis ligatur.  
 > (That binds itself anew within you through pleasure.)
@@ -339,7 +339,7 @@
 > (And this has made me more pregnant with doubt:)
 
 > 42 Sed hoc me fecit ad dubitandum magis pregnantem:  
-> (And this has made me more full of doubt:)
+> (But this has made me more full of doubt:)
 
 - *Sed hoc* gives an explicitly adversative turn to *E ciò*: ‘but this’. *Hoc* is the nominative neuter singular subject of *fecit* (3rd sg. perf. ind. act. of *facio*), another simple perfect for an Italian compound tense, here *ha facto*.
 - *Me … magis pregnantem* retains the object and its predicate in *m’ha facto … più pregno*: *me* is accusative, and *pregnantem* (acc. sg. of *pregnans*, medieval spelling of *praegnans*) agrees with it. *Magis* makes the adjective comparative. In the same intervening position as *di dubiar*, *ad dubitandum* substitutes *ad* with the accusative gerund of *dubito*, ‘toward doubting’, for the Italian preposition with an infinitive.
@@ -383,10 +383,10 @@
 > (And he to me: What reason sees here,)
 >
 > 47 Dicere tibi possum ego; ultra hoc expecta  
-> (I can tell you; beyond that, wait)
+> (I can tell you; beyond that, expect)
 >
 > 48 Solum a Beatrice, quia est opera fidei.  
-> (Only for Beatrice, for it is a work of faith.)
+> (Only from Beatrice, for it is a work of faith.)
 
 - *Et ipse ad me* follows *Et elli a me* even in leaving the verb of speaking unexpressed. The intensive pronoun *ipse* (nom. masc. sg.) serves as the subject ‘he’; *ad* takes the accusative *me* for the person addressed.
 - *Quantum ratio hic videt* keeps the order of *Quanto ragion qui vede*. *Quantum* is neuter accusative, ‘as much as’: it is the object of *videt*, and the whole clause gives the object of *dicere*. *Ratio* is the nominative subject of *videt* (3rd sg. pres. ind. act. of *video*); *hic* is the adverb ‘here’.
@@ -438,7 +438,7 @@
 > (As by green leaves in a living plant.)
 
 > 54 Sicut per virides frondes in planta viva.  
-> (As green leaves show a living plant.)
+> (As through green leaves in a living plant.)
 
 - *Sicut* introduces the same elliptical comparison as *come*: the predicate is understood from the preceding line. *Per virides frondes* follows *per verdi frondi*, with *virides* agreeing with *frondes* (acc. fem. pl. of *frons*, gen. *frondis*). *In planta viva* keeps both the order and the locative sense of *in pianta viva*: noun and adjective are ablative feminine singular.
 - Translation note: The translation of the Latin, “as green leaves show a living plant,” makes the leaves the subject and the plant the object. Both are in prepositional phrases: the sense is ‘as [the power is shown] through green leaves in a living plant’.
@@ -455,13 +455,13 @@
 > (And the effect is first desirable,)
 
 > 55 Ergo, unde veniant intellectus  
-> (But whence comes the understanding)
+> (Therefore, whence come the understandings)
 >
 > 56 Primarum noticiarum, homo non scit,  
 > (Of first perceptions, no one knows;)
 >
 > 57 Et est primo appetibilis affectus,  
-> (And the first affection is desirable,)
+> (And the affection is first desirable,)
 
 - *Ergo* renders *però* in its inferential sense, ‘therefore’; *unde* ‘whence’ renders *là onde* without a separate word for *là*. The indirect question precedes the verb of knowing in both texts. *Veniant* (3rd pl. pres. subj. act. of *venio*) keeps the subjunctive of *vegna* but changes the number: *intellectus* is nominative plural of the fourth-declension noun *intellectus*, against singular *l’intellecto*.
 - *Primarum noticiarum* depends on *intellectus*: the genitive plural replaces *de* in *de le prime notitie*. *Noticiarum* has medieval *-ci-* for *-ti-* in *notitiarum*, from *notitia*. *Homo non scit* follows *homo non sape* even in order: generic *homo* is nominative singular, and *scit* is 3rd sg. pres. ind. act. of *scio*.
@@ -475,7 +475,7 @@
 > (To make honey; and this first desire)
 
 > 58 Que sunt in nobis, sicut studium in apibus  
-> (Which is in you like the bees' urge)
+> (Which are in us, like the bees' urge)
 >
 > 59 Ad faciendum mel; et ista prima voluntas  
 > (To make honey; and this first desire)
@@ -511,7 +511,7 @@
 > (There is an inborn power that advises,)
 >
 > 63 Et habet assensum retinendi introytum.  
-> (And gives assent to keeping it at the threshold.)
+> (And has the assent to keep the threshold.)
 
 - *Innata virtus que consulit* follows *la virtù innata che consigla*, placing the adjective first. *Innata* (nom. fem. sg., participial adjective from *innascor*) agrees with *virtus*; *que* (*quae*, nom. fem. sg.) is the subject of *consulit* (3rd sg. pres. ind. act. of *consulo*), used without an expressed object, ‘counsels’. There is no expressed counterpart to the Italian introductory *n’è*: an existential ‘there is’ must be understood if the relative clause continues through line 63.
 - *Et habet* (3rd sg. pres. ind. act. of *habeo*) naturally coordinates with *consulit*, with the same relative subject. Instead of the manuscript’s *è l’assenso di tener la sogla*, Serravalle writes *habet assensum retinendi introytum*. *Assensum* is the accusative object of *habet*; *retinendi*, genitive of the gerund of *retineo*, takes *introytum* as its accusative object. *Introytum* is a spelling of *introitum* (from *introitus*), ‘entrance’, for *sogla* ‘threshold’. The resulting construction is ‘has the assent to hold back the entrance’, not one in which the entrance governs a genitive ‘of assent’.
@@ -562,7 +562,7 @@
 > (And therefore left moral teaching to the world.)
 
 > 69 Ideo dimiserunt mortalitatem mundo.  
-> (Therefore they left moral philosophy to the world.)
+> (Therefore they left mortality to the world.)
 
 - *Ideo* renders the consequential *però*, ‘therefore’. *Dimiserunt* (3rd pl. perf. ind. act. of *dimitto*) has the same subject as *perpenderunt* and renders *lasciaro*. Serravalle moves the verb before its accusative object and uses the dative of the recipient, *mundo* (from *mundus*), for *al mondo*.
 - *Mortalitatem* (acc. sg. of *mortalitas*) does not match the given *moralità*: it has an additional *t* and means ‘mortality’, not ‘morality’. The Latin form corresponding to the Italian would be *moralitatem*.
@@ -588,7 +588,7 @@
 > (To hold it back is in your power.)
 
 > 72 Retinendi illum in vobis est potestas.  
-> (The power to retain it is yours.)
+> (The power to hold it back is in you.)
 
 - *Retinendi illum* keeps *di ritenerlo* at the head of the clause. *Retinendi* is the genitive gerund of *retineo*, dependent on *potestas*, ‘the power of holding back’; the Italian enclitic *-lo* becomes its separate accusative object *illum* (masc. sg. of *ille*), referring to *amor*. A more usual Classical construction would put the noun or pronoun in the genitive with an agreeing gerundive.
 - *In vobis est potestas* keeps *in voi* as a prepositional phrase, with *vobis* in the ablative, but moves it before *est* (3rd sg. pres. ind. of *sum*). *Potestas* is the nominative singular subject, placed last as in *è in voi la potestate*; the Italian article has no Latin counterpart.
@@ -678,10 +678,10 @@
 > (And that gentle shade, through whom is renowned)
 >
 > 83 Piectola plus quam villa mantuana,  
-> (Pietola more than Mantua's town,)
+> (Pietola more than a Mantuan town,)
 >
 > 84 Mei oneris deposuerat salmam.  
-> (Had lifted the weight of my burden.)
+> (Had laid down the weight of my burden.)
 
 - *Et illa umbra gentilis* follows *E quell’ombra gentil*: demonstrative, noun, and adjective are all nominative feminine singular, the subject of the postponed *deposuerat*. In the intervening relative clause, *per quam* reproduces *per cui* with the feminine accusative required by *per*. *Nominatur* (third-person singular present indicative passive of *nomino*) renders passive *si noma* without a reflexive pronoun.
 - The texts diverge at *Cortese*: the Latin has the place-name *Piectola*, the nominative subject of *nominatur*, not an adjective meaning ‘courteous’. Thus *plus* qualifies *nominatur*, whereas Italian *più* qualifies *Cortese*. After comparative *quam*, *villa mantuana* is nominative, parallel to *Piectola*: ‘than a Mantuan town’. *Mantuana* is an adjective agreeing with *villa*, not a possessive genitive; there is no separate Latin equivalent for *nulla* in the Italian comparison.
@@ -699,7 +699,7 @@
 > (Stood like a man who drowsily wanders in mind.)
 
 > 85 Ex quo ego illam rationem apertam et planam  
-> (Since I that clear and plain reasoning)
+> (Whereupon I, that clear and plain reasoning)
 >
 > 86 Super meas questiones habebam recollectam,  
 > (On my questions had gathered,)
@@ -770,7 +770,7 @@
 > (Whose good will a just love rides.)
 
 > 94 Talis per illum gyronem calcant suum passum,  
-> (So through that circle strode,)
+> (So through that circle they tread their step,)
 >
 > 95 Propter illud quod ego vidi tunc, gentes, veniendo,  
 > (As I saw then, people coming,)
@@ -950,7 +950,7 @@
 > (That we cannot stay; so forgive us)
 >
 > 117 Si villaniam nostra iustitia tenet.  
-> (If our justice seems discourteous.)
+> (If our justice holds discourtesy.)
 
 - *Nos sumus voluntatis ita pleni* keeps the expressed subject *noi* and the unusual separation of *di vogla* from *pieni* by *sì*. *Voluntatis* is the genitive singular of *voluntas*, dependent on *pleni*, nominative masculine plural in agreement with *nos*. Serravalle moves *ad movendum nos* after *pleni*: *ad* with the accusative gerund of *moveo* gives the direction of the will, and the accusative object *nos* retains the reflexive force of *-ci* in *a muoverci*.
 - *Ita … quod* reproduces consecutive *sì … che*, ‘so … that’. The result clause has the indicative *possumus* (1st pl. present of *possum*), in place of the Classical construction with *ut* and the subjunctive. For intransitive *restar*, Serravalle uses the active infinitive *firmare* with reflexive *nos*, ‘bring ourselves to a halt’; he places *nos firmare* before *non possumus*, preserving the position of *restar* before *non potem*.
@@ -1098,7 +1098,7 @@
 > (Dead the people to whom the sea opened,)
 >
 > 135 Quam videret Iordanis heredes suos;  
-> (Before their heirs saw the Jordan;)
+> (Before the Jordan saw their heirs;)
 
 - *Retro omnes* renders *dirieto a tutti* with *retro* used prepositionally and *omnes* accusative plural; Italian *a* needs no separate equivalent. *Dicebant*, third-person plural imperfect indicative of *dico*, keeps the tense of *dicean*. The speakers are the understood subject, not *omnes*.
 - *Prius fuit / mortua gens* keeps both the comparative adverb of *prima … che* and the placement of the auxiliary before the line break. *Gens* is nominative singular; *mortua*, the perfect participle of the deponent *morior*, agrees with it and has active meaning. *Fuit mortua* follows *fue morta* with a perfect form of *sum*, where the ordinary Classical deponent perfect would be *mortua est*.
@@ -1179,7 +1179,7 @@
 > (And my thought I transmuted into a dream.)
 
 > 145 Et cogitamen in sompnum transmutavi.  
-> (And I turned my thought into a dream.)
+> (And I turned my thought into sleep.)
 
 - *Et cogitamen in sompnum transmutavi* retains the order and change-of-state construction of *E ’l pensamento in sogno transmutai*. *Cogitamen*, nominative in line 141, is now the identically formed neuter accusative object; the Italian article is not represented. *Transmutavi* is the first-person singular perfect indicative active of *transmuto*, coordinated with *clausi*.
 - *In sompnum* has the accusative of the resulting state. *Sompnum* is a medieval spelling of *somnum*, with *p* inserted between *m* and *n*: the Latin word is *somnus* ‘sleep’, not *somnium* ‘a dream’, the closer lexical equivalent of *sogno*.

@@ -15,7 +15,7 @@
 > (At the hour when the warmth of day cannot)
 >
 > 2 Tepefieri plus a frigiditate lune,  
-> (Warm the coldness of the moon any further,)
+> (Be warmed any further by the coldness of the moon,)
 >
 > 3 Victus a Terra et aliquando a Saturno;  
 > (Overcome by Earth and at times by Saturn;)
@@ -35,7 +35,7 @@
 > (Rising by a way that stays dark for it but little;)
 
 > 4 Quando geomantici eorum maiorem fortunam  
-> (When geomancers their greatest fortune)
+> (When geomancers their greater fortune)
 >
 > 5 Vident in oriente, ante albam,  
 > (See in the east, before dawn,)
@@ -114,7 +114,7 @@
 > (In a little while, and her face, which had been made fearful,)
 >
 > 15 Sicut amor voluit, ita illi colorabat.  
-> (As love desires, so it colored for her.)
+> (As love willed, so it colored for her.)
 
 - *Ita* answers *sicut* as *così* answers *come*. For the noun phrase *lo sguardo mio* Serravalle writes *videre meum* ‘my seeing’: the present active infinitive of *video* functions as a neuter singular noun, subject of *faciebat*, with the possessive still following it.
 - *Faciebat scortam linguam* reproduces both the construction of *facea scorta la lingua* and the postponement of the object to the next line. *Faciebat* (3rd sg. imperfect indicative active of *facio*) takes *linguam* as object and *scortam* as its predicate, ‘made the tongue nimble’. *Scortam* carries the Italian adjective *scorta* into Latin with a feminine accusative singular ending. There is no separate equivalent here for the dative *li* ‘for her’.
@@ -251,10 +251,10 @@
 > (That woke me with the stench that came from it.)
 
 > 31 Aliam reprehendebat, et ante illam aperiebat  
-> (She seized the other, and tore open her front,)
+> (He seized the other, and opened her in front,)
 >
 > 32 Dividendo drappos, et monstrabat michi ventrem:  
-> (Ripping her garments, and showing me her belly;)
+> (Ripping her garments, and he showed me her belly;)
 >
 > 33 Ille me excitavit cum fetore qui ex illo exibat.  
 > (That woke me with the stench that came from it.)
@@ -401,7 +401,7 @@
 > (Then he moved his feathers and fanned,)
 >
 > 50 Qui lugent affirmando esse beatos,  
-> (Those who mourn, affirming, are blessed,)
+> (Affirming those who mourn to be blessed,)
 >
 > 51 Qui habebunt consolandi animas domnas.  
 > (Who shall have souls that are mistresses of consolation.)
@@ -505,7 +505,7 @@
 > (By the eternal king with the great wheels.)
 
 > 62 Oculos revolve ad logorum, quod girat  
-> (Turn your eyes to the spheres that are turned)
+> (Turn your eyes to the lure that is turned)
 >
 > 63 Rex eternus cum rotis magnis.  
 > (By the eternal King with the great wheels.)
@@ -530,7 +530,7 @@
 > (Then turns at the call and stretches forward,)
 >
 > 66 Propter desiderium pastus qui illum illuc trahit;  
-> (Drawn there by its desire for food,)
+> (For desire of the food that draws it there;)
 
 - *Qualis falco* reproduces *Quale ’l falcon* without the article. *Qualis* and *falco* are masculine nominative singular, anticipating *talis* in line 67. *Qui*, likewise nominative singular, is the subject of *respicit* (3rd sg. present indicative active of *respicio*) and of the verbs that follow.
 - *Prius … inde* keeps the sequence *prima … indi*. In *ad pedes sibi respicit*, *ad pedes* gives the direction of the look, with accusative plural *pedes*; reflexive dative *sibi* identifies the feet as the falcon’s own. Thus the *si* of *si mira* is not made the direct object of the Latin verb.
@@ -539,7 +539,7 @@
 - Translation note: The Latin translation’s “drawn there by its desire for food” loses the construction of the relative clause. Desire is the reason the falcon stretches forward; the food is what draws it there.
 
 > 67 Tal mi fec'io, e tal, quando si fende  
-> (Such did I become, and thus, where it is cleft,)
+> (Such did I become, and thus, when it is cleft,)
 >
 > 68 La roccia per far via a chi va suso,  
 > (The rock, to make a way for him who goes up,)
@@ -595,7 +595,7 @@
 > (My soul has clung to the pavement,)
 
 > 73 Adhesit pavimento anima mea,  
-> (My soul clings to the pavement,)
+> (My soul has clung to the pavement,)
 
 - Serravalle retains the already Latin words and their order, writing *Adhesit* for *Adhaesit*, with *e* for *ae*. It is the third-person singular perfect indicative active of *adhaereo*, ‘cling to’, which governs the dative *pavimento* (singular of *pavimentum*). The subject follows: *anima mea*, with the possessive agreeing in the nominative feminine singular.
 - Translation note: The English translation of the Latin gives “clings”; *Adhesit* means ‘has clung’, as in the translation of the Italian line, not ‘clings’ (present *adhaeret*).
@@ -655,7 +655,7 @@
 > (And wish to find the way more quickly,)
 >
 > 81 Vestre dextre sint semper exteriores.  
-> (Keep always to your right, on the outside.)
+> (Let your right hands always be on the outside.)
 
 - *Si vos venitis* reproduces *Se voi venite*, including the explicit subject pronoun. *Si* introduces an open condition with *venitis*, second-person plural present indicative active of *venio*.
 - *A iacere securi* closely copies *dal giacer sicuri*. *Securi* is nominative masculine plural, predicated of *vos*; *a iacere* specifies what they are free from. Although *a* normally governs an ablative, *iacere* is the present active infinitive of *iaceo*, not a declined gerund: the preposition before the infinitive follows Italian usage.
@@ -739,7 +739,7 @@
 > (That without which one cannot return to God,)
 >
 > 93 Sosta un poco per me tuo'maggior cura.  
-> (Pause a little for me in your greater care.)
+> (Stay a little for me your greater care.)
 
 > 91 Dicendo: Spiritus, in quo plangere maturat  
 > (Saying: Spirit, in whom weeping brings to completion)
@@ -748,7 +748,7 @@
 > (That without which one cannot return to God,)
 >
 > 93 Siste aliquantulum per me tuam maiorem curam.  
-> (Pause a little for me, your chief concern.)
+> (Stay a little for me your greater care.)
 
 - *Dicendo* takes up *Dicendo* in the same position. In Latin it is the ablative singular of the gerund of *dico*, used for an accompanying action (‘in saying’, hence ‘saying’) and referring back to the speaker of *traxi me*. *Spiritus* is vocative singular of fourth-declension *spiritus*, identical in form to the nominative.
 - *In quo plangere maturat illud* preserves the construction across the line break in *in cui pianger matura Quel*. *Quo* is masculine ablative singular after *in*, referring to *Spiritus*. The present active infinitive *plangere* functions as the subject of *maturat* (3rd sg. present indicative active of *maturo*); *illud*, neuter accusative singular, is its direct object.
@@ -821,7 +821,7 @@
 > (A lovely stream; and from its name)
 >
 > 102 Titulus mei sanguinis fuit sua summitas.  
-> (My family's title had its eminence.)
+> (The title of my blood was its summit.)
 
 - *Intra Siestrum et Chiavarum* keeps *intra* in the Italian sense ‘between’, more ordinarily *inter* in Classical Latin. The two place names acquire Latin accusative endings after the preposition.
 - *Se adimat* closely copies *s’adima*, even to the reflexive accusative. In this context *adimat* represents the Italian verb ‘go down’ given a Latin first-conjugation ending (3rd sg. present indicative); it is not best explained as a subjunctive of classical *adimo* ‘take away’. The subject follows in the next line, as in the Italian.
@@ -840,7 +840,7 @@
 > (So that all other burdens seem a feather.)
 
 > 103 Uno mense et paulo plus probavi ego sicut  
-> (For a month or a little more I learned how)
+> (For a month and a little more I learned how)
 >
 > 104 Ponderat grandis mantus illi qui de luto eum custodit,  
 > (Heavy the great mantle is for one who guards it from the mud;)
@@ -943,7 +943,7 @@
 > (What avarice does is shown here)
 >
 > 116 In purgationem animarum conversarum,  
-> (In the purification of converted souls;)
+> (For the purification of converted souls;)
 
 - *Illud quod avaritia facit* reproduces *Quel che avaritia fa* with a demonstrative antecedent and a relative. Though both pronouns look alike in nominative and accusative function, *illud* is neuter nominative singular, subject of *declaratur*, and *quod* neuter accusative singular, object of *facit* (3rd sg. present indicative active of *facio*). *Avaritia* is the nominative subject of *facit*.
 - *Hic declaratur* keeps *qui* but renders *si dichiara* by the simple passive of *declaro* (3rd sg. present indicative), ‘is made manifest’.
@@ -954,7 +954,7 @@
 > (And no punishment has the mountain more bitter.)
 
 > 117 Et nullam penam mons habet ita amaram.  
-> (And no punishment on the mountain is more bitter.)
+> (And the mountain has no punishment so bitter.)
 
 - *Et nullam penam mons habet* retains *E nulla pena el monte ha* in order, with the object before subject and verb. *Nullam penam* is feminine accusative singular; *penam* represents *poenam*, with medieval *e* for *oe*. *Mons* is nominative singular, and *habet* the 3rd sg. present indicative active of *habeo*.
 - *Ita amaram* changes the degree construction: Italian *più amara* is comparative, whereas Latin *ita* modifies the positive adjective *amaram*, agreeing across *mons habet* with *penam*.
@@ -972,13 +972,13 @@
 > (So justice here has sunk it to the ground.)
 
 > 118 Sicut oculus noster non se erexit  
-> (Just as our eyes did not lift)
+> (Just as our eye did not lift)
 >
 > 119 In altum, fixus terrenis rebus,  
 > (Upward, fixed on earthly things,)
 >
 > 120 Sic iustitia hic ad terram illum submersit.  
-> (So justice here has sunk us to the ground.)
+> (So justice here has sunk it to the ground.)
 
 - *Sicut … sic* takes up *Siccome … Così*, marking the comparison and its answer. *Oculus noster* keeps the singular of *l’ochio nostro* and dispenses with the article. *Non se erexit* ‘did not raise itself’ keeps the reflexive construction of *non s’aperse* but changes the verb: *se* is the accusative object of *erexit* (3rd sg. perfect indicative active of *erigo*).
 - *In altum* ‘upwards’ uses *in* with the accusative of direction. *Fixus* (perfect passive participle of *figo*, nom. masc. sg.) agrees with *oculus*, as *fixo* does with *ochio*. *Terrenis rebus* ‘to earthly things’ replaces *a le cose terrene* with a dative complement of *fixus* and puts the adjective first.
@@ -995,7 +995,7 @@
 > (As avarice extinguished, for every good,)
 >
 > 122 Nostrum amorem, unde operari perditum est,  
-> (Our love, so that we ceased to act,)
+> (Our love, whence acting was lost,)
 
 - *Sicut* opens a second comparison, rendering *Come*. *Avaritia extinxit* reproduces *avaritia spense*: *avaritia* is the nominative singular subject, *extinxit* the 3rd sg. perfect indicative active of *extinguo*. The object, *nostrum amorem* (acc. masc. sg.), is delayed until the next line just as *lo nostro amor* is. *Omni bono* is dative singular, with *bono* used substantivally: it renders *a ciascun bene*, specifying that towards which the love was directed.
 - *Unde* ‘whence, as a result of which’ corresponds to the bracketed *[onde]*. *Operari* is the present infinitive of the deponent *operor*, active in meaning. Like *operar*, it functions as a noun, the subject of *perditum est* ‘was lost’ (3rd sg. perfect indicative passive of *perdo*); the participle is neuter singular with an infinitival subject. The compound passive renders the pronominal *perdèsi*.
@@ -1023,10 +1023,10 @@
 > (So long shall we stay motionless and stretched out.)
 
 > 125 Et quantum erit placitum Domini iusti,  
-> (And as long as the supreme Lord wills,)
+> (And as long as it is the pleasure of the just Lord,)
 >
 > 126 Tantum stabimus immobiles et suspensi.  
-> (So long shall we lie motionless and stretched out.)
+> (So long shall we stay motionless and suspended.)
 
 - *Et quantum … tantum* follows *E quanto … tanto*: the correlative neuter forms are adverbial, expressing extent of time. *Erit* is the 3rd sg. future indicative of *sum*, corresponding to *fie*. *Placitum* ‘pleasure, decision’ is the substantivized neuter of the perfect participle of *placeo*, corresponding to the noun *piacer*. *Domini iusti* is a genitive singular dependent on *placitum*: *Domini* renders *del … sire*, but *iusti* ‘just’ replaces *sommo* ‘supreme’.
 - *Stabimus* (1st pl. future indicative active of *sto*) follows *staremo* in the sense ‘we shall remain’. *Immobiles et suspensi* are predicate nominatives agreeing with the unexpressed subject ‘we’. *Immobiles* closely follows *immobili*, but *suspensi* (perfect passive participle of *suspendo*) means ‘suspended’, not ‘stretched out’ like *distesi*.
