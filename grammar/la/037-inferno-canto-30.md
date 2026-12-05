@@ -482,7 +482,7 @@
 > (O you who are without any punishment)
 >
 > 59 (Et nescio ego quare) in mundo malo,  
-> ((Though I do not know why) in this wretched world,)
+> ((And I do not know why) in the wretched world,)
 
 - *O vos, qui* keeps the direct address *O voi* and the relative *che*. *Vos* is the plural pronoun used in address; *qui* is nominative plural, the subject of *estis* (2nd pl. present indicative of *sum*), corresponding to *sete*.
 - *Sine pena estis aliqua* separates the noun from its adjective by putting *estis* between them, where the Italian has the uninterrupted *senza alcuna pena* before *sete*. *Sine* governs the ablative; *aliqua* (abl. fem. sg. of *aliqui*) agrees with *pena*, medieval spelling of *poena*.

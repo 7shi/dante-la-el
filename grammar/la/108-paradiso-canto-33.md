@@ -1154,13 +1154,13 @@
 - *Defecit* (3rd sg. perfect indicative active of *deficio*) renders *mancò*. Its postposed subject *posse* is the present infinitive of *possum* used as a noun, ‘the ability’, where Italian has the noun *possa*.
 
 > 143 Ma già volgea el mio desio e'l velle,  
-> (But already my desire and my will were being turned,)
+> (But already were turning my desire and the will,)
 >
 > 144 Sì come rota ch'ugualmente è mossa,  
 > (Like a wheel that is moved evenly,)
 >
 > 145 Amor che muove 'l cielo e l'altre stelle.  
-> (By love that moves the heaven and the other stars.)
+> (Love that moves the heaven and the other stars.)
 
 > 143 Sed iam involvebat meum velle, [divinum] velle,  
 > (But already was turning my will, the divine will,)
