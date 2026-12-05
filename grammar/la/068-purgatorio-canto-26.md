@@ -60,7 +60,7 @@
 > (And with my shadow I made more burning)
 >
 > 8 Apparere flammam; et tamen ad tantum inditium  
-> (The appearance of the flame; yet at such a sign)
+> (Appear the flame; and yet at such a sign)
 >
 > 9 Vidi ego multas umbras, eundo, ponere mentem.  
 > (I saw many shades take notice as they went.)
@@ -81,10 +81,10 @@
 > (To say: That one is no semblance of a body.)
 
 > 10 Ista fuit causa que dedit initium  
-> (This was the cause that began)
+> (This was the cause that gave a beginning)
 >
 > 11 Os ad loquendum de me; et inceperunt  
-> (Their mouths speaking of me; and they began)
+> (The mouth for speaking of me; and they began)
 >
 > 12 Dicere: Ille non apparet corpus fictitium.  
 > (To say: That one does not seem an unreal body.)
@@ -113,7 +113,7 @@
 > (Some moved, and always took care)
 >
 > 15 Non exeundi ubi non essent combusti.  
-> (Not to leave where they would not be burned.)
+> (Not to go out where they would not be burned.)
 
 - *Postea versus me* keeps the order of *Poi verso me*: *postea* is an adverb, and *versus* governs the accusative *me*. Serravalle uses *versus* before its noun or pronoun, as in Italian; in Classical Latin it commonly follows it.
 - The repetition *facere se … fecerunt se* closely follows *farsi … si feron*, even to the point of using *facere* reflexively for movement. *Quantum* ‘as far as’ introduces the limit; *poterant* (3rd pl. imperfect indicative of *possum*) takes the present active infinitive *facere*. The main verb *fecerunt* (3rd pl. perfect indicative active of *facio*) renders the Italian past historic *feron*. Its subject, delayed as in Italian, is *certi*, nominative masculine plural of *certus* used substantivally for *Certi* ‘certain ones’.
@@ -128,10 +128,10 @@
 > (But perhaps out of reverence, after the others,)
 >
 > 18 Risponde a me che 'n sete et in foco ardo.  
-> (Answers me, who in thirst and in fire burn.)
+> (Answer me, who in thirst and in fire burn.)
 
 > 16 O tu, qui vadis, ut non sis magis tardus,  
-> (O you who walk, not because you are slower,)
+> (O you who walk, so that you may not be slower,)
 >
 > 17 Sed forsan reverens, post alios,  
 > (But perhaps out of respect, behind the others,)
@@ -183,7 +183,7 @@
 > (Against the sun, as if you had not yet)
 >
 > 24 Ingressus mortis intra rethe.  
-> (Entered the nets of death.)
+> (Entered the net of death.)
 
 - *Dic nobis* renders *Dinne* by the singular present active imperative *dic* of *dico* and the dative plural *nobis*. Serravalle expands *come tu fai* to *quomodo est quod facis*, ‘how is it that you make’. The question is framed with *est* and an explanatory *quod* clause; *facis* (2nd sg. present indicative active of *facio*) stands within that clause rather than in a simple indirect question with the subjunctive.
 - *De te parietem* keeps the order and construction of *di te parete*: *de* with ablative *te* marks that out of which the wall is made, and *parietem* (acc. sg. of *paries*) is the object of *facis*. *Soli*, dative singular of *sol*, renders *al sol* without a preposition: ‘a wall to the sun’.
@@ -203,7 +203,7 @@
 > (To another new thing that appeared then;)
 
 > 25 Sic nobis loquebatur unus ipsorum, et ego me fecissem  
-> (So one of them spoke to me, and I would have made myself)
+> (So one of them spoke to us, and I would have made myself)
 >
 > 26 Iam manifestum, si non fuissem intentus  
 > (Already known, had I not been intent)
@@ -249,7 +249,7 @@
 > (Without stopping, content with a brief greeting.)
 
 > 31 Ibi video ex omni parte fieri festinam  
-> (There I saw hastening from every side)
+> (There I see hastening from every side)
 >
 > 32 Quamlibet umbram, et osculari unam cum alia,  
 > (Each shade, and one kissing another,)
@@ -298,13 +298,13 @@
 > (Each strives to outshout the other;)
 
 > 37 Quam cito dividunt receptionem amicam,  
-> (As soon as they ended their friendly greeting,)
+> (As soon as they end their friendly greeting,)
 >
 > 38 Priusquam [primus] passus eos transcurrat,  
-> (Before the first step had passed them,)
+> (Before the first step passes them,)
 >
 > 39 Supra clamare quelibet laborat;  
-> (Each company strove to cry aloud;)
+> (Each strives to outshout;)
 
 - *Quam cito* ‘as soon as’ renders the whole conjunction *tosto che*. *Dividunt* (3rd pl. present indicative active of *divido*) follows the transitive use of *parton*: what they break off is *receptionem amicam*, accusative singular, with the adjective after the noun as in *l’accoglienza amica*.
 - *Priusquam* renders *prima che* and introduces an event not yet accomplished at the time of the shouting. Hence *transcurrat* (3rd sg. present subjunctive active of *transcurro*), matching *transcorra*. The bracketed *[primus]* agrees with *passus* (nom. sg., subject), rendering *’l primo passo*. In place of the adverb *lì* ‘there’, Serravalle has the personal object *eos* (acc. masc. pl.): the step passes ‘them’.
@@ -394,7 +394,7 @@
 > (And they drew near me, as before,)
 >
 > 50 Ipsimet qui me precati fuerant,  
-> (Those same ones who had questioned me,)
+> (Those same ones who had entreated me,)
 >
 > 51 Attoniti ad auscultandum in eorum aspectibus.  
 > (Their faces intent on listening.)
@@ -416,7 +416,7 @@
 > (Of having some day a state of peace,)
 
 > 52 Ex quo ego, qui duabus vicibus videram eis gratum,  
-> (Whereupon I, who had twice seen them pleased,)
+> (Whereupon I, who had twice seen it pleasing to them,)
 >
 > 53 Incepi: O anime affanate secure  
 > (Began: O troubled souls, secure)
@@ -537,10 +537,10 @@
 > (When rough and wild in himself he enters the city,)
 
 > 67 Non aliter stupefactus turbatur  
-> (No more amazed and troubled was)
+> (No otherwise, amazed, is troubled)
 >
 > 68 Montanarius, et respiciendo obmutit,  
-> (The mountaineer, and as he gazed he fell silent,)
+> (The mountaineer, and gazing falls silent,)
 >
 > 69 Quando rudis et rusticus se inurbat,  
 > (When the untutored rustic enters the city,)
@@ -685,7 +685,7 @@
 > (Who made herself a beast in the beast-shaped timbers.)
 
 > 85 In obrobrium, per nos legitur,  
-> (In our disgrace we read,)
+> (In reproach, by us is read,)
 >
 > 86 Quando recedimus, nomen illius  
 > (When we depart, the name of her)
@@ -730,7 +730,7 @@
 > (I will indeed lessen your desire to know of me:)
 
 > 91 Faciam bene de me tuum velle diminutum:  
-> (I will indeed satisfy your wish about me:)
+> (I will indeed make your wish about me lessened:)
 
 - *Faciam bene de me tuum velle diminutum* unpacks *Farotti ben di me volere scemo*. *Faciam* is the 1st sg. future indicative active of *facio* (identical in form to the present subjunctive); *bene* echoes the emphatic *ben*. The enclitic *-ti* of *Farotti* is represented not by a dative but by the possessive *tuum* modifying *velle*.
 - *Velle*, the present infinitive of *volo*, is used as a neuter noun, ‘wish’, and is the object of *faciam*. *Diminutum*, the perfect passive participle of *diminuo*, is its neuter singular accusative predicate: ‘I shall make your wish concerning me less’. Thus both the substantival infinitive *volere* and its predicate *scemo* have counterparts in the Latin.
@@ -765,10 +765,10 @@
 > (As in Lycurgus' grief)
 >
 > 95 Devenerunt duo filii ad revidendum matrem,  
-> (Two sons came to see their mother again,)
+> (Two sons became on seeing their mother again,)
 >
 > 96 Talis deveni ego, sed non ad tantum insurgo,  
-> (So I became, but I did not rise so far,)
+> (So I became, but I do not rise so far,)
 
 - *Quales … devenerunt duo filii* and *talis deveni ego* reproduce the correlation *Quali … si fer due figli … tal mi fec'io*. *Quales* and *talis* are predicate adjectives, nominative plural and singular respectively. *Devenerunt* and *deveni* are the 3rd pl. and 1st sg. perfect indicative active of *devenio*, used in the sense ‘become’; the Latin thus needs neither of the Italian reflexives. *Ego* is expressed after the verb to match the contrasting *io*.
 - *In tristitia Licurgi* keeps *nella tristitia di Ligurgo*, with an ablative after *in* and the genitive singular *Licurgi* in place of *di Ligurgo*. *Duo filii* is nominative plural, with the numeral agreeing with the subject.
@@ -787,10 +787,10 @@
 > (Used rhymes of love sweet and graceful:)
 
 > 97 Quando ego audio nominare seipsum patrem  
-> (When I hear myself named father)
+> (When I hear him name himself, the father)
 >
 > 98 Meum et aliorum meorum meliorum, qui unquam  
-> (Of mine and of others better than I, who ever)
+> (Mine and of my other betters, who ever)
 >
 > 99 Rithymis amoris usi sunt dulcibus et pulchris:  
 > (Used sweet and graceful love rhymes:)
@@ -845,7 +845,7 @@
 > (I offered myself wholly, ready to serve him,)
 >
 > 105 Cum confirmare quod facit credere alios.  
-> (With an oath that makes others believe.)
+> (With affirming that makes others believe.)
 
 - *Totum me obtuli* follows *Tucto m'offersi*: *totum* agrees with the reflexive object *me* (‘my whole self’), and *obtuli* is the first-person singular perfect indicative active of *offero*. *Promptum* is likewise accusative masculine singular, predicated of *me*. *Ad suum servitium* retains the prepositional construction of *al suo servigio*, with *ad* governing the accusative. *Suum* follows *suo* in referring to the person served, not to the subject of *obtuli*; the ordinary Classical possessive for that reference would be *eius*.
 - *Cum confirmare* closely imitates *Coll'affermar*: the present active infinitive *confirmare* is treated as a noun after the preposition *cum*, which ordinarily governs an ablative. *Quod* is the neuter singular relative referring back to that act of affirmation and is the subject of *facit* (third-person singular present indicative active of *facio*). *Facit credere alios* keeps the causative construction and word order of *fa creder altrui*: *alios*, accusative masculine plural of *alius*, names those who are made to believe, the understood subject of the present active infinitive *credere*.
@@ -892,7 +892,7 @@
 > (Tell me, what is the reason you show)
 >
 > 111 In dicto et loquela habere me carum?  
-> (By speech and gaze that you hold me dear?)
+> (In utterance and speech that you hold me dear?)
 
 - *Dic michi* separates the elements of *Dimmi*: *dic* is the second-person singular present active imperative of *dico*, and *michi* is the medieval spelling of the dative *mihi*. In *que est causa*, *que* stands for *quae*, the nominative feminine singular interrogative agreeing with *causa*. *Est* retains the indicative of *che è*, giving the question after *dic michi* the form of a direct question rather than the subjunctive of a Classical indirect question.
 - *Propter quam* ‘on account of which’ makes *perchè* explicitly relative: *quam* is accusative feminine singular after *propter* and refers to *causa*. *Demonstras*, second-person singular present indicative active of *demonstro*, renders *dimostri*. *In dicto et loquela* replaces the two Italian substantivized infinitives with nouns governed by *in* in the ablative singular: *dictum* ‘saying, utterance’ and *loquela* ‘speech’. The second noun does not correspond in sense to this manuscript’s *guardar*.
@@ -903,7 +903,7 @@
 > (And I to him: Those sweet sayings of yours,)
 
 > 112 Et ego ad eum: Dulcia dicta vestra,  
-> (And I said to him: Your sweet writings,)
+> (And I to him: Your sweet sayings,)
 
 - *Et ego ad eum* reproduces the verbless *Et io a lui*, with nominative *ego* and *ad* with the accusative *eum*. *Dulcia dicta vestra* omits the article of *Li dolci decti vostri* but keeps the order of adjective, noun, and possessive. *Dicta* is the substantivized neuter plural of *dictus*, the perfect passive participle of *dico*: ‘things said, sayings’. The phrase stands as a nominative answer to *que est causa*, with no expressed verb; both *dulcia* and *vestra* agree with *dicta*.
 - Translation note: The Latin translation’s “Your sweet writings” misidentifies *dicta*, which means ‘sayings’ or ‘words’, not ‘writings’.
@@ -941,7 +941,7 @@
 > (With my finger, and showed one spirit ahead,)
 >
 > 117 Fuit melior faber eloquii materni.  
-> (Was the finest craftsman of the mother tongue.)
+> (Was a better craftsman of the mother tongue.)
 
 - *O frater* keeps the vocative *O frate*, and the reporting verb stays in the same position: *dixit* is the third-person singular perfect indicative active of *dico*. The demonstrative changes from *questo* to *ille* ‘that one’. The nominative *ille* is the subject of *fuit* two lines later; the accusative *quem* is the object of *demonstro* within the relative clause.
 - *Quem nunc tibi demonstro* renders *ch’io ti cerno*: *demonstro* ‘I point out’ makes the gesture explicit, where *cerno* suggests singling someone out. The first-person singular present indicative carries the subject expressed by *io*; *tibi* is dative, and *nunc* ‘now’ is supplied. *Cum digito* completes the clause on the next line, just as *col dito* does. For the instrument, Serravalle follows the Italian preposition rather than using the bare ablative *digito*.
@@ -968,7 +968,7 @@
 > (Who believe that the man of Limousin excels him.)
 
 > 120 Quia illum de Lemogio credo quod excedat.  
-> (That I believe the man from Limoges surpasses him.)
+> (That the one from Limoges I believe he surpasses.)
 
 - The two conjunctions now do different work. In *che quei di Lemosi credon ch’avanzi*, the first *che* refers back to *li stolti*, the subject of plural *credon*. Latin *quia* instead introduces what the fools say after *dicere*, and *credo* is first-person singular present indicative active of *credo*, ‘I believe’, not ‘they believe’.
 - *Quod excedat* gives the content of *credo* by a finite clause instead of the classical accusative and infinitive. *Excedat* is third-person singular present subjunctive active of *excedo*, corresponding in mood to *avanzi*. But *illum de Lemogio*, placed before *credo*, is accusative, naturally the object of *excedat*: ‘that he surpasses the man from Limoges’. *Illum* renders the demonstrative *quei*, and *de* with the ablative *Lemogio* keeps the designation by place.
@@ -1055,7 +1055,7 @@
 > (Have one Our Father said for me,)
 >
 > 131 Quantum indigemus nos de isto mundo,  
-> (As much as we need of it in this world,)
+> (As much as we of this world need,)
 >
 > 132 Ubi posse peccare non est plus nostrum.  
 > (Where the power to sin is no longer ours.)
@@ -1079,7 +1079,7 @@
 > (Then, perhaps to make room in turn for another,)
 >
 > 134 Quem prope habebat, disparuit per focum,  
-> (Whom he had beside him, he vanished into the fire,)
+> (Whom he had beside him, he vanished through the fire,)
 >
 > 135 Sicut per aquam piscis eundo ad fundum.  
 > (Like a fish sinking through water to the bottom.)
@@ -1099,7 +1099,7 @@
 - *Qui se monstraverat* changes the voice and the agency: *il mostrato* is ‘the one pointed out’, but *qui* is the nominative subject of *monstraverat* (3rd sg. pluperf. ind. act. of *monstro*), with reflexive *se* as its object, ‘who had shown himself’. Serravalle also attaches *ante aliquantulum* to that earlier action, ‘a little before’, whereas *innanzi un poco* in the Italian measures the speaker’s forward movement.
 
 > 137 E dissi che'l suo nome al mio desire  
-> (And said that for his name my desire)
+> (And said that his name for my desire)
 >
 > 138 Apparecchiava gratioso loco.  
 > (Was preparing a place of welcome.)
@@ -1152,10 +1152,10 @@
 > (And go rejoicing in the joy I hope for ahead.)
 
 > 142 Ego sum Raynaldus, qui ploro et vado cantando,  
-> (I am Arnaut, who weeps and goes singing,)
+> (I am Raynald, who weep and go singing,)
 >
 > 143 Sicut iam feci preterita peccata,  
-> (As I already did for my past sins,)
+> (As I already committed past sins,)
 >
 > 144 Et vado gaudendo letus diem quem spero ante.  
 > (And gladly go rejoicing toward the day ahead that I hope for.)

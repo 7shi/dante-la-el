@@ -75,7 +75,7 @@
 > (There were not a hundred between her steps and mine,)
 
 > 10 Non erant adhuc centum inter suos passus et meos,  
-> (Not yet a hundred paces lay between her steps and mine,)
+> (Not yet were there a hundred between her steps and mine,)
 
 - *Non erant adhuc centum inter suos passus et meos* follows *Non eran cento tra'suoi passi e miei*, but adds *adhuc*, ‘yet’, making the temporal limit explicit. *Erant* is the 3rd pl. imperfect indicative of *sum*; *centum* is indeclinable, with ‘steps’ understood in the count.
 - *Inter* governs both *suos passus* and *meos* (sc. *passus*), accusative masculine plural. *Suos* follows Italian *suoi* in referring to her, although she is not the grammatical subject of *erant*: this is not the ordinary Classical subject-reflexive use. *Inter* distributes the count between the two sets of steps; it does not measure a gap between the walkers.
@@ -137,7 +137,7 @@
 > (From every side through the great forest,)
 >
 > 18 Taliter quod coruscationis me misit in forsan.  
-> (So that I doubted it was lightning.)
+> (Such that it put me in doubt of lightning.)
 
 - *Et ecce* reproduces the presentative *Et ecco*. In *unum lustrum*, *unum* (neuter nominative singular of *unus*) does the work of the Italian indefinite article *un*, rather than counting the light. *Lustrum* takes its sense ‘brightness’ from *lustro*, not from the usual Classical senses of the Latin noun. *Subito* can directly modify the verb as an adverb, ‘suddenly’; unlike Italian *subito*, it cannot here be an adjective agreeing with the subject (that would be *subitum*). *Transcucurrit* is the 3rd sg. perfect indicative active of *transcurro*, with the reduplicated perfect of *curro*: it renders the motion in *transcorse*.
 - *Ab omnibus partibus* has *ab* with the ablative plural for the directions from which the light came, matching *Da tutte parti*. *Per grandem forestam* keeps *per* for the space traversed, with adjective and noun now accusative singular. *Foresta* is a medieval Latin forest-word corresponding directly to *foresta*; the article in *la gran foresta* has no Latin counterpart.
@@ -308,7 +308,7 @@
 > (Cold, or vigils I ever endured for you,)
 >
 > 39 Causa me stimulat ut ad vos mercedem clamem.  
-> (My cause moves me to ask your reward.)
+> (Cause spurs me to cry to you for favor.)
 
 - *O sacrosancte virgines* retains the direct address *O sacrosancte vergini*. *Virgines* is voc. pl. of *virgo*; the agreeing adjective is voc. fem. pl., *sacrosancte* for *sacrosanctae*.
 - *Si famem vel sitim, frigus, vel vigilias* preserves the conditional *se* and the list of objects before the verb. *Famem* (acc. sg. of *fames*) and *frigus* (acc. neut. sg.) replace the plurals *fami* and *freddi*; *vel sitim* ‘or thirst’ adds an object absent from this Italian. *Vel vigilias* retains both *o* and the plural of *vigilie*; *vigilias* is acc. pl. of *vigilia*.
@@ -333,7 +333,7 @@
 > (May Urania with her choir aid me)
 >
 > 42 Fortes res ad cogitandum, ponere in versibus.  
-> (To think great things and set them in verse.)
+> (Strong things to think of, to put in verse.)
 
 - *Nunc convenit quod* renders *hor convien ch’*: impersonal *convenit* (3rd sg. pres. ind. act. of *convenio*) introduces what is now required. The finite *quod* clause follows the Italian *che* construction, where Latin could instead use an accusative and infinitive.
 - *Elicona pro me versit* retains the order of *Elycona per me versi*. *Elicona*, without initial *h*, keeps the Italian form in *-a* as subject rather than using the Latin nominative *Helicon*. *Pro me* takes the ablative. *Versit* functions as a 3rd sg. present subjunctive under *convenit quod*, closely echoing *versi* in the sense ‘pour forth’; it is not the regular Classical subjunctive *verset* of *verso*.
@@ -357,10 +357,10 @@
 > (A little farther on, seven golden trees)
 >
 > 44 Falsificat in apparentia longus tractus  
-> (Were falsified in appearance by the long stretch)
+> (Falsifies in appearance the long stretch)
 >
 > 45 Medietatis, adhuc inter nos et ipsas:  
-> (Of air still lying between us and them;)
+> (Of the middle, still between us and them;)
 
 - *Paucum ulterius* follows *poco più oltre*: *paucum* is a neuter accusative used adverbially, ‘a little’, and the comparative adverb *ulterius* expresses both *più* and *oltre*. *Septem arbores auri* keeps the Italian order: indeclinable *septem*, accusative plural *arbores* (from feminine *arbor*), and genitive singular *auri* (from *aurum*) for *d’oro*.
 - As in Italian, the apparent trees come before the verb and its subject after it. *Longus tractus* is nominative singular; *arbores*, though identical in form to the nominative plural, is the object of *falsificat*. *Falsificat* (3rd sg. pres. ind. act. of *falsifico*) shifts the imperfect *falsava* into the narrative present. *In apparentia*, with the ablative of *apparentia*, replaces *nel parer*, with its substantivized infinitive: ‘in appearance’.
@@ -400,10 +400,10 @@
 > (And in the voices of the singing, Hosanna.)
 
 > 49 Virtus que rationabiliter discursum adducit,  
-> (The faculty that prepares reason's judgment)
+> (The faculty that rationally brings forth reasoning)
 >
 > 50 Sicut ipsa erant candelabra apprehensa,  
-> (Recognized them for what they were, candlesticks,)
+> (As they were, candlesticks apprehended,)
 >
 > 51 Et in vocibus cantandi, Osanna.  
 > (And, in the singing voices, Hosanna.)
@@ -471,7 +471,7 @@
 > (That they would have been outstripped by new brides.)
 
 > 58 Inde reddidi aspectum altis rebus,  
-> (Then I turned my gaze to the other things)
+> (Then I turned my gaze to the high things)
 >
 > 59 Que se movebant contra nos ita tarde,  
 > (Moving toward us so slowly)
@@ -497,7 +497,7 @@
 > (The lady rebuked me: Why do you burn so)
 >
 > 62 In aspectu vive lucis,  
-> (With your gaze upon the living lights,)
+> (At the sight of the living light,)
 >
 > 63 Et id quod venit retro illas non respicis?  
 > (And fail to look at what follows them?)
@@ -550,7 +550,7 @@
 > (And gave me back my left flank,)
 >
 > 69 Sic respiciebat in ea sicut in speculo adhuc.  
-> (If I looked in it, still as in a mirror.)
+> (Thus it looked into it, still as in a mirror.)
 
 - *Aqua representabat a sinistro latere* keeps the order of *L’acqua imprendea dal sinistro fianco*. *Representabat* (3rd sg. imperfect indicative active of *repraesento*, with *e* for *ae*) takes *imprendea* in the sense of reproducing an image. Neither verb has an expressed object in this line. *A sinistro latere* follows *dal sinistro fianco* with *a* and the ablative singular of *latus*, ‘side’.
 - *Et reddebat michi meam sinistram costam* keeps the same subject and a second imperfect, *reddebat* (3rd sg. of *reddo*). The pronoun attached to *rendeami* becomes a separate dative, *michi* (medieval spelling of *mihi*), ‘to me’. *Meam sinistram costam* is the accusative object, with both modifiers agreeing with *costam*; even the order of *la mia sinistra costa* is preserved, apart from the article.
@@ -641,7 +641,7 @@
 > (Than my sight could encompass; as I judged,)
 >
 > 81 Decem passus distabant ab illis extra.  
-> (The outer ones stood ten paces apart.)
+> (Ten paces they stood apart from those outside.)
 
 - *Ista ostendalia retro erant maiora* keeps the order of *Questi ostendali indietro eran maggiori*. Serravalle takes over *ostendali* as a Latin neuter plural: both the demonstrative *ista* (from *iste*) and the predicate adjective *maiora* (comparative of *magnus*) are nominative neuter plural. *Erant* is the third-person plural imperfect indicative of *sum*. The adverb *retro* renders *indietro*: it specifies the direction in which the banners’ extent is being measured, not a separate set of banners ‘behind’.
 - *Quam visio mea* completes the comparison just as *Che la mia vista* does. After comparative *maiora*, *quam* introduces the second term in the nominative, *visio mea*; there is no Latin verb meaning ‘could encompass’.
@@ -686,7 +686,7 @@
 > (They all sang: Blessed are you)
 >
 > 86 In filiis Ade, et benedicte  
-> (Among the daughters of Adam, and blessed)
+> (Among the sons of Adam, and blessed)
 >
 > 87 Sint in eternum pulchritudines tue.  
 > (Forever be your beauties.)
@@ -716,7 +716,7 @@
 > (Across from me on the farther bank)
 >
 > 90 Libere fuerunt ab illis gentibus electis;  
-> (Were freed of those chosen people,)
+> (Were free of those chosen people,)
 
 - *Postquam* ‘after’ introduces a temporal clause, like *poscia che*. Serravalle keeps the compound subject before the verb: *flores* (nom. pl. of *flos*) and *alie recentes herbule*. The diminutive *herbule* matches *herbette*; *alie* and *herbule* are medieval spellings of the feminine nominative plurals *aliae* and *herbulae*. The Italian articles have no Latin equivalents.
 - *E contra* ‘opposite’ renders *a rimpetto di me* without an explicit equivalent of *di me*: the point of reference is understood. *Ab alia sponda* follows *dall’altra sponda* closely, using *ab* with the ablative for the bank on the opposite side.
@@ -780,7 +780,7 @@
 > (To describe their forms I will not spend more)
 >
 > 98 Rimas, o lector; quia alia expensa me stringit  
-> (Words, reader; for another task presses me)
+> (Rhymes, O reader; for another expense presses me)
 
 - *Ad describendum* replaces *a descriver* with *ad* and the accusative singular gerund of *describo*, expressing purpose. The gerund keeps a direct object, *eorum formas* ‘their forms’: *eorum* is genitive neuter plural, referring to *animalia*, and *formas* is plural against the singular *forma* of this manuscript. Classical prose would more usually put the noun in the accusative with an agreeing gerundive, *ad eorum formas describendas*.
 - In *plures non spargo rimas*, *spargo* is the same verb and form as Italian *spargo* (1st sg. pres. ind. act.). But where *più* modifies the spending of *lingua*, Latin *plures* is an accusative feminine plural adjective agreeing across the line break with *rimas*. Serravalle thus writes ‘I spend no more rhymes’, as if rendering *più … rime* rather than this manuscript’s *più … lingua*. *Rimas* uses medieval *rima* in the Italian sense ‘rhyme, verse’, not the Classical sense ‘crack’.
@@ -927,7 +927,7 @@
 > (But that of the sun would be poor beside it;)
 
 > 115 Nedum de curru tam pulchro Roma  
-> (Rome with a chariot so fine not only)
+> (Not to say that Rome with a chariot so fine)
 >
 > 116 Letificaret Africanum, sive Augustum,  
 > (Would gladden Africanus or Augustus,)
@@ -957,7 +957,7 @@
 > (When Jove was in secret just.)
 
 > 119 Propter orationem Terre devote,  
-> (Because of Earth's devout prayer,)
+> (Because of the prayer of devout Earth,)
 >
 > 120 Quando fuit Iuppiter ita arcane iustus.  
 > (When Jove was so secretly just.)
@@ -999,10 +999,10 @@
 > (Had been made of emerald;)
 
 > 124 Alia erat, ac si caro et ossa  
-> (Another seemed to have flesh and bones)
+> (Another was as if flesh and bones)
 >
 > 125 Fuissent de smaragdo facta;  
-> (Made of emerald;)
+> (Had been made of emerald;)
 
 - *Alia erat, ac si* keeps the two constructions of *L’altr’ era, come se*: first ‘another was’, with *alia* nominative feminine singular and *erat* the imperfect indicative of *sum*; then a hypothetical comparison, ‘as if’, with the subjunctive. There is no verb meaning ‘seem’ in the main clause.
 - *Caro et ossa* are the subjects of *fuissent … facta*, not objects of a verb of possession. Singular *caro* (nominative of *caro, carnis*) answers to plural *le carni*; *ossa* is the nominative neuter plural of *os, ossis*. Neither has an article or an expressed possessive.
@@ -1013,7 +1013,7 @@
 > (The third seemed snow just stirred.)
 
 > 126 Alia videbatur nix noviter mota.  
-> (The third appeared like newly fallen snow.)
+> (Another seemed snow newly stirred.)
 
 - *Alia* repeats the pronoun of line 124, ‘another’, instead of specifying the ordinal in *La terza*. *Videbatur*, third-person singular imperfect indicative passive of *video*, has the sense ‘seemed’ of *parea*. *Nix* (nominative singular of *nix, nivis*) is its predicate nominative; there is no conjunction meaning ‘like’.
 - *Noviter mota* follows *testè mossa*: the adverb *noviter* ‘newly, just now’ modifies *mota*, the nominative feminine singular perfect passive participle of *moveo*, agreeing with *nix*.
@@ -1104,7 +1104,7 @@
 > (One looked like a member of the household)
 >
 > 137 Illius summi Ypocratis, qui naturam  
-> (Of that great Hippocrates, whom nature)
+> (Of that great Hippocrates, who nature)
 >
 > 138 Animalibus fecit que ipsa habet magis cara.  
 > (Made for the creatures she holds most dear.)
@@ -1134,7 +1134,7 @@
 > (Such that on this side of the stream it frightened me.)
 
 > 141 Taliter quod citra flumen michi fecit pavorem.  
-> (So that on this side of the stream I feared.)
+> (So that on this side of the stream it made me fear.)
 
 - *Taliter quod* follows *tal che*: the adverb *taliter*, ‘in such a way’, introduces a result expressed by medieval *quod* with the indicative *fecit*, rather than Classical *ut* with the subjunctive. *Citra flumen* compresses *di qua dal rio* into a preposition, *citra*, with its accusative *flumen*.
 - *Michi fecit pavorem* copies *mi fe’ paura*. *Michi* is a medieval spelling of *mihi*, dative of the person affected; *fecit* is 3rd sg. perfect indicative active, with *pavorem* (acc. sg. of *pavor*) as its object.
