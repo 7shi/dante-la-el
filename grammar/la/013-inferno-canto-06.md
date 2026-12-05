@@ -6,10 +6,10 @@
 > (At the return of my mind, which had closed)
 >
 > 2 Dinanzi a la pietà de'due cognati,  
-> (before the pity of the two in-laws,)
+> (Before the pity of the two in-laws,)
 >
 > 3 Che di tristitia tutto mi confuse,  
-> (which wholly confounded me with sorrow,)
+> (Which wholly confounded me with sorrow,)
 
 > 1 Ad reditum mentis, que se clausit  
 > (At the return of my awareness, which had closed)
@@ -26,13 +26,13 @@
 - *Quod pro tristitia totum me confudit* preserves the order of *Che di tristitia tutto mi confuse*. If *quod* is relative, its neuter suggests ‘which circumstance’, taking up what precedes, rather than agreement with feminine *pietatem*, which would require *quae*. *Pro* with ablative *tristitia* gives the cause, ‘by reason of sorrow’. *Totum* is masculine accusative singular agreeing with the object *me*, ‘the whole of me’; *confudit* is third-person singular perfect indicative active of *confundo*.
 
 > 4 Nuovi tormenti e nuovi tormentati  
-> (new torments and new tormented souls)
+> (New torments and new tormented souls)
 >
 > 5 Mi veggio 'ntorno, come ch'io mi muova,  
 > (I see about me, however I move,)
 >
 > 6 E ch'io mi volva, e come ch'io mi guati.  
-> (and however I turn, and however I look about me.)
+> (And however I turn, and however I look about me.)
 
 > 4 Nova tormenta et novos tormentatos  
 > (New torments and new tormented souls)
@@ -52,7 +52,7 @@
 > (I am in the third circle, that of the rain)
 >
 > 8 Eterna, maladetta, fredda e greve;  
-> (eternal, accursed, cold and heavy;)
+> (Eternal, accursed, cold and heavy;)
 
 > 7 Ego sum in tertio circulo pluvie  
 > (I am in the third circle of rain)
@@ -64,7 +64,7 @@
 - *Eterne, maledicte, frigide et gravis* preserves the order of *Eterna, maladetta, fredda e greve*. All four modifiers are feminine genitive singular with *pluvie*: the first three have *-e* for *-ae*, whereas *gravis* has the third-declension ending *-is*. *Maledicte* is the participial adjective *maledictus*, ‘accursed’.
 
 > 9 Regola e qualità mai non gl'è nuova.  
-> (its course and nature are never new to it.)
+> (Its course and nature are never new to it.)
 
 > 9 Regula et qualitas nunquam est ei nova.  
 > (Its pattern and nature never change.)
@@ -76,7 +76,7 @@
 > (Great hailstones, dark water and snow)
 >
 > 11 Per l'aere tenebroso si riversa;  
-> (pour down through the murky air;)
+> (Pour down through the murky air;)
 
 > 10 Grando spissa, et aqua tincta, et nix  
 > (Thick hail, and tainted water, and snow)
@@ -88,7 +88,7 @@
 - *Per aierem tenebrosum* closely follows *Per l’aere tenebroso*: *per* governs the accusative, and medieval *aierem* represents *aerem*, from masculine *aer*, hence *tenebrosum*. *Versatur*, third-person singular present indicative passive of *verso*, has middle force, ‘is tossed about’. It follows the singular of *si riversa* despite the three subjects, but does not itself express a downward direction.
 
 > 12 Puzza la terra che questo riceve.  
-> (the earth that receives this stinks.)
+> (The earth that receives this stinks.)
 
 > 12 Fetet terra que istud recipit.  
 > (The earth that receives this stinks.)
@@ -101,10 +101,10 @@
 > (Cerberus, a beast cruel and strange,)
 >
 > 14 Con tre gole caninamente latra  
-> (with three throats barks like a dog)
+> (With three throats barks like a dog)
 >
 > 15 Sovra la gente che quivi è sommersa.  
-> (over the people who are submerged there.)
+> (Over the people who are submerged there.)
 
 > 13 Cerberus, fera crudelis et diversa,  
 > (Cerberus, a cruel and monstrous beast,)
@@ -123,7 +123,7 @@
 > (His eyes are vermilion, his beard greasy and black,)
 >
 > 17 El ventre largo, et unghiate le mani;  
-> (his belly broad, and his hands clawed;)
+> (His belly broad, and his hands clawed;)
 
 > 16 Oculos habet rubeos, barbam unctam et atram,  
 > (His eyes are red, his beard greasy and black,)
@@ -136,7 +136,7 @@
 - *Et ungulatas manus* retains the reversed order of adjective and noun in *et unghiate le mani*. *Manus* here is accusative plural of the feminine fourth-declension noun *manus*, as the agreeing *ungulatas* shows. *Ungulatus*, formed from *ungula* ‘hoof, claw’, describes what the hands are furnished with.
 
 > 18 Graffia gli spirti, ingoia et isciatra.  
-> (he scratches the spirits, swallows them and tears them apart.)
+> (He scratches the spirits, swallows them and tears them apart.)
 
 > 18 Exarat unguibus spiritus, decoriat et lacerat.  
 > (He scratches the spirits with his claws, flays, and tears them apart.)
@@ -154,7 +154,7 @@
 - *Ad pluviam* changes the construction: *la pioggia* is the postposed subject of Italian *fa*, but *pluviam* is accusative after *ad*, ‘at the rain’. The Latin consequently leaves Cerberus as the understood subject of *facit*. *Tamquam canes* renders *come cani*; *tamquam* introduces the comparison without a finite verb.
 
 > 20 Dell'un de'lati all'altro fanno schermo;  
-> (with one of their sides they shield the other;)
+> (With one of their sides they shield the other;)
 
 > 20 De uno latere faciunt alteri defensionem;  
 > (They shield one side with the other;)
@@ -163,7 +163,7 @@
 - *Faciunt alteri defensionem* recasts *all’altro fanno schermo*, moving the verb before the recipient. *Faciunt* is the third-person plural present active indicative of *facio*, with the spirits now its subject; *defensionem* is its accusative object. *Alteri* is the dative singular of *alter*, with *lateri* understood: ‘they provide protection for the other [side]’. The dative does the work of Italian *all’altro*.
 
 > 21 Volgensi spesso e miseri prophani.  
-> (the wretched profane ones turn often.)
+> (The wretched profane ones turn often.)
 
 > 21 Volvunt se sepe miseri profani.  
 > (They often roll, wretched and profane.)
@@ -175,7 +175,7 @@
 > (When Cerberus, the great worm, caught sight of us,)
 >
 > 23 Le boche aperse, e mostrocci le sanne:  
-> (he opened his mouths and showed us his fangs:)
+> (He opened his mouths and showed us his fangs:)
 
 > 22 Quando nos cognovit Cerberus, grandis vermis,  
 > (When Cerberus, the great worm, saw us,)
@@ -188,7 +188,7 @@
 - *Et ostendit nobis sannas* unfolds *e mostrocci le sanne*: the attached *-ci* becomes the dative plural *nobis*, the recipient, while *sannas* is the accusative plural object. Serravalle keeps Italian *sanne* ‘fangs’ in Latin dress, rather than using *sanna* in its usual Latin sense ‘grimace, sneer’.
 
 > 24 Non havea membro che tenesse fermo.  
-> (he had no limb that he held still.)
+> (He had no limb that he held still.)
 
 > 24 Non habebat membrum quod teneret firmum.  
 > (Not a limb of his stayed still.)
@@ -208,10 +208,10 @@
 - *Extendit suas spannas* renders *aperse le sue spanne*: the verb changes from ‘opened’ to ‘stretched out’, while the medieval noun *spanna*, ‘span’ or ‘outspread hand’, closely follows the Italian. *Spannas* is accusative plural; *suas* agrees with it and refers possession back to the subject.
 
 > 26 Prese la terra, e con piene le pugna  
-> (he took earth, and with his fists full)
+> (He took earth, and with his fists full)
 >
 > 27 La gittò dentro a le bramose canne.  
-> (threw it into the ravenous gullets.)
+> (Threw it into the ravenous gullets.)
 
 > 26 Cepit terram, et cum plenis pugnis  
 > (He took earth, and with both fists full)
@@ -226,10 +226,10 @@
 > (As is that dog that craves while barking,)
 >
 > 29 E se racqueta poi che'l pasto morde,  
-> (and then quiets down when it bites its food,)
+> (And then quiets down when it bites its food,)
 >
 > 30 Che sol a divorarlo intende e pugna;  
-> (for it attends only to devouring it and strives to do so;)
+> (For it attends only to devouring it and strives to do so;)
 
 > 28 Qualis ille canis qui latrando desiderat,  
 > (Like that dog which craves while barking,)
@@ -246,13 +246,13 @@
 - Where the Italian begins line 30 with explanatory *che*, the Latin has coordinate *et*. *Solum* is adverbial, like *sol*. *Ad devorandum illum* expands *a divorarlo*: *devorandum* is the accusative gerund of *devoro* after *ad*, and *illum* is its masculine accusative object, referring to *pastum*. This gerund with a separate object, rather than a gerundive agreeing with the noun, closely follows the Italian infinitive with its object pronoun. *Intendit et pugnat* keeps the two coordinated verbs in the present indicative, 3rd sg. active (*intendo*, *pugno*).
 
 > 31 Cotal si fecer quelle faccie lorde  
-> (so became those filthy faces)
+> (So became those filthy faces)
 >
 > 32 Del demonio Cerbero che trona  
-> (of the demon Cerberus, who thunders at)
+> (Of the demon Cerberus, who thunders at)
 >
 > 33 L'anime sì, ch'esser vorrebber sorde.  
-> (the souls so loudly that they would wish to be deaf.)
+> (The souls so loudly that they would wish to be deaf.)
 
 > 31 Tales se fecerunt ille fede facies  
 > (So those foul faces became)
@@ -272,7 +272,7 @@
 > (We were passing among the shades that are beaten down)
 >
 > 35 La greve pioggia, e ponevàn le piante  
-> (by the heavy rain, and were setting the soles of our feet)
+> (By the heavy rain, and were setting the soles of our feet)
 
 > 34 Nos pertransivimus super umbras quas affligit  
 > (We passed over the shades oppressed)
@@ -285,7 +285,7 @@
 - *Et ponebamus planctas* renders *e ponevàn le piante*. Unlike *pertransivimus*, *ponebamus* (1st pl. imperf. ind. act. of *pono*) retains the Italian imperfect. *Planctas* is an accusative plural corresponding to *plantas*, ‘soles of the feet’, with an additional *c* in the spelling.
 
 > 36 Sopra lor vanità che par persona.  
-> (upon their emptiness that seems a person.)
+> (Upon their emptiness that seems a person.)
 
 > 36 Super vanitatem eorum que apparet persona.  
 > (Upon their emptiness, which seems a body.)
@@ -299,10 +299,10 @@
 > (They were lying on the ground, every one,)
 >
 > 38 Fuor d'una ch'a seder si levò, racto  
-> (except for one that rose to sit, straightway)
+> (Except for one that rose to sit, straightway)
 >
 > 39 Quando ci vide passarsi davante.  
-> (when it saw us passing before it.)
+> (When it saw us passing before it.)
 
 > 37 Ipse iacebant per terram omnes,  
 > (They all lay on the ground,)
@@ -322,7 +322,7 @@
 > (O you who are led through this Hell,)
 >
 > 41 Mi disse, riconoscemi, se sai:  
-> (it said to me, recognize me, if you can:)
+> (It said to me, recognize me, if you can:)
 
 > 40 O tu, qui es per istum Infernum tractus,  
 > (O you, drawn through this Hell,)
@@ -334,7 +334,7 @@
 - *Michi dixit* keeps the order of *Mi disse*: *michi* is the medieval spelling of *mihi*, dative of the recipient, and *dixit* is the 3rd sg. perfect indicative active of *dico*. *Recognosce* is the singular present imperative active of *recognosco*, with the object *me* written separately where Italian attaches *-mi* to *riconoscemi*. *Si scis* keeps *se sai* almost word for word: *scis* (2nd sg. present indicative active of *scio*) leaves what the addressee knows how to do unstated.
 
 > 42 Tu fosti, pria ch'io disfacto, facto.  
-> (you were made before I was unmade.)
+> (You were made before I was unmade.)
 
 > 42 Tu fuisti, priusquam ego essem dissolutus, factus.  
 > (You were born before I was undone.)
@@ -346,10 +346,10 @@
 > (And I to it: The anguish that you have)
 >
 > 44 Forse ti tira fuor de la mia mente,  
-> (perhaps draws you out of my mind,)
+> (Perhaps draws you out of my mind,)
 >
 > 45 Che non mi par ch'io ti vedessi mai.  
-> (for it does not seem to me that I ever saw you.)
+> (For it does not seem to me that I ever saw you.)
 
 > 43 Et ego ad eum: Angustia quam tu habes  
 > (And I said to him: The anguish you suffer)
@@ -370,10 +370,10 @@
 > (But tell me who you are, who in so grievous)
 >
 > 47 Luogo se' messo, et hai sì facta pena,  
-> (a place are set, and have such a punishment)
+> (A place are set, and have such a punishment)
 >
 > 48 Che s'altra è maggio, non è sì spiacente?  
-> (that if another is greater, it is not so repugnant?)
+> (That if another is greater, it is not so repugnant?)
 
 > 46 Sed dicas michi quis tu es, qui in tam dolenti  
 > (But tell me who you are, who in so painful)
@@ -396,10 +396,10 @@
 > (And he to me: Your city, which is full)
 >
 > 50 D'invidia sì, che già trabocha'l sacho,  
-> (of envy, so that already the sack overflows,)
+> (Of envy, so that already the sack overflows,)
 >
 > 51 Mi tenne seco in la vita serena.  
-> (held me within it in the serene life.)
+> (Held me within it in the serene life.)
 
 > 49 Et ipse ad me: Civitas tua, que est plena  
 > (And he said to me: Your city, which is full)
@@ -424,10 +424,10 @@
 - *Vos, cives, me vocastis Ciaccum* closely follows *Voi, cittadini, mi chiamaste Ciacho*. *Vos* is the explicit nominative subject, *cives* a vocative plural in address. *Vocastis* is the contracted form of *vocavistis* (2nd pl. perf. ind. act. of *voco*). The verb of naming takes two accusatives: *me* is the person named, and *Ciaccum*, from the Latinized *Ciaccus*, is the name predicated of that person.
 
 > 53 Per la dannosa colpa de la gola,  
-> (for the ruinous sin of gluttony,)
+> (For the ruinous sin of gluttony,)
 >
 > 54 Come tu vedi, a la pioggia mi fiacho;  
-> (as you see, I break beneath the rain;)
+> (As you see, I break beneath the rain;)
 
 > 53 Propter dampnosam culpam gule,  
 > (For the ruinous sin of gluttony,)
@@ -440,13 +440,13 @@
 - In *me fiaccho* Serravalle takes over the vernacular verb of *mi fiacho* rather than choosing a Latin equivalent. It functions as a first-person singular present indicative, with the reflexive accusative *me*: the construction is active in form, not a Latin passive.
 
 > 55 Et io anima trista non son sola,  
-> (and I, a sorrowful soul, am not alone,)
+> (And I, a sorrowful soul, am not alone,)
 >
 > 56 Chè tutte queste a simil pena stanno  
-> (for all these are under a like punishment)
+> (For all these are under a like punishment)
 >
 > 57 Per simil colpa. E più non fe' parola.  
-> (for a like sin. And he said no more.)
+> (For a like sin. And he said no more.)
 
 > 55 Et ego anima tristis non sum sola,  
 > (And I, a sad soul, am not alone,)
@@ -466,7 +466,7 @@
 > (I answered him: Ciacco, your distress)
 >
 > 59 Mi pesa sì, ch'a lagrimar m'invita:  
-> (weighs on me so that it bids me weep:)
+> (Weighs on me so that it bids me weep:)
 
 > 58 Ego sibi respondi: Ciacche, tua fatigatio  
 > (I answered him: Ciacco, your suffering)
@@ -480,10 +480,10 @@
 - *Ad lacrymandum me invitat* keeps the order of *a lagrimar m’invita*. Where Italian has a preposition and infinitive, Latin has *ad* with the accusative gerund of *lacrymo* (a spelling of *lacrimo*), ‘to weep’; the second *me* is the direct object of *invitat*.
 
 > 60 Ma dimmi, se tu sai, a che verranno  
-> (but tell me, if you know, what will become of)
+> (But tell me, if you know, what will become of)
 >
 > 61 E cittadin de la città partita?  
-> (the citizens of the divided city?)
+> (The citizens of the divided city?)
 
 > 60 Sed dicas michi, si tu scis, ad quid venient  
 > (But tell me, if you know, what will become)
@@ -502,7 +502,7 @@
 > (If anyone there is just: and tell me the cause)
 >
 > 63 Perchè'n tanta discordia ell'è venuta.  
-> (for which it has come to such discord.)
+> (For which it has come to such discord.)
 
 > 62 Si aliquis est ibi iustus: et dicas michi causam,  
 > (If anyone there is just: and tell me the cause)
@@ -518,10 +518,10 @@
 > (And he to me: After long contention)
 >
 > 65 Verranno al sangue, e la parte selvaggia  
-> (they will come to bloodshed, and the woodland faction)
+> (They will come to bloodshed, and the woodland faction)
 >
 > 66 Caccierà l'altra con molt'offensione.  
-> (will drive the other out with much injury.)
+> (Will drive the other out with much injury.)
 
 > 64 Et ipse ad me: Post longam questionem  
 > (And he said to me: After long contention)
@@ -540,10 +540,10 @@
 > (Then afterward this one must fall)
 >
 > 68 Infra tre soli, e che l'altra sormonti  
-> (within three suns, and the other rise above it)
+> (Within three suns, and the other rise above it)
 >
 > 69 Co'la forza di tal che testè piaggia.  
-> (with the strength of one who now plays both sides.)
+> (With the strength of one who now plays both sides.)
 
 > 67 Postea prope convenit quod ista cadat  
 > (Soon afterward this faction must fall)
@@ -562,7 +562,7 @@
 > (High will it hold its brows for a long time,)
 >
 > 71 Tenendo l'altre sotto gravi pesi,  
-> (keeping the others under heavy weights,)
+> (Keeping the others under heavy weights,)
 
 > 70 Alte tenebit longo tempore frontes,  
 > (It will hold its head high for a long time,)
@@ -574,7 +574,7 @@
 - *Tenendo* reproduces the Italian gerund even in form: in Latin it is the ablative singular of the gerund of *teneo*, used adverbially for an accompanying action. It governs the direct object *aliam*, feminine singular with *partem* understood, against this manuscript’s plural *l’altre*. *Sub gravibus ponderibus* follows *sotto gravi pesi*: *sub* takes the ablative of position, and *gravibus* agrees with *ponderibus* (abl. pl. of *pondus*).
 
 > 72 Come pianga di ciò, o che n'adonti.  
-> (however the other weeps for this or takes offense at it.)
+> (However the other weeps for this or takes offense at it.)
 
 > 72 Quamquam de hoc plangam, et michi reputem iniuriam  
 > (Though I grieve over this and count it a wrong done to me.)
@@ -594,10 +594,10 @@
 - In *et non sunt ibi intellecti*, the separate adverb *ibi* renders the locative *vi* of *e non vi son intesi*, but comes after *sunt*. *Intellecti* is the nominative masculine plural perfect passive participle of *intellego*, agreeing with the two men. *Sunt … intellecti* has the form of a Latin perfect passive, but here follows the Italian present passive and describes their present state: they “are not heeded there.”
 
 > 74 Superbia, invidia et avaritia sono  
-> (pride, envy and avarice are)
+> (Pride, envy and avarice are)
 >
 > 75 Le tre faville, c'hanno e cuor accesi.  
-> (the three sparks that have set hearts ablaze.)
+> (The three sparks that have set hearts ablaze.)
 
 > 74 Superbia, invidia, avaritia sunt tres faville,  
 > (Pride, envy, and avarice are the three sparks)
@@ -621,7 +621,7 @@
 > (And I to him: I still wish you to instruct me,)
 >
 > 78 E che di più parlar mi facci dono.  
-> (and to make me a gift of further speech.)
+> (And to make me a gift of further speech.)
 
 > 77 Et ego ad eum: Adhuc volo ut me doceas,  
 > (And I said to him: I still want you to teach me,)
@@ -641,10 +641,10 @@
 > (Iacopo Rusticucci, Arrigo and Mosca,)
 >
 > 81 E gl'altri ch'a ben far poser l'ingegni,  
-> (and the others who set their minds to doing good,)
+> (And the others who set their minds to doing good,)
 >
 > 82 Dimmi ove son, e fa' ch'io li conosca;  
-> (tell me where they are, and let me know them;)
+> (Tell me where they are, and let me know them;)
 
 > 79 Farinata et Thygnao, qui fuerunt ita digni,  
 > (Farinata and Tegghiaio, who were so worthy,)
@@ -665,10 +665,10 @@
 - *Fac quod ego eos cognoscam* closely follows *fa’ ch’io li conosca*. *Fac* is the second-person singular present imperative of *facio*; medieval *quod* introduces the outcome to be brought about, where Classical Latin would normally use *ut*. *Ego* retains the explicit *io*, and *eos* (accusative masculine plural) resumes the men listed. *Cognoscam*, after *fac quod*, is the first-person singular present subjunctive active of *cognosco*.
 
 > 83 Chè gran desio mi strigne di sapere,  
-> (for great desire presses me to know)
+> (For great desire presses me to know)
 >
 > 84 Se 'l ciel gl'adolcia o l'inferno gl'attosca.  
-> (whether heaven sweetens them or Hell poisons them.)
+> (Whether heaven sweetens them or Hell poisons them.)
 
 > 83 Quia grande desiderium me stringit scire,  
 > (For a great desire presses me to learn)
@@ -693,7 +693,7 @@
 - *Ipsi sunt* renders *E’son*: *ipsi* (nom. masc. pl. of *ipse*) makes the plural subject ‘they’ distinct from the singular speaker *ipse*; *sunt* is the 3rd pl. present indicative of *sum*. *Inter* takes the accusative *animas* for *tra l’anime*, without an article. The comparative *nigriores* (acc. fem. pl., agreeing with *animas*, from *niger*) expresses *più nere* in one word.
 
 > 86 Diverse colpe giù gli grava al fondo:  
-> (different sins weigh them down to the bottom:)
+> (Different sins weigh them down to the bottom:)
 
 > 86 Diverse culpe inferius gravant eos ad fundum;  
 > (Different sins weigh them down below, to the bottom;)
@@ -702,7 +702,7 @@
 - *Inferius*, the comparative adverb ‘lower down’, stands where the Italian has *giù*. The object *eos* (acc. masc. pl. of *is*) follows *gravant*, unlike the preverbal *gli*. *Ad fundum* keeps the directional phrase *al fondo*, with *ad* governing the accusative.
 
 > 87 Se tanto scendi, lor potrai vedere.  
-> (if you descend so far, you will be able to see them.)
+> (If you descend so far, you will be able to see them.)
 
 > 87 Si tantum descendis, eos poteris videre.  
 > (If you descend that far, you will be able to see them.)
@@ -727,7 +727,7 @@
 - Within the request, *ad mentem aliorum me reducas* follows the order of *alla mente altrui mi rechi*. *Ad* governs the accusative *mentem*; *aliorum* (gen. masc. pl. of *alius*, used substantivally) expresses the possessive *altrui*. *Me* is the accusative object of *reducas*.
 
 > 90 Più non ti dico e più non ti rispondo.  
-> (no more do I tell you and no more do I answer you.)
+> (No more do I tell you and no more do I answer you.)
 
 > 90 Plus tibi non dico, et plus tibi non respondeo.  
 > (I will say no more to you, nor answer you further.)
@@ -744,7 +744,7 @@
 - *In obliquos* closely reproduces *in biechi*. *In* with the accusative marks the resulting state, and *obliquos* agrees with the understood *oculos*: the Latin retains the contrast between two adjectives rather than using an adverb for the direction of the gaze.
 
 > 92 Guardommi un poco, e poi chinò la testa:  
-> (he looked at me a little, and then bowed his head:)
+> (He looked at me a little, and then bowed his head:)
 
 > 92 Respexit me paullulum et postea demisit caput:  
 > (He looked at me briefly, then lowered his head;)
@@ -753,7 +753,7 @@
 - *Et postea demisit caput* follows *e poi chinò la testa* in order and construction. *Demisit* (3rd sg. perf. ind. act. of *demitto*) expresses lowering; *caput* (acc. neut. sg.) is its object, with neither article nor possessive.
 
 > 93 Cadde con essa al par degl'altri ciechi.  
-> (with it he fell level with the other blind ones.)
+> (With it he fell level with the other blind ones.)
 
 > 93 Et tendit infra ad paritatem aliorum cecorum.  
 > (And he goes down, level with the other blind ones.)
@@ -767,7 +767,7 @@
 > (And the guide said to me: He wakes no more)
 >
 > 95 Di qua dal suon dell'angelica tromba;  
-> (on this side of the sound of the angelic trumpet,)
+> (On this side of the sound of the angelic trumpet,)
 
 > 94 Et dux dixit ad me: Plus non excitatur  
 > (And my guide said to me: He will rise no more)
@@ -780,7 +780,7 @@
 - *Citra sonum* turns *di qua dal suon* into a single preposition governing the accusative singular of *sonus*. The spatial expression has temporal force: ‘before the sound’. *Angelice tube* renders *dell’angelica tromba* by a genitive dependent on *sonum*: both words are feminine genitive singular, with medieval *e* for *ae* in *angelicae tubae*. As in Italian, the modifier is an adjective, not a possessive noun.
 
 > 96 Quando vedrà lor nemica potestà,  
-> (when he will see the power hostile to them,)
+> (When he will see the power hostile to them,)
 
 > 96 Quando videbit inimicam potestatem,  
 > (When he sees the hostile power,)
@@ -788,13 +788,13 @@
 - *Quando videbit inimicam potestatem* keeps the temporal conjunction and the future indicative: *videbit* is 3rd sg. future active of *video*, with the same unexpressed singular subject as *excitatur*. *Inimicam* agrees with *potestatem* (acc. sg. of *potestas*), preserving the order of *nemica potestà*. There is no equivalent of *lor*: the Latin says ‘hostile’ without specifying ‘to them’.
 
 > 97 Che ciascun rivedrà la trista tomba,  
-> (for each will see again his sorrowful tomb,)
+> (For each will see again his sorrowful tomb,)
 >
 > 98 Ripiglierà sua carne e sua figura,  
-> (will take up again his flesh and his form,)
+> (Will take up again his flesh and his form,)
 >
 > 99 Udirà quel che in eterno rimbomba.  
-> (will hear that which resounds for eternity.)
+> (Will hear that which resounds for eternity.)
 
 > 97 Quilibet reperiet suam tristem tumbam,  
 > (Each will find his sorrowful tomb,)
@@ -813,10 +813,10 @@
 > (Thus we passed through the sorrowful mixture)
 >
 > 101 Dell'ombre e de la pioggia, a passi lenti,  
-> (of the shades and the rain, with slow steps,)
+> (Of the shades and the rain, with slow steps,)
 >
 > 102 Toccando un poco la vita futura:  
-> (touching a little on the life to come:)
+> (Touching a little on the life to come:)
 
 > 100 Sic pertransivimus per turpem mixturam  
 > (Thus we passed through the foul mixture)
@@ -832,13 +832,13 @@
 - *Tangendo* looks like *toccando* but is specifically the ablative singular of the gerund of *tango*, used to express an action accompanying *pertransivimus*. It takes the direct object *vitam futuram*. Latin more usually favors a gerundive construction over a gerund with an accusative object; Serravalle’s choice preserves the Italian syntax. *Aliquantulum* is adverbial, ‘a little’, for *un poco*. *Futuram* agrees with *vitam* in the feminine accusative singular; it is the future participle of *sum* used adjectivally, ‘to come’.
 
 > 103 Allor diss'io: Maestro, esti tormenti  
-> (then I said: Master, these torments,)
+> (Then I said: Master, these torments,)
 >
 > 104 Crescerann'ei doppo la gran sententia,  
-> (will they increase after the great sentence,)
+> (Will they increase after the great sentence,)
 >
 > 105 O fien minori? o saran sì cocenti?  
-> (or will they be less? Or will they be as searing?)
+> (Or will they be less? Or will they be as searing?)
 
 > 103 Quare ego dixi: Magister, illa tormenta  
 > (Wherefore I said: Master, these torments,)
@@ -860,10 +860,10 @@
 > (Whereupon he to me: Return to your science,)
 >
 > 107 Che vuol, quanto la cosa è più perfecta,  
-> (which holds that the more perfect a thing is,)
+> (Which holds that the more perfect a thing is,)
 >
 > 108 Più senta 'l bene, e così la doglentia.  
-> (the more it feels the good, and likewise the pain.)
+> (The more it feels the good, and likewise the pain.)
 
 > 106 Et ipse ad me: Redeas ad tuam scientiam,  
 > (And he said to me: Return to your knowledge,)
@@ -884,10 +884,10 @@
 > (Although these accursed people)
 >
 > 110 In vera perfection già mai non vada,  
-> (never attain true perfection,)
+> (Never attain true perfection,)
 >
 > 111 Di là più, che di qua, esser aspecta.  
-> (they expect to be more so on that side than on this.)
+> (They expect to be more so on that side than on this.)
 
 > 109 Posito quod ista gens maledicta  
 > (Although this accursed people)
@@ -906,7 +906,7 @@
 > (We went round along that road,)
 >
 > 113 Parlando più assai ch'io non ridico:  
-> (speaking far more than I retell:)
+> (Speaking far more than I retell:)
 
 > 112 Nos circuivimus rotunde illam stratam,  
 > (We circled around that road,)
@@ -919,10 +919,10 @@
 - *Multo plura* gives *più assai* the order ‘by much more’: *multo* is ablative of degree of difference, and *plura* is the substantivized neuter accusative plural comparative of *multus*, ‘more things’, the object of *loquendo*. *Quam refero* renders *ch’io non ridico*: *quam* introduces the comparison, *refero* (1st sg. pres. ind. act.) needs no expressed *io*, and the Italian comparative *non* is not carried over as a negation.
 
 > 114 Venimmo al punto dove si digrada:  
-> (we came to the point where the way goes down:)
+> (We came to the point where the way goes down:)
 >
 > 115 Quivi trovammo Pluto el gran nimico.  
-> (there we found Plutus, the great enemy.)
+> (There we found Plutus, the great enemy.)
 
 > 114 Venimus ad punctum ubi degradatur:  
 > (We came to the point where the path descends;)

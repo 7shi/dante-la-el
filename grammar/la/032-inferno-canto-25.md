@@ -334,7 +334,7 @@
 > (As it is wont to come about by some chance,)
 >
 > 42 Sì che nomar l'un l'altro convenecte,  
-> (so that one had to name the other,)
+> (So that one had to name the other,)
 
 > 40 Ego ipsos non cognoscebam; sed sequutum est,  
 > (I did not know them; but it happened,)

@@ -6,10 +6,10 @@
 > (When he who illumines all the world)
 >
 > 2 Dell'emisperio nostro si descende,  
-> (descends from our hemisphere,)
+> (Descends from our hemisphere,)
 >
 > 3 Che 'l giorno d'ogni parte si consuma,  
-> (so that the day on every side is spent,)
+> (So that the day on every side is spent,)
 
 > 1 Quando ille qui totum mundum illuminat  
 > (When he who illumines the whole world)
@@ -25,13 +25,13 @@
 - *Ex quo* ‘as a result of which’ makes explicit the connection expressed by *che*: *quo* is ablative neuter singular after *ex*, referring to the preceding event. *Dies* (nom. sg.) is the subject of *consumitur* (3rd sg. pres. ind. pass. of *consumo*); the Latin passive replaces *si consuma*. *Ab omni parte*, with the ablative singular, closely follows *d'ogni parte* as an expression of place, not of agency.
 
 > 4 Lo ciel, che sol di lui prima s'accende,  
-> (the sky, which first is kindled by him alone,)
+> (The sky, which first is kindled by him alone,)
 >
 > 5 Subitamente si rifà parvente  
-> (suddenly becomes visible again)
+> (Suddenly becomes visible again)
 >
 > 6 Per molte luci, in che una risplende.  
-> (through many lights, in which one shines.)
+> (Through many lights, in which one shines.)
 
 > 4 Celum, quod primo solum de eo accenditur,  
 > (Heaven, which first is lit only by him,)
@@ -55,10 +55,10 @@
 - *Et iste actus celi michi venit in mentem* follows *E quest'acto del ciel mi venne a mente* almost word for word. *Iste* agrees with *actus* (nom. masc. sg., fourth declension) and has the force of *questo* ‘this’; *celi* (classical *caeli*) is the dependent genitive. *Michi*, the medieval spelling of *mihi*, is the dative of the person to whom the thought occurs. *Venit* is here 3rd sg. **perfect** ind. act. of *venio*, as *venne* shows; without a mark of vowel length it looks like the present. The idiom *in mentem venire* takes *in* with the accusative, where Italian has *a mente*.
 
 > 8 Com 'l segno del mondo e de' suoi duci  
-> (when the ensign of the world and of its leaders)
+> (When the ensign of the world and of its leaders)
 >
 > 9 Nel benedecto rostro fu tacente;  
-> (in its blessed beak fell silent;)
+> (In its blessed beak fell silent;)
 
 > 8 Statim quod signum mundi et suorum ducum  
 > (As soon as the sign of the world and its rulers)
@@ -70,13 +70,13 @@
 - *In benedicto rostro* keeps *nel benedecto rostro* before the verb. *Rostro* is ablative singular after locative *in*; *benedicto* is the agreeing perfect passive participle of *benedico*, used adjectivally. *Fuit tacens* reproduces *fu tacente*: *fuit* is 3rd sg. perf. ind. of *sum*, and *tacens* is the present active participle of *taceo*, nominative neuter singular in agreement with *signum*. The construction predicates silence of the subject, literally ‘was silent’; it is not a passive perfect.
 
 > 10 Però che tutte quelle vive luci,  
-> (for all those living lights,)
+> (For all those living lights,)
 >
 > 11 Vie più lucenti, cominciaron canti  
-> (far more luminous, began songs)
+> (Far more luminous, began songs)
 >
 > 12 Da mia memoria labili e caduci.  
-> (that slip and fall from my memory.)
+> (That slip and fall from my memory.)
 
 > 10 Eo quia omnes ille vive luces,  
 > (For all those living lights,)
@@ -98,10 +98,10 @@
 > (O sweet love, who cloak yourself in smiles,)
 >
 > 14 Quanto parevi ardente in quei favilli,  
-> (how ardent you appeared in those sparks,)
+> (How ardent you appeared in those sparks,)
 >
 > 15 Ch'avevan spirto sol di pensier sancti!  
-> (which had breath only of holy thoughts!)
+> (Which had breath only of holy thoughts!)
 
 > 13 O dulcis amor, qui de risu te ammantas,  
 > (O sweet love, who cloak yourself in joy,)
@@ -122,10 +122,10 @@
 > (After the clear and lustrous gems,)
 >
 > 17 Ond' io vidi ingemmato el sexto lume,  
-> (with which I saw the sixth light bejeweled,)
+> (With which I saw the sixth light bejeweled,)
 >
 > 18 Poser silentio agl' angelici squilli,  
-> (put their angelic peals to silence,)
+> (Put their angelic peals to silence,)
 
 > 16 Postquam clari et lucidi lapilli,  
 > (After the bright and shining stones,)
@@ -151,10 +151,10 @@
 - *Unum murmur fluminis* replaces *el mormorar d’un fiume*. The Italian substantivized infinitive *mormorar* becomes the noun *murmur*, neuter accusative singular as object of *audire*. The marking of definiteness shifts: *unum* agrees with *murmur*, with the article-like force ‘a murmur’ where Italian has *el mormorar*; *fluminis*, genitive singular of *flumen*, renders *d’un fiume* without an article.
 
 > 20 Che scende chiaro giù di pietra in pietra,  
-> (that descends clear down from stone to stone,)
+> (That descends clear down from stone to stone,)
 >
 > 21 Mostrando l'ubertà del suo chacume.  
-> (showing the abundance of its mountain height.)
+> (Showing the abundance of its mountain height.)
 
 > 20 Quod descendit clarum infra de petra in petram,  
 > (That descends clear, down from stone to stone,)
@@ -174,10 +174,10 @@
 > (And as sound at the neck of the cithara)
 >
 > 23 Prende sua forma, e sì com' al pertugio  
-> (takes its form, and just as at the opening)
+> (Takes its form, and just as at the opening)
 >
 > 24 De la sampogna vento che penetra,  
-> (of the pipe the wind that enters does,)
+> (Of the pipe the wind that enters does,)
 
 > 22 Et sicut sonus ad collum cithare  
 > (And as a sound at the neck of a lyre)
@@ -195,13 +195,13 @@
 - *Ventus qui penetrat* keeps *vento che penetra* after the phrase locating it. *Ventus* is the nominative subject of the second comparison, whose main verb is understood from *apprehendit*; *qui* is masculine nominative singular, agreeing with *ventus* and serving as subject of *penetrat* (3rd sg. present indicative active of *penetro*), here used without an object, ‘enters’.
 
 > 25 Così, rimosso d'aspettar indugio,  
-> (so, delay of waiting removed,)
+> (So, delay of waiting removed,)
 >
 > 26 Quel mormorar dell'Aquila salissi  
-> (that murmuring of the Eagle rose)
+> (That murmuring of the Eagle rose)
 >
 > 27 Su per lo collo, come fusse bugio.  
-> (up through its neck, as if it were hollow.)
+> (Up through its neck, as if it were hollow.)
 
 > 25 Sic, remotum ab expectando dilationem,  
 > (So, far from waiting for any delay,)
@@ -222,7 +222,7 @@
 > (It became a voice there, and thence issued)
 >
 > 29 Per lo suo becho in forma di parole,  
-> (through its beak in the form of words)
+> (Through its beak in the form of words)
 
 > 28 Factum fuit vox ibi, et inde exivit  
 > (A voice was formed there, and from there it came forth)
@@ -236,7 +236,7 @@
 - *In formam verborum* renders *in forma di parole*. With *exivit*, the accusative *formam* presents the form as what the utterance issues into, rather than simply describing it by *in* with the ablative. *Verborum* (gen. pl. of *verbum*) replaces *di parole*.
 
 > 30 Quali aspectava el cuor ov'io le scripsi.  
-> (such as the heart in which I wrote them awaited.)
+> (Such as the heart in which I wrote them awaited.)
 
 > 30 Qualia expectabat cor ubi ego illa scripsi.  
 > (Such as the heart awaited, where I wrote them.)
@@ -250,10 +250,10 @@
 > (The part in me that sees and endures the sun)
 >
 > 32 Nell'aquile mortali, incominciommi,  
-> (in mortal eagles, it began to tell me,)
+> (In mortal eagles, it began to tell me,)
 >
 > 33 Hor fisamente riguardar si vuole;  
-> (must now be looked at steadily;)
+> (Must now be looked at steadily;)
 
 > 31 Pars in me, que videt et patitur solem  
 > (The part in me that sees and endures the sun)
@@ -270,13 +270,13 @@
 - Translation note: The translation of the Latin at 32, “Through mortal eyes,” misreads *aquilam mortalem*, ‘a mortal eagle’. At 33, “Now you must gaze intently” makes the beholder the subject; in the Latin it is *pars* that is to be looked at.
 
 > 34 Perchè de' fuochi, ond'io figura fommi,  
-> (because of the fires from which I form my figure,)
+> (Because of the fires from which I form my figure,)
 >
 > 35 Quelli, onde l'ochio in testa mi scintilla,  
-> (those from which the eye in my head sparkles)
+> (Those from which the eye in my head sparkles)
 >
 > 36 Ei di tutti lor gradi son li sommi.  
-> (they are the highest of all their ranks.)
+> (They are the highest of all their ranks.)
 
 > 34 Quia de ignibus, unde ego figura efficior,  
 > (For among the spirits from whom my figure is formed,)
@@ -296,10 +296,10 @@
 > (He who shines in the middle as the pupil)
 >
 > 38 Fu el cantor dello Spirito Santo.  
-> (was the singer of the Holy Spirit,)
+> (Was the singer of the Holy Spirit,)
 >
 > 39 Che l'archa transmutò di villa in villa:  
-> (who moved the ark from town to town:)
+> (Who moved the ark from town to town:)
 
 > 37 Ille qui lucet in medio pro pupilla,  
 > (He who shines in the middle as the pupil)
@@ -315,13 +315,13 @@
 - *Qui* makes the singer the masculine nominative subject of the next relative clause. *Archam transtulit* retains the object-before-verb order of *l’archa transmutò*: *archam* is the accusative singular of *arca*, with the *ch* spelling also found in the Italian; *transtulit* is the third-person singular perfect indicative active of *transfero*, ‘carried across, transferred’. *De villa in villam* closely follows *di villa in villa*, but the identical Italian noun forms become distinct Latin cases: ablative of departure after *de*, accusative of destination after *in*.
 
 > 40 Hora conosce el merto del suo canto,  
-> (now he knows the merit of his song,)
+> (Now he knows the merit of his song,)
 >
 > 41 In quanto effecto fu del suo consiglo,  
-> (insofar as it was the effect of his own counsel,)
+> (Insofar as it was the effect of his own counsel,)
 >
 > 42 Per lo remunerar, ch'è altrettanto.  
-> (by the recompense, which is as great.)
+> (By the recompense, which is as great.)
 
 > 40 Nunc cognoscit meritum sui cantus,  
 > (Now he knows the merit of his song,)
@@ -342,10 +342,10 @@
 > (Of the five who make a circle along the brow,)
 >
 > 44 Colui che più al becho mi s'accosta,  
-> (he who comes nearest my beak)
+> (He who comes nearest my beak)
 >
 > 45 La poverella consolò del figlo:  
-> (consoled the poor woman for her son:)
+> (Consoled the poor woman for her son:)
 
 > 43 De quinque, qui michi faciunt circulum per supercilium,  
 > (Of the five who form a circle around my brow,)
@@ -362,13 +362,13 @@
 - *Viduam* (accusative singular of *vidua*) interprets *la poverella* as ‘the widow’, rather than reproducing the adjective or its diminutive. Where Italian places *consolò* between *la poverella* and *del figlo*, Latin places *consolatus est* between *viduam* and *de filio*. This is the 3rd singular perfect indicative of the deponent *consolor*: *consolatus* agrees with *ille* in the masculine nominative singular, but the verb is active in meaning and takes *viduam* as its object. *De* with the ablative *filio* keeps the Italian construction, ‘concerning her son’.
 
 > 46 Hora cognosce quanto caro costa  
-> (now he knows how dearly it costs)
+> (Now he knows how dearly it costs)
 >
 > 47 Non seguir Chrysto, per l'experientia  
-> (not to follow Christ, by the experience)
+> (Not to follow Christ, by the experience)
 >
 > 48 Di questa dolce vita e della opposta.  
-> (of this sweet life and of its opposite.)
+> (Of this sweet life and of its opposite.)
 
 > 46 Nunc cognoscit quantum carum constat  
 > (Now he knows the great price of)
@@ -387,10 +387,10 @@
 > (And he who follows on the circumference)
 >
 > 50 Di che ragiono, per l'arco superno,  
-> (of which I speak, along the upper arc,)
+> (Of which I speak, along the upper arc,)
 >
 > 51 Morte indugiò per vera penitentia:  
-> (delayed death by true repentance:)
+> (Delayed death by true repentance:)
 
 > 49 Et ille qui sequitur in circumferentia,  
 > (And he who follows along the circumference,)
@@ -407,13 +407,13 @@
 - *Mortem distulit per veram penitentiam* preserves the order of *Morte indugiò per vera penitentia*. *Mortem* (accusative singular of *mors*) is the fronted object of *distulit*, the 3rd singular perfect indicative active of *differo*, ‘put off’. *Per* with the accusative expresses means, as in Italian; *veram* agrees with *penitentiam* (medieval spelling of *paenitentiam*).
 
 > 52 Hora conosce che 'l iudicio eterno  
-> (now he knows that the eternal judgment)
+> (Now he knows that the eternal judgment)
 >
 > 53 Non si transmuta, quando degno preco  
-> (does not change when a worthy prayer)
+> (Does not change when a worthy prayer)
 >
 > 54 Fa crastino laggiù dell'hodierno.  
-> (makes a tomorrow down there of today.)
+> (Makes a tomorrow down there of today.)
 
 > 52 Nunc cognoscit quod iudicium eternum  
 > (Now he knows that eternal judgment)
@@ -435,10 +435,10 @@
 > (The next who follows, with the laws, with me,)
 >
 > 56 Sotto buon'intention che fe' mal fructo,  
-> (with a good intention that bore bad fruit,)
+> (With a good intention that bore bad fruit,)
 >
 > 57 Per ceder al Pastor si fece Greco:  
-> (to yield to the Shepherd made himself Greek:)
+> (To yield to the Shepherd made himself Greek:)
 
 > 55 Alius qui sequitur, cum legibus, mecum,  
 > (The next, who follows, with the laws, with me,)
@@ -456,13 +456,13 @@
 - *Se fecit Grecum* keeps the reflexive and the perfect of *facio* for *si fece*. *Se* is the accusative object and *Grecum* its predicate accusative, masculine singular: ‘made himself Greek’. *Grecum* has medieval *e* for *ae* in *Graecum*.
 
 > 58 Hora cognosce come 'l mal, deducto  
-> (now he knows how the evil derived)
+> (Now he knows how the evil derived)
 >
 > 59 Dal suo ben operar, non gl'è nocivo,  
-> (from his good doing does not harm him,)
+> (From his good doing does not harm him,)
 >
 > 60 Avegna che sia 'l mondo indi destructo.  
-> (although the world is thereby destroyed.)
+> (Although the world is thereby destroyed.)
 
 > 58 Nunc cognoscit quomodo malum, deductum  
 > (Now he knows how the evil that arose)
@@ -482,10 +482,10 @@
 > (And he whom you see on the descending arc)
 >
 > 62 Guiglelmo fu, cui quella terra plora  
-> (was William, whom that land mourns)
+> (Was William, whom that land mourns)
 >
 > 63 Che piange Karlo e Federigo vivo:  
-> (which bewails Charles and the living Frederick:)
+> (Which bewails Charles and the living Frederick:)
 
 > 61 Et ille, quem vides in arcu declivi,  
 > (And he whom you see on the descending arc)
@@ -502,13 +502,13 @@
 - Translation note: The Latin translation’s “Though it weeps” misreads *Que*: this is a relative clause, ‘which bewails’, not a concessive clause.
 
 > 64 Hora cognosce come s'innamora  
-> (now he knows how enamored is)
+> (Now he knows how enamored is)
 >
 > 65 Lo ciel del giusto rege, et al sembiante  
-> (heaven of the just king, and by the appearance)
+> (Heaven of the just king, and by the appearance)
 >
 > 66 Del suo fulgor lo fa veder ancora.  
-> (of his splendor he makes it seen as well.)
+> (Of his splendor he makes it seen as well.)
 
 > 64 Nunc cognoscit quomodo amore capitur  
 > (Now he knows how love takes hold)
@@ -530,10 +530,10 @@
 > (Who would believe down in the erring world)
 >
 > 68 Che Rypheo Troyano in questo tondo  
-> (that Ripheus the Trojan in this circle)
+> (That Ripheus the Trojan in this circle)
 >
 > 69 Fusse la quinta de le luci sancte?  
-> (was the fifth of the holy lights?)
+> (Was the fifth of the holy lights?)
 
 > 67 Quis crederet infra in mundo erranti,  
 > (Who would believe in the wandering world below)
@@ -552,10 +552,10 @@
 > (Now he knows much of what the world)
 >
 > 71 Veder non può de la divina gratia,  
-> (cannot see of divine grace,)
+> (Cannot see of divine grace,)
 >
 > 72 Benchè sua vista non discerna 'l fondo.  
-> (though his sight does not discern the bottom.)
+> (Though his sight does not discern the bottom.)
 
 > 70 Nunc cognoscit satis de illo quod mundus  
 > (Now he knows much of what the world)
@@ -575,10 +575,10 @@
 > (Like a little lark that ranges in the air,)
 >
 > 74 Prima cantando, e poi tace contenta  
-> (first singing, and then falls silent, content)
+> (First singing, and then falls silent, content)
 >
 > 75 Per l'ultima letitia che la satia;  
-> (with the utmost gladness that sates it;)
+> (With the utmost gladness that sates it;)
 
 > 73 Qualis alaudecta que in aiere spatiatur  
 > (Like a little lark that ranges in the air,)
@@ -594,13 +594,13 @@
 - *De ultima dulcedine* replaces *Per l’ultima letitia*: *de* with the ablative gives the ground of *contenta*, and *dulcedo* substitutes ‘sweetness, delight’ for *letitia*. In *que illam satiat*, *que* is again nominative feminine singular, this time referring to *dulcedine*. *Illam* is accusative feminine singular, referring back to the bird like the object clitic *la*; *satiat* is 3rd sg. pres. ind. act. of *satio*.
 
 > 76 Tal mi sembiò l'ymago della 'mprenta  
-> (such seemed to me the image of the imprint)
+> (Such seemed to me the image of the imprint)
 >
 > 77 Dell'eterno piacer, al cui desio  
-> (of the eternal pleasure, at whose desire)
+> (Of the eternal pleasure, at whose desire)
 >
 > 78 Ciascuna cosa, quale ell'è, diventa.  
-> (each thing becomes what it is.)
+> (Each thing becomes what it is.)
 
 > 76 Talis michi se assimilavit ymago impressionis  
 > (Such seemed to me the image of the imprint)
@@ -622,7 +622,7 @@
 > (And although I was to my doubt)
 >
 > 80 Lì quasi vetro al color che 'l veste,  
-> (there as glass to the color that clothes it,)
+> (There as glass to the color that clothes it,)
 
 > 79 Et quamquam esset dubitare meum  
 > (And although my doubt was)
@@ -635,7 +635,7 @@
 - *Colori* (dat. sg. of *color*) retains the relation expressed by *al color*. In *qui ipsum vestit*, *qui* is masculine singular because its antecedent is *colori*, but nominative because it is the subject of *vestit* (3rd sg. pres. ind. act. of *vestio*). *Ipsum*, neuter accusative singular referring to *vitrum*, makes explicit the object expressed by *’l* in *che ’l veste*.
 
 > 81 Tempo tacendo aspectar non patio;  
-> (it did not suffer me to wait in silence for a time;)
+> (It did not suffer me to wait in silence for a time;)
 
 > 81 Tempus expectare tacendo non est passum;  
 > (It could not bear to await the time in silence;)
@@ -644,10 +644,10 @@
 - *Non est passum* renders *non patio*. It is the third-person singular perfect indicative of the deponent *patior*, passive in form but active in sense, ‘did not suffer’. The participle *passum* is neuter singular: the subject, *dubitare meum*, already explicit in the Latin concessive clause, continues as subject here. *Expectare* depends on *non est passum*.
 
 > 82 Ma de la bocha: Che cose son queste?  
-> (but from the mouth, What things are these?)
+> (But from the mouth, What things are these?)
 >
 > 83 Mi pinse co' la forza del suo peso;  
-> (it thrust out of me with the force of its weight;)
+> (It thrust out of me with the force of its weight;)
 
 > 82 Sed de ore: Que res sunt iste?  
 > (But from the mouth: What are these things?)
@@ -660,7 +660,7 @@
 - *Cum vi sui ponderis* closely follows *co’ la forza del suo peso*, retaining *cum* with an ablative of means where Latin could use the ablative alone. *Vi* is the ablative singular of *vis*; *ponderis* is the genitive singular of *pondus*, dependent on *vi*. The reflexive possessive *sui* agrees with *ponderis* and refers the weight back to the subject.
 
 > 84 Perch'io di corruscar vidi gran feste.  
-> (whereupon I saw great rejoicing in flashes of light.)
+> (Whereupon I saw great rejoicing in flashes of light.)
 
 > 84 Ex quo ego coruscationum vidi grandia festa.  
 > (For I had seen a great display of flashes.)
@@ -673,10 +673,10 @@
 > (Then afterward, with its eye more brightly kindled,)
 >
 > 86 Lo benedecto segno mi rispose,  
-> (the blessed ensign answered me,)
+> (The blessed ensign answered me,)
 >
 > 87 Per non tenermi in ammirar sospeso:  
-> (so as not to keep me suspended in wonder:)
+> (So as not to keep me suspended in wonder:)
 
 > 85 Postmodum prope, cum oculo magis accenso,  
 > (Then, close by, with its eye more aflame,)
@@ -697,7 +697,7 @@
 > (I see that you believe these things)
 >
 > 89 Perch'io le dico, ma non vedi come;  
-> (because I say them, but you do not see how;)
+> (Because I say them, but you do not see how;)
 
 > 88 Ego video quod tu credis istas res,  
 > (I see that you believe these things)
@@ -710,7 +710,7 @@
 - *Sed non vides quomodo* follows *ma non vedi come*. *Vides* (2nd sg. pres. ind. act. of *video*) returns to the subject *tu*. Interrogative *quomodo* introduces an elliptical indirect question: neither text supplies a verb after ‘how’.
 
 > 90 Sì che, se non credute, sono ascose.  
-> (so that, if not believed, they are hidden.)
+> (So that, if not believed, they are hidden.)
 
 > 90 Ita quod, si creduntur, sunt absconse.  
 > (So, though believed, they remain hidden.)
@@ -725,10 +725,10 @@
 > (You do as one who a thing by name)
 >
 > 92 Apprende bene; ma la sua quiditate  
-> (apprehends well; but its quiddity)
+> (Apprehends well; but its quiddity)
 >
 > 93 Veder non puote, s'altri non la prome.  
-> (he cannot see unless another discloses it.)
+> (He cannot see unless another discloses it.)
 
 > 91 Facis sicut ille, qui rem per nomen  
 > (You are like one who a thing by its name)
@@ -748,10 +748,10 @@
 > (The kingdom of heaven suffers violence)
 >
 > 95 Da caldo amor, e da viva speranza,  
-> (from ardent love and from living hope,)
+> (From ardent love and from living hope,)
 >
 > 96 Che vince la divina volontate;  
-> (which conquers the divine will;)
+> (Which conquers the divine will;)
 
 > 94 Regnum celorum vim patitur  
 > (The kingdom of heaven suffers force)
@@ -768,7 +768,7 @@
 - Translation note: The Latin translation’s “Which overcome” treats the verb as plural; *que vincit* is singular, ‘which conquers’.
 
 > 97 Non a guisa che huom huomo sovranza,  
-> (not as one man overcomes another,)
+> (Not as one man overcomes another,)
 
 > 97 Non ad instar quo homo hominem superat,  
 > (Not as one man overcomes another,)
@@ -777,7 +777,7 @@
 - *Homo hominem superat* follows *huom huomo sovranza* in order while distinguishing subject and object by case: *homo* is nominative, *hominem* accusative singular of the same noun. *Superat* (3rd sg. pres. ind. act. of *supero*) takes the person overcome as its direct object.
 
 > 98 Ma vince lei, perchè vuol esser vinta,  
-> (but conquers it because it wills to be conquered,)
+> (But conquers it because it wills to be conquered,)
 
 > 98 Sed vincit eam, quia vult vinci,  
 > (But it overcomes her because she wills to be overcome,)
@@ -786,7 +786,7 @@
 - *Vult* (3rd sg. pres. ind. act. of *volo*) takes the present passive infinitive *vinci* from *vinco*. This single passive form renders *esser vinta*: unlike the Italian participle, the Latin infinitive carries no mark of gender.
 
 > 99 E vinta vince con sua benenanza.  
-> (and conquered, it conquers with its benevolence.)
+> (And conquered, it conquers with its benevolence.)
 
 > 99 Et victa vincit cum sua benignantia.  
 > (And, overcome, she overcomes through her goodness.)
@@ -798,10 +798,10 @@
 > (The first life of the brow and the fifth)
 >
 > 101 Ti fa maraviglar, perchè ne vedi  
-> (make you marvel, because with them you see)
+> (Make you marvel, because with them you see)
 >
 > 102 La region degl'angeli dipinta.  
-> (the region of the angels painted.)
+> (The region of the angels painted.)
 
 > 100 Prima vita supercilii et quinta  
 > (The first life of the brow and the fifth)
@@ -823,10 +823,10 @@
 > (From their bodies they did not depart, as you believe,)
 >
 > 104 Gentili, ma chrystiani, in ferma fede,  
-> (as pagans, but as Christians, in firm faith,)
+> (As pagans, but as Christians, in firm faith,)
 >
 > 105 Quel de'passuri, e quel de'passi piedi.  
-> (one in the feet that were to suffer, one in the feet that had suffered.)
+> (One in the feet that were to suffer, one in the feet that had suffered.)
 
 > 103 De corporibus suis non exiverunt, sicut credis,  
 > (They did not leave their bodies, as you believe,)
@@ -847,7 +847,7 @@
 > (For one from Hell, where one does not return)
 >
 > 107 Giamai a ben voler, tornò all'ossa:  
-> (ever to willing good, returned to its bones:)
+> (Ever to willing good, returned to its bones:)
 
 > 106 Quia una de Inferno, unde non reditur  
 > (For one soul from Hell, whence no one returns)
@@ -860,7 +860,7 @@
 - *Redivit ad ossa* renders *tornò all’ossa*. In contrast to impersonal present *reditur*, *redivit* is personal, 3rd sg. perfect indicative active of *redeo*, with *una* as subject; it is a medieval perfect form beside *rediit*. *Ossa* is the neuter accusative plural of *os*, ‘bone’; neither text expresses a possessive here.
 
 > 108 E ciò [a] divina speme fu mercede;  
-> (and this was a reward for divine hope;)
+> (And this was a reward for divine hope;)
 
 > 108 Et hoc vive spei fuit merces;  
 > (And this was the reward of living hope;)
@@ -869,10 +869,10 @@
 - *Vive spei* has *vive* for *vivae*, agreeing with singular *spei* (from *spes*). The phrase admits either a dative, ‘a reward to living hope’, corresponding to the manuscript’s *[a] divina speme*, or a genitive dependent on *merces*, ‘the reward of living hope’. The adjective points to a different reading: the Latin gives ‘living’, not the manuscript’s ‘divine’, and repeats that choice in the next line.
 
 > 109 Divina speme, che misse la possa  
-> (divine hope, which put the power)
+> (Divine hope, which put the power)
 >
 > 110 Ne' prieghi facti a Dio per suscitarla,  
-> (into the prayers made to God to raise it up,)
+> (Into the prayers made to God to raise it up,)
 
 > 109 Vive spei, que misit potentiam  
 > (Of living hope, which placed its power)
@@ -885,7 +885,7 @@
 - *Pro illa resuscitanda* recasts the purpose infinitive *per suscitarla*. *Pro* governs the ablative: the object pronoun *-la* becomes the feminine ablative singular *illa*, and *resuscitanda* is the agreeing gerundive of *resuscito*. The construction means ‘for her to be raised’, not that she is to do the raising.
 
 > 111 Sì che potesse sua vogla esser mossa.  
-> (so that its will might be moved.)
+> (So that its will might be moved.)
 
 > 111 Ita quod posset ad suam voluntatem esse mota.  
 > (So that her will might be moved.)
@@ -900,10 +900,10 @@
 > (The glorious soul of which we speak,)
 >
 > 113 Tornata ne la carne in che fu poco,  
-> (having returned to the flesh, in which it was but briefly,)
+> (Having returned to the flesh, in which it was but briefly,)
 >
 > 114 Credette in lui che poteva aiutarla;  
-> (believed in him who could help it;)
+> (Believed in him who could help it;)
 
 > 112 Anima gloriosa, unde loquitur,  
 > (The glorious soul of whom we speak,)
@@ -920,13 +920,13 @@
 - *Credidit* (3rd sg. perf. ind. act. of *credo*) renders *credette*. *In eum* follows *in lui*: this is the Christian Latin construction *credere in* with the accusative of the person believed in. *Qui* is nominative as subject of *poterat* (3rd sg. imperf. ind. of *possum*), corresponding to *che poteva*. *Adiuvare* is its complementary present active infinitive; *illam*, the separate feminine accusative object referring to *anima*, occupies the place of the enclitic *-la* in *aiutarla*.
 
 > 115 E credendo s'accese in tanto foco  
-> (and believing, it kindled into so great a fire)
+> (And believing, it kindled into so great a fire)
 >
 > 116 Di vero amor, che 'n la morte seconda  
-> (of true love that at its second death)
+> (Of true love that at its second death)
 >
 > 117 Fu degna di venir a questo loco.  
-> (it was worthy to come to this place.)
+> (It was worthy to come to this place.)
 
 > 115 Et credendo accensa fuit in tanto igne  
 > (And by believing it was kindled in such a fire)
@@ -945,10 +945,10 @@
 > (The other, through grace that from so deep)
 >
 > 119 Fontana stilla, che mai creatura  
-> (a fountain trickles that never did a creature)
+> (A fountain trickles that never did a creature)
 >
 > 120 Non pinse l'ochio infin a la prima onda,  
-> (press its eye as far as the first wave,)
+> (Press its eye as far as the first wave,)
 
 > 118 Alia, per gratiam que a tam profundo  
 > (The other, through grace that from so deep)
@@ -965,7 +965,7 @@
 - Translation note: The Latin translation’s “ever any creature / Has not plunged” misplaces the scope of the negative. The clause means ‘no creature has ever thrust its eye as far as the first wave’.
 
 > 121 Tutto suo amor laggiù pose a drictura;  
-> (set all his love down there on righteousness;)
+> (Set all his love down there on righteousness;)
 
 > 121 Totum suum amorem posuit infra ad rectitudinem;  
 > (Set all his love below on righteousness;)
@@ -974,10 +974,10 @@
 - *Ad rectitudinem* renders *a drictura*: Serravalle understands *drictura* as the noun ‘righteousness’ toward which the love is directed, and keeps the prepositional construction with *ad* and the accusative.
 
 > 122 Perchè di gratia in gratia Dio gl'aperse  
-> (wherefore from grace to grace God opened for him)
+> (Wherefore from grace to grace God opened for him)
 >
 > 123 L'ochio a la nostra redention futura:  
-> (the eye to our redemption yet to come:)
+> (The eye to our redemption yet to come:)
 
 > 122 Ex quo de gratia in gratiam Deus aperuit  
 > (Wherefore, from grace to grace, God opened)
@@ -989,7 +989,7 @@
 - *Deus aperuit* keeps the order of *Dio gl’aperse*: *Deus* is nominative and *aperuit* is 3rd sg. perf. ind. act. of *aperio*. There is no Latin counterpart to the dative *gl’* ‘for him’; the possessor of the following accusative object *oculum* is left implicit. *Ad nostram redentionem futuram* follows *a la nostra redention futura*, with *ad* and the accusative. *Redentionem* reflects the Italian form rather than the usual Latin spelling *redemptionem*; *futuram*, the future participle of *sum* used adjectivally, agrees with it, as does *nostram*.
 
 > 124 Onde credette in quella, e non sofferse  
-> (whereupon he believed in it, and did not endure)
+> (Whereupon he believed in it, and did not endure)
 
 > 124 Unde credidit in illam, et non sustulit  
 > (And he believed in it, and could not bear)
@@ -998,10 +998,10 @@
 - Translation note: The Latin translation’s “And he believed” leaves out the inferential force of *unde*: the belief follows from what precedes.
 
 > 125 Da indi el puzzo più del Paganesmo,  
-> (from then on the stench of paganism any longer,)
+> (From then on the stench of paganism any longer,)
 >
 > 126 E riprendenne le genti perverse.  
-> (and for it he rebuked the perverse peoples.)
+> (And for it he rebuked the perverse peoples.)
 
 > 125 Ab inde putredinem plus Paganismi,  
 > (From then on the stench of paganism any longer,)
@@ -1019,10 +1019,10 @@
 > (Those three ladies served him for baptism)
 >
 > 128 Che tu vedesti da la dextra rota,  
-> (whom you saw at the right wheel,)
+> (Whom you saw at the right wheel,)
 >
 > 129 Dinanzi al baptezar più d'un millesmo.  
-> (before baptism by more than a thousand years.)
+> (Before baptism by more than a thousand years.)
 
 > 127 Ille tres domine fuerunt sibi pro baptismate,  
 > (Those three ladies were his baptism,)
@@ -1042,10 +1042,10 @@
 > (O predestination, how remote)
 >
 > 131 È la radice tua da quelli aspecti,  
-> (is your root from those gazes)
+> (Is your root from those gazes)
 >
 > 132 Che la prima cagion non veggion tota!  
-> (that do not see the First Cause entire!)
+> (That do not see the First Cause entire!)
 
 > 130 O predestinatio, quantum remota  
 > (O predestination, how far removed)
@@ -1064,10 +1064,10 @@
 > (And you, O mortals, hold yourselves back)
 >
 > 134 A giudicar; chè noi, che Dio vedemo,  
-> (from judging; for we, who see God,)
+> (From judging; for we, who see God,)
 >
 > 135 Non conosciamo ancor tutti gl'electi;  
-> (do not yet know all the elect;)
+> (Do not yet know all the elect;)
 
 > 133 Et vos, mortales, teneatis vos strictos  
 > (And you, mortals, restrain yourselves)
@@ -1084,13 +1084,13 @@
 - *Non cognoscimus adhuc omnes electos* otherwise follows *Non conosciamo ancor tutti gl'electi* in order. *Cognoscimus* is 1st pl. present indicative active of *cognosco*; *adhuc* under the negation renders *ancor*, ‘yet’. *Electos*, the perfect passive participle of *eligo*, is used substantivally in the masculine accusative plural, with *omnes* agreeing and no equivalent required for *gl’*.
 
 > 136 Et ènne dolce così facto scemo,  
-> (and sweet to us is such a lack,)
+> (And sweet to us is such a lack,)
 >
 > 137 Perche 'l ben nostro in questo ben s'affina,  
-> (because our good in this good is perfected,)
+> (Because our good in this good is perfected,)
 >
 > 138 Che quel che vuole Dio e noi volemo.  
-> (that what God wills we too will.)
+> (That what God wills we too will.)
 
 > 136 Et nobis est dulcis talis diminutio,  
 > (And such a lack is sweet to us,)
@@ -1111,10 +1111,10 @@
 > (Thus by that divine image,)
 >
 > 140 Per farmi chiara la mia corta vista,  
-> (to make my short sight clear,)
+> (To make my short sight clear,)
 >
 > 141 Data mi fu suave medicina.  
-> (sweet medicine was given me.)
+> (Sweet medicine was given me.)
 
 > 139 Sic ab illa ymagine divina,  
 > (Thus from that divine image,)
@@ -1134,10 +1134,10 @@
 > (And as for a good singer a good cithara player)
 >
 > 143 Fa seguitar lo guizzo de la corda,  
-> (makes the quiver of the string follow,)
+> (Makes the quiver of the string follow,)
 >
 > 144 In che più di piacer lo canto acquista;  
-> (whereby the song gains more delight;)
+> (Whereby the song gains more delight;)
 
 > 142 Et sicut bonus cantor, bonus citharista,  
 > (And as, for a good singer, a good lyrist)
@@ -1155,10 +1155,10 @@
 - Translation note: The Latin translation’s “most delight” misreads comparative *plus*: the song gains ‘more delight’.
 
 > 145 Sì, mentre che parlo, sì mi ricorda  
-> (so, while it spoke, thus I remember)
+> (So, while it spoke, thus I remember)
 >
 > 146 Ch'io vidi le due luci benedecte,  
-> (that I saw the two blessed lights,)
+> (That I saw the two blessed lights,)
 
 > 145 Sic, dum ego loquor, ego recordor  
 > (So, as it spoke, I remember)
@@ -1172,10 +1172,10 @@
 - *Vidi* is 1st sg. perf. ind. act. of *video*. Serravalle supplies *ibi*, ‘there’, without a counterpart in the Italian. *Duas luces benedictas* retains the numeral and following adjective of *le due luci benedecte* but not the article. All three Latin words are feminine accusative plural: the lights are seen and are the subject of the infinitive *movere* in line 148.
 
 > 147 Pur come batter d'ochi si concorda,  
-> (just as the blinking of eyes is in accord,)
+> (Just as the blinking of eyes is in accord,)
 >
 > 148 Con le parole muover le fiammette.  
-> (move their little flames with the words.)
+> (Move their little flames with the words.)
 
 > 147 Eo modo sicut motus oculorum concordat,  
 > (In the way the blinking of eyes moves in harmony,)

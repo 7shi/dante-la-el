@@ -6,10 +6,10 @@
 > (At the hour when the day's heat can no)
 >
 > 2 Intepidar più 'l freddo de la luna,  
-> (longer warm the cold of the moon,)
+> (Longer warm the cold of the moon,)
 >
 > 3 Vinto da terra, o talhor dall'autumpno;  
-> (overcome by the earth, or at times by autumn;)
+> (Overcome by the earth, or at times by autumn;)
 
 > 1 In hora qua non potest calor diurnus  
 > (At the hour when the warmth of day cannot)
@@ -26,13 +26,13 @@
 - *Victus*, the perfect passive participle of *vinco*, is masculine nominative singular, agreeing with *calor* across the intervening line, just as *Vinto* agrees with *calor* in Italian. *A Terra* and *a Saturno* both have the ablative after *a*, corresponding to the two Italian phrases with *da*. *Aliquando* renders *talhor*, but *et* coordinates the phrases additively rather than alternatively as *o* does. *Saturno* reflects a reading ‘Saturn’, not this manuscript’s *autumpno*, ‘autumn’.
 
 > 4 Quand'e geomanti lor maggior fortuna  
-> (when geomancers their Greater Fortune)
+> (When geomancers their Greater Fortune)
 >
 > 5 Veggion in oriente, innanzi l'alba,  
-> (see in the east, before dawn,)
+> (See in the east, before dawn,)
 >
 > 6 Surger per via che poco li sta bruna;  
-> (rising by a way that stays dark for it but little;)
+> (Rising by a way that stays dark for it but little;)
 
 > 4 Quando geomantici eorum maiorem fortunam  
 > (When geomancers their greatest fortune)
@@ -50,13 +50,13 @@
 - *Per viam que* follows *per via che*: *per* governs accusative *viam*, but *que* (for *quae*, feminine nominative singular) is the subject of *durat*. *Durat* (3rd sg. present indicative active of *duro*) replaces *sta* in the sense ‘continues’; *bruna*, the same adjective as in Italian, is a feminine nominative singular predicate agreeing with *que*. *Modicum* is a neuter accusative used adverbially of duration, ‘for a little while’, for *poco*. The Italian dative *li* has no Latin counterpart.
 
 > 7 Mi venne in sogno una femmina balba,  
-> (there came to me in a dream a stammering woman,)
+> (There came to me in a dream a stammering woman,)
 >
 > 8 Negl'ochi guercia, e sopra'piè distorta,  
-> (cross-eyed, and crooked on her feet,)
+> (Cross-eyed, and crooked on her feet,)
 >
 > 9 Co'le man monche, e di colore scialba.  
-> (with maimed hands and pale in color.)
+> (With maimed hands and pale in color.)
 
 > 7 Michi apparuit in sompno una femina balbutiens,  
 > (A stammering woman came to me in a dream,)
@@ -80,7 +80,7 @@
 > (I gazed at her; and as the sun revives)
 >
 > 11 Le fredde membra che la nocte aggrava,  
-> (the cold limbs that the night weighs down,)
+> (The cold limbs that the night weighs down,)
 
 > 10 Ego illam respiciebam; et sicut sol confortat  
 > (I gazed at her; and as the sun revives)
@@ -93,16 +93,16 @@
 - *Frigida membra que nox aggravat* keeps the order of *Le fredde membra che la nocte aggrava*, without either article. *Frigida* agrees with *membra* (acc. pl. of the neuter *membrum*), the object of *confortat*. *Que*, written with *e* for *ae* in *quae*, is likewise neuter accusative plural: it takes its gender and number from *membra* but its case from its function as object of *aggravat*. *Nox* is the nominative subject; *aggravat* (3rd sg. present indicative active of *aggravo*) closely matches *aggrava*.
 
 > 12 Così lo sguardo mio li facea scorta  
-> (so my gaze made nimble for her)
+> (So my gaze made nimble for her)
 >
 > 13 La lingua, e poscia tutta la drizzava  
-> (her tongue, and then straightened her whole body)
+> (Her tongue, and then straightened her whole body)
 >
 > 14 In poco d'hora, e lo smarrito volto,  
-> (in little time, and her wan face,)
+> (In little time, and her wan face,)
 >
 > 15 Com'amor vuol, così lo colorava.  
-> (as love wills, so it colored.)
+> (As love wills, so it colored.)
 
 > 12 Ita videre meum faciebat scortam  
 > (So my gaze made nimble)
@@ -127,10 +127,10 @@
 > (And after she had her speech thus loosened,)
 >
 > 17 Cominciava cantar sì, che con pena  
-> (she began to sing so that with difficulty)
+> (She began to sing so that with difficulty)
 >
 > 18 Havria da lei mio intento rivolto.  
-> (would I have turned my attention from her.)
+> (Would I have turned my attention from her.)
 
 > 16 Postquam ipsa sermonem dissolverat,  
 > (After she had loosened her speech,)
@@ -150,10 +150,10 @@
 > (I am, she sang, I am a sweet siren,)
 >
 > 20 Ch'e marinari in mezzo mar dismago;  
-> (who lead sailors astray in mid-sea;)
+> (Who lead sailors astray in mid-sea;)
 >
 > 21 Tanto son di piacer ad udir piena.  
-> (so full am I of pleasure to the ear.)
+> (So full am I of pleasure to the ear.)
 
 > 19 Ego sum, cantabat, ego sum dulcis syrena,  
 > (I am, she sang, I am the sweet siren)
@@ -176,10 +176,10 @@
 > (I turned Ulysses, eager on his way,)
 >
 > 23 Al canto mio; e qual meco s'ausa  
-> (to my song; and whoever grows used to me)
+> (To my song; and whoever grows used to me)
 >
 > 24 Rado sen parte, sì 'n tutto l'appago.  
-> (seldom departs from me, so wholly do I satisfy him.)
+> (Seldom departs from me, so wholly do I satisfy him.)
 
 > 22 Ego revolvi Ulixem de suo itinere vagabundo  
 > (I turned Ulysses from his wandering course)
@@ -199,10 +199,10 @@
 > (Not yet was her mouth closed again,)
 >
 > 26 Quand'una donna apparve sancta e presta  
-> (when a lady appeared, holy and swift,)
+> (When a lady appeared, holy and swift,)
 >
 > 27 Lunghesso me per far colei confusa.  
-> (beside me to confound that woman.)
+> (Beside me to confound that woman.)
 
 > 25 Adhuc non erat os suum reclusum,  
 > (Her mouth was not yet closed)
@@ -227,10 +227,10 @@
 - *O Virgili, Virgili* retains the repeated address, with the vocative singular of *Virgilius*. In *que est ista?*, *que* is the medieval spelling of *quae* (*e* for *ae*), here feminine nominative singular and interrogative, not relative. Unlike Italian *chi*, it marks the gender of the person asked about; *ista*, likewise feminine nominative singular, is the demonstrative subject corresponding to *questa*.
 
 > 29 Fieramente dicea; et ei venia  
-> (she said fiercely; and he came)
+> (She said fiercely; and he came)
 >
 > 30 Con gl'ochi ficti pur in quella honesta.  
-> (with eyes fixed only on that noble lady.)
+> (With eyes fixed only on that noble lady.)
 
 > 29 Alta voce dicebam; et ipse veniebat  
 > (I cried aloud, while he came)
@@ -245,10 +245,10 @@
 > (He took the other and laid her open in front,)
 >
 > 32 Fendendo e drappi, e mostrandomi 'l ventre;  
-> (tearing the clothes and showing me her belly;)
+> (Tearing the clothes and showing me her belly;)
 >
 > 33 Quel mi sveglò col puzzo che n'uscia.  
-> (that woke me with the stench that came from it.)
+> (That woke me with the stench that came from it.)
 
 > 31 Aliam reprehendebat, et ante illam aperiebat  
 > (She seized the other, and tore open her front,)
@@ -280,7 +280,7 @@
 > (I heard him as though he were saying: Rise and come,)
 >
 > 36 Troviàn la porta per la qual tu entre.  
-> (let us find the gate by which you may enter.)
+> (Let us find the gate by which you may enter.)
 
 > 35 Et interdum quedam vox vocavit ac si diceret: Surge et veni,  
 > (And meanwhile a voice called, as if it said: Rise and come;)
@@ -296,7 +296,7 @@
 > (Up I rose, and all were already full)
 >
 > 38 Dell'alto dì e giron del sacro monte,  
-> (of the high daylight, the circles of the holy mountain,)
+> (Of the high daylight, the circles of the holy mountain,)
 
 > 37 Surrexi, et omnes erant iam pleni  
 > (I rose, and all were already full)
@@ -309,7 +309,7 @@
 - *Pleni* takes the genitive *alti diei* where Italian has *dell'alto dì*: *diei* is genitive singular of *dies*, with the agreeing *alti*. The second genitive, *sacri montis*, depends instead on *gyrones*. The medieval noun form *gyrones* closely reproduces *giron*, rather than using *gyri*, the nominative plural of *gyrus*.
 
 > 39 Et andavàn col sol nuovo a le reni.  
-> (and we went with the new sun at our backs.)
+> (And we went with the new sun at our backs.)
 
 > 39 Et ibamus cum sole novo apud renes.  
 > (And we walked with the new sun at our backs.)
@@ -320,10 +320,10 @@
 > (Following him, I bore my brow)
 >
 > 41 Come colui che l'ha di pensier carcha,  
-> (like one who has it laden with thought,)
+> (Like one who has it laden with thought,)
 >
 > 42 Che fa di sè un mezz'arco di ponte;  
-> (who makes of himself half an arch of a bridge;)
+> (Who makes of himself half an arch of a bridge;)
 
 > 40 Sequendo eum, portabam meam frontem  
 > (Following him, I carried my brow)
@@ -340,13 +340,13 @@
 - *Qui facit de se unum semiarcum pontis* retains the second relative *che*, again referring to *colui*. *Facit* is the third-person singular present indicative active of *facio*; *de se* closely follows *di sè*, with the reflexive in the ablative after *de*. *Unum* agrees with the accusative object *semiarcum* and serves much like the Italian indefinite article in *un mezz'arco*. The compound *semiarcum* incorporates *mezzo* into the noun, and the dependent genitive *pontis* renders *di ponte*.
 
 > 43 Quand' io udii: Venite, qui si varcha;  
-> (when I heard: Come, here one crosses;)
+> (When I heard: Come, here one crosses;)
 >
 > 44 Parlar in modo suave e benigno,  
-> (spoken in a manner sweet and kindly,)
+> (Spoken in a manner sweet and kindly,)
 >
 > 45 Qual non si sente in questa mortal marcha.  
-> (such as is not heard in this mortal realm.)
+> (Such as is not heard in this mortal realm.)
 
 > 43 Quando ego audivi: Venite, hac transitur;  
 > (When I heard: Come, this is the passage;)
@@ -368,10 +368,10 @@
 > (With wings spread that seemed a swan's,)
 >
 > 47 Volseci 'n su colui che sì parlonne,  
-> (he who thus spoke to us turned us upward,)
+> (He who thus spoke to us turned us upward,)
 >
 > 48 Tra due pareti del duro macigno.  
-> (between two walls of hard rock.)
+> (Between two walls of hard rock.)
 
 > 46 Cum alis apertis que apparebant cigni,  
 > (With wings spread, which seemed those of a swan,)
@@ -392,10 +392,10 @@
 > (He moved his feathers then and fanned us,)
 >
 > 50 Qui lugent affermando esser beati,  
-> (affirming those who mourn to be blessed,)
+> (Affirming those who mourn to be blessed,)
 >
 > 51 Ch'avran di consolar l'anime donne.  
-> (for their souls shall be mistresses of consolation.)
+> (For their souls shall be mistresses of consolation.)
 
 > 49 Movit pennas postea et ventilavit,  
 > (Then he moved his feathers and fanned,)
@@ -423,10 +423,10 @@
 - *Solum* is adverbial, ‘only’: it gives *pur* a restrictive sense rather than the continuative sense “keep” in the translation of the Italian. *Versus terram* follows the order of *in ver la terra*, with directional *versus* before its accusative rather than in its usual Classical position after it. *Respicis* (2nd sg. present indicative active of *respicio*) renders *guati*.
 
 > 53 La guida mia incominciò a dirmi,  
-> (my guide began to say to me,)
+> (My guide began to say to me,)
 >
 > 54 Poco amendue dall'angel sormontati.  
-> (when we had both climbed a little above the angel.)
+> (When we had both climbed a little above the angel.)
 
 > 53 Dux meus incepit michi dicere,  
 > (My guide began to say to me,)
@@ -442,10 +442,10 @@
 > (And I: With such misgiving does it make me go,)
 >
 > 56 Novella visïon ch'a sè mi piegha,  
-> (a new vision that bends me toward itself,)
+> (A new vision that bends me toward itself,)
 >
 > 57 Sì ch'io non posso dal pensar partirmi.  
-> (so that I cannot break away from thinking.)
+> (So that I cannot break away from thinking.)
 
 > 55 Et ego: Cum tanta suspicione facit me ire  
 > (And I replied: With such apprehension am I made to go)
@@ -468,7 +468,7 @@
 > (Did you see, he said, that ancient witch,)
 >
 > 59 Che sola sopra noi omai si piagne?  
-> (who alone above us is lamented henceforth?)
+> (Who alone above us is lamented henceforth?)
 
 > 58 Vidisti, dixit, illam antiquam stregam,  
 > (Have you seen, he said, that ancient witch)
@@ -499,10 +499,10 @@
 - After *et*, *percute* (2nd sg. present imperative active of *percutio*) renders *bacte*. *Calcanea*, neuter accusative plural of *calcaneum*, is its object, as *le calcagne* is of *bacte*; the Latin needs no article. *Ad terram* closely follows *a terra*, indicating what the heels are struck against.
 
 > 62 Gl'ochi rivolge al logero, che gira  
-> (turn your eyes to the lure that is spun)
+> (Turn your eyes to the lure that is spun)
 >
 > 63 Lo rege eterno colle rote magne.  
-> (by the eternal king with the great wheels.)
+> (By the eternal king with the great wheels.)
 
 > 62 Oculos revolve ad logorum, quod girat  
 > (Turn your eyes to the spheres that are turned)
@@ -518,10 +518,10 @@
 > (Like the falcon that first looks at its feet,)
 >
 > 65 Indi si volge al grido, e sè protende,  
-> (then turns at the cry and stretches forward,)
+> (Then turns at the cry and stretches forward,)
 >
 > 66 Per lo desio del pasto che là 'l tira;  
-> (for desire of the food that draws it there;)
+> (For desire of the food that draws it there;)
 
 > 64 Qualis falco qui prius ad pedes sibi respicit,  
 > (Like a falcon that first looks down at its feet,)
@@ -539,10 +539,10 @@
 - Translation note: The Latin translation’s “drawn there by its desire for food” loses the construction of the relative clause. Desire is the reason the falcon stretches forward; the food is what draws it there.
 
 > 67 Tal mi fec'io, e tal, quando si fende  
-> (such did I become, and thus, where it is cleft,)
+> (Such did I become, and thus, where it is cleft,)
 >
 > 68 La roccia per far via a chi va suso,  
-> (the rock, to make a way for him who goes up,)
+> (The rock, to make a way for him who goes up,)
 >
 > 69 N'andai infin ove 'l cerchiar si prende.  
 > (I went on as far as where the circling begins.)
@@ -578,7 +578,7 @@
 > (I saw people along it who were weeping,)
 >
 > 72 Giacendo in terra tutta volta in giuso.  
-> (lying on the ground, all turned face down.)
+> (Lying on the ground, all turned face down.)
 
 > 71 Vidi gentem per eum que plangebat,  
 > (I saw people throughout it weeping,)
@@ -604,7 +604,7 @@
 > (I heard them say with sighs so deep)
 >
 > 75 Che la parola a pena s'intendea.  
-> (that the words could scarcely be understood.)
+> (That the words could scarcely be understood.)
 
 > 74 Sensi dicere illos cum ita altis suspiriis,  
 > (I heard them say with such deep sighs)
@@ -620,10 +620,10 @@
 > (O chosen of God, whose sufferings)
 >
 > 77 E giustizia e speranza fa men duri,  
-> (both justice and hope make less hard,)
+> (Both justice and hope make less hard,)
 >
 > 78 Drizzate noi verso gl'alti saliri.  
-> (direct us toward the ascents on high.)
+> (Direct us toward the ascents on high.)
 
 > 76 O electi Dei, quorum sufferentias  
 > (O chosen of God, whose sufferings)
@@ -643,10 +643,10 @@
 > (If you come exempt from lying down,)
 >
 > 80 E volete trovar la via più tosto,  
-> (and wish to find the way more quickly,)
+> (And wish to find the way more quickly,)
 >
 > 81 Le vostre destre sian sempre di furi.  
-> (let your right sides be always to the outside.)
+> (Let your right sides be always to the outside.)
 
 > 79 Si vos venitis a iacere securi,  
 > (If you come free from lying down,)
@@ -669,10 +669,10 @@
 > (Thus the poet prayed, and thus an answer)
 >
 > 83 Poco dinanzi a noi ne fu; perch'io  
-> (was given us a little ahead of us; whereupon I)
+> (Was given us a little ahead of us; whereupon I)
 >
 > 84 Nel parlar avvisai l'altro nascosto;  
-> (discerned in the speech the rest that was hidden;)
+> (Discerned in the speech the rest that was hidden;)
 
 > 82 Sic rogavit poeta, et sic responsum  
 > (So the poet asked, and this answer)
@@ -689,13 +689,13 @@
 - *Avisavi* is the 1st sg. perfect indicative active of medieval *aviso*, closely reproducing *avvisai* in sense and form, but with single *v*. *Alium absconsum* is masculine accusative singular: *alium*, used substantivally, is the object of *avisavi*, and *absconsum* is the perfect passive participle of *abscondo*, agreeing with it. Where *l’altro nascosto* is rendered “the rest that was hidden,” the Latin takes *l’altro* personally, ‘another [person]’, not as the neuter *aliud* ‘something else’.
 
 > 85 E volsi gl'ochi agl'ochi al signor mio:  
-> (and I turned my eyes to my lord's eyes:)
+> (And I turned my eyes to my lord's eyes:)
 >
 > 86 Ond'elli m'assentì con lieto cenno  
-> (upon which he granted me with a cheerful nod)
+> (Upon which he granted me with a cheerful nod)
 >
 > 87 Ciò che chiedea la vista del desio.  
-> (what the look of my desire was asking.)
+> (What the look of my desire was asking.)
 
 > 85 Et volvi oculos ad oculos domini mei:  
 > (And I turned my eyes to my master's eyes,)
@@ -717,7 +717,7 @@
 > (I drew up over that creature)
 >
 > 90 Le cui parole pria notar mi fenno,  
-> (whose words had first made me take note,)
+> (Whose words had first made me take note,)
 
 > 88 Postquam ego potui facere ad sensum meum,  
 > (Once I could do as I wished,)
@@ -733,13 +733,13 @@
 - *Cuius verba* makes the possessor explicit by the genitive singular relative *cuius*, referring to *creaturam*. *Verba* is neuter nominative plural, the subject of *fecerunt* (3rd pl. perfect indicative active of *facio*). *Prius* is a comparative adverb rendering *pria*. The causative *notar mi fenno* is carried over as *notare me fecerunt*: *notare* is a present active infinitive, and the accusative *me* denotes the person made to act, hence the understood subject of *notare*, not its object.
 
 > 91 Dicendo: Spirto, in cui pianger matura  
-> (saying: Spirit, in whom weeping ripens)
+> (Saying: Spirit, in whom weeping ripens)
 >
 > 92 Quel senza'l qual a Dio tornar non puossi,  
-> (that without which one cannot return to God,)
+> (That without which one cannot return to God,)
 >
 > 93 Sosta un poco per me tuo'maggior cura.  
-> (pause a little for me in your greater care.)
+> (Pause a little for me in your greater care.)
 
 > 91 Dicendo: Spiritus, in quo plangere maturat  
 > (Saying: Spirit, in whom weeping brings to completion)
@@ -762,10 +762,10 @@
 > (Who you were, and why you have your backs turned)
 >
 > 95 In su, mi di', e se vuoi ch'io t'impetri  
-> (upward, tell me, and whether you wish me to obtain for you)
+> (Upward, tell me, and whether you wish me to obtain for you)
 >
 > 96 Cosa di là ond'io vivendo mossi.  
-> (anything from there, whence I set out alive.)
+> (Anything from there, whence I set out alive.)
 
 > 94 Qui fuisti, et quare versa habetis dorsa  
 > (Who you were, and why you have your backs turned)
@@ -786,10 +786,10 @@
 > (And he to me: Why our backs)
 >
 > 98 A sè rivolga 'l ciel, sappia; ma prima,  
-> (heaven turns toward itself, you shall know; but first,)
+> (Heaven turns toward itself, you shall know; but first,)
 >
 > 99 Scias quod ego fui successor Petri.  
-> (know that I was a successor of Peter.)
+> (Know that I was a successor of Peter.)
 
 > 97 Et ipse ad me: Quare nostra terga  
 > (And he answered me: Why our backs)
@@ -809,10 +809,10 @@
 > (Between Sestri and Chiavari flows down)
 >
 > 101 Una fiumana bella, e del suo nome  
-> (a fair river, and of its name)
+> (A fair river, and of its name)
 >
 > 102 Lo titol del mio sangue fa sua cima.  
-> (the title of my bloodline makes its crown.)
+> (The title of my bloodline makes its crown.)
 
 > 100 Intra Siestrum et Chiavarum se adimat  
 > (Between Sestri and Chiavari descends)
@@ -834,10 +834,10 @@
 > (For a month or little more I learned how)
 >
 > 104 Pesa 'l gran manto a chi del fango 'l guarda,  
-> (the great mantle weighs on him who keeps it from the mud,)
+> (The great mantle weighs on him who keeps it from the mud,)
 >
 > 105 Che piuma sembran tutte l'altre some.  
-> (so that all other burdens seem a feather.)
+> (So that all other burdens seem a feather.)
 
 > 103 Uno mense et paulo plus probavi ego sicut  
 > (For a month or a little more I learned how)
@@ -867,10 +867,10 @@
 - *Heu michi* resolves *oimè* into an interjection and a dative, ‘alas for me’. *Michi* is a common medieval spelling of *mihi*, the dative singular of *ego*.
 
 > 107 Ma, come facto fui roman pastore,  
-> (but as soon as I was made the Roman shepherd,)
+> (But as soon as I was made the Roman shepherd,)
 >
 > 108 Così scopersi la vita bugiarda.  
-> (so did I discover the deceitful life.)
+> (So did I discover the deceitful life.)
 
 > 107 Sed sicut ego fui factus romanus pastor,  
 > (But as soon as I became Rome's shepherd,)
@@ -886,7 +886,7 @@
 > (I saw that there the heart did not find rest,)
 >
 > 110 Nè più salir poteasi in quella vita;  
-> (nor could one climb higher in that life;)
+> (Nor could one climb higher in that life;)
 
 > 109 Vidi quod ibi non quiescebat cor,  
 > (I saw that there the heart found no rest,)
@@ -899,7 +899,7 @@
 - *Nec* renders *Nè* and coordinates a second negative statement within the scope of *vidi quod*. *Plus* is adverbial with *ascendi*, ‘to ascend further’. *Ascendi* is here the present **passive** infinitive of *ascendo*, used impersonally with *poterat* (3rd sg. imperfect indicative of *possum*). Thus Italian *salir poteasi*, with an active infinitive and impersonal *si* on the finite verb, becomes an impersonal passive on the infinitive: ‘one could ascend’. *In illa vita* keeps *in quella vita*, with demonstrative and noun in the ablative.
 
 > 111 Perchè di questa in me s'accese amore.  
-> (hence love of this one was kindled in me.)
+> (Hence love of this one was kindled in me.)
 
 > 111 Ex quo de alia in me accensus fuit amor.  
 > (So love for this other life awoke in me.)
@@ -912,7 +912,7 @@
 > (Until that point a wretched and parted)
 >
 > 113 Da Dio anima fui, del tutto avara:  
-> (soul from God was I, wholly avaricious:)
+> (Soul from God was I, wholly avaricious:)
 
 > 112 Usque ad illum punctum misera et divisa  
 > (Until that moment, wretched and separated)
@@ -925,7 +925,7 @@
 - *In totum* renders the adverbial *del tutto*, ‘wholly’, by a prepositional phrase with the neuter accusative singular of *totus*. It modifies *avara*, again feminine nominative singular with *anima*.
 
 > 114 Hor, come vedi, qui ne so' punita.  
-> (now, as you see, here I am punished for it.)
+> (Now, as you see, here I am punished for it.)
 
 > 114 Nunc, sicut vides, hic de eo punior.  
 > (Now, as you see, I am punished here for it.)
@@ -937,7 +937,7 @@
 > (What avarice does is here made manifest)
 >
 > 116 In purgation dell'alme converse,  
-> (in the purgation of converted souls,)
+> (In the purgation of converted souls,)
 
 > 115 Illud quod avaritia facit, hic declaratur  
 > (What avarice does is shown here)
@@ -951,7 +951,7 @@
 - Translation note: The Latin translation’s “in the purification of converted souls” treats *in purgationem* as if it were *in purgatione*; the accusative indicates the end in view, ‘for the purification of converted souls’.
 
 > 117 E nulla pena el monte ha più amara.  
-> (and no punishment has the mountain more bitter.)
+> (And no punishment has the mountain more bitter.)
 
 > 117 Et nullam penam mons habet ita amaram.  
 > (And no punishment on the mountain is more bitter.)
@@ -966,10 +966,10 @@
 > (Just as our eye did not open)
 >
 > 119 In alto, fixo a le cose terrene,  
-> (on high, fixed on earthly things,)
+> (On high, fixed on earthly things,)
 >
 > 120 Così iustitia qui a terra el merse.  
-> (so justice here has sunk it to the ground.)
+> (So justice here has sunk it to the ground.)
 
 > 118 Sicut oculus noster non se erexit  
 > (Just as our eyes did not lift)
@@ -989,7 +989,7 @@
 > (As avarice quenched for every good)
 >
 > 122 Lo nostro amor, [onde] operar perdèsi,  
-> (our love, whereby the power to act was lost,)
+> (Our love, whereby the power to act was lost,)
 
 > 121 Sicut avaritia extinxit omni bono  
 > (As avarice extinguished, for every good,)
@@ -1002,10 +1002,10 @@
 - Translation note: The translation of the Latin says “we ceased to act”; the construction is impersonal in English terms, ‘the capacity to act was lost’, not a first-person verb of ceasing.
 
 > 123 Così giustizia qui strecti ne tiene  
-> (so justice here holds us fast,)
+> (So justice here holds us fast,)
 >
 > 124 Ne' piedi e ne le man legati e presi;  
-> (bound and captive in feet and hands;)
+> (Bound and captive in feet and hands;)
 
 > 123 Sic iustitia hic strictos nos tenet  
 > (So justice keeps us bound here)
@@ -1017,10 +1017,10 @@
 - *In pedibus et manibus* follows *ne’ piedi e ne le man*, but one *in* governs both ablative plurals (*pes*, *manus*). The phrase specifies where the restraint applies. *Ligatos et apprehensos* (perfect passive participles of *ligo* and *apprehendo*) render *legati e presi* and, like *strictos*, stand in the masculine accusative plural agreeing with *nos*.
 
 > 125 E quanto fie piacer del sommo sire,  
-> (and as long as it shall please the supreme lord,)
+> (And as long as it shall please the supreme lord,)
 >
 > 126 Tanto staremo immobili e distesi.  
-> (so long shall we stay motionless and stretched out.)
+> (So long shall we stay motionless and stretched out.)
 
 > 125 Et quantum erit placitum Domini iusti,  
 > (And as long as the supreme Lord wills,)
@@ -1042,10 +1042,10 @@
 - *Et volebam dicere* follows *e volea dire*: *volebam* (1st sg. imperfect indicative active of *volo*) takes the complementary present active infinitive *dicere*.
 
 > 128 Ma com'io cominciai, et ei s'accorse,  
-> (but as I began, he became aware,)
+> (But as I began, he became aware,)
 >
 > 129 Solo ascoltando, del mio riverire:  
-> (by listening alone, of my reverence:)
+> (By listening alone, of my reverence:)
 
 > 128 Sed sicut ego incepi, et ipse me perpendit,  
 > (But as I began and he noticed in me,)
@@ -1072,7 +1072,7 @@
 > (And I to him: Because of your dignity)
 >
 > 132 Mia conscientia dricto mi rimorse.  
-> (my conscience reproached me for standing upright.)
+> (My conscience reproached me for standing upright.)
 
 > 131 Et ego ad eum: Propter vestram dignitatem  
 > (And I replied to him: Because of your dignity,)
@@ -1087,10 +1087,10 @@
 > (Straighten your legs, stand upright, brother,)
 >
 > 134 Rispose, non errar, conservo sono  
-> (he answered, do not err; a fellow servant am I)
+> (He answered, do not err; a fellow servant am I)
 >
 > 135 Teco e cogl'altri ad una potestate.  
-> (with you and with the others, under one power.)
+> (With you and with the others, under one power.)
 
 > 133 Erige crura, surge, frater, respondit;  
 > (Raise your legs, stand up, brother, he answered.)
@@ -1109,10 +1109,10 @@
 > (If ever that holy voice of the Gospel,)
 >
 > 137 Che dice, Neque nubent, attendesti,  
-> (which says, Neither shall they marry, you have heeded,)
+> (Which says, Neither shall they marry, you have heeded,)
 >
 > 138 Ben puo'saper perchè così ragiono.  
-> (well can you know why I speak thus.)
+> (Well can you know why I speak thus.)
 
 > 136 Si unquam illum sanctum evangelicum sonum,  
 > (If ever that holy Gospel saying,)
@@ -1137,10 +1137,10 @@
 - *Nolo quod plus tu te arrestes* closely models *non vo che più t'arresti*. *Nolo* (1st singular present indicative of *nolo*) incorporates the negation; the finite *quod* clause replaces the accusative and infinitive possible in Classical Latin. *Plus* renders *più* in its temporal sense. Serravalle adds the explicit nominative *tu* beside the reflexive accusative *te*; *arrestes* is 2nd singular present subjunctive active of medieval *arrestare*, used reflexively on the model of Italian *arrestarsi*.
 
 > 140 Chè la tua stanza mio pianger disagia,  
-> (for your staying hinders my weeping,)
+> (For your staying hinders my weeping,)
 >
 > 141 Col qual maturo ciò che tu dicesti.  
-> (with which I ripen what you spoke of.)
+> (With which I ripen what you spoke of.)
 
 > 140 Quia tua mansio meum planctum disagiat,  
 > (For your staying disrupts my weeping,)
@@ -1155,10 +1155,10 @@
 > (A niece I have over there whose name is Lagia,)
 >
 > 143 Buona da sè, pur che la nostra casa  
-> (good of herself, provided our house)
+> (Good of herself, provided our house)
 >
 > 144 Non faccia lei per exemplo malvagia;  
-> (does not by example make her wicked;)
+> (Does not by example make her wicked;)
 
 > 142 Neptem ego habeo in mundo que vocatur Allagia,  
 > (I have a niece in the world named Alagia,)
@@ -1175,7 +1175,7 @@
 - *Faciat illam … malignam* reproduces *faccia lei … malvagia* with object and predicate adjective both feminine accusative singular: ‘make her wicked’. *Per exemplum* stands between them as *per exemplo* does in Italian, retaining *per* with the accusative for the means rather than using an instrumental ablative.
 
 > 145 E questa sola di là m'he rimasa.  
-> (and she alone is left to me over there.)
+> (And she alone is left to me over there.)
 
 > 145 Et illa sola in mundo michi remansit.  
 > (And she alone is left to me there.)

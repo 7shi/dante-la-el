@@ -6,7 +6,7 @@
 > (In the time when Juno was enraged)
 >
 > 2 Per Semele contra 'l sangue thebano,  
-> (on account of Semele against the Theban blood,)
+> (On account of Semele against the Theban blood,)
 
 > 1 In tempore quo Iuno erat cruciata  
 > (In the time when Juno was enraged)
@@ -19,7 +19,7 @@
 - *Propter Semelem* makes the causal sense of *Per Semele* explicit: *propter* governs the accusative *Semelem*. *Contra sanguinem thebanum* reproduces *contra ’l sangue thebano*, without the article; *sanguinem* is the accusative singular of *sanguis* after *contra*, and *thebanum* agrees with it. The phrase depends on *cruciata*: *propter* gives the cause, *contra* the direction of the anger.
 
 > 3 Come mostrò una et altra fiata,  
-> (as she showed time and again,)
+> (As she showed time and again,)
 
 > 3 Sicut monstravit una et alia vice,  
 > (As she showed on more than one occasion,)
@@ -31,10 +31,10 @@
 > (Athamas became so mad)
 >
 > 5 Che vedendo la mogle con due figli  
-> (that, seeing his wife with two sons)
+> (That, seeing his wife with two sons)
 >
 > 6 Andar carcata da ciascuna mano,  
-> (go laden on either hand,)
+> (Go laden on either hand,)
 
 > 4 Athamas devenit tantum insanus,  
 > (Athamas became so mad)
@@ -52,10 +52,10 @@
 - *Oneratam*, perfect passive participle of *onero*, renders *carcata* and agrees with *uxorem* in the feminine accusative singular. *Ab utraque manu* follows *da ciascuna mano* even in its preposition: *utraque* is the feminine ablative singular of *uterque*, ‘each of the two’, agreeing with *manu*, ablative singular of *manus*. The choice of *ab* reflects *da*; an unprepositioned ablative would more naturally express the hands as the means of carrying.
 
 > 7 Gridò: Tendiam le reti, sì ch'io pigli  
-> (he cried: Let us spread the nets, so that I may catch)
+> (He cried: Let us spread the nets, so that I may catch)
 >
 > 8 La leonessa e leoncini al var[c]o.  
-> (the lioness and the lion cubs at the pass.)
+> (The lioness and the lion cubs at the pass.)
 
 > 7 Clamavit: Tendamus retia, ut ego apprehendam  
 > (He cried: Let us spread the nets, so I may catch)
@@ -77,7 +77,7 @@
 - *Impios*, masculine accusative plural of *impius*, renders *dispietati* by an adjective meaning ‘without pity or natural feeling’. *Artiglios* takes over Italian *artigli* rather than substituting a Latin word such as *ungues*: the Italian stem is given a Latin masculine accusative plural ending, with which *impios* agrees.
 
 > 10 Prendendo l'un ch'havea nome Learco,  
-> (taking the one who had the name Learchus,)
+> (Taking the one who had the name Learchus,)
 
 > 10 Apprehendendo unum cui nomen erat Learcus,  
 > (Seizing one named Learchus,)
@@ -86,7 +86,7 @@
 - *Cui nomen erat Learcus* replaces *ch’havea nome Learco* with a dative of possession: ‘to whom the name was Learcus’. *Cui*, dative singular of the relative pronoun *qui*, refers to *unum*; *nomen* is now the nominative subject of *erat*, not the object of a verb meaning ‘had’. *Learcus* is nominative, giving the name, and *erat* retains the imperfect tense of *havea*.
 
 > 11 E rotollo, e percosselo ad un sasso;  
-> (and whirled him round, and dashed him against a rock;)
+> (And whirled him round, and dashed him against a rock;)
 
 > 11 Et rotavit eum, et percussit ipsum ad unum saxum;  
 > (And he whirled him around and struck him against a rock;)
@@ -95,7 +95,7 @@
 - *Ad unum saxum* closely follows *ad un sasso*. *Ad* takes the accusative *saxum* and indicates the point of impact. Unlike substantival *unum* in line 10, neuter *unum* here modifies a noun and reproduces the Italian indefinite article *un*, which Classical Latin could leave unexpressed.
 
 > 12 E quella s'annegò coll'altro carco.  
-> (and she drowned herself with the other burden.)
+> (And she drowned herself with the other burden.)
 
 > 12 Et illa se submersit cum alio onere.  
 > (And she drowned herself with her other burden.)
@@ -109,7 +109,7 @@
 > (And when fortune turned downward)
 >
 > 14 L'altezza de' Troyan che tucto ardiva,  
-> (the eminence of the Trojans, which dared all,)
+> (The eminence of the Trojans, which dared all,)
 
 > 13 Et quando fortuna vertit in bassum  
 > (And when Fortune brought low)
@@ -122,7 +122,7 @@
 - *Que* (medieval spelling of *quae*, nom. fem. sg.) makes the antecedent of *che* explicit: it is *altitudinem*, not *Troyanorum*. The relative takes its case from its own verb, *audebat* (3rd sg. imperf. ind. act. of *audeo*), matching *ardiva*. *Tantum* ‘so much’ expresses degree or amount rather than the totality of *tucto* ‘all’.
 
 > 15 Sì che col regno insieme 'l re fu casso;  
-> (so that together with the kingdom the king was undone,)
+> (So that together with the kingdom the king was undone,)
 
 > 15 Ita quod simul cum regno rex fuit cassus;  
 > (So that king and kingdom together were destroyed,)
@@ -139,7 +139,7 @@
 - *Ecuba tristis misera et captiva* follows *Eccuba trista misera e captiva* adjective for adjective. *Ecuba* simplifies the manuscript’s doubled *cc* and, like the Italian, lacks the initial *H* of *Hecuba*. The name is the nominative subject of *latravit*; all three adjectives are nom. fem. sg. in agreement with it. *Tristis* has the same nominative form for masculine and feminine, unlike *misera* and *captiva*.
 
 > 17 Poscia che vide Polysena morta,  
-> (after she saw Polyxena dead,)
+> (After she saw Polyxena dead,)
 
 > 17 Postquam vidit Polixenam mortuam,  
 > (After she saw Polyxena dead,)
@@ -148,10 +148,10 @@
 - In *Polixenam mortuam*, the endings distinguish the object of *vidit* and its agreeing predicate from the subject *Ecuba*. *Polixenam* is acc. sg. of *Polixena*, spelled with *i* and *x* against *Polysena*; *mortuam* is the acc. fem. sg. of *mortuus*, the perfect participle of the deponent *morior*, used adjectivally like *morta* to express the state in which she was seen.
 
 > 18 E del suo bel Polidoro in sulla riva  
-> (and of her fair Polydorus on the shore)
+> (And of her fair Polydorus on the shore)
 >
 > 19 Del mar si fu la dolorosa accorta,  
-> (of the sea she, sorrowing, had caught sight,)
+> (Of the sea she, sorrowing, had caught sight,)
 
 > 18 Et de suo Polidoro super ripam  
 > (And of her Polydorus on the shore)
@@ -164,7 +164,7 @@
 - *Dolorosa* (nom. fem. sg.) renders *la dolorosa* without an article and is placed before the whole verb phrase. *Se perpendit* replaces the compound past *si fu … accorta* with a simple perfect (*perpendit*, 3rd sg. perf. ind. act. of *perpendo*), but retains the reflexive as accusative *se*. The combination *de … se perpendit* models *accorgersi di* ‘to become aware of’; it is not the ordinary Classical construction of *perpendo*, ‘weigh, consider’, with the thing considered as direct object.
 
 > 20 Forsennata latrò sì come cane;  
-> (out of her mind barked like a dog;)
+> (Out of her mind barked like a dog;)
 
 > 20 Furibunda latravit tamquam canis;  
 > (Out of her mind, she barked like a dog;)
@@ -173,7 +173,7 @@
 - *Tamquam* renders the whole comparison marker *sì come*. *Canis* is nominative singular in the comparison, ‘as a dog [barks]’; like *cane* here, it stands without an article.
 
 > 21 Tanto 'l dolor li fe' la mente torta.  
-> (so awry did grief make her mind.)
+> (So awry did grief make her mind.)
 
 > 21 Tantum dolor fecit ei mentem tortam.  
 > (So greatly had grief warped her mind.)
@@ -187,13 +187,13 @@
 > (But neither Theban nor Trojan furies)
 >
 > 23 Si vider mai in alcun tanto crude,  
-> (were ever seen in anyone so cruel,)
+> (Were ever seen in anyone so cruel,)
 >
 > 24 In punger bestie, non che membra humane,  
-> (in goading beasts, let alone human limbs,)
+> (In goading beasts, let alone human limbs,)
 >
 > 25 Quant'io vidi in du'ombre smorte e nude,  
-> (as I saw in two pale and naked shades,)
+> (As I saw in two pale and naked shades,)
 
 > 22 Sed nunquam Thebanorum furie neque Troyanorum  
 > (But never Theban Furies nor Trojan ones)
@@ -214,10 +214,10 @@
 - *Quantum ego vidi* answers *tantum crude* and follows *Quant’io vidi*, retaining even the expressed subject pronoun. *Vidi* is the first-person singular perfect indicative active of *video*, in contrast to the passive *vise fuerunt*. *In duabus umbris pallidis et nudis* follows *in du’ombre smorte e nude* in order and construction: *in* now takes the ablative, and both adjectives and the specifically feminine numeral *duabus* agree with *umbris*.
 
 > 26 Che mordendo correvan di quel modo,  
-> (who ran biting in that manner)
+> (Who ran biting in that manner)
 >
 > 27 Che porco quando del porcil si schiude.  
-> (of a hog when it breaks out of the sty.)
+> (Of a hog when it breaks out of the sty.)
 
 > 26 Que mordendo currebant illo modo,  
 > (Who ran biting in the same way)
@@ -233,10 +233,10 @@
 > (One overtook Capocchio, and in the nape)
 >
 > 29 Del collo l'assannò sì che, tirando,  
-> (of the neck sank its fangs into him so that, dragging him,)
+> (Of the neck sank its fangs into him so that, dragging him,)
 >
 > 30 Grattar lo fece in fin al fondo sodo,  
-> (it made him scrape against the solid bottom itself.)
+> (It made him scrape against the solid bottom itself.)
 
 > 28 Una pervenit ad [C]apochium, et super nodo  
 > (One reached Capocchio and, at the knot)
@@ -256,7 +256,7 @@
 > (And the Aretine, who remained trembling,)
 >
 > 32 Mi disse: Quel follecto è Gianni Schicchi,  
-> (said to me: That goblin is Gianni Schicchi,)
+> (Said to me: That goblin is Gianni Schicchi,)
 
 > 31 Et Aretinus, qui tremendo remansit,  
 > (And the Aretine, left trembling,)
@@ -269,7 +269,7 @@
 - *Ille folectus* renders *Quel follecto* with a demonstrative, not merely an article. *Folectus* takes over the Italian noun with a Latin nominative ending and a single *l* in place of *ll*. *Est* links it to the predicate nominative *Ioannes Schicchi*: the given name is Latinized, the surname unchanged.
 
 > 33 Che va rabbioso altrui così conciando.  
-> (who goes about rabid, treating others so.)
+> (Who goes about rabid, treating others so.)
 
 > 33 Et vadit rabiosus alios sic cruciando.  
 > (And he goes about raging, tormenting others so.)
@@ -283,10 +283,10 @@
 > (Oh, I said to him, as you hope the other will not pierce you)
 >
 > 35 Gl'unghioni adosso, non ti sia fatica  
-> (with its great claws upon your back, let it be no trouble to you)
+> (With its great claws upon your back, let it be no trouble to you)
 >
 > 36 A dir chi è, pria che di qui si spicchi.  
-> (to say who it is, before it darts away from here.)
+> (To say who it is, before it darts away from here.)
 
 > 34 O, dixi ego ad eum, si alius non tibi figat  
 > (Oh, I said to him, if the other does not plant in you)
@@ -306,10 +306,10 @@
 > (And he to me: That is the ancient soul)
 >
 > 38 Di Myrrha scelerata, che divenne  
-> (of wicked Myrrha, who became)
+> (Of wicked Myrrha, who became)
 >
 > 39 Al padre, fuor del dricto amor, amica.  
-> (her father's lover, outside rightful love.)
+> (Her father's lover, outside rightful love.)
 
 > 37 Et ipse ad me: Illa est anima antiqua  
 > (And he said to me: That is the ancient soul)
@@ -328,7 +328,7 @@
 > (She contrived to sin with him,)
 >
 > 41 Falsificando sè in altrui forma,  
-> (counterfeiting herself in another's form,)
+> (Counterfeiting herself in another's form,)
 
 > 40 Ipsa ad peccandum cum ipso se coniunxit,  
 > (She joined with him in sin,)
@@ -341,16 +341,16 @@
 - *Falsificando se* closely matches *falsificando sè*: the Latin form is the ablative gerund of *falsifico*, expressing means, with *se* as direct object. *In aliam formam* uses *in* with the accusative for the guise assumed. Where *altrui forma* denotes another person’s form, *aliam* is an adjective agreeing with *formam*: ‘into a different form’.
 
 > 42 Come l'altro, che là sen va, sostenne,  
-> (as the other, who goes off yonder, undertook,)
+> (As the other, who goes off yonder, undertook,)
 >
 > 43 Per guadagnar la donna della torma,  
-> (to gain the lady of the herd,)
+> (To gain the lady of the herd,)
 >
 > 44 Falsificar in sè Buoso Donati,  
-> (to counterfeit in himself Buoso Donati,)
+> (To counterfeit in himself Buoso Donati,)
 >
 > 45 Testando, e dando al testamento norma.  
-> (making a will and giving the testament due form.)
+> (Making a will and giving the testament due form.)
 
 > 42 Sicut alius, qui illuc vadit, sustinuit,  
 > (As the other one going there contrived,)
@@ -376,7 +376,7 @@
 > (And after the two rabid ones had passed,)
 >
 > 47 Sopra cu'io havea l'ochio tenuto,  
-> (on whom I had kept my eye,)
+> (On whom I had kept my eye,)
 
 > 46 Et postquam duo rabiosi transierunt,  
 > (And after the two raging spirits had passed,)
@@ -407,10 +407,10 @@
 - *Ad similitudinem leuti* closely follows *a guisa di leuto*: *ad* governs the accusative *similitudinem*, while the genitive *leuti*, from the Latinized instrument name *leutus*, replaces *di leuto*.
 
 > 50 Pur ch'elli havesse havuta l'anguinaia  
-> (if only he had had his groin)
+> (If only he had had his groin)
 >
 > 51 Tronca dal lato, ove l'huom è forcuto.  
-> (cut off at the part where man is forked.)
+> (Cut off at the part where man is forked.)
 
 > 50 Pur quod ipse habuisset ynguinem  
 > (If only he had had his groin)
@@ -426,10 +426,10 @@
 > (The grievous dropsy, which so mismatches)
 >
 > 53 Le membra coll'humor che 'n mal converte,  
-> (the limbs with the humour it turns to ill)
+> (The limbs with the humour it turns to ill)
 >
 > 54 Che 'l viso non risponde alla ventraia,  
-> (that the face does not correspond to the belly,)
+> (That the face does not correspond to the belly,)
 
 > 52 Gravis ydropisis, que sic disparificat  
 > (The great dropsy, which so distorts)
@@ -446,7 +446,7 @@
 - *Ita quod* ‘so that’ resumes *sic* and makes explicit the result introduced by Italian *Che*. This is a medieval consecutive construction with the indicative, rather than classical *ut* with the subjunctive. *Facies* is nominative singular; *respondet* (3rd sg. present indicative active of *respondeo*) takes the dative *ventri* (from *venter*) for *alla ventraia*, ‘corresponds to the belly’.
 
 > 55 Faceva lui tener le labbra aperte,  
-> (made him hold his lips open,)
+> (Made him hold his lips open,)
 
 > 55 Faciebat eum tenere labia aperta,  
 > (Made him keep his lips apart,)
@@ -454,10 +454,10 @@
 - *Faciebat* (3rd sg. imperfect indicative active of *facio*) returns to the subject *Gravis ydropisis* and retains the tense of *Faceva*. *Eum tenere* follows *lui tener*: the accusative *eum* designates the person made to act and is the subject of the present active infinitive *tenere*. *Labia* is its accusative neuter plural object (from *labium*); *aperta*, the perfect passive participle of *aperio* used adjectivally, agrees with *labia* as its predicate, just as *aperte* agrees with *le labbra*.
 
 > 56 Come l'etyco fa, che per la sete  
-> (as the consumptive does, who for thirst)
+> (As the consumptive does, who for thirst)
 >
 > 57 L'un verso 'l mento, e l'altro in su rinverte.  
-> (turns one toward the chin and the other upward.)
+> (Turns one toward the chin and the other upward.)
 
 > 56 Sicut ethicus facit, qui propter sitim  
 > (As the consumptive does, who from thirst)
@@ -476,7 +476,7 @@
 > (O you, who without any pain are)
 >
 > 59 (E già non so perchè) nel mondo gramo,  
-> ((and indeed I know not why) in the woeful world,)
+> ((And indeed I know not why) in the woeful world,)
 
 > 58 O vos, qui sine pena estis aliqua  
 > (O you who are without any punishment)
@@ -490,10 +490,10 @@
 - *In mundo malo* resumes the construction with *estis* after the parenthesis. *In* takes the ablative of place; *malo* (abl. masc. sg. of *malus*) agrees with *mundo* and occupies the same position as *gramo* after *mondo*.
 
 > 60 Diss'elli a noi, guardate et attendete  
-> (he said to us, look and attend)
+> (He said to us, look and attend)
 >
 > 61 Alla miseria del maestro Adamo:  
-> (to the misery of Master Adam:)
+> (To the misery of Master Adam:)
 
 > 60 Dixit ipse ad nos, respicite et attendatis  
 > (He said to us, look and pay attention)
@@ -509,7 +509,7 @@
 > (I had, when alive, enough of what I wanted,)
 >
 > 63 Et hora, lasso! un gocciol d'acqua bramo.  
-> (and now, alas, a drop of water I crave.)
+> (And now, alas, a drop of water I crave.)
 
 > 62 Ego habui, vivus, satis de eo quod volui,  
 > (Alive, I had plenty of what I wanted,)
@@ -526,10 +526,10 @@
 > (The little streams that from the green hills)
 >
 > 65 Discenden giù del Casentino in Arno,  
-> (descend down from the Casentino into the Arno,)
+> (Descend down from the Casentino into the Arno,)
 >
 > 66 Facendo e lor canali freddi e molli,  
-> (making their channels cold and moist,)
+> (Making their channels cold and moist,)
 
 > 64 Rivuli, qui de viridibus collibus  
 > (The little streams that from the green hills)
@@ -547,7 +547,7 @@
 - *Canalia* is treated as neuter accusative plural, with *frigida et balneata* as predicate complements of the object: ‘making their channels cold and bathed’. *Frigida* renders the adjective *freddi* by an adjective; *balneata*, the perfect passive participle of *balneo*, renders *molli* by describing the channels as bathed rather than simply moist.
 
 > 67 Sempre mi stan dinanzi, e non indarno;  
-> (stand ever before me, and not in vain;)
+> (Stand ever before me, and not in vain;)
 
 > 67 Semper stant ante me, et non in vanum;  
 > (Always stand before me, and not in vain;)
@@ -555,10 +555,10 @@
 - *Semper stant ante me* resumes *rivuli* as subject. *Stant* (3rd pl. present indicative active of *sto*) matches *stan*, but *mi … dinanzi* is recast as *ante* with the accusative *me* after the verb. *Et non in vanum* closely follows *e non indarno*: *in vanum* is an adverbial phrase with the neuter accusative singular of *vanus*, ‘in vain’.
 
 > 68 Chè l'ymagine lor vie più m'asciuga,  
-> (for their image dries me up far more)
+> (For their image dries me up far more)
 >
 > 69 Che 'l mal onde nel viso mi discarno.  
-> (than the ill whereby I lose my flesh in the face.)
+> (Than the ill whereby I lose my flesh in the face.)
 
 > 68 Quia ymago ipsorum multo plus me desiccat,  
 > (For their image dries me far more)
@@ -577,10 +577,10 @@
 > (The stern justice that goads me)
 >
 > 71 Tragge cagion del luogo ov'io peccai,  
-> (draws occasion from the place where I sinned)
+> (Draws occasion from the place where I sinned)
 >
 > 72 A metter più li miei sospiri in fuga.  
-> (to set my sighs the more in flight.)
+> (To set my sighs the more in flight.)
 
 > 70 Rigida iustitia, que me frugat,  
 > (The stern justice that goads me)
@@ -599,10 +599,10 @@
 > (There is Romena, there where I left)
 >
 > 74 La legha suggellata del Baptista,  
-> (the alloy stamped with the Baptist,)
+> (The alloy stamped with the Baptist,)
 >
 > 75 Perch'io el corpo su arso lassai.  
-> (for which I left my body burnt up above.)
+> (For which I left my body burnt up above.)
 
 > 73 Ibi est Romena, ubi ego falsificavi  
 > (There lies Romena, where I falsified)
@@ -621,10 +621,10 @@
 > (But if I saw here the sorrowful soul)
 >
 > 77 Di Guido, e d'Alexandro, e di lor frate,  
-> (of Guido, and of Alessandro, and of their brother,)
+> (Of Guido, and of Alessandro, and of their brother,)
 >
 > 78 Per Fonte Blanda non darei la vista.  
-> (for Fonte Blanda I would not give the sight.)
+> (For Fonte Blanda I would not give the sight.)
 
 > 76 Sed si ego viderem hic animam tristem  
 > (But if I saw here the sad soul)
@@ -643,7 +643,7 @@
 > (One is already in here, if the rabid)
 >
 > 80 Ombre, che vanno intorno, dicon vero:  
-> (shades that go about speak true:)
+> (Shades that go about speak true:)
 
 > 79 Intro est hic una iam, si rabiose  
 > (One of them is already inside here, if the rabid)
@@ -656,7 +656,7 @@
 - *Que vadunt circum* follows *che vanno intorno*: *que* (*quae*, nom. fem. pl.) refers to *umbre* and is the subject of *vadunt* (3rd pl. pres. ind. act. of *vado*). *Circum* stands after the verb as an adverb, not as a preposition governing a noun.
 
 > 81 Ma che mi vale, ch'ò le membra legate?  
-> (but what good is it to me, whose limbs are bound?)
+> (But what good is it to me, whose limbs are bound?)
 
 > 81 Sed quid michi valet, quia habeo membra ligata?  
 > (But what good is it, with my limbs bound?)
@@ -670,7 +670,7 @@
 > (If I were still even so far light)
 >
 > 83 Ch'i' potess'in cent'anni andar un'oncia,  
-> (that I could in a hundred years go an inch,)
+> (That I could in a hundred years go an inch,)
 
 > 82 Si essem saltem de tanto adhuc levis,  
 > (If only I were still light enough)
@@ -686,7 +686,7 @@
 > (I would already have set out along the path,)
 >
 > 85 Cercando lui tra queste gente sconcia,  
-> (seeking him among these disfigured people,)
+> (Seeking him among these disfigured people,)
 
 > 84 Ego misissem me iam per semitam,  
 > (I would already have set out along the path,)
@@ -699,10 +699,10 @@
 - *Inter istas animas cruciatas* retains *tra queste* as *inter* with the accusative and a demonstrative, but replaces the collective sense of *gente* with plural *animas* ‘souls’. *Istas* and *cruciatas* both agree with *animas*; *cruciatas*, the perfect passive participle of *crucio*, interprets *sconcia* as ‘tormented’ rather than ‘disfigured’.
 
 > 86 Con tucto ch'ella volgha undici migla,  
-> (for all that it measures eleven miles around,)
+> (For all that it measures eleven miles around,)
 >
 > 87 E men d'un mezzo di traverso non ci à.  
-> (and no less than a half is it across.)
+> (And no less than a half is it across.)
 
 > 86 Quamquam ipsam circumveniant undecim milliaria,  
 > (Though eleven miles encircle it,)
@@ -722,10 +722,10 @@
 - *Ego sum pro eis inter talem familiam* follows the order of *Io son per lor tra sì facta famigla*. *Pro eis* (*pro* with ablative plural) renders *per lor* causally, ‘on their account’, not ‘on their behalf’; *inter* governs accusative singular *familiam*. The single adjective *talem*, agreeing with *familiam*, does the work of *sì facta* ‘of such a kind’, without a participle.
 
 > 89 Che m'indusser a bacter li fiorini,  
-> (for they induced me to strike the florins)
+> (For they induced me to strike the florins)
 >
 > 90 Ch'avean tre carathi di mondigla.  
-> (that had three carats of dross.)
+> (That had three carats of dross.)
 
 > 89 Ipsi induxerunt me ad cudendum florenos,  
 > (They persuaded me to strike florins)
@@ -741,7 +741,7 @@
 > (And I to him: Who are the two wretches)
 >
 > 92 Che fuman come man bagnate 'l verno,  
-> (who steam like wet hands in winter,)
+> (Who steam like wet hands in winter,)
 
 > 91 Et ego ad illum: Qui sunt illi duo miseri,  
 > (And I said to him: Who are the two poor souls)
@@ -753,7 +753,7 @@
 - The second *qui*, rendering *che*, is relative, with *illi duo miseri* as antecedent. *Fumant* (3rd pl. present indicative active of *fumo*) follows *fuman*. After comparative *sicut*, *manus balneata* is nominative feminine singular, as the agreement of *balneata* shows: the Latin has one hand where *man bagnate* has plural agreement. *Balneata*, the perfect passive participle of *balneo*, gives ‘bathed, wetted’. *In yeme* makes the temporal relation of *’l verno* explicit with *in* and the ablative; *yeme* is a medieval spelling of *hieme*, from *hiems*.
 
 > 93 Giacendo strecti a tuo' dextri confini?  
-> (lying close together at your right side?)
+> (Lying close together at your right side?)
 
 > 93 Iacendo stricti ad tuos dextros [confines]?  
 > (Lying close at your right-hand side?)
@@ -767,10 +767,10 @@
 > (Here I found them, and since then they have not turned,)
 >
 > 95 Rispose, quando piovvi in questo greppo,  
-> (he answered, when I rained down into this gully,)
+> (He answered, when I rained down into this gully,)
 >
 > 96 E non credo che dieno in sempiterno.  
-> (and I do not believe they will turn in all eternity.)
+> (And I do not believe they will turn in all eternity.)
 
 > 94 Hic eos reperi, et postea voltam non dederunt,  
 > (I found them here, and they have not turned since,)
@@ -796,7 +796,7 @@
 - *Que accusavit Ioseph* follows *ch’accusò Yoseppo*. *Que* is medieval *quae* (*e* for *ae*), nominative feminine singular as subject of *accusavit* (third-person singular perfect indicative active of *accuso*). The indeclinable name *Ioseph* functions as its accusative object.
 
 > 98 L'altr'è 'l falso Synon greco da Troya:  
-> (the other is the false Sinon, the Greek from Troy:)
+> (The other is the false Sinon, the Greek from Troy:)
 
 > 98 Alter est falsus Sinon grecus de Troya:  
 > (The other is the false Greek Sinon from Troy;)
@@ -805,7 +805,7 @@
 - *Grecus de Troya* keeps *greco da Troya* after the name. *Grecus* (classical *Graecus*) is nominative masculine singular in agreement with *Sinon*; *de* with the ablative expresses origin and closely matches *da*. *Troya* retains the manuscript Italian spelling with *y*.
 
 > 99 Per febbre acuta gictan tanto leppo.  
-> (from acute fever they give off such a stench.)
+> (From acute fever they give off such a stench.)
 
 > 99 Propter febrem acutam emictunt tantum fetorem.  
 > (Their acute fever makes them stink so.)
@@ -817,10 +817,10 @@
 > (And one of them, who took offence)
 >
 > 101 Forse d'esser nomato sì obscuro,  
-> (perhaps at being named so darkly,)
+> (Perhaps at being named so darkly,)
 >
 > 102 Col pugno li percosse l'epa croia:  
-> (with his fist struck him on the leathery belly:)
+> (With his fist struck him on the leathery belly:)
 
 > 100 Et unus eorum, qui sibi imputavit ad displicentiam  
 > (And one of them, taking offense)
@@ -837,7 +837,7 @@
 - *Cum pugno ei percussit epam croyam* closely follows *Col pugno li percosse l’epa croia*. Instrumental *cum* with the ablative *pugno* imitates *col*, where classical Latin could use the bare ablative. *Percussit* is the third-person singular perfect indicative active of *percutio*; *ei* is the dative of the person affected, as *li* is in Italian. The direct object is the body part: *epam croyam* takes over *epa croia*, giving noun and adjective matching feminine accusative singular endings.
 
 > 103 Quella sonò, come fusse un tamburo:  
-> (it sounded as if it were a drum:)
+> (It sounded as if it were a drum:)
 
 > 103 Illa sonuit, ac si esset unum tympanum:  
 > (It sounded as if it were a drum;)
@@ -846,10 +846,10 @@
 - *Ac si esset unum tympanum* follows *come fusse un tamburo*. *Ac si* introduces a hypothetical comparison with *esset*, third-person singular imperfect subjunctive of *sum*, corresponding to *fusse*. *Tympanum* is a neuter singular predicate nominative; *unum*, agreeing with it, reproduces the indefinite article *un*, not a significant count of drums.
 
 > 104 E 'l mastro Adamo li percosse 'l volto  
-> (and Master Adam struck him in the face)
+> (And Master Adam struck him in the face)
 >
 > 105 Col braccio suo che non parve men duro,  
-> (with his arm, which seemed no less hard,)
+> (With his arm, which seemed no less hard,)
 
 > 104 Et magister Adam percussit ei vultum  
 > (And Master Adam struck his face)
@@ -862,10 +862,10 @@
 - *Qui non apparuit minus durus* renders *che non parve men duro*. *Qui* refers to *pugno* but is nominative as subject of *apparuit* (third-person singular perfect indicative active of *appareo*). *Durus* is a predicate adjective agreeing with *qui*; the comparative adverb *minus* modifies it.
 
 > 106 Dicendo lui: Ancor che mi sia tolto  
-> (saying to him: Although I am deprived of)
+> (Saying to him: Although I am deprived of)
 >
 > 107 Lo muover delle membra che son gravi,  
-> (the movement of my limbs that are heavy,)
+> (The movement of my limbs that are heavy,)
 >
 > 108 Io abbo 'l braccio a tal mestieri sciolto.  
 > (I have my arm free for such a task.)
@@ -891,10 +891,10 @@
 > (To which he answered: When you were going)
 >
 > 110 Al fuoco, non l'havei tu così presto;  
-> (to the fire, you did not have it so ready;)
+> (To the fire, you did not have it so ready;)
 >
 > 111 Ma sì e più l'havei quando coniavi.  
-> (but you had it as ready and more so when you were coining.)
+> (But you had it as ready and more so when you were coining.)
 
 > 109 Unde ipse respondit: Quando tu ibas  
 > (Then he replied: When you went)
@@ -920,10 +920,10 @@
 - *Tu dicis verum de hoc* retains the explicit *tu* and renders *di’* by *dicis* (2nd sg. present indicative active of *dico*). *Verum* is a substantival neuter accusative, ‘what is true’, the object of *dicis*. *De hoc* follows *di questo* with *de* and the ablative singular of *hic*; *ben* has no separate equivalent.
 
 > 113 Ma tu non fosti sì ver testimonio,  
-> (but you were not so true a witness)
+> (But you were not so true a witness)
 >
 > 114 Dove del ver fosti a Troya richiesto.  
-> (there where at Troy you were asked for the truth.)
+> (There where at Troy you were asked for the truth.)
 
 > 113 Sed tu non fuisti ita verus testis,  
 > (But you were not such a truthful witness)
@@ -939,10 +939,10 @@
 > (If I spoke falsely, you falsified the coinage,)
 >
 > 116 Disse Synone, e so' qui per un fallo,  
-> (said Sinon, and I am here for one fault,)
+> (Said Sinon, and I am here for one fault,)
 >
 > 117 E tu per più ch'alcun'altro demonio.  
-> (and you for more than any other demon.)
+> (And you for more than any other demon.)
 
 > 115 Si ego dixi falsum, tu falsasti cuneum,  
 > (If I told the false, you falsified the die,)
@@ -962,10 +962,10 @@
 > (Remember the perjury about the horse,)
 >
 > 119 Rispose quel ch'havea gonfiata l'epa;  
-> (answered the one who had the swollen belly;)
+> (Answered the one who had the swollen belly;)
 >
 > 120 E sieti reo, che tucto 'l mondo sallo.  
-> (and may it gall you that all the world knows it.)
+> (And may it gall you that all the world knows it.)
 
 > 118 Recorderis periurii equi,  
 > (Remember your perjury about the horse,)
@@ -987,10 +987,10 @@
 > (To you be evil the thirst whereby in you cracks)
 >
 > 122 Disse'l Greco, la lingua, e l'acqua marcia,  
-> (the tongue, said the Greek, and the foul water)
+> (The tongue, said the Greek, and the foul water)
 >
 > 123 Che 'l ventre innanzi agl'ochi ti si siepa.  
-> (whereby your belly hedges itself before your eyes.)
+> (Whereby your belly hedges itself before your eyes.)
 
 > 121 Et tibi sit rea sitis unde tibi crepat,  
 > (And may the thirst be evil to you whereby cracks your)
@@ -1010,7 +1010,7 @@
 > (Then the coiner: Thus does it gape wide,)
 >
 > 125 La bocha tua per dir mal come suole;  
-> (that mouth of yours, to speak ill as it is wont;)
+> (That mouth of yours, to speak ill as it is wont;)
 
 > 124 Tunc monetarius: Ita dillaniatur  
 > (Then the coiner said: So is split)
@@ -1023,7 +1023,7 @@
 - As written, *tum* is the adverb ‘then’, not a possessive agreeing with *os*: there is no direct equivalent of *tua*. *Propter suum malum* substitutes cause for the purpose expressed by *per dir mal*. *Propter* governs the accusative; *malum* is a substantivized neuter adjective, ‘evil’, with the agreeing reflexive possessive *suum*. The act of speaking is no longer expressed. *Sicut solet* closely follows *come suole*: *solet* (3rd sg. pres. ind. of *soleo*) leaves its complementary infinitive understood.
 
 > 126 Chè s'io ho sete, l'humor mi rinfarcia:  
-> (for if I have thirst, the humour stuffs me full:)
+> (For if I have thirst, the humour stuffs me full:)
 
 > 126 Quia si ego habeo sitim, humor ante faciem meam stat:  
 > (For if I am thirsty, the fluid stands before my face.)
@@ -1032,7 +1032,7 @@
 - *Humor* remains the nominative subject corresponding to *l’humor*, but *ante faciem meam stat* is a different predicate from *mi rinfarcia*. Instead of a transitive verb, ‘stuffs me full’, Serravalle gives the intransitive *stat* (3rd sg. pres. ind. act. of *sto*) with a phrase of position. *Ante* governs *faciem* (acc. sg. of *facies*), and the speaker is represented by the possessive *meam*, not by an object pronoun.
 
 > 127 Tu hai l'arsura, e 'l capo che ti duole;  
-> (you have the burning thirst and the head that pains you;)
+> (You have the burning thirst and the head that pains you;)
 
 > 127 At tu habes arsuram, et caput quod tu doles;  
 > (But you have the burning fever and aching head;)
@@ -1041,10 +1041,10 @@
 - *Quod tu doles* reverses the grammatical roles in *che ti duole*. In Italian the head is the subject and *ti* the person affected. In Latin *tu* is expressly the subject of *doles* (2nd sg. pres. ind. act. of *doleo*); *quod*, referring to *caput*, is accusative neuter singular, specifying what it is that you feel pain in.
 
 > 128 E per leccar lo spechio di Narcysso,  
-> (and to lick the mirror of Narcissus)
+> (And to lick the mirror of Narcissus)
 >
 > 129 Non vorresti a 'nvitar troppe parole.  
-> (you would not need many words of invitation.)
+> (You would not need many words of invitation.)
 
 > 128 Et ut lingeres speculum Narcisi,  
 > (And to lick Narcissus' mirror)
@@ -1065,10 +1065,10 @@
 - *In totum* is an adverbial phrase, with *in* and the substantivized neuter accusative of *totus*, corresponding to *del tucto*. *Firmus*, a nominative masculine singular adjective predicated of *ego*, renders *fisso* by ‘steadfast’ rather than by a Latin participle.
 
 > 131 Quando 'l maestro mi disse: Or pur mira,  
-> (when the master said to me: Just keep looking now,)
+> (When the master said to me: Just keep looking now,)
 >
 > 132 Che per poch'è che teco non m'adisso.  
-> (for I am very near to quarrelling with you.)
+> (For I am very near to quarrelling with you.)
 
 > 131 Quando magister dixit michi: Or pur respicias,  
 > (When the master said to me: Now just look,)
@@ -1090,7 +1090,7 @@
 > (I turned toward him with such shame)
 >
 > 135 Ch'ancor per la memoria mi si gira.  
-> (that it still turns about in my memory.)
+> (That it still turns about in my memory.)
 
 > 133 Quando ego sensi eum ad me loqui cum ira,  
 > (When I heard him speak to me in anger,)
@@ -1109,10 +1109,10 @@
 > (And like one who dreams of his own hurt,)
 >
 > 137 Che sognando desidera sognare,  
-> (who, dreaming, desires to be dreaming,)
+> (Who, dreaming, desires to be dreaming,)
 >
 > 138 Sì che quel, come che non fosse, agogna;  
-> (so that he longs for what is as though it were not,)
+> (So that he longs for what is as though it were not,)
 
 > 136 Et qualis est ille qui suum dampnum sompniat,  
 > (And as one who dreams of his own harm)
@@ -1128,13 +1128,13 @@
 - *Ita quod* with indicative *desiderat* follows consecutive *Sì che*; the usual Classical result construction would be *ita ut* with the subjunctive. Serravalle expands *quel* to *illud quod est*, ‘that which is’: *illud* is the neuter accusative object of the final *desiderat*, and relative *quod* is the neuter nominative subject of *est*. *Ac si non esset* renders *come che non fosse*, with the 3rd sg. imperfect subjunctive of *sum* in a hypothetical comparison. Repeating *desiderat* for *agogna* removes the Italian variation of verb.
 
 > 139 Tal mi fec'io, non potendo parlare,  
-> (so I became, unable to speak,)
+> (So I became, unable to speak,)
 >
 > 140 Chè desiava scusarmi, e scusava  
-> (for I desired to excuse myself, and was excusing)
+> (For I desired to excuse myself, and was excusing)
 >
 > 141 Me tucta via, e non mel credea fare.  
-> (myself all the while, and did not believe I was doing so.)
+> (Myself all the while, and did not believe I was doing so.)
 
 > 139 Talem me feci ego, non potens loqui,  
 > (So I became, unable to speak,)
@@ -1153,7 +1153,7 @@
 > (A greater fault is washed away by less shame,)
 >
 > 143 Disse 'l maestro, che 'l tuo non è stato;  
-> (said the master, than yours has been;)
+> (Said the master, than yours has been;)
 
 > 142 Maiorem defectum minor verecundia lavat,  
 > (A greater fault is washed away by lesser shame)
@@ -1165,7 +1165,7 @@
 - *Dixit magister* reproduces the interruption *Disse ’l maestro*, with the 3rd sg. perfect indicative active of *dico* followed by its nominative subject, without an article. *Quam tuus fuerit* completes the comparison with *maiorem defectum*: masculine nominative *tuus* stands for *tuus defectus*, ‘your fault’, not for *verecundia*. *Fuerit* is here the 3rd sg. perfect subjunctive of *sum*, in contrast to the Italian compound indicative *è stato*.
 
 > 144 Però d'ogni tristitia ti disgrava:  
-> (therefore unburden yourself of all sadness:)
+> (Therefore unburden yourself of all sadness:)
 
 > 144 Ideo de omni verecundia te exoneres:  
 > (So unburden yourself of all shame:)
@@ -1173,7 +1173,7 @@
 - *Ideo* renders inferential *Però*. *De omni verecundia* follows *d’ogni* with a prepositional phrase (*de* and the ablative of that from which one is relieved), but substitutes *verecundia*, the word just used for *vergogna*, for the manuscript's *tristitia*. *Te exoneres* keeps the reflexive accusative and renders the imperative *ti disgrava* by the independent jussive subjunctive *exoneres* (2nd sg. present active of *exonero*).
 
 > 145 E fa' ragion ch'io ti sia sempre allato,  
-> (and reckon that I am always at your side,)
+> (And reckon that I am always at your side,)
 
 > 145 Et facias racionem quod ego semper fui prope te,  
 > (And consider that I have always been at your side,)
@@ -1182,10 +1182,10 @@
 - *Quod ego semper fui prope te* gives the content of *racionem* in a finite *quod* clause modeled on *ch’io*, rather than an accusative and infinitive after a verb of thinking. The difference is temporal as well as modal: *fui* is the 1st sg. perfect indicative of *sum*, ‘I have been’, not the present subjunctive of *sia*. *Prope* governs accusative *te*, recasting *ti … allato* as a prepositional phrase.
 
 > 146 Se più adiven che fortuna ti cogla  
-> (if ever again it happens that fortune catches you)
+> (If ever again it happens that fortune catches you)
 >
 > 147 Ove sia gente in simigliante piato;  
-> (where there are people in a like dispute;)
+> (Where there are people in a like dispute;)
 
 > 146 Si a casu venit quod fortuna te inducat  
 > (If it should happen that Fortune brings you)
@@ -1197,7 +1197,7 @@
 - *Ubi sint gentes* keeps the local clause *Ove sia gente* and its subjunctive for an unspecified place. Latin makes collective singular *gente* plural: *gentes* is nominative plural of *gens*, with *sint*, 3rd pl. present subjunctive of *sum*. *In simili causa* keeps *in* with an ablative phrase; *simili* agrees with feminine singular *causa*, used for *piato* in the sense of a case or dispute.
 
 > 148 Che voler ciò udir è bassa vogla.  
-> (for to wish to hear that is a base desire.)
+> (For to wish to hear that is a base desire.)
 
 > 148 Quia velle istud tale audire est infimum velle.  
 > (For wanting to hear such a thing is a base desire.)

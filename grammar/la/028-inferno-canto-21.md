@@ -6,10 +6,10 @@
 > (Thus from bridge to bridge, speaking of other things)
 >
 > 2 Che la mia Comedia parlar non cura,  
-> (of which my Comedy does not care to speak,)
+> (Of which my Comedy does not care to speak,)
 >
 > 3 Venimmo, e tenemmo el colmo, quando  
-> (we came, and kept to the crest, when)
+> (We came, and kept to the crest, when)
 
 > 1 Sic de ponte in pontem, aliud loquendo  
 > (Thus from bridge to bridge, speaking of other things)
@@ -26,10 +26,10 @@
 - *Venimus* is here the first-person plural perfect indicative of *venio*, answering to *Venimmo*. For the second Italian past form, *tenemmo*, Serravalle uses the imperfect *tenebamus* (from *teneo*), presenting the keeping of the crest as continuing when the next action occurred. *Culmen* is its neuter accusative singular object. *Quando* retains the position of *quando* at the line end but introduces the verb in line 4.
 
 > 4 Ristemmo per veder altra fexura  
-> (we stopped to see another cleft)
+> (We stopped to see another cleft)
 >
 > 5 Di Malebolge, e gl' altri pianti vani;  
-> (of Malebolge, and the other vain laments;)
+> (Of Malebolge, and the other vain laments;)
 
 > 4 Resedimus ut videremus alteram fixuram  
 > (We stopped to see another cleft)
@@ -42,7 +42,7 @@
 - *Et altos planctus vanos* supplies a second accusative object of *videremus*. *Planctus* is accusative plural of the fourth-declension noun *planctus*, as the agreeing *altos* and *vanos* show. *Altos* ‘loud’ corresponds to *alti* rather than this manuscript’s *altri* ‘other’; the Latin thus differs in sense, not merely in its omission of the article *gl’*.
 
 > 6 E vidila mirabilmente scura.  
-> (and I saw it wondrously dark.)
+> (And I saw it wondrously dark.)
 
 > 6 Et vidi illam mirabiliter obscuram.  
 > (And I saw it wondrously dark.)
@@ -53,10 +53,10 @@
 > (As in the arsenal of the Venetians)
 >
 > 8 Bolle nell'inverno la tenace pece,  
-> (boils in winter the tenacious pitch,)
+> (Boils in winter the tenacious pitch,)
 >
 > 9 Per rimpalmar li legni lor non sani,  
-> (to coat anew those ships of theirs that are unsound,)
+> (To coat anew those ships of theirs that are unsound,)
 
 > 7 Qualis in arsena Venetorum  
 > (As in the Venetian arsenal)
@@ -73,7 +73,7 @@
 - *Ad rimpalmandum* closely Latinizes *per rimpalmar*: *ad* with the accusative gerund expresses purpose. The gerund governs the accusative plural *ligna*, rather than being replaced by a gerundive agreeing with it. *Ligna* reproduces the use of *legni* ‘timbers’ for ships; *eorum* renders the possessive *lor* by a genitive plural, while neuter plural *non sana* preserves the Italian negative description.
 
 > 10 Che navigar non ponno, in quella vece  
-> (which cannot sail, in the meantime)
+> (Which cannot sail, in the meantime)
 
 > 10 Quare navigare non possunt, et in illius vicem  
 > (Wherefore they cannot sail, and in place of that)
@@ -82,10 +82,10 @@
 - Serravalle adds *et* before *in illius vicem*, which introduces the following activities. Accusative *vicem* with *in* and the dependent genitive singular *illius* gives ‘in place of that’: the Latin takes *in quella vece* as substitution rather than simply as a time expression.
 
 > 11 Chi fa suo legno nuovo, e chi ristoppa  
-> (one builds his ship anew, and another reca ulks)
+> (One builds his ship anew, and another reca ulks)
 >
 > 12 Le coste a quel che più viaggi fece;  
-> (the ribs of one that made more voyages;)
+> (The ribs of one that made more voyages;)
 
 > 11 Quidam facit suum lignum novum, et quidam ristoppat  
 > (One builds his own new vessel, and another caulks)
@@ -98,7 +98,7 @@
 - *Illi* renders *a quel* by a dative singular of *ille*: it marks the vessel whose ribs are worked on. The understood noun is neuter *lignum*, hence the neuter relative *quod*. Unlike *illi*, *quod* is nominative, the subject of *fecit* (third-person singular perfect indicative of *facio*). *Plura viagia* is its accusative plural object, with the comparative *plura* and the medieval neuter *viagium* closely matching *più viaggi*.
 
 > 13 Chi ribacte da prora, e chi da poppa;  
-> (one hammers at the prow, and another at the stern;)
+> (One hammers at the prow, and another at the stern;)
 
 > 13 Quidam repercutiunt a prora, et quidam a puppi;  
 > (Some hammer at the prow, and some at the stern;)
@@ -107,7 +107,7 @@
 - *A prora … a puppi* follows *da prora … da poppa* with *a* and the ablative to designate the end at which the work is done. *Prora* is a first-declension ablative singular; *puppi* is the ablative singular in *-i* of *puppis*.
 
 > 14 Altri fan remi, et altri volgen sarte;  
-> (others make oars, and others twist shrouds;)
+> (Others make oars, and others twist shrouds;)
 
 > 14 Alteri faciunt remos, et alteri volvunt sartas;  
 > (Some make oars, and others twist ropes;)
@@ -116,7 +116,7 @@
 - *Remos* directly renders *remi*. *Volvunt sartas* keeps both the turning expressed by *volgen* and the nautical word *sarte*, adapted as a Latin first-declension plural *sartas*.
 
 > 15 Chi terzaruolo et artimon rintoppa:  
-> (one patches foresail and mainsail:)
+> (One patches foresail and mainsail:)
 
 > 15 Quidam terzarolum et artimonem rintoppant:  
 > (Some patch the foresail and the mainsail:)
@@ -125,10 +125,10 @@
 - *Terzarolum et artimonem* similarly preserves the two sail names but gives them Latin accusative singular endings: *terzarolum* is a second-declension form, *artimonem* a third-declension form from *artimo*, stem *artimon-*.
 
 > 16 Tal, non per fuoco ma per divin'arte,  
-> (so, not by fire but by divine art,)
+> (So, not by fire but by divine art,)
 >
 > 17 Bollia laggiù una pegola spessa,  
-> (there boiled down there a thick pitch,)
+> (There boiled down there a thick pitch,)
 
 > 16 Talis, non per ignem sed per divinam artem,  
 > (So, not by fire but by divine art,)
@@ -141,7 +141,7 @@
 - *Una pix spissa*, the postponed subject, follows *una pegola spessa* even in using *una* with the force of an indefinite article, where Classical Latin would ordinarily leave the noun unmarked. *Una* and *spissa* are feminine nominative singular, agreeing with *pix*.
 
 > 18 Che 'nvescava la ripa d'ogni parte.  
-> (which smeared the bank on every side.)
+> (Which smeared the bank on every side.)
 
 > 18 Que inviscabat ripam ex omni parte.  
 > (Which made the bank sticky on every side.)
@@ -155,10 +155,10 @@
 > (I saw it, but I saw nothing in it)
 >
 > 20 Se non le bolle, che 'l bollor levava,  
-> (save the bubbles that the boiling raised,)
+> (Save the bubbles that the boiling raised,)
 >
 > 21 Gonfiar, e riseder tutta compressa.  
-> (swelling, and it settling back all flattened.)
+> (Swelling, and it settling back all flattened.)
 
 > 19 Ego videbam ipsam, sed nondum videbam in ea  
 > (I saw it, but did not yet see in it)
@@ -178,10 +178,10 @@
 > (While I was gazing fixedly down there,)
 >
 > 23 El duca mio, dicendo: Guarda, guarda,  
-> (my guide, saying: Look out, look out,)
+> (My guide, saying: Look out, look out,)
 >
 > 24 Mi trasse a sè del luogo ov'io stava.  
-> (drew me to him from the place where I stood.)
+> (Drew me to him from the place where I stood.)
 
 > 22 Dum illuc infra fixus respiciebam,  
 > (While I gazed fixedly down there,)
@@ -200,13 +200,13 @@
 > (Then I turned like the man who is eager)
 >
 > 26 Di veder quel che li convien fuggire,  
-> (to see what he must flee,)
+> (To see what he must flee,)
 >
 > 27 E cui paura subita sgaglarda,  
-> (and whom sudden fear unnerves,)
+> (And whom sudden fear unnerves,)
 >
 > 28 Che, per veder, non indugia 'l partire:  
-> (who, for the sake of seeing, does not delay his departure:)
+> (Who, for the sake of seeing, does not delay his departure:)
 
 > 25 Tunc me volvi sicut homo qui tardat  
 > (Then I turned like someone who delays)
@@ -227,10 +227,10 @@
 - *Qui* resumes the same antecedent in the nominative as subject of *non differt* (3rd sg. pres. ind. act. of *differo*). *Propter videre* closely imitates *per veder*, putting a substantivized infinitive after a preposition that normally governs an accusative noun; a more classical purpose construction would be *videndi causa*. By contrast, for the Italian substantivized infinitive *’l partire*, Latin uses an ordinary noun, *recessum* (acc. sg. of the fourth-declension *recessus*), as object of *differt*.
 
 > 29 E vidi dietro a noi un diavol nero  
-> (and I saw behind us a black devil)
+> (And I saw behind us a black devil)
 >
 > 30 Correndo su per lo scoglo venire.  
-> (coming at a run up the crag.)
+> (Coming at a run up the crag.)
 
 > 29 Et vidi retro nos unum dyabolum nigrum  
 > (And I saw behind us a black devil)
@@ -256,7 +256,7 @@
 > (And how harsh he seemed to me in bearing,)
 >
 > 33 Coll' hale aperte, sopra 'l piè leggero!  
-> (with his wings spread, light on his feet!)
+> (With his wings spread, light on his feet!)
 
 > 32 Et quantum michi apparebat in actu acerbus,  
 > (And how savage he seemed to me in his manner,)
@@ -272,10 +272,10 @@
 > (His shoulder, which was sharp and high,)
 >
 > 35 Carcava un peccator con ambo l'anche,  
-> (a sinner was loading with both haunches,)
+> (A sinner was loading with both haunches,)
 >
 > 36 Al qual tenea de' piè gremito el nerbo.  
-> (of whom he held gripped the sinew of the feet.)
+> (Of whom he held gripped the sinew of the feet.)
 
 > 34 Humerum suum, qui erat acutus et superbus,  
 > (His shoulder, which was sharp and proud,)
@@ -300,7 +300,7 @@
 - *De nostro ponte* retains the fronted phrase *Del nostro ponte*: *de* governs *ponte* (abl. sg. of *pons*), with *nostro* agreeing. *Dixit* (3rd sg. perfect indicative active of *dico*) renders *dïsse*. *O Malebranche* takes over the Italian name unchanged in direct address; it is vocative in function.
 
 > 38 Ecc' un degl' anziani di Sancta Zita:  
-> (behold one of the elders of Santa Zita:)
+> (Behold one of the elders of Santa Zita:)
 
 > 38 Ecce unus de antianis Sancte Zite:  
 > (Here is one of the elders of Santa Zita;)
@@ -309,10 +309,10 @@
 - For *di Sancta Zita* Serravalle instead uses a genitive without a preposition: *Sancte Zite*, with medieval *-e* for *-ae* in both the adjective and the name.
 
 > 39 Mettetel socto, ch'io torno per anche  
-> (put him under, for I go back for more)
+> (Put him under, for I go back for more)
 >
 > 40 A quella terra che n'è ben fornita:  
-> (to that town which is well supplied with them:)
+> (To that town which is well supplied with them:)
 
 > 39 Mictas eum infra, quia ego redeo pro aliis  
 > (Put him below, for I'll return for more)
@@ -325,7 +325,7 @@
 - *Ad illam terram* preserves *A quella terra* as the destination of *redeo*, with *ad* governing the accusative. *Que* (for *quae*) refers to *terram* but is nom. fem. sg. as subject of *est*. *De illis* expands the pronominal *ne* into *de* with an ablative plural; *bene fulsita* renders *ben fornita*. *Fulsita* is a medieval passive participial form meaning ‘stocked, supplied’, nominative feminine singular with *que*; with *est* it describes the town’s state.
 
 > 41 Ognun v'è baractier, fuor che Buonturo;  
-> (everyone there takes bribes, except Buonturo;)
+> (Everyone there takes bribes, except Buonturo;)
 
 > 41 Quilibet est ibi baractarius, preter Bonturum;  
 > (Everyone there is a barrator, except Bonturo;)
@@ -334,7 +334,7 @@
 - *Preter* (for *praeter*) replaces the two-word exception *fuor che* with a preposition governing the accusative. *Bonturum* gives *Buonturo* a Latin case ending and has *Bon-* rather than the manuscript’s *Buon-*.
 
 > 42 Del no, per li denar, vi si fa ita.  
-> (of no, for money, they make a yes there.)
+> (Of no, for money, they make a yes there.)
 
 > 42 De non, pro denariis, fit ibi ita.  
 > (For money, No there becomes Yes.)
@@ -348,10 +348,10 @@
 > (Down there he flung him, and along the hard crag)
 >
 > 44 Si volse, e mai non fu mastino sciolto  
-> (he turned, and never was a mastiff loosed)
+> (He turned, and never was a mastiff loosed)
 >
 > 45 Con tanta fretta a seguitar lo furo.  
-> (in such haste to pursue the thief.)
+> (In such haste to pursue the thief.)
 
 > 43 Illuc infra eum proiecit, et per scopulum durum  
 > (He threw him down there, and along the hard crag)
@@ -377,10 +377,10 @@
 - *Et redivit sursum cum vultu* follows *e tornò su col volto* element for element. *Redivit* is the 3rd sg. perfect indicative active of *redeo* (beside *rediit*); *sursum* supplies the upward direction. *Cum* takes the ablative *vultu* (fourth-declension *vultus*), reproducing Italian *col* rather than converting ‘face first’ into a Latin adverb.
 
 > 47 Ma' dimon, che del ponte avean coperchio,  
-> (but the demons, who had the bridge for cover,)
+> (But the demons, who had the bridge for cover,)
 >
 > 48 Gridàr: Qui non ha luogo el Sancto Volto;  
-> (cried: Here the Holy Face has no place;)
+> (Cried: Here the Holy Face has no place;)
 
 > 47 Sed demones, qui de ponte habebant cooperturam,  
 > (But the demons who sheltered beneath the bridge)
@@ -393,7 +393,7 @@
 - *Clamaverunt* (3rd pl. perfect indicative active of *clamo*) renders *gridàr* and introduces direct speech. *Hic non habet locum Sanctus Vultus* preserves the order of *qui non ha luogo el Sancto Volto*: *hic* is the adverb ‘here’, *locum* the direct object of *habet* (3rd sg. present indicative active), and *Sanctus Vultus* the postposed nominative subject, without Italian *el*.
 
 > 49 Qui si nuota altrimenti che nel Serchio;  
-> (here one swims otherwise than in the Serchio;)
+> (Here one swims otherwise than in the Serchio;)
 
 > 49 Hic nactatur aliter quam in Serchio;  
 > (Here one swims differently than in the Serchio;)
@@ -402,10 +402,10 @@
 - *In Serchio* keeps *in* from *nel Serchio* but drops the article; *Serchio* occupies the ablative position after locative *in*.
 
 > 50 Però se tu non vuoi de' nostri graffi,  
-> (so if you want none of our claws,)
+> (So if you want none of our claws,)
 >
 > 51 Non far sopra la pegola soperchio.  
-> (do not stick out above the pitch.)
+> (Do not stick out above the pitch.)
 
 > 50 Quare si tu non vis de nostris graffiis,  
 > (So, if you do not want any of our hooks,)
@@ -427,7 +427,7 @@
 - *Cum plusquam centum raffis* follows *con più di cento raffi*. Instrumental *cum* reproduces *con* where Classical Latin could use the ablative alone. *Plusquam*, written together, represents *plus quam* ‘more than’; *centum* is indeclinable, and *raffis* is the ablative plural of a Latinized form of Italian *raffi*.
 
 > 53 Disser: Coverto convien che tu balli,  
-> (they said: Under cover you must dance,)
+> (They said: Under cover you must dance,)
 
 > 53 Dixerunt: Cooperte convenit quod hic tripudies,  
 > (They said: You must dance covered over here,)
@@ -436,7 +436,7 @@
 - *Convenit quod hic tripudies* preserves impersonal *convien che tu balli*. *Convenit* is 3rd sg. present indicative active of *convenio*, ‘it is fitting’; its content is supplied by *quod* with *tripudies* (2nd sg. present subjunctive active of *tripudio*). The finite clause follows Italian *che* rather than the more Classical accusative and infinitive *te tripudiare*. The verb ending suffices for *tu*; *hic* ‘here’ is supplied.
 
 > 54 Sì che, se puoi, nascosamente accaffi.  
-> (so that, if you can, you may snatch in secret.)
+> (So that, if you can, you may snatch in secret.)
 
 > 54 Ita quod, si potes, absconsus accaffes.  
 > (So that, if you can, you may steal unseen.)
@@ -450,10 +450,10 @@
 > (No differently cooks their scullions)
 >
 > 56 Fanno attufar nel mezzo la caldaia  
-> (make plunge into the middle of the cauldron)
+> (Make plunge into the middle of the cauldron)
 >
 > 57 La carne cogl' uncin, perchè non galli.  
-> (the meat with their hooks, so that it does not float.)
+> (The meat with their hooks, so that it does not float.)
 
 > 55 Non aliter coqui suis vasallis  
 > (No differently do cooks by their vassals)
@@ -473,10 +473,10 @@
 > (The good Master: So that it may not be seen)
 >
 > 59 Che tu ci sia, mi disse, giù t'agguatta  
-> (that you are here, he said to me, crouch down)
+> (That you are here, he said to me, crouch down)
 >
 > 60 Dopp' un scheggion ch' alcun schermo t'haia.  
-> (behind a crag that may afford you some shelter.)
+> (Behind a crag that may afford you some shelter.)
 
 > 58 Bonus magister: Ad hoc ut non appareat  
 > (The good Master: So that it may not appear)
@@ -496,7 +496,7 @@
 > (And for no assault that may be made on me)
 >
 > 62 Non temer tu, ch'i'ò le cose conte,  
-> (do not fear, for I know these things well,)
+> (Do not fear, for I know these things well,)
 
 > 61 Et pro nulla offensione que michi fiat,  
 > (And whatever offense may be done to me,)
@@ -510,7 +510,7 @@
 - *Quia ego habeo res manifestas* takes *ch’* causally. *Ego* makes the subject explicit as in *i’ò*; *habeo* (1st sg. pres. ind. act. of *habeo*) keeps *ò*, and *res manifestas* keeps the order of *le cose conte*. *Manifestas* is an adjective agreeing with accusative plural *res*: literally ‘I have the matters clear’, rather than a Latin verb meaning ‘I know’.
 
 > 63 Perch'altre volte fui a tal baracta.  
-> (because at other times I was in such a fray.)
+> (Because at other times I was in such a fray.)
 
 > 63 Quia alias fui ad talem baractam.  
 > (Having faced such a skirmish before.)
@@ -526,10 +526,10 @@
 - *Postea transivit* follows *Poscia passò*: *transivit* (3rd sg. perf. ind. act. of *transeo*) renders the Italian simple past. *Ultra* ‘beyond’ takes the accusative *caput*, replacing *di là di*; *caput pontis* keeps the image of *cò del ponte*, with *pontis* (gen. sg. of *pons*) dependent on *caput*. The construction places the movement beyond the bridge-end, not simply across the bridge.
 
 > 65 Ma come giunse in su la ripa sexta,  
-> (but when he came upon the sixth bank,)
+> (But when he came upon the sixth bank,)
 >
 > 66 Mestier li fu d'aver sicura fronte.  
-> (he had need of a steadfast countenance.)
+> (He had need of a steadfast countenance.)
 
 > 65 Et quam cito pervenit super ripam sextam,  
 > (And as soon as he reached the sixth bank,)
@@ -546,10 +546,10 @@
 > (With that fury and with that storm)
 >
 > 68 Ch' escono e cani addosso al poverello,  
-> (with which dogs rush out at the poor man)
+> (With which dogs rush out at the poor man)
 >
 > 69 Che di subito chiede ove s'arresta;  
-> (who suddenly begs where he stops,)
+> (Who suddenly begs where he stops,)
 
 > 67 Cum illo furore et cum illa tempestate,  
 > (With the fury and the storm)
@@ -566,10 +566,10 @@
 - *Statim querit ubi se restat* closely follows *di subito chiede ove s’arresta*. *Statim* replaces the adverbial phrase; *querit* (3rd sg. pres. ind. act. of *quaero*, with medieval *e* for *ae*) has the sense ‘asks for alms’. *Ubi* introduces a clause of place, not an indirect question about where to stop. *Restat* (3rd sg. pres. ind. act. of *resto*) takes a reflexive *se* on the model of *s’arresta*, although Latin *resto* is normally intransitive.
 
 > 70 Usciron quei di socto al ponticello,  
-> (they came out from under the little bridge,)
+> (They came out from under the little bridge,)
 >
 > 71 E volser verso lui tutti e runcigli.  
-> (and turned all their hooks toward him.)
+> (And turned all their hooks toward him.)
 
 > 70 Exierunt illi extra ponticellum,  
 > (Those demons came out from the little bridge)
@@ -594,7 +594,7 @@
 > (Before your hook takes me,)
 >
 > 74 Traggasi avanti l'un di voi che m'oda;  
-> (let one of you come forward to hear me;)
+> (Let one of you come forward to hear me;)
 
 > 73 Antequam uncus vester me capiat,  
 > (Before your hook catches me,)
@@ -607,7 +607,7 @@
 - *Qui me audiat* follows *che m’oda*: *qui* refers to *unus* and is nominative as subject of *audiat* (3rd sg. pres. subj. act. of *audio*). The relative clause expresses the purpose of stepping forward, ‘to hear me’.
 
 > 75 E poi d'arrunciglarmi si consigli.  
-> (and then let him consider hooking me.)
+> (And then let him consider hooking me.)
 
 > 75 Et postea de runcare me consilium fiat.  
 > (And then decide whether to hook me.)
@@ -625,7 +625,7 @@
 - *Vadat Malacoda* keeps the verb before its subject. *Vadat* (3rd sg. pres. subj. act. of *vado*) is jussive like *vada*; the name *Malacoda* is taken over as the nominative subject, not a vocative.
 
 > 77 Perch' un si mosse, e gl'altri stetter fermi;  
-> (whereat one moved, and the others stood still;)
+> (Whereat one moved, and the others stood still;)
 
 > 77 Quare unus se movit, et alii steterunt firmi;  
 > (So one moved while the others stood still;)
@@ -634,7 +634,7 @@
 - *Et alii steterunt firmi* follows *e gl’altri stetter fermi*, omitting the article. Substantival *alii* is nominative masculine plural; *steterunt* is 3rd pl. perf. ind. act. of *sto*. *Firmi* is a predicate adjective agreeing with *alii*, not an adverb modifying *steterunt*.
 
 > 78 E venne a lui dicendo: Or che gli approda?  
-> (and he came to him, saying: Now what good does it do him?)
+> (And he came to him, saying: Now what good does it do him?)
 
 > 78 Et venit ad eum dicendo: Quid tibi approdat?  
 > (And he came to him saying: What good does it do you?)
@@ -648,13 +648,13 @@
 > (Do you think, Malacoda, that you see me here,)
 >
 > 80 Esser venuto, disse 'l mio maestro,  
-> (having come, said my master,)
+> (Having come, said my master,)
 >
 > 81 Sicuro già da tutti vostri schermi,  
-> (safe already from all your resistance,)
+> (Safe already from all your resistance,)
 >
 > 82 Senza voler divino e fato destro?  
-> (without divine will and favoring fate?)
+> (Without divine will and favoring fate?)
 
 > 79 Credis tu, Malacoda, hic videre me  
 > (Do you think, Malacoda, that here you see me)
@@ -678,7 +678,7 @@
 > (Let us go, for in heaven it is willed)
 >
 > 84 Ch' io mostri altrui questo cammin silvestro.  
-> (that I show another this wild way.)
+> (That I show another this wild way.)
 
 > 83 Permicte nos ire, quia sit voluntas in celo  
 > (Let us go, for it is willed in Heaven)
@@ -694,7 +694,7 @@
 > (Then his pride so fell away)
 >
 > 86 Che si lassò cader l'uncino a' piedi,  
-> (that he let his hook fall at his feet,)
+> (That he let his hook fall at his feet,)
 
 > 85 Tunc arrogantia ei ita cecidit,  
 > (Then his arrogance fell so low)
@@ -707,7 +707,7 @@
 - *Dimisit cadere uncum* imitates *lassò cader l’uncino*: *dimitto* is used in the permissive sense ‘let’, with *cadere* (present active infinitive of *cado*) and *uncum* (acc. sg. of *uncus*) as the thing allowed to fall. *Ad pedes* follows *a’ piedi*, with *ad* and the accusative plural of *pes* marking the endpoint.
 
 > 87 E disse agl' altri: Omai non sia feruto.  
-> (and said to the others: Now let him not be struck.)
+> (And said to the others: Now let him not be struck.)
 
 > 87 Et dixit aliis: Ammodo non feriatur.  
 > (And said to the others: From now on, let him not be struck.)
@@ -719,10 +719,10 @@
 > (And my master to me: O you who sit)
 >
 > 89 Tra gli scheggion del ponte guatto guatto,  
-> (among the crags of the bridge, well hidden,)
+> (Among the crags of the bridge, well hidden,)
 >
 > 90 Sicuramente omai a me ti riedi.  
-> (safely now come back to me.)
+> (Safely now come back to me.)
 
 > 88 Et dux meus ad me: O tu, qui sedes  
 > (And my guide to me: O you who sit)
@@ -751,10 +751,10 @@
 - *Festinus* ‘hastening’ renders *rapto* by a nominative masculine singular adjective agreeing with the understood subject: it describes the person coming and thus conveys the manner of his coming.
 
 > 92 E' diavoli si fecer tutti avanti,  
-> (and the devils all came forward,)
+> (And the devils all came forward,)
 >
 > 93 Sì ch'io temetti non tenesse[r] pacto.  
-> (so that I feared they might not keep the pact.)
+> (So that I feared they might not keep the pact.)
 
 > 92 Et dyaboli fecerunt se omnes ante,  
 > (And all the devils came forward,)
@@ -770,10 +770,10 @@
 > (Thus I once saw the foot soldiers fear)
 >
 > 95 Ch'usciron patteggiati di Caprona,  
-> (who came out of Caprona under terms,)
+> (Who came out of Caprona under terms,)
 >
 > 96 Vedendo sè tra nimici cotanti.  
-> (seeing themselves among so many enemies.)
+> (Seeing themselves among so many enemies.)
 
 > 94 Et sic vidi ego iam timere famulos  
 > (And so once I saw the foot soldiers fear)
@@ -794,10 +794,10 @@
 > (I pressed close with my whole body)
 >
 > 98 Lungo 'l mio duca e non torcea gl'ochi  
-> (alongside my guide and did not turn my eyes)
+> (Alongside my guide and did not turn my eyes)
 >
 > 99 Da la sembianza lor ch'era non buona.  
-> (from their look, which was not good.)
+> (From their look, which was not good.)
 
 > 97 Ego me hesi cum tota persona  
 > (I pressed myself with my whole body)
@@ -817,7 +817,7 @@
 > (And lowering their hooks: Shall I touch him,)
 >
 > 101 Dicea l'uno all'altro, in sul groppone?  
-> (one was saying to the other, on the rump?)
+> (One was saying to the other, on the rump?)
 
 > 100 Ipsi inclinabant raffos, et: Vis quod ego eum tangam,  
 > (They lowered their hooks, and: Shall I touch him)
@@ -846,10 +846,10 @@
 > (But that demon who was conversing)
 >
 > 104 Col duca mio, si volse tutto presto  
-> (with my guide turned very quickly,)
+> (With my guide turned very quickly,)
 >
 > 105 Dicendo: Posa, posa, Scarmiglone.  
-> (saying: Hold, hold, Scarmiglione.)
+> (Saying: Hold, hold, Scarmiglione.)
 
 > 103 Sed ille demon, qui tenebat sermonem  
 > (But the demon who was talking)
@@ -869,10 +869,10 @@
 > (Then he said to us: To go farther along this)
 >
 > 107 Scoglo già non si può, però che giace  
-> (crag is no longer possible, because there lies)
+> (Crag is no longer possible, because there lies)
 >
 > 108 Tutto spezzato al fondo l'arco sesto:  
-> (all shattered at the bottom the sixth arch:)
+> (All shattered at the bottom the sixth arch:)
 
 > 106 Postea dixit nobis: Ulterius iri per istum  
 > (Then he said to us: Going farther along this)
@@ -889,13 +889,13 @@
 - *Totus fractus* renders *tutto spezzato*. *Fractus* is the perfect passive participle of *frango*, predicative with *iacet*; both *totus* and *fractus* agree in the nominative masculine singular with *arcus* (fourth declension), as does the ordinal *sextus*. Locative *in fundo* has *in* with the ablative for Italian *al fondo*.
 
 > 109 E se l'andar avanti pur vi piace,  
-> (and if it still pleases you to go on,)
+> (And if it still pleases you to go on,)
 >
 > 110 Andatevene su per questa grotta;  
-> (go on up along this rocky bank;)
+> (Go on up along this rocky bank;)
 >
 > 111 Press'a un altro scoglo che via face.  
-> (close to another crag that makes a path.)
+> (Close to another crag that makes a path.)
 
 > 109 Et si ire ante pur vobis placet,  
 > (And if you still wish to go farther,)
@@ -914,10 +914,10 @@
 > (Yesterday, five hours later than this hour,)
 >
 > 113 Mille dugento con sexanta sei  
-> (a thousand two hundred and sixty-six)
+> (A thousand two hundred and sixty-six)
 >
 > 114 Anni fornì, che qui la via fu rocta.  
-> (years were completed since the way was broken here.)
+> (Years were completed since the way was broken here.)
 
 > 112 Heri, magis ultra quinque horis, quam ista hora,  
 > (Yesterday, five hours later than this hour,)
@@ -939,7 +939,7 @@
 > (I am sending some of these of mine that way,)
 >
 > 116 A riguardar s'alcun se ne sciorina:  
-> (to look whether anyone is out of it airing himself:)
+> (To look whether anyone is out of it airing himself:)
 
 > 115 Ego micto versus illam partem de istis meis,  
 > (I am sending some of these men of mine over there)
@@ -953,7 +953,7 @@
 - *Se sciorinat* takes over *se … sciorina*, giving the Italian verb a Latin 3rd sg. pres. ind. act. ending, as if from *sciorino, sciorinare*, and retaining the reflexive accusative *se*. There is no separate equivalent for *ne*, ‘out of it’.
 
 > 117 Gite con lor, che non saranno rei.  
-> (go with them, for they will not be wicked.)
+> (Go with them, for they will not be wicked.)
 
 > 117 Vadatis cum ipsis, quia non erunt vobis nocivi.  
 > (Go with them, for they will do you no harm.)
@@ -965,7 +965,7 @@
 > (Come forward, Alichino and Calcabrina,)
 >
 > 119 Cominciò elli a dir, e tu, Cagnazzo;  
-> (he began to say, and you, Cagnazzo;)
+> (He began to say, and you, Cagnazzo;)
 
 > 118 Trahas te ante, Alichine et Calcabrine,  
 > (Step forward, Alichino and Calcabrina,)
@@ -978,7 +978,7 @@
 - *Et tu, Cagnazze* resumes the address exactly where *e tu, Cagnazzo* does, with no repeated verb. *Tu* is the nominative subject of the understood command; *Cagnazze* is vocative.
 
 > 120 E Barbariccia guidi la decina.  
-> (and let Barbariccia lead the ten.)
+> (And let Barbariccia lead the ten.)
 
 > 120 Et Barbaricia conducat decinam.  
 > (And let Barbariccia lead the ten.)
@@ -989,10 +989,10 @@
 > (Let Libicocco come forward, and Draghignazzo,)
 >
 > 122 Cyriatto sannuto, e Graffiacane,  
-> (tusked Ciriatto, and Graffiacane,)
+> (Tusked Ciriatto, and Graffiacane,)
 >
 > 123 E Farfarello, e Rubicante pazzo.  
-> (and Farfarello, and mad Rubicante.)
+> (And Farfarello, and mad Rubicante.)
 
 > 121 Libichoccus veniat, et Drag[ag]natius,  
 > (Libicocco come forward, and Draghignazzo,)
@@ -1017,10 +1017,10 @@
 - *Bullientes* (acc. fem. pl. of *bulliens*, the present active participle of *bullio*, ‘boil’) agrees with *panas*. The latter takes over *pane* as a Latin first-declension noun, *pana*, preserving the Italian plural even though English “birdlime” is a mass noun.
 
 > 125 Costor sien salvi infin all'altro scheggio,  
-> (let these men be safe as far as the other crag,)
+> (Let these men be safe as far as the other crag,)
 >
 > 126 Che tutto intero va sopra le tane.  
-> (which runs all unbroken over the dens.)
+> (Which runs all unbroken over the dens.)
 
 > 125 Isti sint salvi usque ad alium scopulum,  
 > (Let these men be safe as far as the next crag,)
@@ -1048,7 +1048,7 @@
 > (I said, pray, without escort let us go alone,)
 >
 > 129 Se tu sa'ire, ch'io per me non la cheggio.  
-> (if you know the way, for I for my part do not ask for one.)
+> (If you know the way, for I for my part do not ask for one.)
 
 > 128 Dixi ego, deh sine scorta vadamus soli,  
 > (I said. Come, let us go alone without an escort,)
@@ -1065,10 +1065,10 @@
 > (If you are as watchful as you usually are,)
 >
 > 131 Non vedi tu che digrignano e denti,  
-> (do you not see that they gnash their teeth,)
+> (Do you not see that they gnash their teeth,)
 >
 > 132 E colle cigla ne minaccian duoli?  
-> (and with their brows threaten us with pain?)
+> (And with their brows threaten us with pain?)
 
 > 130 Si tu es providus, sicut soles,  
 > (If you are as wary as you usually are,)
@@ -1093,10 +1093,10 @@
 - *Volo quod non paveas* shifts the negative. In *Non vo’che tu paventi* the principal verb is negated; in Latin *volo* (1st sg. pres. ind. of *volo*) is affirmative, and *non* negates *paveas* (2nd sg. pres. subj. act. of *paveo*). The medieval volitional construction *volo quod* with a finite subjunctive answers to *vo’che*; the person of *tu* is expressed by the ending alone.
 
 > 134 Lassali digrignar pur a lor senno,  
-> (let them gnash away to their hearts' content,)
+> (Let them gnash away to their hearts' content,)
 >
 > 135 Che fanno ciò per li lesi dolenti.  
-> (for they do this for the tormented wretches.)
+> (For they do this for the tormented wretches.)
 
 > 134 Permictas eos digrignare pur ad eorum sensum,  
 > (Just let them gnash as they please,)
@@ -1117,10 +1117,10 @@
 - *Per aggerem sinistrum* preserves the route construction of *Per l’argine sinistro*: *per* governs the accusative singular of *agger*, and the agreeing adjective follows its noun. *Voltam dederunt* copies *volta dienno* word for word rather than using a simple Latin verb for turning. *Voltam* is an Italianate noun put into the accusative as object of *dederunt* (3rd pl. perf. ind. act. of *do*), ‘they gave a turn’.
 
 > 137 Ma prim'havea a ciascun la lingua strecta  
-> (but first each had pressed his tongue)
+> (But first each had pressed his tongue)
 >
 > 138 Co'denti, verso 'l mio duca per cenno,  
-> (between his teeth, toward my guide as a signal,)
+> (Between his teeth, toward my guide as a signal,)
 
 > 137 Sed prius habebat quilibet linguam strictam  
 > (But first each had clamped his tongue)
@@ -1134,7 +1134,7 @@
 - *Pro cenno* follows *per cenno* by giving the act the function of a signal. *Pro* takes the ablative; *cenno* is the Italian word retained with a form usable as an ablative singular.
 
 > 139 Et elli havean del cul facto trombetta.  
-> (and they had of the arse made a trumpet.)
+> (And they had of the arse made a trumpet.)
 
 > 139 Et ille fecerat de ano tubiculam.  
 > (And he had made a trumpet of his backside.)

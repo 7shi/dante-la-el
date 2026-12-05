@@ -718,7 +718,7 @@
 > (Our Lord from Saint Peter before)
 >
 > 92 Che ponesse le chiavi in sua balìa?  
-> (that he placed the keys in his power?)
+> (That he placed the keys in his power?)
 
 > 90 De[h]or dicas michi quantum thesaurum voluit  
 > (Pray tell me how much treasure wanted)
