@@ -18,7 +18,7 @@
 > (Scattered them across the plain,)
 >
 > 3 Conversos ad montem, quo ratio eos frugat;  
-> (Turned toward the mountain where justice goads us,)
+> (Turned toward the mountain where reason goads them,)
 
 - *Quamquam subitanea fuga* renders *Advegna che la subitana fuga*: the single concessive conjunction *quamquam* does the work of *Advegna che*. *Subitanea* (nom. fem. sg. of *subitaneus*) keeps the position of the Italian adjective and agrees with *fuga*, the subject of *dispergeret*.
 - *Dispergeret* (3rd sg. imperf. subj. act. of *dispergo*) follows the mood and tense of *Dispergesse*; Classical Latin ordinarily uses the indicative with *quamquam* for an admitted fact. *Istos* (acc. masc. pl. of *iste*) renders the pronominal *color* ‘those people’ and is the direct object. *Per campaniam* keeps the Italian preposition, with the accusative of medieval *campania* ‘open country’.
@@ -122,7 +122,7 @@
 > (And I turned my face toward the slope)
 >
 > 15 Quod versus celum altius dilatatur.  
-> (That rises highest toward the sky.)
+> (That extends higher toward the sky.)
 
 - *Et dedi visum meum contra podium* closely follows *E diedi 'l viso mio incontr'al poggio*. *Dedi* (1st sg. perf. ind. act. of *do*) retains ‘gave’, where English uses “turned”; *visum* (acc. sg. of *visus*) with agreeing *meum* denotes the gaze. *Contra* governs the accusative *podium*: the Latin uses the word corresponding to *poggio* in its medieval topographical sense ‘hill, rise’.
 - *Quod* (nom. neut. sg.) agrees with *podium* but is the subject of *dilatatur* (3rd sg. pres. ind. pass. of *dilato*) in the relative clause. *Versus celum* ‘toward heaven’ follows *'n verso 'l ciel*: *versus* precedes its accusative, and *celum* spells *caelum* with *e* for *ae*. *Altius* is the comparative adverb ‘higher’, taking *più alto* adverbially.
@@ -142,10 +142,10 @@
 > (The sun, which flamed red behind me,)
 >
 > 17 Ruptus erat ante me ad figuram,  
-> (Was broken before me in the shape)
+> (Was broken before me at the figure,)
 >
 > 18 Que habebat in me de suis radiis oppositionem.  
-> (That its rays, meeting me, assumed.)
+> (Which had in me an obstruction of its rays.)
 
 - *Sol, qui retro flammescebat rubeus* follows *Lo sol, che dietro fiammeggiava roggio* without the article. *Qui* (nom. masc. sg.) refers to *sol* and is the subject of *flammescebat* (3rd sg. imperf. ind. act. of *flammesco*); *retro* is an adverb, with no Latin word for ‘me’ after it. *Rubeus* (nom. masc. sg.) is predicative, describing the sun as red while it flamed, just as *roggio* does.
 - *Ruptus erat* retains the order of *rotto … era*: *ruptus* (perf. pass. participle of *rumpo*, nom. masc. sg.) agrees with *sol*. With *erat* it has the form of a pluperfect passive, but here expresses the resulting state, ‘was broken’. *Ante me* renders the relation expressed by *m'era dinanzi* with a preposition and an accusative rather than the Italian pronominal dative.
@@ -237,7 +237,7 @@
 > (of which one does not obstruct another's ray.)
 
 > 28 Nunc, si ante me nulla fit umbra,  
-> (Now, if nothing is shaded before me,)
+> (Now, if no shadow is made before me,)
 >
 > 29 Non mireris plusquam de celis,  
 > (Marvel no more than at the heavens,)
@@ -285,13 +285,13 @@
 > (that one substance in three persons takes.)
 
 > 34 Insipiens est qui credit quod nostra ratio  
-> (Mad is whoever hopes that our reason)
+> (Foolish is whoever believes that our reason)
 >
 > 35 Possit transcurrere infinitam viam,  
 > (Can traverse the infinite way)
 >
 > 36 Que tenet unam substantiam in tribus personis.  
-> (That one substance in three persons holds.)
+> (Which holds one substance in three persons.)
 
 - *Insipiens est qui credit* follows the order of *Matto è chi spera*: the predicate comes first, and the relative *qui* (nom. masc. sg.) has no expressed antecedent. *Insipiens* ‘foolish’ is the negative of *sapiens*, participial in form but adjectival here. *Credit* (3rd sg. pres. ind. act. of *credo*) substitutes ‘believes’ for *spera* ‘hopes’.
 - *Quod nostra ratio possit* closely follows *che nostra ragione possa*. After *credit*, Serravalle uses a finite content clause introduced by *quod* rather than the accusative and infinitive usual in Classical Latin. *Nostra ratio* is consequently nominative, and *possit* (3rd sg. pres. subj. of *possum*) keeps the mood of *possa*.
@@ -409,7 +409,7 @@
 > (Between Lerici and La Turbie the most desolate,)
 >
 > 50 Magis silvestris via erat una scala,  
-> (The most broken rocky slope is a stairway,)
+> (The wildest path was a stairway,)
 >
 > 51 Respectu illius, agilis et aperta.  
 > (Compared with that one, easy and open.)
@@ -452,10 +452,10 @@
 > (questioning his mind about the way,)
 
 > 55 Et interim quod tenebat visum inclinatum,  
-> (And while he, keeping his face lowered,)
+> (And while he kept his face lowered,)
 >
 > 56 Examinabat de itinere mentem,  
-> (Examined his mind about the way,)
+> (He examined his mind about the way,)
 
 - *Et interim quod* renders *E mentre che* almost word for word: *interim* is an adverb, ‘meanwhile’, and *quod* introduces a temporal clause. Together they do the work of *dum*, ‘while’. *Tenebat* (3rd sg. imperfect indicative active of *teneo*) gives the continuing action of *tenea*.
 - *Visum inclinatum* keeps the order of *el viso basso* but uses *visum* (acc. sg. of *visus*), ‘gaze’, and *inclinatum* (perfect passive participle of *inclino*). The participle agrees with the object and describes the state in which he kept it: ‘held his gaze lowered’. There is no equivalent of the article *el*.
@@ -608,7 +608,7 @@
 > (Virgil began, by that peace)
 >
 > 75 Quam ego credo quod per vos omnes expectetur,  
-> (Which I believe awaits you all,)
+> (Which I believe is awaited by you all,)
 
 - *O bene finiti* keeps *O ben finiti* almost word for word: *bene* modifies *finiti*, the perfect passive participle of *finio*, used substantivally in the vocative masculine plural. Where the manuscript joins the second address with *e*, Serravalle instead repeats the vocative particle *o*. *Iam* renders *già*; *spiritus* is vocative plural (fourth declension), with the agreeing participle *ellecti* ‘chosen’, a spelling of *electi* (from *eligo*) with doubled *l*.
 - *Virgilius incepit* preserves the intervening speech tag *Virgilio incominciò*: *incepit* (3rd sg. perf. ind. act. of *incipio*) stands without an infinitive for ‘began to speak’. *Per illam pacem* resumes the address: *per* with the accusative introduces an appeal ‘by that peace’ bearing on the forthcoming imperative, and *illam* retains the demonstrative *quella*.
@@ -658,7 +658,7 @@
 > (By ones, by twos, by threes, and the others stand)
 >
 > 81 Timide atterrando oculum et caput;  
-> (Timidly, lowering eye and muzzle to the ground;)
+> (Timidly, lowering eye and head to the ground;)
 
 - *Sicut* renders *come* and looks forward to *sic* in line 85, as *come* does to *sì*. *Ovicule* (nom. pl. of the feminine diminutive *ovicula*, written with *e* for *ae*) preserves the diminutive of *pecorelle* but needs no article. *Exeunt* (3rd pl. pres. ind. act. of *exeo*) renders *escon*; *ex clauso* gives the place from which they come, with *ex* governing the ablative of the substantivized neuter *clausum*, ‘enclosure’.
 - For *ad una, a due, a tre*, Latin needs neither a preposition nor a repeated phrase: *singule, bine, terne* are distributive numerals, ‘one at a time, two at a time, three at a time’. All three are feminine nominative plurals agreeing with *ovicule* (for *singulae, binae, ternae*). *Et altere stant* closely follows *et altre stanno*: *altere* (for *alterae*) is itself the subject of *stant* (3rd pl. pres. ind. act. of *sto*).
@@ -727,7 +727,7 @@
 > (The light upon the ground on my right side,)
 >
 > 90 Ita quod umbra mei erat apud gruptam,  
-> (So that the shadow lay between me and the cliff,)
+> (So that my shadow was at the cliff,)
 
 - *Quam primum* ‘as soon as’ makes explicit the temporal force of *Come* and introduces a clause with *viderunt* (3rd pl. perfect indicative active of *video*), answering to *vider*. In *illi anteriores*, *illi* (nom. masc. pl.) renders *color*, while the comparative adjective *anteriores* ‘further forward’, agreeing with *illi*, takes the place of the adverb *dinanzi*.
 - *Viderunt ruptam / Lucem* retains the order of *vider rotta / La luce*, including the separation at the line end. *Lucem* (acc. sg. of *lux*) is the object of *viderunt*; *ruptam* (perfect passive participle of *rumpo*, acc. fem. sg.) agrees with it predicatively: what they saw was the light in a broken state.
@@ -752,7 +752,7 @@
 > (not knowing why, did likewise.)
 
 > 92 Et omnes alii qui veniebant prope,  
-> (And all the others who were coming after,)
+> (And all the others who were coming near,)
 >
 > 93 Nesciendo causam, fecerunt tantumdem.  
 > (Not knowing why, did the same.)
@@ -778,7 +778,7 @@
 > (That this is a human body that you see;)
 >
 > 96 Propter quod lumen solis in terra est fixum.  
-> (Therefore the sunlight on the ground is split.)
+> (Therefore the sunlight on the ground is fixed.)
 
 - *Sine vestra interrogatione* retains the initial phrase *Senza vostra domanda*: *sine* governs *interrogatione* (abl. sg. of *interrogatio*), with which *vestra* agrees. *Ego vobis confiteor* preserves even the explicit *io*: *vobis* is the dative of the person addressed, answering to *vi*, and *confiteor* is the 1st sg. present indicative of the deponent *confiteor*, passive in form but active in meaning.
 - *Quod istud est corpus humanum* follows *Che quest'è corp' human*. The first *quod* is a conjunction introducing the content of *confiteor*, a finite clause with the indicative in place of the accusative and infinitive usual in Classical indirect statement. *Istud* is a demonstrative pronoun (nom. neut. sg.) rendering *quest'*, not an article; *corpus humanum* is the predicate nominative.
@@ -803,7 +803,7 @@
 > (That not without power that comes from heaven)
 >
 > 99 Querit superare vestram parietem.  
-> (Does he seek to surmount this wall.)
+> (Does he seek to surmount your wall.)
 
 - *Ne miremini; sed credatis* retains the opposition in *Non vi maraviglate; ma credete*, but uses two independent present subjunctives with directive force. *Ne* negates *miremini* (2nd pl. present subjunctive of the deponent *miror*); the Latin verb needs no separate reflexive corresponding to *vi*. *Sed* introduces the positive injunction *credatis* (2nd pl. present subjunctive active of *credo*).
 - *Quod ... querit* again uses a conjunction and a finite verb for the content of a declaration or belief, here after *credatis* and closely following *credete, / Che*. Within this clause, *non sine virtute* retains both negatives of *non senza virtù*. *Virtute* (abl. sg. of *virtus*) is governed by *sine*; the phrase qualifies *querit*.
@@ -1083,7 +1083,7 @@
 > (Through their curse is not so lost,)
 >
 > 134 Quin possit reddi ad eternum amorem,  
-> (That it cannot return to eternal love,)
+> (That it cannot be restored to eternal love,)
 
 - *Propter eorum maledictionem* makes the causal force of *per lor malediction* explicit. *Propter* governs the accusative *maledictionem*; *eorum*, genitive masculine plural of *is*, renders possessive *lor*. *Non perditur* is third-person singular present indicative passive of *perdo*, corresponding to *non si perde*. There is no separate Latin word for the degree adverb *sì*.
 - *Quin possit* renders *che non possa*. After the negative main clause, *quin* introduces the limit to what is denied: ‘not so lost as to be unable …’. It does the work of *che non* without a separate *non* in the subordinate clause. *Possit* is third-person singular present subjunctive of *possum* and takes the present passive infinitive *reddi*, from *reddo*, ‘be restored’.

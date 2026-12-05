@@ -18,7 +18,7 @@
 > (For sailors and softens the heart,)
 >
 > 3 In die quo dixerunt dulcibus amicis: Ad Deum;  
-> (On the day they said to dear friends: Farewell to God;)
+> (On the day they said to sweet friends: To God;)
 
 - *Erat iam hora* keeps the order of *Era già l’hora*, without an article: *erat* is the third-person singular imperfect indicative of *sum*, and *hora* is nominative. *Que* (medieval spelling of *quae*) is feminine nominative singular, referring to *hora* and serving as subject of both *vertit* and *tenerefacit*.
 - *Vertit desiderium navigantibus* follows *volge ’l desio A’naviganti* across the line break. *Vertit* is present indicative of *verto*, with *desiderium* as its accusative object. *Navigantibus* is the dative plural of the present participle of *navigo*, used as a noun, ‘those who sail’. The dative marks the people affected; the Latin does not make them the possessors of *desiderium* by using a genitive.
@@ -30,7 +30,7 @@
 > (so the new pilgrim with love)
 >
 > 5 Punge, se ode squilla di lontano,  
-> (pricks, if he hears a bell from afar)
+> (it pricks, if he hears a bell from afar)
 >
 > 6 Che paia 'l giorno pianger che si more;  
 > (that seems to mourn the day that dies;)
@@ -66,7 +66,7 @@
 > (My hearing, and to admire one of the souls,)
 >
 > 9 Que, sursum levata, auscultare petebat cum manu.  
-> (Risen, who asked with her hand for silence.)
+> (Who, raised up, asked with her hand to listen.)
 
 - *Quando ego incepi* closely follows *Quand’io incominciai*, even retaining the explicit subject pronoun, which Latin does not require. *Incepi* is the first-person singular perfect active indicative of *incipio*. It governs two coordinated present infinitives, active *reddere* and deponent *admirari*.
 - *Reddere vanum auditum* preserves the order and line break of *render vano L’udire*. The Italian substantivized infinitive becomes *auditum*, accusative singular of the masculine noun *auditus*, ‘hearing’. *Vanum* is its predicate adjective: ‘to render hearing idle’, not ‘to render idlely’.
@@ -102,7 +102,7 @@
 ## Lines 13–21 — The Hymn and the Reader’s Gaze
 
 > 13 Te lucis ante, sì devotamente  
-> (Thee before the light, so devoutly)
+> (Te lucis ante, so devoutly)
 >
 > 14 Gl'uscì di bocha, con sì dolci note,  
 > (came from her mouth, with such sweet notes,)
@@ -259,10 +259,10 @@
 - *Et alius descendit* follows *e l’altro scese*: nominative masculine singular *alius* answers *unus*, where Classical Latin would naturally use *alter* for the other of two. *Descendit* is the narrative 3rd sg. perfect indicative active of *descendo*. *In oppositam partem* uses *in* with the accusative of destination; *oppositam* agrees with *partem* (from *pars*), which gives the less specific ‘side’ for *sponda*.
 
 > 33 Sì che la gente in mezzo si contenne.  
-> (so that the people were held between them.)
+> (so that the people kept themselves in the middle.)
 
 > 33 Ita quod gens in medio se continuit.  
-> (So the people were enclosed between them.)
+> (So that the people kept themselves in the middle.)
 
 - *Ita quod* closely reproduces resultative *sì che*. This medieval conjunction is followed here by the indicative, where a Classical result clause would normally have *ita ut* with the subjunctive. *Gens* (nominative feminine singular) keeps the collective singular of *la gente* without the article; *in medio* expresses position with the ablative of substantivized *medium*.
 - *Se continuit* mirrors *si contenne*: *continuit* is the 3rd sg. perfect indicative active of *contineo*, with reflexive accusative *se* referring to *gens*. The construction means ‘kept itself’ or, idiomatically with *in medio*, ‘remained in the middle’.
@@ -283,7 +283,7 @@
 > (I could clearly make out their fair hair,)
 >
 > 35 Sed in faciebus oculus meus deviabat,  
-> (But my eyes strayed from their faces,)
+> (But in their faces my eye went astray,)
 >
 > 36 Sicut virtus que a nimio confunditur.  
 > (Like a faculty overwhelmed by excess.)
@@ -356,7 +356,7 @@
 > (most pleasing to them will it be to see you.)
 
 > 45 Gratiosum erit eis videre nos satis.  
-> (They will be very glad to see you.)
+> (It will be very pleasing to them to see us.)
 
 - *Gratiosum erit eis* follows *Gratioso lor fia* in placing the predicate adjective first but moves the dative pronoun after the verb. *Erit* is the 3rd sg. fut. ind. of *sum*; *eis* is a dative of reference, ‘to them’. *Gratiosum* is neut. nom. sg. because the subject is the infinitive phrase *videre nos*, ‘to see us’.
 - *Videre* (pres. act. inf. of *video*) corresponds to *veder-*; its accusative object *nos*, however, represents a first-person plural reading or interpretation, not the second-person *-vi* of this manuscript’s *vedervi*. The final adverb *satis* follows the position of *assai* and expresses degree.
@@ -368,7 +368,7 @@
 > (Only three steps, I think, did I descend,)
 
 > 46 Solum per tres passus credo quod descendimus,  
-> (I think I went down only three steps,)
+> (I think we went down only three steps,)
 
 - *Solum per tres passus* renders *Solo tre passi*: *solum* is adverbial, ‘only’, and *per* presents the three steps as the distance traversed. *Tres passus* is accusative plural (*passus* is a fourth-declension noun). The phrase stands first in both texts, though it belongs in sense to the verb of descending.
 - *Credo quod descendimus* follows *credo ch'io scendesse* in using a finite clause after *credo*, rather than the accusative and infinitive usual in Classical Latin. But *descendimus* (here perfect indicative active of *descendo*) is first person **plural**, against the explicit singular *io* and the imperfect subjunctive *scendesse*.
@@ -543,7 +543,7 @@
 > (His first why that there is no ford to it,)
 
 > 67 Postea conversi ad me: Per illum singularem gradum,  
-> (Then, turning to me: By that singular love)
+> (Then, turning to me: By that singular degree)
 >
 > 68 Quem tu debes illi, qui sic abscondit  
 > (You owe to Him who so conceals)
@@ -587,10 +587,10 @@
 > (since she exchanged the white veils,)
 >
 > 75 Le quai convien che, misero, ancor brami.  
-> (which it behooves that, wretched, she yet long for.)
+> (which it behooves, wretched, that she yet long for.)
 
 > 73 Non credo quod sua mater plus me amet,  
-> (I do not think her mother loves me more,)
+> (I do not think her mother loves me any longer,)
 >
 > 74 Postquam transmutavit albas bendas,  
 > (Since she has exchanged her white veils,)
@@ -621,7 +621,7 @@
 > (How long love's fire lasts in a woman,)
 >
 > 78 Si tactus vel oculus sepe illam non accendit.  
-> (If sight or touch does not often kindle it.)
+> (If touch or eye does not often kindle her.)
 
 - *Per ipsam* renders *Per lei* by *per* with the feminine accusative of *ipse*, used as a personal pronoun. *Satis* corresponds to *assai*, but *de levi* (abl. sg. of *levis* after *de*) is an adverbial expression, ‘easily’. Where the Italian as given has *di lei vi*, ‘about her … there’, the Latin has neither a second reference to her nor a separate locative. *Comprehenditur* (3rd sg. pres. ind. pass. of *comprehendo*) renders *si comprende*; what is understood is specified by the following indirect question.
 - *Quantum in femina ignis amoris duret* keeps the order of *Quant'in femina foco d'amor dura*. *Quantum* is adverbial, ‘how long’; *in femina* has the ablative singular. *Ignis* is the nominative subject, and the dependent genitive *amoris* replaces *d'amor*. *Duret* (3rd sg. pres. subj. act. of *duro*) marks the indirect question, in contrast to Italian indicative *dura*.
@@ -643,7 +643,7 @@
 > (Will not make her so fine a tomb)
 >
 > 80 Vipera que Mediolanenses accampat,  
-> (The viper the Milanese take to war,)
+> (The viper that encamps the Milanese,)
 >
 > 81 Sicut fecisset gallus de Gallura.  
 > (As the rooster of Gallura would have done.)
@@ -770,7 +770,7 @@
 > (and he pointed his finger so that he would look that way.)
 
 > 96 Et direxit digitum, ut ego illum respi[ce]rem.  
-> (And he pointed so that I would look there.)
+> (And he pointed his finger, so that I would look at him.)
 
 - *Et direxit digitum* closely follows *e drizzò ’l dito*: *direxit* is 3rd sg. perfect indicative active of *dirigo*, with *digitum* (acc. sg. of *digitus*) as its object. Neither an article nor a possessive is supplied in Latin.
 - *Ut* with *respi[ce]rem* (1st sg. imperfect subjunctive active of *respicio*) renders the purpose clause introduced by *perchè*; the imperfect subjunctive follows the past *direxit*. The Latin changes both subject and complement: emphatically explicit *ego* replaces the implicit third-person subject of *guardasse*, and accusative masculine *illum*, ‘him’, replaces the directional *in là*, ‘that way’.
@@ -852,7 +852,7 @@
 > (the serpent fled; the angels wheeled)
 
 > 106 Sentiendo findere aierem virides alas,  
-> (Feeling the air split by their green wings,)
+> (Perceiving the green wings cleave the air,)
 >
 > 107 Fugit serpens, et angeli dederunt voltam  
 > (The serpent fled; the angels wheeled)
@@ -904,13 +904,13 @@
 > (as is needed to reach the highest enamel,)
 
 > 112 Si lucerna que te ducit in altum  
-> (If the lamp that leads you upward)
+> (So may the lamp that leads you upward)
 >
 > 113 Reperiat in tuo arbitrio tantam ceram,  
-> (Finds in your will as much wax)
+> (Find in your will as much wax)
 >
 > 114 Quanta est necesse usque ad viridem smaltum,  
-> (As is needed all the way to the green summit,)
+> (As is needed up to the green enamel,)
 
 - *Si lucerna que te ducit in altum* closely follows *Se la lucerna che ti mena in alto*. Latin drops the article; *que* (medieval spelling of *quae*) is nominative feminine singular, agreeing with *lucerna* and serving as subject of *ducit* (3rd sg. present indicative active of *duco*). *Te* is its accusative object; *in altum* has *in* with the accusative of direction, ‘toward the heights’.
 - *Reperiat* (3rd sg. present subjunctive active of *reperio*) preserves the mood of *truovi*. The opening *si* introduces a wish by which the speaker urges his request, not an ordinary condition stated as fact. *In tuo arbitrio* keeps *nel tuo arbitrio*, with the ablative after *in*; *tantam ceram* is the accusative object of *reperiat*.
@@ -953,7 +953,7 @@
 > (I am not the elder, but from him I descended;)
 
 > 119 Non sum antiquus, sed ab eo descendi;  
-> (I am not the elder, but descend from him;)
+> (I am not the elder, but from him I descended;)
 
 - *Non sum antiquus* follows *Non son l’antico*, omitting the article; *antiquus* is masculine nominative singular, used substantivally for ‘the elder’. *Sed ab eo descendi* renders *ma di lui discesi*: *ab* with the ablative *eo* marks descent from a person. *Descendi* is 1st sg. perfect indicative active of *descendo*, matching the Italian past tense.
 - Translation note: The Latin translation’s English “descend from him” makes *descendi* present; the verb says ‘I descended from him’.
@@ -987,7 +987,7 @@
 > (in all Europe that they are not known?)
 
 > 123 Per totam Europam, quod ipsi non sunt publici?  
-> (In all Europe that you are not known?)
+> (In all Europe that they are not known?)
 
 - *Per totam Europam* continues the question, retaining *per tutta Europa* with accusative singular after *per*. *Quod ipsi non sunt publici* follows *che non sien palesi*: *quod* is a conjunction, not a relative pronoun, and introduces the circumstance defining the place asked about, ‘where … such that they are not known?’
 - *Ipsi* supplies an explicit third-person masculine nominative plural subject where Italian leaves the subject unexpressed. Predicative *publici*, ‘publicly known’, agrees with it. *Sunt* is 3rd pl. present indicative of *sum*, a change from the subjunctive *sien* in the Italian’s hypothetical description of such a place.

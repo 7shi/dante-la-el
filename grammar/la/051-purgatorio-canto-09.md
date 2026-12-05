@@ -12,7 +12,7 @@
 > (out of the arms of her sweet friend:)
 
 > 1 Concubina Titonis antiqui  
-> (Tithonus's ancient concubine)
+> (The concubine of ancient Tithonus)
 >
 > 2 Iam albescebat in balzo Orientis,  
 > (Was already whitening on the eastern horizon,)
@@ -32,10 +32,10 @@
 > (set in the figure of the cold animal)
 
 > 4 Gemmis sua facies erat lucens,  
-> (Her brow shone with gems)
+> (With gems her face was shining,)
 >
 > 5 Posita in figura frigidi animalis,  
-> (Arranged in the shape of the cold creature)
+> (Set in the figure of the cold animal,)
 
 - *Gemmis sua facies erat lucens* closely follows *Di gemme la sua fronte era lucente*. The fronted *gemmis* (ablative plural of *gemma*) expresses what the face shines with, without a preposition. *Sua facies* (nominative feminine singular) preserves the possessive but substitutes ‘face’ for *fronte*. *Erat* (3rd sg. imperfect indicative of *sum*) takes the predicative present active participle *lucens* (from *luceo*), in the same position as *lucente*.
 - *Posita* (perfect passive participle of *pono*) changes the attachment of *Poste*. The Italian feminine plural refers to *gemme*; the Latin feminine nominative singular agrees with *facies*, not with *gemmis*, which would require *positis*. *In figura* uses *in* with the ablative for the resulting configuration; *frigidi animalis* (genitive singular of *frigidum animal*) keeps both the dependency and the adjective-first order of *del freddo animale*.
@@ -80,7 +80,7 @@
 > (overcome by sleep, on the grass sank down)
 
 > 10 Quando ego, qui mecum [habebam] de illo Ade,  
-> (When I, who carried with me something of that Adam,)
+> (When I, who carried with me something of that of Adam,)
 >
 > 11 Victus a sompno, super herbam inclinavi  
 > (Overcome by sleep, bent down upon the grass)
@@ -95,7 +95,7 @@
 > (there where all five of us were already sitting.)
 
 > 12 Ibi ubi omnes quinque sedebamus;  
-> (There where all five of us had been sitting;)
+> (There where all five of us were sitting;)
 
 - *Ibi ubi* reproduces the correlative *Là dove*, ‘there where’. *Omnes quinque* reverses *cinque tutti*; *omnes* is nominative plural, qualifying the unexpressed first-person plural subject, and *quinque* is indeclinable. *Sedebamus* (1st pl. imperfect indicative active of *sedeo*) matches the tense of *sedavamo*, but the Latin leaves *già* untranslated.
 - Translation note: The translation of the Latin gives “had been sitting”; *sedebamus* describes the ongoing state, ‘were sitting’, not a pluperfect.
@@ -140,7 +140,7 @@
 > (More from the flesh, and less occupied by thought,)
 >
 > 18 Suarum visionum [est] quasi presaga,  
-> (Is almost prophetic in its visions;)
+> (Is almost prescient of its visions;)
 
 - *Et mens nostra peregrina* renders *E che la mente nostra peregrina*. Serravalle does not repeat *qua* for the second temporal *che*: *et* coordinates the two descriptions under the opening *in hora qua*. *Mens* (fem. nom. sg., from *mens, mentis*) is the new subject; *nostra* and *peregrina* agree with it. *Peregrina* is adjectival, ‘wandering’ or ‘away’, not a finite verb.
 - *Plus a carne, et minus a cogitatione capta* closely preserves the order of *Più da la carne, e men da pensier presa*. The comparative adverbs *plus* and *minus* modify *peregrina* and *capta* respectively. The first *a* with the ablative (*carne*, from *caro*) marks separation; the second (*a cogitatione*) follows Italian *da* in marking what holds the mind. *Capta* is the fem. nom. sg. perfect passive participle of *capio*, agreeing with *mens* like Italian *presa*.
@@ -803,7 +803,7 @@
 > (The second was darker than deep blue,)
 >
 > 98 De una petrina livida et arsiccia,  
-> (Made of rough, scorched-looking stone,)
+> (Of a livid and scorched stone,)
 >
 > 99 Divisa per longum et per transversum.  
 > (Cracked lengthwise and across.)
@@ -850,7 +850,7 @@
 > (Upon it rested both feet)
 >
 > 104 Angelus Dei, sedendo super solio,  
-> (The angel of God, sitting on the threshold,)
+> (The angel of God, sitting upon the seat,)
 >
 > 105 Quod michi assimilabatur petre adamantis.  
 > (Which seemed to me a stone of diamond.)
@@ -972,7 +972,7 @@
 > (First with the white one, and then with the yellow,)
 >
 > 120 Fecit ad portam sic quod ego fui contentus.  
-> (He opened the gate to my satisfaction.)
+> (He did at the gate so that I was content.)
 
 - *Prius … et postea* reproduces *Pria … e poscia*. In *cum alba … cum fulva*, the color adjectives are feminine ablative singular, with *clave* understood and no equivalent of the articles in *co’la*. *Fulva* denotes a tawny or golden yellow. *Cum* follows Italian *con* in marking the instrument; Latin could express the instrument by the ablative alone.
 - *Fecit ad portam* keeps both the unspecific verb of *Fece a la porta* and its prepositional construction: *fecit* is the 3rd sg. perfect indicative active of *facio*, and *portam* is accusative after *ad*. *Sic quod* closely models *sì ch’*, introducing a result with *quod* and the indicative rather than classical consecutive *ut* with the subjunctive. *Ego* preserves the explicit *io*; *fui* is the 1st sg. perfect indicative of *sum*, with *contentus* as a predicate adjective agreeing with *ego*.
@@ -1178,7 +1178,7 @@
 > (for now one understands the words, now not.)
 
 > 145 Quorum aliquando sic, aliquando non, intelliguntur verba.  
-> (Of which the words are sometimes heard, sometimes not.)
+> (Of which the words are sometimes understood, sometimes not.)
 
 - *Quorum* replaces the explanatory *Ch'* with a relative connection. It is genitive plural, agreeing in gender and number with the preceding neuter plural *organis* but taking its case from its relation to *verba*: ‘the words of which’. The Latin thus formally attaches the words to the instruments rather than simply explaining the preceding comparison.
 - *Aliquando sic, aliquando non* follows *or sì, hor no*, repeating the temporal adverb and setting affirmative *sic* against *non*. *Intelliguntur* (3rd pl. present indicative passive of *intellego*) renders *s'intendon* with a finite passive; its postponed subject *verba*, nominative neuter plural of *verbum*, corresponds to *le parole*.

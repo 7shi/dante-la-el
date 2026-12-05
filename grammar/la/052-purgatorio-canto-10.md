@@ -120,7 +120,7 @@
 > (Returned to its bed to rest,)
 >
 > 16 Quam nos essemus extra crunam.  
-> (Than we got out of that cleft.)
+> (Than we were outside the needle's eye.)
 
 - *Et hoc fecit nostros passus tardos* keeps the order of *E questo fece e nostri passi scarsi*. *Hoc* (nom. neut. sg. of *hic*) is the subject of *fecit* (3rd sg. perf. ind. act. of *facio*). *Nostros passus* is the accusative plural object (*passus* is fourth declension); the Italian plural article *e* has no Latin equivalent. *Tardos* is a predicate adjective agreeing with *passus*: Serravalle keeps the construction ‘made our steps …’ but interprets *scarsi* by its effect, ‘slow’.
 - *Tantum, quod* follows *Tanto, che*: *tantum* is adverbial, marking degree, and *quod* introduces the result, whose verb is the indicative *reiunxit*. This is the vernacular pattern rather than the usual Classical consecutive construction with *ut* and the subjunctive. Within the result clause, *prius … quam* reproduces the separated terms of the comparison *pria … che*.
@@ -179,7 +179,7 @@
 > (a human body would measure it in three lengths;)
 
 > 22 Ab illa sponda, ubi finit vacuum,  
-> (From its edge, where the empty space begins,)
+> (From its edge, where the empty space ends,)
 >
 > 23 Ad pedes alterius ripe, que semper tendit in altum,  
 > (To the foot of the other bank, which still climbs,)
@@ -247,7 +247,7 @@
 > (but nature too would there be put to shame.)
 
 > 31 Esse de marmore candido et ornato  
-> (Was of bright marble, and adorned)
+> (Was of marble white and adorned)
 >
 > 32 Ymaginibus ita, quod non Policretus,  
 > (With carvings such that not only Polycletus,)
@@ -297,7 +297,7 @@
 > (that he did not seem an image that keeps silent.)
 
 > 37 Ante me apparebat ita verax  
-> (Appeared before us so true to life,)
+> (Appeared before me so true to life,)
 >
 > 38 Ibi excisus in uno actu suavi,  
 > (There carved in a gentle action,)
@@ -401,7 +401,7 @@
 > (another story set into the rock:)
 
 > 49 Ex quo ego me movi cum visu; et videbam,  
-> (So I turned my face; and I saw,)
+> (Whereupon I moved myself with my sight; and I saw,)
 >
 > 50 Retro Mariam, ab illa costa  
 > (Behind Mary, on that side)
@@ -469,7 +469,7 @@
 > (In front appeared people; and all of them,)
 >
 > 59 Partita in septe chori, a due mie'sensi  
-> (divided into seven choirs, of two of my senses)
+> (divided into seven choirs, to two of my senses)
 >
 > 60 Faceva l'un dir no, l'altro sì, canta.  
 > (made the one say no, the other yes, they sing.)
@@ -519,10 +519,10 @@
 > (dancing with robe raised, the humble Psalmist,)
 
 > 64 Ibi precedebat benedictum vas,  
-> (There the blessed vessel went first,)
+> (There went before the blessed vessel,)
 >
 > 65 Tripudiando succinctus, humilis Psalmista,  
-> (The humble Psalmist leaping with his robe gathered up,)
+> (Dancing girded up, the humble Psalmist,)
 
 - *Ibi precedebat benedictum vas* begins like *Lì procedeva el benedecto vaso*, but *precedebat* (3rd sg. imperf. ind. act. of *precedo*, classical *praecedo*, with *e* for *ae*) means ‘went before’, not simply ‘proceeded’. Serravalle thus translates as if the verb were *precedeva*. *Benedictum vas* looks the same in the neuter nominative and accusative singular; with transitive *precedebat* it is the object, and *humilis Psalmista* in the next line is the delayed subject.
 - *Tripudiando* renders *treschando* with the abl. sg. gerund of *tripudio*, ‘by dancing’, used for an action accompanying the finite verb. *Succinctus* (perf. pass. participle of *succingo*, nom. masc. sg.) interprets *alzato* as ‘girt up’. It describes the person, not a separately named robe, and agrees with *humilis Psalmista*. *Psalmista* is a masculine first-declension noun; *humilis* retains the position of *humile* before it.
@@ -638,7 +638,7 @@
 > (of horsemen, and the eagles on the gold)
 
 > 79 Coram eo apparebat cumulatum et plenum  
-> (Around him the space seemed crowded and full)
+> (Before him it seemed crowded and full)
 >
 > 80 De militibus, et aquile in auro  
 > (Of knights, and the eagles on the gold)
@@ -652,7 +652,7 @@
 > (above them visibly moved in the wind.)
 
 > 81 Super ipsos in vista ad ventum movebantur.  
-> (Above them seemed to move in the wind.)
+> (Above them in sight were moving in the wind.)
 
 - *Super ipsos* follows *sovr’essi*, with *super* and the masculine accusative plural of *ipse* referring to *militibus*. *Ipsos* does the work of the personal pronoun ‘them’, without requiring the emphatic sense ‘themselves’.
 - *In vista ad ventum* takes over *in vista al vento* almost unchanged: the Italianizing *in vista* functions adverbially, ‘visibly’, and *ad* with accusative *ventum* reproduces *al vento* rather than using a bare ablative for the force producing the movement. *Movebantur* (3rd pl. imperf. ind. pass. of *moveo*) keeps the final position and imperfect tense of *si movieno*, rendering the Italian pronominal verb by a Latin passive, ‘were being moved’.
@@ -691,7 +691,7 @@
 > (until I return. And she: O my lord,)
 
 > 85 Et ipse ad eam respondere: Nunc te expecta  
-> (And he answered her: Now wait)
+> (And he to answer her: Now wait)
 >
 > 86 Tantum quod ego revertar. Et illa: O domine mi,  
 > (Until I return. And she: O my lord,)
@@ -845,7 +845,7 @@
 > (My eyes, which were content to gaze)
 >
 > 104 Propter videndum novitates, unde sunt vagi,  
-> (Through seeing novelties for which they are eager,)
+> (For seeing novelties, for which they are eager,)
 >
 > 105 Ad volvendum se versus eum, non fuerunt lenti.  
 > (Were not slow to turn toward him.)
@@ -973,7 +973,7 @@
 > (already you can discern how each beats himself.)
 
 > 120 Iam discernere potes qualiter quilibet se picchiat.  
-> (You can already see how each one is bowed.)
+> (Already you can discern how each one beats himself.)
 
 - *Iam discernere potes* closely follows the order of *Già scorger puoi*: the present active infinitive *discernere* precedes *potes*, second-person singular present indicative of *possum*.
 - *Qualiter* ‘how’ introduces an indirect question corresponding to *come*. *Quilibet* is its nominative singular subject, rendering *ciascun*, and *se* its reflexive accusative object. *Picchiat* takes over *pichia*, with doubled *c* and a Latin third-person singular present active ending. The indirect question retains the indicative rather than the subjunctive usual in Classical Latin.
@@ -989,7 +989,7 @@
 > (put your trust in backward steps;)
 
 > 121 O superbi christiani, o miseri lapsi,  
-> (O proud Christians, O wretched and weary,)
+> (O proud Christians, O wretched fallen ones,)
 >
 > 122 Qui, de visione mentis infirmi,  
 > (Whose mind's sight is weakened,)
@@ -1120,7 +1120,7 @@
 > (weeping, seemed to say: I can bear no more.)
 
 > 138 Et ille qui maiorem patientiam habebat in actibus,  
-> (And one who was more patient in his deeds,)
+> (And one who had more patience in his gestures,)
 >
 > 139 Plangendo apparebat dicere: Plus non possum.  
 > (Weeping, seemed to say: I can bear no more.)

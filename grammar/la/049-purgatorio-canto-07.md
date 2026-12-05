@@ -84,7 +84,7 @@
 > (As is one who before him something)
 >
 > 11 Subita vede, ond'ei si maravigla,  
-> (sudden sees, at which he marvels,)
+> (unexpected, sees, at which he marvels,)
 >
 > 12 E crede e no, dicendo: Ell'è, non è;  
 > (and believes and does not, saying: It is, it is not;)
@@ -139,10 +139,10 @@
 > (O eternal honor of the place whence I came,)
 
 > 16 O gloria Latinorum, dixit, per quem monstravit  
-> (O glory of the Latins, he said, through whom was shown)
+> (O glory of the Latins, he said, through whom showed)
 >
 > 17 Quidquid potuit lingua nostra,  
-> (All that our language was capable of,)
+> (Whatever our language could do,)
 >
 > 18 O pretium eternum loci unde ego fui,  
 > (O eternal honor of the place where I was born,)
@@ -246,7 +246,7 @@
 > (But only with darkness, where laments)
 >
 > 30 Non sonant sicut lamentationes, sed cum suspiriis.  
-> (Sound not like cries of woe, but like sighs.)
+> (Do not sound like lamentations, but with sighs.)
 
 - *Locus est ibi inferius* keeps *luogo è* in that order, with *locus* nominative singular and *est* existential. *Ibi inferius* expands *laggiù* into a locative adverb and a comparative adverb, ‘there below’. *Non tristis* agrees with *locus* and keeps the position of *non tristo*.
 - *Ex martyriis … sed ex tenebris solum* balances two phrases of cause, making explicit in the second the relation expressed by *da* in *da tormenti* but by *di* in *di tenebre*. *Martyriis* (abl. pl. of *martyrium*) means ‘torments’ here; *tenebris* is the ablative of the plural noun *tenebrae*. *Solum* is adverbial, ‘only’, not an adjective agreeing with *tenebris*.
@@ -329,7 +329,7 @@
 > (He answered: No fixed place is appointed us;)
 
 > 40 Locus certius non est nobis positus, respondit;  
-> (A fixed place is not assigned to us, he replied;)
+> (A more certain place is not set for us, he replied;)
 
 - Serravalle moves *respondit* (3rd sg. perf. ind. act. of *respondeo*) from the initial position of *Rispose* to the end of the reply clause. *Locus* is nominative masculine singular, subject of *non est nobis positus*. *Positus*, the perfect passive participle of *pono*, agrees with *locus*; with *est* it denotes the resulting state, ‘has not been assigned’. Dative *nobis* makes explicit the personal sense of *c’* in *non c’è posto*.
 - *Certius* is irregular against *certo* in *certo luogo*. The comparative adjective agreeing with *locus* would be *certior*, and the positive ‘fixed, definite’ would be *certus*. As written, *certius* can modify the predication adverbially (‘more definitely’), but it cannot agree with *locus*.
@@ -473,7 +473,7 @@
 > (that darkness entangles the will with inability.)
 
 > 57 Iste cum non posse voluntatem intricant.  
-> (This, together with impossibility, entangles the will.)
+> (These with inability entangle the will.)
 
 - *Iste* here is *istae*, nominative feminine plural, not the masculine singular *iste*. It resumes *nocturne tenebre* as *Quella* resumes the singular *tenebra*. Accordingly *intrigant* is 3rd pl. present indicative active of *intrigo*, against singular *intriga*. *Voluntatem*, accusative singular of *voluntas*, is its direct object, corresponding to *la vogla*.
 - *Cum non posse* closely copies *col non poter*: the negated present infinitive of *possum* is used as a noun, ‘inability’. It has no distinct ablative form despite the preposition *cum*. The phrase precedes the object and verb as in Italian.
@@ -519,7 +519,7 @@
 > (Lead us, then, he said, there where you say)
 >
 > 63 Quod haberi potest delectatio commorando.  
-> (One may enjoy staying for a while.)
+> (That delight can be had in staying.)
 
 - *Tunc meus dux* renders *Allora ’l mio signor*, dropping the article and choosing *dux* ‘guide, leader’ rather than a word for ‘lord’. *Meus* agrees with nominative singular *dux*, the subject of the following *dixit*. *Quasi admirando* closely follows *quasi ammirando*: *admirando* is the ablative gerund of *admiror*, used of the speaker’s accompanying manner rather than as a nominative participle agreeing with *dux*.
 - *Duc nos* unpacks *Menane* into *duc* (2nd sg. pres. imperative of *duco*) and a separate accusative pronoun. Serravalle puts *igitur* before the parenthetic *dixit* (3rd sg. perf. indic. act. of *dico*), reversing *disse, dunque*. Directional *illuc* ‘thither’ answers to *là*, while *ubi dicis* ‘where you say’ renders *du’dici*; *dicis* is 2nd sg. pres. indic. act.
@@ -591,7 +591,7 @@
 > (Which led us along the side of the hollow,)
 >
 > 72 Ibi ubi plusquam in medio moritur lembum.  
-> (There where its rim extends beyond the middle.)
+> (There where more than at the middle the rim dies.)
 
 - *Que nos conduxit* renders *Che ne condusse*. *Que* is medieval *quae*, nominative feminine singular with *semita* as antecedent; it is the subject of *conduxit* (3rd sg. perfect indicative active of *conduco*). The unstressed *ne* becomes the accusative object *nos*.
 - *In fiancum [lache]* closely follows *in fianco de la laccha*. *In* with the accusative *fiancum*, a Latinized *fianco*, marks the goal of the movement. The bracketed *lache* is best understood as a dependent genitive singular, with *-e* for *-ae*, answering to *de la laccha* without an article.
@@ -762,7 +762,7 @@
 > (That he neglected what he ought to do,)
 >
 > 93 Et qui non movet os ad alios cantus,  
-> (And does not move his mouth for the others' song,)
+> (And who does not move his mouth to the other songs,)
 
 - *Ille qui magis sedet alte* closely follows *Colui che più siede alto*. *Ille* is the masculine nominative singular demonstrative, subject of the still-deferred *fuit* (94); *qui* is nominative as subject of *sedet* (3rd sg. pres. ind. act. of *sedeo*). *Magis … alte* renders *più … alto* even to the placement of the verb between the two words. Latin uses the adverb *alte* and marks comparison separately with *magis*, rather than using the comparative adverb *altius*.
 - *Et facit signa neglexisse* follows *e fa sembianti d’haver neglecto*. *Facit* (3rd sg. pres. ind. act. of *facio*) shares the subject of *sedet*; *signa* is its neuter accusative plural object. The perfect active infinitive *neglexisse* (from *neglego*) expresses an act prior to the giving of signs. Its understood subject is *ille*: Serravalle carries the Italian infinitival construction over directly after *facit signa*, without an equivalent of *di*.
@@ -809,7 +809,7 @@
 > (Ruled the land where the water rises)
 >
 > 99 Que ascendit in Albiam, et Albia in mare portat:  
-> (That flows into the Moldau, and the Moldau carries it into the sea:)
+> (That rises into the Elbe, and the Elbe carries into the sea:)
 
 - *Alter* ‘the other of the two’ renders *l’altro* without an article. It is masculine nominative singular, subject of *rexit*. In the intervening relative clause, *qui* is the subject of *confortat* (3rd sg. pres. ind. act. of *conforto*); *eum* is its accusative object, corresponding to *lui*. *In visu* closely follows *nella vista*, retaining *in* with *visu*, ablative singular of the 4th-declension noun *visus*, for ‘by his look’.
 - *Rexit terram* renders *resse la terra* by *rexit* (3rd sg. perf. ind. act. of *rego*) and its accusative object. In *ubi nascitur aqua*, *ubi* is the relative adverb corresponding to *dove*. Serravalle moves the nominative subject *aqua* after *nascitur* (3rd sg. pres. ind. of the deponent *nascor*), passive in form but meaning ‘arises’.
@@ -852,13 +852,13 @@
 > (died fleeing and stripping the lily of its bloom:)
 
 > 103 Et ille nasutus, qui strictus ad consilium  
-> (And that small-nosed man, who, close in counsel,)
+> (And that big-nosed one, who, close in counsel,)
 >
 > 104 Apparet cum illo qui habet ita benignum aspectum,  
 > (Appears beside him whose face is so gracious,)
 >
 > 105 Mortuus est fugiendo et deflorando lilium:  
-> (Died fleeing, and caused the lily to fade:)
+> (Died fleeing and deflowering the lily:)
 
 - *Et ille nasutus* renders *E quel nasetto*: *ille* preserves the pointing force of *quel*, but the diminutive noun becomes an adjective used substantivally (nom. masc. sg. of *nasutus*). The Latin means ‘the prominent-nosed one’; it has no diminutive.
 - *Qui strictus ad consilium apparet cum illo* keeps the order of *che stretto a consiglo par con lui*, even to the delay of the finite verb until line 104. *Qui* is the nominative subject of *apparet* (3rd sg. pres. ind. act. of *appareo*); *strictus*, the perfect passive participle of *stringo*, agrees with *qui* and is used adjectivally. *Ad consilium* follows the Italian preposition with *ad* and the accusative; *cum illo* puts the demonstrative corresponding to *lui* in the ablative of accompaniment.
@@ -903,7 +903,7 @@
 > (they know his life, vicious and foul,)
 
 > 110 Sciunt vitam suorum vitiatam et lordam,  
-> (They know their descendants' lives are corrupt and foul,)
+> (They know the life of their own, corrupt and foul,)
 
 - *Sciunt* (3rd pl. pres. ind. act. of *scio*) retains *sanno* and takes the direct object *vitam* (acc. sg. of *vita*). Where the manuscript has *la vita sua*, *vitam suorum* has a substantive possessive in the genitive plural, ‘the life of their own people’. *Suorum* is not an adjective agreeing with *vitam*: the Latin introduces a plural possessor group while keeping *vitam* singular.
 - *Vitiatam et lordam* keeps the two postposed modifiers, both accusative feminine singular in agreement with *vitam*. *Vitiatam* is the perfect passive participle of *vitio*, used adjectivally; *lordam* gives the Italian *lorda* a Latin accusative ending rather than substituting a Classical adjective.
@@ -931,7 +931,7 @@
 > (He who looks so robust and is in harmony)
 >
 > 113 Cantando cum illo de masculo naso,  
-> (Singing with the man of the prominent nose)
+> (Singing with the one of the manly nose)
 >
 > 114 Omnis valoris portavit cinctam cordam.  
 > (Wore the cord of every virtue girt about him.)
@@ -1034,7 +1034,7 @@
 > (whence Apulia and Provence already grieve.)
 
 > 126 Unde Apulia et Provintia iam in se dolent.  
-> (For whom Apulia and Provence now grieve within themselves.)
+> (Whence Apulia and Provence now grieve within themselves.)
 
 - *Unde* takes over *onde* as a connective relative adverb, ‘whence’ or ‘on which account’. *Apulia et Provintia* are coordinated nominatives; *Provintia* shows *-ti-* for the *-ci-* of *Provincia*. *Iam* corresponds to *già*.
 - *Dolent* (3rd pl. pres. ind. act. of *doleo*) agrees with the two subjects, unlike the singular *si duole*. The Latin verb itself means ‘grieve’ and does not require a reflexive object. Serravalle adds *in se*, with the reflexive in the ablative, making explicit the sense ‘within themselves’ rather than reproducing the Italian pronominal verb.
@@ -1052,7 +1052,7 @@
 > (Constance still boasts of her husband.)
 
 > 127 Tanto est de semine suo planta melior,  
-> (By so much is the plant lesser than its seed,)
+> (By so much is the plant better than its seed,)
 >
 > 128 Quanto, plusquam Beatrix et Margarita,  
 > (As, more than Beatrice and Margaret,)
@@ -1114,7 +1114,7 @@
 > (make Montferrat and the Canavese weep.)
 
 > 135 Propter quem Alexandria et sua guerra  
-> (For whom Alessandria and its wars)
+> (On account of whom Alessandria and its war)
 >
 > 136 Facit plorare Montemferratum Canavesse.  
 > (Make Montferrato and Canavese weep.)

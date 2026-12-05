@@ -60,7 +60,7 @@
 > (he to whom he extends his hand draws no nearer;)
 
 > 8 Ille cui porrigit manum, plus non facit pressuram;  
-> (To the one whose hand he offers, he gives no further press;)
+> (The one to whom he extends his hand makes no more press;)
 
 - *Ille cui porrigit manum* makes explicit the antecedent left implicit in *A cui porgela man*. *Ille* is nominative, the subject of the ensuing *non facit*; *cui* is dative singular, the recipient with *porrigit* (3rd sg. pres. ind. act. of *porrigo*). The unexpressed subject of *porrigit* is the man extending the hand, not the recipient. *Manum* (acc. sg. of *manus*) is the thing extended.
 - *Plus non facit pressuram* keeps *più non* as adverb plus negative, but replaces reflexive *s’appressa*, ‘draws near’, with *facit* and an accusative noun, ‘exerts pressure’. The subject thus ceases to press rather than to approach.
@@ -70,7 +70,7 @@
 > (and thus he defends himself from the press.)
 
 > 9 Et sic cum pressura se defendit.  
-> (And so he escapes the crush.)
+> (And so with the press he defends himself.)
 
 - *Et sic* matches *E così*, and *se defendit* keeps the reflexive object of *si difende* (*defendit*, here 3rd sg. pres. ind. act. of *defendo*). *Pressura* takes up the very noun supplied in line 8, now for *calcha*. The prepositional relation changes: *da la calcha* marks what one defends oneself from, whereas *cum pressura* has *cum* with the ablative, ‘with the pressure’ or ‘amid the press’, not a preposition of separation.
 - Translation note: The Latin translation “And so he escapes the crush” gives *pressura* as the object of an escape. The Latin says that he defends himself amid the press; the object of *defendit* is *se*.
@@ -106,10 +106,10 @@
 > (fierce, of Ghin di Tacco met his death,)
 
 > 13 Ibi erat Aretinus, qui a brachiis  
-> (There was the man of Arezzo who at the hands)
+> (There was the man of Arezzo who from the arms)
 >
 > 14 Feris Ghini Tacchi habuit mortem,  
-> (Of fierce Ghin di Tacco met his death,)
+> (Fierce of Ghin di Tacco met his death,)
 
 - *Ibi erat Aretinus* follows the order of *Quiv'era l'Aretin*: first the adverb of place, then *erat* (3rd sg. imperf. ind. of *sum*), then the subject. *Aretinus* is a geographical adjective used as a masculine nominative singular noun, without the Italian article.
 - *Qui a brachiis / feris* preserves both the construction of *che da le braccia / fiere* and the separation of adjective from noun across the lines. *Qui* is masculine nominative singular, the subject of *habuit*; *a* takes the ablative plural *brachiis*, with which *feris* (from *ferus*) agrees. Serravalle keeps the Italian *da* construction rather than using a bare ablative of instrument.
@@ -120,7 +120,7 @@
 > (and the other who drowned fleeing in the chase.)
 
 > 15 Et alter qui submersus est fugiendo in fuga.  
-> (And the other who drowned while fleeing pursuit.)
+> (And the other who drowned fleeing in flight.)
 
 - *Et alter qui* follows *e l'altro ch'*; *alter* is used substantivally in the nominative, without an article, and *ibi erat* is understood again. *Qui* is the subject of *submersus est* (3rd sg. perf. ind. pass. of *submergo*). The masculine nominative singular participle agrees with *qui*: Latin says ‘was submerged’ for the intransitive *annegò*.
 - *Fugiendo*, the ablative singular gerund of *fugio*, reproduces the form and circumstantial force of *fuggendo*, ‘in fleeing’. But *in fuga* (*in* with the ablative of *fuga*) denotes flight rather than the chase of *in caccia*, so that the Latin repeats the idea of fleeing.
@@ -136,7 +136,7 @@
 > (who made good Marzucco show himself strong.)
 
 > 16 Ibi precabatur cum manibus iunctis  
-> (There, with hands outstretched, prayed)
+> (There, with hands joined, prayed)
 >
 > 17 Federicus Novellus, et ille de Pisis  
 > (Federigo Novello, and the man from Pisa)
@@ -412,7 +412,7 @@
 > (and see already how the hill casts its shadow.)
 
 > 51 Et vide ammodo quod podium umbram proiicit.  
-> (And you see that the slope is already casting a shadow.)
+> (And see now that the slope casts a shadow.)
 
 - *Et vide* retains the singular imperative *E vedi* (*vide*, 2nd sg. pres. imper. act. of *video*). *Ammodo*, in the position of *già*, is the medieval adverb ‘now, henceforth’. *Quod* introduces a finite clause giving what is to be seen, closely following Italian *che* rather than recasting the perception with an accusative and infinitive.
 - *Podium* (nom. neut. sg.) uses the medieval sense ‘hill, height’ corresponding to *poggio*; the article in *’l poggio* has no separate equivalent. *Umbram proiicit* preserves the object-before-verb order of *l’ombra getta*: *umbram* is accusative singular and *proiicit* is 3rd sg. pres. ind. act. of *proicio*.
@@ -458,7 +458,7 @@
 > (Of the one now hidden by the mountainside,)
 >
 > 57 Ita quod suos radios tu erumpere non facis.  
-> (So that you cannot block his rays.)
+> (So that you do not break his rays.)
 
 - *Priusquam sis illuc supra* follows *Prima che sia di lassù*. *Priusquam* introduces an anticipated event, hence *sis* (2nd sg. pres. subj. of *sum*). The adverbs *illuc supra* unpack *lassù*; *illuc* is properly directional, ‘to that place’, though joined here to a verb of being, with no counterpart to *di*.
 - *Redire videbis illum* keeps the sequence *tornar vedrai Colui*, including the postponement of the person seen. *Videbis* (2nd sg. fut. ind. act. of *video*) governs a perception construction: *illum* (acc. masc. sg. of *ille*) is the subject of the present active infinitive *redire*, ‘to return’.
@@ -698,10 +698,10 @@
 > (Wretched land, search all around your prows,)
 >
 > 86 Tuas mariptimas, et postea tibi respicias in sinum,  
-> (Your shores, and then look within your own heart:)
+> (Your shores, and then look into your bosom,)
 >
 > 87 Si aliqua pars in te de pace gaudet.  
-> (Does any part of you enjoy peace?)
+> (If any part in you enjoys peace.)
 
 - *Queras* (for *quaeras*, 2nd sg. pres. subj. act. of *quaero*) is a jussive subjunctive for the imperative *Cerca*. *Misera* is now a feminine singular vocative, directly addressing the land. *Circum circa* doubles the expression of ‘round about’ for *intorno*.
 - Where the Italian has *da le prode* ‘from the shores’, Latin has *tuas proras* (acc. pl. of *prora*) ‘your prows’: *da* is not retained, the possessive is supplied, and *prode* is taken in a nautical rather than a coastal sense. *Tuas mariptimas* then renders *le tue marine*, repeating *tuas* without an article. *Mariptimas* is a manuscript form of *maritimas*, feminine accusative plural used substantivally of the coasts.
@@ -731,7 +731,7 @@
 > (Without it the shame would be less.)
 
 > 90 Sine ipso esset verecundia minor.  
-> (Without him your shame would be less.)
+> (Without it the shame would be less.)
 
 - *Sine ipso* renders *Senz’esso*: *sine* governs the ablative, and *ipso* (abl. sg. of *ipse*) can be neuter as well as masculine. *Esset* (3rd sg. imperf. subj. of *sum*) expresses the hypothetical consequence of doing without the bridle, as does the conditional *fora*. *Verecundia* is the nominative subject; where Italian has the adverb *meno*, Latin has the agreeing predicate adjective *minor*, comparative of *parvus*.
 - Translation note: The translation of the Latin takes *ipso* as “him”; it refers back to neuter *frenum*, ‘without it’, as *esso* refers back to *freno*.
@@ -775,7 +775,7 @@
 > (For it is not checked by the spurs,)
 >
 > 96 Postquam [posuisti] manum ad predellam.  
-> (Though you placed your hand upon the stirrup.)
+> (After you placed your hand upon the bridle.)
 
 - *Respice* (2nd sg. pres. imper. act. of *respicio*) renders *Guarda*. *Quomodo* renders *com’* and introduces what the addressee is to observe. The clause keeps the indicative construction of the Italian rather than the subjunctive of a classical indirect question. *Ista fera*, nominative feminine singular, closely follows the demonstrative and noun *esta fiera*.
 - *Est facta* follows the order of *è fatta*: *facta*, the perfect passive participle of *facio*, agrees with *fera*, and with *est* supplies the perfect indicative of *fio* in the sense ‘has become’. The predicate adjective *fallax* (nom. sg.) interprets *fella* specifically as ‘deceitful’ rather than simply ‘vicious’.
@@ -865,7 +865,7 @@
 > (Come see the Montagues and Capulets,)
 >
 > 107 Monaldos et Philippescos, homines sine cura:  
-> (The Monaldis and Filippeschi, careless man:)
+> (The Monaldi and Filippeschi, men without care:)
 >
 > 108 Illos iam tristes, et illos cum suspicionibus.  
 > (Some already grieving, others fearful.)
@@ -899,7 +899,7 @@
 > (and you will see how Santa Fior is tended.)
 
 > 111 Et videbis Sanctam Florem, quomodo curatur.  
-> (And see how Santafior is governed.)
+> (And you will see Santa Fiora, how it is governed.)
 
 - *Et videbis* retains the future of *E vedrai*: *videbis* is 2nd sg. future indicative active of *video*. *Sanctam Florem* stands before *quomodo*, just as *Sancta Fior* stands before *come*. The place-name is put in the accusative as the object of *videbis*, though it supplies the understood subject of *curatur*: ‘you will see Santa Fior, how it is tended’. *Sanctam* preserves the feminine of the name rather than the usual masculine gender of Latin *flos, floris*.
 - *Quomodo curatur* renders *come si cura* with a morphological passive: *curatur* is 3rd sg. present indicative passive of *curo*. Serravalle keeps the verbal echo of *cura* in 110 and uses the indicative after *quomodo* where a Classical indirect question would normally have the subjunctive.
@@ -1036,7 +1036,7 @@
 > (My Florence, you may well be pleased)
 >
 > 128 De tali transgressione que te non tangit,  
-> (That this digression does not touch you,)
+> (Of such a digression, which does not touch you,)
 >
 > 129 Gratia populi tui qui se argumentat.  
 > (Thanks to your people, so resourceful.)
@@ -1184,10 +1184,10 @@
 > (How often, in the time I remember,)
 >
 > 146 Legem, monetam, et officia, et mores  
-> (Laws, offices, coinage, and customs)
+> (Law, coinage, and offices, and customs)
 >
 > 147 Mutasti tu, et renovasti membra!  
-> (Have you changed, and renewed your membership!)
+> (Have you changed, and renewed your members!)
 
 - *Quot vicibus* renders *Quante volte*: *quot* is an indeclinable interrogative adjective, and *vicibus* (abl. pl. of *vicis*) is an adverbial ablative, ‘on how many occasions’. *De tempore* retains the noun of *nel tempo* but uses *de* with the ablative to name the period under consideration rather than *in* to locate the changes within it.
 - *Cuius ego reminiscor* takes *tempore* as its antecedent. Where Italian has *che rimembre*, with the addressee as subject, Serravalle writes ‘of which I have recollection’: *cuius* is the genitive object of *reminiscor* (1st sg. pres. ind., deponent), and the supplied nominative *ego* makes the change of person explicit.
@@ -1207,7 +1207,7 @@
 > (you will see yourself like that sick woman)
 
 > 149 Videbis te similem illi infirme,  
-> (You will see yourself like a sick woman)
+> (You will see yourself like that sick woman)
 
 - *Videbis* (2nd sg. fut. ind. act. of *video*) answers the present-tense condition with a future, as does *Vedrai*. *Te* is the reflexive accusative object, and *similem* (acc. sg. of *similis*) is its predicate adjective: ‘you will see yourself as like’. The adjective renders *simigliante* and takes a dative of comparison in place of Italian *a*.
 - In *illi infirme*, corresponding to *a quella inferma*, *illi* is the feminine dative singular of *ille*, and *infirme* is medieval spelling for *infirmae*, the feminine dative singular of *infirmus*. As in Italian, the adjective stands for a person without a noun: *illi infirme* is ‘that sick woman’.

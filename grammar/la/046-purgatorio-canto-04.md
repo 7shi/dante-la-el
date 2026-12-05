@@ -82,7 +82,7 @@
 > (For one power is the one that listens,)
 >
 > 11 Et alia est que animam integrat;  
-> (And another is the one that wholly possesses the soul;)
+> (And another is the one that makes the soul whole;)
 
 - *Quia* renders causal *Ch’*. In *alia est potentia que auscultat*, *alia* is feminine nominative singular with *potentia*. Serravalle keeps the contrast of *altra … altra* but drops the demonstrative *quella* from *altra potentia è quella*: *potentia* now stands after *est* and serves directly as the antecedent of *que* (medieval *quae*).
 - *Que auscultat* changes who does the listening. In the manuscript’s *ch’ell’ascolta*, *ell’* is the subject and *ch’* the object; in Latin, *que* is nominative and the faculty itself is the subject of *auscultat* (3rd sg. pres. ind. act. of *ausculto*), used without an expressed object.
@@ -93,7 +93,7 @@
 > (This one is as if bound, and that one is free.)
 
 > 12 Ista est quasi ligata, et illa est soluta.  
-> (This one is almost bound, and that one is free.)
+> (This one is as if bound, and that one is free.)
 
 - *Ista est quasi ligata, et illa est soluta* closely follows *Quest’è quasi legata, e quell’è sciolta*. *Ista* and *illa* are feminine nominative singular demonstratives, each standing for a *potentia*. *Ligata* (from *ligo*) and *soluta* (from *solvo*) are perfect passive participles in the same gender, number, and case. With present *est* they describe contrasting states, ‘bound’ and ‘loose’, rather than narrating two completed actions. *Quasi* qualifies only *ligata*.
 - Translation note: In the Latin translation, “almost bound” treats *quasi* as a matter of degree. Here, as in the Italian, the qualification is analogical: ‘as if bound’.
@@ -122,10 +122,10 @@
 > (The sun, and I had not noticed it, when)
 
 > 15 Quod bene quinquaginta gradus ascenderat  
-> (That a good fifty degrees had been climbed)
+> (That a good fifty degrees had risen)
 >
 > 16 Sol, et ego non perpenderam, quando  
-> (By the sun, and I had not noticed, when)
+> (The sun, and I had not noticed, when)
 
 - *Quod* introduces an indicative clause. It can carry the explanatory force of *chè*, ‘for, because’, but it also allows the construction ‘marveling that …’ after *admirando*. *Bene quinquaginta gradus* follows *ben cinquanta gradi* closely: *bene* emphasizes the numeral, and *gradus* (acc. pl. of fourth-declension *gradus*) measures the extent of the ascent.
 - *Ascenderat* (3rd sg. pluperfect indicative active of *ascendo*) replaces the compound *salito era* with a single verb. *Sol*, nominative singular, is its postponed subject, corresponding to *lo sol* in the same position across the line break.
@@ -158,13 +158,13 @@
 > (A man of the village, when the grape darkens,)
 
 > 19 Maiorem aperturam millies imprunat,  
-> (An opening a thousand times wider is hedged in,)
+> (A larger opening a thousand times hedges up,)
 >
 > 20 Cum una forcatella suarum spinarum,  
-> (With a little forkful of its thorns,)
+> (With a little forkful of his thorns,)
 >
 > 21 Homo de villa, quando uva denigratur,  
-> (By a villager, when the grapes grow dark,)
+> (A man of the village, when the grape grows dark,)
 
 - *Maiorem aperturam* is the fronted accusative object of *imprunat*. *Maiorem* (acc. sg. fem. of *maior*, comparative of *magnus*) agrees with *aperturam* and looks forward to *quam* in line 22. Serravalle thus gives the opening a singular noun and takes the multiplicity expressed by *molte* adverbially: *millies* means ‘a thousand times’, specifying how often the act is done.
 - *Imprunat* (3rd sg. present indicative active of medieval *imprunare*, ‘close with thorns’) takes over the Italian *impruna* as a Latin verb. The single present describes habitual action in place of the manuscript’s *ha facto impruna*; there is no separate verb answering to *ha facto*.
@@ -258,14 +258,14 @@
 > (And on either side its edge pressed in on us,)
 
 > 32 Et ex omni latere nos stringebat extremum,  
-> (And on every side its narrowness pressed us,)
+> (And on every side the edge pressed us,)
 
 - *Et ex omni latere* retains the initial conjunction and the prepositional construction of *e d'ogni lato*: *ex* governs ablative singular *latere* (from *latus, lateris*), with agreeing *omni*. *Nos* is now accusative, rendering the object pronoun *ne*. *Stringebat*, third-person singular imperfect indicative active of *stringo*, preserves both the cognate verb and the tense of *stringea*.
 - *Extremum* follows the verb like *l'extremo*: it is the nominative neuter singular of *extremus* used substantivally, ‘the edge’, and is the subject of *stringebat*, not its object.
 - Translation note: The Latin translation's “its narrowness” substitutes a quality for *extremum*, the edge that pressed on them.
 
 > 33 E piedi e mani volgeva el suo disotto.  
-> (And the ground beneath it called for feet and hands.)
+> (And feet and hands the ground beneath it turned.)
 
 > 33 Et manus et pedes volvebant subtus.  
 > (And hands and feet turned below.)
@@ -316,7 +316,7 @@
 > (Until some wise guide appears to us.)
 
 > 38 Continue sursum ad montem prope me acquiras,  
-> (Keep climbing the mountain behind me)
+> (Keep gaining upward on the mountain near me)
 >
 > 39 Quousque nobis appareat aliquis conductor sapiens.  
 > (Until some wise guide appears to us.)
@@ -330,7 +330,7 @@
 > (The summit was so high that it surpassed sight,)
 
 > 40 Summitas erat alta que vincebat visum,  
-> (The summit was so high it defeated the sight,)
+> (The summit was high, which surpassed sight,)
 
 - *Summitas* (nom. fem. sg.) renders the substantivized *Lo sommo* by a noun without an article. *Erat alta* keeps the imperfect copula and predicate adjective of *er'alto*, with *alta* now feminine to agree with *summitas*.
 - Where Italian *alto che vincea* expresses degree and result, *que* is the medieval spelling of *quae*, a feminine nominative singular relative referring to *summitas*. It is the subject of *vincebat* (3rd sg. imperf. ind. act. of *vinco*); *visum* (acc. sg. of the fourth-declension noun *visus*) is its object, corresponding to *la vista*.
@@ -536,7 +536,7 @@
 > (You would see the ruddy Zodiac)
 >
 > 65 Adhuc ad Ursas strictius rotare,  
-> (Turning more closely still around the Bears,)
+> (Turning still more closely to the Bears,)
 >
 > 66 Nisi exiret extra iter antiquum.  
 > (Were it not to stray from its ancient course.)
@@ -601,10 +601,10 @@
 > (If your understanding attends quite clearly.)
 
 > 73 Videbis quomodo convenit isti quod vadat  
-> (You will see how this one must travel)
+> (You will see how it behooves this one that it go)
 >
 > 74 Ad unum, quando illi ad aliud latus,  
-> (On one side, while the other goes on the other,)
+> (On one side, when that one on the other side,)
 >
 > 75 Si intellectus tuus bene clare intuetur.  
 > (If your intellect looks very clearly.)
@@ -656,7 +656,7 @@
 > (Called the Equator in one art,)
 >
 > 81 Et qui semper remanet inter solem et yemem,  
-> (And always remaining between summer and winter,)
+> (And always remaining between the sun and winter,)
 
 - *Quia* renders causal *chè*. *Medius circulus* is nominative masculine singular, the subject of *recedit* in line 82; *medius* agrees with *circulus* just as *mezzo* qualifies *cerchio*. The genitive *motus superni* does not translate the manuscript’s *del monte superno*: *motus* is the genitive singular of fourth-declension *motus*, ‘motion’, with agreeing *superni*. The Latin thus corresponds to *moto* rather than *monte*.
 - *Qui vocatur Equator* renders *che si chiama Equator*: nominative masculine singular *qui* refers to *circulus*, and *vocatur* (third-person singular present indicative passive of *voco*) replaces the Italian pronominal construction. *Equator* is a predicate nominative, with medieval *e* for *ae* in *aequator*. *In aliqua arte* keeps the Italian prepositional construction; *aliqua* agrees with ablative singular *arte* and renders indefinite *alcun’*.
@@ -870,7 +870,7 @@
 > (Holding his face down low between them.)
 
 > 106 Et unus de ipsis qui apparebat michi lapsus,  
-> (And one of them, who seemed to me weary,)
+> (And one of them, who seemed to me fallen,)
 >
 > 107 Sedebat et amplexebatur genua,  
 > (Sat embracing his knees,)
@@ -949,7 +949,7 @@
 > (I recognized him then; and the distress)
 >
 > 116 Que michi festinabat adhuc aliquantulum anhelitum,  
-> (That still made me somewhat short of breath)
+> (That was still hastening my breath somewhat)
 >
 > 117 Non me impedivit ire ad eum; et postea  
 > (Did not keep me from going to him; and afterward,)
@@ -997,7 +997,7 @@
 > (His sluggish gestures and short words)
 >
 > 122 Moverunt labia mea aliquantulum ad risum;  
-> (Moved my lips to a little smile;)
+> (Moved my lips somewhat to laughter;)
 
 - *Actus sui pigri et brevia verba* keeps the two subjects of *Gl’atti suoi pigri e le corte parole* in order, without the articles. *Actus* is nominative plural of the fourth-declension *actus*, as the masculine plural adjectives *sui* and *pigri* show. The possessive *sui* follows *suoi* even though the possessor is not the subject; Classical Latin would ordinarily use *eius* here. *Brevia* (from *brevis*) agrees with *verba* in the neuter nominative plural.
 - *Moverunt* (third-person plural perfect active indicative of *moveo*) follows the compound subject across the line break, as *Mosser* does. *Labia mea* is its neuter accusative plural object, with the possessive after the noun as in *le labbra mie*.
@@ -1053,10 +1053,10 @@
 > (The bird of God that sits upon the gate.)
 
 > 128 Quia non permicteret me ire ad martyria  
-> (For I would not be allowed to go to the torments)
+> (For it would not permit me to go to the torments,)
 >
 > 129 Avis Dei que sedit super portam.  
-> (By God's bird, who sits above the gate.)
+> (God's bird, which sat above the gate.)
 
 - *Quia* renders causal *Chè*. *Non permicteret* is the third-person singular imperfect active subjunctive of *permitto*, expressing what the subject ‘would not allow’, where Italian has conditional *non mi lasserebbe*. The medieval spelling *-ct-* stands for *-tt-* in *permitteret*.
 - *Me ire* has the accusative *me* as subject of the present active infinitive *ire*, ‘me to go’, after the verb of permitting. *Ad martyria* follows *a martiri*, with *ad* governing the neuter accusative plural of *martyrium*.

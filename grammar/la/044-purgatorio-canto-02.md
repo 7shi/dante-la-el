@@ -18,7 +18,7 @@
 > (Jerusalem with its highest point:)
 
 > 2 Cuius meridianus circulus cooperuit  
-> (Whose meridian circle overshadows)
+> (Whose meridian circle has covered)
 >
 > 3 Hierusalem cum suo altiori puncto:  
 > (Jerusalem with its highest point:)
@@ -31,10 +31,10 @@
 > (and the night, which circles opposite to him,)
 >
 > 5 Uscia di Gange fuor de le bilancie,  
-> (was coming forth from Ganges with the Scales,)
+> (was coming forth from Ganges out of the Scales,)
 
 > 4 Et nox, que est opposita circulo,  
-> (And night, which circles opposite it,)
+> (And night, which is opposite the circle,)
 >
 > 5 Exibat de Gange extra cum bilanciis,  
 > (Was coming out of the Ganges with its scales,)
@@ -70,7 +70,7 @@
 > (Where I was, of lovely Dawn,)
 >
 > 9 Propter nimiam etatem deveniebant ranze.  
-> (Had grown tawny with excessive age.)
+> (Were turning tawny through excessive age.)
 
 - *Ita quod* closely reproduces consecutive *sì che*, ‘so that’. The medieval construction takes the indicative *deveniebant* here, where a Classical result clause would normally have *ut* with the subjunctive.
 - *Albe et rubicunde gene* keeps both the order and the coordination of *le bianche e le vermigle guancie*, without the articles. All three inflected forms have medieval *e* for *ae*: *albae* and *rubicundae* agree with *genae*, the nominative feminine plural subject of *deveniebant*.
@@ -111,16 +111,16 @@
 > (through the thick vapors Mars glows red)
 >
 > 15 Giù nel ponente sopra 'l suol marino,  
-> (down in the west above the ocean floor,)
+> (down in the west above the sea's surface,)
 
 > 13 Et ecce, qualis solet prope matutinum,  
 > (And suddenly, as is usual near morning,)
 >
 > 14 Propter grossos vapores Mars rubescit  
-> (Mars reddens through dense vapors)
+> (Mars reddens because of dense vapors)
 >
 > 15 Infra in orientem sopra solum marinum;  
-> (Low in the west above the sea's surface,)
+> (Low in the east above the sea's surface,)
 
 - *Et ecce* reproduces *Et ecco*: *ecce* is a presentative particle, not a verb. *Qualis* (masc. nom. sg.) anticipates *Mars* and corresponds to *qual*; its answering *talis* comes in line 16. *Solet* (3rd sg. pres. ind. act. of *soleo* ‘be accustomed’) makes explicit that *sol* is verbal. The infinitive that *solet* normally takes is left to be understood from the following finite *rubescit*: ‘as Mars is wont [to redden]’. *Prope matutinum* ‘near morning’ puts a substantivized neuter accusative after *prope* for *presso dal mattino*.
 - *Propter grossos vapores* makes *per li grossi vapor* explicitly causal: *propter* governs the masc. acc. pl. *grossos vapores*, ‘because of the thick vapors’. *Mars rubescit* keeps the order of *Marte rosseggia*: the Latin noun is nominative, the subject of *rubescit* (3rd sg. pres. ind. act. of *rubesco*).
@@ -187,7 +187,7 @@
 > (a white I knew not what, and beneath,)
 >
 > 24 A poco a poco un altro a lui uscio.  
-> (little by little, another came forth from it.)
+> (little by little, another came forth to it.)
 
 > 22 Postea ex omni latere ipsius michi apparuit  
 > (Then at each side of it there appeared to me)
@@ -196,7 +196,7 @@
 > (Something white that I could not identify; below,)
 >
 > 24 Paullatim unum aliud alteri exivit.  
-> (Little by little another emerged from it.)
+> (Little by little another came out to the other.)
 
 - *Postea ex omni latere ipsius michi apparuit* follows the order of *Poi d’ogni lato ad esso m’appario*, postponing the subject until line 23. *Postea* renders *poi*; *ex* takes the ablative singular *omni latere* (from *omnis* and *latus, lateris*). Where the Italian relates the side to its possessor by *ad esso*, the Latin makes *ipsius* (gen. sg. of *ipse*) depend directly on *latere*: ‘on each side of it’.
 - *Michi* is the medieval spelling of *mihi*, the dative of the person to whom something appears; it makes the Italian clitic *m’* a separate word before the verb. *Apparuit* (3rd sg. perf. ind. act. of *appareo*) renders the past *appario*.
@@ -293,7 +293,7 @@
 > (Beating the air with eternal feathers)
 >
 > 36 Que non mutantur sicut pilus mortalis.  
-> (That do not change like mortal plumage.)
+> (That do not change like mortal hair.)
 
 - *Videas quomodo* renders *Vedi com’*: *videas* (2nd sg. pres. subj. act. of *video*) is an exhortation in place of the Italian imperative. *Quomodo* introduces what is to be observed; Serravalle uses the indicative *habet* (3rd sg. pres. of *habeo*), not the subjunctive usual in a Classical indirect question.
 - *È diricto* predicates a direction of the figure himself, whereas *habet illas erectas* means ‘he holds them raised’. The Latin corresponds to a reading like *l’ha dritte*: *illas* (acc. fem. pl. of *ille*) denotes the wings, and *erectas* (perf. pass. participle of *erigo*) agrees with it as a predicate. *Versus celum* follows *verso ’l cielo*, with *versus* before the accusative; *celum* is medieval for *caelum*.
@@ -353,13 +353,13 @@
 > (At the stern stood the celestial helmsman,)
 >
 > 44 Tal che parea beato per scripto;  
-> (such that he seemed blessed by written decree;)
+> (such that he seemed blessed by writing;)
 
 > 43 In puppi stabat celestis nauclerius,  
 > (At the stern stood the heavenly pilot,)
 >
 > 44 In tantum quod apparebat beatus ex inscripto;  
-> (So blessed he seemed by his very appearance;)
+> (So much that he seemed blessed by inscription;)
 
 - *In puppi stabat celestis nauclerius* follows the Italian order: place, verb, subject. Locative *da poppa* becomes *in* with *puppi*, ablative singular of *puppis*. *Stabat* (3rd sg. imperf. ind. act. of *sto*) matches *stava*. *Celestis* (for *caelestis*) agrees with nominative masculine *nauclerius*, a medieval form alongside *nauclerus*, rendering *nochiero*.
 - *In tantum quod* recasts *tal che*: instead of an adjective describing the helmsman, the Latin has an adverbial expression of degree, ‘to such an extent that’, again followed by consecutive *quod* with the indicative. *Apparebat beatus* keeps the imperfect of *parea* and the nominative predicate *beatus*. *Ex inscripto* answers to *per scripto* with *ex* and a substantival ablative, ‘from what was written’, as though his blessedness were written upon him.
@@ -438,7 +438,7 @@
 > (The crowd that remained there, strange,)
 >
 > 53 Apparebat de loco, respiciendo circum,  
-> (Seemed to the place, gazing all around,)
+> (Seemed about the place, gazing all around,)
 >
 > 54 Sicut ille qui novas res gustat.  
 > (Like someone tasting new things.)
@@ -490,7 +490,7 @@
 > (Toward us, saying to us: If you know,)
 >
 > 60 Monstrare nobis viam eundi ad montem.  
-> (Show us the way to go up the mountain.)
+> (Show us the way of going to the mountain.)
 
 - *Quando nova gens ellevavit frontem* closely follows *Quando la nuova gente alzò la fronte*. The temporal clause has a collective singular subject, *nova gens*, with a singular verb and a singular object, *frontem* (acc. sg. of *frons*). *Ellevavit*, with doubled *l* for *elevavit*, is the 3rd sg. perf. ind. act. of *elevo*, corresponding to the Italian simple past.
 - *Versus nos* renders *Ver noi*, with *versus* used before its accusative. *Dicendo nobis* follows *dicendo a noi*: *dicendo* is formally the ablative of the gerund of *dico*, used for an accompanying action like the Italian gerund, where Classical Latin could use a present participle. *Nobis* is the dative of the person addressed, without a preposition.
@@ -671,19 +671,19 @@
 > (With wonder, I believe, I was painted;)
 >
 > 83 Perchè l'ombra sorrise e si ritrasse,  
-> (for the shade smiled and drew back,)
+> (whereupon the shade smiled and drew back,)
 >
 > 84 Et io, seguendo lei, oltre mi pinsi.  
 > (and I, following it, pressed farther on.)
 
 > 82 Admiratione, credo, me depinxi;  
-> (I think I showed my astonishment,)
+> (With admiration, I think, I painted myself;)
 >
 > 83 Ex quo umbra subrixit et se retraxit,  
-> (For the shade smiled and drew back,)
+> (Whereupon the shade smiled and drew back,)
 >
 > 84 Et ego, sequendo ipsam, ulterius me pinxi.  
-> (While I, following her, pressed forward.)
+> (And I, following her, painted myself further.)
 
 - *Admiratione, credo, me depinxi* closely preserves the Italian order. The ablative singular *admiratione* (from *admiratio*) expresses that with which the speaker was figuratively painted, without a preposition for *di*. Parenthetic *credo* is first-person singular present indicative active. *Depinxi* is first-person singular perfect indicative active of *depingo* ‘paint, depict’, with *me* as its reflexive object, matching *mi dipinsi*.
 - *Ex quo* ‘from which, whereupon’ looks back to the whole preceding statement: *quo* is a neuter ablative singular relative after *ex*. It takes *perchè* in the sense ‘as a result of which’, rather than introducing the reason for what precedes. *Umbra* is the nominative singular subject, without the article of *l’ombra*. *Subrixit* is a medieval form of *subrisit*, third-person singular perfect indicative active of *subrideo* ‘smile’; *se retraxit*, with reflexive accusative and the perfect of *retraho*, follows *si ritrasse* ‘drew back’.
@@ -798,7 +798,7 @@
 > (for of a just will his own is made.)
 
 > 97 Si[c] de iusto velle suum facit.  
-> (For his will is made of what is just.)
+> (Thus of a just will he makes his own.)
 
 - With the bracketed *c* supplied, *sic* is the adverb ‘thus’, not a conjunction corresponding to causal *chè*. *De iusto velle* closely follows *di giusto voler*: the present active infinitive *velle* of *volo* is used as a neuter noun meaning ‘will’. It is indeclinable, but *iusto* shows the ablative required by *de*, which marks the source.
 - *Suum* stands for *suum velle* ‘his own will’, as *lo suo* stands for the Italian noun. Serravalle changes its syntactic role: *lo suo* is the subject of *si face*, whereas *suum* is the accusative object of active *facit*, third-person singular present indicative of *facio*, with *ille* understood as subject.
@@ -862,7 +862,7 @@
 > (whoever does not descend toward Acheron.)
 
 > 104 Ex eo quia semper ibi recolligitur,  
-> (For there he always gathers)
+> (For there is always gathered)
 >
 > 105 Quicumque versus Acherontem se non calat.  
 > (Whoever does not descend toward Acheron.)
@@ -974,7 +974,7 @@
 > (crying: What is this, slow spirits?)
 
 > 118 Nos ibamus omnes fixi et attenti  
-> (We all stood fixed and attentive)
+> (We all went on, fixed and attentive)
 >
 > 119 Suis notis; et ecce antiquus honestus,  
 > (To his notes; and then the revered old man,)
@@ -1006,7 +1006,7 @@
 > (Run to the mountain, to strip yourselves of the husk)
 >
 > 123 Quod esse non permictit vobis Deum manifestum.  
-> (That keeps God manifest from you.)
+> (That does not allow God to be manifest to you.)
 
 - *Currite ad montem* renders *Correte al monte*: *currite* is the 2nd pl. pres. imperative act. of *curro*, and *ad* with the accusative *montem* expresses the goal of motion. The second *ad* serves a different purpose: *ad expoliandum* uses the accusative gerund of *expolio* in the stripping sense of *exspolio*, ‘in order to strip’, for Italian *a spogliarvi*.
 - *Vos* brings out the reflexive *-vi* as a separate accusative referring back to the persons commanded. *Scorium* takes over *scoglo* in Latinized form as a neuter accusative singular. The two accusatives reproduce the Italian construction, naming both the persons stripped (*vos*) and the thing removed (*scorium*); a more usual Latin construction would put the thing of which someone is stripped in the ablative.

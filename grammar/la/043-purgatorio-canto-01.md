@@ -122,7 +122,7 @@
 > (Of the pure air as far as the first circle,)
 >
 > 16 Oculis meis reincepit delectationem,  
-> (Began again to delight my eyes,)
+> (To my eyes renewed delight,)
 
 - *Dulcis color orientalis zaphiri* keeps the Italian word order. *Dulcis* agrees with the nominative singular *color*, the subject whose verb is delayed until line 16. *Orientalis zaphiri* renders *d'oriental zaphiro* by a genitive of description: *orientalis* agrees with *zaphiri* (gen. sg. of *zaphirus*), not with *color*. The spelling *zaphiri* is close to the Italian *zaphiro*; the usual Classical form is *sapphiri*.
 - *Qui colligebatur* renders *Che s'accogleva*: *qui* is masculine nominative singular because its antecedent is *color* and it is the subject of the relative clause. *Colligebatur* (3rd sg. imperf. ind. pass. of *colligo*) keeps the imperfect but uses the Latin passive for the Italian pronominal verb.
@@ -234,7 +234,7 @@
 > (there whence the Wain had already vanished,)
 
 > 28 Quam cito ab earum aspectu ego discessi,  
-> (As soon as I had left their gaze,)
+> (As soon as I had left the sight of them,)
 >
 > 29 Aliquantulum me volvendo ad alium polum,  
 > (Turning a little toward the other pole,)
@@ -288,7 +288,7 @@
 > (He wore, his own hair likewise,)
 >
 > 36 De quibus cadebat ad pectus dupla lixta.  
-> (From which two locks fell upon his breast.)
+> (From which a double strand fell upon his breast.)
 
 - *Longam barbam et pilo albo mixtam* keeps both descriptive terms before the delayed verb *portabat*. *Longam* and *mixtam* agree with the accusative object *barbam*; *mixtam* is the perfect passive participle of *misceo*. *Pilo albo*, ablative singular with collective force, renders *di pel bianco* as the material intermingled, without a preposition.
 - *Portabat* (3rd sg. imperfect indicative active of *porto*) follows *portava* in tense and in the sense ‘wore’. But *suos capillos similiter* changes the construction of *a’ suoi capelli simiglante*: the Italian adjective describes the beard as like his hair, whereas Latin *similiter* is an adverb, ‘likewise’, and *suos capillos* is a second accusative object of *portabat*. The reflexive possessive *suos* refers the hair to the subject of the verb.
@@ -308,7 +308,7 @@
 > (that I saw him as if the sun were before him.)
 
 > 37 Radii illius quadruplicis lucis sancte  
-> (The rays of the four holy lights)
+> (The rays of that fourfold holy light)
 >
 > 38 Ornabant ita faciem suam lumine,  
 > (Adorned his face with such brightness)
@@ -347,7 +347,7 @@
 > (Who has guided you? Or what was your lamp)
 
 > 43 Quis vos conduxit? quis fuit vobis lucerna,  
-> (Who guided you? What light served you)
+> (Who guided you? Who was a lamp to you,)
 
 - *Quis vos conduxit?* preserves the interrogative subject *chi* and the object *v’* (accusative plural *vos*). *Conduxit* (3rd sg. perfect indicative active of *conduco*, here ‘led, guided’) replaces *à guidati*: there is no auxiliary or participle agreeing with the object.
 - Where the manuscript continues *o che vi fu lucerna*, Serravalle drops the disjunctive *o* and repeats personal *quis*, not neuter *quid*: ‘who was a lamp for you?’ *Fuit* is the 3rd singular perfect indicative of *sum*; *vobis* is the dative corresponding to *vi*, and *lucerna* is a predicate nominative, as *lucerna* is predicative in Italian.
@@ -377,13 +377,13 @@
 - *Sunt leges abyssi ita rupte?* follows *Son le leggi d’abisso così rocte?*, down to the initial verb and the absence of an interrogative particle. *Leges* (nom. pl. of *lex*) takes the dependent genitive *abyssi* (from *abyssus*) in place of *d’abisso*. *Rupte* is *ruptae*, the nominative feminine plural perfect passive participle of *rumpo*, agreeing with *leges*. With *sunt* (3rd pl. present indicative of *sum*) it can express the resultant state ‘are broken’ or be read as a perfect passive ‘have been broken’; *ita* modifies *rupte* as *così* modifies *rocte*.
 
 > 47 O è mutato in ciel nuovo consiglo,  
-> (Or has counsel in heaven changed to something new,)
+> (Or is new counsel changed in heaven,)
 >
 > 48 Che dannati venite a le mie grocte?  
 > (that, damned, you come to my rocks?)
 
 > 47 Vel est mutatum in celum novum consilium,  
-> (Or has a new decree been made in heaven,)
+> (Or has new counsel been changed in heaven,)
 >
 > 48 Quod dampnati venitis ad meas gruptas?  
 > (That you, the damned, come to my caves?)
@@ -484,10 +484,10 @@
 > (that very little time remained to run.)
 
 > 59 Sed propter suos defectus fuit illi ita propinquus,  
-> (But through his folly he came so near it)
+> (But through his faults he was so near it)
 >
 > 60 Quod multo paucum tempus ad volvendum erat.  
-> (That very little time remained for him to turn.)
+> (That very little time remained for turning.)
 
 - *Sed propter suos defectus* renders *Ma per la sua follia* by changing a singular abstract noun into a plural, ‘on account of his own faults’. *Propter* governs *defectus* (accusative plural of the fourth-declension *defectus*); *suos* refers the faults to the subject *iste*.
 - Translation note: The Latin translation’s “through his folly” gives the Italian wording rather than the sense of *propter suos defectus*, ‘through his faults’.
@@ -540,7 +540,7 @@
 > (And now I intend to show him those spirits)
 >
 > 66 Qui purgantur sub tua balya.  
-> (Who purge themselves under your authority.)
+> (Who are purged under your authority.)
 
 - *Et nunc intendo monstrare ei* follows *Et hor intendo mostrarli*: *nunc* renders *hor*, and *intendo* (1st sg. pres. ind. act. of *intendo*) takes the complementary pres. act. infinitive *monstrare* in the Italian sense ‘intend to show’. The recipient attached to the Italian infinitive as *-li* becomes the separate dative *ei*. In *illos spiritus*, both words are acc. masc. pl.; the demonstrative *illos* represents the article *li* rather than marking a contrast between groups of spirits.
 - *Qui purgantur* changes the voice of *Che purgan sè*: *qui* is nom. masc. pl., subject of *purgantur* (3rd pl. pres. ind. pass. of *purgo*). The Latin has no reflexive object. *Sub tua balya* follows *sotto la tua balìa*, with *sub* governing the ablative of the authority under which the action takes place. *Balya* takes over the vernacular noun as a first-declension feminine, with *tua* agreeing in the abl. sg.
@@ -624,7 +624,7 @@
 > (The eternal edicts are not broken by us:)
 
 > 76 Non sunt edicta eterna propter nos destructa:  
-> (The eternal decrees are not broken by us:)
+> (The eternal decrees are not broken because of us:)
 
 - *Non sunt edicta eterna propter nos destructa* keeps the Italian order, including the separation of *sunt* from *destructa*. *Edicta* (from *edictum*) is nominative neuter plural, as are its adjective *eterna* (for *aeterna*) and *destructa*, the perfect passive participle of *destruo*. With *sunt* the participle can express the resulting state, as does *son … guasti*.
 - *Propter nos* uses *propter* with the accusative, ‘on our account’, for *per noi*: it gives the cause rather than using *a nobis* to name a personal agent.
@@ -685,7 +685,7 @@
 > (if you deign to be mentioned down there.)
 
 > 83 Gratias reportabo de te ad illam,  
-> (I shall carry her your thanks,)
+> (I shall carry back thanks for you to her,)
 >
 > 84 Si nominari ibi inferius dignaris.  
 > (If you care to be remembered down there.)
@@ -900,7 +900,7 @@
 > (to my guide, and turned my eyes to him.)
 
 > 109 Sic disparuit; et ego sursum me levans,  
-> (Thus he vanished; and I rose up)
+> (Thus he vanished; and I, raising myself up,)
 >
 > 110 Sine loqui, et totum me retraxi  
 > (Without speaking, and drew my whole self close)
@@ -952,7 +952,7 @@
 > (Dawn was overcoming the morning hour)
 >
 > 116 Que fugiebat ante, ita quod de longinquo  
-> (That had fled before, so that from afar)
+> (That was fleeing before, so that from afar)
 >
 > 117 Cognovi tremulare marine.  
 > (I recognized the trembling of the sea.)
