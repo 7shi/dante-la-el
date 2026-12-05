@@ -241,7 +241,7 @@
 > (Direct your mind to God, she said to me,)
 >
 > 30 Qui nos coniunxit cum prima stella.  
-> (who has joined us with the first star.)
+> (Who has joined us with the first star.)
 
 - *Dirige mentem in Deum* preserves the order and direction of *Drizza la mente in Dio*. *Dirige* is the 2nd sg. present imperative active of *dirigo*; *mentem* (acc. sg. of *mens*) is its object, and *in* with the accusative *Deum* marks the goal. The Latin has no equivalent for *grata*, which in the Italian agrees with *mente*.
 - *Michi dixit* inserts the reporting clause at the same point as *mi disse*: *michi* is the dative of the addressee, and *dixit* is the 3rd sg. perfect indicative active of *dico*, with *illa* as subject.
