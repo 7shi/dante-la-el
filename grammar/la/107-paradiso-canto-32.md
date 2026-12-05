@@ -9,10 +9,10 @@
 > (Freely took up the office of teacher,)
 
 > 1 Affectum ad suum placitum ille contemplans,  
-> (Once that contemplative spirit was attuned to his delight,)
+> (Disposed to his liking, that contemplative one,)
 >
 > 2 Liberum officium doctoris assumpsit,  
-> (He freely took up the office of teacher,)
+> (Freely took up the office of teacher,)
 
 - *Ille contemplans* follows *quel contemplante* in wording and position. *Contemplans* is the nominative masculine singular present participle of the deponent *contemplor*, active in meaning and used substantivally: ‘that one who contemplates’. It is the subject of *assumpsit*.
 - *Ad suum placitum* follows *a suo piacer*: *ad* governs the accusative, and the neuter noun *placitum* ‘pleasure, liking’ takes the place of the Italian substantivized infinitive *piacer*. *Affectum*, however, does not straightforwardly render *refecto* ‘refreshed’. As the perfect passive participle of *afficio* ‘affect, dispose’, it would need the nominative *affectus* to agree with *ille contemplans*. It could in form be the accusative of the noun *affectus* ‘feeling, inclination’, but the sentence supplies no clear verb to govern it.
@@ -107,10 +107,10 @@
 > (Down descending, as do I, who by their proper names)
 
 > 13 Potes tu videre sic de limine in limen  
-> (You can see them thus, from tier to tier,)
+> (You can see thus, from tier to tier,)
 >
 > 14 Infra degradari, sicut ego, qui proprio nomine  
-> (Descending, as I, who by her own name)
+> (Descending, as I, who by proper name)
 
 - *Potes tu videre* reproduces even the order of *Puoi tu veder*: *potes* (2nd sg. present indicative of *possum*) takes the present active infinitive *videre*, with the grammatically unnecessary subject *tu* expressed as in Italian. *Sic* answers to *così*; *de limine in limen* ‘from threshold to threshold’ uses the ablative of *limen* after *de* for the starting point and its accusative after *in* for the point reached.
 - *Infra degradari* renders *giù digradar*. *Infra* is adverbial; *degradari* is the present passive infinitive of *degrado*, literally ‘to be set in descending grades’. Where Italian uses an intransitive infinitive, the Latin presents the women named in line 10 as seen in a graded arrangement.
@@ -142,7 +142,7 @@
 > (Up to them, the Hebrew women follow,)
 >
 > 18 Dirimendo de flore omnes comas;  
-> (Dividing all the flower's heads;)
+> (Dividing all the flower's tresses;)
 
 - *Et a septimo gradu infra* closely follows *E dal septimo grado in giù*: *a* takes the ablative, with *septimo* agreeing with *gradu* (from fourth-declension *gradus*), and *infra* again stands alone. *Sicut* introduces the abbreviated comparison corresponding to *sì come*, with the same verb understood as in the main clause.
 - *Usque ad ipsas* changes the reference of *infino ad esso*. In the Italian, masculine singular *esso* points back to *septimo grado*; after *usque ad* ‘as far as’, Serravalle uses the feminine accusative **plural** of *ipse*, pointing to women rather than to the tier.
@@ -151,7 +151,7 @@
 - Translation note: In the English of the Latin, “heads” misreads *comas*, which means ‘hair, tresses’, corresponding to *chiome*, not ‘heads’.
 
 > 19 Perchè, secondo lo sguardo che fee  
-> (For, according to the look that made)
+> (For, according to the look made by)
 >
 > 20 La fede in Chrysto, queste son el muro  
 > (Faith in Christ, these women are the wall)
@@ -237,7 +237,7 @@
 > (Of the Lady of Heaven and the other seats)
 >
 > 30 Sub ipso tantam cernam faciunt;  
-> (Beneath her form such a division,)
+> (Beneath it make such a division,)
 
 - *Et sicut hinc* answers to *E come quinci*: *sicut* opens the comparison that *sic* will resume in line 31, and *hinc* is local, ‘on this side’. *Gloriosum scampnum* and *alia scampna* are its coordinated nominative subjects, neuter singular and plural respectively. *Scampnum* is a medieval form of *scamnum* ‘seat’, with an intrusive *p*.
 - *Domine celi* renders *De la donna del ciel* by two dependent genitives: *domine* (for *dominae*) depends on *scampnum*, and *celi* (for *caeli*) on *domine*. Both show medieval *e* for *ae*.
@@ -296,7 +296,7 @@
 > (Now behold the lofty divine foresight,)
 >
 > 38 Che l'un e l'altro aspecto della fede  
-> (For the one and the other aspect of faith)
+> (That the one and the other aspect of faith)
 >
 > 39 Equalmente empierà questo giardino.  
 > (Will equally fill this garden.)
@@ -353,7 +353,7 @@
 > (Before they had true choices.)
 
 > 44 Quia omnes isti sunt spiritus soluti  
-> (For all these spirits were released)
+> (For all these are spirits released)
 >
 > 45 Priusquam haberent veras electiones.  
 > (Before they had true choices.)
@@ -407,7 +407,7 @@
 > (But I will loosen the strong knot)
 >
 > 51 In quo te stringunt cogitationes subtiles.  
-> (In which subtle thoughts have bound you.)
+> (In which subtle thoughts bind you.)
 
 - *Sed ego dissolvam forte ligamen* closely follows *Ma io dissolverò 'l forte legame*, retaining the explicit *ego* but leaving the Italian article unrepresented. *Dissolvam* is first-person singular future active indicative of *dissolvo* here, though identical in form to the present subjunctive. *Ligamen* is the neuter accusative singular object; *forte* is the agreeing form of *fortis*, not the adverb *forte* ‘by chance’.
 - *In quo* makes explicit the agreement left unmarked in *in che*: *quo* is the neuter ablative singular of the relative pronoun, referring to *ligamen* and governed by *in*. *Te stringunt cogitationes subtiles* keeps the Italian order of object, verb, and subject. *Stringunt* is third-person plural present active indicative of *stringo*; *cogitationes* and its adjective *subtiles* are nominative plural.
@@ -468,7 +468,7 @@
 > (Among themselves here more and less excellent.)
 
 > 58 Et ideo ista festinata gens  
-> (And so this people, hastening)
+> (And so this people, hastened)
 >
 > 59 Ad veram vitam, non est sine causa,  
 > (To true life, are not without cause;)
@@ -499,7 +499,7 @@
 > (In such love and such delight)
 >
 > 63 Quod nulla voluntas est ausa anxia,  
-> (That no will dares be anxious,)
+> (That no will has dared be anxious,)
 
 - *Rex* (nom. sg.) renders *Lo Rege* without the article. It is the subject of *dotat* in line 65, not of *pausat*: in the intervening relative clause *per quem istud regnum pausat*, *quem* is accusative after *per*, referring to *Rex*, and *istud regnum* is the neuter nominative singular subject. *Istud* renders *questo*; *pausat* (3rd sg. pres. ind. act. of *pauso*) closely echoes *pausa* ‘rests’.
 - *In tanto amore et tanta delectatione* keeps the parallel phrases *in tanto amor et in tanto dilecto* but does not repeat *in*. Both nouns are ablative singular under the one preposition; the change from *tanto* to *tanta* reflects the feminine gender of *delectatio*, against masculine *dilecto*.
@@ -544,7 +544,7 @@
 > (In Holy Scripture, in those twins)
 >
 > 69 Qui in matre habuerunt iram commotam.  
-> (Who were stirred to anger in their mother's womb.)
+> (Who in their mother had their anger stirred.)
 
 - *Et hoc expressum et clarum vobis notatur* keeps the order of *E ciò expresso e chiaro vi si nota*. *Hoc* is the neuter singular subject; *expressum* (perfect passive participle of *exprimo*) and *clarum* (adjective) agree with it predicatively: the matter is marked out ‘as explicit and clear’. Italian *vi* is made an explicit dative plural, *vobis*, and *si nota* becomes the personal passive *notatur* (3rd sg. pres. ind. pass. of *noto*).
 - *In Sacra Scriptura, in illis gemellis* repeats *in* with the ablative as the Italian repeats the preposition in *nella … in quei*. The adjective precedes the noun in *Sacra Scriptura*, reversing *Scriptura Sancta*; *illis* (abl. masc. pl. of *ille*) preserves the demonstrative force of *quei*.
@@ -561,13 +561,13 @@
 > (Must worthily crown the head.)
 
 > 70 Ideo, secundum colorem capillorum,  
-> (Therefore, according to the color of their hair,)
+> (Therefore, according to the color of the hair,)
 >
 > 71 De tali gratia altissimum lumen  
-> (With such grace the highest light)
+> (Of such grace the highest light)
 >
 > 72 Digne convenit quod incapilletur.  
-> (May fittingly and worthily be crowned.)
+> (Worthily it is fitting that it be crowned.)
 
 - *Ideo* renders inferential *però* ‘therefore’. *Secundum* is a preposition governing *colorem* (acc. sg. of *color*); the dependent genitive plural *capillorum* renders *de’capelli* without a preposition. *De tali gratia* (abl. sg. after *de*) continues the description of the hair, keeping *di cotal gratia* in its Italian position rather than recasting it as a genitive.
 - *Altissimum lumen* preserves *l’altissimo lume* without the article. Although its neuter forms could also be accusative, the phrase is nominative, the subject of *incapilletur*, placed before *digne convenit quod* just as the Italian subject precedes *degnamente convien che*. *Digne* is an adverb; *convenit* is impersonal (3rd sg. pres. ind.), ‘it is fitting’. Its content is supplied by a finite *quod* clause on the model of *convien che*, rather than by an infinitival construction.
@@ -625,10 +625,10 @@
 > (After the first ages were completed,)
 >
 > 80 Convenne a'maschi l'innocenti penne,  
-> (For males it was necessary that their innocent wings,)
+> (For males it was necessary, for the innocent wings,)
 >
 > 81 Per circumcider, acquistar virtute.  
-> (Through circumcision, acquire strength.)
+> (Through circumcision, to acquire strength.)
 
 > 79 Postquam prime etates fuerunt complete,  
 > (When the first ages were complete,)
@@ -704,7 +704,7 @@
 > (I saw upon her such joy)
 >
 > 89 Pluere, portatam in eternas mentes,  
-> (Rain down, borne by the holy minds)
+> (Rain down, borne into eternal minds)
 >
 > 90 Creatas ad transvolandum per illam altitudinem,  
 > (Created to fly across that height,)
@@ -932,13 +932,13 @@
 > (Are, as it were, two roots of this rose.)
 
 > 118 Illi duo qui sedent ibi supra plus felices,  
-> (Those two who sit there above and are most blessed,)
+> (Those two who sit there above, happier,)
 >
 > 119 Ut sunt propinquissimi Auguste,  
 > (Because they are closest to the Empress,)
 >
 > 120 Sunt istius rose quasi due radices.  
-> (Are almost two roots of this rose.)
+> (Are as it were two roots of this rose.)
 
 - *Illi duo qui sedent ibi supra plus felices* follows *Quei due che seggion lassù più felici*. *Illi duo* is masculine nominative plural, the subject of *sunt* in line 120; *qui* is the nominative subject of *sedent* (third-person plural present indicative active of *sedeo*). *Ibi supra* unpacks *lassù* into ‘there above’. *Plus felices*, predicative nominative plural, follows *più felici* by forming the comparative with an adverb rather than using *feliciores*.
 - Translation note: The Latin translation’s “are most blessed” makes *plus felices* a superlative; it means ‘are happier’, as in the Italian.
@@ -1011,7 +1011,7 @@
 > (Before he died, of the fair Bride)
 >
 > 129 Que acquisita fuit cum lancea et clavis,  
-> (Who was won with spear and keys,)
+> (Who was won with spear and nails,)
 >
 > 130 Sedet iuxta eum; et prope alium quiescit  
 > (Sits beside him; and beside the other rests)
@@ -1081,7 +1081,7 @@
 > (Sits Lucy, who moved your lady)
 >
 > 138 Quando inclinabas, ad ruinandum, supercilia.  
-> (When you bowed your eyes toward ruin.)
+> (When you bowed the brows toward ruin.)
 
 - *Et e contra maiorem patrem familie* preserves the fronted phrase *E contr’ al maggior padre di famigla*. *Maiorem* is the masculine accusative singular comparative of *magnus*, agreeing with *patrem* after *contra*; it retains the comparative form of *maggior*, without any equivalent for the article in *al*. *Familie* is genitive singular, with *e* for *ae* in *familiae*: a dependent genitive replaces Italian *di*.
 - *Sedet Lucia* keeps the verb before its subject as in *Siede Lucia*: *sedet* is the 3rd sg. present indicative active of *sedeo*, and *Lucia* is nominative. *Que* (for *quae*) is the feminine nominative singular relative pronoun, subject of *movit*. This verb is the 3rd sg. perfect indicative active of *moveo*, matching *mosse*. *Tuam dominam* is its accusative object; *tuam* renders the possessive in *[la] tua donna*, without a word for the article.
@@ -1098,13 +1098,13 @@
 > (Who, according to the cloth he has, makes the gown;)
 
 > 139 Sed quia tempus fugit, quod te sompnolentum reddit,  
-> (But since time flies, and makes you drowsy,)
+> (But since the time flies that makes you drowsy,)
 >
 > 140 Hic faciemus punctum, sicut bonus sartor  
-> (Here we will make a point, like a good tailor)
+> (Here we will make a stop, like a good tailor)
 >
 > 141 Qui, sicut habet de panno, facit gonnam;  
-> (Who makes a gown according to his cloth;)
+> (Who, as he has cloth, makes the gown;)
 
 - *Sed quia tempus fugit* follows *Ma perchè ’l tempo fugge*: *quia* introduces the reason for *faciemus punctum*. *Tempus* is neuter nominative singular; *fugit* here is the 3rd sg. present indicative active of *fugio*, as *fugge* confirms.
 - *Quod te sompnolentum reddit* expands *che t’ assonna*. *Quod* is a neuter nominative singular relative pronoun agreeing with *tempus*, and is the subject of *reddit* (3rd sg. present indicative active of *reddo*). The single causative verb *assonna* becomes *reddit* with the accusative object *te* and a predicate adjective, masculine accusative singular *sompnolentum*, ‘drowsy’. The inserted *p* in *sompnolentum* is a medieval spelling of *somnolentum*.

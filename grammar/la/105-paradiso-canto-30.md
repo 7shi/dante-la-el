@@ -18,7 +18,7 @@
 > (Here the sixth hour burns, and this world)
 >
 > 3 Inclinat iam umbram ad latus planum,  
-> (Already inclines its shadow to the level ground,)
+> (Already inclines its shadow to the level side,)
 
 - *Forsan* renders *forse*. In *sex millibus milliaribus*, *sex* is indeclinable, *millibus* is the ablative plural of *mille*, expressing the measure of distance, and *milliaribus* is the ablative plural of *milliare* ‘mile’. Serravalle keeps the two nouns of *milia migla* in order and puts them in the same case, rather than making the unit of measure a partitive genitive after *millibus*.
 - *A longe* ‘from afar’ follows *di lontano*, even to the preposition before the adverb. *Hic* is the adverb ‘here’, a separate rendering of *ci* at the head of the next line. *Fervet* (3rd sg. pres. ind. act. of *ferveo*) retains both the verb *ferve* and its position before the nominative subject *hora sexta*.
@@ -85,7 +85,7 @@
 > (Always around the point that conquered me,)
 >
 > 12 Apparendo inclusus ab hiis qui eum includunt,  
-> (Seemed enclosed by those whom it encloses,)
+> (Appearing enclosed by those who enclose it,)
 
 - *Non aliter* ‘no differently’ renders *non altrimenti* and introduces the main comparison, whose finite verb is delayed until line 13. *Triumphus* is its nominative subject. In *qui ludit*, *qui* is nominative masculine singular by agreement with *triumphus* and serves as subject of *ludit* (3rd sg. pres. ind. act. of *ludo*), closely matching *che lude*.
 - *Semper circa punctum* keeps the order of *sempre dintorno al puncto*, with *circa* governing the accusative directly. In *qui me vicit*, the uninflected Italian relative *che* becomes a nominative subject and *mi* becomes accusative *me*. *Vicit* (3rd sg. perf. ind. act. of *vinco*) corresponds to *vinse*. The masculine *qui* treats *punctum* as masculine, like Italian *puncto*; with the usual Latin neuter *punctum* one would expect *quod*.
@@ -172,7 +172,7 @@
 > (Was comic or tragic poet overcome.)
 
 > 22 Ab isto passu victum me concedo,  
-> (At this passage I admit myself defeated,)
+> (By this passage I admit myself defeated,)
 >
 > 23 Plusquam unquam a puncto sui thematis  
 > (More than ever by a point in his theme)
@@ -201,7 +201,7 @@
 > (So the memory of the sweet smile)
 >
 > 27 Mentem meam a memetipso scemat.  
-> (Makes my mind forget itself.)
+> (Deprives my mind of my very self.)
 
 - *Sicut sol in visu qui magis tremit* renders *E, come sole in viso che più trema*, dropping the initial conjunction. *Sicut* opens the comparison answered by *sic* in the next line. *Sol* is nominative; no verb is expressed for its action. *In visu* has the ablative singular of fourth-declension *visus*, ‘sight’. Relative *qui* refers to *visu* but is nominative as subject of *tremit* (3rd sg. pres. ind. act. of *tremo*); comparative *magis* follows *più*.
 - *Sic recordatio dulcis risus* renders *Così lo rimembrar del dolce riso*. The Italian infinitive used as a noun with the article becomes the feminine nominative singular noun *recordatio*, subject of *scemat*. *Dulcis risus* is genitive singular, ‘of the sweet smile’: fourth-declension *risus* designates what is remembered.
@@ -226,7 +226,7 @@
 > (In this life until this vision,)
 >
 > 30 Non sequeretur meum cantare precisum;  
-> (My song in following would not have been cut short;)
+> (My singing would not follow cut short;)
 
 - *A prima die qua* renders *Dal primo giorno ch’*: *a* takes the ablative of the starting point, and *prima* treats *dies* as feminine. The relative *qua* is itself an ablative of time, ‘on which’. *Ego vidi* keeps the expressed subject of *io vidi*; *vidi* is the first-person singular perfect indicative active of *video*.
 - *Suum visum* is the accusative object of *vidi*: Serravalle uses *visus* for *viso*, ‘face’, preserving the verbal echo of *vidi*. *Suum* agrees with *visum* but denotes the woman’s possession, like Italian *suo*; a Classical reflexive possessive would ordinarily refer to the subject, here *ego*.
@@ -266,10 +266,10 @@
 > (Its arduous matter to a close,)
 
 > 34 Talis, qualem ipsam dimicto maiori preconio  
-> (Such as I leave her, with greater praise)
+> (Such as I leave her to a greater proclamation)
 >
 > 35 Quam illud mee tube, que deducit  
-> (Than my trumpet can give, which brings)
+> (Than that of my trumpet, which brings)
 >
 > 36 Arduam suam materiam terminando,  
 > (Its difficult theme to its end,)
@@ -298,7 +298,7 @@
 > (Of the greatest body into the heaven that has pure light;)
 
 > 39 De maiori corpore ad celum quod est prima lux;  
-> (From the greatest sphere into the heaven that is pure light;)
+> (From the greatest body into the heaven that is the first light;)
 
 - *De maiori corpore ad celum* keeps the two prepositional phrases of *Del maggior corpo al ciel*: *de* governs the ablative of departure, *ad* the accusative of destination. *Maiori* retains the comparative form of *maggior* in the sense ‘greatest’; the ablative in *-i* is an alternative to the usual comparative ending *-e*. *Celum* represents classical *caelum*.
 - In *quod est prima lux*, *quod* is a neuter singular relative pronoun agreeing with *celum*, but nominative as subject of *est*. Serravalle gives a different reading from *ch’à pura luce*: possession (‘has’) becomes identification (‘is’), and *prima*, ‘first’, replaces *pura*, ‘pure’. *Prima lux* is a predicate nominative, with *prima* feminine to agree with *lux*.
@@ -340,7 +340,7 @@
 > (That you will see at the final judgment.)
 
 > 43 Hic videbis unam et aliam letitiam  
-> (Here you will see both companies)
+> (Here you will see the one and the other joy)
 >
 > 44 Paradisi, et unam in illis aspectibus,  
 > (Of Paradise, and one in those forms)
@@ -361,7 +361,7 @@
 > (The visual spirits, so that it deprives)
 >
 > 48 Dell'acto l'ochio di più forti obiecti;  
-> (The eye of the power to see the strongest objects;)
+> (The eye of the power to see stronger objects;)
 
 > 46 Sicut subitus lampus qui disceptet  
 > (As a sudden flash that confounds)
@@ -405,7 +405,7 @@
 > (Ever the love that stills this heaven)
 >
 > 53 Accogle in sè così facta salute,  
-> (Welcomes into itself with such a greeting,)
+> (Receives into itself such a greeting,)
 >
 > 54 Per far disposto a sua fiamma 'l candelo.  
 > (To make the candle ready for its flame.)
@@ -414,7 +414,7 @@
 > (Ever the love that dwells in this heaven)
 >
 > 53 Colligit in se talem salutem,  
-> (Gathers such goodness within itself,)
+> (Gathers into itself such a greeting,)
 >
 > 54 Ut faciat dispositam ad suam flammam candelam.  
 > (To ready the candle for its flame.)
@@ -516,7 +516,7 @@
 > (Like a ruby that gold encircles.)
 
 > 66 Qualis rubinus quem aurum circumscribit.  
-> (Like rubies encircled by gold.)
+> (Like a ruby that gold encircles.)
 
 - *Qualis rubinus* renders *Quasi rubino* by changing the comparative particle into a relative adjective introducing the comparison, ‘such as a ruby [is]’. *Qualis* and the medieval noun *rubinus* are nominative masculine singular: the comparison is singular although *faville* is plural.
 - *Quem aurum circumscribit* retains the order of *ch’oro circumscrive* but makes the roles explicit: *quem* is an accusative masculine singular relative pronoun referring to *rubinus*; *aurum* is the nominative subject of *circumscribit* (3rd sg. present indicative active of *circumscribo*), ‘encircles’.
@@ -565,7 +565,7 @@
 > (To know all that you are seeing)
 >
 > 72 Tanto michi placet quanto plus urget.  
-> (Pleases me more the more it swells.)
+> (Pleases me as much as it presses more.)
 
 - *Altum desiderium* renders *L'alto desio* without the article. The phrase is neuter nominative singular, the subject of *placet* in line 72. In the intervening relative clause, *quod* is neuter nominative singular, agreeing with *desiderium* and serving as subject of both *inflammat* and *urget* (third-person singular present indicative active of *inflammo* and *urgeo*). *Nunc* renders *mo*, and the accusative *te*, like *t’*, is the shared object of both verbs.
 - *Ad habendum notitiam* takes up *D'haver notitia*, specifying what the desire is directed towards. In place of *di* with the infinitive, Serravalle uses *ad* with the accusative gerund *habendum* (from *habeo*). The gerund retains a verb’s ability to govern a direct object, *notitiam*; a more usual Classical construction here would make the gerundive agree with the noun, *ad notitiam habendam*.
@@ -754,7 +754,7 @@
 > (Both courts of heaven made manifest.)
 
 > 94 Sic michi se cambiaverunt in maioribus festivitatibus  
-> (So changed for me into greater brightness)
+> (So changed for me into greater festivities)
 >
 > 95 Flores et faville, ita quod ego vidi  
 > (The flowers and sparks, so that I saw)
@@ -853,7 +853,7 @@
 > (All its appearance comes from a ray)
 >
 > 107 Reflexo ad summum Mobilis primi,  
-> (Reflected from the summit of the Primum Mobile,)
+> (Reflected at the summit of the Primum Mobile,)
 >
 > 108 Quod apprehendit hinc vivere et potentiam.  
 > (Which draws life and power from it.)
@@ -876,7 +876,7 @@
 > (And as a hillside in the water at its foot)
 >
 > 110 Se speculatur quasi ut videat se ornatum,  
-> (Mirrors itself, seeming to see itself adorned,)
+> (Mirrors itself, as if to see itself adorned,)
 
 - *Et sicut clivus* follows *E come clivo*: *sicut* opens the comparison that *sic* will complete in line 112. *Clivus* is nominative singular, the subject of *speculatur*. *In aqua sui ymi* keeps the order of *in acqua di suo imo*: *in* takes the ablative *aqua* for location, and *sui ymi* is ‘of its own lowest part’. *Ymi* is a spelling of *imi*, the genitive singular of substantivized neuter *imum*; *sui* agrees with it and refers back to the hillside.
 - *Se speculatur* follows *si specchia*, but the Latin construction is distinctly transitive: *speculatur* (3rd sg. present indicative of the deponent *speculor*) means ‘looks at’, and *se* is its reflexive object. Thus the hillside ‘looks at itself’ in the water.
@@ -887,7 +887,7 @@
 > (When in the green every little flower is luxuriant;)
 
 > 111 Quando est in viridi omnis flos opimus;  
-> (When every flower is rich with green,)
+> (When every flower is luxuriant in the green,)
 
 - *Quando est in viridi omnis flos opimus* retains the temporal conjunction, present indicative, and word order of *Quand’è nel verde ogni fioretto opimo*. *Omnis flos* is the nominative singular subject of *est*, and *opimus* is its predicate adjective. *Flos* loses the diminutive of *fioretto*, whereas *opimus* takes over *opimo* almost unchanged. *In viridi* has the ablative singular of substantivized *viridis*, ‘in the green’.
 - Translation note: In the English for the Latin, “rich with green” makes the green the thing in which the flower is rich. *In viridi* gives its location, as does *nel verde*: every flower is luxuriant ‘in the green’.
@@ -1098,7 +1098,7 @@
 > (Of the great Henry, who, to set Italy straight,)
 >
 > 138 Veniet primitus, antequam deponatur.  
-> (Will come first, before it is ready.)
+> (Will come first, before it is laid down.)
 
 - *Sedebit anima* preserves the verb-first order of *Sederà l’alma*. *Sedebit* is 3rd sg. future indicative active of *sedeo*; *anima* is its nominative subject. The relative clause *que erit inferius augusta* intervenes, as in Italian, between the noun and the genitive *alti Henrici* ‘of lofty Henry’ that depends on it.
 - *Que* (for *quae*) refers to *anima*. *Erit*, 3rd sg. future indicative of *sum*, renders *fie*; *inferius*, the comparative adverb ‘lower down’, renders *giù*. *Augusta* is a predicate adjective, nominative feminine singular, retaining the imperial sense of *augosta*.
@@ -1116,7 +1116,7 @@
 > (Blind greed, which bewitches you,)
 >
 > 140 Similes facit vos parvulo,  
-> (Has made you like a little child)
+> (Makes you like a little child)
 
 - *Ceca cupiditas* follows *La cieca cupidigia* without an article; *ceca* is medieval for *caeca*, nominative feminine singular agreeing with *cupiditas*. In *que vos amaliat*, *que* (for *quae*) is the relative subject and *vos* the accusative object. *Amaliat* is a Latinized counterpart of *ammalia*, with a single *m* and the 3rd sg. present indicative active ending of a first-conjugation verb, *amalio*.
 - *Similes facit vos parvulo* retains the initial predicate adjective of *Simili facti v’à al fantolino*. *Similes* is accusative plural, agreeing with the object *vos*; *parvulo* is the dative singular of substantival *parvulus*, ‘a little child’, dependent on *similes*. The Italian compound past *facti v’à* becomes the simple present *facit* (3rd sg. present indicative active of *facio*).

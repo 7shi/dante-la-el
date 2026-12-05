@@ -49,7 +49,7 @@
 > (An enemy to the wolves that wage war on it;)
 
 > 6 Inimicus lupis qui ei dant dampnum;  
-> (An enemy to the wolves that wage war on it;)
+> (An enemy to the wolves that do it harm;)
 
 - *Inimicus* (nom. masc. sg.) continues the description of *ego*. Where *Nimico a’ lupi* uses *a* with the article, Latin has the dative plural *lupis* after *inimicus*. *Qui* (nom. masc. pl.) refers to *lupis* but takes its case from its function as subject of *dant* (3rd pl. pres. ind. act. of *do*).
 - *Ei dant dampnum* retains the indirect object and the construction with ‘give’ in *li danno guerra*: *ei* is dat. sg. of *is*, referring to *ovile*. The direct object changes: *dampnum* (acc. neut. sg.) is a medieval spelling of *damnum* ‘harm’, with an inserted *p*.
@@ -495,7 +495,7 @@
 > (I leave to him, for they will not be too difficult for him)
 >
 > 62 Nec iactantie; et ipse tibi ad hoc respondeat,  
-> (Nor boastful; and let him answer you on this,)
+> (Nor of boasting; and let him answer you on this,)
 
 - *Ei dimicto* keeps the initial dative of *A lui li lasso*: *ei* is dative singular of *is*. Latin does not repeat *puncta* with an object pronoun corresponding to *li*. *Dimicto* is the 1st sg. present indicative active of *dimitto*, ‘I leave’, with *-ct-* written for *-tt-*.
 - *Quia* makes the Italian relative construction *a cui non saran forti* explicitly causal, ‘because they will not be difficult for him’. *Erunt* is 3rd pl. future indicative of *sum*; its understood subject is *puncta*, with which the predicate adjective *fortia* agrees in the nominative neuter plural. *Sibi* supplies the dative corresponding to *a cui*: it refers back to *ei*, not to the grammatical subject of *erunt*, a freer use of the reflexive than in Classical Latin.
@@ -577,10 +577,10 @@
 > (Who was the supreme singer of the foremost Leader.)
 
 > 71 Sed illam instillavit in meum cor prius,  
-> (But first it was poured into my heart)
+> (But he instilled it into my heart first)
 >
 > 72 Qui fuit summus cantor primi Ducis.  
-> (By him who was the foremost singer of the first Leader.)
+> (Who was the foremost singer of the first Leader.)
 
 - *Sed illam instillavit* renders *Ma quei la distillò*. *Illam* (acc. fem. sg. of *ille*) takes up *lux*, as *la* takes up *luce*. *Instillavit* (3rd sg. perfect indicative active of *instillo*) means ‘let fall in drops into’. There is no separate Latin word for the subject *quei*: the following *qui fuit* supplies the identification, ‘he who was’.
 - *In meum cor* replaces *nel mio cor* with *in* and the accusative of the goal; *meum* agrees with the neuter *cor*. *Prius*, the comparative adverb ‘earlier, first’, keeps the final position of *pria*.
@@ -622,10 +622,10 @@
 > (And upon others I rain down again the rain of you both.)
 
 > 76 Tu in me stillasti cum stillatione tua  
-> (You poured into me with your rain)
+> (You dripped into me with your dripping)
 >
 > 77 In epistolam postmodum, ita quod ego sum plenus,  
-> (In your Epistle afterward, so that I am full,)
+> (In the Epistle afterward, so that I am full,)
 >
 > 78 [Et] in alios vestram pluviam repluo.  
 > (And rain your shower back upon others.)
@@ -759,7 +759,7 @@
 ## Lines 94–102 — The Revelation, the Choirs’ Answer, and the Brightening Light
 
 > 94 E 'l tuo fratello assai vie più digesta,  
-> (And your brother, far more fully set forth,)
+> (And your brother, in far fuller form,)
 >
 > 95 Là dove tracta delle bianche stole,  
 > (There where he treats of the white robes,)
@@ -998,7 +998,7 @@
 > (While it was said: Why are you dazzled)
 >
 > 123 Propter videnda re, que hic non habet locum?  
-> (By looking at what has no place here?)
+> (For seeing a thing that has no place here?)
 
 - *Interim quod dictum fuit* ‘while it was said’ follows *Mentre che detto fu*. *Interim quod* functions as a temporal conjunction, with *quod* corresponding to *che*. *Dictum fuit* is an impersonal passive: the neuter singular perfect participle of *dico* combines with *fuit*, the perfect indicative of *sum*, on the same pattern as *effectus fui*.
 - *Quare abbagliaris* renders *Perchè t’abbagli*. The interrogative adverb *quare* introduces the direct question; *abbagliaris* takes over the Italian stem but gives it a Latin 2nd singular present indicative passive ending. Thus the reflexive ‘you dazzle yourself’ becomes ‘you are dazzled’.
@@ -1038,7 +1038,7 @@
 > (Are the two lights alone that ascended;)
 
 > 127 Cum duabus stolis in beato claustro  
-> (With their two robes into the blessed cloister)
+> (With two robes in the blessed cloister)
 >
 > 128 Sunt due luces sole que ascenderunt;  
 > (There are only two lights that have ascended;)
@@ -1068,10 +1068,10 @@
 > (At this voice the flaming circle)
 >
 > 131 Sequutus est cum dulci mistura,  
-> (Fell silent, along with the sweet mingling)
+> (Followed, along with the sweet mingling)
 >
 > 132 Que efficiebatur in sono trini spiri,  
-> (That arose from the sound of the three breaths,)
+> (That was produced in the sound of the threefold breath,)
 
 - *Ad istam vocem* reproduces *A questa voce*: *ad* with the accusative marks the occasion for the action. *Inflammatus gyrus* follows the order of *lo ’nfiammato giro*, without the article; *inflammatus*, the perfect passive participle of *inflammo*, agrees with the masculine nominative singular subject *gyrus*.
 - In the position of *Si quetò* stands *Sequutus est*, the 3rd singular perfect indicative of the deponent *sequor* ‘follow’. *Sequutus* is a spelling of *secutus*; it agrees with *gyrus*, and the compound form has active meaning. It does not express the Italian verb of coming to rest. *Cum dulci mistura* uses *cum* with the ablative for accompaniment, rather than reproducing *con esso el dolce mischio* with a separate equivalent for *esso*.
@@ -1089,10 +1089,10 @@
 > (All come to rest at the sound of a whistle.)
 
 > 133 Sicut, pro cessando labore vel periculo,  
-> (As, to end labor or avert danger,)
+> (As, for ending labor or danger,)
 >
 > 134 Remi, prius in aquam percussi,  
-> (Oars, which had beaten the water before,)
+> (Oars, previously struck into the water,)
 >
 > 135 Omnes quiescunt ad sonum unius sibili.  
 > (All rest at the sound of one whistle.)

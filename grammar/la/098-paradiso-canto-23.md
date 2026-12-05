@@ -67,7 +67,7 @@
 > (And with ardent longing watches for the sun,)
 >
 > 9 Fixa respiciendo, solum si alba nascatur;  
-> (Gazing fixedly, only to see whether dawn will rise;)
+> (Gazing fixedly, if only dawn would break;)
 
 - *Prevenit tempus* follows *previene’l tempo*: *prevenit* is medieval *praevenit* (*e* for *ae*), here 3rd sg. pres. ind. act. of *praevenio*, with accusative *tempus* as its object. *Super aperta fronde* renders *in sull’aperta frasca* with a single preposition; *super* with the ablative marks the place where the bird anticipates the hour. *Fronde* repeats the noun used for *fronde* in line 1, although the Italian now has *frasca*.
 - *Et cum ardenti affectu solem expectat* keeps the order of *e con ardente affecto’l sole aspecta*. *Cum* introduces an ablative of manner; adjectival *ardenti*, from the present participle of *ardeo*, agrees with *affectu* (abl. sg. of fourth-declension *affectus*). *Expectat*, also spelled *exspectat*, is 3rd sg. pres. ind. act.; it takes *solem* as direct object in the sense ‘awaits’.
@@ -216,7 +216,7 @@
 > (That paint the sky in all its recesses,)
 
 > 27 Et depingunt celos per totos sinus,  
-> (Who adorn the heavens in every quarter,)
+> (And paint the heavens in every quarter,)
 
 - *Et depingunt* replaces the relative *che dipingono* with a coordinated clause: ‘and they paint’. The subject of *depingunt* (third-person plural present indicative active of *depingo*) is unexpressed but refers back to the nymphs. In the preceding clause *nymphas* is accusative after *inter*; it is not itself the grammatical subject of *depingunt*.
 - *Celos* is the accusative plural object, against singular *'l ciel*. It represents *caelos*, with *e* for *ae* and the masculine plural common in Christian Latin. *Per totos sinus* follows *per tutt'e seni*: *per* governs *sinus*, accusative plural of the fourth-declension *sinus*, as the agreeing *totos* makes clear.
@@ -310,7 +310,7 @@
 > (There are wisdom and might there,)
 >
 > 38 Que aperuit stratas inter celum et terram,  
-> (Which opened the roads from Heaven to earth,)
+> (Which opened the roads between Heaven and earth,)
 >
 > 39 Unde fuit ita longum desiderium.  
 > (For which there was such long yearning.)
@@ -334,7 +334,7 @@
 > (As fire is released from a cloud)
 >
 > 41 Propter se dilatare,eo quod ille locus eum non capit,  
-> (To spread, because the cloud cannot contain it,)
+> (Because it expands, because that place does not contain it,)
 >
 > 42 Et propter suam naturam infra attrahitur;  
 > (And by its nature is driven downward;)
@@ -355,7 +355,7 @@
 > (And what it became it cannot remember.)
 
 > 43 Sic mens mea, ab illis dapibus  
-> (So my mind, among those feasts,)
+> (So my mind, by those feasts,)
 >
 > 44 Facta grandior, de se ipsa exivit,  
 > (Made greater, went out of itself,)
@@ -431,10 +431,10 @@
 > (From the book that records the past.)
 
 > 52 Quando ego vidi istam oblationem, dignam  
-> (When I heard this offer, worthy)
+> (When I saw this offer, worthy)
 >
 > 53 Tanta gravitate, quod nunquam extinguetur  
-> (Of such honor that it will never fade)
+> (Of such weight that it will never be extinguished)
 >
 > 54 De libro qui preteritum reassignat.  
 > (From the book that records the past.)
@@ -485,7 +485,7 @@
 > (They would not attain, singing of the sweet smile)
 >
 > 60 Et quantum sanctum aspectum faciebat merum.  
-> (And how clearly the holy face made it shine.)
+> (And how much it made the holy face pure.)
 
 - *Propter adiuvare me* is a purpose phrase modeled directly on *per aiutarmi*. *Adiuvare* is a present active infinitive, not a gerund, and *me* is its accusative object. The use of the infinitive after *propter* is unclassical; ordinarily the preposition governs an accusative noun or its equivalent.
 - *Ad millesimam partem veri* keeps the goal phrase before the verb but supplies *partem*, ‘part’, where Italian has the substantivized ordinal *al millesmo*. *Millesimam* is therefore feminine accusative singular, agreeing with *partem* after *ad*; *veri* is a partitive genitive of substantivized neuter *verum*, ‘the truth’.
@@ -531,7 +531,7 @@
 > (But whoever considered the weighty theme)
 >
 > 65 Ad humerum mortalem qui de illo se onerat,  
-> (And the mortal shoulder that bears its load)
+> (Relative to the mortal shoulder that loads itself with it)
 >
 > 66 Non ei derogaret si sub ipso tremit.  
 > (Would not blame it for trembling beneath it.)
@@ -555,7 +555,7 @@
 > (This is no passage for a little boat,)
 >
 > 68 Quod findendo vadit audax prora,  
-> (Where the daring prow cleaves its way,)
+> (Which the daring prow goes cleaving,)
 >
 > 69 Nec pro nauclerio qui sibi ipsi parcat.  
 > (Nor for a helmsman who spares himself.)
@@ -602,7 +602,7 @@
 > (There is the rose in which the divine Word)
 >
 > 74 Carnem se fecit; ibi sunt lilia,  
-> (Was made flesh; there are the lilies,)
+> (Made itself flesh; there are the lilies,)
 >
 > 75 Ad quorum odorem apprehensum fuit bonum iter.  
 > (By whose fragrance the good path was taken.)
@@ -629,7 +629,7 @@
 > (Was wholly ready, again returned)
 >
 > 78 Ad bellum debilium superciliorum.  
-> (To the battle of my weak eyes.)
+> (To the battle of the feeble brows.)
 
 - *Sic Beatrix* preserves the ellipsis of *Così Beatrice*: *Beatrix* is nominative, with no expressed verb of speaking. *Et ego, qui* likewise follows *Et io, ch’*; *qui* is nominative masculine singular, but its antecedent *ego* determines the first person of *eram*.
 - *Ad sua consilia totus eram promptus* follows the Italian order, putting the complement of *promptus* before *totus eram promptus*. *Ad* governs *consilia*, accusative neuter plural of *consilium*. *Sua* agrees with *consilia* but refers to Beatrice, following Italian *suoi* rather than the usual Classical reflexive usage: with *ego* as subject, one would expect *eius* for ‘her’. *Totus* and *promptus* are nominative masculine singular, both referring to the speaker; *eram* is first-person singular imperfect indicative of *sum*.
@@ -647,10 +647,10 @@
 > (My eyes saw, themselves covered in shade;)
 
 > 79 Sicut ad radium solis, qui solum vadat  
-> (As when a ray of sunlight passes pure)
+> (As at a ray of the sun, which goes alone)
 >
 > 80 Per fractam nubem, infra prata florum,  
-> (Through a broken cloud upon a flowered meadow,)
+> (Through a broken cloud, below meadows of flowers,)
 >
 > 81 Sic vidi ego coopertos umbra oculos meos;  
 > (So I saw my eyes veiled in shadow;)
@@ -725,7 +725,7 @@
 > (At morning and at evening, wholly drew my)
 >
 > 90 Animum ad avisandum maiorem focum.  
-> (Mind to gaze upon the greatest flame.)
+> (Mind to gaze upon the greater flame.)
 
 - *Nomen pulchri floris* follows *el nome del bel fior* without the articles. *Nomen* is nominative neuter singular, the subject of the delayed *restrinxit*; *pulchri floris* is genitive singular. In *quod ego semper invoco*, *quod* refers to *nomen*, not *floris*: it is accusative neuter singular, the object of *invoco* (1st sg. present indicative active of *invoco*). The explicit *ego* retains *io*.
 - *Et de mane et de sero* expands *e mane e sera*: the paired conjunctions are retained, and each time expression receives *de*, rather than standing adverbially on its own.
@@ -821,10 +821,10 @@
 > (With which the brightest heaven is ensapphired.)
 
 > 101 Unde coronabatur pulcher zaphirus,  
-> (That crowned the fair sapphire,)
+> (Whence the fair sapphire was crowned,)
 >
 > 102 De quo celum magis clarum zaphiratur.  
-> (By which the heavens are made more sapphire-bright.)
+> (By which the brighter heaven is ensapphired.)
 
 - *Unde* takes up *onde* in the instrumental sense ‘by means of which’. *Coronabatur* (third-person singular imperfect passive indicative of *corono*) renders *si coronava* with a Latin passive ending. *Pulcher zaphirus*, like *el bel zaphyro*, follows the verb; it is nominative, the subject receiving the crown.
 - *De quo* renders *del qual* by keeping the preposition: *quo* is masculine ablative singular after *de* and refers to *zaphirus*. *Celum magis clarum* keeps the order of *el ciel più chiaro*. *Celum* (classical *caelum*) is neuter nominative singular; *magis* modifies the agreeing adjective *clarum*, not the verb.
@@ -870,7 +870,7 @@
 > (When you follow your Son and make divine)
 >
 > 108 Magis speram supremam, et ipse illam intret.  
-> (To a still greater degree the highest sphere, as he enters it.)
+> (To a still greater degree the highest sphere, and may he himself enter it.)
 
 - *Et gyrabo me* renders *e girerommi*: *gyrabo* is the first-person singular future active indicative of *gyro*, and the suffixed Italian reflexive becomes a separate accusative *me* after the verb. Unlike *gyro* in line 103, the verb now has the speaker himself as its object. *Domina celi* is a vocative followed by a dependent genitive (*celi* for *caeli*), rendering *Donna del ciel*.
 - *Quousque quod* spans the line break like *mentre che*. *Quousque* can introduce a temporal clause by itself; the added *quod* follows the Italian use of *che*. Where the Italian gives the duration, ‘for as long as’, the Latin expression can mark its limit, ‘up to the time when’.
@@ -916,10 +916,10 @@
 > (The royal mantle of all the spheres)
 >
 > 113 Mundi, quod magis fervet et magis vivificatur  
-> (Of the world, which moves most swiftly and is most enlivened)
+> (Of the world, which glows most and is most enlivened)
 >
 > 114 In anhelitu Dei et in moribus,  
-> (By God's breath and by nature,)
+> (In the breath of God and in the ways,)
 
 - *Regale mantum omnium voluminum mundi* closely follows the order of *lo real manto di tutti e volumi del mondo*. Medieval neuter *mantum*, corresponding to *manto*, is nominative singular, the subject of *habebat* in line 115; *regale* agrees with it. *Omnium voluminum* (gen. pl. of *omnis* and *volumen*) renders *di tutti e volumi*, with no equivalent needed for the article *e*. *Mundi* is a further genitive, singular, dependent on *voluminum*.
 - *Quod* renders *che* as a neuter nominative singular relative referring to *mantum*, not to *mundi*. *Magis fervet et magis vivificatur* retains both occurrences of *più*. Both verbs are 3rd sg. present indicative: active *fervet* (from *ferveo*) follows *ferve*, while passive *vivificatur* (from *vivifico*, ‘give life to’) renders the change expressed by *s’avviva*.
@@ -1005,7 +1005,7 @@
 > (They bore for Mary was plain to me.)
 
 > 124 Sic quilibet illorum cantorum se extendit  
-> (So each of those bright ones stretched out)
+> (So each of those singers stretched out)
 >
 > 125 Cum sua summitate, ita quod altus affectus  
 > (With its crown, so that the great love)

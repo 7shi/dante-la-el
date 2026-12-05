@@ -140,7 +140,7 @@
 > (They brought something of peace and of ardor,)
 >
 > 18 Quem ipsi acquirebant ventilando latus.  
-> (Which they themselves gained by beating their wings.)
+> (Which they themselves gained by fanning the flank.)
 
 - *Quando descendebant in florem* closely follows *quando scendean nel fior*: *quando* introduces a temporal clause, and *descendebant* (3rd plural imperfect indicative active of *descendo*) preserves the repeated past action. *In* takes the accusative *florem* (from *flos*) for motion into. *De albo in album* likewise distinguishes departure (*de* with the ablative) from destination (*in* with the accusative), using neuter singular forms of *albus* substantivally for *bianco*.
 - *Porrigebant* (3rd plural imperfect indicative active of *porrigo*) renders *porgevan* in the main clause. Instead of giving it a direct object meaning ‘peace and ardor’, Serravalle retains the Italian partitive construction: *de pace et de ardore*, both ablative singular, ‘something of peace and of ardor’.
@@ -256,7 +256,7 @@
 > (Were every day covered by Helice,)
 >
 > 33 Rotata cum suo filio unde est vaga,  
-> (Turning with her son, whom she gazes upon,)
+> (Turning with her son, of whom she is fond,)
 
 - *Si barbari* keeps conditional *Se* and makes *barbari* nominative plural, without an equivalent for the manuscript’s article *e*. *Veniendo* is the ablative gerund of *venio*, used like Italian *venendo* for an action accompanying that of the subject, where a Latin present participle could have agreed with *barbari*. Serravalle supplies the destination *Romam*, accusative of motion to a city without a preposition. *De aliena plaga* keeps *da* as *de* with the ablative, but substitutes *aliena* ‘foreign’ for the forward-pointing *tal* ‘such’.
 - The change from *tal* breaks the link with *Che*: in Italian it is the region that *si cuopra* (3rd sg. pres. subj.). Latin has no relative corresponding to *Che*. Instead *cooperiebantur* (3rd pl. imperf. ind. pass. of *cooperio*) has the barbarians themselves as subject, and stands alongside *stupefiebant* without an expressed conjunction. *Quolibet die* is an ablative of time, ‘on any given day’, for *ciascun giorno*; *de Elice* closely follows *d’Elyce*, with *de* marking what covers them.
@@ -273,10 +273,10 @@
 > (Rose above mortal things;)
 
 > 34 Videndo Romam et arduam suam operam  
-> (Saw Rome and its towering works,)
+> (Seeing Rome and its towering works,)
 >
 > 35 Stupefiebant, quando Lateranum  
-> (They were astonished when the Lateran)
+> (Were astonished when the Lateran)
 >
 > 36 Supra res mortales ascendit;  
 > (Rose above mortal things;)
@@ -302,7 +302,7 @@
 > (And from time to eternity had come,)
 >
 > 39 Et de Florentie populo iusto et sano,  
-> (And from Florence to a people just and whole,)
+> (And from the people of Florence just and whole,)
 
 - *Ego, qui* retains the emphatic *Io* but omits the manuscript’s appositive *Dante*. *Qui* is masculine nominative singular; its antecedent is first-person *ego*, hence first-person *veneram* (1st sg. pluperf. ind. act. of *venio*). The single Latin verb replaces the compound *era venuto* and, as in Italian, is postponed until after the second pair of complements.
 - *Ad divinum ab humano* preserves the destination-before-source order of *al divino dall’umano*, using substantivized neuter adjectives, accusative after *ad* and ablative after *ab*. *Et ad eternum a temporali* repeats the construction, supplying *et* where the Italian simply juxtaposes the pairs. *Eternum* has *e* for *ae* in *aeternum*; *temporali* is ablative singular of *temporalis*, ‘the temporal’, replacing the noun *tempo*.
@@ -327,10 +327,10 @@
 > (Pleasure not to hear and to remain mute.)
 
 > 41 Certe inter ipsum et gaudium michi faciebat  
-> (Indeed, between it and my joy, I felt)
+> (Indeed, between it and the joy, it gave me)
 >
 > 42 Libitum non audire et stare mutum.  
-> (A wish to hear nothing and remain silent.)
+> (Pleasure not to hear and to remain silent.)
 
 - *Certe inter ipsum et gaudium* follows *Certo tra esso e ’l gaudio* in order and construction: *certe* is an adverb, and *inter* governs the two accusatives *ipsum* and *gaudium*. The anaphoric pronoun *ipsum* renders *esso*; the article in *’l gaudio* has no Latin counterpart.
 - *Michi faciebat libitum* closely models *mi facea libito*. *Michi* is the medieval spelling of *mihi*, the dative of the person affected; *faciebat* is the third-person singular imperfect indicative active of *facio*. Serravalle carries the noun *libitum* (neuter accusative singular, ‘pleasure’ or ‘inclination’) over the line break just as the Italian does *libito*.
@@ -446,7 +446,7 @@
 > (To ask my lady about things)
 >
 > 57 De quibus mens mea erat suspensa.  
-> (That had left my mind in suspense.)
+> (Concerning which my mind was in suspense.)
 
 - *Et volvebam me* renders *E volgeami*: *volvebam* (1st sg. imperf. ind. act. of *volvo*) keeps the imperfect, and the attached Italian reflexive becomes the separate accusative *me*. *Cum voluntate accensa* reproduces *con vogla riaccesa* with *cum* and the ablative. *Accensa* (perf. pass. participle of *accendo*) agrees with *voluntate* (from *voluntas*); it says ‘kindled’, without a separate equivalent for the ‘again’ of *riaccesa*.
 - *Propter interrogare* follows the purpose construction *per domandar* down to the infinitive. *Interrogare* is the pres. act. infinitive of *interrogo*; using it after *propter* is unclassical, since *propter* ordinarily governs an accusative noun or pronoun. *Meam dominam* is the accusative of the person questioned, while *de rebus* (abl. pl. of *res*) gives the subject of the question, as in *di cose*.
@@ -488,10 +488,10 @@
 > (Such as befits a loving father.)
 
 > 61 Diffusus erat per oculos et per genas  
-> (There was spread across his eyes and cheeks)
+> (He was suffused through the eyes and through the cheeks)
 >
 > 62 Benigna letitia, in actu pio,  
-> (Kind joy, in a loving manner,)
+> (With kind joy, in a loving manner,)
 >
 > 63 Qualis eterno Patri est conveniens.  
 > (As befits an eternal Father.)
@@ -523,7 +523,7 @@
 > (Then he: To fulfill your desire,)
 >
 > 66 Movet Beatrix me de loco meo;  
-> (Beatrice has sent me from my place;)
+> (Beatrice moves me from my place;)
 
 - *Unde ipse* reproduces *Ond'elli*: *unde*, literally ‘whence’, serves as a connective, ‘whereupon’, and nominative masculine singular *ipse* stands for *elli*, ‘he’. Neither text supplies a verb of speaking.
 - *Ad terminandum tuum desiderium* renders the purpose phrase *A terminar el tuo desiro*. In place of the Italian infinitive, Latin has *ad* with the accusative: *terminandum* is the gerundive of *termino*, agreeing with neuter singular *tuum desiderium*. The gerundive construction expresses purpose, ‘to bring your desire to fulfillment’, not obligation. *Tuum* retains the possessive; the article *el* has no counterpart.
@@ -595,13 +595,13 @@
 > (As my sight was from Beatrice;)
 
 > 73 Ab illa regione, in qua magis fiunt tonitrua,  
-> (From that region where thunder sounds highest,)
+> (From that region, in which thunders occur more,)
 >
 > 74 Oculus mortalis aliquis non tantum distat,  
 > (No mortal eye is as far away,)
 >
 > 75 Quantumcumque in mari infra se derelinquit,  
-> (However much it leaves beneath it in the sea,)
+> (However far below in the sea it abandons itself,)
 >
 > 76 Quantum a Beatrice mea visio;  
 > (As my sight was from Beatrice;)
@@ -709,13 +709,13 @@
 > (Pleasing to you, you may unbind it from the body.)
 
 > 88 Tuam magnificentiam in me custodias  
-> (Preserve your greatness in me,)
+> (Preserve your magnificence in me,)
 >
 > 89 Ita, quod anima mea, quam fecisti sanam,  
 > (So that my soul, which you have made whole,)
 >
 > 90 Placens tibi a corpore disnodetur.  
-> (May leave my body pleasing to you.)
+> (Pleasing to you, may be unbound from the body.)
 
 - *Tuam magnificentiam in me custodias* keeps the order of *La tua magnificentia in me custodi*, without the article. *Tuam* agrees with the feminine accusative singular *magnificentiam*, the object; *in me* has the ablative, ‘in me’. For the Italian imperative *custodi*, Serravalle uses *custodias* (2nd sg. present subjunctive active of *custodio*), an independent subjunctive of request.
 - *Ita, quod* follows the two parts of *sì, che*, introducing the desired outcome of *custodias*. Medieval Latin here uses *quod* with the subjunctive where Classical Latin would normally have *ita ut*. *Anima mea* is nominative, the subject of the delayed *disnodetur*.
@@ -797,7 +797,7 @@
 > (For seeing it will sharpen your sight)
 >
 > 99 Plus ad ascendendum per radium divinum.  
-> (To rise farther through the divine ray.)
+> (More for ascending through the divine ray.)
 
 - *Quia* renders causal *Chè*. In *videre illud*, the present active infinitive of *video* is the subject of *acuet*, and *illud* is its accusative object, neuter to agree with *viridarium*. Italian puts the object first in *lui veder*; Latin puts it after the infinitive.
 - *Acuet* (3rd sg. future indicative active of *acuo*) renders *acconcerà* ‘will fit, prepare’ more specifically as ‘will sharpen’. *Intuitum* (acc. sg. of the fourth-declension noun *intuitus* ‘gaze’) is its object; *tibi* is the dative of the person affected, corresponding to *t’* in *t’acconcerà lo sguardo*.
@@ -814,7 +814,7 @@
 > (And the Queen of Heaven, for whom I burn)
 >
 > 101 Totus amore, nobis faciet omnem gratiam,  
-> (With all my love, will grant us every grace,)
+> (Wholly with love, will grant us every grace,)
 
 - *Et Regina celi* adds a connective absent from *La Regina del cielo*. *Regina* is nominative singular, the subject of *faciet*; *celi* is the dependent genitive singular of *celum*, with medieval *e* for *ae* in classical *caeli*.
 - *Unde ego ardeo / Totus amore* follows *ond’io ardo / Tutto d’amor*, retaining even the explicit *ego*. The relative adverb *unde*, literally ‘whence’, takes the personal antecedent *Regina* and echoes the causal use of *onde*. *Ardeo* is 1st sg. present indicative active; *totus* is nominative masculine singular, predicative of *ego*, while *amore* is an ablative of cause without a preposition.
@@ -852,7 +852,7 @@
 > (Who for its ancient fame cannot have his fill of it,)
 
 > 105 Qui propter antiquam famam non satiatur,  
-> (And is not sated by its ancient fame,)
+> (Who on account of its ancient fame is not sated,)
 
 - *Qui* takes the manuscript’s *che* as a second relative referring to the pilgrim, not to *Veronicam*: it is again nominative masculine singular. *Propter antiquam famam* renders *per l’antica fama* causally, ‘on account of its ancient fame’; *propter* governs the accusative, and there is no word for the article.
 - *Non satiatur* (3rd sg. pres. ind. pass. of *satio*) renders *non sen satia* by a passive, ‘is not sated’. The passive does the work of the Italian reflexive *se*; the pronominal element *ne*, ‘of it’, has no separate equivalent.
@@ -1020,13 +1020,13 @@
 > (And on this side and that the light grows less;)
 
 > 124 Et sicut hic, ubi expectatur themus  
-> (And as here, where the chariot is awaited)
+> (And as here, where the pole is awaited)
 >
 > 125 Quem male conduxit Phetont, magis inflamma[tur],  
-> (That Phaëton drove badly, it burns brightest,)
+> (That Phaëton drove badly, it burns more,)
 >
 > 126 Et hinc et inde lumen diminuitur;  
-> (While on either side the light grows dimmer,)
+> (And on this side and that the light diminishes,)
 
 - *Et sicut hic, ubi* renders *E come quivi, ove*: *sicut* opens the comparison answered by *sic* in 127, and *ubi* introduces a clause of place. *Hic* is the adverb ‘here’, a shift from *quivi* ‘there’.
 - *Expectatur themus* keeps the verb before its subject, as in *s’aspecta el temo*. *Expectatur* (3rd sg. present indicative passive of *exspecto*, spelled *expecto*) makes the Italian construction with *si* explicitly passive. *Themus* is a nonclassical nominative corresponding to *temo* (Classical Latin *temo, temonis*, masculine), ‘chariot pole’; the Italian definite article has no counterpart.
@@ -1118,7 +1118,7 @@
 > (And if I had as much richness in speech)
 >
 > 137 Quot ymaginationes, non auderem  
-> (As I have in imagination, I would not dare)
+> (As many imaginings, I would not dare)
 >
 > 138 Minimum tentare de suis deliciis.  
 > (To attempt the least part of her delight.)

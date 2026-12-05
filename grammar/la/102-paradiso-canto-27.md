@@ -12,7 +12,7 @@
 > (To the Father, and to the Son, and to the Holy Spirit)
 >
 > 2 Incepit gloriam totus Paradisus,  
-> (All Paradise began to give glory,)
+> (All Paradise began the Gloria,)
 
 - *Patri, et Filio, et Spiritui Sancto* keeps the three recipients first. The datives *Patri* (from *pater*), *Filio* (from *filius*), and *Spiritui* (from the fourth-declension *spiritus*) render *al Padre, al Figlo, allo Spirito* without preposition or article. *Sancto* agrees with *Spiritui* in the dative singular. Serravalle supplies *et* before both the second and the third recipient, where the Italian has no conjunction.
 - *Incepit gloriam totus Paradisus* preserves the order of *Cominciò gloria tutto ’l Paradiso*: verb, object, subject. *Incepit* is the third-person singular perfect indicative active of *incipio*. *Gloriam* is an accusative noun, not an infinitive: it is the *Gloria* that Paradise begins, with the singing understood. *Totus* agrees with *Paradisus* in the masculine nominative singular; the article in *tutto ’l* has no Latin counterpart.
@@ -40,7 +40,7 @@
 > (Whatever I saw seemed to be one laughter)
 >
 > 5 Universi; ex quo mea ebrezza  
-> (Of the universe; and so my delight)
+> (Of the universe; and so my intoxication)
 >
 > 6 Intrabat per auditum et per visum.  
 > (Entered through hearing and through sight.)
@@ -135,7 +135,7 @@
 > (Had imposed silence on every side,)
 
 > 16 Providentia, que ibi compartitur  
-> (Providence, which assigns here)
+> (Providence, which there assigns)
 >
 > 17 Vices et officia, in illo beato coro  
 > (Turns and duties in the blessed choir,)
@@ -200,7 +200,7 @@
 > (Has made of my burial ground a sewer)
 >
 > 26 Del sangue e della puzza, onde 'l perverso,  
-> (Of blood and stench, in which the perverse one,)
+> (Of blood and stench, from which the perverse one,)
 >
 > 27 Che cadde di quassù, laggiù si placa.  
 > (Who fell from up here, takes his ease down there.)
@@ -221,7 +221,7 @@
 - Translation note: The translation of the Italian takes *onde* as “in which.” It expresses source or consequence: ‘from which’ or ‘whereby’ the perverse one is appeased.
 
 > 28 Di quel color, che, per lo sol adverso,  
-> (With that color with which the sun opposite)
+> (With that color which, through the sun opposite,)
 >
 > 29 Nube dipinge da sera e da mane,  
 > (Paints a cloud at evening and at morning,)
@@ -308,7 +308,7 @@
 > (With a voice so changed from its own)
 >
 > 39 Quod in apparentia non mutavit se plus:  
-> (That his appearance changed no further;)
+> (That in appearance he changed no more;)
 
 - *Postea processerunt verba sua* follows the order of *Poi procedetter le parole sue*: first the adverb, then the verb, then its subject. *Processerunt* is the 3rd pl. perfect indicative active of *procedo*, matching the Italian past tense. *Verba* is nominative neuter plural; *sua* agrees with it but refers to the speaker, not to the grammatical subject. In this it follows Italian *sue* rather than the usual Classical Latin rule for a reflexive possessive.
 - *Cum voce a se tantum transmutata* retains *con voce* as *cum* with the ablative singular of *vox*. *Transmutata*, the perfect passive participle of *transmuto*, agrees with *voce*; *a se* gives the point of departure, ‘from itself’, not the agent of the change. Serravalle moves *tantum* ‘so much’ after *a se*, placing it directly before the participle it qualifies.
@@ -366,7 +366,7 @@
 > (It was not our intention that on the right hand)
 >
 > 47 De' nostri successor parte sedesse,  
-> (Of our successors a part should sit,)
+> (Of our successors, a part should sit,)
 >
 > 48 Parte dall'altra, del popol chrystiano;  
 > (A part on the other, of the Christian people;)
@@ -375,7 +375,7 @@
 > (It was not our intention that on the right hand)
 >
 > 47 Nostrorum successorum pars sederet,  
-> (Of our successors one part should sit,)
+> (Of our successors, one part should sit,)
 >
 > 48 Pars ad aliam, populi christiani;  
 > (Another on the other hand, of the Christian people;)
@@ -398,10 +398,10 @@
 > (Nor that the keys entrusted to me)
 >
 > 50 Devenirent signaculum in vexillis,  
-> (Should become a device on a banner)
+> (Should become a device on banners)
 >
 > 51 Quod contra baptizatos preliaretur;  
-> (Used to fight against the baptized;)
+> (That would fight against the baptized;)
 
 - *Nec quod* renders *Nè che*, coordinating a second clause of intention with the first. *Claves* (nom. pl. of *clavis*) is the subject of *devenirent*. In the intervening relative clause, *que* is medieval *quae*, feminine nominative plural, the subject of *fuerunt concesse*. *Michi* is a medieval spelling of the dative *mihi*, corresponding to *mi*.
 - *Fuerunt concesse* follows *fur concesse* even in the order of auxiliary and participle. *Concesse* stands for *concessae*, the perfect passive participle of *concedo*, feminine nominative plural agreeing with *que*. Medieval Latin uses *fuerunt* with the participle for a perfect passive where Classical Latin would ordinarily have *sunt*.
@@ -428,7 +428,7 @@
 > (At which I often redden and flash sparks.)
 
 > 54 Unde ego multum rubeo et disfavillo.  
-> (For which I often blush and blaze.)
+> (For which I blush greatly and blaze.)
 
 - *Unde* takes up the preceding clause causally, like *Ond’*, ‘on account of which’. *Ego* retains the explicit *io*. The two verbs are now present indicative, 1st sg. active: *rubeo* (from *rubeo*, ‘be red, blush’) renders *arrosso*, while *disfavillo* takes over the Italian *disfavillo* itself as a Latin first-conjugation form, ‘I flash sparks’.
 - Translation note: The Latin translation’s “often” fits Italian *sovente*, but *multum* is an adverb of degree here: ‘I blush greatly’, not ‘I often blush’.
@@ -495,10 +495,10 @@
 > (But the high Providence that with Scipio)
 >
 > 62 Defendit Rome gloriam mundi,  
-> (Defended Rome, the glory of the world,)
+> (Defended for Rome the glory of the world,)
 >
 > 63 Succurrat cito, sicut ego concipio.  
-> (Will soon come to its aid, as I foresee.)
+> (May it soon bring aid, as I conceive.)
 
 - *Sed* supplies an adversative conjunction absent from *L' alta Providentia*. *Alta Providentia* is nominative singular, the subject of *succurrat*; there is no word for the Italian article. *Que* (classical *quae*) is feminine nominative singular: it refers back to *Providentia* and is the subject of *defendit*. *Cum Scipione* follows *con Scipio*, with the ablative singular of *Scipio* after *cum*.
 - *Defendit* (3rd sg. of *defendere*) can be present or perfect indicative active in this spelling; *Difese* calls for the perfect. *Rome* (classical *Romae*) renders *a Roma* by a dative of advantage, ‘for Rome’. The direct object is *gloriam* (acc. sg.), qualified by the genitive singular *mundi*: *gloriam mundi* keeps the order of *la gloria del mondo* without its articles.
@@ -532,22 +532,22 @@
 ## Lines 67–78 — Upward Snow and the Lowered Gaze
 
 > 67 Siccome di vapor gelati fiocha  
-> (Just as with frozen vapors it snows)
+> (Just as with frozen vapors snows)
 >
 > 68 In giuso l'aer nostro, quando 'l corno  
-> (Downward in our air, when the horn)
+> (Downward our air, when the horn)
 >
 > 69 De la Capra del ciel col Sol si tocha;  
 > (Of the Goat of heaven touches the Sun;)
 
 > 67 Sicut de vaporibus gelatis fiocat  
-> (As frozen vapors snow)
+> (As with frozen vapors snows)
 >
 > 68 Infra aier noster, quando cornu  
-> (Below in our air when the horn)
+> (Below our air, when the horn)
 >
 > 69 Capre celi cum sole tangitur;  
-> (Of the Goat in the sky touches the Sun,)
+> (Of the Goat of the sky is touched with the Sun,)
 
 - *Sicut* renders *Siccome* and looks ahead to *sic* in line 70. *De vaporibus gelatis* keeps both the preposition and the word order of *di vapor gelati*: *de* governs the ablative plural, and *gelatis*, the perfect passive participle of *gelo*, agrees with *vaporibus*.
 - *Fiocat* (3rd sg. pres. ind. act.) takes *fiocha* directly into Latin as a first-conjugation verb; compare the infinitive *fioccare* in line 71, with doubled *c*. Its subject, as in Italian, comes in the next line: *aier noster* is nominative singular, with *aier* a spelling of *aer*. *Infra* is adverbial, ‘downward’, like *in giuso*; it does not govern *aier noster*.
@@ -564,10 +564,10 @@
 > (That had made their stay there with us.)
 
 > 70 Versus partem superiorem vidi ego sic etherem ornatum  
-> (So upward I saw the adorned ether)
+> (Toward the upper part I thus saw the ether adorned)
 >
 > 71 Fieri, et fioccare vapores triumphantes,  
-> (Form and snow with triumphant vapors,)
+> (Become, and the triumphant vapors snow,)
 >
 > 72 Qui fecerant ibi nobiscum residentiam.  
 > (Who had made their dwelling there with us.)
@@ -611,7 +611,7 @@
 > (Then the lady, who saw me released)
 >
 > 77 Ad intuendum sursum, michi dixit: Adyma  
-> (From looking upward, said to me: Lower)
+> (To look upward, said to me: Lower)
 
 - *Unde domina, que videbat me absolutum* follows *Onde la donna, che mi vide asciolto*. *Unde* is connective, ‘whereupon’; *domina* has no article. *Que* (for *quae*) is nominative feminine singular, the subject of *videbat*. The imperfect *videbat* (3rd sg. ind. act. of *video*) presents the perception as continuing, in contrast to the Italian past historic *vide*.
 - *Me absolutum* keeps the object plus predicate of *mi … asciolto*: *absolutum*, the perfect passive participle of *absolvo*, is masculine accusative singular in agreement with *me*. But *ad intuendum sursum* does not reproduce the separative force of *dell'attender in su*. *Intuendum* is the accusative gerund of deponent *intueor*, active in sense; *ad* with the gerund normally expresses direction or purpose, ‘to look upward’, not the activity from which one is released.
@@ -688,10 +688,10 @@
 > (Of this little plot; but the sun went ahead,)
 
 > 85 Et plus esset michi discoopertus situs  
-> (I would have seen more clearly the site)
+> (And more would the site have been disclosed to me)
 >
 > 86 Illius aiuole; sed sol precedebat,  
-> (Of this little plot of earth; but the Sun advanced,)
+> (Of that little plot; but the Sun advanced,)
 
 - *Et plus esset michi discoopertus situs* follows *E più mi fora discoperto el sito*, moving the dative after the finite verb. *Plus* is adverbial, ‘to a greater extent’; *michi* is the medieval spelling of *mihi*, dative singular of *ego*, marking the person to whom the disclosure would be made.
 - *Esset* is the 3rd sg. imperfect subjunctive of *sum*; *discoopertus*, the perfect passive participle of *discooperio*, is nominative masculine singular agreeing with the postponed subject *situs*. The participle closely echoes *discoperto*. Together the forms express the unreal result conveyed by *fora discoperto*, ‘would have been disclosed’.
@@ -702,7 +702,7 @@
 > (Beneath my feet, a sign and more apart.)
 
 > 87 Sub meis pedibus, in signum magis divisum.  
-> (One sign and more, divided beneath my feet.)
+> (Beneath my feet, in a sign more divided.)
 
 - The governing clause begins in line 86: *sed sol precedebat* follows *ma ’l sol precedea*. *Sol* is nominative singular, without an article; *precedebat* (3rd sg. imperfect indicative active of *precedo*, Classical *praecedo*) retains the sense ‘went ahead’, with *e* for *ae*.
 - *Sub meis pedibus* renders *Sotto e mie piedi*: *sub* takes the ablative of position, and *meis* agrees with *pedibus* (abl. pl. of *pes*). The Italian article has no Latin counterpart.
@@ -817,7 +817,7 @@
 > (Are so uniform that I cannot say)
 >
 > 102 Quem Beatrix pro loco sibi deputavit.  
-> (Which part Beatrice chose as a place for me.)
+> (Which Beatrice designated as a place for herself.)
 
 - *Partes sue velocissime et excelse* follows the order of *Le parti sue vivissime et excelse*, dropping the article. *Sue, velocissime, excelse* stand for *suae, velocissimae, excelsae*: all three are nominative feminine plural, agreeing with *partes* (from *pars*). The superlative *velocissime*, ‘swiftest’, interprets *vivissime* in terms of speed rather than vitality; *excelse* keeps the Italian adjective without making it a superlative.
 - *Ita uniformes sunt* reproduces *Sì uniformi son*, with the predicate adjective *uniformes* before the verb. *Ita … quod* takes up *sì … ch’* as a degree-and-result construction. Serravalle uses *quod* with the indicative *nescio* where Classical Latin would normally use *ut* with the subjunctive. *Ego* retains the explicit *io*; *nescio referre*, ‘I do not know how to tell’, puts the present active infinitive of *refero* after *nescio* (first-person singular present indicative).
@@ -1071,16 +1071,16 @@
 > (And one, babbling, loves and listens to)
 >
 > 134 La madre sua, che, con loquela intera,  
-> (His mother, who, with speech complete,)
+> (His mother, the one who, with speech complete,)
 >
 > 135 Desia da poi di vederla sepolta.  
 > (Desires thereafter to see her buried.)
 
 > 133 Et talis, balbutiendo, amat et auscultat  
-> (And another, while babbling, loves and listens)
+> (And another, while babbling, loves and listens to)
 >
 > 134 Matrem suam, qui, cum loquela integra,  
-> (To his mother, but with full speech)
+> (His mother, the one who, with full speech,)
 >
 > 135 Desiderat postea videre illam sepultam.  
 > (Later longs to see her buried.)
@@ -1105,7 +1105,7 @@
 > (Thus white skin turns black)
 >
 > 137 In primo aspectu, pulchre filie  
-> (At first sight, in the beautiful daughter)
+> (At first sight, of the beautiful daughter)
 >
 > 138 Illius qui portat mane et dimictit sero.  
 > (Of him who brings morning and leaves evening.)
@@ -1168,7 +1168,7 @@
 > (Will turn the sterns to where the prows are,)
 
 > 145 Quod fortuna, que tantum expectatur,  
-> (That Fortune, so long awaited,)
+> (That the storm, so long awaited,)
 >
 > 146 Puppes volvet ubi sunt prore,  
 > (Will turn the sterns where the prows are,)

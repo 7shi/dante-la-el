@@ -34,13 +34,13 @@
 > (Before he has it in sight or in thought,)
 
 > 4 Sicut in speculo flamma[m] cerei  
-> (As a candle's flame in a mirror)
+> (As in a mirror the flame of a candle)
 >
 > 5 Videt ille [cerei] qui illuminat retro,  
-> (Is seen by one whom the candle lights from behind,)
+> (He sees who gives the candle's light behind,)
 >
 > 6 Priusquam illam habeat in oculo vel in cogitatione,  
-> (Before it comes within sight or thought,)
+> (Before he has it in eye or in thought,)
 
 - *Sicut* opens the comparison begun by *come* and answered in line 10 by *sic*. *In speculo* has the ablative of place. The bracketed ending of *flamma[m]* makes it accusative, the object placed before *videt* (3rd sg. pres. ind. act. of *video*), just as *fiamma* precedes *vede*. *Cerei* (gen. sg. of *cereus*, ‘wax candle’) renders *di doppiero* without specifying a double taper.
 - *Videt ille … qui* follows *vede colui che*: *ille* is the nominative subject of *videt*, and *qui* the nominative subject of *illuminat* (3rd sg. pres. ind. act. of *illumino*). The Latin is awkward precisely where the Italian has *se n’alluma*: *illuminat* is active and has no expressed reflexive object. The second, bracketed *[cerei]* repeats the genitive; it does not provide a nominative subject for *illuminat*. *Retro* renders *dietro* adverbially.
@@ -104,7 +104,7 @@
 > (My own eyes by what appears in that sphere,)
 >
 > 15 Quantunque nel suo giro ben s'adochi,  
-> (Whenever one looks well into its circling,)
+> (However well one looks into its circling,)
 
 > 13 Et statim quod ego revolvi, et fuerunt tacti  
 > (And as soon as I turned and there were struck)
@@ -172,7 +172,7 @@
 > (Perhaps as far as appears near)
 >
 > 23 Al cinger quella luce che 'l dipigne,  
-> (To the halo the light that paints it,)
+> (To the halo that light which paints it,)
 >
 > 24 Quando 'l vapor che porta più è spesso,  
 > (When the vapor that bears it is thickest,)
@@ -181,10 +181,10 @@
 > (Perhaps by as much as there seems nearer)
 >
 > 23 Cingulo lucis que depingit ipsum,  
-> (The halo to the light that paints it,)
+> (To the girdle of the light that paints it,)
 >
 > 24 Quanto vapor qui ipsum portat est densior,  
-> (When the vapor carrying it is thickest,)
+> (By as much as the vapor carrying it is denser,)
 
 - *Forsan* renders *Forse*. Serravalle expands the correlatives *cotanto, quanto* into *in tanto, in quanto*, ‘at such a distance … as’: both have *in* with an ablative of measure, and the first belongs with *distans* in line 25. The order preserves the Italian suspension of *Distante* until after the comparison.
 - *Apparet* (3rd sg. pres. ind. act. of *appareo*) follows *par*, but *apresso*, an adverb, becomes *propinquior*, ‘nearer’, a nominative singular comparative adjective. *Cingulo* (dat. sg. of *cingulum*) gives the term of proximity, following *al cinger*. The syntax is not carried over cleanly: Italian has *quella luce* as the subject of *par*, whereas Latin has the genitive *lucis*, ‘of the light’, dependent on *cingulo*, with no expressed nominative noun for *apparet*.
@@ -206,7 +206,7 @@
 > (Distant around the point, a circle of fire)
 >
 > 26 Gyrabatur ita festine, quod vicisset  
-> (Revolved so swiftly that it would outstrip)
+> (Revolved so swiftly that it would have outstripped)
 >
 > 27 Illum motum, qui festinantius mundum cingit;  
 > (The motion that most swiftly girds the world.)
@@ -302,7 +302,7 @@
 > (Which was nearest to the pure spark;)
 >
 > 39 Credo quia plus de veritate ipsius continet.  
-> (Because, I think, it held more of its truth.)
+> (Because, I think, it holds more of its truth.)
 
 - *Et ille habebat flammam magis sinceram* retains the order of *E quello havea la fiamma più sincera*. *Ille* is a substantive demonstrative, masculine nominative singular; *habebat* (3rd sg. imperfect indicative active of *habeo*) takes *flammam* as its accusative object. *Sinceram* agrees with *flammam*: the comparison is made with *magis*, following *più*, rather than with the inflected comparative *sinceriorem*.
 - *Qui minus distabat a favilla pura* reverses the grammatical roles in *cui men distava la favilla pura*. In Italian *la favilla pura* is the subject and *cui* indicates that from which it was distant. Latin makes *qui* the masculine nominative subject, referring back to *ille*, and puts the spark after *a* in the ablative. *Minus* modifies *distabat* (3rd sg. imperfect indicative active of *disto*).
@@ -375,7 +375,7 @@
 > (In the order I see in those wheels,)
 >
 > 48 Satiasset me quidquid est michi propositum.  
-> (Whatever has been proposed to me would satisfy me.)
+> (Whatever has been proposed to me would have satisfied me.)
 
 - *Et ego ad ipsam* preserves both the order and the ellipsis of *Et io a lei*: neither text supplies a verb of speaking. *Ego* is nominative; *ipsam* (acc. fem. sg. of *ipse*) follows *ad* and serves as a personal pronoun, ‘her’, without necessarily implying ‘herself’.
 - *Si mundus esset positus* closely follows *Se ’l mondo fusse posto*, including the order of auxiliary and participle. *Esset* is 3rd sg. imperfect subjunctive of *sum*; *positus*, the perfect passive participle of *pono*, agrees with *mundus* in the masculine nominative singular. The phrase can describe a hypothetical state, ‘if the world were so arranged’; as a compound passive verb form, *esset positus* is pluperfect subjunctive, ‘if it had been arranged’.
@@ -513,10 +513,10 @@
 > (That extends throughout all their parts.)
 
 > 64 Circuli qui apparent sunt ampli et arcti,  
-> (The circles that appear are wide or narrow)
+> (The circles that appear are wide and narrow)
 >
 > 65 Secundum minoritatem et pluralitatem virtutis,  
-> (According to the greater or lesser power)
+> (According to the less and the more of the power)
 >
 > 66 Que extenditur per omnes ipsorum partes.  
 > (That extends through all their parts.)
@@ -565,7 +565,7 @@
 > (Therefore to this one, which draws the whole)
 >
 > 71 Alterum universum secum, correspondet  
-> (Of the rest of the universe with it, corresponds)
+> (Remaining universe with it, corresponds)
 >
 > 72 Circulus qui plus amat et plus sapit.  
 > (The circle that loves and knows most.)
@@ -711,7 +711,7 @@
 > (No otherwise does iron throw off sparks)
 >
 > 90 Quod bulit, quam circuli sfavillarunt.  
-> (When it glows than did the circles sparkle.)
+> (Which seethes, than did the circles sparkle.)
 
 - *Non aliter ferrum disfavillat* follows *Non altrimenti ferro disfavilla* almost word for word. *Ferrum* is neuter nominative singular; *disfavillat* is the third-person singular present indicative of *disfavillo*, a Latinized counterpart of the Italian verb, retaining its prefix. The present describes what iron characteristically does, against the perfect of the particular action in the second half of the comparison.
 - *Quod bulit* follows *Che bolle*. *Quod* is a neuter nominative singular relative pronoun referring to *ferrum*, not a conjunction meaning ‘when’. *Bulit* is a simplified spelling of *bullit*, third-person singular present indicative of *bullio*, ‘boil, seethe’.
@@ -724,7 +724,7 @@
 > (Their blaze each spark followed;)
 
 > 91 Incendium suum sequebatur omnis favilla;  
-> (Each spark was followed by its flame;)
+> (Each spark followed its own blaze;)
 
 - *Incendium suum sequebatur omnis favilla* keeps the Italian order: *lo ’ncendio lor* is the object, *seguia* the verb, and *ogni scintilla* the subject. *Omnis favilla* is nominative feminine singular, ‘each spark’; *incendium suum* is accusative neuter singular. The reflexive possessive *suum* refers back to the singular subject: Italian *lor* ‘their’ becomes ‘its own’ for each spark.
 - *Sequebatur* (3rd sg. imperfect indicative of the deponent *sequor*) has passive form but active meaning, ‘was following’, and takes a direct object.
@@ -871,10 +871,10 @@
 > (Hence one can see how there is grounded)
 >
 > 110 Esse beatum in alto quod videt,  
-> (Blessedness in the act of seeing,)
+> (Blessedness in the high thing that sees,)
 >
 > 111 Non in illo quod amat, quod postea sequitur;  
-> (Not in the act of loving, which follows afterward;)
+> (Not in that which loves, which follows afterward;)
 
 - *Hinc* ‘hence’ corresponds to *quinci*. *Potest videri* pairs *potest* (3rd sg. present indicative of *possum*) with the present passive infinitive of *video*: ‘it can be seen’, against *si può veder*. *Quomodo* introduces the indirect question corresponding to *come*; *fundatur* (3rd sg. present indicative passive of *fundo*) follows the Italian indicative *si fonda*, rather than using the subjunctive usual in a classical indirect question.
 - *Esse beatum* retains the infinitive construction of *l’esser beato* without the article. *Esse*, the present infinitive of *sum*, is used as a noun and supplies the subject of *fundatur*; *beatum* is neuter singular, ‘blessed’. The Latin keeps the subject after the verb.
@@ -892,7 +892,7 @@
 > (And the reward is the measure of vision,)
 >
 > 113 Quam gratia Dei parturit et bona voluntas;  
-> (Which God's grace gives birth to, with good will;)
+> (Which God's grace brings forth and good will;)
 
 - *Visionis* is the genitive singular of *visio*: Serravalle replaces the Italian substantivized infinitive in *del vedere* with a noun, retaining its position before *est*. The bracketed *[mensura]* supplies the nominative singular corresponding to *misura*; *visionis* depends on it. *Merces* is also nominative singular, joined to *[mensura]* by *est*. It renders *mercede* with the Latin word for a wage or recompense.
 - *Quam* makes explicit the function of Italian *che*: it is accusative feminine singular, referring to *merces* and serving as the object of *parturit* (3rd sg. present indicative active of *parturio* ‘bring forth’). *Gratia Dei* and *bona voluntas* are coordinated nominative subjects. The singular verb agrees with the nearer *gratia*, with the second subject added after the verb, just as in *gratia parturisce e buona vogla*. The genitive singular *Dei* has no expressed counterpart in the Italian.
@@ -902,7 +902,7 @@
 > (Thus from degree to degree one proceeds.)
 
 > 114 Sic de gradu in gradum proceditur.  
-> (Thus we proceed from rank to rank.)
+> (Thus one proceeds from rank to rank.)
 
 - *Sic* renders *così*. *De gradu in gradum* retains both the repetition and the change of preposition in *di grado in grado*: *de* takes the ablative singular *gradu*, marking the starting point, and directional *in* takes the accusative singular *gradum*.
 - *Proceditur* (3rd sg. present indicative passive of *procedo*) is the impersonal passive of an intransitive verb. It closely matches the impersonal *si procede*, without naming anyone as subject.
@@ -942,13 +942,13 @@
 > (Orders of gladness of which it is made threefold.)
 
 > 118 Perpetualiter Osanna svernatur  
-> (Sings Hosanna forever, sweetly,)
+> (Perpetually Hosanna is warbled,)
 >
 > 119 Cum tribus melodiis, que sonant in tribus  
 > (With three melodies sounding in three)
 >
 > 120 Ordinibus letitie, unde intrinantur.  
-> (Orders of joy, which grow within.)
+> (Orders of joy, from which they are made threefold.)
 
 - Serravalle turns the adjective *perpetual*, which modifies *osanna*, into the adverb *perpetualiter*, ‘perpetually’. He gives no separate equivalent for *dolce* or for the conjunction *e*. *Osanna* is retained undeclined, in the same position before the verb.
 - *Svernatur* takes over Italian *sverna* almost bodily, adding a Latin verbal ending. It is 3rd sg. pres. ind., passive in form (as from *sverno, svernare*), but the Italian construction calls for an active sense: the triad ‘warbles’ and *Osanna* is its song. The ending is thus deponent-like rather than a straightforward rendering of the Italian active.
@@ -962,7 +962,7 @@
 > (In this hierarchy are the other goddesses:)
 
 > 121 In ipsa Ierarchia sunt alie due deitates:  
-> (In this hierarchy are the other two orders:)
+> (In this hierarchy are the other two divinities:)
 
 - *In ipsa Ierarchia* renders *in essa Yerarchia* with *in* and the ablative singular; *ipsa* agrees with *Ierarchia* and closely follows the pointing force of *essa*, ‘that very’. *Sunt* (3rd pl. pres. ind. of *sum*) precedes its subject, just as *son* does.
 - *Alie due deitates* are feminine nominative plurals: *alie due* stands for *aliae duae*, ‘the other two’, and *deitates* is from *deitas*, ‘divinity’. The Latin differs from this manuscript’s *l’altre dee*: it adds the number *due*, absent from the Italian, and uses ‘divinities’ rather than the direct Latin equivalent *deae*, ‘goddesses’.
@@ -991,7 +991,7 @@
 > (Principalities and Archangels revolve;)
 
 > 124 Postmodum in duobus penultimis tripudiis  
-> (Then in the two final dances)
+> (Then in the two next-to-last dances)
 >
 > 125 Principatus et Archangeli gyrantur;  
 > (Principalities and Archangels revolve;)
@@ -1088,10 +1088,10 @@
 > (By a mortal on earth, I would not have you marvel;)
 
 > 136 Et si tantum veridice protulit  
-> (And if such truth was spoken so precisely)
+> (And if so much truthfully uttered)
 >
 > 137 Mortalis in terra, nolo quod mireris;  
-> (By a mortal on earth, I do not want you to wonder;)
+> (A mortal on earth, I do not want you to wonder;)
 
 - *Et si* retains conditional *E se*, but *tantum veridice* does not reproduce the noun phrase *tanto secreto ver*. In Italian *ver* is the substantivized ‘truth’ qualified by *secreto*; in Latin *tantum* can stand alone as a neuter accusative, ‘so much’, the object of *protulit*, while *veridice* is an adverb, ‘truthfully’. There is no Latin word for *secreto*.
 - *Protulit* is the 3rd singular perfect indicative active of *profero*, matching the active *proferse*. Both texts postpone the subject to the next line: *mortalis*, a substantivized nominative singular adjective, renders *Mortale*. *In terra* uses *in* with the ablative for place, as in *in terra* in Italian.

@@ -34,7 +34,7 @@
 > (Changing hemispheres, free themselves,)
 
 > 4 Quantum est a puncto qui Zenith in Libra,  
-> (For as long as it takes from the point that is the Zenith in Libra,)
+> (As much as it is from the point which the Zenith in Libra,)
 >
 > 5 Usquequo uterque ab illo cincto,  
 > (Until each one from that circuit,)
@@ -133,7 +133,7 @@
 > (In his eternity, outside time,)
 >
 > 17 Extra omne aliud comprehendere, sicut [s]ibi placuit,  
-> (Beyond every other measure, as it pleased him,)
+> (Beyond every other comprehension, as it pleased him,)
 >
 > 18 Aperuit [se] in novem amores eternus Amor.  
 > (Eternal Love opened itself in nine loves.)
@@ -206,7 +206,7 @@
 > (And as in glass, or in amber, or in crystal)
 >
 > 26 Radius resplendet ita, quod a venire  
-> (A ray descends so that from its arrival)
+> (A ray shines so that from its arrival)
 >
 > 27 Ad esse totum non est intervallum;  
 > (To its whole being there is no interval,)
@@ -266,7 +266,7 @@
 > (Pure potentiality held the lowest part;)
 
 > 34 Puram potentiam tenuit pars yma;  
-> (Pure potentiality held the lowest part;)
+> (The lowest part held pure potentiality;)
 
 - *Puram potentiam tenuit pars yma* keeps the Italian order but reverses the grammatical roles of the two nouns. *Puram potentiam* is feminine accusative singular, the object of *tenuit* (3rd sg. perfect indicative active of *teneo*); *pars yma* is feminine nominative singular, its subject. *Yma* is a medieval spelling of *ima*, ‘lowest’.
 - Translation note: The translation of the Latin, “Pure potentiality held the lowest part,” gives the Italian construction. The Latin means ‘the lowest part held pure potentiality’.
@@ -296,7 +296,7 @@
 > (Before the rest of the world was made:)
 
 > 37 Hieronimus vobis scripsit longum tractum  
-> (Jerome wrote for you a long account)
+> (Jerome wrote for you a long stretch)
 >
 > 38 Seculorum, angelorum, creatorum  
 > (Of ages, of angels created)
@@ -346,7 +346,7 @@
 > (And reason also sees it to some extent,)
 >
 > 44 Que non concederet quod motores  
-> (For it would not allow the movers)
+> (Which would not allow the movers)
 >
 > 45 Sine sua perfectione essent tantum.  
 > (To remain so long without their perfection.)
@@ -503,7 +503,7 @@
 > (That to receive grace is meritorious)
 >
 > 66 Secondo che l'affecto l'è aperto.  
-> (According as the affections are open to it.)
+> (According as the affection is open to it.)
 
 > 64 Et nolo quod tu dubites, sed sis certus,  
 > (And I do not want you to doubt, but to be certain)
@@ -578,7 +578,7 @@
 > (By equivocation in such teaching.)
 
 > 73 Adhuc dicam, ut tu videas puram  
-> (I will speak again, so that you may see clearly)
+> (I will speak again, so that you may see pure)
 >
 > 74 Veritatem, que inferius confunditur,  
 > (The truth confused down there)
@@ -631,7 +631,7 @@
 > (By a new object, and therefore they need not)
 >
 > 81 Rememorari per conceptus diffusos.  
-> (Remember by means of separate concepts.)
+> (Remember by means of dispersed concepts.)
 
 - *Ideo non habent intercisum videre* closely follows *Però non hanno veder interciso*, but puts *intercisum* before *videre*. *Habent* (3rd pl. pres. ind. act. of *habeo*) governs the substantivized present active infinitive *videre*, ‘seeing’, as Italian *hanno* governs *veder*. *Intercisum* (perf. pass. participle of *intercido*, ‘cut apart’) is predicative, accusative neuter singular with the infinitive: ‘they do not have their seeing interrupted’. It does not form a compound tense with *habent*.
 - *A novo obiecto* retains *da* with an inanimate source of interruption: *novo* agrees with *obiecto*, ablative singular of the neuter noun *obiectum*. *Et ideo* repeats the connective just as *e però* does.
@@ -661,7 +661,7 @@
 > (But in the one case there is more guilt and more shame.)
 
 > 84 Sed in uno est plus culpe et verecundie.  
-> (But one is more blameworthy and more ashamed.)
+> (But in one there is more guilt and more shame.)
 
 - *Sed in uno* follows *Ma nell’uno*: *in* takes the ablative singular of *unus*, used substantivally for one of the two cases. *Est* is existential, ‘there is’; *plus* is a substantival neuter comparative ‘more’, governing the partitive genitives *culpe et verecundie*. Both genitive endings have medieval *e* for *ae* (*culpae*, *verecundiae*). The single *plus* does the work of both occurrences of *più*.
 - Translation note: The Latin translation’s “one is more blameworthy and more ashamed” makes ‘one’ the subject and turns the nouns into predicates of a person. *In uno est plus culpe et verecundie* means ‘in one case there is more guilt and shame’.
@@ -676,13 +676,13 @@
 > (The love of show and the thought of it,)
 
 > 85 Vos non itis inferius per unam semitam  
-> (Down there you do not all go down one path)
+> (You do not go down there by one path)
 >
 > 86 Philosophando; tanto vos transportat  
 > (In philosophizing; so far are you carried by)
 >
 > 87 Amor spei et sua cogitatio.  
-> (Love of appearance and its thought,)
+> (Love of hope and its thought,)
 
 - *Vos non itis inferius per unam semitam* closely follows *Voi non andate giù per un sentiero*. The expressed subject *vos* preserves *Voi*; *itis* is the second person plural present indicative of *eo*. *Inferius* again renders the downward direction or location. *Per* governs accusative *unam semitam*: *unam* retains the numerical force of *un*, ‘one and the same’.
 - *Philosophando* carries *Phylosophando* across in the same position. It is the ablative gerund of the deponent *philosophor*, active in meaning: ‘in philosophizing’. *Tanto* is an ablative of degree used adverbially, ‘so far’; *vos* is now accusative, the object of *transportat* (third person singular present indicative active of *transporto*). For Italian pronominal *vi* the Latin thus repeats the full pronoun.
@@ -721,13 +721,13 @@
 > (He who humbly draws close to it.)
 
 > 91 Non cogitatur ibi, quantum sanguinem constat  
-> (There they do not consider how much blood it cost)
+> (It is not considered there how much blood it costs)
 >
 > 92 Seminare illam in mundo, et quantum placent  
 > (To sow it in the world, and how pleasing are)
 >
 > 93 Illi qui humiliter cum ipsa se conformant.  
-> (Those who approach it humbly.)
+> (Those who humbly conform themselves to it.)
 
 - *Non cogitatur ibi* renders impersonal *Non vi si pensa* by another impersonal passive: *cogitatur* is third person singular present indicative passive of *cogito*, and *ibi* makes the locative sense of *vi* explicit. Two coordinated indirect questions give the matter not considered. Both retain the indicative (*constat*, *placent*) in the manner of the Italian, rather than the Classical subjunctive of indirect question.
 - *Quantum sanguinem constat* keeps *quanto sangue costa* in order and construction. Here *quantum* is accusative masculine singular, agreeing with *sanguinem* (from *sanguis*); the accusative expresses the cost, where Classical *constare* ordinarily takes an ablative of price. *Constat* is third person singular present indicative active of *consto*; its subject is the following infinitive phrase *seminare illam in mundo*. The present active infinitive *seminare* and its separate accusative object *illam* undo the fusion of verb and pronoun in *Seminarla*. Feminine *illam* refers back to *Scriptura*; *in mundo* has the ablative of place.
@@ -750,10 +750,10 @@
 > (To be seen, each one exercises his wit and devises)
 >
 > 95 Suas inventiones; et ille sunt transcurse  
-> (His own inventions; and these are repeated)
+> (His own inventions; and these are run through)
 >
 > 96 A predicantibus, et Evangelium tacetur.  
-> (By preachers, and the Gospel falls silent.)
+> (By preachers, and the Gospel is passed over in silence.)
 
 - *Propter apparere* keeps both the initial position and the infinitive of *Per apparer*. *Apparere* is the present active infinitive of *appareo*, ‘to appear, to be conspicuous’; Serravalle treats it as a noun after *propter*, which ordinarily governs an accusative. The construction follows the Italian rather than the usual Latin expression of purpose.
 - *Quilibet* (nominative masculine singular, ‘each one’) renders *ciascun* and is the subject of both *exercet* and *facit*. For the reflexive *s’ingegna*, Serravalle uses *ingenium exercet*, ‘exercises his wit’: the idea contained in the Italian verb becomes the accusative object *ingenium* of a transitive verb. *Exercet* and *facit* are third-person singular present active indicatives of *exerceo* and *facio*.
@@ -868,7 +868,7 @@
 > (Go, and preach idle talk to the world;)
 
 > 110 Ite, et predicate in mundo trufas;  
-> (Go and preach nonsense to the world;)
+> (Go and preach nonsense in the world;)
 
 - *Ite, et predicate* keeps the two second-person plural present active imperatives and their conjunction: *ite* is from *eo*, *predicate* from *predico* (Classical *praedico*, ‘preach’), with *e* for *ae*. *Trufas*, accusative plural of medieval *trufa* ‘jest, nonsense’, occupies the same final position as its counterpart *ciancie* and is the object of *predicate*.
 - *In mundo* is *in* with the ablative of place. Serravalle thus takes *al mondo* as the sphere in which the preaching occurs, rather than retaining a construction that names its audience.
@@ -942,7 +942,7 @@
 > (The pardon in which they trust;)
 
 > 118 Sed talis avis in bechecto nidificat,  
-> (But such a bird nests beneath the cowl)
+> (But such a bird nests in the tip of the hood)
 >
 > 119 Quod si vulgus videret, videret  
 > (That, if the crowd saw it, it would see)
@@ -987,7 +987,7 @@
 > (Paying with money without a stamp.)
 
 > 124 De isto impinguat porcum Sanctus Antonius,  
-> (Saint Anthony's pig fattens on this,)
+> (On this Saint Anthony fattens the pig,)
 >
 > 125 Et alii multi, qui sunt plus quam porci,  
 > (And many others, worse than pigs,)
@@ -1078,7 +1078,7 @@
 > (As there are splendors to which it joins itself.)
 
 > 136 Prima lux, que totam illam radiat,  
-> (The first light, which illumines all of them,)
+> (The first light, which irradiates it all,)
 >
 > 137 Per omnes modos in ipsa recipit[ur],  
 > (Is received in it in as many different ways)
@@ -1104,13 +1104,13 @@
 > (Diversely in it burns and is warm.)
 
 > 139 Unde, quia actus qui concipit  
-> (Thus, as the act of understanding)
+> (Hence, because the act that conceives)
 >
 > 140 Sequitur affectum [et] amandi dulcedinem,  
-> (Is followed by desire and the sweetness of loving,)
+> (Follows affection and the sweetness of loving,)
 >
 > 141 Diversimode in ipsa fervet et tepet.  
-> (In each one it burns or cools differently.)
+> (Diversely in it burns and is warm.)
 
 - *Unde, quia* keeps the distinction between inferential *Onde* ‘hence’ and causal *però ch’* ‘because’. Within the causal clause, however, Serravalle changes the construction: Italian *all’acto che concepe* is what something follows, whereas Latin *actus qui concipit* is the subject of *sequitur*. *Actus* is nominative singular; *qui* agrees with it in the masculine singular and is the subject of *concipit* (3rd sg. present indicative active of *concipio*).
 - *Sequitur* is the 3rd sg. present indicative of the deponent *sequor*: it has passive form but active meaning and takes an accusative object. Where Italian has *l’effecto* as the postposed subject of *Segue*, Latin has *affectum* (acc. sg. of *affectus*) ‘feeling, desire’, not *effectum* ‘effect’. With the bracketed *[et]*, *dulcedinem* (acc. sg. of *dulcedo*) is a second object; *amandi*, the genitive of the gerund of *amo*, depends on it. Serravalle thus takes *d’amare* with *la dolcezza* and puts the dependent genitive before its noun.
@@ -1136,7 +1136,7 @@
 > (Of eternal Power, since so many)
 >
 > 144 Specula fecit sibi, in que frangitur,  
-> (Mirrors it made for itself, in which it is reflected,)
+> (Mirrors it made for itself, in which it is broken,)
 >
 > 145 Unus manens in se, sicut ante erat.  
 > (Remaining one in itself, as it was before.)

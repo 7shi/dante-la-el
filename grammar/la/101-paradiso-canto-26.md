@@ -70,7 +70,7 @@
 > (Lost to you, your sight, and not dead;)
 
 > 9 Vista tua in te devia sed non defuncta;  
-> (Your sight, strayed from you but not dead;)
+> (Your sight, astray in you but not dead;)
 
 - *Vista tua* supplies the subject of *sit*. The articulated *La vista* becomes a bare noun with an added possessive, *tua*; *in te* is nevertheless retained, with *in* governing the ablative. For the participle *smarrita* Serravalle uses the adjective *devia*, ‘astray’; for *e non* he writes the explicitly adversative *sed non*, ‘but not’.
 - *Devia* and *defuncta* are both feminine nominative singular, predicated of *vista*. *Defuncta*, like Italian *defuncta* in this manuscript, has the sense ‘dead’; in Latin it is the perfect participle of the deponent *defungor*.
@@ -206,7 +206,7 @@
 > (And I: Through philosophical arguments)
 >
 > 26 Et per auctoritates que hinc descendunt,  
-> (And through authority that descends from here,)
+> (And through authorities that descend from here,)
 >
 > 27 Talis amor convenit quod in me imprimatur;  
 > (Such love must be impressed upon me;)
@@ -298,10 +298,10 @@
 > (Of all the everlasting substances.)
 
 > 37 Tale verum intellectui meo sternit  
-> (This truth is laid before my intellect)
+> (Such a truth lays before my intellect)
 >
 > 38 Ille, qui michi demonstrat primum amorem  
-> (By the one who shows me the first love)
+> (That one, who shows me the first love)
 >
 > 39 Omnium substantiarum sempiternarum.  
 > (Of all eternal substances.)
@@ -353,7 +353,7 @@
 > (The lofty proclamation, which cries out the mystery)
 >
 > 45 Hinc inferius, super omne aliud bannum.  
-> (From here below, above every other message.)
+> (From here downwards, above every other message.)
 
 - *Sternis* is the 2nd sg. pres. ind. act. of *sterno*, not an imperative; the emphatic subject *tu* follows it as in *[S]cernimel tu*. The attached pronouns of *[S]cernimel* are unpacked after *tu*: *michi* is dative, *id* neuter accusative singular, ‘it’. *Adhuc* renders the additive *ancora*, ‘further, besides’.
 - *Incipiendo* (abl. sg. gerund of *incipio*) takes *altum preconium* as its accusative object: ‘by beginning the lofty proclamation’. The construction preserves the Italian gerund and its object across the line break. *Preconium* has medieval *e* for *ae* in *praeconium*; *altum* agrees with it in the neuter singular.
@@ -377,7 +377,7 @@
 > (And through authorities in agreement with it,)
 >
 > 48 De tuis amoribus ad Deum respicere supremum.  
-> (You look to God as the highest of your loves.)
+> (Of your loves the highest looks to God.)
 
 - *Et ego audivi* closely follows *Et io udi’*: explicit nominative *ego* and *audivi*, 1st sg. perf. ind. act. of *audio*. What is heard is expressed by the accusative and infinitive in line 48, rather than by a finite verb corresponding to *guarda*.
 - *Per intellectum humanum* retains *per* with the accusative of means and leaves the Italian article untranslated. In line 47 Serravalle repeats *per* before *auctoritates* (acc. pl. of *auctoritas*). His affirmative *et per* coordinates two means; it does not render the negation in this manuscript’s *E non auctoritadi*.
@@ -421,7 +421,7 @@
 > (Where he wished to lead my profession.)
 
 > 52 Non fuit latens sancta oratio  
-> (Not hidden was the holy intention)
+> (Not hidden was the holy speech)
 >
 > 53 Aquile Christi, imo perpendi  
 > (Of Christ's eagle; rather, I understood)
@@ -514,7 +514,7 @@
 > (As good is bestowed on them by him.)
 
 > 64 Frondes, unde refrondatur totus hortus  
-> (The leaves that green the whole garden anew)
+> (The leaves, with which the whole garden is leafed anew)
 >
 > 65 Ortolani eterni, amo ego tantum,  
 > (Of the eternal Gardener I love as much)
@@ -566,7 +566,7 @@
 > (And as one wakes at a piercing light,)
 >
 > 71 Propter spiritum visivum qui recurrit  
-> (When the visual spirit races back)
+> (Because of the visual spirit that runs back)
 >
 > 72 Ad splendorem qui vadit de tunica in tunicam,  
 > (Toward the brightness passing from layer to layer,)
@@ -607,7 +607,7 @@
 > (Beatrice drove with the rays of her own,)
 >
 > 78 Che rifulgevan più che mille milia;  
-> (Which shone brighter than a thousand miles;)
+> (Which shone more than a thousand miles;)
 
 > 76 Sic de oculis meis omnem quisquiliam  
 > (So from my eyes every speck)
@@ -776,7 +776,7 @@
 > (Sometimes a covered animal shakes itself,)
 >
 > 98 Ita, quod effectus convenit quod appareat,  
-> (So that its feelings must show,)
+> (So that the effect must appear,)
 >
 > 99 Propter id quod sequitur ipsius voluntatem;  
 > (Because of what follows its desire;)
@@ -853,7 +853,7 @@
 > (Which makes other things present to itself,)
 >
 > 108 Et nulla facit illud sibi presens.  
-> (While no thing makes itself present to that mirror.)
+> (And nothing makes that present to itself.)
 
 - *Quod* is now a relative pronoun, neuter nominative singular, referring to *speculo* and serving as subject of *facit* (3rd sg. present indicative active of *facio*). *Alias res* is the feminine accusative plural object, *presentes* its predicate adjective (medieval *presentes* for *praesentes*), and *sibi* the reflexive dative referring to the mirror: ‘which makes other things present to itself’.
 - This is a change of construction as well as vocabulary. In *fa di sè parellio all’altre cose*, *all’altre cose* is prepositional; the Latin makes those things the direct object. It does not translate *parellio* by a word for a reflection, but interprets the relation through *presentes* with a dative.
@@ -1113,10 +1113,10 @@
 > (I was, with life both pure and dishonored,)
 >
 > 141 Dalla prim' hora a quella ch'è seconda,  
-> (From the first hour to that which is second,)
+> (From the first hour to that which follows,)
 >
 > 142 Come 'l sol muta quadra, all'hora sexta.  
-> (As the sun changes quadrant, to the sixth hour.)
+> (As the sun changes quadrant, the sixth hour.)
 
 > 139 In monte, qui plus elevatur ab unda,  
 > (On the mountain that rises highest above the waves,)
@@ -1125,10 +1125,10 @@
 > (I was, with a pure life and a sinful one,)
 >
 > 141 A prima hora ad illam secundam,  
-> (From the first hour to the one that follows,)
+> (From the first hour to that which follows,)
 >
 > 142 Quando sol mutat quadram hore sexte.  
-> (When the sun changes its quarter at the sixth hour.)
+> (When the sun changes quadrant, the sixth hour.)
 
 - *In monte* renders *Nel monte* with the ablative and no article. *Qui* is nominative masculine singular: its gender and number come from *monte*, its case from its role as subject of *elevatur* (3rd sg. pres. ind. pass. of *elevo*). The passive replaces *si leva*. *Plus* is the comparative adverb corresponding to *più*; *ab unda* marks the point from which the height is reckoned, with *ab* and the ablative for *da l’onda*.
 - *Fui ego* preserves *Fu’io*, including the postposed subject pronoun; *fui* is 1st sg. perf. ind. of *sum*. *Cum vita pura et inhonesta* follows *con vita pura e dishonesta*: *cum* governs the ablative singular *vita*, to which both adjectives belong. Latin retains one noun with two coordinated adjectives rather than supplying a second noun.

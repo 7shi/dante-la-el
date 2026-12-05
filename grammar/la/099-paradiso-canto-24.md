@@ -41,7 +41,7 @@
 > (Of what falls from your table,)
 >
 > 6 Priusquam mors tempus sibi prescribat,  
-> (Before death's time claims him,)
+> (Before death sets a time for him,)
 
 - *Si per gratiam Dei iste prelibat* preserves the order and construction of *Se per gratia di Dio questi preliba*: *per* governs the accusative, *Dei* is a genitive in place of *di Dio*, and *iste* is a substantival masculine nominative singular, ‘this man’. *Prelibat* (3rd sg. pres. ind. act. of *praelibo*, with *e* for *ae*) retains both the Italian cognate and the indicative in the condition.
 - *De illo quod cadit de vestra mensa* follows both prepositions in *Di quel che cade da la vostra mensa*, but their functions differ. *De illo* is partitive, ‘of that’, whereas *de vestra mensa* expresses the source of the fall; both take the ablative. *Quod* is a neuter singular relative referring to *illo*, nominative as the subject of *cadit* (3rd sg. pres. ind. act. of *cado*).
@@ -63,7 +63,7 @@
 > (Always at the fountain whence comes what he thinks.)
 
 > 8 Et roretis illam aliquantulum: vos bibitis  
-> (And sprinkle him a little: you drink)
+> (And sprinkle it a little: you drink)
 >
 > 9 Semper de fonte unde venit illud quod ipse cogitat.  
 > (Always from the source whence comes what he thinks.)
@@ -138,7 +138,7 @@
 > (Moving, by their wealth)
 >
 > 18 Me faciebant extimare ipsas veloces et leves.  
-> (Made me judge them swift or slow.)
+> (Made me judge them swift and light.)
 
 - *Sic ille carole* answers *et sicut* as *così quelle carole* answers *e come*. *Ille carole* represents *illae carolae*, with *e* for *ae* in both nominative plurals. The demonstrative retains the force of *quelle*; the medieval noun *carola* carries the Italian name for the round dance directly into Latin.
 - *Differenter tripudiando* renders *differente-mente danzando*. Latin has a single adverb, *differenter*, modifying *tripudiando*, the ablative gerund of *tripudio*, ‘dance’. The gerund expresses means or manner, ‘by dancing differently’; the dancers are the subject of the main verb *faciebant*. *De suis divitiis* follows *de la sua ricchezza*, replacing the singular collective noun with the Latin plural *divitiae*. *Suis* agrees with the ablative plural *divitiis* and refers back to the dances.
@@ -155,7 +155,7 @@
 > (That it left none there of greater brightness;)
 
 > 19 De illa quam ego notavi pluris claritatis  
-> (From the one I marked as most beautiful)
+> (From the one I marked as of greater brightness)
 >
 > 20 Vidi ego exire unum focum ita felicem,  
 > (I saw a fire emerge, so blessed)
@@ -208,7 +208,7 @@
 > (For our imagination, faced with such folds,)
 >
 > 27 Nedum sermo, est nimis color vivus.  
-> (Much less our speech, has too vivid a color.)
+> (Much less speech, is too vivid a color.)
 
 - *Quia ymago nostra ad tales plicas* renders *chè 'l nostro ymaginar a cotai pieghe*. Causal *quia* introduces the reason for the omission. The substantivized Italian infinitive *ymaginar*, ‘our imagining’, becomes the noun *ymago*, a medieval spelling of *imago*, literally ‘image’, here standing for what the mind pictures. *Nostra* agrees with the feminine nominative singular. *Ad tales plicas* keeps the Italian prepositional construction, with *ad* governing the accusative plural: ‘for such folds’.
 - *Nedum sermo* reproduces the parenthesis *non che 'l parlar*: *nedum* means ‘much less’ or ‘to say nothing of’, and the nominative noun *sermo* replaces a second substantivized infinitive. The main construction resumes with *est nimis color vivus*, following *è troppo color vivo*. *Est* links *ymago nostra* to the predicate nominative *color*; the masculine *vivus* agrees with *color*, not with *ymago*. The adverb *nimis* qualifies *vivus* across the intervening noun.
@@ -226,7 +226,7 @@
 > (You loose me from that fair sphere.)
 
 > 28 O sancta soror mea, que sic me deprecaris  
-> (O holy sister mine, who so pray for me)
+> (O holy sister mine, who so entreat me)
 >
 > 29 Devota, propter tuum ardentem affectum  
 > (Devoutly, for your ardent love)
@@ -250,13 +250,13 @@
 > (Which spoke just as I have said.)
 
 > 31 Postea firmatus, focus benedictus  
-> (Then the blessed fire came to rest)
+> (Then, having come to rest, the blessed fire)
 >
 > 32 Ad meam dominam direxit spiramen,  
-> (And turned its breath toward my lady,)
+> (Directed its breath toward my lady,)
 >
 > 33 Quod loquutum fuit sic, sicut est dictum.  
-> (Which spoke thus, as I have related.)
+> (Which spoke thus, as has been said.)
 
 - *Postea firmatus* follows *Poscia fermato*. *Firmatus*, the perfect passive participle of *firmo*, is nominative masculine singular, agreeing with the following subject: ‘then, having come to rest’. As in the Italian, the participle gives the circumstance of the main verb rather than a separate finite action.
 - *Focus benedictus* differs from the manuscript’s *el corpo benedecto*: *focus* means ‘hearth’ and here ‘fire’, not ‘body’. The Latin thus corresponds to a reading *foco* rather than *corpo*. *Benedictus*, the perfect passive participle of *benedico*, qualifies *focus*; the Italian article has no Latin equivalent.
@@ -345,7 +345,7 @@
 > (It is good that it should fall to him to speak of it.)
 
 > 43 Sed quia istud regnum vos fecit vivos  
-> (But since this kingdom has made you citizens)
+> (But since this kingdom has made you alive)
 >
 > 44 Propter veracem fidem, ad glorificandum ipsam,  
 > (Through the true faith, to glorify it,)
@@ -376,7 +376,7 @@
 > (Until the master poses the question,)
 >
 > 48 Propter approbare illam, non propter determinare;  
-> (To test him, not to settle it,)
+> (To substantiate it, not to determine,)
 
 - *Sicut* renders comparative *come* and looks forward to *sic* in line 49; the initial Italian *e* is omitted. *Bachalaurius* is a medieval Latin nominative singular corresponding to *’l baccellier*, without the article. *Se armat* expands *s’arma* into an accusative reflexive and a third-person singular present active verb; *et non loquitur* keeps the Italian coordination, with the deponent *loquitur* for active *parla*.
 - *Quousque* ‘until’ introduces *magister questionem proponit*, with the present indicative as in the Italian. *Magister* is the nominative subject; *questionem* is the accusative object of *proponit* (from *propono* ‘put forward’). The medieval spelling *questionem* has *e* for *ae* in *quaestionem*.
@@ -415,16 +415,16 @@
 > (What faith is. At that I raised my brow)
 >
 > 54 In quella luce onde spirava questo.  
-> (Toward that light from which this was breathed.)
+> (Toward that light from which this breathed.)
 
 > 52 Dic, bone christiane, fac te manifestum;  
-> (Speak, good Christian, make it plain:)
+> (Speak, good Christian, make yourself manifest:)
 >
 > 53 Fides quid est? Unde ego levavi frontem  
 > (What is faith? Then I raised my face)
 >
 > 54 In illam lucem unde spirabat istud.  
-> (Toward that light from which this was breathed.)
+> (Toward that light from which this breathed.)
 
 - *Dic, bone christiane* closely follows *Di’, buon chrystiano*: *dic* is the 2nd sg. present imperative active of *dico*, and adjective and noun are both vocative singular. *Fac* is likewise a 2nd sg. present imperative, of *facio*, but *fac te manifestum* changes the construction of *facci manifesto*. The Italian *-ci* means ‘to us’; Latin *te* is a reflexive accusative, with *manifestum* agreeing with it as predicate adjective: ‘make yourself plain’.
 - Translation note: The Latin translation’s “make it plain” treats the object as the matter to be explained; the grammatical object of *fac* is the person addressed, *te*.
@@ -443,10 +443,10 @@
 > (The water forth from my inward fountain.)
 
 > 55 Postea me volvi ad Beatricem, et ipsa promptas  
-> (Then I turned to Beatrice, and she prompt)
+> (Then I turned to Beatrice, and she made prompt)
 >
 > 56 Similitudines fecit michi, ut ego expanderem  
-> (Encouragement gave me, so I might pour)
+> (Likenesses to me, so that I might pour)
 >
 > 57 Aquam extra meum internum fontem.  
 > (The water from my inner spring.)
@@ -467,13 +467,13 @@
 > (May it cause my thoughts to be expressed.)
 
 > 58 Gratia que michi dat quod ego confitear,  
-> (The grace that grants me confession,)
+> (The grace that grants me that I may confess,)
 >
 > 59 Incepi ego, ab alto primo polo,  
-> (I began, from the highest first pole)
+> (I began, from the high first pole)
 >
 > 60 Faciat meos conceptos bene expressos.  
-> (May it make my thoughts clearly expressed.)
+> (May it make my thoughts well expressed.)
 
 - *Gratia que michi dat* closely follows *La gratia che mi dà*. *Gratia* is the nominative subject of the eventual *faciat*; *que* (medieval *e* for *ae* in *quae*) is feminine nominative singular, subject of *dat* (3rd sg. present indicative active of *do*). *Michi* again marks the recipient.
 - *Quod ego confitear* specifies what grace grants, following the finite clause *ch’io mi confessi* rather than using a noun for the grant. *Quod* is a conjunction, not a relative pronoun; *confitear* is the 1st sg. present subjunctive of the deponent *confiteor*, passive in form but active in meaning. It needs no reflexive corresponding to *mi*.
@@ -546,7 +546,7 @@
 > (Among substances, and then among arguments.)
 
 > 68 Si bene intelligis quare ipsa respondit  
-> (If you understand well why it is placed)
+> (If you understand well why it itself answered)
 >
 > 69 Inter substantias, et postea inter argumenta.  
 > (Among substances, and then among evidences.)
@@ -568,7 +568,7 @@
 > (Are so hidden from eyes down there)
 
 > 70 Et ego prope: Profunde res,  
-> (And I replied at once: The deep things)
+> (And I next: The deep things)
 >
 > 71 Que michi largiuntur hic earum apparentiam,  
 > (That grant me their appearance here)
@@ -602,7 +602,7 @@
 > (And therefore faith takes the meaning of substance.)
 
 > 75 Et ideo de substantia apprehendunt intensam.  
-> (Thus it takes its meaning from substance.)
+> (And therefore they take intensity from substance.)
 
 - *Et ideo de substantia* follows *E però di substanza*: *ideo* marks the inference, and *de* with the ablative singular reproduces *di*. *Apprehendunt* (3rd pl. present indicative active of *apprehendo*) gives *prende* the sense ‘take’ or ‘grasp’, but changes its number. Italian *prende* has an understood singular subject, faith; the Latin plural points back grammatically to *res*.
 - *Intensam* occupies the object position of *intenza*, but is not the ordinary Latin noun for ‘meaning’. As written, it has the form of the feminine accusative singular of *intensus*, ‘stretched’ or ‘intense’, with no expressed noun to qualify. It looks like an attempt to Latinize *intenza* directly; compare the regular noun *intentionem* for the same Italian word in 78.
@@ -662,7 +662,7 @@
 > (Thus came the breath from that kindled love;)
 
 > 82 Sic spiravit ab illo amore accenso;  
-> (Thus spoke that ardent love;)
+> (Thus it breathed from that kindled love;)
 
 - *Sic spiravit* follows *Così spirò* even in the choice of verb: *spiravit* is the 3rd sg. perfect indicative active of *spiro*, ‘breathe’. *Ab illo amore accenso* renders *da quello amore acceso* as a phrase of source: *ab* governs the ablative, and *illo* and *accenso* agree with *amore*. *Accenso*, the perfect passive participle of *accendo*, retains the sense ‘kindled’.
 - Translation note: The translation of the Latin, “Thus spoke that ardent love,” makes *amor* the subject. *Ab illo amore accenso* means ‘from that kindled love’; there is no expressed nominative subject of *spiravit*.
@@ -792,7 +792,7 @@
 > (Then I heard: The old and new)
 >
 > 98 Propositionem que sic tibi concludit,  
-> (Testament that draws this conclusion for you,)
+> (Proposition that thus concludes for you,)
 >
 > 99 Quare habes tu illam pro divina loquela?  
 > (Why do you hold it to be divine speech?)
@@ -915,7 +915,7 @@
 > (Resounded through the spheres: We praise one God,)
 >
 > 114 In melodia que ibi superius laudatur.  
-> (In the melody sung there above.)
+> (In the melody that is praised there above.)
 
 - *Finito hoc* retains the participle-first order of *Finito questo* and gives it the form of an ablative absolute: *hoc* is neuter abl. sg., and *finito*, the perfect passive participle of *finio*, agrees with it. The phrase gives the time of the main verb *resonuit*, ‘this having been finished’.
 - *Alta curia et sancta* renders *l’alta corte sancta* without the article. *Curia* is the nominative singular subject; *alta* and *sancta* are both feminine nom. sg. Serravalle keeps one adjective on either side of the noun but supplies *et* to coordinate them explicitly.
@@ -936,7 +936,7 @@
 > (So that we were nearing the outermost leaves,)
 
 > 115 Et ille Baro qui sic de ramo in ramum,  
-> (And that Baron, who so far from branch to branch,)
+> (And that Baron, who so from branch to branch,)
 >
 > 116 Examinando, iam traxerat me,  
 > (Examining me, had already drawn me)
@@ -1107,7 +1107,7 @@
 > (Through the Gospel, and through you who wrote)
 >
 > 138 Postquam ardens Spiritus vos fecit almos.  
-> (After the ardent Spirit made you wise;)
+> (After the ardent Spirit made you holy;)
 
 - *Per* with the accusative reproduces the Italian series. *Moysen* is the accusative of *Moyses*; *Psalmos* and *Prophetas* are accusative plural. Serravalle puts the Psalms before the Prophets, the reverse of this manuscript’s *per Propheti, e per Psalmi*, retaining the conjunction before the last member.
 - *Per Evangelium, et per vos qui scripsistis* continues the series without an article for *l’Evangelio*. *Vos* is accusative after *per*; *qui* is nominative as subject of the relative clause. *Scripsistis* (2nd pl. perf. ind. act. of *scribo*) takes its person from the antecedent *vos*, matching *voi che scriveste*.
@@ -1143,19 +1143,19 @@
 > (Of the profound divine condition,)
 >
 > 143 Ch'io tocco mo, la mente mi sigilla  
-> (Which I touch on now, my mind receives the seal)
+> (Which I touch on now, seals my mind)
 >
 > 144 Più volte l'evangelica doctrina.  
-> (Many times from the teaching of the Gospel.)
+> (Many times the teaching of the Gospel.)
 
 > 142 De profunda cognitione divina,  
-> (Of the deep divine nature)
+> (Of the deep divine knowledge)
 >
 > 143 Quam habeo tecum, mentem michi sigillat  
-> (That I share with you, my mind is sealed)
+> (That I have with you, seals my mind)
 >
 > 144 Pluries evangelica doctrina.  
-> (Many times by the Gospel teaching.)
+> (Many times the Gospel teaching.)
 
 - *De profunda cognitione divina* keeps the opening prepositional phrase *Della profonda condiction divina*: *de* governs the ablative singular *cognitione* (from *cognitio*), and both adjectives agree with it. The noun changes, however: *cognitio* is ‘knowledge’, not the ‘condition’ or ‘nature’ expressed by the manuscript’s *condiction*.
 - *Quam habeo tecum* ‘which I have with you’ gives a different reading from *Ch’io tocco mo*. The relative *quam* is feminine singular because its antecedent is *cognitione*, but accusative because it is the object of *habeo* (1st sg. present indicative active of *habeo*). Instead of ‘I touch on’ and the temporal *mo* ‘now’, Serravalle gives ‘I have’ and *tecum* ‘with you’ (*cum* attached to the ablative pronoun *te*).
