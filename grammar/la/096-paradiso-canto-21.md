@@ -40,7 +40,7 @@
 > (She began to me, you would become as)
 >
 > 6 Fuit Semele, quando de cinere fuit facta;  
-> (Semele was when she was turned to ash;)
+> (Semele was when she was made of ash;)
 
 - *Et illa non ridebat* keeps the demonstrative subject *quella* as *illa* (nom. fem. sg.) and the imperfect *ridea* as *ridebat* (3rd sg. imperf. ind. act. of *rideo*). *Sed, si ego riderem* likewise keeps the expressed subject of *Ma, s’io ridessi*; *riderem* is the 1st sg. imperf. subj. act. of the same verb, now in a hypothetical condition.
 - *Michi incepit* interrupts the condition and its consequence just where *Mi cominciò* does. *Michi* is the medieval spelling of *mihi*, dative of the person addressed; *incepit* (3rd sg. perf. ind. act. of *incipio*) is used without an infinitive, ‘began [to say]’. *Tu efficereris* answers *si ego riderem*: the 2nd sg. imperf. subj. pass. of *efficio*, ‘you would be made’, renders the reflexive *tu ti faresti* without a reflexive pronoun.
@@ -73,7 +73,7 @@
 > (If it were not tempered, shines so brightly)
 
 > 10 Si non temperaretur, tantum splendet,  
-> (If it were not tempered, would shine so brightly)
+> (If it were not tempered, shines so brightly)
 
 - *Si non temperaretur* renders *Se non si temperasse* by a passive rather than a reflexive form: *temperaretur* is 3rd sg. imperf. subj. pass. of *tempero*, with *pulchritudo* still the subject. *Tantum splendet* retains both the degree adverb *tanto* and the **indicative** *splende*: *splendet* is 3rd sg. pres. ind. act. of *splendeo*. As in the Italian, the contrary-to-fact consequence is marked on the later verb *esset*, not on the verb for shining.
 - Translation note: The Latin translation’s “would shine so brightly” makes *splendet* conditional. *Tantum splendet* says ‘shines so brightly’; the verb meaning ‘would be’ comes in line 12.
@@ -157,7 +157,7 @@
 > (Of my gaze in that blessed sight,)
 >
 > 21 Quando ego me transmutavi ad aliam curam,  
-> (When I turned from my former concern,)
+> (When I turned to another concern,)
 
 - *Qualis sciret qualis erat pastura* reproduces the echo in *Qual sapesse qual'era la pastura*. The first *qualis* is substantival, nominative singular, and follows the Italian use of *qual* for an indefinite person: ‘whoever knew’, rather than the ordinary Latin sense ‘of what kind’. *Sciret*, third-person singular imperfect active subjunctive of *scio*, introduces the hypothetical case answered by *cognosceret* in line 22. The second *qualis* is interrogative and predicative, agreeing with the feminine nominative singular *pastura*. In the indirect question *qualis erat pastura*, Serravalle keeps the imperfect indicative *erat* of *qual'era*, rather than the subjunctive usual in Classical Latin indirect questions.
 - *Pastura vultus mei* carries *pastura del viso mio* into Latin with much of its wording intact. *Pastura* is a postclassical noun for feed or nourishment; *vultus mei* is a possessive genitive singular, *vultus* being a fourth-declension noun. It stands for *del viso mio* in the sense of ‘of my gaze’. *In aspectu beato* likewise retains *nell'aspecto beato*, with *in* governing the ablative singular of fourth-declension *aspectus* and its adjective.
@@ -222,7 +222,7 @@
 > (So far that my sight could not follow it.)
 
 > 28 Coloris aurei, in quo radius tralucet,  
-> (Golden in color, through which a ray shone,)
+> (Golden in color, through which a ray shines,)
 >
 > 29 Vidi ego unum gradum erectum versus sursum  
 > (I saw a ladder standing upright,)
@@ -323,10 +323,10 @@
 > (Such a manner seemed to me to be there)
 >
 > 41 In illo favillare quod insimul venit,  
-> (In the sparks that gathered together,)
+> (In that sparkling that came together,)
 >
 > 42 Statim quod in certum gradum se percussit;  
-> (As soon as they struck a certain step.)
+> (As soon as it struck a certain step.)
 
 - *Talis modus* answers *sicut* as *Tal modo* answers *come*. Serravalle puts *modus* in the nominative masculine singular at the head of the sentence, but continues impersonally with *visum michi fuit quod ibi esset*. The neuter *visum* does not agree with *modus* (which would require *visus*): the sense is ‘it seemed to me that such a manner was there’. *Visum … fuit* combines the perfect passive participle of *video* with *fuit* (3rd sg. perf. ind. of *sum*) for the past of impersonal *videtur*, ‘it seems’, rendering *parve*. *Michi* is the medieval spelling of the dative *mihi*, corresponding to *a me*.
 - *Quod ibi esset* closely follows *che quivi fosse*: *quod* introduces a finite content clause rather than an infinitive construction, *ibi* is locative, and *esset* (3rd sg. imperf. subj. of *sum*) keeps the mood and past sequence of *fosse*. The fronted *talis modus* supplies the subject understood with *esset*.
@@ -374,7 +374,7 @@
 > (But she, from whom I await the how and when)
 >
 > 47 Dicendi et tacendi, stat; unde ego  
-> (Of speaking or keeping silent, remains still; so I,)
+> (Of speaking and keeping silent, remains still; so I,)
 >
 > 48 Contra desiderium facio bene quod ego non interrogo.  
 > (Against my wish, do well not to ask.)
@@ -395,7 +395,7 @@
 > (Said to me: Give vent to your ardent desire.)
 
 > 49 Ex quo ipsa, que videbat tacere meum  
-> (Since she, who saw my silence)
+> (Whereupon she, who saw my silence)
 >
 > 50 In videre Illius qui totum videt,  
 > (In the sight of Him who sees all,)
@@ -428,7 +428,7 @@
 > (But for her sake who grants me leave to ask,)
 
 > 54 Sed propter illam que dicere michi concedit,  
-> (But for her sake, who permits me to ask,)
+> (But for her sake, who permits me to speak,)
 
 - *Sed propter illam* renders *Ma per colei*: *propter* governs the feminine accusative *illam*, ‘for her sake’. The phrase belongs to the request that follows, not to *facit*. *Que*, again for *quae*, refers to *illam* but is nominative as subject of *concedit* (3rd sg. present indicative active of *concedo*).
 - In *dicere michi concedit*, *dicere* is what is permitted and the dative *michi* identifies the person permitted to do it. The Latin retains the order of *’l chieder mi concede* but has ‘to speak’ for ‘to ask’, not a form of *interrogo* as in line 48.
@@ -632,10 +632,10 @@
 > (Spinning like a swift millstone.)
 
 > 79 Nec veni prius ad ultimum verbum,  
-> (I had not yet reached the last word)
+> (Nor had I sooner reached the last word)
 >
 > 80 Quod de suo medio fecit illud lumen centrum,  
-> (When that light made its center its own middle,)
+> (Than that light made a center of its middle,)
 >
 > 81 Volvens se sicut velox rota.  
 > (Turning like a swift wheel.)
@@ -690,7 +690,7 @@
 > (Raises me above myself so far that I see)
 >
 > 87 Summam essentiam, a qua ipsa est coniuncta.  
-> (The supreme essence from which it comes.)
+> (The supreme essence, by which it itself is joined.)
 
 - *Cuius virtus* renders *La cui virtù*: *cuius* is the possessive genitive singular of the relative pronoun, referring back to *lux divina*; *virtus* is the nominative subject of *levat*. *Coniuncta*, feminine nominative singular of the perfect passive participle of *coniungo*, agrees with *virtus*, retaining the participial construction of *congiuncta*.
 - For *col mio veder*, Serravalle writes *in meo videre*, ‘in my seeing’, rather than using *cum* for *col*. *Videre* is the present active infinitive of *video*, used as a noun on the model of the Italian *veder*. The infinitive is indeclinable; the ablative required by *in* is visible in *meo*.
@@ -806,7 +806,7 @@
 > (What it cannot do once heaven takes it up.)
 
 > 101 Unde respicias quomodo potest fieri ibi inferius  
-> (So consider how it can see down there)
+> (So consider how it can be done down there)
 >
 > 102 Illud quod non potest hic, quamquam celum illam assumat.  
 > (What it cannot here, even when heaven raises it.)
@@ -854,7 +854,7 @@
 > (Between Italy's two shores rise rocky heights,)
 >
 > 107 Et non multum distantia a tua patria,  
-> (And not very far from my homeland,)
+> (And not very far from your homeland,)
 >
 > 108 Tantum, quod tonitrua sonant magis infime,  
 > (So high that thunder sounds far below,)
@@ -880,10 +880,10 @@
 > (Which is wont to be given over to worship alone.)
 
 > 110 De situ cui est consecratus unus heremus,  
-> (Beneath which a hermitage is consecrated,)
+> (At the site of which a hermitage is consecrated,)
 >
 > 111 Qui solet esse dispositus ad solam latriam.  
-> (Which is customarily set apart for worship of God alone.)
+> (Which is wont to be set apart for worship alone.)
 
 - *De situ cui* occupies the place of *Sotto lo qual*, but is not its normal Latin equivalent. *De* governs *situ*, ablative singular of *situs*, ‘site, position’; *cui* is the dative singular of the relative pronoun, not a genitive ‘of which’. One can take *cui* with *est consecratus*, ‘to which … is consecrated’, but the connection of *de situ*, ‘from the site’ or ‘as to the site’, remains awkward. In particular, *de situ* does not express ‘beneath’.
 - Translation note: The translation of the Latin in 110 gives “Beneath which”, which renders the Italian *Sotto lo qual*, not the transmitted *De situ cui*. The Latin mentions a site and uses a dative relative; it does not unambiguously locate the hermitage below the height.
@@ -927,7 +927,7 @@
 > (Content in contemplative thoughts.)
 
 > 115 Quod, solum cum cibis liquoris olivarum,  
-> (That, with food made only from olive oil,)
+> (That, only with food dressed with olive oil,)
 >
 > 116 Leviter transibam calores et frigora,  
 > (I passed easily through heat and cold,)
@@ -961,7 +961,7 @@
 > (So that soon this must be revealed.)
 
 > 120 Ita quod cito convenit quod relevetur.  
-> (So it must soon be revealed.)
+> (So it must soon be relieved.)
 
 - *Ita quod cito convenit quod relevetur* reproduces the two distinct functions of *che* in *Sì che tosto convien che si riveli*. The first *quod*, with *ita*, introduces a result; *cito* renders *tosto*. *Convenit* (3rd sg. pres. ind. act. of *convenio*) is impersonal, ‘it is fitting, necessary’; the second *quod* introduces the clause specifying what is necessary.
 - *Relevetur* is 3rd sg. pres. subj. pass. of *relevo*. The passive replaces Italian *si* with the subjunctive *riveli*, but the verb as written means ‘be lifted up, relieved’, not ‘be revealed’, which would be *reveletur* (from *revelo*).
@@ -971,7 +971,7 @@
 > (In that place I was Peter Damian;)
 
 > 121 In illo loco fui ego Petrus Damianus;  
-> (In that place I was Peter of Damian;)
+> (In that place I was Peter Damian;)
 
 - *In illo loco* renders *In quel lu[o]go* by *in* with the ablative of place; *illo* agrees with *loco* (from *locus*) in the masc. abl. sg. *Fui ego* retains both the perfect of *fu’* (*fui*, 1st sg. perf. ind. of *sum*) and the explicit, postposed subject *io*.
 - *Petrus Damianus* is a predicate name, with both elements in the masc. nom. sg. *Damianus* renders *Damiano* directly, not by a dependent genitive.
@@ -1084,7 +1084,7 @@
 > (O patience, that endures so much!)
 
 > 135 O patientia, que tantum sustines!  
-> (O patience, how much you endure!)
+> (O patience, who endure so much!)
 
 - *O patientia* retains *o patientia* as a direct address, with *patientia* vocative singular. *Que* (for *quae*) is feminine nominative singular, the subject of the relative clause, as *che* is in Italian. *Sustines* (2nd sg. present indicative active of *sustineo*) agrees in person with the addressee. *Tantum* keeps *tanto* before the verb and can be read substantivally as its object, ‘so much’.
 - Translation note: The translation of the Latin, “O patience, how much you endure!”, turns the relative clause into a direct exclamation of degree. *Que tantum sustines* means ‘who endure so much’, modifying the patience addressed.
@@ -1135,7 +1135,7 @@
 > (And raised a cry of such great sound)
 >
 > 141 Quod non posset hic assimilari:  
-> (That none here could be compared with it;)
+> (That it could not here be likened;)
 
 - *Et fecerunt unum clamorem* closely follows *E fer un grido*: *fecerunt* (3rd pl. perfect indicative active of *facio*) retains the Italian verb, and *clamorem* (acc. sg. of *clamor*) is its object. *Unum*, agreeing with *clamorem*, reproduces *un* where Latin could leave the indefinite noun unmarked.
 - *Tam alti soni* renders *di sì alto suono* by a genitive of quality modifying *clamorem*: *alti* agrees with *soni* (gen. sg. of *sonus*), and *tam* modifies *alti*. The degree expressed by *tam* leads into the result clause *quod non posset hic assimilari*. Here medieval *tam … quod* follows *sì … che*, where Classical Latin would use *tam … ut* with the subjunctive.

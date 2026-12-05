@@ -15,7 +15,7 @@
 > (Already rejoicing in his own word alone was)
 >
 > 2 Ille spiritus beatus, et ego gustabam  
-> (That blessed mirror, while I savored)
+> (That blessed spirit, while I savored)
 >
 > 3 Meum, temperando cum dulce amarum;  
 > (Mine, mingling the sweet with the bitter;)
@@ -65,7 +65,7 @@
 > (Of my comfort; and such as I then saw her)
 >
 > 9 In oculis sanctis omni hora, hic eam derelinquo;  
-> (In her ever-holy eyes, here I leave her;)
+> (In the holy eyes at every hour, here I leave her;)
 
 - *Ego me revolvi ad amorosum sonum* preserves both pronouns of *io mi rivolsi*. *Revolvi* is here the 1st sg. perfect indicative active of *revolvo*, not the identically written present passive infinitive: *me* is its reflexive object. *Ad* with the accusative marks the direction of turning; *amorosum* follows *amoroso* in both form and position before the noun.
 - *Mee confortationis* (for *meae confortationis*) is genitive feminine singular, dependent on *sonum*. The Latin thus uses a genitive for *del mio conforto*, but chooses the action noun *confortatio*, ‘comforting, consolation’.
@@ -86,7 +86,7 @@
 > (Not, however, because I distrust my speech,)
 >
 > 11 Sed propter mentem que non potest redicere  
-> (But because the mind cannot return)
+> (But because of the mind, which cannot recount)
 >
 > 12 Super se tantum, si alius illam non conducit.  
 > (So far above itself unless another guide it.)
@@ -120,7 +120,7 @@
 > (That, as I gazed at her, my desire)
 >
 > 15 Fuit ab omni alio desiderio liber.  
-> (Was freed from every other longing,)
+> (Was free from every other longing,)
 
 - *Quod* renders *Che* as a conjunction introducing the content of *referre*. The finite indicative clause follows the Italian construction; an accusative and infinitive would be usual in Classical Latin indirect statement.
 - *Respiciendo illam* closely follows *rimirando lei*. *Respiciendo* is the ablative singular of the gerund of *respicio*, used circumstantially, ‘in gazing at’; *illam* is its feminine accusative singular object. The gaze is that of *ego* in line 13, not of *meus affectus*, the grammatical subject of *fuit*.
@@ -143,7 +143,7 @@
 > (Shone into Beatrice, from her lovely face)
 >
 > 18 Me contentabatur cum secundo aspectu.  
-> (Satisfied me in its reflected form.)
+> (Contented me with a favorable look.)
 
 - *Quousque* renders *Finchè* as a temporal conjunction. *Complacentia eterna* replaces masculine *’l piacer eterno* with a feminine nominative singular noun and adjective, without the article. *Eterna* has medieval *e* for *ae* in *aeterna*.
 - In *che directo / Raggiava*, *che* is the subject of *raggiava*, and *directo* qualifies the shining. Serravalle instead makes *directa* a feminine nominative singular perfect passive participle of *dirigo*, agreeing with *complacentia*. With the added *fuit* it gives ‘was directed’, using perfect *fuit* where a Classical perfect passive would ordinarily have *est*. There is no relative pronoun corresponding to *che*: *radiabat* follows as another finite verb without a connective, leaving the Latin clauses loosely joined.
@@ -196,7 +196,7 @@
 > (Feeling in a face, if it is so strong)
 >
 > 24 Quod ab eo sit tota anima subtracta,  
-> (That it takes the whole soul from it,)
+> (That the whole soul is taken up by it,)
 
 - *Sicut … sic* preserves the comparison *Come … Così*, with the answering *sic* deferred to line 25. *Videtur* (3rd sg. pres. ind. pass. of *video*) renders *si vede*: its subject, *affectus* (nom. sg. of *affectus*, a fourth-declension noun), follows in the next line. The construction is ‘as feeling is seen’, not ‘as feeling seems’.
 - *Per aliquam vicem* renders *alcuna volta* with *per* and the accusative: *aliquam* agrees with *vicem* ‘occasion, turn’. There is no equivalent of *qui*. In *in vista*, Serravalle takes over the Italian noun *vista* ‘look, countenance’ and treats it as an ablative singular after locative *in*; the article in *ne la* has no Latin counterpart.
@@ -295,10 +295,10 @@
 > (That its swift fire makes in a cloud.)
 
 > 35 Ille quem ego monstrabo, ibi faciet actum  
-> (The one I name will there flash)
+> (The one I shall point out will there make the act)
 >
 > 36 Quem facit in nube ignis velox.  
-> (As quick fire flashes in a cloud.)
+> (That a swift fire makes in a cloud.)
 
 - *Ille quem ego monstrabo* follows the order of *quel ch’io nominerò*. The nominative demonstrative *ille* is the subject of *faciet*; the relative *quem* is accusative as the object of *monstrabo* (1st sg. future indicative active of *monstro*). *Ego* retains the expressed *io*, but *monstrabo* means ‘I shall point out’, rather than specifically ‘I shall name’.
 - *Ibi faciet actum* closely follows *lì farà l’acto*: *faciet* is the 3rd sg. future indicative active of *facio*, and *actum* is its object, the accusative singular of the noun *actus*. The relative *quem* in the next line refers to *actum* and is the object of *facit* (3rd sg. present indicative active): ‘the movement which … makes’.
@@ -365,7 +365,7 @@
 > (So for Charlemagne and Orlando,)
 >
 > 44 Duo sequutus est meus actentus aspectus,  
-> (Two lights followed my intent gaze,)
+> (Two my intent gaze followed,)
 
 - *Sic pro Karolo Magno et pro Orolando* keeps *così* and repeats *pro* just as the Italian repeats *per*. *Pro* takes the ablative singular in both phrases; here its force comes from the Italian and the preceding *ad nomen*: it marks the names at whose utterance the movement occurs, not persons on whose behalf something is done. *Karolo* retains the Italian *K*; *Orolando* differs in form from *Rolando*.
 - *Duo sequutus est meus actentus aspectus* keeps the Italian order, object–verb–subject. *Duo* is neuter accusative plural, with *lumina* understood; Latin supplies no separate equivalent for partitive *ne* in *due ne seguì*. *Meus actentus aspectus* is nominative singular, closely matching *lo mio attento sguardo* apart from the article; *actentus* is a spelling of *attentus*.
@@ -467,7 +467,7 @@
 > (So joyful, that her appearance)
 >
 > 57 Vincebat alios et ultimum solere.  
-> (Surpassed all others and her former beauty.)
+> (Surpassed the others and the last one.)
 
 - *Et vidi* directly renders *E vidi* with the 1st sg. perfect indicative active of *video*. *Suas luces* takes over *le sue luci*, retaining ‘lights’ for the eyes and omitting the article. *Suas* is feminine accusative plural in agreement with *luces*, but its possessor is Beatrice, not the subject of *vidi*: it follows Italian *sue* rather than the usual Classical reflexive use of *suus*.
 - *Tantum meras, tantum iucundas* keeps the repeated *tanto* as the adverb *tantum*, ‘so much’, modifying two feminine accusative plural adjectives that describe *luces*. *Meras* (from *merus*, ‘pure’) closely follows *mere*; *iucundas* renders *gioconde*.
@@ -622,7 +622,7 @@
 > (Now into D, now I, now L, in their shapes.)
 
 > 76 Sic intra lumen sancte creature  
-> (So within the lights the holy creatures)
+> (So within the light the holy creatures)
 >
 > 77 Volitando cantabant, et fiebant  
 > (Sang as they flew, and became)
@@ -671,13 +671,13 @@
 > (And they with you the cities and the kingdoms,)
 
 > 82 O diva Pegasea, que ingenia  
-> (O divine Pegasean Muse, through whom minds)
+> (O divine Pegasean, who minds)
 >
 > 83 Facis gloriosa, et reddis illa longeva,  
-> (Are made glorious and granted long life,)
+> (Make glorious, and render them long-lived,)
 >
 > 84 Et ipsa tecum civitates et regna,  
-> (And they with you grant life to cities and kingdoms,)
+> (And they with you the cities and kingdoms,)
 
 - *O diva Pegasea* keeps the invocation *O diva Peghasea*: *diva* is a vocative singular, ‘goddess’, and *Pegasea* its agreeing adjective. *Que* (classical *quae*, with *e* for *ae*) is feminine nominative singular: like *che*, it refers to the goddess addressed and is the subject of two second-person verbs.
 - *Ingenia facis gloriosa* preserves the order of *l'ingegni fai gloriosi*. *Ingenia* (acc. neut. pl. of *ingenium*) is the object, without an article, and *gloriosa* is its predicate adjective: ‘you make minds glorious’. *Facis* and *reddis* are second-person singular present active indicatives of *facio* and *reddo*. In *reddis illa longeva*, ‘you make them long-lived’, the independent pronoun *illa* (acc. neut. pl. of *ille*) takes the place of the pronoun attached to *rendili*; *longeva* is a second predicate adjective agreeing with *ingenia*.
@@ -792,7 +792,7 @@
 > (And I saw the other lights descend to where)
 >
 > 98 Erat culmen M, et ibi quietari  
-> (The M reached its peak, and there come to rest,)
+> (The summit of the M was, and there come to rest,)
 >
 > 99 Cantando, credo, bonum quod ad se illas movet.  
 > (Singing, I think, the Good that draws them to itself.)
@@ -835,10 +835,10 @@
 > (Just as the Sun that kindles them allotted them:)
 
 > 103 Resurgere apparuerunt inde pluries mille  
-> (From there seemed to rise more than a thousand)
+> (From there seemed to rise several times a thousand)
 >
 > 104 Luces, et ascendere aliqua satis aliqua modicum,  
-> (Lights, climbing some high, some low,)
+> (Lights, and to climb, some much, some little,)
 >
 > 105 Sicut Sol, qui eas accendit, illas sortitur:  
 > (As the Sun that kindles them assigns them;)
@@ -883,10 +883,10 @@
 > (That power which gives form throughout the nests.)
 
 > 109 Ille qui pinxit ibi non habet qui eum conducat,  
-> (The One who paints there has no guide,)
+> (He who painted there has no one to guide him,)
 >
 > 110 Sed ipse ducit, et ab ipso reminiscitur  
-> (But guides Himself; from Him is recalled)
+> (But he himself guides; from him is recalled)
 >
 > 111 Illa virtus que format per nidos.  
 > (That power which gives form to the nests.)
@@ -911,7 +911,7 @@
 > (The other blessed souls, who, content,)
 >
 > 113 Apparebat primo liliare se ad M,  
-> (Seemed at first to flower into the M,)
+> (Seemed at first to form itself into a lily at the M,)
 >
 > 114 Cum pauco motu sequuta est impressionem.  
 > (Followed the imprint with little movement.)

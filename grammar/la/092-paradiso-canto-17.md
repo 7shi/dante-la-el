@@ -38,7 +38,7 @@
 > (So was I, and so perceived)
 >
 > 5 Est a Beatrice, et a sancta lampade  
-> (Was I by Beatrice, and by the holy flame)
+> (Was he by Beatrice, and by the holy flame)
 >
 > 6 Que prius propter me mutaverat situm.  
 > (That earlier had changed its place for my sake.)
@@ -61,10 +61,10 @@
 > (So my lady: Send out the flame)
 >
 > 8 Cum tuo desiderio, michi dixit, ita quod exeat  
-> (Of your desire, she told me, so that it may emerge)
+> (With your desire, she told me, so that it may emerge)
 >
 > 9 Signata bene de interna stampna;  
-> (Clearly marked by the eternal seal;)
+> (Clearly marked by the inner seal;)
 
 - *Ex quo* renders connective *per che*, ‘wherefore’, with *quo* ablative neuter after *ex*. *Mea domina*, nominative singular like the subject *mia Donna*, precedes the direct speech; its verb of speaking is delayed until line 8.
 - *Micte foras vampam* follows *manda fuor la vampa* word for word. *Micte* is a spelling of *mitte* (2nd sg. present imperative active of *mitto*), with *ct* for *tt*; *foras* is the directional adverb ‘out’. *Vampam* gives Italian *vampa* a Latin accusative singular ending.
@@ -104,7 +104,7 @@
 > (O dear stone of mine, who rise so high,)
 
 > 13 O cara planta mea, que sic sursum ostendis,  
-> (O dear root of mine, who rise so high)
+> (O dear plant of mine, who show so far aloft)
 
 - *O cara planta mea* keeps the vocative, with *cara* before the noun and the possessive *mea* after it, all feminine singular. But *planta* ‘plant, stock’ points to a reading or interpretation like *piota* ‘stock’, not to the manuscript’s *pietra* ‘stone’.
 - *Que* (for *quae*) is nominative feminine singular: it refers back to the vocative *planta* but is the subject of *ostendis*. The verb is second person singular because the relative clause continues the direct address. *Sic* answers to *sì* and anticipates *quod* in line 14. Where *t’insusi* expresses upward movement in a reflexive verb, the Latin puts the direction in the adverb *sursum* and has no expressed reflexive object.
@@ -236,7 +236,7 @@
 > (Thus I spoke to that same light)
 >
 > 29 Que prius loquuta michi erat, et sicut voluit  
-> (That had spoken to me before; and, as was wished)
+> (That had spoken to me before; and, as wished)
 
 - *Sic dixi ego* reproduces even the order of *Così diss’io*. *Dixi* (1st sg. perf. ind. act. of *dico*) already marks the speaker, but Serravalle retains the explicit pronoun. *Ad illam lucem eamdem* follows *a quella luce stessa*: *ad* governs the accusative, and *eamdem* (fem. acc. sg. of *idem*, also written *eandem*) reinforces *illam*.
 - *Que* (for *quae*) is feminine nominative singular: its antecedent *lucem* is accusative, but the relative is the subject of *loquuta … erat*. *Prius* renders *pria*, and *michi* is again dative. *Loquuta*, a spelling of *locuta* (perf. participle of the deponent *loquor*), agrees with *que*; with *erat* it forms the 3rd sg. pluperfect indicative, passive in form but active in sense. The participle precedes the auxiliary, unlike *m’ avea parlato*.
@@ -245,7 +245,7 @@
 > (Of Beatrice, my desire was confessed.)
 
 > 30 Beatrix, fuit mea voluntas confessa.  
-> (By Beatrice, I made my desire known.)
+> (Beatrice, my desire was acknowledged.)
 
 - The clause beginning at the end of line 29, *et sicut voluit Beatrix*, keeps both *e come volle* and the delayed subject *Beatrice*. *Voluit* is 3rd sg. perf. ind. act. of *volo*; *Beatrix* is nominative. No object is expressed in either language.
 - *Fuit mea voluntas confessa* retains the order of *fu la mia vogla confessa*, omitting the article. *Confessa* is the feminine nominative singular participle of the deponent *confiteor*, here used with passive resultative sense, ‘acknowledged’, of the desire itself. *Fuit* is 3rd sg. perf. ind. of *sum*: Serravalle copies *fu* rather than using present *est* as the auxiliary of an ordinary Latin perfect.
@@ -300,7 +300,7 @@
 > (Contingency, which beyond the volume)
 >
 > 38 De la nostra materia non si stende,  
-> (Of your material world does not extend,)
+> (Of our material world does not extend,)
 >
 > 39 Tutta è dipincta nel conspecto eterno.  
 > (Is all depicted in the eternal sight.)
@@ -309,7 +309,7 @@
 > (Contingency, which beyond the book)
 >
 > 38 Nostre materie non extenditur,  
-> (Of your matter does not extend,)
+> (Of our matter does not extend,)
 >
 > 39 Tota est depicta in conspecto eterno.  
 > (Is all painted in the eternal sight.)
@@ -393,7 +393,7 @@
 > (This is willed, and this is already being sought,)
 
 > 49 Istud vult, et istud iam queritur,  
-> (This is willed, and this is already being sought,)
+> (He wills this, and this is already being sought,)
 
 - *Istud … et istud* keeps the repeated *questo … e questo*, but the two identical neuter singular forms have different functions. The first is accusative, the object of *vult* (3rd sg. pres. ind. act. of *volo*): ‘this he wills’, with no expressed subject. The second is nominative, the subject of *iam queritur*. Thus Serravalle does not render the two Italian *si* constructions alike.
 - *Iam* corresponds to *già*. *Queritur* here represents *quaeritur*, with medieval *e* for *ae*: it is the 3rd sg. pres. ind. pass. of *quaero*, ‘seek’, not the identically spelled form of deponent *queror*, ‘complain’.
@@ -479,7 +479,7 @@
 > (Another's bread, and how hard a road it is)
 >
 > 60 Descendere et ascendere per alienas scalas.  
-> (To go up and down another's stairs.)
+> (To go down and up another's stairs.)
 
 - *Tu probabis* (2nd sg. future indicative active of *probo*) follows *tu proverai*, here ‘you will find by experience’. The two clauses that follow give the objects of that experience. *Sicut* takes up *sì come* in the first, and *et quomodo* renders *e come* in the second. Both have the present indicative (*sapit*, *est*), following the Italian rather than the subjunctive usual in Classical Latin indirect questions.
 - *Sapit salem* renders *sa di sale*. *Sapit* (3rd sg. present indicative active of *sapio*) has the postposed subject *panis alienus*, ‘bread belonging to another’. *Salem* (acc. sg. of *sal*) expresses the taste directly, without a preposition. *Panis* has no article corresponding to *lo*, and the possessive adjective *alienus* agrees with *panis* where Italian uses invariable *altrui*.
@@ -519,7 +519,7 @@
 > (It will turn against you; but shortly afterward)
 
 > 64 Que tota ingrata, tota fatua et impia,  
-> (They, all ungrateful, all foolish and wicked,)
+> (Which, all ungrateful, all foolish and wicked,)
 >
 > 65 Fiet contra te; sed paulo prope  
 > (Will turn against you; but soon)
@@ -533,7 +533,7 @@
 > (It, not you, will have its temple red from it.)
 
 > 66 Ipsa, non tu, habebit rubeam genam.  
-> (They, not you, will blush.)
+> (It, not you, will have a red cheek.)
 
 - *Ipsa, non tu* keeps the emphatic contrast *Essa, non tu*: *ipsa* is nominative feminine singular, ‘it itself’, opposed to the nominative *tu*. *Habebit* (3rd sg. fut. ind. act. of *habeo*) renders *havrà*, but the Latin leaves the *ne* of *n’havrà*, ‘from it’, unexpressed.
 - *Rubeam genam* is the accusative object: *rubeam* agrees with *genam* (from *gena*, ‘cheek’). Serravalle substitutes the cheek for *la tempia*, ‘the temple’, and groups adjective and noun together, where *rossa la tempia* presents redness as the state in which the temple will be.
@@ -549,10 +549,10 @@
 > (To have made a party of yourself alone.)
 
 > 67 De sua bestialitate suus processus  
-> (Of their brutishness their conduct)
+> (Of its brutishness its conduct)
 >
 > 68 Faciet probationem, ita quod tibi erit pulchrum  
-> (Will give proof, so that you will be glad)
+> (Will give proof, so that it will be to your credit)
 >
 > 69 Fecisse tibi partem per te ipsum.  
 > (To have made for yourself a party of yourself alone.)
@@ -599,13 +599,13 @@
 > (That will come first which among others comes later.)
 
 > 73 Qui in te habebit ita benignum aspectum,  
-> (He will look on you so kindly)
+> (Who will have toward you so kind a regard)
 >
 > 74 Quod in dicere et facere, inter vos duos,  
-> (That between you two, in giving and asking,)
+> (That in saying and doing, between you two,)
 >
 > 75 Erit primum illud quod inter alios est magis tardum.  
-> (What is slower among others will come first.)
+> (That will be first which among others is slower.)
 
 - *Qui in te habebit ita benignum aspectum* resumes the same antecedent with another nominative *qui*. *Habebit* (third-person singular future active indicative of *habeo*) renders *avrà*, but follows rather than precedes *in te*. The preposition with the accusative marks the person toward whom the regard is directed. *Aspectum* (accusative singular of *aspectus*) renders *riguardo* as the object of ‘have’; *ita* qualifies *benignum*, as *sì* qualifies *benigno*.
 - *Ita … quod* ‘so … that’ reproduces *sì … che*. The result clause has *quod* and the future indicative *erit*, rather than the Classical consecutive construction with *ut* and the subjunctive. *In dicere et facere* uses two present active infinitives as nouns after a preposition, following vernacular syntax rather than using ablative gerunds. It also differs from this manuscript’s *del far e del chieder*: *dicere* ‘saying’ replaces asking and stands first, while *facere* ‘doing’ stands second.
@@ -625,7 +625,7 @@
 > (With him you will see one who was stamped,)
 >
 > 77 Nascendo, ita ab ista stella forti,  
-> (At birth, so strongly by this star)
+> (At birth, so by this powerful star)
 >
 > 78 Quod notabilia erunt opera sua.  
 > (That his deeds will be remarkable.)
@@ -695,13 +695,13 @@
 > (Will not be able to keep their tongues silent about them.)
 
 > 85 Sue magnificentie cognite  
-> (Recognition of his magnificence)
+> (His acts of magnificence, known)
 >
 > 86 Erunt adhuc ita, quod sui inimici  
 > (Will yet be such that his enemies)
 >
 > 87 Non poterunt de illis tenere linguas raucas.  
-> (Will not be able to keep silent about it.)
+> (Will not be able to keep their tongues hoarse about them.)
 
 - *Sue magnificentie cognite / erunt* preserves the suspension of *Le sue magnificentie cognoscute / saranno*. The first three words stand for *suae magnificentiae cognitae*, all nominative feminine plural: *magnificentie* is the subject and *cognite* the perfect passive participle of *cognosco*, agreeing with it. With *erunt* (3rd pl. fut. ind. of *sum*), the participle formally makes a future perfect passive; in context the emphasis is on the resulting state, ‘will be known’.
 - Translation note: The Latin translation's “Recognition of his magnificence” makes recognition the subject. The Latin subject is plural, ‘his acts of magnificence’; it is those acts that will be known.
@@ -813,10 +813,10 @@
 > (In that web whose warp I had set before it,)
 
 > 100 Postquam tacendo se monstravit expeditam  
-> (After, in silence, it showed itself ready,)
+> (After, by being silent, it showed itself done,)
 >
 > 101 Anima, sancta mictendi tramam  
-> (The holy soul, to put the weft)
+> (The holy soul, with putting the weft)
 >
 > 102 In illa tela quam sibi porrexi orditam,  
 > (Into the cloth whose warp I had given it,)
@@ -1025,7 +1025,7 @@
 > (Make all your vision manifest,)
 
 > 127 Sed nihilominus, remota omni verecundia,  
-> (Nevertheless, remove all falsehood)
+> (But nevertheless, all shame set aside)
 >
 > 128 Totam tuam visionem fac manifestam,  
 > (Make your whole vision known,)
@@ -1078,7 +1078,7 @@
 > (This cry of yours will be like the wind)
 >
 > 134 Qui altiores summitates magis percutit;  
-> (That strikes the highest towers hardest;)
+> (That strikes the higher summits more;)
 
 - *Iste tuus clamor* follows *Questo tuo grido* in word order: *iste* and the possessive *tuus* are masculine nominative singular, agreeing with *clamor*. For *sarà come 'l vento*, Serravalle writes *faciet sicut ventus* ‘will act as the wind does’: *faciet* (3rd sg. fut. ind. act. of *facio*) replaces the future of ‘be’ with a verb of action. *Ventus* is nominative after the comparative conjunction *sicut*; the Italian article has no Latin counterpart.
 - *Qui* (masc. nom. sg.) takes up *ventus* and is the subject of *percutit* (3rd sg. pres. ind. act. of *percutio*). Serravalle keeps the two comparisons of *le più alte torri più percuote* distinct: *altiores* is the comparative of *altus*, agreeing with *summitates* (acc. pl. of *summitas*), while the adverb *magis* modifies *percutit*. The Latin has ‘higher summits’ for the manuscript’s *le più alte torri* ‘the highest towers’.

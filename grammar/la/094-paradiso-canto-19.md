@@ -60,7 +60,7 @@
 > (And what I must now relate)
 >
 > 8 Non portavit vox unquam, nec scripsit incaustum,  
-> (Was never carried by a voice, nor written in ink,)
+> (No voice ever carried, nor did ink write,)
 >
 > 9 Nec fuit per fantasiam unquam comprehensum;  
 > (Nor ever grasped by imagination;)
@@ -172,7 +172,7 @@
 > (Whereupon I next: O everlasting flowers)
 >
 > 23 Dell'eterna letitia, che pur uno  
-> (Of eternal gladness, who yet as one)
+> (Of eternal gladness, who yet one)
 >
 > 24 Parer mi fate tutti vostri odori,  
 > (Make all your fragrances seem to me,)
@@ -181,7 +181,7 @@
 > (Then I, close by: O everlasting flowers)
 >
 > 23 Eterne letitie, qui solummodo unum  
-> (Of eternal joy, who as only one)
+> (Of eternal joy, who only one)
 >
 > 24 Apparere michi facitis omnes vestros odores,  
 > (Make all your fragrances appear to me,)
@@ -202,7 +202,7 @@
 > (Finding for it on earth no food at all.)
 
 > 25 Solvatis michi, spirando, grande ieiunium  
-> (By breathing, release me from the great hunger)
+> (May you release for me, breathing, the great fast)
 >
 > 26 Quod longo tempore tenuit me in fame,  
 > (That has kept me famished for so long,)
@@ -229,10 +229,10 @@
 > (I know well that if in the high kingdom of Heaven)
 >
 > 29 Divina iustitia facit suum speculum;  
-> (Divine justice makes itself a mirror,)
+> (Divine justice makes its mirror,)
 >
 > 30 Quod vestrum non apprehendit in velamine.  
-> (That your sight does not receive it through a veil.)
+> (That yours does not perceive it in a veil.)
 
 - *Bene scio ego* keeps the introductory adverb and the expressed pronoun of *Ben so io*, including the position of *ego* after *scio* (first-person singular present indicative active). Serravalle supplies *quod* ‘that’ immediately after the verb of knowing, before *si* introduces the condition. He then resumes *quod* after the condition, where the manuscript has *che*. The result is ‘I know that, if …, that …’: a finite content clause rather than the classical accusative and infinitive after *scio*.
 - *Si in celo alto regno* retains *se in cielo alto reame*, including this manuscript’s *alto*. *Celo* is the medieval spelling of *caelo*, ablative singular after locative *in*. *Alto regno* is likewise ablative singular: Serravalle treats the high realm as a location, not as an accusative object of *facit*.
@@ -256,7 +256,7 @@
 > (To listen; you know what this is,)
 >
 > 33 Dubium, quod est michi ieiunium tantum vetus.  
-> (The doubt that has kept me hungry so long.)
+> (The doubt that is for me so old a fast.)
 
 - *Scitis quomodo attentum ego me paro / ad auscultandum* follows *Sapete com’attento m’apparechio / ad ascoltar*. *Scitis* (second-person plural present indicative active of *scio*) introduces an indirect question with *quomodo* ‘how’. *Paro* (first-person singular present indicative active of *paro*) keeps the indicative of the Italian where classical Latin would ordinarily use the subjunctive in an indirect question. Serravalle adds the subject pronoun *ego* and separates the reflexive object *me* from the verb.
 - *Attentum* is an adjective, masculine accusative singular agreeing predicatively with *me*, not an adverb modifying *paro*: ‘how attentive I make myself’. The Italian has *attento* with the speaker as its referent. *Ad auscultandum* renders *ad ascoltar* by *ad* with the accusative gerund of *ausculto*, expressing the purpose of the preparation.
@@ -289,7 +289,7 @@
 - *Voluntatem monstrando, et faciendo se pulchrum* preserves the two Italian gerunds as ablative gerunds of manner, from *monstro* and *facio*. The accusative object *voluntatem* precedes its gerund just as *Vogla* precedes *mostrando*. In the second phrase the attached *-si* of *facendosi* becomes the separate accusative *se*, and *pulchrum* is a predicate adjective, masculine singular in agreement with *se*: ‘making itself beautiful’.
 
 > 37 Vid'io farsi quel segno, che di laude  
-> (I saw that emblem become, which of praises)
+> (I saw that emblem do likewise, which of praises)
 >
 > 38 De la divina gratia era contesto,  
 > (Of divine grace was woven,)
@@ -321,7 +321,7 @@
 > (Marked out so much hidden and manifest,)
 
 > 40 Postea incepit: Ille qui volvit sextum  
-> (Then it began: He who turned the sixth)
+> (Then it began: He who turned the compass)
 >
 > 41 Ad extremum mundi, et intra ipsum  
 > (To the farthest edge of the world, and within it)
@@ -417,7 +417,7 @@
 > (With which all things are filled,)
 
 > 52 Igitur vestra virtus, que convenit  
-> (Therefore your sight, which must)
+> (Therefore your faculty, which must)
 >
 > 53 Esse aliquis radiorum mentis  
 > (Be one of the rays of the Mind)
@@ -444,7 +444,7 @@
 > (Cannot by its nature be so powerful)
 >
 > 56 Quod suum principium non discernat  
-> (That it fails to discern its source)
+> (That its source does not discern)
 >
 > 57 Multo ulterius illo quod sibi apparet.  
 > (Far beyond what appears to it.)
@@ -485,7 +485,7 @@
 > (In the open sea it does not see it; and nonetheless)
 
 > 61 Qui[a] quamquam de prora videat fundum,  
-> (For though from shore it sees the bottom,)
+> (For though from the prow it sees the bottom,)
 >
 > 62 In pelago non videt, et nihilominus  
 > (In the open sea it cannot; yet)
@@ -517,7 +517,7 @@
 > (Light does not exist unless it comes from the clear)
 >
 > 65 Quod non turbatur unquam, imo est tenebra,  
-> (That is never clouded; otherwise it is darkness,)
+> (That is never clouded; rather it is darkness,)
 >
 > 66 Vel umbra carnis, vel suum venenum.  
 > (Or the shadow of the flesh, or its poison.)
@@ -660,13 +660,13 @@
 > (There would be wondrous cause for doubt.)
 
 > 82 Certe illi qui mecum se subtilizat,  
-> (Indeed, anyone who would reason subtly with me,)
+> (Surely for him who reasons subtly with me,)
 >
 > 83 Si Scriptura supra vos non esset,  
 > (If Scripture were not above you,)
 >
 > 84 Dubitandum esset et mirum.  
-> (Would have cause to doubt and wonder.)
+> (There would be cause for doubt, and a wonder.)
 
 - *Certe illi qui mecum se subtilizat* follows *Certo a colui che meco s’assottigla*. The adverb *certe* renders *certo*; the dative singular *illi* renders *a colui* without a preposition. *Illi* belongs with *dubitandum esset*, whereas *qui*, though it refers to the same person, is nominative as subject of *subtilizat*.
 - *Mecum* is *cum* with the ablative pronoun attached. *Se subtilizat* takes over the Italian reflexive construction: *subtilizat* (third-person singular present indicative active of medieval *subtilizare*) takes the accusative *se*, literally ‘makes himself subtle’.
@@ -769,7 +769,7 @@
 > (The blessed image, which its wings)
 >
 > 96 Michi impulerat ad tanta consilia.  
-> (Had stirred toward me at such questions.)
+> (Had moved for me toward such counsels.)
 
 - *Benedicta ymago* retains the delayed nominative *La benedetta ymagine*, the subject of *fuit facta* despite the intervening first-person clause. *Ymago* is a medieval spelling of *imago*; *benedicta*, the perfect passive participle of *benedico*, agrees with it. *Que* (for *quae*, with *e* for *ae*) is the nominative feminine singular relative, subject of *impulerat*; *alas* (acc. pl. of *ala*) retains *l'hali* as direct object.
 - Italian *movea sospinta da tanti consigli* combines an active imperfect with a passive participle: the image moved its wings, itself ‘impelled by so many counsels’. Latin *impulerat* (3rd sg. plup. ind. act. of *impello*) instead makes the impelling the image’s own action upon its wings. It adds *michi* (medieval *mihi*, dat. sg. of *ego*), marking the person concerned, and replaces the impelling cause *da tanti consigli* with *ad tanta consilia*, a goal or purpose. *Tanta* agrees with *consilia* (acc. neut. pl. of *consilium*) and expresses magnitude, ‘such great counsels’, rather than the number expressed by *tanti* here.
@@ -813,7 +813,7 @@
 > (Of the Holy Spirit, still in the sign)
 >
 > 102 Quod fecit Romanos mundo reverendos.  
-> (That made the Romans revered in the world.)
+> (That made the Romans revered by the world.)
 
 - *Postea secuta sunt illa lucentia incendia* preserves the sequence of *Poi seguitaro quei lucenti incendi*: adverb, verb, then subject. *Secuta sunt* is the 3rd pl. perfect indicative of deponent *sequor*, passive in form but active in sense, ‘followed on’. Its participle *secuta* agrees with *incendia* (nom. neut. pl. of *incendium*), as do the demonstrative *illa*, rendering *quei*, and *lucentia*, the present active participle of *luceo*, rendering *lucenti*.
 - *Spiritus Sancti* retains the dependent phrase *Dello Spirito Sancto* as a genitive without a preposition: *Spiritus* is genitive singular of fourth-declension *spiritus*, as the agreeing *Sancti* confirms. *Adhuc* renders *ancor*. In *in signum* Serravalle keeps the preposition of *nel segno* but uses the accusative *signum* where the static sense ‘still in the emblem’ would ordinarily call for the ablative *signo*.
@@ -951,10 +951,10 @@
 > (There will be seen the fraud which upon the Seine)
 >
 > 119 Inducit, falsificando monetam,  
-> (Is brought, by falsifying the coin,)
+> (Brings, by falsifying the coin,)
 >
 > 120 Ille qui morietur de ictu cotenne.  
-> (By him who will die from the blow of a boar's tusk.)
+> (He who will die from the blow of a boar's hide.)
 
 - *Ibi videbitur dolus* repeats the opening formula, now with an explicit subject, *dolus* (nom. masc. sg.), ‘deceit’. This is a substantive divergence: where the manuscript has *el duol*, ‘the grief’, the Latin makes what will be seen the fraud itself.
 - *Quem supra Sennam inducit* preserves the order of *che sopra Senna induce*. *Quem* (acc. masc. sg.) refers to *dolus* and is the direct object of *inducit* (3rd sg. pres. ind. act. of *induco*); *supra* takes the accusative *Sennam*. The subject of *inducit* is postponed to *ille* in line 120, as *Quei* is postponed in Italian.
@@ -1093,7 +1093,7 @@
 > (Of the uncle and brother, which so noble)
 >
 > 138 Nationem et duas coronas fecerunt bozzas.  
-> (A nation and two crowns have stained.)
+> (A nation and two crowns have made bastards.)
 
 - *Et apparebunt* (3rd pl. fut. ind. act. of *appareo*) renders *E parranno*. *Cuilibet* (dat. sg. of *quilibet*) replaces *a ciascun* with the dative of the person to whom something appears. The postponed subject *opera turpia* reproduces *l’opere sozze*: *opera* is the nominative neuter plural of *opus*, with *turpia* from *turpis* agreeing.
 - *Patrui et fratris* are genitive singulars depending on *opera*, for *Del barba e del fratel*. *Patruus* specifies a paternal uncle; *fratris* is from *frater*. *Que* (for *quae*) is nominative **neuter plural** here: Serravalle takes *che* to refer to the deeds, *opera*, not to the two men, who would require *qui*.
@@ -1118,7 +1118,7 @@
 > (Will be known there, and the one from Rascia,)
 >
 > 141 Qui male vidit conium Venetorum.  
-> (Who dealt falsely with the coin of Venice.)
+> (Who to his hurt saw the coin die of the Venetians.)
 
 - *Et ille de Portugallia et de Novergia* follows *E quel di Portogallo e di Novergia* even in expressing the demonstrative only once. *Ille* is masculine nominative singular, used substantivally, ‘the one’; a second *ille* is understood before *de Novergia*. Both place-names are ablative after *de*, which reproduces Italian *di* rather than converting the names to adjectives.
 - *Ibi cognoscentur* keeps *lì* in front of the verb. *Cognoscentur* (3rd pl. future indicative passive of *cognosco*) renders Italian passive *si conosceranno* by a passive ending; the plural takes in both subjects. *Et ille de Rascia* then adds a third subject after the verb, preserving the position of *e quel di Rascia*.
@@ -1141,7 +1141,7 @@
 > (Be mistreated any longer! And blessed be Navarre,)
 >
 > 144 Si se armaret de monte qui illam fasciat!  
-> (If it arms itself with the mountains that enclose it!)
+> (If it were to arm itself with the mountain that girds it!)
 
 - For *O beata Ungharia* Serravalle writes *Et beatam Ungariam*: he replaces the exclamatory *O* with a connective and marks the exclamation by the accusative. *Beatam* agrees with *Ungariam* (both fem. acc. sg.); there is no expressed verb. *Et beatam Navarram* repeats the construction for *E beata Navarra*.
 - *Si non se permictit / plus male duci* closely follows *se non si lasc[i]a / più malmenare*. *Permictit* is the 3rd singular present indicative active of *permitto*, with medieval *-ct-* for *-tt-*. The reflexive accusative *se* is the understood subject of *duci* (present passive infinitive of *duco*): ‘if she does not allow herself to be badly led any longer’. Where Italian uses the active infinitive *malmenare* after reflexive *lasciarsi*, Latin makes the passive relation explicit and breaks the lexical verb into *male* and *duci*. Adverbial *plus* keeps the position and temporal force of *più* under negation.

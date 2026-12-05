@@ -42,7 +42,7 @@
 > (Enliven the heavens with such brightness)
 >
 > 6 Quod aeris superant omnem compositionem:  
-> (That they surpass every constellation of the air;)
+> (That they surpass every formation of the air;)
 
 - *Quindecim stellas* specifies what the reader is to imagine, taking up the object of *ymaginetur* after the intervening clauses. *Quindecim*, like *quindici*, is indeclinable; *stellas* is accusative plural. In *que in diversis plagis*, *que* is medieval *quae* (simple *e* for *ae*), nominative feminine plural: its antecedent is *stellas*, but its own case marks it as the subject of *avivant*. *In* with the ablative plural *diversis plagis* follows the locative phrase *’n diverse plage*.
 - *Celum avivant de tanto sereno* preserves the order of *El ciel avvivan di tanto sereno*. *Celum* (Classical *caelum*) is the neuter accusative singular object, not the subject. *Avivant*, 3rd pl. present indicative active of medieval *avivare*, takes over the Italian verb with a single *v* where *avvivan* has *vv*. The Italian *di* phrase is likewise carried over as *de* with the ablative *tanto sereno*, ‘with such brightness’, rather than a bare ablative of means.
@@ -60,10 +60,10 @@
 > (So that at the turning of the pole it does not vanish;)
 
 > 7 Ymaginetur illum currum cui sinus  
-> (Imagine the Wain, whose enclosure)
+> (Let him imagine that Wain for which the bosom)
 >
 > 8 Sufficit nostri celi et nocte et die,  
-> (Suffices for our heaven by night and day,)
+> (Of our heaven suffices by night and day,)
 >
 > 9 Ita quod ad volutionem themonis non deficit:  
 > (So that it never fails as its pole revolves;)
@@ -129,7 +129,7 @@
 > (And the one to have its rays toward the other,)
 
 > 16 Et unum habere radios suos in alio,  
-> (And let one send its rays into the other,)
+> (And let one have its rays in the other,)
 
 - *Et unum habere radios suos in alio* continues the infinitival construction under *ymaginetur*. *Unum* is the neuter accusative singular subject of *habere* (present active infinitive of *habeo*); it means ‘one [sign]’, not an indefinite article. *Radios suos* is the accusative plural object, with the possessive referring back to *unum*.
 - Serravalle moves *ver l'altro* from before *haver* to the end of the clause and changes its construction: *in alio*, with the ablative neuter singular of *alius*, locates the rays ‘in the other’, rather than directing them ‘toward the other’.
@@ -145,7 +145,7 @@
 > (And let both revolve in such a way)
 >
 > 18 Quod unum iret ad primum et aliud ad sequens:  
-> (That one goes first and the other follows;)
+> (That one would go toward the first and the other toward what follows;)
 
 - *Et ambo gyrari* renders *Et amendue girarsi*. *Ambo* is neuter accusative plural, ‘both [signs]’, the subject of *gyrari*, present passive infinitive of *gyro*. As with *incipitur* in line 11, a Latin passive renders an Italian verb with *si*: ‘to be turned’ here has the sense ‘to revolve’.
 - *Per modum, quod* closely follows *per maniera, che*. *Per* governs accusative *modum*; *quod* introduces a clause of result, where Classical Latin would more usually have *ut*. Here *quod* is a conjunction, not a relative pronoun.
@@ -162,7 +162,7 @@
 > (That circled the point where I was;)
 
 > 19 Et habebit quasi umbram vere  
-> (And you will have something like the shadow of a true)
+> (And he will have something like the shadow of a true)
 >
 > 20 Constellationis, et duplicis coree,  
 > (Constellation and a double dance,)
@@ -373,14 +373,14 @@
 > (And therefore you marvel at what I said above,)
 
 > 46 Et postmodum respicis illud quod ego dixi superius,  
-> (And so you wonder at what I said above,)
+> (And afterward you look back at what I said above,)
 
 - *Et postmodum* gives a temporal connection, ‘and afterward’, where *e però* gives a consequence. *Respicis*, second-person singular present indicative active of *respicio*, means ‘you look back at’ or ‘you consider’, rather than *ammiri*. It takes the direct object *illud* in place of *a quel*.
 - *Quod ego dixi superius* follows *ch’io dissi suso*. Here *quod* is a neuter accusative singular relative pronoun, the object of *dixi*, with *illud* as antecedent. *Ego* retains the explicit *io*; *dixi* is the first-person singular perfect indicative active of *dico*, and *superius* is a comparative adverb referring to an earlier point in the discourse.
 - Translation note: The Latin translation’s “And so you wonder at” gives the sense of the Italian, not of *et postmodum respicis*, ‘and afterward you look back at’.
 
 > 47 Quando narrai che non ebbe 'l secondo,  
-> (When I recounted that no second had)
+> (When I recounted that it had no second)
 >
 > 48 El ben che ne la quinta luce è chiuso.  
 > (The good that is enclosed in the fifth light.)
@@ -433,7 +433,7 @@
 > (Which our Lord, loving, brings forth;)
 
 > 52 Quidquid moritur et quidquid non potest mori  
-> (All that does not die and all that can die)
+> (Whatever dies and whatever cannot die)
 >
 > 53 Non est nisi splendor illius ydee  
 > (Is only a radiance of that Idea)
@@ -457,13 +457,13 @@
 > (From it, nor from the love that makes a third in them,)
 
 > 55 Quia illa viva lux que se meat  
-> (For that true light which flows)
+> (For that living light which flows)
 >
 > 56 A suo lucente, [que] non dividitur  
 > (From its source, never divided)
 >
 > 57 Ab eo, nec ab amore suo qui intreatur,  
-> (From him or from his Love entwined in him,)
+> (From him, nor from his love which is made a third,)
 
 - *Quia* renders causal *chè* and introduces a clause whose main verb, *adunat*, is delayed until line 58. Its subject is *illa viva lux*, all feminine nominative singular. *Illa* renders *quella*, but *viva*, ‘living’, corresponds to a different reading or understanding from the given *vera*, ‘true’.
 - Translation note: The translation of the Latin calls *viva lux* “true light”; that renders the Italian *vera luce*. The Latin says ‘living light’.
@@ -644,10 +644,10 @@
 > (All perfection is attained there.)
 
 > 79 Ideo si calidi amoris clara visio  
-> (Yet if the clear vision of warm love)
+> (Therefore if the clear vision of warm love)
 >
 > 80 A prima virtute disponit et signat,  
-> (Of the first power disposes and stamps it,)
+> (From the first power disposes and stamps,)
 >
 > 81 Tota perfectio ibi acquiritur.  
 > (All perfection is attained there.)
@@ -744,7 +744,7 @@
 > (Think who he was, and what moved him)
 >
 > 93 Quando fuit dictum: Pete ad impetrandum.  
-> (When he was told, Ask, to make his request.)
+> (When he was told, Ask, to obtain.)
 
 - *Cogita* (2nd sg. pres. imper. act. of *cogito*) renders *Pensa* and governs both an indirect question, *quis erat*, and a noun phrase, *et causam*. *Quis* is nominative singular; *erat* (3rd sg. imperf. ind. of *sum*) follows the indicative *era* where Classical indirect question syntax would normally have the subjunctive *esset*. *Causam* is accusative singular, without the article of *la cagion*.
 - *Que ipsum movit* follows *che 'l mosse*. *Que* is medieval spelling for *quae*: feminine singular from its antecedent *causam*, but nominative because it is the subject of *movit*. *Ipsum* is masculine accusative singular of *ipse*, used as the personal object ‘him’ for the Italian clitic *'l*. *Movit* (3rd sg. perf. ind. act. of *moveo*) matches *mosse*.
@@ -792,10 +792,10 @@
 > (Not to learn how many there are)
 >
 > 98 Motores superiores, et si necesse  
-> (Of the movers above, or whether the necessary)
+> (Of the movers above, and whether the necessary)
 >
 > 99 Cum contingenti unquam necesse fecerunt;  
-> (With the contingent ever makes a necessity;)
+> (With the contingent ever made a necessity;)
 
 - *Non propter scire* closely imitates *non per saper*. *Scire* is the present active infinitive of *scio*, used substantivally after *propter*; Latin would more ordinarily express the purpose by a gerund construction or an *ut* clause. *Numerum* is the accusative object of *scire*.
 - *Numerum in quo sunt motores superiores* preserves the construction of *lo numero in che enno li motor di quassù*, ‘the number in which the movers are’. *Quo* is the ablative masculine singular relative after *in*, referring to *numerum*. *Sunt*, third plural present indicative of *sum*, precedes its nominative plural subject *motores*. The comparative adjective *superiores* agrees with *motores*, replacing the local phrase *di quassù*.
@@ -807,7 +807,7 @@
 > (Not whether one may grant a first motion to exist,)
 
 > 100 Non si est dare primum [motum] esse,  
-> (Not whether one can grant that there was a first motion,)
+> (Not whether one can grant that a first motion exists,)
 
 - *Non si est dare primum [motum] esse* takes over the manuscript’s already Latin wording, with *[motum]* bracketed in the Latin as given. *Si* again means ‘whether’. Impersonal *est* with the present active infinitive *dare* means ‘it is possible to grant’; *dare* in turn introduces an accusative and infinitive. *Primum [motum]* is the accusative masculine singular subject of *esse*, the present infinitive of *sum*: ‘to grant a first motion to exist’.
 - Translation note: The translation of the Latin introduces a past tense in “there was a first motion”; *esse* expresses existence, not anterior existence.
@@ -843,7 +843,7 @@
 > (At which the arrow of my intent strikes.)
 
 > 104 Regalis prudentia est et illud videre addiscas,  
-> (Royal prudence it is, and you will learn that seeing)
+> (Royal prudence it is, and may you learn that seeing)
 >
 > 105 In quod strale mee condictionis percutit.  
 > (At which my argument's arrow aims.)
@@ -919,10 +919,10 @@
 > (Toward both yes and no in what you do not see;)
 
 > 113 Ut faciat te moveri lente, sicut homo lapsus,  
-> (To make you move slowly, like a weary man,)
+> (To make you move slowly, like a man who has slipped,)
 >
 > 114 Et ad ita et ad non, que tu non vides.  
-> (Toward yes or no when you cannot see;)
+> (Toward yes and toward no, which you do not see;)
 
 - *Ut faciat* turns *per farti* from a purpose infinitive into a purpose clause with the third-person singular present active subjunctive of *facio*. *Te moveri* retains the causative construction: *te* is the person made to move and the accusative subject of *moveri*, present passive infinitive of *moveo*. Where Italian has *muover lento*, Latin uses the passive in the sense ‘be set in motion’ and the adverb *lente*, ‘slowly’, rather than an adjective describing the person.
 - *Sicut homo lapsus* follows *com'huom lasso* in construction but not in its final word. *Lapsus* is the masculine nominative singular perfect participle of the deponent *labor*, ‘slip, fall’; it agrees with *homo* and has active meaning.
@@ -943,7 +943,7 @@
 > (For he is the very lowest among fools)
 >
 > 116 Qui sine distinctione affirmat et negat,  
-> (Who affirms or denies without distinction,)
+> (Who affirms and denies without distinction,)
 >
 > 117 Sic in uno sicut in alio passu;  
 > (As much at one turn as at the other;)
@@ -1038,10 +1038,10 @@
 > (So did Sabellius and Arius, and those fools)
 >
 > 128 Qui fuerunt sicut ensis ad Scripturas  
-> (Who were like swords against Scripture,)
+> (Who were like a sword to the Scriptures,)
 >
 > 129 In reddendo tortuosos rectos vultus.  
-> (Twisting straight meanings into crooked ones.)
+> (In rendering straight faces crooked.)
 
 - *Sic fecit* closely matches *Sì fe’*: *sic* is the adverb ‘thus’, and *fecit* is 3rd sg. perfect indicative active of *facio*. As in the Italian, the verb precedes a compound subject and is singular in agreement with its first member, *Sabellius*. *Arrius* follows without the Italian *et* before it; *et illi stulti* keeps *e quelli stolti*, with demonstrative *illi* and substantivized adjective *stulti* both nominative masculine plural.
 - *Qui fuerunt* renders *Che furon*: the relative is nominative masculine plural, and *fuerunt* is 3rd pl. perfect indicative of *sum*. *Sicut ensis* retains the comparison *come spade* but changes the plural noun to nominative singular *ensis*, ‘a sword’. *Ad Scripturas* follows *alle Scripture* with a preposition and the accusative plural of *Scriptura*, marking that toward which the comparison is directed.
