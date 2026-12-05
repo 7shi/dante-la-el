@@ -52,7 +52,7 @@
 > (But a vision appeared, which held)
 >
 > 8 Sè a me tanto streto per vedersi,  
-> (Me so closely to itself to be seen,)
+> (Itself so close to me to be seen,)
 
 > 7 Sed visio apparuit, que retinuit  
 > (But a vision appeared and held)
@@ -183,13 +183,13 @@
 > (Who, smiling, burned in her holy eyes.)
 
 > 22 Et non vidi ibi, et cucurri cum ipsis anterius  
-> (But seeing nothing there, I turned them forward,)
+> (And I saw nothing there, and ran forward with them,)
 >
 > 23 Retro in lumine dulcis duxisse,  
 > (Back toward the light of the sweet guide,)
 >
 > 24 Que subridendo ardebat in oculis sanctis.  
-> (Who smiled, her holy eyes aflame.)
+> (Who, smiling, burned in the holy eyes.)
 
 - *Et non vidi ibi* follows *E nulla vidi* but changes the negative object *nulla* to the adverb *non*, leaves the object unexpressed, and adds the place adverb *ibi*, ‘there’. *Vidi* is the 1st sg. perfect indicative active of *video*.
 - *Et cucurri cum ipsis anterius* changes the construction of *e ritorsili avanti*. Instead of turning the eyes as a direct object (*-li*), the speaker ‘ran with them’: *cucurri* is the 1st sg. perfect indicative active of *curro*, and *ipsis* is an ablative plural after *cum*, referring to *oculos*. The comparative adverb *anterius* gives the forward direction of *avanti*.
@@ -286,7 +286,7 @@
 > (To speak, turned and began,)
 >
 > 36 Quasi sicut homo quem nimia voluntas provocat:  
-> (Like someone overcome by too great a desire:)
+> (Almost like a man whom too great a desire urges on:)
 
 - *Et ego ad umbram* follows *Et io all'hombra*: the subject pronoun remains explicit, and *ad* with accusative *umbram* marks the direction of *direxi me*. As in the Italian, the description of the shade intervenes before this verb.
 - In *que michi apparebat magis vaga*, *que* (for *quae*) is nominative feminine singular, referring to *umbram* but taking its case from its role as subject of *apparebat* (third-person singular imperfect indicative active of *appareo*). The supplied dative *michi* (medieval spelling of *mihi*) makes explicit to whom the shade *parea*. *Magis vaga* reproduces *più vaga* with an adverb of degree and a predicate adjective; *vaga* takes its sense ‘eager’ from the Italian.
@@ -357,7 +357,7 @@
 > (Our charity closes no doors)
 >
 > 44 Iuste voluntati, sicut illa  
-> (To a just request, like the one)
+> (To a just wish, like the one)
 >
 > 45 Que vult similem sibi totam suam curiam.  
 > (Who wills her whole court to be like herself.)
@@ -430,7 +430,7 @@
 > (Our affections, which are kindled)
 >
 > 53 Solum in complacentia Spiritus Sancti,  
-> (Only by the joy of the Holy Spirit,)
+> (Only in the good pleasure of the Holy Spirit,)
 >
 > 54 Letitiam habent de suo ordine informati.  
 > (Rejoice, shaped by its order.)
@@ -483,7 +483,7 @@
 > (Of yours something divine, I know not what, shines forth,)
 >
 > 60 Quod vos transmutat a primis conceptibus.  
-> (Transforming you from your former selves.)
+> (Which transforms you from the first conceptions.)
 
 - *Unde ego ad eam* follows *Ond’io a lei* even in leaving the verb of speaking unexpressed. *Ego* is the nominative speaker; *ad eam* marks the person addressed with *ad* and the accusative rather than a dative.
 - *In mirabilibus aspectibus vestris* reproduces *Ne’mirabili aspecti vostri*, including the delayed possessive. *In* takes the ablative of place; *mirabilibus* and *vestris* agree with *aspectibus* (abl. pl. of fourth-declension *aspectus*). There is no Latin equivalent of the article in *ne’*.
@@ -532,7 +532,7 @@
 > (Do you desire a higher place,)
 >
 > 66 Ut plus videatis, et ut fiatis magis amici?  
-> (To see more or to be more loved?)
+> (To see more, and to become closer friends?)
 
 - *Sed dic michi* separates *dimmi* into *dic* (2nd sg. pres. act. imperative of *dico*) and the dative recipient *michi*. *Vos qui estis hic felices* follows *voi, che sete qui felici*: *qui* is nominative plural, and *estis* (2nd pl. pres. ind. of *sum*) takes its person from the addressed *vos*. *Felices* is a nominative plural predicate adjective.
 - *Desideratis vos* repeats *vos* after the verb just as *desiderate voi* repeats the initial *voi*. *Desideratis* is 2nd pl. pres. ind. act. of *desidero*; no interrogative particle is added. *Altiorem locum* is its accusative singular object: the comparative of *altus* replaces *più alto* and retains its position before the noun.
@@ -576,7 +576,7 @@
 > (Only what we have, and makes us thirst for nothing else.)
 
 > 70 Frater, nostram caritatem quietat  
-> (Brother, what quiets our will is)
+> (Brother, what quiets our charity is)
 >
 > 71 Virtus caritatis, que facit nos velle  
 > (The virtue of charity, which makes us desire)
@@ -648,10 +648,10 @@
 > (Rather, essential to this blessed life is)
 >
 > 80 Tenere [se] intra divinam voluntatem,  
-> (Remaining within the divine will,)
+> (To keep oneself within the divine will,)
 >
 > 81 Quia una efficiuntur nostre voluntates et ipse.  
-> (So that our wills become one with it.)
+> (Because our wills and it are made one.)
 
 - *Imo* (also spelled *immo*) renders the corrective *anzi*. *Est formale ad istud beatum esse* closely follows *è formale ad esto beato esse*: *formale* is the neuter singular predicate adjective, ‘of the essence’, and *ad* introduces that to which it is essential. After *ad*, the infinitive *esse* is treated as a neuter noun, ‘being’, with *istud beatum* in the accusative singular.
 - *Tenere [se]*, ‘to keep [oneself]’, is the infinitive phrase serving as subject of *est formale*; the bracketed accusative supplies the reflexive expressed by *-si* in *tenersi*. *Intra* governs the accusative *divinam voluntatem*, replacing Italian *dentro a* with a single preposition.
@@ -671,13 +671,13 @@
 > (As it does the king who moves us to will his will;)
 
 > 82 Et sicut nos sumus de lumine in lumen  
-> (And as we are from sphere to sphere,)
+> (And as we are from light to light,)
 >
 > 83 Per istud regnum, omnibus regnum placet,  
 > (Throughout this realm, the realm pleases us all,)
 >
 > 84 Sicut regi qui in sua voluntate nos involvit;  
-> (As it pleases the King, who makes us will as he wills.)
+> (As to the King, who enfolds us in his will.)
 
 - *Et sicut nos sumus* renders *Sì che, come noi siam*: *et* connects the sentence to what precedes, without reproducing the consequence expressed by *sì che*; *sicut* takes up *come*. The subject pronoun *nos* is explicit as in Italian; *sumus* is the first-person plural present indicative of *sum*.
 - *De lumine in lumen* keeps the directional construction of *di sogla in sogla* but changes the noun: *lumen* is ‘light’, not ‘threshold’. The two forms are ablative singular after *de*, marking the starting point, and accusative singular after *in*, marking the destination. *Per istud regnum* follows *per questo regno*, with the demonstrative *istud* agreeing with *regnum* in the neuter accusative singular after *per*.
@@ -900,7 +900,7 @@
 > (Understands of herself what I say of myself:)
 
 > 109 Et ille alius splendor, qui tibi se monstrat  
-> (And that other brightness you see,)
+> (And that other brightness, which shows itself to you,)
 >
 > 110 A mea dextra parte, et qui accenditur  
 > (To my right, and which is kindled)
@@ -909,7 +909,7 @@
 > (By all the light of our sphere,)
 >
 > 112 Quidquid dico de me, intellige de ipso:  
-> (Understands of herself what I say of me:)
+> (Whatever I say of myself, understand of it:)
 
 - *Et ille alius splendor* reproduces *E quell’altro splendor*: *ille* ‘that’ and *alius* ‘other’ are both nominative masculine singular with *splendor*. The whole phrase is a detached nominative introducing the topic; it is taken up again in 112 by *de ipso*, not made the subject of a main verb.
 - *Qui tibi se monstrat a mea dextra parte* follows *che ti si mostra da la mia dextra parte*. *Qui* is the nominative masculine singular subject of *monstrat* (3rd sg. present indicative active of *monstro*); *tibi* is the dative of the person to whom the splendor shows itself, and *se* is the reflexive accusative object. *A* with the ablative feminine singular *mea dextra parte* denotes position, ‘on my right side’, not movement away.
@@ -1025,7 +1025,7 @@
 > (As it could, after losing her)
 >
 > 126 Volvit se ad signum maioris desiderii,  
-> (Turned toward the object of its greatest desire,)
+> (Turned toward the sign of greater desire,)
 >
 > 127 Et ad Beatricem totam se convertit;  
 > (And turned wholly to Beatrice;)
@@ -1046,7 +1046,7 @@
 > (But she flashed brightly in my gaze,)
 >
 > 129 Ita, quod a principio oculus meus non sustulit;  
-> (So much so that at first my eyes could not endure it.)
+> (So much so that at first my eye could not endure it.)
 
 - *Sed illa* closely follows *ma quella*, with the feminine nominative demonstrative now the subject. *Fulgoravit*, third-person singular perfect active indicative of *fulgoro* ‘flash’, retains the stem of *fulgorò*. *In meo aspectu* follows *nel mio sguardo* with *in* and the ablative; *aspectu* is the ablative singular of fourth-declension *aspectus*.
 - *Ita, quod* reproduces the correlation *sì, che* ‘so … that’. This is a result clause: where Classical Latin would normally use *ut* with the subjunctive, Serravalle uses *quod* with indicative *sustulit*. *A principio* ‘at first’ renders *da prima* with *a* and the ablative.

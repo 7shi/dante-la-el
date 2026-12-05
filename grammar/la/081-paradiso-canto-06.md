@@ -12,10 +12,10 @@
 > (Behind the ancient one who took Lavinia,)
 
 > 1 Postquam Constantinus aquilam vertit  
-> (Post Constantine turned the eagle)
+> (After Constantine turned the eagle)
 >
 > 2 Contra cursum celi, quod ipsam sequutum est  
-> (Against the course of heaven, which it followed)
+> (Against the course of heaven, which followed it)
 >
 > 3 Retro antiquum qui Lavinam accepit,  
 > (Behind that ancient one who took Lavinia,)
@@ -90,7 +90,7 @@
 > (From within the laws drew out the excessive and the vain:)
 
 > 11 Qui, propter velle de divino amore quem sentio,  
-> (Who, by the will of the first Love I feel,)
+> (Who, by the will of divine Love that I feel,)
 >
 > 12 Ex legibus traxi nimium et vanum:  
 > (Removed the excess and the useless from the laws;)
@@ -163,7 +163,7 @@
 > (I now see clearly, as you see)
 >
 > 21 Omnem contradictionem falsam et veram.  
-> (That every contradiction has one truth and one falsehood.)
+> (That every contradiction is false and true.)
 
 - *Ego ei credidi* preserves the emphatic subject and pronoun-before-verb order of *Io li credetti*. *Credidi* is the first-person singular perfect active indicative of *credo*; the person believed is in the dative, *ei* (singular of *is*), corresponding to *li*.
 - *Et id quod in sua fide erat* follows *e ciò che ’n suo’fede era*. *Id* is the neuter singular accusative object of the postponed *video*; *quod* is a relative pronoun, neuter singular like *id* but nominative as subject of *erat* (third-person singular imperfect indicative of *sum*). *In sua fide* has the ablative singular. *Sua* follows the Italian possessive in referring to Agapitus, although he is not the grammatical subject of this relative clause; a nonreflexive *eius* would make that reference explicit.
@@ -213,10 +213,10 @@
 > (That it was a sign that I should rest.)
 
 > 26 Cui dextera celi fuit ita coniuncta,  
-> (Whom Heaven's right hand so favored)
+> (To whom the right hand of heaven was so joined)
 >
 > 27 Quod signum fuit quod ego deberem quiescere.  
-> (That this was a sign I should lay them aside.)
+> (That it was a sign that I should rest.)
 
 - *Cui* is dative singular of the relative pronoun *qui*, with *Bellisario* as antecedent: ‘to whom … was joined’. The subject is *dextera*, nominative singular, with *manus* understood, as in Italian *la dextra*. *Celi* is genitive singular of *celum* (Classical *caelum*), replacing *del ciel*; the spelling has *e* for *ae*.
 - *Fuit ita coniuncta* closely reproduces *fu sì congiunta*. *Coniuncta* is the perfect passive participle of *coniungo*, feminine nominative singular agreeing with *dextera*. With *fuit* (third-person singular perfect indicative of *sum*) it describes the resulting state, ‘was joined’; *ita* marks its degree and points forward to *quod*.
@@ -285,7 +285,7 @@
 > (When Pallas died to give it a kingdom.)
 
 > 34 Vide quanta virtus ipsum fecit dignum  
-> (See how many virtues made it worthy)
+> (See how great a virtue made it worthy)
 >
 > 35 Reverentia; et incepit ab eo tempore  
 > (Of reverence; and it began at the time)
@@ -454,7 +454,7 @@
 > (To bring the world back to its serene order,)
 >
 > 57 Cesar de Roma volens ipsum tulit:  
-> (Caesar took it by Rome's will;)
+> (Caesar, willing, took it from Rome;)
 
 - *Postmodum* renders *Poi*. In *prope tempus quo*, ‘near the time at which’, *prope* governs the accusative *tempus*, while *quo* is ablative of time, a more explicit link to its antecedent than Italian *che*.
 - *Totum celum voluit reducere* follows *tutt’ el ciel volle ridurre* across the line break. *Totum celum* is neuter nominative singular, the subject of *voluit* (third-person singular perfect indicative active of *volo*); *celum* is the medieval spelling of *caelum*. The present active infinitive *reducere* takes *mundum* as its object. In *ad suum modum serenum*, both adjectives agree with accusative *modum*; the reflexive possessive *suum* refers to *celum*, the subject that wills the action.
@@ -472,13 +472,13 @@
 > (And every valley from which the Rhône is filled.)
 
 > 58 Et id quod fecit a Varro usque ad Renum,  
-> (And what he did from the Var to the Rhine)
+> (And what it did from the Var to the Rhine)
 >
 > 59 Ysarum vidit et Eram, et vidit Sennam,  
-> (Was seen by the Isère and Arar, and was seen by the Seine,)
+> (Saw the Isère and the Arar, and saw the Seine,)
 >
 > 60 Et omnem vallem unde Rodanus est plenus.  
-> (And every valley filled by the Rhône.)
+> (And every valley from which the Rhône is full.)
 
 - *Et id quod fecit* closely follows *E quel che fe’*: the neuter demonstrative *id* is the antecedent of relative *quod*, the accusative object of *fecit* (third-person singular perfect indicative active of *facio*). *A Varro usque ad Renum* expands *da Varo infino a Reno* into a pair marking the limits: *a* with the ablative, *usque ad* with the accusative. *Varro* doubles the *r* of *Varo*; *Renum* lacks the *h* of *Rhenum*.
 - The word order disguises a reversal of construction. In Italian, *quel che fe’* is what *Isara*, *Arar*, *Senna*, and *ogni valle* saw. Serravalle keeps both occurrences of *vide* as *vidit* (third-person singular perfect indicative **active** of *video*), but gives the names accusative endings: *Ysarum*, *Eram* (for Italian *Arar*), *Sennam*. He continues with the unmistakable accusative *omnem vallem*. As inflected, the Latin makes *id quod fecit* the subject of *vidit* and the places its objects.
@@ -496,10 +496,10 @@
 > (That neither tongue nor pen could follow it.)
 
 > 61 Illud quod fecit postquam exivit de Ravenna,  
-> (What he did after leaving Ravenna)
+> (What it did after leaving Ravenna)
 >
 > 62 Et saltavit Rubiconem, fuit talis volatus  
-> (And crossing the Rubicon was such a flight)
+> (And leaped the Rubicon, was such a flight)
 >
 > 63 Quod illum non sequeretur lingua nec penna.  
 > (That neither tongue nor pen could follow it.)
@@ -547,7 +547,7 @@
 > (Antandros and the Simois, from which it had moved,)
 >
 > 68 Revidit, et ubi Hector cubat,  
-> (He saw again, and the place where Hector lies,)
+> (It saw again, and the place where Hector lies,)
 
 - *Antandrum et Simeonta* retains the order of *Antandro e Simeonta*: both names are accusative objects of *revidit*, withheld, like *Rivide*, until the next line. *Antandrum* is the accusative singular of *Antandrus*; *Simeonta* retains the Greek accusative ending *-a* of the river name.
 - *Unde se movit* closely follows *onde si mosse*: *unde* is a relative adverb of source, ‘from where’, and *se* is the reflexive accusative object of *movit* (3rd sg. perfect indicative active of *moveo*). The perfect denotes an action prior to the seeing, without a Latin pluperfect.
@@ -558,7 +558,7 @@
 > (And ill for Ptolemy it then shook itself:)
 
 > 69 Et male pro Ptholomeo postea se excussit:  
-> (Then he shook himself cruelly over Ptolemy;)
+> (And ill for Ptolemy afterward it shook itself;)
 
 - *Et male pro Ptholomeo postea se excussit* follows *E mal per Ptholomeo poscia si scosse* almost word for word. *Male* is adverbial; with *pro Ptholomeo* it marks whose interests suffer, ‘to Ptolemy’s cost’. *Pro* takes the ablative *Ptholomeo* (from *Ptholomeus*, retaining the spelling *Pth-* of the Italian).
 - *Postea* retains the position of *poscia*. *Excussit* (3rd sg. perfect indicative active of *excutio*, ‘shake off, shake out’) takes reflexive *se* to reproduce *si scosse*.
@@ -580,7 +580,7 @@
 > (Where it heard the Pompeian trumpet.)
 
 > 71 Unde se volvit in nostrum occidentem,  
-> (Then it turned toward your West,)
+> (From there it turned toward our West,)
 >
 > 72 Ubi sentiebat pompeianam tubam.  
 > (Where it heard Pompey's trumpet.)
@@ -633,7 +633,7 @@
 > (Who, fleeing before it, by the serpent)
 >
 > 78 Mortem apprehendit subitam et atram.  
-> (Met a sudden, bitter death.)
+> (Met a sudden, dark death.)
 
 - *Que* is medieval *quae*, with *e* for *ae*: a feminine nominative singular relative pronoun referring to *Cleopatra* and serving as subject of *apprehendit*. It thus makes explicit the agreement not marked in Italian *Che*.
 - *Fugiendo ante ipsum* follows *fuggendoli innanzi*. *Fugiendo* is the ablative gerund of *fugio*, used circumstantially for an action simultaneous with that of the relative clause. Where Italian has the pronominal clitic *-li* with adverbial *innanzi*, Latin has the preposition *ante* governing accusative singular *ipsum*, used as a third-person pronoun.
@@ -695,7 +695,7 @@
 > (Becomes in appearance small and dim,)
 
 > 85 Efficitur in apparentia aliquantulum obscurum,  
-> (Seems little and dim,)
+> (Becomes in appearance somewhat dim,)
 
 - *Efficitur* (3rd sg. present indicative passive of *efficio*) has the inchoative sense ‘becomes’, rendering *doventa*. *In apparentia* retains *in apparenza* as a prepositional phrase with the ablative. But *aliquantulum obscurum* has no conjunction corresponding to *e*: *aliquantulum* is adverbial, ‘somewhat’, modifying the predicate adjective *obscurum*, neuter singular in agreement with the subject introduced by *quidquid*.
 - Translation note: The Latin translation’s “Seems little and dim” treats *aliquantulum* and *obscurum* as two predicates, as in the Italian *poco e scuro*. The Latin says ‘becomes in appearance somewhat dim’.
@@ -725,10 +725,10 @@
 > (The glory of exacting vengeance for its wrath.)
 
 > 88 Quia divina iustitia que in me spirat  
-> (For the living justice that inspires me)
+> (For the divine justice that breathes in me)
 >
 > 89 Concessit, in manu ad illud quod dico,  
-> (Granted it, in the hand of the one I name,)
+> (Granted, in the hand to that which I say,)
 >
 > 90 Gloriam faciendi vindictam de sua ira.  
 > (The glory of avenging its anger.)
@@ -902,7 +902,7 @@
 > (For their father's fault; let no one think)
 >
 > 111 Quod Deus transmutet arma propter sua lilia.  
-> (God will change his arms for their lilies.)
+> (That God will change the arms on account of his lilies.)
 
 - *Multoties* is a single adverb for *spesse fiate*, and *iam* retains *già*. *Planxerunt filii* keeps the order of *pianser li figli*: *planxerunt* is the 3rd pl. perfect indicative active of *plango*, here used without an object, and *filii* is its nominative plural subject. *Propter culpam patris* renders causal *per la colpa del padre* with *propter* and the accusative, followed by the possessive genitive *patris* (from *pater*).
 - *Et non credatur* renders *e non si creda* with an impersonal passive: *credatur* is the 3rd sg. present passive subjunctive of *credo*, used jussively, ‘let it not be believed’. *Quod Deus transmutet* follows *che Dio transmuti* with a finite content clause after the verb of believing, where Classical Latin would ordinarily use an accusative and infinitive. *Deus* is therefore nominative, and *transmutet* is the 3rd sg. present active subjunctive of *transmuto*.
@@ -968,7 +968,7 @@
 > (Yet in measuring our rewards)
 >
 > 119 Quia meritum, est pars nostre letitie,  
-> (Against our merit lies part of our joy,)
+> (Because merit, is part of our joy,)
 >
 > 120 Quia non videmus eos maiores nec minores.  
 > (For we see them neither less nor greater.)
@@ -988,7 +988,7 @@
 > (Ever twisted toward any iniquity.)
 
 > 121 Inde addul[c]escit divina iustitia  
-> (Hence living justice sweetens)
+> (Hence divine justice sweetens)
 >
 > 122 In nobis affectum ita, quod non potest  
 > (Our affections so that they cannot)
@@ -1144,7 +1144,7 @@
 > (And if the world knew the heart he had,)
 >
 > 141 Mendicando suam vitam ad frustum ad frustum,  
-> (Begging his life from door to door,)
+> (Begging his life morsel by morsel,)
 
 - *Et si mundus sciret* closely follows *E se’l mondo sapesse*: *mundus* is nominative singular with no article, and *sciret* (3rd sg. imperf. subj. act. of *scio*) matches the imperfect subjunctive *sapesse* in the condition.
 - *Cor quod ipse habuit* renders *’l cuor ch’egli ebbe*. *Cor* (acc. neut. sg. of *cor, cordis*) is the object of *sciret*, again without an article. *Quod* is a relative pronoun, accusative neuter singular: it agrees with *cor* and is the object of *habuit* (3rd sg. perf. ind. act. of *habeo*). The relative keeps the indicative of *ebbe*. *Ipse* (nom. masc. sg.) supplies an overt subject corresponding to *egli*, rather than leaving the subject implicit in *habuit*.

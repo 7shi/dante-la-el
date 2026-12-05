@@ -88,7 +88,7 @@
 > (Was on my face, and with it my question,)
 >
 > 12 Multo plus calidum, quam propter sermonem distinctum.  
-> (Far clearer than distinct speech could make it.)
+> (Much hotter than through distinct speech.)
 
 - *Ego tacebam* again renders *io mi tacea* by the expressed subject and a simple imperfect without *mi*. *Meum desiderium depictum* follows *'l mio desir dipincto*, without the article. *Depictum* is the perfect passive participle of *depingo*, nominative neuter singular agreeing with *desiderium*; it belongs with the delayed *erat*, ‘was painted’.
 - *Michi erat in visu* preserves the order of *m'era nel viso*. *Michi* is the medieval spelling of *mihi*, dative singular of *ego*; the dative identifies the person whose face it is. *In* governs *visu*, ablative singular of the fourth-declension noun *visus*: the sense ‘face’ follows Italian *viso* rather than the usual Latin sense ‘sight’ or ‘appearance’.
@@ -206,7 +206,7 @@
 > (Prick equally; so first)
 >
 > 27 Tractabo illam que plus habet fellis.  
-> (I shall discuss the one with the sharper sting.)
+> (I shall treat the one that has more gall.)
 
 - *Iste sunt questiones* follows *Queste son question* in order and construction. *Iste* (classical *istae*, nom. fem. pl. of *iste*) is the demonstrative subject; *questiones* (classical *quaestiones*, nom. pl. of *quaestio*) is the predicate noun. *Sunt* is the 3rd pl. present indicative of *sum*.
 - *Que in tuo velle pungunt equaliter* keeps the order of *che nel tuo velle punctano equalmente*. *Que* (classical *quae*) is nom. fem. pl., subject of *pungunt* (3rd pl. pres. ind. act. of *pungo*). Latin retains the image of pricking and the substantival infinitive *velle* ‘to will’, used here as ‘will’. The infinitive is indeclinable, but *tuo* shows the ablative construction after *in*. *Equaliter* (classical *aequaliter*) is an adverb modifying *pungunt*.
@@ -224,7 +224,7 @@
 > (Whichever you choose, I say, not even Mary,)
 
 > 28 De Seraphim ille qui plus deificatur,  
-> (Of the Seraphim, he who is most divine,)
+> (Of the Seraphim, he who is most deified,)
 >
 > 29 Moyses, Samuel, et ille Ioannes,  
 > (Moses, Samuel, and that John)
@@ -494,10 +494,10 @@
 > (This principle, misunderstood, has twisted)
 >
 > 62 Iam totum mundum quasi, ita quod Iovem,  
-> (By now almost the whole world, so that to Jupiter,)
+> (By now almost the whole world, so that Jupiter,)
 >
 > 63 Mercurium et Martem ad adorandum transcucurrit.  
-> (Mercury, and Mars it ran in worship.)
+> (Mercury, and Mars it ran to worship.)
 
 - *Istud principium male intellectum* keeps the order of *Questo principio male inteso*. The demonstrative *istud* and the perfect passive participle *intellectum* (from *intellego*) agree with *principium*, the neuter nominative singular subject; *male* modifies the participle.
 - *Torsit* (3rd sg. perfect indicative active of *torqueo*) matches *torse* in tense and in its figurative use of ‘turn’ or ‘twist’. Its object, *totum mundum*, follows in the next line, with no equivalent for the article in *tutto 'l mondo*. *Iam* renders *già*, and *quasi* ‘almost’ retains its position after the phrase it qualifies.
@@ -614,7 +614,7 @@
 > (Though violence twist it a thousand times;)
 
 > 77 Sed facit sicut natura facit in igne,  
-> (But acts as fire naturally does,)
+> (But acts as nature acts in fire,)
 >
 > 78 Si millies violentia illum torqueat;  
 > (Though violence twist it a thousand times;)
@@ -664,7 +664,7 @@
 > (If their will had been whole,)
 >
 > 83 Sicut que tenuit Laurentium in crata,  
-> (Like the one Lawrence held upon the gridiron,)
+> (Like the one that held Lawrence upon the gridiron,)
 >
 > 84 Et que fecit Mutium sue manui severum,  
 > (And the one that made Mucius severe toward his hand,)
@@ -737,7 +737,7 @@
 > (Before your eyes, so that alone)
 >
 > 93 De illo non exires, prius esses lapsus.  
-> (You could not get past it before growing weary.)
+> (You would not get out of it; sooner would you have slipped.)
 
 - *Sed nunc tibi obiicitur unus alius passus* keeps the order of *Ma hor ti s’attraversa un altro passo* but changes the reflexive construction to a passive: *obiicitur* (3rd sg. pres. ind. pass. of *obicio*) means ‘is put in the way of’, with *tibi* as the dative. The postponed subject *passus* takes over the sense of *passo*, a passage presenting a difficulty. *Unus* and *alius* are both masculine nominative singular with *passus*; *unus* reproduces the article in *un altro* rather than insisting on the number ‘one’.
 - *Ante oculos* renders *dinanzi agli occhi* with *ante* governing the accusative plural. Where Italian has *passo … tal, che*, with *tal* qualifying the noun, Latin uses the adverbial correlation *ita, quod*, ‘in such a way that’. This consecutive *quod* follows Italian *che* where Classical Latin would ordinarily use *ut*.
@@ -779,7 +779,7 @@
 > (And then you could hear from Piccarda)
 >
 > 98 Quod affectio veli Constantiam tenuit,  
-> (That Constance kept her affection for the veil,)
+> (That affection for the veil held Constance,)
 
 - *Et postmodum potuisti a Piccarda audire* keeps the order of *E poi potesti da Piccarda udire*, including the placement of the source between the governing verb and its infinitive. *Potuisti* (2nd sg. perfect indicative of *possum*) takes *audire*, present active infinitive of *audio*; *a Piccarda* is *a* with the ablative, ‘from Piccarda’.
 - *Quod* again introduces reported content with a finite indicative, here after *audire*. Serravalle keeps the order of *l’affection del vel Costanza tenne*, but his case endings settle the relation between the nouns: *affectio* is nominative singular, the subject of *tenuit* (3rd sg. perfect indicative active of *teneo*), and *Constantiam* is its accusative object. *Veli* is the genitive singular of *velum*, dependent on *affectio* and denoting the object of the affection.
@@ -901,10 +901,10 @@
 > (So when Piccarda speaks of this,)
 >
 > 113 De voluntate soluta intelligit, et ego  
-> (She means qualified will, while I mean)
+> (She means the unbound will, and I)
 >
 > 114 De alia, ita quod verum dicimus simul.  
-> (The other kind; thus together we tell the truth.)
+> (The other, so that together we tell the truth.)
 
 - *Ergo* gives inferential *però*, ‘therefore’. In the temporal clause *quando Piccarda illud exprimit*, the order is unchanged: *illud* (neut. acc. sg. of *ille*) is the object of *exprimit* (3rd sg. pres. ind. act. of *exprimo*). The demonstrative shifts from *questo*, ‘this’, to *illud*, ‘that’; *exprimit* closely matches *spreme* in its figurative use, ‘expresses’.
 - *De voluntate soluta intelligit* retains the fronted *de*-phrase of *de la vogla absoluta intende*. *De* takes the ablative, and *intelligit* (3rd sg. pres. ind. act. of *intellego*) follows Italian *intende* in the sense ‘means, is speaking of’. *Soluta* (fem. abl. sg. of the perfect passive participle of *solvo*) varies the earlier *absoluta* where the Italian repeats it: the will is ‘unbound’, not qualified.
@@ -970,7 +970,7 @@
 > (My affection is not so deep)
 >
 > 122 Que sufficiat ad reddendum vobis gratiam pro gratia;  
-> (That it suffices to repay you with gratitude for gratitude;)
+> (That it suffices to render you grace for grace;)
 
 - *Non est affectio mea tantum profunda* follows the order of *Non è l’affection mia sì profonda*, omitting the article. *Affectio* is nominative singular, *mea* agrees with it, and *profunda* is a predicate adjective after *est*. *Tantum* is adverbial, ‘to such a degree’; it does not agree with *affectio*.
 - *Que sufficiat* renders *Che basti* as a relative clause of result: *que* is medieval *quae* (*e* for *ae*), nominative feminine singular referring to *affectio* and subject of *sufficiat* (3rd sg. present subjunctive active of *sufficio*), ‘such as to suffice’.
@@ -1053,7 +1053,7 @@
 > (Beside the truth, doubt; and it has a nature)
 >
 > 132 Que ad summum impulit nos de colle in collem.  
-> (That drives us from height to height toward the summit.)
+> (That to the summit has driven us from hill to hill.)
 
 - *Nascitur ab illo* renders *Nasce per quello*: *nascitur* is 3rd sg. present indicative of the deponent *nascor*, passive in form but meaning ‘springs’ or ‘is born’. *Ab illo* (abl. sg. of *ille* after *ab*) presents *quello* as the source, ‘from that’. Both texts delay the subject until the next line.
 - *Ad instar rampolli* follows *a guisa di rampollo*. *Instar* is an indeclinable neuter noun; *ad instar* takes a genitive of comparison, ‘in the likeness of’. *Rampolli* is the Italian *rampollo* taken over with a Latin second-declension genitive singular ending.

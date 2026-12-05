@@ -155,13 +155,13 @@
 > (Most conformed, and the one he most prizes,)
 
 > 19 Maius bonum, quod Deus ex sua largitate  
-> (The greatest gift that God, in His bounty,)
+> (The greater good that God, in His bounty,)
 >
 > 20 Fecerit creando, et sue bonitati  
-> (Gave in creation, and to His goodness)
+> (Made in creating, and to His goodness)
 >
 > 21 Magis conforme, et illud quod magis appretiat,  
-> (Most conformed, and that which He prizes most highly,)
+> (More conformed, and that which He prizes more,)
 
 - *Maius bonum* replaces *El maggior dono*: *bonum* is a substantivized neuter adjective, ‘a good’, not the noun for a gift. *Maius*, the neuter comparative of *magnus*, agrees with it in the nominative singular; like Italian *maggior* with the article, it has superlative force here. The whole phrase awaits its verb *fuit* in line 22.
 - *Quod Deus ex sua largitate fecerit creando* follows the Italian relative clause across the line break. *Quod* is the accusative neuter singular relative pronoun, referring to *bonum* and serving as object of *fecerit*; *Deus* is the nominative subject. *Ex sua largitate* renders *per sua larghezza* as source, ‘out of his bounty’, with the reflexive possessive referring to *Deus*.
@@ -256,7 +256,7 @@
 > (With ill-gotten goods you wish to do good work.)
 
 > 32 Si credis bene uti illo quod abstulisti,  
-> (If you think you can use well what you offered,)
+> (If you think you can use well what you took away,)
 >
 > 33 De male ablatis vis facere bonum laborem.  
 > (You would make good work from what was wrongly taken.)
@@ -528,7 +528,7 @@
 > (Be faithful, and not crooked in doing so,)
 >
 > 66 Sicut Iepte ad suam primam manciam;  
-> (As Jephthah was with his first victory;)
+> (As Jephthah was with his first offering;)
 
 - *Sitis fideles* renders *Siate fedeli* by a jussive subjunctive: *sitis* is the 2nd pl. pres. subj. of *sum*, with *fideles* nominative plural as its predicate. Serravalle omits *et* and leaves *non bieci* as a second predicate of *sitis*. *Bieci* is the Italian masculine plural adjective carried over rather than translated.
 - *Ad hoc faciendum* closely reproduces *a ciò far*. Where Italian has an infinitive with an object, Latin has *ad* with accusative neuter singular *hoc* and the agreeing gerundive *faciendum* (from *facio*): ‘for the doing of this’.
@@ -567,13 +567,13 @@
 > (Who heard tell of such a rite.)
 
 > 70 Unde planxit Effigenia suum pulchrum vultum,  
-> (Because Iphigenia wept for her fair face,)
+> (Whence Iphigenia wept for her fair face,)
 >
 > 71 Et fecit de ipso plangere stultos et sapientes,  
 > (And made foolish and wise alike weep over it)
 >
 > 72 Qui audierunt loqui de tam placibili vultu.  
-> (When they heard tell of so fair a face.)
+> (Who heard tell of so fair a face.)
 
 - *Unde planxit Effigenia suum pulchrum vultum* closely follows *Onde pianse Ephygenia el suo bel volto*, including the verb before the subject. *Unde* is connective, ‘whence, as a result of which’. *Planxit* (3rd sg. perf. ind. act. of *plango*) takes *vultum* as its direct object, ‘lamented her face’. The reflexive possessive *suum* refers to the subject *Effigenia* but agrees with masculine accusative *vultum*, as does *pulchrum*.
 - Translation note: The Latin translation’s “because” reverses the connection: *unde* introduces what resulted from the preceding action, not its cause.
@@ -618,7 +618,7 @@
 > (And the shepherd of the Church who guides you;)
 
 > 76 Habetis vetus et novum Testamentum,  
-> (You have the New and the Old Testament,)
+> (You have the Old and the New Testament,)
 >
 > 77 Et pastorem Ecclesie qui vos ducit;  
 > (And the Church's shepherd to guide you;)
@@ -673,7 +673,7 @@
 > (Of its mother, and, simple and playful,)
 >
 > 84 Secummet suam pacem pugnat.  
-> (Fights itself for its own pleasure.)
+> (With itself fights its own peace.)
 
 - *Non faciatis* renders the plural prohibition *Non fate* with *non* and the 2nd pl. pres. subj. act. of *facio*. *Sicut agnus* makes the comparison in *co'l'agnel* explicit: *sicut* means ‘as’, and *agnus* is nominative, the subject of the action taken as the comparison.
 - *Qui dimictit lac sue matris* keeps the order of *che lassa el lacte de la sua madre*. *Qui* (masc. nom. sg.) refers to *agnus* and is subject of *dimictit* (3rd sg. pres. ind. act. of *dimitto*, written with *ct* for *tt*); *lac* is its neuter accusative singular object. *Sue matris* replaces the Italian prepositional phrase with a possessive genitive: *sue* (for *suae*) agrees with *matris* (gen. sg. of *mater*) and refers the mother back to the lamb.
@@ -717,13 +717,13 @@
 > (Which already had a new question before it.)
 
 > 88 Sua taciturnitas et transmutare similitudinem  
-> (Her silence and changed appearance)
+> (Her silence and changing appearance)
 >
 > 89 Posuerunt silentium meo cupido ingenio,  
 > (Silenced my eager mind,)
 >
 > 90 Quod iam novas questiones habebat ante.  
-> (Which already had another question before it.)
+> (Which already had new questions before it.)
 
 - *Sua taciturnitas et transmutare similitudinem* are the two subjects of *posuerunt*. For the substantival infinitive *lo suo tacer*, Serravalle uses the noun *taciturnitas* (nom. sg.), with the agreeing possessive *sua*; for *transmutar*, he keeps the present active infinitive *transmutare*, used as a noun. *Similitudinem* (acc. sg. of *similitudo*) is its direct object: ‘to change appearance’.
 - Translation note: The translation of the Latin gives “changed appearance” as though *similitudinem* were qualified by a participle. *Transmutare similitudinem* names the act of changing her appearance, not the appearance once changed.
@@ -766,10 +766,10 @@
 > (There I saw my lady so joyful)
 >
 > 95 Statim quod in lumine illius se misit,  
-> (As soon as she entered the light of that heaven,)
+> (As soon as she entered the light of that one,)
 >
 > 96 Et lucidior de ea fuit factus ille planeta.  
-> (That the planet grew brighter from her.)
+> (And that planet was made brighter by her.)
 
 - *Ibi dominam meam vidi ego ita letam* keeps *Quivi la donna mia vidi sì lieta* in much the same order, but supplies the nominative subject *ego* after *vidi* (1st sg. perf. ind. act. of *video*). *Dominam meam* is the accusative object; *letam* (for *laetam*) agrees with it as a predicate, ‘I saw my lady so joyful’. *Ita* renders the degree adverb *sì*.
 - *Statim quod* functions as a temporal conjunction, ‘as soon as’, making the time relation of *Come* explicit. *Se misit* (3rd sg. perf. ind. act. of *mitto*, with reflexive accusative *se*) closely follows *si mise*. *In lumine* has the ablative, construing the light as the place where she put herself rather than using the accusative of motion into it. *Illius*, genitive singular of *ille*, stands for *di quel ciel* without an expressed noun for *ciel*.
@@ -938,7 +938,7 @@
 > (Of eternal triumph is granted by grace)
 >
 > 117 Priusquam militia derelinquatur,  
-> (Before the army's service is over,)
+> (Before military service is left behind,)
 
 - *O bene nate* reproduces *O bene nato* as a vocative. *Nate* is the masculine singular vocative of *natus*, the perfect participle of the deponent *nascor*, ‘be born’; *bene* qualifies it. *Cui*, dative singular of the relative pronoun, takes up the person addressed and renders *a cui* without a preposition.
 - *Videre tronos triumphi eternalis concedit gratia* keeps even the delayed subject of *veder li troni del triumpho eternal concede gratia*. *Gratia* is nominative, and *concedit* is third-person singular present indicative active of *concedo*. What grace grants is expressed by the present active infinitive *videre*, whose object is *tronos* (accusative plural; *tr-* for *thr-* in *thronos*). *Triumphi eternalis* replaces *del triumpho eternal* with a genitive singular noun and agreeing adjective; *eternalis* has medieval *e* for *ae*.

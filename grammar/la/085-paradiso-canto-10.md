@@ -35,13 +35,13 @@
 > (Without a taste of him one who gazes on this.)
 
 > 4 Quantum per mentem vel per locum gyratur  
-> (Whatever revolves through mind or space)
+> (Whatever revolves through mind or through place)
 >
 > 5 Cum tanto ordine fecit, quod esse non potest  
-> (He made in such order that it cannot exist)
+> (He made with such order that there cannot be)
 >
 > 6 Sine gustu illius qui talia intuetur.  
-> (Without tasting of him who contemplates it.)
+> (Without a taste of him one who beholds such things.)
 
 - *Quantum per mentem vel per locum gyratur* keeps *Quanto … si gira* as a relative expression without a stated antecedent: *quantum* is neuter singular, ‘all that’, and the whole expression supplies the object of *fecit*. Within it, *quantum* is the subject of *gyratur* (3rd sg. pres. ind. pass. of *gyro*), whose passive form renders the Italian pronominal verb.
 - Serravalle repeats *per* with two accusatives where the manuscript has *per mente e per ochio*, but changes *e* to the disjunctive *vel* and gives *locum* ‘place, space’ for *ochio* ‘eye’. The Latin thus contrasts mind with space, not mind with an organ of sight.
@@ -66,7 +66,7 @@
 > (With me your sight, straight toward the other region)
 >
 > 9 Ubi unus motus et alter percutitur;  
-> (Where one motion strikes against the other;)
+> (Where one motion and the other is struck;)
 
 - *Eleva igitur, lector, ad altas rotas* follows *Leva dunque, o lector, all’alte ruote* almost word for word. *Eleva* is the 2nd sg. pres. imperative active of *elevo*; *igitur* takes its customary position after the first word. The vocative singular *lector* needs no particle corresponding to *o*. *Ad* takes the accusative plural *altas rotas* to mark direction.
 - *Mecum vistam* preserves the postponement of the object in *Meco la vista*. *Mecum* is the ablative pronoun with *cum* attached; *vistam* is the accusative singular of medieval *vista*, taking over the Italian noun rather than using *visum*, the accusative of *visus*. The article has no separate equivalent.
@@ -84,7 +84,7 @@
 > (So much that his eye never leaves it.)
 
 > 10 Et ibi incipias procari artem  
-> (And there begin to contemplate the craft)
+> (And there begin to court the craft)
 >
 > 11 Illius fabri, qui intra se illam amat  
 > (Of that Maker who loves it within himself)
@@ -132,7 +132,7 @@
 > (And almost every potency down here dead.)
 
 > 16 Quia si strata ipsorum non esset tortuosa,  
-> (And if their path were not winding,)
+> (For if their path were not winding,)
 >
 > 17 Multa virtus in celo esset in vanum,  
 > (Much power in heaven would be wasted,)
@@ -155,7 +155,7 @@
 > (Both above and below in the order of the world.)
 
 > 19 Et si a recto plus vel minus longinqua  
-> (And if from the straight line nearer or farther)
+> (And if from the straight line farther or less far)
 >
 > 20 Esset divisio, multum esset defectuosum  
 > (Were its departure, much would be lacking,)
@@ -182,7 +182,7 @@
 > (Now remain, reader, at your desk,)
 >
 > 23 Retro cogitando id quod prelibatur,  
-> (Thinking back over what has been offered,)
+> (Thinking back on what is foretasted,)
 >
 > 24 Si vis esse letus primitus quam fessus.  
 > (If you would be glad before you tire.)
@@ -254,10 +254,10 @@
 > (With that region recalled above)
 >
 > 32 Coniunctus, rotabatur per speras  
-> (Joined, revolved through the spirals)
+> (Joined, revolved through the spheres)
 >
 > 33 In quibus magis cito omnis hora se presentat:  
-> (In which each hour returns most swiftly:)
+> (In which each hour presents itself sooner:)
 
 - *Cum illa parte* keeps *con quella parte*: *illa* and *parte* are feminine ablative singular after *cum*. The phrase depends not on *mensurat* but on the delayed *coniunctus* ‘joined’. The intervening *que* (for *quae*) refers to *parte* but is nominative as the subject of its own clause. *Sursum* renders *su*; *reamentatur* (3rd sg. present indicative passive) models its stem on *rammenta* and renders *si rammenta* by a passive ending, ‘is recalled’.
 - *Coniunctus*, the perfect passive participle of *coniungo*, is masculine nominative singular, agreeing back across the relative clause with *minister*, just as *Congiunto* agrees with *ministro*. *Rotabatur* (3rd sg. imperfect indicative passive of *roto*) gives *si girava* a middle sense, ‘was turning’. *Per speras* retains *per* with an accusative of the course traversed, but *speras* is the medieval spelling of *sphaeras*, accusative plural of *sphaera*, not the Latin word for *spire*.
@@ -306,7 +306,7 @@
 > (To pass so suddenly from good to better)
 >
 > 39 In tantum quod suus actus per tempus non sporgitur,  
-> (To such a degree that her act unfolds beyond time,)
+> (To such a degree that her act does not extend over time,)
 
 - *Et Beatrix illa* changes the opening *O Beatrice, quella*: instead of the vocative introduced by *O*, Serravalle has the connective *et* and a nominative, *Beatrix*, with the demonstrative *illa* in apposition. Beatrice can thus serve as the subject of the exclamation in line 40.
 - *Que percipitur* renders *che si scorge* by a passive, ‘who is perceived’. *Que* is *quae* (nom. fem. sg.), subject of *percipitur* (3rd sg. pres. ind. pass. of *percipio*). *De bono in melius ita subito* closely follows *di bene in meglo sì subitamente*: *de* takes the ablative of the substantivized neuter *bonum*, and directional *in* the accusative of the neuter comparative *melius*. No Latin verb of passing is expressed; the movement is implicit in ‘from … to …’. *Ita* marks the degree of the adverb *subito*.
@@ -355,7 +355,7 @@
 > (But it can be believed, and let one long to see it.)
 
 > 45 Sed credi potest, et videri desideretur.  
-> (Yet it may be believed, and longed for in sight.)
+> (Yet it can be believed, and let it be desired to be seen.)
 
 - *Sed credi potest* renders *Ma creder puossi* by shifting the passive expression onto the dependent infinitive: *credi* is the pres. pass. infinitive of *credo*, and *potest* the 3rd sg. pres. ind. of *possum*, ‘it can be believed’. *Et videri desideretur* likewise recasts *e di veder si brami*: the Italian active infinitive with *di* becomes the bare pres. pass. infinitive *videri* of *video*, dependent on *desideretur* (3rd sg. pres. subj. pass. of *desidero*). The independent subjunctive expresses a wish, not a second possibility governed by *potest*.
 - Translation note: The translation of the Latin, “and longed for in sight,” misses both the infinitive and the wish: ‘and let it be desired that it be seen’.
@@ -395,7 +395,7 @@
 > (Showing how he breathes forth and how he begets.)
 
 > 49 Talis erat hic quarta familia  
-> (Such was there the fourth family)
+> (Such was here the fourth family)
 >
 > 50 Alti Patris, qui semper illam satiat,  
 > (Of the exalted Father, who always nourishes it,)
@@ -450,7 +450,7 @@
 > (For devotion and for surrendering itself to God,)
 >
 > 57 Cum omni sua gratuitate tantum festinum,  
-> (With all its grateful joy, so quickly,)
+> (With all its grateful joy, so eager,)
 >
 > 58 Sicut ad illa verba me feci ego;  
 > (As I became at those words;)
@@ -492,7 +492,7 @@
 > (Nor was she displeased, but smiled at it,)
 >
 > 62 Quia splendor oculorum suorum ridentium  
-> (And the radiance of her smiling eyes)
+> (Because the radiance of her smiling eyes)
 >
 > 63 Meam mentem unitam in plures res divisit.  
 > (Divided my unified mind among many things.)
@@ -566,7 +566,7 @@
 > (There are many precious, beautiful jewels,)
 >
 > 72 Tantum, quod non possunt trahi de regno;  
-> (So many that they cannot be drawn from that realm;)
+> (So much, that they cannot be drawn from the realm;)
 
 - *In curia celi* keeps the order of *Ne la corte del ciel*: *in* takes the ablative singular *curia* for location, and *celi* is the genitive singular of *celum* (Classical *caelum*, genitive *caeli*). *Unde ego revenio* closely follows *ond’io rivegno*, retaining even the explicit subject *ego*; *unde* means ‘from which place’, and *revenio* is first-person singular present indicative active of *revenire*.
 - *Reperiuntur* (third-person plural present indicative passive of *reperio*) renders *Si trova*. Where the Italian has a singular verb before *molte gioie*, the Latin passive agrees in the plural with its following subject. *Gioie* is taken over from the Italian and treated as a feminine nominative plural; *multe*, *care*, and *pulchre* agree with it (Classical endings *-ae*). *Care et pulchre* preserves the order and coordination of *care e belle*.
@@ -589,10 +589,10 @@
 > (Let him expect tidings thence from the mute.)
 
 > 74 Qui sibi non immictit pennas ita, quod ille sursum volet,  
-> (Those who do not grow wings in such a way that they fly up there)
+> (Whoever does not put wings on himself so that he flies up there)
 >
 > 75 A muto expectentur inde nova.  
-> (May wait for news from there from the mute.)
+> (From the mute let news from there be expected.)
 
 - *Qui* is a masculine nominative singular relative used without an antecedent, ‘whoever’, like *Chi*. For the single verb *s’impenna*, *sibi non immictit pennas* gives a verb with an object and a reflexive dative: ‘does not put wings on himself’. *Pennas* is accusative plural of *penna*; *immictit* is a medieval spelling of *immittit* (third-person singular present indicative active of *immitto*), with *-ct-* for *-tt-*.
 - *Ita, quod* again reproduces *sì, che*, but here *volet* is third-person singular **present subjunctive** of *volare* ‘to fly’, matching *voli* in the result clause. *Ille* supplies an explicit nominative subject referring back to *qui*; *sursum* ‘upward’ renders directional *lassù*.
@@ -631,13 +631,13 @@
 > (Until they have caught the new notes;)
 
 > 79 Domine michi apparuerunt non a corea solute,  
-> (They seemed to me like women who do not leave the dance,)
+> (Ladies seemed to me not released from the dance,)
 >
 > 80 Sed que se firmant tacite, auscultando  
 > (But who pause in silence, listening)
 >
 > 81 Quousque novas revolutiones collegerint;  
-> (Until they have gathered the new notes.)
+> (Until they have gathered the new turns.)
 
 - *Domine michi apparuerunt* follows *Donne mi parver* in placing the predicate nominative first: *domine* (Classical *dominae*) is what the *soles* seemed to be. *Michi* is the medieval spelling of dative *mihi*, the person to whom they appeared; *apparuerunt* is third-person plural perfect indicative active of *appareo*, corresponding to *parver*.
 - *Non a corea solute* keeps the order of *non di ballo sciolte*. *Solute* (Classical *solutae*) is the perfect passive participle of *solvo*, nominative feminine plural agreeing with *domine*. *A* with the ablative *corea* (Classical *chorea*) expresses separation, ‘not released from the dance’.
@@ -651,7 +651,7 @@
 > (And within I heard one begin: Since)
 
 > 82 Et intra unum sensi incipere: Quando  
-> (And within one I heard it begin: When)
+> (And within I heard one begin: Since)
 
 - *Et intra unum sensi incipere* follows the order of *E dentro alcun sentii cominciar*. *Intra* is adverbial, ‘within’; *unum* (masc. acc. sg. of *unus*) stands independently for *alcun*, ‘someone’. It is the accusative subject of *incipere* (pres. act. inf. of *incipio*) after the verb of perception *sensi* (1st sg. perf. ind. act. of *sentio*).
 - *Quando* takes over the Italian conjunction unchanged. It introduces the premise of the conditional statement in lines 88–90: the force here is causal, ‘since’, rather than temporal.
@@ -673,7 +673,7 @@
 > (True love, which grows more by loving,)
 >
 > 85 Multiplicando in te tantum resplendet,  
-> (Has multiplied and shines so brightly in you)
+> (Multiplying in you, shines so brightly)
 
 - *Radius divine gratie* renders *Lo raggio de la gratia* without articles and adds *divine*, ‘divine’. *Radius* is nominative singular, the subject of the delayed *resplendet*; *divine gratie* is genitive singular, with medieval *e* for *ae* in both words (classically *divinae gratiae*).
 - *Unde accenditur / Verax amor* preserves both *onde*, ‘from which’, and the postponement of the subject. The Italian pronominal passive *s’accende* becomes *accenditur* (3rd sg. pres. ind. pass. of *accendo*); *verax* is nominative masculine singular, agreeing with *amor*.
@@ -710,7 +710,7 @@
 > (Whoever denied you the wine of his flask)
 >
 > 89 Propter tuam sitim, libertas non esset,  
-> (For your thirst would lack generosity,)
+> (For your thirst, there would be no freedom,)
 >
 > 90 Nisi sicut aqua que ad mare non descendit  
 > (Save as water that does not flow down to the sea.)
@@ -782,10 +782,10 @@
 > (This one, nearest me on my right,)
 >
 > 98 Frater et magister michi fuit: ipse est Albertus  
-> (Was my brother and teacher: he was Albert)
+> (Was brother and master to me: he is Albert)
 >
 > 99 De Colonia, et ego Thomas de Aquino.  
-> (Of Cologne, and I was Thomas Aquinas.)
+> (Of Cologne, and I Thomas Aquinas.)
 
 - *Iste, qui est michi ad dexteram magis vicinus* closely follows *Questi, che m’è a dextra più vicino*. *Iste* and its relative *qui* are masculine nominative singular. *Michi* is the medieval spelling of *mihi*, the dative complement of *vicinus*, ‘near to me’. *Ad dexteram* uses *ad* with the accusative to indicate position on the right. *Magis vicinus* reproduces *più vicino* by putting an adverb before the positive adjective rather than using the comparative *vicinior*.
 - *Frater et magister michi fuit* keeps the two predicate nominatives at the front. Italian *fummi* combines the third-person singular past of *essere* with enclitic *mi*; Latin separates them as *michi fuit*, ‘was to me’, with the dative expressing the relationship. *Fuit* is the third-person singular perfect indicative of *sum*, with *iste* as subject.
@@ -917,10 +917,10 @@
 > (The angelic nature and ministry.)
 
 > 115 Prope vidi lumen illius cerei  
-> (Nearby, see the light of that candle)
+> (Nearby I saw the light of that candle)
 >
 > 116 Quod, inferius in carne, magis intrinsece vidit  
-> (Which, while below in the flesh, saw most deeply)
+> (Which, while below in the flesh, saw more deeply)
 >
 > 117 Angelicam naturam et ministerium.  
 > (The angelic nature and its ministry.)
@@ -1013,10 +1013,10 @@
 > (The body from which it was driven lies)
 >
 > 128 Inferius in Celo Aureo, et ipsam a martyrio  
-> (Below in Cieldauro; and it, through martyrdom)
+> (Below in Cieldauro; and it, from martyrdom)
 >
 > 129 Et ab exilio venit ad istam pacem.  
-> (And through exile, came to this peace.)
+> (And from exile, came to this peace.)
 
 - *Corpus unde ipsa fuit expulsa iacet* keeps the subject, intervening relative clause, and delayed verb of *'l corpo ond'ella fu cacciata giace*, but drops the initial *E*. *Corpus* is neuter nominative singular, subject of *iacet* (3rd sg. pres. ind. act. of *iaceo*). The relative adverb *unde* ‘from which’ marks the body as the point of departure; feminine nominative *ipsa*, like *ella*, refers instead to the soul.
 - *Fuit expulsa* closely matches *fu cacciata*: *expulsa* is the perfect passive participle of *expello*, feminine nominative singular in agreement with *ipsa*. The auxiliary *fuit* (3rd sg. perf. ind. of *sum*) with the participle expresses a past passive event, where the usual Classical perfect passive is *expulsa est*.
@@ -1059,13 +1059,13 @@
 > (Full of gravity, to die seemed to him to be slow.)
 
 > 133 Iste, unde ad me revertitur tuus aspectus,  
-> (This one, toward whom your gaze returns to me,)
+> (This one, from whom your gaze returns to me,)
 >
 > 134 Est lumen unius spiritus, cui cogitamina  
-> (Is the light of a spirit whose thoughts,)
+> (Is the light of a spirit to whom thoughts,)
 >
 > 135 Gravia ad moriendum apparuerunt venire sibi tarda.  
-> (Being grave, made dying seem to him to come too slowly.)
+> (Grave, for dying, seemed to come slowly to him.)
 
 - *Iste* (nom. masc. sg.) stands alone for *questi*, ‘this one’, and is the subject of *est* in the next line. The intervening clause preserves the Italian order almost word for word. *Unde* is a relative adverb, ‘from where’, used of a person as *onde* is here; *ad me* gives the destination. *Revertitur* (3rd sg. pres. ind. of the deponent *revertor*) has active sense, ‘returns’. Its postposed subject is *tuus aspectus*, nominative singular; *tuus* needs no article corresponding to *el*.
 - Translation note: The translation of the Latin reverses the direction of *unde* in “toward whom”. The gaze returns ‘from whom’; it is *ad me* that says toward whom it returns.
@@ -1090,7 +1090,7 @@
 > (Who, reading in the Street of Straw,)
 >
 > 138 Syllogizavit invidiosa vera.  
-> (Syllogized envious truths.)
+> (Syllogized invidious truths.)
 
 - *Ipsa est lux eterna Sigerii* keeps the order of *essa è la luce eterna di Sigieri*. *Ipsa* is nominative feminine singular of *ipse*, used pronominally like *essa*, with its gender matching the predicate noun *lux*. *Eterna* agrees with *lux* and is written with *e* for *ae* (*aeterna*). *Sigerii*, genitive singular of *Sigerius*, replaces *di* with the name.
 - *Qui*, nominative masculine singular, refers to *Sigerii*: its gender comes from its antecedent, but its case comes from its role as subject of *syllogizavit*. *Legendo* reproduces *leggendo* with the ablative gerund of *lego*, used circumstantially, ‘while lecturing’. *In vico* has the ablative of place where; *straminum*, genitive plural of *stramen*, renders *delli strami* without preposition or article.
@@ -1127,7 +1127,7 @@
 > (Of which one part pulls the other and urges it on,)
 
 > 142 Quia una pars et altera trahit et urget,  
-> (With one part pulling and urging the other,)
+> (Because one part and the other pull and urge,)
 
 - *Quia* takes *che* causally, ‘because’, rather than as a relative referring to the clock. *Una pars* (nom. sg.) closely follows *l’una parte*, but where Italian has *l’altra* as the object of *tira*, Latin puts *et altera* before both verbs. *Altera* is nominative, not accusative *alteram*: as written, *una pars et altera* means ‘one part and the other’, with *pars* understood after *altera*.
 - *Trahit et urget* (3rd sg. pres. ind. act. of *traho* and *urgeo*) retains the two Italian verbs and their conjunction. The singular verbs can be taken distributively of the two parts; neither verb has an expressed object in the Latin.

@@ -105,10 +105,10 @@
 > (As the bestowal of the beloved laurel demands.)
 
 > 13 O bone Apollo, ultimo labori  
-> (O good Apollo, at this final labor)
+> (O good Apollo, for this final labor)
 >
 > 14 Fac michi de tuo valore tale vas,  
-> (Make me such a vessel of your power,)
+> (Make for me such a vessel of your power,)
 >
 > 15 Sicut petis ad dandum amatam laurum.  
 > (As you ask in order to grant the beloved laurel.)
@@ -180,7 +180,7 @@
 > (Imprinted in my head I may make manifest,)
 
 > 22 O divina virtus, sic michi te prestes  
-> (O divine power, if you so lend yourself to me)
+> (O divine power, may you so lend yourself to me)
 >
 > 23 Ita, quod umbram beati regni  
 > (So fully that the shadow of the blessed realm,)
@@ -207,7 +207,7 @@
 > (You will see me to the foot of your beloved tree)
 >
 > 26 Venire, et coronari de illis foliis  
-> (Come and crown myself with its leaves,)
+> (Come and be crowned with those leaves,)
 >
 > 27 De quibus materia et tu me facietis dignum.  
 > (Of which the subject and you will make me worthy.)
@@ -270,7 +270,7 @@
 > (A little spark a great flame follows:)
 
 > 34 Parvam favillam grandis flamma secundat:  
-> (A small spark follows a great flame:)
+> (A great flame follows a small spark:)
 
 - *Parvam favillam grandis flamma secundat* keeps the order of *Poca favilla gran fiamma seconda*: object, subject, verb. *Parvam favillam* is accusative singular, ‘a small spark’; *grandis flamma* is nominative singular, ‘a great flame’. *Secundat* (3rd sg. pres. ind. act. of *secundo*) takes the accusative in the sense ‘follows’, matching Italian *seconda*.
 - Translation note: The translation of the Latin, “A small spark follows a great flame,” reverses subject and object. The great flame follows the small spark.
@@ -343,7 +343,7 @@
 ## Lines 43–54 — Beatrice and Dante Gaze at the Sun
 
 > 43 Fact'havea di là mane, e di qua sera  
-> (Morning there, and evening here, had made)
+> (Had made morning there, and evening here)
 >
 > 44 Tal foce quasi; e tutt'era lì bianco  
 > (Almost that very mouth; and all white there was)
@@ -352,7 +352,7 @@
 > (That hemisphere, and the other part black;)
 
 > 43 Fecerat ex alia parte mane et ab ista sero  
-> (Morning on the other side and evening on this side had made)
+> (Had made morning on the other side and evening on this side)
 >
 > 44 Talis faux quasi; et totum erat ibi album  
 > (Almost such an opening; and all white there was)
@@ -430,7 +430,7 @@
 > (And I fixed my eyes on the sun beyond our wont.)
 
 > 54 Et converti visum ad solem ultra nostrum usum.  
-> (And I fixed my gaze on the sun beyond our custom.)
+> (And I turned my gaze to the sun beyond our custom.)
 
 - *Et converti visum ad solem* changes *e fixi gl’ochi al sol* from ‘fixed my eyes’ to ‘turned my gaze’. *Converti* is here 1st sg. perf. ind. act. of *converto*; *visum*, acc. sg. of the fourth-declension noun *visus*, replaces the plural *gl’ochi*. *Ad solem* gives the direction of the turning, corresponding to *al sol*.
 - *Ultra nostrum usum* follows *oltra nostro uso* closely: *ultra* is a preposition governing the accusative, and *nostrum* agrees with *usum* (acc. sg. of *usus*), ‘beyond our customary practice’.
@@ -525,7 +525,7 @@
 > (Fixed my eyes, withdrawn from up there.)
 
 > 66 Oculis fixis, a latere superiori remotis,  
-> (Fixed my eyes, withdrawing them from what lay farther above.)
+> (With eyes fixed, withdrawn from the side above.)
 
 - *Oculis fixis* changes *Le luci fixi* from a finite action to an ablative absolute. Italian *fixi* is a verb, ‘I fixed’, with *Le luci* as its object; Latin *fixis* is the abl. masc. pl. perfect passive participle of *figo*, agreeing with *oculis*: ‘with my eyes fixed’. The preceding *in eam* belongs with *fixis*. There is no new finite verb for *ego* in these lines.
 - *A latere superiori* expands the adverb *di lassù* into a prepositional phrase: *a* marks separation, *latere* is the abl. sg. of *latus*, ‘side’, and *superiori* is the abl. sg. comparative adjective, ‘upper’. *Remotis* (abl. masc. pl., perfect passive participle of *removeo*) agrees with *oculis*, as Italian *remote* agrees with *luci*: the eyes fixed on her are the eyes withdrawn from above.
@@ -540,7 +540,7 @@
 > (As Glaucus became on tasting the herb)
 
 > 67 In suo aspectu talis intus factus fui,  
-> (Within her appearance I became inwardly such)
+> (At the sight of her I became inwardly such)
 >
 > 68 Qualem se fecit Glaucus in gustatione herbe,  
 > (As Glaucus made himself when he tasted the herb)
@@ -555,7 +555,7 @@
 > (That made him a companion in the sea of the other gods.)
 
 > 69 Que fecit ipsum consortem in mari cum aliis Diis.  
-> (That made him a companion of the other sea gods.)
+> (That made him a companion in the sea with the other gods.)
 
 - *Que fecit ipsum consortem* closely follows *Che ’l fe’consorte*. *Que* (for *quae*) is feminine nominative singular: its gender and number come from its antecedent *herbe*, but its case comes from its function as subject of *fecit*. *Ipsum* is the masculine accusative of *ipse*, used as a third-person pronoun for the Italian clitic *’l*. *Consortem* (from *consors*) is a predicate accusative: ‘made him a companion’.
 - *In mari* reproduces *in mar* with a locative *in* and the ablative singular of *mare*. For *degl’altri Dei*, Serravalle chooses not a genitive dependent on *consortem* but a phrase of association, *cum aliis Diis*, with adjective and noun in the ablative plural.
@@ -581,7 +581,7 @@
 > (For one for whom grace reserves the experience.)
 
 > 72 Illis quibus experientia gratiam servat.  
-> (For those whose experience grants them grace.)
+> (For those for whom experience reserves grace.)
 
 - *Illis quibus* expands *A cui* by supplying an explicit plural antecedent. *Illis* (dative plural of *ille*) depends on *sufficiat*, ‘suffice for those’; *quibus* (dative plural of the relative pronoun) belongs to *servat*, ‘keeps for whom’. Latin thus marks the two dative relations separately.
 - Serravalle reverses the roles of the two nouns while keeping their order. In *experientia gratia serba*, Italian *gratia* is the subject and *experientia* the object. In *experientia gratiam servat*, *experientia* is nominative and *gratiam* accusative: ‘experience reserves grace’. *Servat*, third-person singular present indicative active of *servo*, closely matches *serba*.
@@ -594,10 +594,10 @@
 > (Last, O Love who govern heaven,)
 
 > 73 Si ego eram solus de me, qui creasti  
-> (Whether I was alone in myself, whom You created)
+> (Whether I was alone in myself, You who created)
 >
 > 74 Noviter amorem quo celum gubernas,  
-> (Anew, the love by which You govern Heaven,)
+> (Anew the love by which You govern Heaven,)
 
 - *Si ego eram* follows *S’io era*: *si* introduces the indirect question resumed by *illud scis* in line 75. *Ego* is explicit as *io* is; *eram* is first-person singular imperfect indicative of *sum*. Both the interrogative use of *si* (‘whether’) and the retention of the indicative follow the Italian closely; a Classical indirect question would ordinarily have a subjunctive.
 - *Solus de me* keeps the words of *sol di me* but changes their construction. *Solus* is a masculine nominative adjective agreeing with *ego*, rather than an adverb limiting *quel*; *de me* reproduces *di me* with the ablative after *de*. There is no Latin demonstrative corresponding to *quel*.
@@ -675,10 +675,10 @@
 > (The newness of the sound and the great light)
 >
 > 83 De eorum causis michi accenderunt unum desiderium,  
-> (From their causes kindled in me a desire)
+> (Concerning their causes kindled in me a desire)
 >
 > 84 Quo nunquam censeram aliquod tanti acuminis.  
-> (The like of which in sharpness I had never felt before.)
+> (Than which I had never reckoned any of such keenness.)
 
 - *Novitas cantus et grande lumen* retains the two nominative subjects of *accenderunt*. *Cantus* is genitive singular of the fourth-declension noun *cantus*: Serravalle chooses ‘song’ or ‘musical sound’ for the broader *suono*. *Grande* is neuter nominative singular of *grandis*, agreeing with *lumen*.
 - *De eorum causis* follows *di lor cagion* in position and preposition but makes singular *cagion* plural. *Eorum* is a possessive genitive, *causis* ablative plural after *de*. The phrase specifies what the desire concerns, though it precedes the verb and is separated from *desiderium*. *Michi accenderunt* resolves the Italian clitic and verb *m'acceseno* into a dative and a 3rd pl. perfect indicative active of *accendo*. *Unum* agrees with the accusative object *desiderium*, carrying over the indefinite article *un* where Latin could leave it unexpressed.
@@ -864,7 +864,7 @@
 > (For which the rule just mentioned is made.)
 
 > 106 Hinc vident alte creature ormam  
-> (The highest creatures see in this order the trace)
+> (From here the high creatures see the trace)
 >
 > 107 Eterni valoris, et ille est finis  
 > (Of eternal power, which is the end)
@@ -890,7 +890,7 @@
 > (More or less near to their origin;)
 
 > 109 In ordine in quo dico sunt accline  
-> (In the order I describe are inclined)
+> (In the order in which I speak are inclined)
 >
 > 110 Omnes nature, per diversas sortes,  
 > (All natures, each according to its kind,)
@@ -916,7 +916,7 @@
 > (Therefore they move toward different ports)
 >
 > 113 Propter magnum mare esse, et quelibet  
-> (Across the great sea of being, and each)
+> (On account of the great sea of being, and each)
 >
 > 114 Cum instinctu ei dato qui illam portet.  
 > (With an instinct given it, to carry it.)
@@ -931,7 +931,7 @@
 > (This carries fire away toward the moon;)
 
 > 115 Istud portat ignem versus lunam;  
-> (One instinct carries fire toward the moon;)
+> (This carries fire toward the moon;)
 
 - *Istud portat ignem versus lunam* follows *Questi ne porta el fuoco inver la luna*. *Istud* is the nominative neuter singular of *iste*, ‘this’; it points back to the instinct just mentioned without taking the masculine gender of *instinctus*. *Portat* is third-person singular present indicative active of *porto*, with *ignem* (accusative singular of *ignis*) as object. There is no separate equivalent of *ne*. *Versus* is used before the accusative *lunam* as a preposition of direction, corresponding to *inver*.
 - Translation note: The Latin translation’s “One instinct” starts a sequence continued by “another” in lines 116 and 117. The Latin does not distinguish ‘one’ from ‘another’: it repeats the same demonstrative *istud*, ‘this’, just as the Italian repeats *Questi*.
@@ -940,7 +940,7 @@
 > (This in mortal hearts is the mover;)
 
 > 116 Istud in cordibus mortalium est promotor;  
-> (Another stirs the hearts of mortals;)
+> (This in the hearts of mortals is the mover;)
 
 - *Istud in cordibus mortalium est promotor* preserves the order and the nominal predicate of *Questi ne’cuor mortali è promotore*. Here *mortali*, an adjective modifying *cuor*, becomes *mortalium*, the genitive plural of the substantivized adjective *mortalis*, ‘of mortals’. *In cordibus* is locative, with the ablative plural of *cor*; the hearts are not the object of a verb of motion.
 - *Est* is third-person singular present indicative of *sum*. *Promotor*, a masculine agent noun in the predicate nominative, closely reproduces *promotore*, ‘mover’. As a noun it need not match the gender of *istud*.
@@ -950,7 +950,7 @@
 > (This binds and gathers the earth into itself.)
 
 > 117 Istud terram in se stringit et adymat.  
-> (Another draws the earth together and binds it.)
+> (This draws the earth together in itself and binds it.)
 
 - *Istud terram in se stringit et adymat* reproduces *Questi la terra in sè stringe et aduna*, keeping *terram* (accusative singular) before the two verbs that share it. *In se* has the same wording and position as *in sè*; the reflexive *se* does not distinguish accusative from ablative in form.
 - *Stringit* is third-person singular present indicative active of *stringo*, ‘binds, draws tight’. *Adymat* occupies precisely the place of *aduna* and has the same third-person singular ending as *adunat*, from *aduno*, ‘gathers into one’. The transmitted spelling is anomalous; the parallel establishes the intended sense more securely than the form alone does.
@@ -965,13 +965,13 @@
 > (But those that have intellect and love.)
 
 > 118 Non solum creaturas que sunt foris  
-> (Not only at creatures that are without)
+> (Not only creatures that are without)
 >
 > 119 Intelligentiam iste arcus sagiptat,  
 > (Intelligence does this bow shoot,)
 >
 > 120 Sed illas que habent intellectum et amorem.  
-> (But also at those who possess intellect and love.)
+> (But those that possess intellect and love.)
 
 - *Non solum … sed* renders *Nè pur … ma*, ‘not only … but’. *Creaturas* and *illas* are parallel feminine accusative plurals, both direct objects of *sagiptat*. *Illas*, from *ille*, stands for ‘those [creatures]’, just as *quelle* does in Italian; the Latin has no preposition before either object.
 - *Que sunt foris intelligentiam* closely follows *che son fuore d’intelligentia*. *Que* (*quae*) is nominative feminine plural, the subject of *sunt*, though its antecedent *creaturas* is accusative. *Foris*, ordinarily the adverb ‘outside’, is used like a preposition with the accusative *intelligentiam*. Serravalle thus keeps the Italian construction ‘outside of intelligence’ rather than using, for instance, *sine* with the ablative.
@@ -1016,7 +1016,7 @@
 > (And now there, as to an appointed place,)
 >
 > 125 Nos portat virtus illius corde,  
-> (The power of that bow carries us,)
+> (The power of that bowstring carries us,)
 >
 > 126 Que quidquid movet dirigit in letum signum.  
 > (Which directs whatever it sends toward a joyful end.)
@@ -1039,10 +1039,10 @@
 > (True, just as a form fails to conform)
 >
 > 128 Multoties cum intentione artis,  
-> (Many times to the artist's intention,)
+> (Many times to the intention of the art,)
 >
 > 129 Quia ad respondendum materia est surda;  
-> (Because the material is deaf to the answer,)
+> (Because in responding the material is deaf,)
 
 - *Verum est, quod* makes explicit a complementizer where the Italian has *Ver’è che*: Latin *quod* introduces a finite statement rather than an accusative and infinitive. Within that statement *sicut* introduces the comparison; its answering *sic* and main verb *recedit* do not come until line 130.
 - *Forma se non concordat* retains the reflexive construction of *forma non s’accorda*, moving the accusative *se* before the negative. *Concordat* (3rd sg. pres. ind. act. of *concordo*) could express ‘agrees’ without a reflexive in Latin. The adverb *multoties* replaces the two words *molte fiate*; *cum intentione* (abl. sg.) changes Italian *alla* to ‘with’. *Artis* is the gen. sg. of *ars*, matching *dell’arte*.
