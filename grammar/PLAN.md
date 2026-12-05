@@ -1,6 +1,6 @@
 # Plan
 
-The grammar commentaries still to be made, in this order; step 1 (`grammar/en/`), step 2 (`grammar/en-oelsner/`, `grammar/en-purgatorio/`, `grammar/en-paradiso/`), step 3 (`grammar/grc/`), and step 4 (`grammar/el-grc/`, the Inferno) are done (see [DONE.md](DONE.md)). Each is written in English by [scripts/grammar.py](README.md#scriptsgrammarpy); the user runs the model, and each set is reviewed once all its cantos are done. The translations they need from `commentary/` are done (see [commentary/DONE.md](../commentary/DONE.md)), and what remains on the reports of `editions/` in [editions/PLAN.md](../editions/PLAN.md).
+The grammar commentaries still to be made, in this order; step 1 (`grammar/en/`), step 2 (`grammar/en-oelsner/`, `grammar/en-purgatorio/`, `grammar/en-paradiso/`), step 3 (`grammar/grc/`), step 4 (`grammar/el-grc/`, the Inferno), and the Inferno of step 5 (`grammar/la/`) are done (see [DONE.md](DONE.md)). Each is written in English by [scripts/grammar.py](README.md#scriptsgrammarpy); the user runs the model, and each set is reviewed once all its cantos are done. The translations they need from `commentary/` are done (see [commentary/DONE.md](../commentary/DONE.md)), and what remains on the reports of `editions/` in [editions/PLAN.md](../editions/PLAN.md).
 
 | Step | Output | Source | Explained against | Canticles |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Serravalle's Latin translation (`texts/la/`) of all three canticles, printed lin
 - **(la, en)**: the Latin with a literal English translation of it, `commentary/en-la-la/`.
 - The two sources of `commentary/scripts/source.py` and both English translations are made and checked first (see [commentary/DONE.md](../commentary/DONE.md)): the sources are in place, and `commentary/en-la-la/` has been taken from a draft for all three canticles and checked with `check-lines`; `commentary/en-la-it/` has been generated for all three canticles and checked with `check-lines` in the same way. This step can begin with the Inferno.
 - The mode of `grammar.py` follows the one made for `grammar/grc/` in step 3: `make grammar CANTICLE=inferno SOURCE=la-la`, into `la/` (see [README.md](README.md#scriptsgrammarpy)). The Italian and the Latin are attached block by block (about 12 lines, cut where a sentence of the Italian ends), each line with its literal English; the model writes ranges `[a–b]` with bullets on how the Latin renders the Italian and on the grammar of the Latin, and the script writes both quote blocks. It is first tried on Inferno 1; the prompt is tuned there before the rest of the Inferno.
-- The Purgatorio and the Paradiso are done as in step 2: the Inferno first, then the other two canticles.
+- The Purgatorio and the Paradiso are done as in step 2: the Inferno first, then the other two canticles. The Inferno is done (see [DONE.md](DONE.md#5-grammarla-inferno)); the Purgatorio and the Paradiso, generated with it, are reviewed next in the same way: the English corrected from their translation notes, the cantos generated again, and the notes left weighed.
 
 ## Later
 

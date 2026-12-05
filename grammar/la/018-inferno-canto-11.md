@@ -20,7 +20,7 @@
 > 3 Venimus super crudeliorem stipam:  
 > (We came upon a crueler enclosure:)
 
-- *Super extremitatem unius alte ripe* renders *In su l'extremità d'un'alta ripa*. The single preposition *super* takes the accusative *extremitatem*; there is no equivalent of the definite article. By contrast, *unius* (gen. sg. of *unus*) reproduces the indefinite article in *d'un'*. *Alte ripe* stands for *altae ripae*, with medieval *e* for *ae* in both genitive endings.
+- *Super extremitatem unius alte ripe* renders *In su l’extremità d’un’alta ripa*. The single preposition *super* takes the accusative *extremitatem*; there is no equivalent of the definite article. By contrast, *unius* (gen. sg. of *unus*) reproduces the indefinite article in *d’un’*. *Alte ripe* stands for *altae ripae*, with medieval *e* for *ae* in both genitive endings.
 - *Quam faciebant petre rupte in circulum* keeps the order of *Che facea[n] gran pietre rotte in cerchio*. *Quam* is the feminine accusative singular object of *faciebant* (3rd pl. imperf. ind. act. of *facio*), referring back to *ripa*. The postposed subject *petre rupte* is nominative plural (*petrae ruptae*); *rupte*, the perfect passive participle of *rumpo*, renders *rotte*, but *gran* has no equivalent. *In circulum* uses the accusative for the shape formed, ‘into a circle’.
 - The main verb *venimus* (1st pl. perf. ind. act. of *venio*) is deferred until after the relative clause, as is *venimmo*. *Super crudeliorem stipam* repeats *super* with the accusative for *sopra più crudele stipa*. The single comparative *crudeliorem* (from *crudelis*) replaces *più crudele* and agrees with *stipam*, which takes over the Italian noun *stipa* with a Latin accusative ending.
 
@@ -36,8 +36,8 @@
 > 5 Fetoris, quem profunda abyssus emictit,  
 > (Of the stench cast up by the deep abyss,)
 
-- *Et ibi propter horribile superfluum fetoris* follows *E quivi per l'horribile soperchio del puzzo* closely, leaving the main verb until line 6. Causal *per* becomes *propter* with the accusative. *Superfluum* is the neuter singular of *superfluus* used substantivally, ‘excess’; *horribile* agrees with it, and *fetoris* (gen. sg. of *fetor*) specifies what there is an excess of.
-- *Quem profunda abyssus emictit* preserves the order of *che 'l profondo abisso gitta*. *Quem* is masculine accusative singular because its antecedent is *fetor*, not *superfluum*; its case comes from its function as object in the relative clause. *Profunda* is feminine nominative singular to agree with Latin *abyssus*, unlike masculine *profondo abisso*. *Emictit* is the spelling here of *emittit* (3rd sg. pres. ind. act. of *emitto*), ‘sends forth’.
+- *Et ibi propter horribile superfluum fetoris* follows *E quivi per l’horribile soperchio del puzzo* closely, leaving the main verb until line 6. Causal *per* becomes *propter* with the accusative. *Superfluum* is the neuter singular of *superfluus* used substantivally, ‘excess’; *horribile* agrees with it, and *fetoris* (gen. sg. of *fetor*) specifies what there is an excess of.
+- *Quem profunda abyssus emictit* preserves the order of *che ’l profondo abisso gitta*. *Quem* is masculine accusative singular because its antecedent is *fetor*, not *superfluum*; its case comes from its function as object in the relative clause. *Profunda* is feminine nominative singular to agree with Latin *abyssus*, unlike masculine *profondo abisso*. *Emictit* is the spelling here of *emittit* (3rd sg. pres. ind. act. of *emitto*), ‘sends forth’.
 
 > 6 Ci raccostammo dietro ad un coperchio  
 > (We drew close behind the lid)
@@ -52,7 +52,7 @@
 > (Of a great tomb, where I saw an inscription)
 
 - *Nos adhesimus* renders *ci raccostammo* by an intransitive verb: *nos* is the explicit nominative subject, not the equivalent in case or function of reflexive *ci*. *Adhesimus* (for *adhaesimus*, 1st pl. perf. ind. act. of *adhaereo*) means ‘we clung’. *Retro* renders *dietro*, while *prope* with the accusative makes explicit the proximity conveyed by *raccostammo*. *Unam cooperturam* reproduces *un coperchio* with article-like *unam* and a feminine noun meaning ‘cover’.
-- *Unius grandis sepulture* depends on *cooperturam*: all three words are genitive singular, with *sepulture* for *sepulturae*. The phrase follows *d'un grande avello*, again retaining the indefinite article as a form of *unus*. In *ubi ego vidi unam scripturam*, the relative adverb, explicit subject and perfect verb follow *ov'io vidi* word for word; *vidi* is 1st sg. perf. ind. act. of *video*. *Unam scripturam* renders *una scritta* by an accusative noun phrase, ‘a piece of writing’.
+- *Unius grandis sepulture* depends on *cooperturam*: all three words are genitive singular, with *sepulture* for *sepulturae*. The phrase follows *d’un grande avello*, again retaining the indefinite article as a form of *unus*. In *ubi ego vidi unam scripturam*, the relative adverb, explicit subject and perfect verb follow *ov’io vidi* word for word; *vidi* is 1st sg. perf. ind. act. of *video*. *Unam scripturam* renders *una scritta* by an accusative noun phrase, ‘a piece of writing’.
 
 > 8 Che diceva: Anastasio papa guardo,  
 > (That said: Pope Anastasius I guard,)
@@ -90,9 +90,8 @@
 > 12 Tristi fetori, et postea non erit difficile.  
 > (To the foul air, and then it will no longer trouble us.)
 
-- *Ita quod* renders *sicchè*, introducing the intended effect of the delay. The medieval connective with the subjunctive does the work of Classical *ut*. *Se assuescat* (3rd sg. pres. subj. act. of *assuesco*, used reflexively) closely follows *s'ausi*, ‘may grow accustomed’. *Aliquantulum* is adverbial, ‘a little’, for *um poco*; *prius*, ‘first’, renders *pria* but follows rather than precedes the expression of degree.
-- *Sensus* is the delayed nominative singular subject of *assuescat*, like *el senso* after *s'ausi*. *Tristi fetori* is dative singular, specifying what the sense is to grow accustomed to. It renders *al tristo fiato* without a preposition and replaces *fiato* with *fetor*, repeating the noun used for *puzzo* in line 5.
-- Translation note: The Latin translation’s “our senses” makes the subject plural; *sensus* with singular *assuescat* means ‘the sense’.
+- *Ita quod* renders *sicchè*, introducing the intended effect of the delay. The medieval connective with the subjunctive does the work of Classical *ut*. *Se assuescat* (3rd sg. pres. subj. act. of *assuesco*, used reflexively) closely follows *s’ausi*, ‘may grow accustomed’. *Aliquantulum* is adverbial, ‘a little’, for *um poco*; *prius*, ‘first’, renders *pria* but follows rather than precedes the expression of degree.
+- *Sensus* is the delayed nominative singular subject of *assuescat*, like *el senso* after *s’ausi*. *Tristi fetori* is dative singular, specifying what the sense is to grow accustomed to. It renders *al tristo fiato* without a preposition and replaces *fiato* with *fetor*, repeating the noun used for *puzzo* in line 5.
 - *Et postea* renders *e poi*. *Non erit difficile* retains the negative and the future (*erit*, 3rd sg. fut. ind. of *sum*) but interprets rather than reproduces *non fie riguardo*: in place of the noun *riguardo* it has the predicate adjective *difficile*, neuter singular in the impersonal expression ‘it will not be difficult’.
 
 ## Lines 13–24 — The Three Circles and the Two Means of Injury
@@ -191,7 +190,6 @@
 - *Iniuria est finis* makes the copula explicit where *Ingiuria el fine* leaves it understood; *iniuria* and *finis* are both nominative singular. *Et omnis finis talis* keeps the word order of *et ogni fine tale*: *omnis* and *talis* agree with masculine *finis*, now the subject of *facit*.
 - *Vel cum vi vel cum fraude* keeps the paired alternatives and the repeated preposition of *O con forza o con frode*. *Cum* governs the ablatives *vi* (from *vis*) and *fraude* (from *fraus*); its use for the means closely follows Italian *con*, where Latin could use the bare ablatives.
 - *Alios facit tristes* expands the single verb *contrista* into *facit* (3rd sg. present indicative active of *facio*) with an object and a predicate adjective: *alios* is the substantival accusative masculine plural of *alius*, and *tristes* agrees with it. Thus the number left unspecified by *altrui* is explicitly plural in Latin.
-- Translation note: The translation of the Latin gives “another” for *alios*; the Latin says ‘makes others sad’.
 
 ## Lines 25–36 — Fraud and the Three Divisions of Violence
 
@@ -338,7 +336,6 @@
 - *Girone oportet quod* follows *Giron convien che*: after the impersonal *oportet* (3rd sg. pres. ind., ‘it is necessary’), medieval Latin uses a finite *quod* clause with a subjunctive where an accusative and infinitive would also be possible.
 - *Eos … peniteat* renders *si penta* by a different impersonal construction. *Peniteat* (3rd sg. pres. subj. act. of *peniteo*, classically *paeniteo*) takes the person feeling regret in the accusative. *Eos* ‘them’ is thus not its subject; Serravalle supplies a plural pronoun anticipating the people described by the singular *quicumque* in the next line.
 - *Sine profecto* occupies the place of *senza pro*, ‘without gain’. *Sine* calls for an ablative; the sense is that of *sine profectu* (from *profectus*, ‘gain, progress’), but the text has the unusual ending *-o*. *Profecto* is not functioning here as the classical adverb ‘certainly’.
-- Translation note: The Latin translation’s “he must repent” misses the plural *eos*: the construction means ‘they must repent’, literally ‘it is necessary that they feel regret’.
 
 > 43 Qualunque priva sè del vostro mondo,  
 > (Whoever deprives himself of your world,)
@@ -412,7 +409,6 @@
 - *Et ideo* renders *E però* in its inferential sense, ‘and therefore’. *Minor girus* reproduces *lo minor giron* without the article. *Minor* is the comparative of *parvus*, masculine nominative singular in agreement with *girus* (a spelling of *gyrus*); like Italian *minor*, it is comparative in form even where English uses “smallest”.
 - *Sigillat* (3rd sg. pres. ind. act. of *sigillo*) renders *suggella*. *Signo suo* replaces *del segno suo* with an ablative of instrument, ‘with its own mark’; the reflexive possessive *suo* refers to the subject *minor girus*. *Sodomam et Caorsam* are accusative objects of *sigillat*: Serravalle gives Latin case endings to *Sogdoma e Chaorsa*.
 - *Et qui* follows *E chi*: the person designated is a further object of *sigillat*, but *qui* itself is nominative, as subject of *loquitur*. The construction can be expanded as *et eum qui*, ‘and the one who’. The interruption *spregiando Dio* is preserved as *spernendo Deum*, an ablative gerund with an accusative object. *Cum corde* again answers to *col cuor*; *loquitur* (3rd sg. pres. ind. of the deponent *loquor*) has passive form but the active sense of *favella*.
-- Translation note: The Latin translation’s “speaks in his heart” takes *cum corde* as the location of the speaking. Like the Italian *col cuor*, it means ‘with his heart’, not ‘in his heart’.
 
 > 52 La froda, ond'ogni consciencia è morsa,  
 > (The fraud by which every conscience is bitten)
@@ -576,7 +572,6 @@
 
 - *Sed dic michi* renders *Ma di’* by the 2nd sg. present active imperative *dic* (from *dico*) and adds an explicit recipient: *michi* is a medieval spelling of *mihi*, dative singular of *ego*.
 - In *Illi de palude pingui*, *illi* is nominative masculine plural, setting up the subject which *ipsi* will resume in line 74. Serravalle thus does not translate *di quei* by a preposition governing the pronoun. Instead, *de* governs *palude* (abl. sg. of *palus*), and *pingui* (abl. sg. of *pinguis*) modifies it: ‘those of the thick marsh’. This corresponds to a reading *quei de la palude pingue*, rather than reproducing the manuscript’s *quei che la palude pingue* as a relative clause.
-- Translation note: In the Latin translation, “the foul marsh” gives *pingui* the sense ‘foul’; the adjective means ‘fat, thick’.
 - *Quos ducit ventus et quos percutit pluvia* preserves the repeated *che*, the verb-before-subject order, and the present tense. Both instances of *quos* are masculine accusative plural, referring to persons and serving as direct objects; *ventus* and *pluvia* are nominative singular subjects. *Ducit* (from *duco*) renders *mena*, and *percutit* (from *percutio*) renders *batte*.
 - In *et qui ad invicem sibi obviant*, the relative changes to nominative plural *qui*: these persons are now the subject. Where *si scontran* marks reciprocity by *si*, Latin has both adverbial *ad invicem* ‘mutually’ and reflexive *sibi*, the dative taken by *obviant* (3rd pl. present indicative active of *obvio*, ‘meet, come up against’). *Cum tam asperis linguis* keeps *con sì aspre lingue*, including the preposition: *cum* governs the ablative plural, and *tam* qualifies *asperis*.
 
@@ -833,7 +828,7 @@
 - *Quod* introduces what *invenies* will disclose. As after *dicis* in line 95, Serravalle follows Italian *che* with a finite content clause rather than an accusative and infinitive. *Ars nostra* is nominative singular: the Latin says ‘our art’, not *la vostr’arte*, ‘your art’. It also gives *illam* alone for *e quella*, with no conjunction corresponding to *e*: the feminine accusative marks nature as the object of ‘follows’, not as a second subject.
 - *In quantum potest* renders parenthetic *quanto puote*, ‘insofar as it can’. *Quantum* expresses extent, and *potest* (3rd sg. pres. ind. of *possum*) has *ars nostra* as its subject. *Sequitur* (3rd sg. pres. ind. of the deponent *sequor*) is passive in form but active in meaning and governs *illam*. Like *segue*, it is delayed until after the parenthesis.
 - *Sicut magistrum facit discens* closely copies *come ’l maestro fa ’l discente*, including the object-first order. *Magistrum* is accusative; *discens*, the present active participle of *disco*, is substantivized in the nominative singular, ‘the learner’. *Facit* (3rd sg. pres. ind. act. of *facio*) does duty for the preceding verb just as *fa* does: the learner ‘does’ what has just been specified, namely, follows the master.
-- Translation note: The translation of the Italian in line 103, “That your art and that one”, makes the two appear to be coordinated subjects. *Quella* is what *la vostr’arte* follows: ‘that your art, as far as it can, follows that one’.
+- The manuscript reads *la vostr’arte e quella*, with *e* ‘and’, and the translation renders it so. Without *e*, *quella* is the object of *segue*, ‘your art, as far as it can, follows that one’; the Latin *ars nostra illam … sequitur* has that construction.
 
 > 105 Sì che vostr'art'è a Dio quasi nepote.  
 > (So that your art is, as it were, God's grandchild.)
