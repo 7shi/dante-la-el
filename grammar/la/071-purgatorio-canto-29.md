@@ -342,7 +342,7 @@
 - *Elicona pro me versit* keeps the order of *Elycona per me versi*. *Elicona*, without initial *h*, serves as the subject in its Italian form rather than the Classical nominative *Helicon*. *Pro me* has the ablative. *Versit* occupies the place of a 3rd sg. pres. subj. act. after *convenit quod* and closely echoes *versi*; it is not the regular Classical subjunctive of *verso*, which would be *verset*.
 - *Eurania me adiuvet* reflects a different reading from the manuscript’s *et hora me aïuti*: in place of the conjunction and the repeated adverb ‘now’, the Latin names a subject, *Eurania*. *Me* remains the accusative object, and *adiuvet* (3rd sg. pres. subj. act. of *adiuvo*) parallels *versit*. *Cum suo coro* follows *col suo choro*: *cum* governs the ablative singular, *suo* refers back to *Eurania*, and *coro* is written without the *h* of *choro*.
 - *Fortes res ad cogitandum, ponere in versibus* preserves even the order of *forti cose a pensar, mecter in versi*: *fortes res* is the accusative plural object placed before *ponere* (pres. act. inf. of *pono*), which completes the sense of *me adiuvet*. *Ad cogitandum* replaces *a pensar* with *ad* and the accusative gerund of *cogito*, ‘for thinking’; it qualifies *fortes res* in close imitation of the Italian. *In versibus* keeps *in versi*, with the ablative plural of *versus* denoting the form in which the things are to be expressed.
-- Translation note: The Latin translation’s English “Strong things to think of” misreads *fortes* in this construction. Serravalle is following *forti cose a pensar*: the things are ‘hard to conceive’, not strong.
+- *Fortes res ad cogitandum* copies the Italian *forti cose a pensar*, ‘things hard to conceive’; Latin *fortis* ordinarily means ‘strong’.
 
 ## Lines 43–54 — Golden Trees Distinguished as Candelabra
 
@@ -359,7 +359,7 @@
 > (A little farther on, seven golden trees)
 >
 > 44 Falsificat in apparentia longus tractus  
-> (Falsifies in appearance the long stretch)
+> (A long stretch falsifies in appearance)
 >
 > 45 Medietatis, adhuc inter nos et ipsas:  
 > (Of the middle, still between us and them;)
@@ -367,7 +367,6 @@
 - *Paucum ulterius* follows *poco più oltre*: *paucum* is a neuter singular accusative used adverbially to mark the degree of difference, ‘a little’; the comparative adverb *ulterius* by itself supplies ‘farther’. *Septem arbores auri* keeps the order and construction of *septe arbori d’oro*: *septem* is indeclinable, *arbores* is accusative plural of the feminine *arbor*, and *auri* is a genitive of material.
 - *Falsificat in apparentia longus tractus* preserves the delayed subject of *falsava nel parer un lungo tracto*. It is the *longus tractus* (nominative singular) that acts on the preceding *septem arbores*. *Falsificat*, third-person singular present active indicative of *falsificare*, changes the Italian imperfect to a present; *in apparentia* uses *in* with an ablative noun for *nel parer*, with its substantivized infinitive. Latin leaves *un* unrepresented.
 - *Medietatis* (genitive singular of *medietas*) depends on *tractus* and renders *del mezzo* by a noun for the middle or intervening space. *Adhuc inter nos et ipsas* keeps *ancor* and *tra noi e loro* but has no noun corresponding to *la terra*. *Inter* governs both accusatives; *ipsas*, feminine plural of *ipse*, refers back to *arbores*, functioning as a third-person pronoun.
-- Translation note: The Latin translation’s “Falsifies in appearance the long stretch” puts “the long stretch” in what reads as the object position in English. *Longus tractus* is the subject: ‘the long stretch … falsifies in appearance the seven trees of gold’.
 
 > 46 E quando fui sì presso di lor facto,  
 > (And when I had drawn so near to them)
@@ -507,7 +506,7 @@
 
 - *Domina michi clamavit* renders *La donna mi sgridò* without an article. *Clamavit* (3rd sg. perfect indicative active of *clamo*) expresses calling out rather than specifying a rebuke as *sgridò* does; *michi* is the dative of the person addressed, ‘called out to me’.
 - *Quare tantum ardes* draws together *Perchè pur ardi / Sì*: *quare* opens the direct question, *ardes* is the 2nd sg. present indicative active of *ardeo*, and *tantum* is adverbial. It can express degree, ‘so much’, or restriction, ‘only’; the Latin does not give *pur* and *sì* separate equivalents.
-- *In aspectu* follows *nell’aspecto*, with *in* governing the ablative singular of *aspectus*. But *vive lucis* (for *vivae lucis*) is genitive **singular**, ‘of the living light’, against the plural *delle vive luci*. The later *illas*, ‘them’, resumes the lights in the plural according to the Italian sense, not in grammatical agreement with *lucis*.
+- *In aspectu* follows *nell’aspecto*, with *in* governing the ablative singular of *aspectus*. But *vive lucis* (for *vivae lucis*) is genitive singular, ‘of the living light’, against the plural *delle vive luci*. The later *illas*, ‘them’, resumes the lights in the plural according to the Italian sense, not in grammatical agreement with *lucis*.
 - *Et id quod … non respicis?* keeps the object before the verb as in *E ciò che … non guardi?* The neuter demonstrative *id* is the accusative object of *respicis* (2nd sg. present indicative active of *respicio*); the neuter relative *quod* is nominative, the subject of *venit* (here present indicative, 3rd sg. of *venio*). *Retro illas* uses *retro* as a preposition with the feminine accusative plural, making explicit what the approaching things come behind; *a noi*, the goal of *vien* in the Italian, has no equivalent in the Latin clause.
 
 > 64 Genti vid'io allhor, com'a' lor duci,  
@@ -556,7 +555,6 @@
 > (Thus it looked into it, still as in a mirror.)
 
 - *Aqua representabat a sinistro latere* keeps the order of *L’acqua imprendea dal sinistro fianco*. *Representabat* (3rd sg. imperf. ind. act. of *repraesento*, with *e* for *ae*) gives the effect of *imprendea*: where the Italian speaks of the water taking in, the Latin speaks of its rendering an image. Neither verb has an expressed object here. *A sinistro latere* follows *dal sinistro fianco* closely: *a* governs *latere*, abl. sg. of *latus*, with the agreeing adjective *sinistro*.
-- Translation note: The Italian translation’s “gleamed” misreads *imprendea*. The verb means ‘took in’ or ‘received’, not ‘shone’.
 - *Et reddebat michi meam sinistram costam* follows *E rendeami la mia sinistra costa*, separating the recipient from the verb: *-mi* becomes *michi*, the medieval spelling of *mihi*, dat. sg. of *ego*. *Reddebat* (3rd sg. imperf. ind. act. of *reddo*) is coordinated with *representabat* and has the same subject, *aqua*. *Costam* is its accusative object; *meam sinistram* agrees with it in the feminine singular, with no equivalent for the article *la*.
 - *Sic respiciebat in ea* departs from *S’ i’ riguardava in lei* in two connected respects. The Italian has a condition, *s’* ‘if’, and an explicit first-person subject, *i’*; the Latin has the adverb *sic* ‘thus’ and *respiciebat* (3rd sg. imperf. ind. act. of *respicio*), with no new subject expressed. *In ea* follows *in lei*, using the feminine abl. sg. of *is* to refer to *aqua*.
 - *Sicut in speculo adhuc* answers *come specchi anco*. *Sicut* takes up *sic* in a comparison, but Serravalle supplies *in* and uses *speculo* (abl. sg. of *speculum*): the Latin compares looking in the water to looking ‘in a mirror’, rather than comparing what the water does to what *specchi* ‘mirrors’ do. Final *adhuc* ‘still’ occupies the place of *anco*.
@@ -641,17 +639,16 @@
 > (Ten paces apart were the outer ones.)
 
 > 79 Ista ostendalia retro erant maiora,  
-> (Those banners behind were larger)
+> (These banners were greater backward)
 >
 > 80 Quam visio mea; et, quantum ad meum videre,  
-> (Than my sight could encompass; as I judged,)
+> (Than my sight; and, as to my seeing,)
 >
 > 81 Decem passus distabant ab illis extra.  
 > (Ten paces they stood apart from those outside.)
 
 - *Ista ostendalia retro erant maiora* follows *Questi ostendali indietro eran maggiori* almost word for word. *Ista* (from *iste*) and the predicate comparative *maiora* (from *magnus*) are neuter nominative plural, agreeing with *ostendalia*, the Latinized counterpart of *ostendali*. *Erant* is the third-person plural imperfect indicative of *sum*. The adverb *retro*, like *indietro*, gives the direction in which the banners’ extent is measured.
 - *Quam visio mea* completes the comparison just as *Che la mia vista* does. *Quam* introduces the second term after *maiora*; *visio mea* is nominative, parallel to the subject *ista ostendalia*. The comparison is with the reach of sight, without an expressed verb meaning ‘could see’.
-- Translation note: The Latin translation’s “Those banners behind were larger” attaches “behind” to “banners,” as if distinguishing one set of banners from another. *Retro* belongs with *erant maiora*: the banners extended farther backwards than the speaker’s sight reached.
 - *Et, quantum ad meum videre* closely models *e, quant’al mio aviso*, but replaces the noun *aviso* with *videre* (present active infinitive of *video*) used as a neuter noun: ‘as far as my seeing is concerned’. *Ad* governs the substantivized infinitive, with *meum* as its accusative singular possessive.
 - *Decem passus distabant* keeps the order of *Diece passi distavan*: *decem* is indeclinable, *passus* is the accusative plural of fourth-declension *passus*, expressing extent, and *distabant* is the third-person plural imperfect indicative active of *disto*. The construction then diverges: *quei di fuori* is the Italian subject, ‘the outer ones’, whereas *ab illis extra* makes the outer ones the point from which the distance is reckoned. *Ab* governs the ablative plural *illis*; *extra* is adverbial, ‘on the outside’. The Latin leaves the subject of *distabant* understood.
 
@@ -723,7 +720,7 @@
 > (Were free of those chosen people,)
 
 - *Postquam* takes the place of the two-word temporal conjunction *poscia che*. The subject comes immediately after it in both texts: *flores* (nom. pl. of *flos*) and *alie recentes herbule* (nom. fem. pl.). Latin drops the articles but keeps the diminutive of *herbette* in *herbule*, from *herbula*. Both *alie* and *herbule* have medieval *e* for *ae*.
-- *E contra* ‘opposite’ renders *a rimpetto di me* adverbially, without an expressed equivalent of *di me*. In *ab alia sponda*, *ab* takes the ablative and closely follows Italian *da* in *dall'altra sponda*, even though the phrase locates the subject rather than indicating motion from the bank.
+- *E contra* ‘opposite’ renders *a rimpetto di me* adverbially, without an expressed equivalent of *di me*. In *ab alia sponda*, *ab* takes the ablative and closely follows Italian *da* in *dall’altra sponda*, even though the phrase locates the subject rather than indicating motion from the bank.
 - *Libere fuerunt* follows *libere fur* in putting the predicate adjective before the verb. *Libere* (for *liberae*) is feminine plural, agreeing with the nearer subject *herbule* despite the masculine *flores*; it is not the adverb ‘freely’. *Fuerunt* (3rd pl. perf. ind. of *sum*) completes the *postquam* clause. *Ab illis gentibus electis* keeps the construction ‘free from’: *illis* renders *quelle*, and *electis*, the perfect passive participle of *eligo* used adjectivally, agrees with *gentibus* (abl. pl. of *gens*).
 
 > 91 Siccome luce luce in ciel seconda,  
@@ -756,14 +753,13 @@
 > (The feathers full of eyes; and the eyes of Argus,)
 
 > 94 Quodlibet erat pennatum sex alis,  
-> (Each had six feathered wings,)
+> (Each was feathered with six wings,)
 >
 > 95 Penne plene oculis; et oculi Argi,  
 > (The feathers full of eyes; and Argus's eyes,)
 
 - *Quodlibet* now serves as the singular subject, rendering *ognuno*. *Erat* (3rd sg. imperf. ind. of *sum*) and the predicate adjective *pennatum* describe a state, as do *era pennuto*. *Sex alis* is an ablative of equipment, ‘with six wings’, replacing *di sei hali*; *sex* is indeclinable.
-- Translation note: The Latin translation’s “Each had six feathered wings” attaches “feathered” to the wings. *Pennatum* is neuter singular and describes the creature: ‘each was feathered with six wings’.
-- *Penne plene oculis* keeps the verbless construction of *le penne piene d'occhi*. *Penne* and its predicate *plene* stand for nominative plural *pennae plenae*; *oculis* is the ablative plural of *oculus*, dependent on *plene* where Italian uses *di*. After the semicolon, *et oculi Argi* begins a new clause: *oculi* is nominative plural, and *Argi* (gen. sg. of *Argus*) replaces *d'Argo*.
+- *Penne plene oculis* keeps the verbless construction of *le penne piene d’occhi*. *Penne* and its predicate *plene* stand for nominative plural *pennae plenae*; *oculis* is the ablative plural of *oculus*, dependent on *plene* where Italian uses *di*. After the semicolon, *et oculi Argi* begins a new clause: *oculi* is nominative plural, and *Argi* (gen. sg. of *Argus*) replaces *d’Argo*.
 
 > 96 Se fosser vivi, sarebber cotali.  
 > (If they were alive, would be such.)
@@ -794,7 +790,7 @@
 - *Ad describendum* renders *a descriver* by *ad* with the accusative singular gerund of *describo*, expressing purpose. The gerund governs a direct object, *formas*; Latin would more usually draw that object into a gerundive construction, *ad formas describendas*. *Eorum* is the possessive genitive plural referring to neuter *animalia*, corresponding to *lor*. *Formas* is plural where the manuscript has singular *forma*.
 - *Plures non spargo rimas* keeps *non spargo* (1st sg. pres. ind. act. of *spargo*) but changes the construction around it. Instead of the manuscript’s *lingua*, Serravalle has *rimas* ‘rhymes’, translating as though he read *rime*. Accordingly, *più* becomes the comparative adjective *plures* ‘more’, accusative feminine plural agreeing with *rimas* across the verb and the line break, rather than an adverb modifying *spargo*.
 - *O lector* makes the address explicit with *o* before the vocative singular *lector*. *Quia* gives causal *ché* its full conjunction. *Alia expensa* ‘another expense’ is the nominative subject: it points to a reading *altra spesa* rather than the manuscript’s *altra possa*. *Me stringit* keeps the object and verb of *mi strigne*: *me* is accusative, and *stringit* is 3rd sg. pres. ind. act. of *stringo*.
-- *Tantum* ‘so much’ modifies *stringit* and prepares the result clause *quod … non possum*, closely following *tanto, ch'… non posso*. This consecutive *quod* with the indicative is medieval usage where Classical Latin would normally use *ut* with the subjunctive. *Ad istam* reproduces *a questa* as a prepositional phrase of reference; *istam* is accusative feminine singular, with *expensam* understood. *Possum* (1st sg. pres. ind. of *possum*) takes the complementary infinitive *esse*, and predicate *largus* is nominative masculine singular, agreeing with the unexpressed speaker.
+- *Tantum* ‘so much’ modifies *stringit* and prepares the result clause *quod … non possum*, closely following *tanto, ch’… non posso*. This consecutive *quod* with the indicative is medieval usage where Classical Latin would normally use *ut* with the subjunctive. *Ad istam* reproduces *a questa* as a prepositional phrase of reference; *istam* is accusative feminine singular, with *expensam* understood. *Possum* (1st sg. pres. ind. of *possum*) takes the complementary infinitive *esse*, and predicate *largus* is nominative masculine singular, agreeing with the unexpressed speaker.
 
 ## Lines 100–111 — The Four Creatures and the Griffin’s Chariot
 
@@ -988,8 +984,8 @@
 - *Tres domine* keeps the order of *Tre donne*. *Tres* is feminine nominative plural, agreeing with *domine* (of *domina*, written with *e* for *ae*). *In circulum* renders *in giro*: *in* with the accusative gives the formation of the moving group, ‘in a ring’.
 - *Ad destram rotam* keeps the adjective before the noun, as in *della destra rota*, but replaces *della* with *ad* and the accusative: the ring is located ‘at the right wheel’. *Destram* is a shortened form of *dexteram*, feminine accusative singular of *dexter*.
 - *Veniebant* (3rd pl. imperf. ind. act. of *venio*) renders *venian*. *Corizando*, the ablative singular of the gerund of medieval *corizare*, ‘to dance’, follows the construction of *danzando*: it expresses the manner of their coming, not its purpose.
-- *Una tantum rubea* renders *l'una tanto rossa*, leaving the verb ‘was’ understood. *Una* and the predicate adjective *rubea* are feminine nominative singular. *Tantum* is adverbial, ‘to such a degree’, not ‘only’: like *tanto* it looks forward to the consequence in the next line.
-- *Quod vix foret intra ignem nota* follows *Ch'a pena fora dentr'al foco nota*. Medieval *quod*, rather than Classical *ut*, introduces the result clause. *Vix* renders *a pena*, and *intra* governs the accusative *ignem*. *Foret* (3rd sg. imperf. subj. of *sum*, equivalent to *esset*) with predicate *nota* (fem. nom. sg., ‘recognizable’) gives the hypothetical force of *fora … nota*.
+- *Una tantum rubea* renders *l’una tanto rossa*, leaving the verb ‘was’ understood. *Una* and the predicate adjective *rubea* are feminine nominative singular. *Tantum* is adverbial, ‘to such a degree’, not ‘only’: like *tanto* it looks forward to the consequence in the next line.
+- *Quod vix foret intra ignem nota* follows *Ch’a pena fora dentr’al foco nota*. Medieval *quod*, rather than Classical *ut*, introduces the result clause. *Vix* renders *a pena*, and *intra* governs the accusative *ignem*. *Foret* (3rd sg. imperf. subj. of *sum*, equivalent to *esset*) with predicate *nota* (fem. nom. sg., ‘recognizable’) gives the hypothetical force of *fora … nota*.
 
 > 124 L'altr' era, come se le carni e l'ossa  
 > (The other was as if her flesh and bones)
@@ -1003,8 +999,8 @@
 > 125 Fuissent de smaragdo facta;  
 > (Had been made of emerald;)
 
-- *Alia erat* renders *L'altr' era* without an article: *alia* is feminine nominative singular used substantivally, and *erat* is the 3rd sg. imperfect indicative of *sum*. *Ac si* ‘as if’ renders *come se* and introduces a comparison in the subjunctive.
-- *Caro et ossa* are the coordinated subjects of *fuissent … facta*: *caro* ‘flesh’ is feminine nominative singular, *ossa* ‘bones’ neuter nominative plural of *os, ossis*. Latin has neither the articles of *le carni e l'ossa* nor an expressed possessive, and uses a singular mass noun for the Italian plural *carni*.
+- *Alia erat* renders *L’altr’ era* without an article: *alia* is feminine nominative singular used substantivally, and *erat* is the 3rd sg. imperfect indicative of *sum*. *Ac si* ‘as if’ renders *come se* and introduces a comparison in the subjunctive.
+- *Caro et ossa* are the coordinated subjects of *fuissent … facta*: *caro* ‘flesh’ is feminine nominative singular, *ossa* ‘bones’ neuter nominative plural of *os, ossis*. Latin has neither the articles of *le carni e l’ossa* nor an expressed possessive, and uses a singular mass noun for the Italian plural *carni*.
 - *Fuissent … facta* is the 3rd pl. pluperfect subjunctive passive of *facio*: *fuissent*, the pluperfect subjunctive of *sum*, combines with the perfect passive participle *facta*. The participle is neuter plural, agreeing in form with *ossa* and serving for both things together. *De smaragdo* (*de* with the ablative of material) stands between auxiliary and participle, just as *di smaraldo* stands between *fossero state* and *facte*.
 
 > 126 La terza parea neve testè mossa.  
@@ -1037,7 +1033,7 @@
 - *Et aliquando … aliquando* reproduces the alternation *Et hor … Hor*, using ‘at one time … at another’. *Videbantur* is the plural of *videbatur*, matching *parean*; *tracte* (for *tractae*, perfect passive participle of *traho*) is predicative, feminine nominative plural referring to the three women.
 - *Ab alba … a rubea* renders *dalla bianca … dalla rossa* with the ablative of personal agent. Both adjectives stand for persons without an article; *ab* before the vowel and *a* before the consonant are forms of the same preposition. The second phrase shares *videbantur … tracte* with the first.
 - *Et a cantu istius* keeps *e dal canto di questa* before the subject and verb of the next clause. Here *a* with the ablative marks the source from which the pace is taken; *cantu* is ablative singular of fourth-declension *cantus*, and *istius* is genitive singular of *iste*, ‘of this one’, referring to the one just called *rubea*.
-- *Alie capiebant iter* follows *L'altre toglean l'andar*: *alie* (for *aliae*) is feminine nominative plural used substantivally, *capiebant* the 3rd pl. imperfect indicative active of *capio*. For the substantivized infinitive *l'andar* Serravalle uses a noun, *iter* (neut. acc. sg.), here their ‘going’ or ‘pace’.
+- *Alie capiebant iter* follows *L’altre toglean l’andar*: *alie* (for *aliae*) is feminine nominative plural used substantivally, *capiebant* the 3rd pl. imperfect indicative active of *capio*. For the substantivized infinitive *l’andar* Serravalle uses a noun, *iter* (neut. acc. sg.), here their ‘going’ or ‘pace’.
 - In *tarde e racte* the Italian feminine plurals describe the women in their going. Latin transfers the qualities to their going itself: *et tardum et velox* is a pair of neuter accusative singular adjectives agreeing with *iter*, with the conjunction repeated, ‘both slow and swift’.
 
 > 130 Dalla sinistra quattro facean festa,  
@@ -1060,8 +1056,8 @@
 
 - *A sinistra* renders *Dalla sinistra* as a phrase of position, ‘on the left’, with *sinistra* in the ablative. *Quatuor* (with single *t* for *quattuor*) is an indeclinable numeral serving as subject. *Faciebant festum* closely models *facean festa*: *faciebant* is the 3rd pl. imperfect indicative active of *facio*, with the neuter accusative singular *festum* as object.
 - *Purpura vestite* renders *In porpora vestite* without *in*: *purpura* is an ablative specifying what they are clothed in. *Vestite* (for *vestitae*, perfect passive participle of *vestio*) is feminine nominative plural, describing the four as they *faciebant festum*, not forming a separate finite verb.
-- *Retro modum* follows *dietro al modo* closely. *Retro*, used prepositionally with the accusative *modum*, carries the Italian sense of following someone’s measure; it is not the usual Classical way to say ‘in accordance with’. *Unius ipsarum*, dependent on *modum*, renders *d'una di lor* by two genitives with different functions: *unius* ‘of one’ specifies whose measure, and *ipsarum* (fem. gen. pl. of *ipse*) is partitive, ‘of them’.
-- *Que* (for *quae*) renders *ch'*: its antecedent is the one denoted by *unius*, but the relative itself is feminine nominative singular, subject of *habebat* (3rd sg. imperf. ind. act. of *habeo*). *Tres oculos* is its masculine accusative plural object, as *tre ochi* is the object of *havea*; *in capite* keeps *in testa*, with the ablative singular of *caput* for location.
+- *Retro modum* follows *dietro al modo* closely. *Retro*, used prepositionally with the accusative *modum*, carries the Italian sense of following someone’s measure; it is not the usual Classical way to say ‘in accordance with’. *Unius ipsarum*, dependent on *modum*, renders *d’una di lor* by two genitives with different functions: *unius* ‘of one’ specifies whose measure, and *ipsarum* (fem. gen. pl. of *ipse*) is partitive, ‘of them’.
+- *Que* (for *quae*) renders *ch’*: its antecedent is the one denoted by *unius*, but the relative itself is feminine nominative singular, subject of *habebat* (3rd sg. imperf. ind. act. of *habeo*). *Tres oculos* is its masculine accusative plural object, as *tre ochi* is the object of *havea*; *in capite* keeps *in testa*, with the ablative singular of *caput* for location.
 
 ## Lines 133–144 — The Two Elders, the Four, and the Solitary Sleeper
 
@@ -1097,19 +1093,18 @@
 > (Made for the creatures she holds most dear.)
 
 > 136 Unus se monstrabat aliquem de familiaribus  
-> (One looked like a member of the household)
+> (One showed himself one of the household)
 >
 > 137 Illius summi Ypocratis, qui naturam  
-> (Of that great Hippocrates, who nature)
+> (Of that supreme Hippocrates, who made nature)
 >
 > 138 Animalibus fecit que ipsa habet magis cara.  
-> (Made for the creatures she holds most dear.)
+> (For the creatures which she holds most dear.)
 
 - *Unus se monstrabat aliquem de familiaribus* closely follows *L’un si mostrava alcun de famiglari*. *Unus* (nom. masc. sg.) stands alone for ‘the one’; *monstrabat* is third-person singular imperfect active indicative of *monstro*, matching the imperfect *mostrava*. The accusative reflexive *se* is its object, and *aliquem* (acc. masc. sg. of *aliquis*) is predicative: ‘showed himself [as] someone’. Partitive *de* with the ablative plural *familiaribus* (substantival *familiaris*, ‘member of a household or circle’) reproduces *de famiglari* where a partitive genitive was also available.
 - *Illius summi Ypocratis* renders *di quel sommo Ypochrate* by a genitive dependent on *familiaribus*. *Illius* is the genitive singular of *ille*; *summi* agrees with the name. *Ypocratis* is the genitive of *Hippocrates*, with medieval spelling: initial *Y-* and single *p*.
 - *Qui naturam / animalibus fecit* changes the construction of *che natura / agl’animali fe’*. In the Italian, *natura* is the subject of *fe’* and *che*, referring to *Ypochrate*, its object. In Latin, *qui* (nom. masc. sg.) makes Hippocrates the subject, and *naturam* (acc. sg.) makes nature the object. *Fecit* (third-person singular perfect active indicative of *facio*) matches *fe’* in tense; *animalibus* (dat. pl. of *animal*) renders *agl’animali* as a dative of benefit without a preposition.
 - *Que ipsa habet magis cara* follows *ch’ella ha più cari*. *Que* is medieval *quae*, here accusative neuter plural: it takes its gender and number from *animalibus*, but its case from its function as object of *habet* (third-person singular present active indicative of *habeo*). *Ipsa* (nom. fem. sg.) resumes *natura* as the subject, like *ella*. *Cara* (acc. neut. pl. of *carus*) is predicative of *que*; *magis cara* copies *più cari* with an adverb rather than the inflected comparative *cariora*.
-- Translation note: The Latin translation’s “who nature / Made for the creatures” obscures the reversal if read, like the Italian, with nature as the maker. The Latin means ‘who made nature for the creatures’: *qui* is the maker and *naturam* what he made.
 
 > 139 Mostrava l'altro la contraria cura  
 > (The other showed the contrary care)

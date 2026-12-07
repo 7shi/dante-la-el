@@ -41,12 +41,11 @@
 > (Which already, shining, all the west)
 >
 > 6 Mutabat in album aspectum celestrem:  
-> (Was turning to a pale azure appearance;)
+> (Was changing into a white, sky-blue aspect;)
 
 - *Feriebat me sol* keeps the order of *feriami ’l sole*, with the subject *sol* after the verb and its object. *Feriebat* is the 3rd sg. imperfect indicative active of *ferio*; *me* makes the enclitic *-mi* a separate accusative. *Super humerum dextrum* renders the two prepositions of *in su l’homero destro* by *super* with the accusative; *dextrum* agrees with *humerum*.
 - *Qui* interprets *che* as a relative with *sol* as antecedent: it is masculine nominative singular, the subject of *mutabat* (3rd sg. imperf. ind. act. of *muto*). *Iam, radiando* closely follows *già, raggiando*: *radiando* is the ablative singular of the gerund of *radio*, used adverbially, ‘by shining’. *Totum occidentem*, accusative singular, remains the direct object, placed before the verb as in Italian.
 - *In album aspectum celestrem* keeps *in* with the result of the change, here expressed by the accusative. Both *album* and *celestrem* agree with *aspectum* (acc. sg. of *aspectus*). Where the Italian distinguishes the resulting *bianco* from *di cilestro*, Serravalle makes the latter an adjective of the resulting appearance as well. *Celestrem* is an accusative of *celester* ‘of the sky’, with medieval *e* for *ae*.
-- Translation note: The translation of the Latin, “a pale azure appearance”, makes *album* a qualification of the blue. Grammatically it qualifies *aspectum*: the change is ‘to a white, sky-like appearance’.
 
 > 7 Et io facea coll'ombra più dolente  
 > (And with my shadow I made more intense)
@@ -153,10 +152,10 @@
 > (Than for cold water does an Indian or an Ethiopian.)
 
 > 19 Non solum michi tuum responsum est opus;  
-> (Your answer is needed not by me alone,)
+> (Not to me alone is your answer needful,)
 >
 > 20 Sed omnes isti habent de eo maiorem sitim  
-> (For all these thirst for it more)
+> (But all these have greater thirst for it)
 >
 > 21 Quam de aqua frigida Indus vel Ethiops.  
 > (Than an Indian or Ethiopian for cold water.)
@@ -164,7 +163,6 @@
 - *Non solum michi tuum responsum est opus* follows *Non sol a me la tua risposta è huopo*, again replacing *a me* with the dative. *Tuum responsum* is naturally read as the neuter nominative subject, with *opus* predicative, ‘your answer is needful’; the more usual impersonal construction would put the thing needed in the ablative, *tuo responso opus est*.
 - *Sed omnes isti* changes the causal link *Chè* (‘for’) into an adversative one, answering *non solum* with *sed* (‘but’). *Omnes isti* are nominative masculine plural, with demonstrative *isti* used substantivally for *questi*. *Habent* (3rd pl. present indicative active of *habeo*) takes *maiorem sitim* as its object; *maiorem* is the accusative feminine singular comparative of *magnus*, agreeing with *sitim*.
 - *De eo* spells out *n’* in *n’hanno*: *eo* is ablative neuter singular, referring to *responsum*. *Quam* introduces the comparison after *maiorem*. *De aqua frigida* repeats the construction with *de* for the object of thirst, closely following Italian *d’acqua fredda*. *Indus vel Ethiops* supplies alternative nominative singular subjects of an understood *habet*, as in Italian *Yndo o Etyopo*; neither noun depends on *de*.
-- Translation note: The Latin translation’s “For all these” gives the force of Italian *Chè*, not of Latin *sed*, which means ‘but’.
 
 > 22 Dinne, come tu fai di te parete  
 > (Tell us, how do you make of yourself a wall)
@@ -386,19 +384,17 @@
 > (Intent on listening, to judge by their looks.)
 
 > 49 Et adherent michi, sicut ante,  
-> (And they drew near me, as before,)
+> (And they cling to me, as before,)
 >
 > 50 Ipsimet qui me precati fuerant,  
 > (Those same ones who had entreated me,)
 >
 > 51 Attoniti ad auscultandum in eorum aspectibus.  
-> (Their faces intent on listening.)
+> (Intent on listening, in their looks.)
 
 - *Et adherent michi* shifts from the past of *e raccostarsi a me* (here *raccostarsi* is a contracted plural past form, not an infinitive) to *adherent*, 3rd pl. pres. ind. act. of *adhereo* (classical *adhaereo*). The verb suggests close attachment rather than renewed approach. Its dative *michi*, a medieval spelling of *mihi*, replaces *a me*. *Sicut ante* follows *come davanti*, using *ante* adverbially, ‘as before’.
-- Translation note: The Latin translation “And they drew near me” puts *adherent* in the past; the Latin uses the present, ‘they keep close to me’.
 - *Ipsimet* is the postponed subject of *adherent*: nom. masc. pl. *ipsi*, reinforced by *-met*, renders both elements of *essi medesmi*. *Qui* is likewise nom. masc. pl., subject of *precati fuerant*. *Me* remains the accusative object. The deponent *precor* has active meaning: *precati* is its perfect participle agreeing with *qui*, and *fuerant* is 3rd pl. pluperf. ind. of *sum*. The expanded compound *precati fuerant*, rather than the ordinary *precati erant*, renders the single pluperfect sense of *m’havean pregato*.
 - *Attoniti* (nom. masc. pl., participial adjective from *attono*) qualifies *ipsimet*, not their faces. It renders *attenti* with a stronger word, ‘riveted’. *Ad auscultandum* again uses *ad* with an acc. gerund for the Italian *ad* with an infinitive. *In eorum aspectibus* closely follows *ne’ lor sembianti*: *in* governs the abl. pl. of fourth-declension *aspectus*, and *eorum* is a possessive gen. pl. The phrase indicates where the listeners’ attention is apparent.
-- Translation note: The Latin translation “Their faces intent on listening” makes the faces themselves intent. In the Latin it is the people who are intent on listening, as appears in their looks.
 
 ## Lines 52–60 — My Limbs Are Here With Me
 
@@ -443,7 +439,7 @@
 > 57 Cum sanguine suo et etiam cum suis iuncturis.  
 > (With their blood and also with their joints.)
 
-- *Non remanserunt* (3rd pl. perf. ind. act. of *remaneo*) replaces the compound *non son rimase* with a simple perfect. The subject is postponed to the next line in both texts. *Acerba nec matura* keeps the order of *acerbe nè mature*, but the two predicate adjectives are nominative **neuter** plural to agree with *membra* (pl. of *membrum*), rather than feminine plural as in Italian. *Nec* continues the negation begun by *non*.
+- *Non remanserunt* (3rd pl. perf. ind. act. of *remaneo*) replaces the compound *non son rimase* with a simple perfect. The subject is postponed to the next line in both texts. *Acerba nec matura* keeps the order of *acerbe nè mature*, but the two predicate adjectives are nominative neuter plural to agree with *membra* (pl. of *membrum*), rather than feminine plural as in Italian. *Nec* continues the negation begun by *non*.
 - *Membra mea* retains the postposed possessive of *le membra mie* without the article. *In mundo* makes the place indicated by *di là* explicit, using *in* with the ablative of place where. *Sed sunt hic mecum* follows *ma son qui meco* closely: *sunt* is the 3rd pl. pres. ind. of *sum*, *hic* is the adverb ‘here’, and *mecum* has *cum* attached after the ablative personal pronoun *me*.
 - *Cum sanguine suo* renders *col sangue suo* with *cum* and the ablative singular of *sanguis*; *cum suis iuncturis* likewise renders *co’le sue giuncture* with the ablative plural of *iunctura*. The reflexive possessives refer back to *membra* but agree with the things possessed: masculine singular *suo*, feminine plural *suis*. The repeated *cum* follows the repeated Italian preposition; *et etiam* adds ‘also’ to the simple conjunction *e*.
 
@@ -466,12 +462,11 @@
 > (There is a lady above who obtains grace for me,)
 >
 > 60 Propter quam mortale per vestrum mundum porto.  
-> (And for her I carry my mortal body through your world.)
+> (On account of which I carry the mortal through your world.)
 
 - *Donna est superius* keeps the order of *Donna è di sopra* and takes over the Italian noun *donna* rather than using *domina*; it functions as the nominative feminine singular subject of *est*. *Superius* is the comparative adverb ‘higher up’, replacing the prepositional phrase *di sopra*.
 - *Que michi acquirit gratiam* follows *che n’acquista gratia*. *Que* (classical *quae*) is nominative feminine singular, referring to *Donna* and serving as subject of *acquirit* (3rd sg. pres. ind. act. of *acquiro*). *Gratiam* is its accusative singular object. For *n’*, rendered “us” in the Italian translation, Serravalle specifies a singular beneficiary: *michi*, the medieval spelling of *mihi*, dative of *ego*.
 - *Propter quam* gives *Perchè’l* a causal relative construction, ‘on account of which’: *quam* is feminine accusative singular after *propter*, with the immediately preceding *gratiam* as its natural antecedent. Italian *’l* is the article of *mortal*, not part of the connective. Latin needs no article: *mortale* is the substantivized neuter accusative singular of *mortalis*, ‘what is mortal’, the object of *porto* (1st sg. pres. ind. act. of *porto*). *Per vestrum mundum* retains *per vostro mondo*, with *per* governing the accusative of the space traversed; both versions leave the verb until last.
-- Translation note: The Latin translation’s “And for her” takes *quam* back to *Donna*. The closer connection is with *gratiam*: ‘by reason of which grace’, corresponding to “Whereby” in the Italian translation.
 
 ## Lines 61–75 — The Question and the Blessing
 
@@ -485,19 +480,18 @@
 > (That is full of love and spreads widest,)
 
 > 61 Sed si vestra maior voluntas satia  
-> (But may fulfillment of your greatest desire)
+> (But so may your greater will satisfied)
 >
 > 62 Cito veniat, ita quod celum vos hospitetur  
 > (Soon come, so that Heaven may receive you,)
 >
 > 63 Quod plenum amoris et magis amplum spatiatur,  
-> (Which is full of love and wider in its expanse;)
+> (That full of love and more ample spreads;)
 
 - *Sed si vestra maior voluntas satia* follows the order of *Ma se la vostra maggior vogla satia*, omitting the article. *Si* takes up the Italian *se* of wishing: the wish serves as an appeal before the imperative *Dicite*. *Maior*, the comparative of *magnus*, agrees with *voluntas* (nom. fem. sg.); *satia* ‘satisfied’ is likewise feminine singular and closely reproduces the Italian predicate adjective.
 - *Cito veniat* renders *Tosto divegna* by ‘may it soon come’ rather than ‘may it soon become’. *Veniat* is 3rd sg. pres. subj. act. of *venio*, corresponding in mood to *divegna*. Its subject is *vestra maior voluntas*, with *satia* predicated of that desire.
 - *Ita quod celum vos hospitetur* follows *sì che ’l ciel v’alberghi*. The consecutive *ita quod* with the subjunctive corresponds to Classical *ita ut*. *Celum* (for *caelum*) is nominative, the subject of *hospitetur* (3rd sg. pres. subj. of the deponent *hospitor*); the verb is used transitively, ‘receive as a guest’, with *vos* accusative, like *alberghi* with *v’*.
 - *Quod* in line 63, unlike *quod* in line 62, is a relative pronoun (nom. neut. sg.) referring to *celum*. *Plenum amoris* preserves *pien d’amore*, with the complement of *plenum* in the genitive. *Magis amplum* reproduces *più ampio* by an analytic comparative rather than *amplius*; both *plenum* and *amplum* agree with *quod*. *Spatiatur* (3rd sg. pres. ind. of the deponent *spatior*) renders *si spatia* without a separate reflexive pronoun.
-- Translation note: The translation of the Latin makes “fulfillment” the subject of “come”. The Latin subject is the desire itself; *satia* describes it as satisfied.
 
 > 64 Ditemi, acciò ch'ancor carte ne verghi,  
 > (Tell me, that I may yet cover pages with it,)
@@ -584,12 +578,11 @@
 > (Resumed the one who first questioned me,)
 >
 > 75 Ut moriaris melius experientiam imbarchas!  
-> (So that you may die wiser, gather experience!)
+> (So that you may die better, take experience aboard!)
 
 - *Beatum te* renders *Beato te* as an exclamatory accusative: *beatum* agrees with *te*, with no expressed verb. *Qui* refers to *te* but is nominative as subject of *imbarchas*. Where *de le nostre marche* indicates the regions from which the experience comes, *per nostras marchas* uses *per* with the accusative, ‘through our regions’; medieval *marcha* closely matches *marca*.
 - *Reincepit illa que prius me requisivit* preserves the interruption between *qui* and its verb. *Reincepit* (3rd sg. perf. ind. act. of *reincipio*) renders *Ricominciò*, with the subject *illa* following as *colei* does. *Que* (for *quae*, nom. fem. sg.) is the subject of *requisivit* (3rd sg. perf. ind. act. of *requiro*). *Prius* renders *pria*; *me* is the accusative of the person questioned.
 - *Ut moriaris melius* changes *Per morir meglo* from a preposition and infinitive to a finite purpose clause: *moriaris* is 2nd sg. pres. subj. of the deponent *morior*, and *melius* is the comparative adverb ‘better’. *Experientiam* (acc. fem. sg.) precedes its verb as *sperienza* does. *Imbarchas* (2nd sg. pres. ind. act. of *imbarcho*) takes over *imbarche* and its image of taking something aboard. The second person follows the antecedent *te* of the relative *qui*.
-- Translation note: The translation of the Italian makes “take experience aboard!” an imperative; *imbarche* is the verb of the relative clause begun by *che* in line 73, ‘you who take experience aboard’. Likewise, in the translation of the Latin, “gather experience!” is not a command, and *melius* means ‘better’, modifying ‘die’, not “wiser”.
 
 ## Lines 76–87 — The Two Companies’ Self-Reproaches
 
@@ -892,12 +885,11 @@
 > (Which, as long as the modern usage lasts,)
 >
 > 114 Facient cara adhuc illorum atramenta.  
-> (Will still keep their ink precious.)
+> (Will still make their inks precious.)
 
 - *Et ego ad eum* mirrors *Et io a lui*, again leaving the verb of speaking unexpressed. *Dulcia dicta vestra* retains the order of *Li dolci decti vostri* without the article. *Dicta* is the substantivized neuter plural of *dictus*, the perfect passive participle of *dico*; *dulcia* and postposed *vestra* agree with it. The plural possessive preserves the change from *tua* to respectful *vostri*.
 - Relative *que* (for *quae*, here neuter nominative plural) refers to *dicta* and is the subject of *facient*. The intervening *quanto durabit usus modernus* copies *quanto durerà l’uso moderno*, using *quanto* temporally for *quamdiu* ‘as long as’. *Durabit* is the third-person singular future indicative active of *duro*; its postposed subject is *usus* (nom. sg., fourth declension), with *modernus* agreeing.
 - *Facient cara* retains the future of *faranno cari*: *facient* (3rd pl. fut. ind. act. of *facio*) takes *atramenta* as its object and *cara* as the predicate of that object, both neuter accusative plural. *Adhuc* occupies the place of *ancor*; *illorum*, genitive plural referring to *dicta*, renders possessive *loro* before *atramenta* ‘inks’.
-- Translation note: The Latin translation’s “Will still keep their ink precious” gives *facient* a sense of preservation. *Facient cara* means ‘will make precious’, as does *faranno cari*.
 
 ## Lines 115–126 — Craftsmanship and Reputation
 
@@ -979,7 +971,7 @@
 > (From cry to cry giving him alone the praise,)
 >
 > 126 Finchè l'ha vincto el ver con più persone.  
-> (Until truth prevailed over it with more people.)
+> (Until truth has overcome him with more people.)
 
 > 124 Sic fecerunt multi antiqui de Guictone,  
 > (So many elders did with Guittone,)
@@ -988,12 +980,11 @@
 > (From shout to shout alone giving him praise,)
 >
 > 126 Quousque eum veritas vicit cum pluribus personis.  
-> (Until truth prevailed over him among more people.)
+> (Until truth overcame him with more people.)
 
 - *Sic fecerunt multi antiqui de Guictone* follows the order of *Così fer molti antichi di Guidone*. *Fecerunt*, third-person plural perfect indicative active of *facio*, renders the shortened perfect *fer*. *Multi antiqui* is nominative plural, ‘many of the men of old’; *de Guictone* retains the prepositional construction, ‘in the case of Guittone’, with an ablative form of the name rather than the manuscript’s *Guidone*.
 - *De clamore in clamorem* reproduces *Di grido in grido*, marking the starting point by *de* with the ablative and the direction by *in* with the accusative. *Solum dando ei pretium* keeps the Italian gerund in *pur lui dando pregio*: *dando* is the ablative gerund of *do*, expressing how they acted, with *pretium* as its accusative object and *ei* as the dative recipient. *Solum* is adverbial, ‘only’; unlike *pur lui*, it is separated from the recipient by *dando*.
 - *Quousque* ‘until’ introduces the endpoint as an accomplished event. *Eum veritas vicit* replaces the compound perfect *l’ha vincto* with *vicit*, third-person singular perfect indicative active of *vinco*. The object still comes first, but the subject, *veritas* for substantival *el ver*, now precedes the verb. Masculine accusative *eum* makes the personal reference of the elided Italian object explicit. *Cum pluribus personis* follows *con più persone*, with *pluribus*, the comparative of *multus*, agreeing in the ablative plural with *personis*.
-- Translation note: The Italian translation’s “prevailed over it” misses the personal object: *l’ha vincto* means ‘has overcome him’. The Latin translation’s “among more people” likewise obscures the construction of *cum pluribus personis*: it is ‘with more people’, not ‘among more people’.
 
 ## Lines 127–138 — A Prayer Request and a Welcome for a Name
 
