@@ -474,7 +474,7 @@ Bene facit Bagnacavallum, oppidum in Romandiola sic dictum, in quo erant multi v
 &emsp;Fulgur visum fuit, quando aierem findit,\
 &emsp;Vox que venit contra nos, dicendo:
 
-(1) est. — (2) che. — (3) andando oltra. — (3) di Caym.
+(1) est. — (2) che. — (3) andando oltra. — (4) di Caym.
 
 Bene facient Pagani, domus nobilis de Romandiola, postquam demonium eorum recedet; sed non tamen quin purum unquam remaneat ex ipsis testimonium. Nota quod Maginardus Paganus, idest de domo Paganorum, orbatus patre suo Pagano, sic nominato, remansit pupillus in suo territorio, sive dominio, quod hodierna die vocatur *El Podere de Pagani*, de quo dictum est in Inferno capitulo vicesimoprimo. Qui, propter beneficium quod receperat a Florentinis, semper tenuit cum eis partem guelfam, et pro eis ubique erat contra Gebellinos; aliter tamen de natura erat gebellinus: et ideo in Faventia, in Ymola erat gebellinus, in Tuscia erat guelfus; et hoc erat sibi ad infamiam, quod in uno loco esset guelfus et in alio gebellinus. Ideo dicit textus: Bene facient Pagani, idest de domo Paganorum, postquam demonium eorum, idest postquam domus eorum, deficiet, quia nemo de tali domo remansit; sed non tamen, quin purum, idest malum, remaneat (per antifrasim loquitur), ex ipsis testimonium, propter variationem in partibus gebellina et guelfa.
 

@@ -534,6 +534,4 @@ La Vergine, di grazia e d' umiltà vestita, regale e poverella, alta più che cr
 
 Mentr' io mi dilettava di guardare Le immagini di tante umilitadi, E per lo fabro loro a veder care, Ecco di qua, ma fanno i passi radi, Mormorava il Poeta, molte genti; Queste ne invieranno agli alti gradi.
 
-E però Gli occhi *suoi*, che a mirar erano intenti, Per veder novitati ond'eran vaghi.
-
-Volgendosi ver lui, non furon lenti.
+E però Gli occhi *suoi*, che a mirar erano intenti, Per veder novitati ond'eran vaghi, Volgendosi ver lui, non furon lenti.

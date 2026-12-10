@@ -364,7 +364,7 @@ Florentia est hic vocativi casus. Et tres, qui hoc intellexerunt pro responso, r
 
 Ego eum sequebar, et modicum iveramus, quod sonus aque erat nobis ita vicinus, quod, quamquam loquuti fuissemus ad invicem, supple, vix fuissemus auditi, scilicet unus ab alio.
 
-Sicut ille fluvius, qui habet proprium iter, prius a monte Veso versus orientem ad sinistrum latus Appennini, quod vocatur Aquaquieta superius, antequam se per valles precipitet in infimum lectum, et apud Forlivium illius nominis est vacans, resonat ibi supra Sanctum Benedictum de Alpibus, ut cadat ad unum descensum, ubi debebat pro mille esse receptaculum. Vult dicere hic auctor, quod aqua huius rivi cadebat de alto in bassum, sive in ymum, cum sono grandi et confuso, sicut cadit una aqua in Romandiola in 27
+Sicut ille fluvius, qui habet proprium iter, prius a monte Veso versus orientem ad sinistrum latus Appennini, quod vocatur Aquaquieta superius, antequam se per valles precipitet in infimum lectum, et apud Forlivium illius nominis est vacans, resonat ibi supra Sanctum Benedictum de Alpibus, ut cadat ad unum descensum, ubi debebat pro mille esse receptaculum. Vult dicere hic auctor, quod aqua huius rivi cadebat de alto in bassum, sive in ymum, cum sono grandi et confuso, sicut cadit una aqua in Romandiola in
 
 <!-- p. 210 (0264) -->
 

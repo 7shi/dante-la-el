@@ -92,7 +92,7 @@ Anno 1392 die 25 Aug. Renovatio numeri Dominorum Cardinalium, qui sunt numero XX
 
 Diaconi Cardinales — Amedeus Sancte Marie Nove Saluciarum.
 
-(Ex Archiv. Vat. *Oblig. serv. commun*. 1388-1406, vol. 305, pag. 58.) VI
+(Ex Archiv. Vat. *Oblig. serv. commun*. 1388-1406, vol. 305, pag. 58.)
 
 <!-- p. XLII (0048) -->
 

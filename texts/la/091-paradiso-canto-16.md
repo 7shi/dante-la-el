@@ -594,7 +594,7 @@ S' affaticava, e chi si dava all'ozio.
 
 Ma fin qui in fondo non differirebbe dal Fausto di Goëthe; e qui fermandosi, mostrerebbe un intelletto ben guasto, se non vogliamo dire che tutto il potere dell'intelligenza si chiuda in una viva e scomposta fantasia, a cui sono appagamento violenti contrasti, dissolvimenti, il nulla. L'intelletto è vigore alto, sereno, divino, il quale spazia sopra il tempestoso fluttuare di questa bassa marea, e si appunta dove tutto ciò che è reale avrà compimento e pace. E lassù il Poeta si fissa e se ne sente beato.
 
-Scegliamo fra tutti il tratto seguente. Egli è nel Sole, dove, udite da Tommaso d'Aquino molte belle ed importanti cose, fa sì che all'invito di Beatrice un altro di quegli spiriti beati lo chiarisca della trasumanazione che 'ci aspetta in cielo.
+Scegliamo fra tutti il tratto seguente. Egli è nel Sole, dove, udite da Tommaso d'Aquino molte belle ed importanti cose, fa sì che all'invito di Beatrice un altro di quegli spiriti beati lo chiarisca della trasumanazione che ci aspetta in cielo.
 
 A costui fa mestieri (e nol vi dice\
 Nè con la voce, nè pensando, ancora)\

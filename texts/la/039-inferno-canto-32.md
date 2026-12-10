@@ -546,7 +546,7 @@ Che altro ci mostra in quel profondo la rivelazione, eccetto che un fuoco avvamp
 Non fece al corso suo sì grosso velo\
 Di verno la Danoia in Ostericch\
 Nè 'l Tanai là sotto il freddo cielo,\
-Com'era quivi: chè se Tambernicch.\
+Com'era quivi: chè se Tambernicch,\
 Vi fosse su caduto, o Pietrapiana,\
 Non avria, pur dall'orlo, fatto chricch?
 

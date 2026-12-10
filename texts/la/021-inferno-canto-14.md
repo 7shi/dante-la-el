@@ -322,7 +322,7 @@ Tacendo devenimus illuc, unde scaturit, *spiccia*, extra arenam, idest fluit, un
 
 Hic inducit unam comparationem ad describendum hunc parvum fluvium, dicens: Qualiter de bullicame exit unus ruscellus, idest rivulus, qui dividit postea inter illud et peccatrices, taliter quod per arenam inferius ille ibat. Nota, quod prope Viterbium est unus fons magnus, de quo exit acqua calidissima, bullientissima; et quia ibi sunt bona balnea, sunt prope plurime domus, in quibus diversi solebant abitare. Inter alias est una domus, in qua habitant meretrices. Modo ille rivulus, fluens de bullicame, dividit domum meretricum a bullicame; et certe illa aqua illius rivuli, est tante efficacie, quod terram, per quam fluit, convertit in lapides duros. Ego vidi, quod infra quindecim dies terram, per quam fluit, ille rivulus, convertit in lapidem.
 
-Fundus suus, idest rivoli, et ambe pendices, idest latera, facte erant petra, et yma[r]gines a latere, unde ego percepi 24
+Fundus suus, idest rivoli, et ambe pendices, idest latera, facte erant petra, et yma[r]gines a latere, unde ego percepi
 
 <!-- p. 186 (0240) -->
 
