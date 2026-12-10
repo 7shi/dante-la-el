@@ -1,13 +1,11 @@
 page	line	printed	fixed	applied	source	note
 0023	19	1493	1393	yes	edition	Editors' preface; he stayed four years and left in 1398; found by the read-through.
 0023	19	1498	1398	yes	edition	Editors' preface; the same page has `Da Firenze, nel 1398, partì`; found by the read-through.
-0026	38	Clemente V	Clemente VII	yes	edition	Editors' preface; the Avignon antipope of 1378–1394; found by the read-through.
 0026	39	1399	1394	yes	edition	Editors' preface; Benedict XIII followed Clement in 1394 (the same sentence); found by the read-through.
 0027	13	marzo	maggio	yes	edition	Editors' preface; 0026 has `sessione IX, del 13 maggio 1415`; found by the read-through.
 0027	33	16 gennaio	6 gennaio	yes	edition	Editors' preface; the paragraph before has `il 6 gennaio dell'anno seguente`; found by the read-through.
 0034	24	seconda	terza	yes	page	Editors' preface; the third hand writes to the end of the Purgatorio (0034, line 5); found by the read-through.
 0036	48	L'altra	« L'altra	yes	page	Editors' preface; the opening guillemet not printed, as the other readings of the list have it; found by the en translation.
-0037	26	1417	1447	yes	edition	Editors' preface; Eugene IV died in 1447; found by the read-through.
 0041	36	Ritlettendo	Riflettendo	yes	edition	Editors' preface; a `t`, without the hook of an `f`; found by the read-through.
 0045	60	moto	motu	yes	edition	Document; found by the read-through.
 0046	9	nunc	minime	yes	edition	Document; found by the read-through.
@@ -44,10 +42,7 @@ page	line	printed	fixed	applied	source	note
 0085	29	co	eo	yes	page	Latin verse 48 (Italian `ne temesse`); an italic `c` without the eye, as 0764 `volca`.
 0086	6	mici	miei	yes	page	Italian verse 23; a `c` without the bar of `e` (the `e` of `parenti` has it); the Latin has `mei`; found by the verse reading.
 0088	38	nimicantur	inimicantur	yes	edition	Commentary (`inimicatur lupis` elsewhere; Wisdom 2:24 `in orbem terrarum`); found by the read-through.
-0088	113	terram	terrarum	yes	edition	Commentary (`inimicatur lupis` elsewhere; Wisdom 2:24 `in orbem terrarum`); found by the read-through.
 0092	9	di la	di là	yes	edition	Essay; no accent visible; found by the read-through.
-0094	48	matitunale	matutinale	yes	edition	Commentary; found by the read-through.
-0094	49	matitunale	matutinale	yes	edition	Commentary; found by the read-through.
 0095	67	valnes	valens	yes	edition	Commentary; `n` and `e` transposed; found by check 2.
 0097	65	dolui	dolve	yes	page	Italian verse II 54 (the Latin `ut preciperet`); the italic lemma has the Latin `dolui` for the verse's `dolve` (line 10); found by the read-through.
 0097	89	fuvella	favella	yes	page	Italic lemma (Italian verse `favella`); an italic `u`, open at the top, unlike the `a` of `angelica`; found by check 2.
@@ -56,7 +51,6 @@ page	line	printed	fixed	applied	source	note
 0100	68	Le la volgare schira	De la volgare schiera	yes	page	Italic lemmas (the verse has `schiera`); `prompliorem` an `l`, as tall as the ascenders; found by the read-through.
 0100	92	prompliorem	promptiorem	yes	page	Italic lemmas (the verse has `schiera`); `prompliorem` an `l`, as tall as the ascenders; found by the read-through.
 0102	10	si	sì	yes	edition	Essay; no accent visible; found by the read-through.
-0111	67	Racto	Rapto	yes	page	Italic lemma of the Italian verse 34 (`Rapto che 'nteser`); no descender of `p`. Cf. 0107 `racta`: possibly the edition's spelling.
 0113	18	transirit	transivit	yes	page	Latin verse 43 (Italian `non passa`); an italic `r` for `v`, as 0259 `prerogatiram`; found by the verse reading.
 0113	62	Ledit	Dedit	yes	page	Lemma of the Latin verse `Terra lacrymosa dedit ventum`; the image shows an `L`, and GLM-OCR reads `Ledit` too.
 0125	33	honorum	bonorum	yes	edition	Commentary; `h` for `b`; found by check 2.
@@ -71,8 +65,6 @@ page	line	printed	fixed	applied	source	note
 0130	64	Cosi	Così	yes	edition	Italic lemmas; the dot as on the other `i`s, and GLM-OCR reads `Cosi` too; found by the read-through.
 0131	53	index	iudex	yes	edition	A turned `u`; GLM-OCR and Tesseract read `index` too.
 0133	54	nora	nova	yes	page	Italic lemma; the image shows `nora`; the Latin verse has `nova`.
-0135	105	verecumdabatur	verecundabatur	yes	edition	Printed `m`. Possibly the edition's spelling.
-0136	26	ractus	raptus	yes	edition	`ct` for `pt` may be the manuscript's spelling.
 0138	80	morirer	morerer	no	page	May be the manuscript's spelling.
 0139	19	moltiplicita	moltiplicità	yes	edition	Essay; no accent visible; found by the read-through.
 0139	31	gia	già	yes	edition	Essay; no accent visible; found by the read-through.
@@ -83,7 +75,6 @@ page	line	printed	fixed	applied	source	note
 0139	85	puo	può	yes	edition	Essay; no accent visible; found by the read-through.
 0142	72	regola	regula	yes	page	Italic lemma; the image shows `regola` (the Italian form); the Latin verse has `Regula`.
 0144	78	malus	maius	yes	edition	The image shows `malus` clearly; the sense needs `maius`.
-0145	100	respondidi	respondi	yes	page	Italic lemma (the Latin verse 58 has `respondi`); found by the read-through.
 0146	6	Verrauno	Verranno	yes	edition	`u` for the first `n` (a turned letter).
 0147	79	solos	soles	yes	page	The lemma (Latin verse 23) has `soles`.
 0148	77	reclos	rectos	yes	page	Italic gloss; a tall italic `l`, as in `Oculos`, for `t`; the Latin verse 31 above has `Rectos`; found by check 2.
@@ -98,7 +89,6 @@ page	line	printed	fixed	applied	source	note
 0161	14	penso	pensò	yes	edition	Essay; no accent visible; found by the read-through.
 0161	14	s'immagino	s'immaginò	yes	edition	Essay; no accent visible; found by the read-through.
 0161	15	di	dì	yes	edition	Essay; no accent visible; found by the read-through.
-0164	36	mostratur	monstratur	yes	edition	Possibly the manuscript's spelling.
 0175	19	pena la	pena ha la	yes	page	Italian verse IX 14 and 18 (the Latin `trahebam`, `spem habet`); line 19 is a syllable short; found by the read-through.
 0177	83	fiancum	flancum	yes	edition	The image shows the `fi` ligature; GLM-OCR and the earlier file had `flancum`.
 0181	106	iu	in	yes	edition	A turned `n`.
@@ -107,7 +97,6 @@ page	line	printed	fixed	applied	source	note
 0183	29	duplico	duplicò	yes	edition	Essay; no accent visible; found by the read-through.
 0183	29	societa	società	yes	edition	Essay; no accent visible; found by the read-through.
 0188	62	honorabilis	honorabiliter	yes	edition	The sense (adverbs) needs `honorabiliter`.
-0189	57	spondidi	spondi	yes	page	Italic lemma (`re-` / `spondidi`); the Latin verse 17 has `Respondi`.
 0190	56	mortaus	mortuus	yes	edition	Commentary; `a` for `u`; found by check 2.
 0190	78	rea-	reac-	yes	page	Commentary (`rea-` / `censa`), quoting the Latin verse 27 (`reaccensa`); one `c`.
 0196	8	di	dì	yes	edition	Essay; no accent visible; found by the read-through.
@@ -119,7 +108,7 @@ page	line	printed	fixed	applied	source	note
 0208	58	lucus	locus	yes	edition	The sense needs `locus`.
 0211	86	lux	lis	yes	page	Empedocles' strife and love (`amor et discordia`); found by the read-through.
 0213	71	temptarit	temptavit	yes	page	Italic lemma (Latin verse `temptavit`); `r` for `v`, as 0154 and 0204; found by the read-through.
-0214	16	Perpendidisti	Perpendistis	yes	page	Latin verse XII 80 (`vos`); the commentary, not a word; found by the read-through.
+0214	16	Perpendidisti	Perpendidistis	yes	page	Latin verse XII 80 (`vos`); the `-didi-` is Serravalle's form (`respondidi`), the final `s` not printed; earlier fixed `Perpendistis`; Latin verse XII 80 (`vos`); the commentary, not a word; found by the read-through.
 0214	77	miscicus	medicus	yes	page	Latin verse XII 80 (`vos`); the commentary, not a word; found by the read-through.
 0216	30	arere	avere	yes	page	Italic lemma; its second letter is the italic `r` of its fourth, as 0154 and 0204; found by check 2.
 0218	57	sciscit	scidit	yes	page	Not a word (`Ille scidit` in the verse); found by the read-through.
@@ -131,9 +120,7 @@ page	line	printed	fixed	applied	source	note
 0241	56	reglius	veglius	yes	page	Italic lemma (Italian `veglio`); `r` for `v`, as 0154, 0204 and 0213; found by the read-through.
 0242	33	quamquem	quamquam	yes	page	Latin verse; italic; `e` for `a`; found by check 2.
 0242	99	pentula	pentuta	yes	page	Italic lemma (Italian `pentuta`); found by the read-through.
-0249	52	comprehendidi	comprehendi	yes	dante	Latin verse 16 and its lemma (`comprehen-` / `didi`) alike; a syllable doubled, for `comprehendi` (Dante `s'i' ben m'accorsi`; the table had `comprehendisti`).
 0249	87	vice	vite	yes	edition	No stroke of `t` visible; found by the read-through.
-0249	102	didi	di	yes	dante	The lemma (`comprehen-` / `didi`), as the Latin verse 16; for `comprehendi`.
 0255	30	bonta	bontà	yes	edition	Essay; no accent visible; found by the read-through.
 0255	39	pero	però	yes	edition	Essay; no accent visible; found by the read-through.
 0258	19	dore	dove	yes	page	Italic lemma; the italic `r` of `era` beside it, as 0154 and 0204; found by check 2.
@@ -175,7 +162,6 @@ page	line	printed	fixed	applied	source	note
 0367	15	Massidio	Nasidio	yes	page	Italian verse XXV (the Latin `Nassidio`, the commentary `Nasidio`); found by the read-through.
 0369	90	obetrat	oberrat	yes	edition	Commentary; found by the read-through.
 0377	69	mulicbribus	muliebribus	yes	edition	Commentary; `c` for `e`, no bar; found by check 2.
-0379	18	Vi-	Gi-	yes	edition	Footnote; `Vi-`/`bilterra` for `Gibilterra`; found by the read-through.
 0380	77	expendi-	expen-	yes	page	Commentary (`expendi-` / `distis`); a syllable repeated over the line break.
 0382	30	cosi	così	yes	edition	Essay; no accent visible; found by the read-through.
 0382	93	nuoca	nuova	yes	edition	Essay; italic; `c` for `v`; found by check 2.
@@ -239,7 +225,6 @@ page	line	printed	fixed	applied	source	note
 0514	25	Quant'um	Quant'un	yes	page	Italian verse; `m` for `n`.
 0514	68	deior	peior	yes	page	Commentary; `d` for `p`; `peior` later in the line; found by check 2.
 0515	20	Si	Sì	yes	edition	Italian verse III; no accent visible; found by the read-through.
-0515	82	cillum	cilium	yes	edition	Commentary (`ad Lu-` / `cillum`, Seneca's letters to Lucilius); a second `l`, not an `i`.
 0521	4	rel	vel	yes	page	Italic lemma; an italic `r` for `v`; found by check 2.
 0523	106	spiribus	spiritibus	yes	edition	Commentary; found by the read-through.
 0525	16	l'anghio	'l cinghio	yes	page	Italian verse IV (the Latin `cingulum`); found by the read-through.
@@ -285,7 +270,6 @@ page	line	printed	fixed	applied	source	note
 0609	4	sice	sive	yes	page	Italic lemma; an italic `c` for `v`; found by check 2.
 0612	13	Semnaar	Sennaar	yes	page	Italian verse; `m` for the first `n`; found by the verse reading.
 0613	81	sparento	spavento	yes	page	Italic lemma (Italian verse `spavento`); an italic `r`, unlike the italic `v` of `sapevamo` (0640); found by check 2.
-0613	96	bar	bat	yes	other	Commentary (`Na-` / `bar`; the Vulgate `filius Nabat`); `r` for `t`; found by the read-through.
 0615	35	quousquam	quousque	yes	page	Latin verse 23 (Italian `fin che`); found by the read-through.
 0619	6	virtu	virtù	yes	edition	Essay; no accent visible; found by the read-through.
 0619	9	servitu	servitù	yes	edition	Essay; no accent visible; found by the read-through.
@@ -340,9 +324,7 @@ page	line	printed	fixed	applied	source	note
 0691	61	virtu	virtù	yes	edition	Essay; no accent visible; found by the read-through.
 0691	67	dualita	dualità	yes	edition	Essay; no accent visible; found by the read-through.
 0694	40	genutlexeram	genuflexeram	yes	page	Commentary, the incipits of the third part; found by the read-through.
-0694	41	ingionecchiato	inginocchiato	yes	page	Commentary, the incipits of the third part; found by the read-through.
 0697	92	domns	domnas	yes	page	Italic lemma (the verse `domnas`); found by the read-through.
-0701	59	ingionecchiato	inginocchiato	yes	page	Italic lemma (the verse `inginocchiato`); found by the read-through.
 0703	90	la	là	yes	edition	Essay; no accent visible; found by the read-through.
 0709	32	Etipse	Et ipse	yes	page	Latin verse; no space between the words; found by the verse reading.
 0710	3	PURGATORI	PURGATORII	yes	edition	Running head.
@@ -443,7 +425,6 @@ page	line	printed	fixed	applied	source	note
 0810	105	anri	auri	yes	page	A turned `u` (the verse has `Etatem auri`).
 0814	34	a le	a lor	yes	page	Italian verse XXIX (the Latin `eorum quatuor`); found by the read-through.
 0815	60	passuum	passum	yes	page	Commentary (the verse `Parvum passum`); found by the read-through.
-0816	32	Sensisset	Sensissem	yes	page	Latin verse (the Italian `Havrei`); found by the read-through.
 0816	74	delitie	primitie	yes	page	Commentary, the lemma (the verse `tra tante primitie`); found by the read-through.
 0818	55	ita effectu	in aspectu	yes	page	Commentary, the lemma (the verse `In aspectu vive lucis`); found by the read-through.
 0819	41	aliis	alis	yes	page	Latin verse (the commentary `sex alis`); found by the read-through.
@@ -478,7 +459,6 @@ page	line	printed	fixed	applied	source	note
 0863	6	metti	men ti	yes	page	Italian verse (the Latin `minus te persuadet`, the commentary `minus tibi persuadet`); the `e` before it kept, as the line reads with it; marked again after the review of the Italian verse.
 0863	32	scis	sis	yes	page	Latin verse (the commentary `Et sis memor`); found by the read-through.
 0865	55	scultum	scriptum	yes	page	Commentary (the verse `si non scriptum`); found by the read-through.
-0865	94	respondidit	respondit	yes	edition	Commentary; found by the read-through.
 0866	44	Supra supra	Supra suos	yes	page	Latin verse (the commentary `supra suos rivos`); found by the read-through.
 0876	24	suo	sancto	yes	page	Latin verse I (the Italian `regno sancto`, the commentary `de regno sancto`); found by the read-through.
 0877	18	Cyheron	Cytheron	yes	edition	Gloss (note 6 `Cytheron`); found by the read-through.
@@ -619,7 +599,6 @@ page	line	printed	fixed	applied	source	note
 1057	35	collo	colo	yes	page	Italian verse XV 124; the Latin verse (the commentary `colo`, `Fiesolis`); found by the read-through.
 1057	37	Fiesols	Fiesolis	yes	page	Italian verse XV 124; the Latin verse (the commentary `colo`, `Fiesolis`); found by the read-through.
 1058	23	gente	mundo	yes	page	Latin verse (the Italian `dal mondo`, the commentary `a mundo`); found by the read-through.
-1064	35	plancta	planta	yes	page	Italian verse XVI 33 and 37 (the Latin `moderna`, `suum`); the Latin verse (the commentary `sub sua planta`); found by the read-through.
 1066	40	substituendum	sustinendum	yes	page	Commentary (the verse `ad sustinendum`); found by the read-through.
 1066	102	infirmate	infirmitate	yes	edition	Commentary; `it` not printed; found by check 2.
 1067	73	defe-	defece-	yes	edition	Commentary (`idest defe-` / `runt`, for `defecerunt`); found by the read-through.
@@ -635,11 +614,9 @@ page	line	printed	fixed	applied	source	note
 1072	84	Cosi	Così	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1072	109	si	sì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1072	111	Si	Sì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
-1073	11	respondidit	respondit	yes	edition	Commentary; `c` for `e`; found by the read-through.
 1073	20	cum	eum	yes	edition	Commentary; `c` for `e`; found by the read-through.
 1075	84	adhuc	ad hoc	yes	page	Italian verse XVII 13 (the Latin `planta`); the commentary (the verse `ad hoc`); found by the read-through.
 1076	32	meu	mea	yes	page	Latin verse 9; found by the verse reading.
-1076	47	plancta	planta	yes	page	Italian verse XVII 31 (the commentary lemma `in che`); the commentary (the verse `O cara planta mea`); found by the read-through.
 1076	81	fortuniam	fortunam	yes	page	Italian verse XVII 31 (the commentary lemma `in che`); the commentary (the verse `O cara planta mea`); found by the read-through.
 1077	59	correntem	torrentem	yes	page	Commentary (the verse `per torrentem`); found by the read-through.
 1077	73	ventu	vento	yes	page	Commentary (the verse `per torrentem`); found by the read-through.
@@ -656,7 +633,6 @@ page	line	printed	fixed	applied	source	note
 1093	6	d'imgiglarsi	d'ingiglarsi	yes	page	Italian verse XVIII 113; the Latin verse (the commentary `sit`); the commentary (the verse `tuum`); found by the read-through.
 1093	34	sint	sit	yes	page	Italian verse XVIII 113; the Latin verse (the commentary `sit`); the commentary (the verse `tuum`); found by the read-through.
 1093	73	totum	tuum	yes	page	Italian verse XVIII 113; the Latin verse (the commentary `sit`); the commentary (the verse `tuum`); found by the read-through.
-1097	63	indicare	iudicare	yes	edition	Commentary; `n` for `u`; found by the read-through.
 1098	54	contexeatur	contexatur	yes	edition	Commentary; found by the read-through.
 1099	6	onchiostro	inchiostro	yes	page	Italian verse; `o` for `i`; found by check 2.
 1099	71	elementia	clementia	yes	edition	Commentary; `e` for `c`; found by check 2.
@@ -726,16 +702,12 @@ page	line	printed	fixed	applied	source	note
 1176	26	suum	sive	yes	page	Italian verse XXVI 31; the Latin verse (the commentary `sive leviter sive fortiter`); the commentary (the verse `imprimatur`); found by the read-through.
 1176	90	exprimatur	imprimatur	yes	page	Italian verse XXVI 31; the Latin verse (the commentary `sive leviter sive fortiter`); the commentary (the verse `imprimatur`); found by the read-through.
 1177	55	probatur	fundatur	yes	page	Italian verse XXVI 40, 42 and 53 (the Latin `veracis`, `videre`, `imo`); the commentary (the verse `fundatur`); found by the read-through.
-1177	91	respondidisti	respondisti	yes	edition	Italian verse XXVI 40, 42 and 53 (the Latin `veracis`, `videre`, `imo`); the commentary (the verse `fundatur`); found by the read-through.
 1178	42	quero	amo	yes	page	Latin verse (the Italian `amo`, the commentary `amo`); found by the read-through.
 1181	33	nongintis	nongentis	yes	edition	Italian verse XXVI 121, 127 and 134 (the Latin `omnia`, `effectus`, `I`); the Latin verse (the commentary `nongentis`); the commentary (the verse `concilium`); found by the read-through.
-1181	78	consilium	concilium	yes	page	Italian verse XXVI 121, 127 and 134 (the Latin `omnia`, `effectus`, `I`); the Latin verse (the commentary `nongentis`); the commentary (the verse `concilium`); found by the read-through.
 1183	34	cóngiunta	congiunta	yes	edition	Essay; an accent printed over the `o`; no accent visible; found by the read-through.
 1183	51	piu	più	yes	edition	Essay; an accent printed over the `o`; no accent visible; found by the read-through.
 1183	79	di	dì	yes	edition	Essay (`ogni` / `di più`); no accent visible; found by the read-through.
 1183	80	di	dì	yes	edition	Essay; an accent printed over the `o`; no accent visible; found by the read-through.
-1185	38	novum	nonum	yes	edition	Commentary; `u` for `n`; found by the read-through.
-1186	51	offendi	affonde	yes	page	Italian verse XXVII 4 (the Latin `videbam`); the commentary lemma (the verse `affonde`); found by the read-through.
 1187	10	cambiansersi	cambiassersi	yes	page	Italian verse XXVII 15; the commentary (the verse `divitie`); found by the read-through.
 1187	48	delitie	divitie	yes	page	Italian verse XXVII 15; the commentary (the verse `divitie`); found by the read-through.
 1188	42	De sanguine Lini	De sanguine meo, Lini	yes	page	Latin verse; a word left out (the Italian `mio`, the commentary `de sanguine meo`); found by the read-through.
@@ -797,7 +769,6 @@ page	line	printed	fixed	applied	source	note
 1242	27	habundatiam	habundantiam	yes	page	Latin verse 46; found by the verse reading; found again by the read-through.
 1243	48	si	sì	yes	edition	Essay; no accent visible; John 8:32; found by the read-through.
 1243	70	liberta	libertà	yes	edition	Essay; no accent visible; John 8:32; found by the read-through.
-1243	72	131	32	yes	other	Essay; no accent visible; John 8:32; found by the read-through.
 1246	86	omuium	omnium	yes	edition	Commentary; `u` for `n`; found by check 2; found again by the read-through.
 1247	23	ordinem	ordine	yes	page	Latin verse (the commentary `In ordine`); found by the read-through.
 1248	5	septomo	septimo	yes	page	Italian verse; `o` for `i`; found by check 2; found again by the read-through.

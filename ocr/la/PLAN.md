@@ -114,18 +114,12 @@ its page and gets its row in `misprints.tsv` at once.
   `markprep.py` stops at its assert and `markresolve.py` refuses to write. A `{{…|…}}` in
   `ocr/la` is a misprint mark.
 - **Done** (DONE.md, "Misprint marks"): the table converted, the marks written and checked.
-- **On hold: the author's errors** (2026-11-28). ocr/GUIDE.md (step 5) now keeps as
-  printed what only outside knowledge corrects (a reference, a quotation, a fact of place
-  or person), a spelling the book prints alike in more than one place, and a real word
-  that reads; the other five texts were reviewed on it (their DONE.md, "The author's
-  errors back to the print"). The rows of `misprints.tsv` outside the Italian verse (the
-  prose, the Latin, the notes; `source` `other`, and `edition` rows resting on outside
-  facts) are still to be reviewed on this rule. Among them are the marks of the Latin
-  verse whose fix rests on the Italian alone, with no support from the commentary (0085,
-  0113, 0227, 0530, 0606, 0615, 0639, 0744, 0810, 0816); a change there changes
-  `verse/en/la-la/` and `translations/en/la/` as well. Held (the user, 2026-11-29)
-  until the `la` translation of `translations/` is done, since a reverted mark changes the
-  source lines of `verse/en/la-la/` and `verse/en/la-it/`.
+- **The author's errors** (2026-12-10): ocr/GUIDE.md (step 5) keeps as printed what only
+  outside knowledge corrects (a reference, a quotation, a fact of place or person), a
+  spelling the book prints alike in more than one place, and a real word that reads. The
+  rows outside the Italian verse were reviewed on it once the `la` translation was done
+  (held by the user, 2026-11-29): 29 marks taken back and one fixed form changed (DONE.md,
+  "The author's errors back to the print").
 
 ## Standing rules
 

@@ -7,7 +7,7 @@ page	line	form	decision	note
 0021	22	Firenze,	misread	was [Firenze; a speck before the F
 0023	19	1493	misprint	1393 expected
 0023	19	1498	misprint	1398 expected
-0026	38	V	misprint	Clemente VII expected
+0026	38	V	printed	kept as printed (was misprint `Clemente VII`): the Avignon antipope Clement VII by outside knowledge only; perhaps the editors'; earlier: Clemente VII expected
 0026	39	1399	misprint	1394 expected
 0027	13	marzo	misprint	maggio expected
 0027	33	16	misprint	6 expected
@@ -15,7 +15,7 @@ page	line	form	decision	note
 0032	7	e	misread	in italics in the OCR; roman between the two italic quotations in the image; fixed
 0034	24	seconda	misprint	terza expected (the third hand writes to the end of the Purgatorio)
 0036	48	L'altra	misprint	« L'altra; the opening guillemet not printed
-0037	26	1417	misprint	1447 expected (Eugene IV)
+0037	26	1417	printed	kept as printed (was misprint `1447`): Eugene IV died in 1447, by outside knowledge only; perhaps the editors'; earlier: 1447 expected (Eugene IV)
 0038	34	*Preàmbula*	printed	accent printed; editors' Italian
 0040	36	rispondente	printed	rispondenti expected; the sense allows it
 0041	36	Ritlettendo	misprint	Riflettendo expected; a t, not an f
@@ -150,7 +150,7 @@ page	line	form	decision	note
 0087	85	valet	printed	Serravalle's Latin
 0088	38	nimicantur	misprint	inimicantur expected (inimicatur elsewhere)
 0088	68	diversimmode	printed	Serravalle's spelling (twice)
-0088	113	terram	misprint	terrarum expected (Wisdom 2:24)
+0088	113	terram	printed	kept as printed (was misprint `terrarum`): misquotation of Wisdom 2:24 (`orbem terrarum`); perhaps Serravalle's; earlier: terrarum expected (Wisdom 2:24)
 0089	57	Turnus	printed	the lemma shortens the verse
 0089	64	subpedita	printed	Serravalle's Latin
 0089	101	Avenctinus	misread	was Avenetinus
@@ -162,7 +162,8 @@ page	line	form	decision	note
 0092	9	di la	misprint	di là expected; no accent visible
 0092	15	trionferà	misread	was trionfera
 0092	17	abberrazione	printed	Essay; a spelling of the time
-0094	48	matitunale	misprint	matutinale expected (also line 49)
+0094	48	matitunale	printed	kept as printed (was misprint `matutinale`): printed so twice (lines 48, 49): the edition's spelling; earlier: matutinale expected (also line 49)
+0094	49	matitunale	printed	kept as printed (was misprint `matutinale`): printed so twice (lines 48, 49): the edition's spelling; earlier: Commentary; found by the read-through.
 0095	40	per patrem	printed	Latin verse; Serravalle's Latin
 0095	41	Que	printed	Latin verse; Serravalle's Latin
 0095	46	Euraniam	printed	Serravalle's spelling
@@ -216,6 +217,7 @@ page	line	form	decision	note
 0109	16	veniendum	printed	Serravalle's gloss
 0109	106	acqua	printed	Serravalle's spelling
 0110	50	incatenavit	printed	Serravalle's Latin
+0111	67	Racto	printed	kept as printed (was misprint `Rapto`): `racto` printed so in the Italian verse (0107, 0144, 0169, 0177): the edition's spelling; earlier: Italic lemma of the Italian verse 34 (`Rapto che 'nteser`); no descender of `p`. Cf. 0107 `racta`: possibly the edition's spelling.
 0111	69	nasciture	printed	Serravalle's Latin
 0113	18	transirit	misprint	already listed
 0113	20	sua dicere sonant	printed	Latin verse; Serravalle's Latin
@@ -280,8 +282,10 @@ page	line	form	decision	note
 0134	61	quos	printed	Italic lemma; Serravalle's Latin
 0135	6	Muove	printed	Italian verse; the edition's reading
 0135	28	dulce nidum	printed	Latin verse; Serravalle's Latin
+0135	105	verecumdabatur	printed	kept as printed (was misprint `verecundabatur`): `verecum-` printed so on 0189 and 1116: the edition's spelling; earlier: Printed `m`. Possibly the edition's spelling.
 0136	13	mondo	printed	the manuscript's reading, kept against the Latin (was misprint: Italian verse V 102; Dante has modo (the Latin modus))
 0136	20	tibi	printed	Latin verse; Serravalle's Latin
+0136	26	ractus	printed	kept as printed (was misprint `raptus`): `ct` for `pt` as `racto` in the Italian verse (0107, 0144, 0169, 0177): the edition's spelling; earlier: `ct` for `pt` may be the manuscript's spelling.
 0136	29	nullo amato	printed	Latin verse; Serravalle's Latin
 0136	33	Dic quod	printed	Italic lemma; as printed
 0136	49	horas	printed	Serravalle's Latin
@@ -307,7 +311,7 @@ page	line	form	decision	note
 0144	101	essem, assumptus	printed	Italic lemma; Serravalle's Latin
 0145	30	omnem	printed	Latin verse; Serravalle's Latin
 0145	60	thibernarium	printed	Serravalle's word
-0145	100	respondidi	misprint	Italic lemma; respondi expected (the Latin verse 58 has respondi)
+0145	100	respondidi	printed	kept as printed (was misprint `respondi`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; earlier: Italic lemma; respondi expected (the Latin verse 58 has respondi)
 0146	6	Verrauno	misprint	already listed
 0146	70	persona	printed	Serravalle's Latin
 0147	9	l'altre	printed	Italian verse; the edition's reading
@@ -356,6 +360,7 @@ page	line	form	decision	note
 0161	14	tratto gia, penso, s'immagino	misprint	Essay; trattò già, pensò, s'immaginò expected; no accent visible
 0161	15	di	misprint	Essay; dì expected; no accent visible
 0163	23	ed	printed	Serravalle's Latin (as 0157)
+0164	36	mostratur	printed	kept as printed (was misprint `monstratur`): `mostr-` also in the lemma on 1080; perhaps the manuscript's spelling; earlier: Possibly the manuscript's spelling.
 0165	29	dixit	printed	Latin verse; Serravalle's Latin
 0165	38	soli	printed	Latin verse; Serravalle's Latin
 0165	74	ore	printed	Serravalle's gloss
@@ -414,6 +419,7 @@ page	line	form	decision	note
 0189	34	exfactum	printed	Latin verse; Serravalle's Latin
 0189	35	totum	printed	Latin verse; Serravalle's Latin
 0189	56	respondidi	misprint	already listed
+0189	57	spondidi	printed	kept as printed (was misprint `spondi`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; earlier: Italic lemma (`re-` / `spondidi`); the Latin verse 17 has `Respondi`.
 0189	66	superatam	printed	Serravalle's gloss
 0190	30	Rexeram	printed	Latin verse; Serravalle's Latin
 0190	50	alibi	printed	Italic; as printed
@@ -472,7 +478,7 @@ page	line	form	decision	note
 0212	22	molestiam	printed	violentiam expected; Serravalle's Latin
 0213	71	temptarit:	misprint	temptavit; italic r for v
 0213	92	te,	printed	te repeated
-0214	16	Perpendidisti	misprint	Perpendistis
+0214	16	Perpendidisti	misprint	Perpendidistis expected (Latin verse XII 80 (`vos`); the `-didi-` is Serravalle's form (`respondidi`), the final `s` not printed); earlier: Perpendistis
 0214	77	miscicus	misprint	medicus (cognitor erbarum)
 0215	26	Vi	printed	the manuscript's reading, kept against the Latin (was misprint: Io (the Latin Ego vidi))
 0215	44	gradatur,	printed	guadatur expected; Serravalle's Latin
@@ -525,7 +531,9 @@ page	line	form	decision	note
 0247	98	fiotum,	printed	no gloss after idest
 0248	98	secum	printed	tecum expected
 0249	49	ad	printed	per expected
+0249	52	comprehendidi	printed	kept as printed (was misprint `comprehendi`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; the Latin verse 16 and its lemma alike; earlier: Latin verse 16 and its lemma (`comprehen-` / `didi`) alike; a syllable doubled, for `comprehendi` (Dante `s'i' ben m'accorsi`; the table had `comprehendisti`).
 0249	87	vice	misprint	vite; no t stroke visible
+0249	102	didi	printed	kept as printed (was misprint `di`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; the Latin verse 16 and its lemma alike; earlier: The lemma (`comprehen-` / `didi`), as the Latin verse 16; for `comprehendi`.
 0250	43	Esolem,	printed	Fesulem expected; Serravalle's name
 0250	53	immeriti	printed	innumeri expected
 0250	83	amaram,	printed	avaram expected
@@ -778,7 +786,7 @@ page	line	form	decision	note
 0378	52	filiorum,	printed	filii expected; Latin verse
 0378	56	veniendum	printed	Serravalle's Latin verse
 0378	74	Prius	printed	Serravalle's Latin
-0379	18	Vi-	misprint	Vi-/bilterra for Gibilterra
+0379	18	Vi-	printed	kept as printed (was misprint `Gi-`): `Gibilterra` by outside knowledge only; perhaps the editors'; earlier: Vi-/bilterra for Gibilterra
 0379	23	non	printed	poi fui diserto translated so; Latin verse
 0379	95	non	printed	as in the verse
 0379	101	aliam	printed	illam in the verse; Serravalle's Latin
@@ -1173,6 +1181,7 @@ page	line	form	decision	note
 0515	20	Si	misprint	Sì; no accent visible
 0515	66	penituissent	printed	Serravalle's Latin
 0515	73	que	printed	Serravalle's Latin
+0515	82	cillum	printed	kept as printed (was misprint `cilium`): `Lucillum` printed so on 0125, 0480 and 0487: the edition's spelling; earlier: Commentary (`ad Lu-` / `cillum`, Seneca's letters to Lucilius); a second `l`, not an `i`.
 0515	97	interrogerentur:	printed	Serravalle's Latin
 0516	38	venibant	printed	Serravalle's Latin
 0516	95	tur,	printed	morire-/tur; Serravalle's Latin
@@ -1459,6 +1468,7 @@ page	line	form	decision	note
 0613	32	Mostrabat	printed	Latin verse 17
 0613	81	sparento,	misprint	already in Suspected misprints
 0613	95	Na-	misprint	Na-/bar for Nabat
+0613	96	bar	printed	kept as printed (was misprint `bat`): `Nabat` (the Vulgate) by outside knowledge only; perhaps Serravalle's; earlier: Commentary (`Na-` / `bar`; the Vulgate `filius Nabat`); `r` for `t`; found by the read-through.
 0614	32	Judith	misread	Iudith in the OCR; Judith in the image (the Latin commentary has Iudith); fixed
 0614	33	redacta.	misread	was redacla.
 0614	91	similavit	printed	simulavit expected
@@ -1679,7 +1689,7 @@ page	line	form	decision	note
 0694	31	revolvi	printed	the editors' incipit
 0694	34	incipit	misread	was incip't; the stem of the i damaged
 0694	40	genutlexeram;	misprint	for genuflexeram
-0694	41	ingionecchiato,	misprint	for inginocchiato
+0694	41	ingionecchiato,	printed	kept as printed (was misprint `inginocchiato`): printed so on 0694 and 0701: the edition's spelling; earlier: for inginocchiato
 0694	47	reflectuntur	printed	the commentary repeats it
 0695	50	vinctus	printed	the commentary
 0695	56	difformam,	printed	the commentary
@@ -1696,7 +1706,7 @@ page	line	form	decision	note
 0699	51	veniendo	printed	Latin verse (Italian vivendo)
 0699	61	altus	printed	the commentary
 0700	111	submersit.	printed	the commentary
-0701	59	ingionecchiato	misprint	for inginocchiato (the verse)
+0701	59	ingionecchiato	printed	kept as printed (was misprint `inginocchiato`): printed so on 0694 and 0701: the edition's spelling; earlier: for inginocchiato (the verse)
 0701	76	iste	printed	the commentary
 0701	93	illud	printed	the commentary
 0702	8	m'he	printed	Italian verse
@@ -2086,7 +2096,7 @@ page	line	form	decision	note
 0815	60	passuum	misprint	for passum (the verse Parvum passum)
 0816	5	al	printed	the print reads as Italian, kept (was misprint: al cielo for e 'l cielo (the Latin terra et celum))
 0816	21	hora	printed	the print reads as Italian, kept (was misprint: Et hora for E Urania (the Latin Eurania))
-0816	32	Sensisset	misprint	for Sensissem (the Italian Havrei)
+0816	32	Sensisset	printed	kept as printed (was misprint `Sensissem`): a real word that reads in its place (Eve the subject: `si devota stetisset ... sensisset`); `Sensissem` rests on the Italian alone; earlier: for Sensissem (the Italian Havrei)
 0816	74	delitie*:	misprint	for primitie (the verse); the lemma
 0816	81	totaliter,	printed	the commentary
 0817	7	terra	printed	Italian verse; the Latin does not show the word
@@ -2230,7 +2240,7 @@ page	line	form	decision	note
 0865	55	scultum,	misprint	for scriptum (the verse si non scriptum)
 0865	91	delinquit;	printed	the commentary
 0865	91	aquam,	printed	the commentary
-0865	94	respondidit,	misprint	for respondit
+0865	94	respondidit,	printed	kept as printed (was misprint `respondit`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; earlier: for respondit
 0866	7	vogla	printed	the manuscript's reading, kept against the Latin (was misprint: for veduta (the Latin tue visioni rudi))
 0866	43	Que	printed	Latin verse
 0866	44	supra	misprint	Supra supra for Supra suos (the commentary supra suos rivos)
@@ -2709,7 +2719,7 @@ page	line	form	decision	note
 1063	53	sanguini	printed	Serravalle's grammar
 1064	13	mondana	printed	the print reads as Italian, kept (was misprint: Italian verse; the Latin moderna)
 1064	17	sol	printed	the print reads as Italian, kept (was misprint: Italian verse; the Latin suum)
-1064	35	plancta	misread	planeta in the OCR; c in the image; fixed; planta expected (PLAN)
+1064	35	plancta	printed	kept as printed (was misprint `planta`): `plancta` printed so on many pages (0582, 0758, 0809, 0851): the edition's spelling; earlier: misread (planeta in the OCR; c in the image; fixed; planta expected (PLAN))
 1066	12	d'Acrone	printed	Italian verse; a place name the Latin does not show
 1066	40	substituendum	misprint	Commentary; the verse sustinendum
 1066	56	illum	printed	Serravalle's grammar
@@ -2735,13 +2745,13 @@ page	line	form	decision	note
 1072	84	Cosi	misprint	Essay; no accent visible
 1072	109	si	misprint	Essay; no accent visible
 1072	111	Si	misprint	Essay; no accent visible
-1073	11	respondidit	misprint	Commentary; non-word
+1073	11	respondidit	printed	kept as printed (was misprint `respondit`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; earlier: Commentary; non-word
 1073	20	cum	misprint	Commentary; c for e
 1075	11	pietra	printed	the manuscript's reading, kept against the Latin (was misprint: Italian verse; the Latin planta)
 1075	84	adhuc	misprint	Commentary; the verse ad hoc
 1076	17	chi	printed	the print reads as Italian, kept (was misprint: Italian verse; the commentary lemma in che)
 1076	32	meu	misprint	Latin verse; u for a (PLAN)
-1076	47	plancta	misread	planeta in the OCR; c in the image; fixed; planta expected
+1076	47	plancta	printed	kept as printed (was misprint `planta`): `plancta` printed so on many pages (0582, 0758, 0809, 0851): the edition's spelling; earlier: misread (planeta in the OCR; c in the image; fixed; planta expected)
 1076	81	fortuniam	misprint	Commentary; non-word
 1077	23	conspecto	printed	Latin verse; follows the Italian conspecto
 1077	59	correntem	misprint	Commentary; the verse torrentem
@@ -2764,7 +2774,7 @@ page	line	form	decision	note
 1093	6	d'imgiglarsi	misprint	Italian verse; m for n
 1093	34	sint	misprint	Latin verse; the commentary sit
 1093	73	totum	misprint	Commentary; the verse tuum
-1097	63	indicare	misprint	Commentary; n for u
+1097	63	indicare	printed	kept as printed (was misprint `iudicare`): a real word that reads in its place (`indicare illa que distant`); earlier: Commentary; n for u
 1097	68	inintelligibile	printed	Serravalle's grammar
 1097	69	talis	printed	Serravalle's grammar
 1098	54	contexeatur	misprint	Commentary; non-word
@@ -2985,7 +2995,7 @@ page	line	form	decision	note
 1177	44	amore	printed	verse and commentary agree
 1177	47	oratio	printed	verse and commentary agree
 1177	55	probatur	misprint	Commentary; the verse fundatur
-1177	91	respondidisti	misprint	Commentary; non-word
+1177	91	respondidisti	printed	kept as printed (was misprint `respondisti`): `respondidi`/`respondidit` printed so unmarked on 0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300, 0512 (and `expendidi` 0083, 0137): Serravalle's form; earlier: Commentary; non-word
 1178	42	quero	misprint	Latin verse; the commentary amo
 1178	54	radiis	printed	verse and commentary agree
 1179	38	femina	printed	verse and commentary agree
@@ -2998,15 +3008,16 @@ page	line	form	decision	note
 1181	21	Un	printed	the manuscript's reading, kept against the Latin (was misprint: Italian verse; the Latin I)
 1181	33	nongintis	misprint	Latin verse; the commentary nongentis
 1181	77	consilium	misprint	Commentary; the verse concilium
+1181	78	consilium	printed	kept as printed (was misprint `concilium`): `consilium` printed so in the lemma on the line above: the edition's spelling; earlier: Italian verse XXVI 121, 127 and 134 (the Latin `omnia`, `effectus`, `I`); the Latin verse (the commentary `nongentis`); the commentary (the verse `concilium`); found by the read-through.
 1181	104	natum	printed	Serravalle's grammar
 1182	19	EL	misread	Et in the OCR; EL in the image, as in the verse; fixed
 1183	34	cóngiunta	misprint	Essay; an accent printed over the o
 1183	51	piu	misprint	Essay; no accent visible
 1183	79	di	misprint	Essay; dì; no accent visible
 1183	80	di	misprint	Essay; dì; no accent visible
-1185	38	novum	misprint	Commentary; u for n (nonum)
+1185	38	novum	printed	kept as printed (was misprint `nonum`): a real word that reads in its place (`celum novum`); `nonum` by outside knowledge only; earlier: Commentary; u for n (nonum)
 1186	6	udiva	printed	the manuscript's reading, kept against the Latin (was misprint: Italian verse; the Latin videbam)
-1186	51	offendi	misprint	Commentary lemma; the verse affonde
+1186	51	offendi	printed	kept as printed (was misprint `affonde`): the incipit of the division, as its Latin `offendis`: a real word that reads; the verse on 1193 `affonde`; earlier: Commentary lemma; the verse affonde
 1187	10	cambiansersi	misprint	Italian verse; n for s
 1187	48	delitie	misprint	Commentary; the verse divitie
 1187	60	due	printed	Serravalle's grammar
@@ -3127,7 +3138,7 @@ page	line	form	decision	note
 1242	52	quod	printed	Serravalle's grammar
 1243	48	si	misprint	Essay; sì; no accent visible
 1243	70	liberta	misprint	Essay; libertà; no accent visible
-1243	72	131	misprint	Essay; John 8:32
+1243	72	131	printed	kept as printed (was misprint `32`): John 8:32 by outside knowledge only; perhaps the author's; earlier: Essay; John 8:32
 1246	72-73	et	printed	Serravalle's wording
 1246	86	omuium	misprint	Commentary; omnium
 1247	23	ordinem	misprint	Latin verse; the commentary In ordine

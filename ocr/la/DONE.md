@@ -1434,6 +1434,52 @@ back removed from `misprints.tsv` with their marks, their `readcheck.tsv` rows n
 - `misprints.tsv` has 829 rows, 828 marked; `ocr/scripts/misprints.py ocr/la` reports no
   problem.
 
+## The author's errors back to the print (2026-12-10)
+
+The rows of `misprints.tsv` outside the Italian verse (the prose, the Latin verse and
+commentary, the notes, the documents) were reviewed on the rule of ocr/GUIDE.md (step 5),
+as the other five texts were on 2026-11-28: what only outside knowledge corrects, a
+spelling the book prints alike in more than one place, and a real word that reads stay as
+printed. Held until the `la` translation of `translations/` was done (PLAN.md). Each row
+taken back is a `printed` row of `readcheck.tsv` now, the right form in its note, and
+`texts/la` was regenerated.
+
+- **Outside knowledge** (6): 0026 `Clemente V` (Clement VII), 0037 `1417` (Eugene IV died in
+  1447), 0088 `terram` (Wisdom 2:24 `orbem terrarum`), 0379 `Vi-`/`bilterra` (Gibilterra),
+  0613 `Na-`/`bar` (the Vulgate `Nabat`), 1243 `Ioan. VIII, 131` (John 8:32).
+- **The edition's spellings** (19): `respondidi`, `respondidit` are printed unmarked on
+  0215, 0225, 0242, 0248, 0290, 0297, 0299, 0300 and 0512, so the doubled syllable is
+  Serravalle's form: 0145 `respondidi`, 0189 `spondidi`, 0249 `comprehendidi` and `didi`
+  (the Latin verse 16 and its lemma), 0865 and 1073 `respondidit`, 1177 `respondidisti`;
+  0214 `Perpendidisti` keeps its mark, the fixed form now `Perpendidistis` (the final `s`,
+  for `vos`). `plancta` is printed on many pages (1064, 1076); `racto` in the Italian verse
+  (0107, 0144, 0169, 0177) gives 0111 `Racto` and 0136 `ractus`; 0515 `Lucillum` (as 0125,
+  0480, 0487); 0135 `verecumdabatur` (as 0189, 1116); 0094 `matitunale` twice; 0694 and
+  0701 `ingionecchiato`; 1181 `consilium` (as the lemma above it); 0164 `mostratur` (the
+  lemma on 1080 `mostr-`).
+- **Real words that read** (4): 1097 `indicare`, 1185 `celum novum`; 0816 `Sensisset`, one
+  of the marks of the Latin verse resting on the Italian (`Havrei`) alone: Eve is the
+  subject of `si devota stetisset`, and the commentary on the page has `sensisset`; 1186 the
+  incipit of the division `ch'e mortali offendi`, as its Latin `offendis` (the verse on 1193
+  `affonde`).
+- **Kept as misprints**: the other nine marks of the Latin verse resting on the Italian are
+  not words or do not read (0085 `co`, 0113 `transirit`, 0227 `est`, 0530 `quiu`, 0606
+  `cum`, 0615 `quousquam`, 0639 `Farentia`, 0744 `Crisiton`) or are a tercet number the
+  Italian column gives (0810). The 25 rows of the documents stay: the formula is printed
+  right elsewhere in them (`impediri`, `responderi`, `enim tecum`, `discretioni vestre`,
+  `interdici`, `volumus anteferri`, `generari`, `motu`), or the printed word does not read
+  (`nunc` for `minime`, `apposita` for `appellatione`). So do the dates of the preface the
+  book itself corrects (0023, 0026 `1399`, 0027), the missing accents, and the words that
+  do not read, as 0208 `lucus` (the verse above `Erat locus`) and 0808 `arborem` (`aierem`
+  in the next line).
+- Downstream: `translations/{en,ja}/la` follow the print in the quoted forms (`Racto`,
+  `ingionecchiato`, `offendi`) and the facts (Clement V, 1417, John VIII, 131, a new heaven,
+  `indicare`), the facts added to `translations/ja/la/misprints.tsv`; `verse/{en,ja}/la-la`
+  Purgatorio XXIX 30 has `she`; `grammar/en/la` quotes `ractus`, `Perpendidistis`,
+  `comprehendidi`, `sensisset` and `plancta`.
+- `misprints.tsv` has 810 rows, 809 marked; `ocr/scripts/misprints.py ocr/la` reports no
+  problem.
+
 ## Work items 1–10 (all done)
 
 In this order (decided with the user, 2026-10-15):

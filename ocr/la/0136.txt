@@ -23,7 +23,7 @@ Quousque ventus, sicut facit, nos quietat.
 33 Sedet terra, ubi nata fui,
 Super marina ubi Padus descendit
 Ut habeat pacem cum sequacibus suis.
-34 Amor, qui cordi gentili {{ractus|raptus}} se apprehendit,
+34 Amor, qui cordi gentili ractus se apprehendit,
 Cepit istum de pulchra persona
 Que fuit michi rapta, et modus adhuc me offendit.
 35 Amor, qui nullo amato amare parcit,
