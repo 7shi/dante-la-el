@@ -171,6 +171,8 @@ The 43 translation notes (`grammar.py --notes`) were weighed against the Greek a
 
 ## 5. grammar/la (Inferno)
 
+The aim is much the same as with Musurus's Greek in step 3: to let learners of Italian and of Latin follow a medieval translation of the poem. So both sides get an English translation (`commentary/en-la-it/`, `commentary/en-la-la/`; see [commentary/DONE.md](../commentary/DONE.md)), and the Latin is explained against the Italian.
+
 `make grammar CANTICLE=inferno SOURCE=la-la`: Serravalle's Latin (`texts/la/`) explained in English against the Italian of Bartolommeo da Colle's manuscript, block by block (about 12 lines, cut where a sentence of the Italian ends), each line with its literal English from `commentary/en-la-la/` and `commentary/en-la-it/`. Inferno 1 was the trial (`e1ea3576`); the rest of the three canticles followed with the prompt unchanged (`2bbbf6cf`), and zero-width spaces were removed from three cantos (`46be4a3f`).
 
 The translation notes were weighed against the Latin and the Italian, and the English corrected in `commentary/` before the cantos were generated again:
@@ -194,3 +196,31 @@ The review (2026-12-06):
   - `038` (line 161): *mult’alte torri* → *molt’alte torri*.
   - Words split by a space: *Su um* (`016` line 107, `021` line 420), *ciasc heduno* (`015` line 937), *Ungu em* (`029` line 554), *artig are* (`029` line 1135).
 - Read: canto III 13–24 and 130–136 (with the summary of III) in full, and 40 bullets drawn at random from cantos 2–34. No error was found in the forms (case, tense, mood, person), in the medieval spellings, or in the claims about Classical usage, beyond those corrected above.
+
+## 5. grammar/la (Purgatorio and Paradiso)
+
+The Purgatorio and the Paradiso were generated with the Inferno (`2bbbf6cf`) and reviewed in the same way.
+
+The translation notes of the first generation were weighed against the Latin and the Italian, and the English corrected in `commentary/` before the two canticles were generated again:
+
+- Purgatorio: 593 notes; 570 accepted, 20 rejected, 3 partly accepted. 625 lines of `en-la-la/` and 37 of `en-la-it/` were corrected (`b398cf9a`, `d2d1d3ef`, `3c85e65a`).
+- Paradiso: 632 notes; 624 accepted, 5 rejected, 3 partly accepted. 743 lines of `en-la-la/` and 39 of `en-la-it/` were corrected (`be56b7dc`, `81c17536`, `b6611153`).
+- With them, Inferno XXX 59 of `en-la-la/` (*Et nescio ego quare … in mundo malo*: “(And I do not know why) in the wretched world,”) and Paradiso XXXIII 143–145 of `en-la-it/` (*volgea* is active, with *Amor* as its subject, and *’l velle* has no possessive) were corrected (`959030fd`).
+- Every line of `en-la-it/` was capitalized at its head, as in the Italian of `texts/la/` (`39c1d10d`; see [commentary/DONE.md](../commentary/DONE.md)).
+
+The second generation, and the notes left in it:
+
+- Purgatorio (`4ee4cdae`): 209 notes. 171 found real misreadings, and the lines were corrected (231 of `en-la-la/`, 23 of `en-la-it/`, `b583ae66`); 38 were rejected or partly accepted, where the English keeps the order of the lines or the manuscript's own words, or would need a word supplied or moved across a line (*monstravi* XXIII 118, with the person kept to the sense; *a colo* XIV 5, an unclear reading; *totum … moveret* XVI 68, where “It moved” already makes heaven the subject), and the notes were rewritten as explanations of the difference in the text. Two bullets outside the notes criticized the English; both explained a difference in the text, and nothing was changed.
+- Paradiso (`e8276c5d`): 161 notes. 135 found real misreadings, and the lines were corrected; 26 were rejected or partly accepted (*è falsa e vera* VI 20, rendered word for word; *eam … ipsa* XXI 105, feminine for Peter Damian, kept to the sense) and rewritten as explanations. Six bullets outside the notes criticized the English rightly, and the lines were corrected: I 110 (*per diversas sortes* “by diverse lots”), III 105 (“And promised the way of her order.”, in both translations), V 116 (*concedit gratia* active), VII 2 (*Superillustrans claritate tua*), XI 27, XI 109–111, and XII 39 (“slow”, in both). In all, 159 lines of `en-la-la/` and 30 of `en-la-it/` were corrected (`fc77325f`); the criticisms were removed from the bullets.
+- `grammar.py --notes` now finds none in either canticle, and the English quoted in the bullets agrees with the corrected lines.
+
+The review (2026-12-07 to 2026-12-10, `b22c3af7`, `4992c9bb`):
+
+- `fix_quote_blocks.py -d la -s la-la -n` reported no changes; `make check-quotes LANG=en SOURCE=la-la` and `SOURCE=la-it`: 0 mismatches.
+- Checked by script over all 33 cantos of each canticle: every canto has its summary; the sections run from line 1 to the last line of the canto with no gap or overlap, each with the Italian and the Latin quote blocks in that order. The length is even over the cantos: 1.28–1.55 bullets per line (mean 1.43) and about 120 words per line in the Purgatorio, 1.25–1.48 (mean 1.36) and about 116 in the Paradiso; the summaries have 326–449 words (mean 383) and 312–446 (mean 378).
+- Invisible and stray characters removed: two soft hyphens and a Devanagari letter inside *miglor* in the Purgatorio, a byte order mark and a soft hyphen in the Paradiso.
+- Bold removed (48 and 45 words, as in [Bold removed](#bold-removed)); the straight apostrophe inside italics replaced by `’` (722 and 869).
+- Every italic Latin or Italian phrase of two or more words was looked up in the lines of its section, as for the Inferno. Corrected:
+  - Words split by a space: *Retraxi*, *Ovicule*, *Facerent*, *Debeat*, *Debeam*, *Suum*, *sprevit*, *mortalium*, *Equales*, *ciascheduno*, *Erat* in the Purgatorio; *appareret*, *Impinguatur*, *Suum* (twice) in the Paradiso.
+  - The Italian as in the manuscript: Purgatorio XXI 80 (*cotanti secoli*, with *per* added by the Latin), XXIV 137 (*E giammai*), XXX 3 (*d’altra nebbia*); Paradiso IV 125 (*’l ver*), V 50 (*per ben ch’*), V 96 (*’l pianeta*), IX 73 (*’l tuo veder*), XXVIII 32 (*’l messo di Iuno*).
+- Read: Purgatorio X 1–12 and Paradiso XVII 1–12 (with the summaries of those cantos) in full, and 40 bullets drawn at random from each canticle. No error was found in the forms, in the medieval spellings, or in the claims about Classical usage, beyond those corrected above.
