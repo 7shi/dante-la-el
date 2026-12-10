@@ -99,7 +99,7 @@
 > (Little by little vanished from my sight;)
 
 - *Paulatim* condenses *a poc’a poco* into one adverb. *Se extinxit* supplies the finite verb of *triumphus*: *extinxit* is the third-person singular perfect indicative of *extinguo*, with reflexive accusative *se*, literally ‘extinguished itself’. Serravalle thus gives the extinction to the triumph and makes *meo visui* a dative of reference (*visui* from the fourth-declension noun *visus*). The manuscript’s *el mio veder distinse* has neither a preposition marking *el mio veder* as ‘to my sight’ nor a reflexive corresponding to *se*.
-- Translation note: The Italian translation “faded from my sight” gives the construction made explicit in the Latin, not that of *el mio veder distinse* as written. With the triumph as subject and *distinse* understood in the sense ‘extinguished’, *el mio veder* is the direct object: ‘extinguished my sight’.
+- *El mio veder distinse*: the manuscript’s *distinse* stands where the common text has *si stinse*, ‘faded’; the translation gives that sense, which the Latin *se extinxit* confirms.
 
 > 14 Perchè tornar cogl'ochi a Beatrice  
 > (Wherefore to turn my eyes again to Beatrice)
@@ -156,13 +156,12 @@
 > (Not only beyond us, but indeed, I believe)
 >
 > 21 Quod solum suus Factor tota illa gaudeat.  
-> (That only its Maker wholly enjoys it.)
+> (That only its Maker enjoys it whole.)
 
 - *Pulchritudo quam ego vidi* retains the order of *la bellezza ch’io vidi*. *Pulchritudo* is nominative, the subject of *se transmodat*; *quam* is feminine singular like its antecedent but accusative as the object of *vidi* (1st sg. perf. ind. act. of *video*). The article disappears, but *ego* reproduces the explicit *io*. *Se transmodat* closely Latinizes *si transmoda*, even to the reflexive accusative: *transmodat* is a 3rd sg. present indicative active formed on *modus*, ‘measure’.
 - *Non solum ultra nos, sed certe ego credo* keeps both the order and the change of construction after *ma*: *non pur* becomes adverbial *non solum*, *di là da noi* becomes *ultra* with the accusative *nos*, and *cert’io credo* becomes *certe ego credo*, again retaining the subject pronoun.
 - *Quod … gaudeat* is the clause stating what *credo* means here by ‘believe’. Serravalle follows Italian *che* with a finite clause rather than the accusative and infinitive usual in Classical Latin. *Gaudeat* (3rd sg. pres. subj. act. of *gaudeo*) matches *goda*. In *solum suus Factor*, *solum* is adverbial, ‘only’, not an adjective agreeing with the masculine nominative *Factor*. *Suus* follows Italian *suo*, pointing back to the beauty rather than to the grammatical subject of *gaudeat*.
 - *Tota illa* renders *tutta la*: Italian *la* is the object pronoun, not an article. Latin uses the demonstrative *illa* for it, and both *tota* and *illa* are feminine ablative singular because *gaudeo* takes the ablative of that in which one rejoices.
-- Translation note: The Latin translation’s “wholly enjoys it” makes “wholly” modify the enjoyment. *Tota* agrees with *illa*: the sense is ‘enjoys the whole of it’.
 
 > 22 Da questo passo vinto mi concedo,  
 > (By this passage I own myself vanquished,)
@@ -193,7 +192,7 @@
 > (So the remembering of the sweet smile)
 >
 > 27 La mente mia da me medesmo scema.  
-> (Deprives my mind of its very self.)
+> (Deprives my mind of my very self.)
 
 > 25 Sicut sol in visu qui magis tremit,  
 > (As the sun does to eyes that tremble most,)
@@ -207,7 +206,6 @@
 - *Sicut … sic* answers to *come … così*, without an equivalent for the opening *e*. *Sol* is nominative, but there is no expressed verb in the *sicut* clause. *In visu* follows *in viso*, with *visu* the ablative singular of fourth-declension *visus*, ‘sight’. *Qui* is masculine singular like *visus*, but nominative as subject of *tremit* (3rd sg. pres. ind. act. of *tremo*); adverbial *magis* renders *più*.
 - *Recordatio dulcis risus* changes the substantivized infinitive *lo rimembrar* into the nominative action noun *recordatio*, subject of *scemat*. *Risus* here is genitive singular of fourth-declension *risus*, not nominative: it names what is remembered, as *del … riso* does. *Dulcis* is likewise genitive singular, agreeing with *risus*, not with *recordatio*.
 - *Mentem meam a memetipso scemat* keeps the Italian order through the final verb. *Mentem* (acc. sg. of *mens*) and its possessive *meam* form the direct object. *A memetipso* reproduces *da me medesmo* as a phrase of separation: *memet* is the emphatic form of *me*, here ablative after *a*, and *ipso* is masculine ablative singular, reinforcing the reference to the speaker. *Scemat* is a Latinized 3rd sg. pres. ind. act. closely following Italian *scema*, ‘diminishes, takes away’.
-- Translation note: The Italian translation’s “its very self” refers the phrase to the mind. *Da me medesmo* means ‘from my very self’, with the speaker, not the mind, as the referent.
 
 ## Lines 28–42 — The Limit of Song and the Light of Love
 
@@ -230,9 +228,9 @@
 > (My singing would not follow cut short;)
 
 - *A prima die* renders *Dal primo giorno*: *a* with the ablative marks the point from which time is reckoned. *Prima* is feminine ablative singular, as is *qua*, which resumes *die* in the relative clause: ‘on which’. Thus the Italian temporal *che* receives an explicit case in Latin.
-- *Ego vidi suum visum* keeps both the expressed subject of *io vidi* and the order of *'l suo viso*. *Vidi* is the first-person singular perfect indicative active of *video*; *visum* is the accusative singular of the fourth-declension noun *visus*, here ‘face’. *Suum* agrees with *visum* but refers to the woman, not to the subject *ego*: it follows Italian *suo* where Classical Latin would use *eius*.
+- *Ego vidi suum visum* keeps both the expressed subject of *io vidi* and the order of *’l suo viso*. *Vidi* is the first-person singular perfect indicative active of *video*; *visum* is the accusative singular of the fourth-declension noun *visus*, here ‘face’. *Suum* agrees with *visum* but refers to the woman, not to the subject *ego*: it follows Italian *suo* where Classical Latin would use *eius*.
 - *In ista vita, usque ad istam vistam* closely follows *In questa vita, infin a questa vista*. The two forms of *iste* render the repeated *questa*: *in* takes the ablative for the setting, *ad* the accusative for the endpoint. The medieval noun *vista*, ‘vision’, retains the Italian word and keeps it distinct from *visus* in line 28.
-- The constructions diverge in line 30. In *Non è 'l seguir al mio cantar preciso*, *'l seguir* is the subject and *è … preciso* the predicate: the following has not been cut short for the poet’s song. In *Non sequeretur meum cantare precisum*, ‘following’ has instead become the finite verb *sequeretur* (third-person singular imperfect subjunctive of the deponent *sequor*, active in meaning). *Meum cantare* is now a substantivized infinitive, ‘my singing’, with no preposition corresponding to *al*. Read as the subject, it is neuter singular, with *precisum* agreeing with it. *Precisum* is the medieval spelling of *praecisum*, perfect passive participle of *praecido*, ‘cut short’. Neither the change of subject nor the modal ‘would’ of *sequeretur* corresponds to the Italian indicative.
+- The constructions diverge in line 30. In *Non è ’l seguir al mio cantar preciso*, *’l seguir* is the subject and *è … preciso* the predicate: the following has not been cut short for the poet’s song. In *Non sequeretur meum cantare precisum*, ‘following’ has instead become the finite verb *sequeretur* (third-person singular imperfect subjunctive of the deponent *sequor*, active in meaning). *Meum cantare* is now a substantivized infinitive, ‘my singing’, with no preposition corresponding to *al*. Read as the subject, it is neuter singular, with *precisum* agreeing with it. *Precisum* is the medieval spelling of *praecisum*, perfect passive participle of *praecido*, ‘cut short’. Neither the change of subject nor the modal ‘would’ of *sequeretur* corresponds to the Italian indicative.
 
 > 31 Ma hor convien che 'l mio seguir desista  
 > (But now my following must desist)
@@ -252,9 +250,9 @@
 > 33 Sicut in ultimo suo quilibet artista.  
 > (As every artist must at his limit.)
 
-- *Sed nunc oportet quod meum sequi desistat* follows *Ma hor convien che 'l mio seguir desista* almost word for word. Impersonal *oportet*, ‘it is necessary’, takes a finite *quod* clause on the model of *convien che*, rather than the usual Classical infinitive construction. *Meum sequi* is the subject of *desistat*: the present infinitive of the deponent *sequor* is used as a neuter noun, ‘my following’, just as *'l mio seguir* is in Italian. *Desistat* is third-person singular present subjunctive active of *desisto*.
+- *Sed nunc oportet quod meum sequi desistat* follows *Ma hor convien che ’l mio seguir desista* almost word for word. Impersonal *oportet*, ‘it is necessary’, takes a finite *quod* clause on the model of *convien che*, rather than the usual Classical infinitive construction. *Meum sequi* is the subject of *desistat*: the present infinitive of the deponent *sequor* is used as a neuter noun, ‘my following’, just as *’l mio seguir* is in Italian. *Desistat* is third-person singular present subjunctive active of *desisto*.
 - *Plus post suam pulchritudinem* keeps *Più dietro a sua bellezza* in the same order. *Plus* is adverbial, ‘further’; *post* with the accusative reproduces *dietro a*, rather than making the beauty the direct object of *sequi*. Again *suam* means ‘her’, following Italian possessive usage. *Poetando* reproduces the Italian form exactly: in Latin it is the ablative singular of the gerund of *poetare*, ‘to compose verse’, expressing manner.
-- *Sicut in ultimo suo quilibet artista* retains the incomplete comparison of *Com'all'ultimo suo ciascun artista*: the verb of ceasing is understood. *In ultimo suo* uses *in* with a substantivized neuter ablative, ‘at his limit’. *Quilibet* is nominative masculine singular, ‘each’, agreeing with the subject *artista*, a medieval masculine first-declension noun shared with Italian.
+- *Sicut in ultimo suo quilibet artista* retains the incomplete comparison of *Com’all’ultimo suo ciascun artista*: the verb of ceasing is understood. *In ultimo suo* uses *in* with a substantivized neuter ablative, ‘at his limit’. *Quilibet* is nominative masculine singular, ‘each’, agreeing with the subject *artista*, a medieval masculine first-declension noun shared with Italian.
 
 > 34 Cotal, qual io la lasso a maggior bando  
 > (Such as I leave her to a greater proclamation)
@@ -276,7 +274,7 @@
 
 - *Talis, qualem ipsam dimicto* preserves the correlation *Cotal, qual io la lasso* but distinguishes the two cases: *talis* is nominative feminine singular, describing the subject of *reincepit* in line 38; *qualem* is accusative feminine singular, predicative to the object *ipsam*, ‘such as I leave her’. *Ipsam* stands for the personal pronoun *la*; *io* has no separate equivalent, since *dimicto* marks the first person. This is a medieval spelling of *dimitto* (present indicative active), with *-ct-* for *-tt-*.
 - *Maiori preconio* renders *a maggior bando* by a dative of destination with *dimicto*, ‘I leave her to a greater proclamation’. *Maiori* is the dative singular of the comparative *maior*; *preconio* is from *preconium*, Classical *praeconium*, ‘public proclamation, praise’. *Quam illud mee tube* retains *Che quel de la mia tuba*: comparative *quam* introduces the second term, and neuter *illud* stands for the proclamation. Its form is nominative or accusative, not the dative *illi* that strict case parallelism with *preconio* would give. *Mee tube* is genitive singular, Classical *meae tubae*.
-- *Que deducit* renders *che deduce*. *Que* (Classical *quae*) is nominative feminine singular: its antecedent is *tube*, but its case comes from its function as subject of *deducit*, third-person singular present indicative active of *deduco*. *Arduam suam materiam* retains the order of *L'ardua sua materia*, without the article, and is the accusative object of *deducit*. The final *terminando*, ablative gerund of *termino*, keeps the Italian gerund rather than recasting *deduce … terminando* as a single verb of finishing.
+- *Que deducit* renders *che deduce*. *Que* (Classical *quae*) is nominative feminine singular: its antecedent is *tube*, but its case comes from its function as subject of *deducit*, third-person singular present indicative active of *deduco*. *Arduam suam materiam* retains the order of *L’ardua sua materia*, without the article, and is the accusative object of *deducit*. The final *terminando*, ablative gerund of *termino*, keeps the Italian gerund rather than recasting *deduce … terminando* as a single verb of finishing.
 
 > 37 Con voce et acto d'expedito duce  
 > (With voice and gesture of a ready guide)
@@ -290,7 +288,7 @@
 > 38 Reincepit: Nos exivimus foris  
 > (She began again: We have come out)
 
-- *Cum actu et voce* reverses *Con voce et acto* but keeps the single preposition governing both nouns. *Actu* (from *actus*) and *voce* (from *vox*) are ablative singulars. *Expediti ducis* renders *d'expedito duce* by the genitive alone: *expediti*, from the perfect passive participle *expeditus* of *expedio*, is adjectival, ‘ready’, and agrees with *ducis*, genitive singular of *dux*.
+- *Cum actu et voce* reverses *Con voce et acto* but keeps the single preposition governing both nouns. *Actu* (from *actus*) and *voce* (from *vox*) are ablative singulars. *Expediti ducis* renders *d’expedito duce* by the genitive alone: *expediti*, from the perfect passive participle *expeditus* of *expedio*, is adjectival, ‘ready’, and agrees with *ducis*, genitive singular of *dux*.
 - *Reincepit* is third-person singular perfect indicative active of *reincipio*, ‘begin again’. It supplies the main verb for *talis* in line 34; its prefix adds a sense of resumption not expressed in this manuscript’s *Incominciò*.
 - *Nos exivimus foris* keeps the expressed *Noi* but replaces the compound *siamo usciti* with *exivimus*, first-person plural perfect indicative active of *exeo*. *Foris* repeats *fore* after a verb that already expresses outward movement. Its directional sense here follows the Italian; Classical Latin normally distinguishes *foris*, ‘outside’, from *foras*, ‘outwards’.
 
@@ -301,7 +299,7 @@
 > (From the greatest body into the heaven that is the first light;)
 
 - *De maiori corpore ad celum* completes *exivimus*, balancing departure (*de* with the ablative) against destination (*ad* with the accusative), as in *Del maggior corpo al ciel*. *Maiori* keeps the comparative form of *maggior* rather than using the superlative *maximo*. *Celum* is the medieval spelling of *caelum*.
-- *Quod est prima lux* differs in two respects from the manuscript’s *ch'à pura luce*: ‘has’ becomes ‘is’, and ‘pure’ becomes ‘first’. *Quod* agrees with *celum* in gender and number but is nominative as subject of *est*. *Prima lux* is a predicate nominative, with feminine *prima* agreeing with *lux*, not with *quod*.
+- *Quod est prima lux* differs in two respects from the manuscript’s *ch’à pura luce*: ‘has’ becomes ‘is’, and ‘pure’ becomes ‘first’. *Quod* agrees with *celum* in gender and number but is nominative as subject of *est*. *Prima lux* is a predicate nominative, with feminine *prima* agreeing with *lux*, not with *quod*.
 
 > 40 Luce intellectual piena d'amore,  
 > (Intellectual light full of love,)
@@ -321,8 +319,8 @@
 > 42 Letitia que transcendit omnem dulcedinem.  
 > (Joy that surpasses every sweetness.)
 
-- *Lux intellectualis plena amore* keeps the order of *Luce intellectual piena d'amore*. *Lux* takes up the preceding predicate *prima lux* in the nominative; *intellectualis* and *plena* are nominative feminine singular adjectives agreeing with it. The complement of *plena* is the bare ablative *amore*, not a prepositional phrase as in *d'amore*.
-- *Amor veri boni plenus letitia* repeats *amore* as a new nominative *amor*, preserving the linkage of *d'amore, / Amor*. *Veri boni* renders *di vero ben* by an objective genitive: *boni* is the genitive singular of substantivized neuter *bonum*, ‘good’, and *veri* qualifies it. *Plenus* is now masculine nominative singular to agree with *amor*; *letitia* is its ablative complement, corresponding to *di letitia*. The spelling is Classical *laetitia* with *e* for *ae*.
+- *Lux intellectualis plena amore* keeps the order of *Luce intellectual piena d’amore*. *Lux* takes up the preceding predicate *prima lux* in the nominative; *intellectualis* and *plena* are nominative feminine singular adjectives agreeing with it. The complement of *plena* is the bare ablative *amore*, not a prepositional phrase as in *d’amore*.
+- *Amor veri boni plenus letitia* repeats *amore* as a new nominative *amor*, preserving the linkage of *d’amore, / Amor*. *Veri boni* renders *di vero ben* by an objective genitive: *boni* is the genitive singular of substantivized neuter *bonum*, ‘good’, and *veri* qualifies it. *Plenus* is now masculine nominative singular to agree with *amor*; *letitia* is its ablative complement, corresponding to *di letitia*. The spelling is Classical *laetitia* with *e* for *ae*.
 - *Letitia que transcendit omnem dulcedinem* again takes up an ablative complement as a nominative; with *letitia* the change of case is not visible in the spelling. *Que* (*quae*) is nominative feminine singular, subject of *transcendit*, here third-person singular present indicative active of *transcendo*, corresponding to *che trascende*. *Omnem dulcedinem* renders *ogni dolcore* by adjective and noun in the accusative singular, the direct object; *dulcedinem* is from *dulcedo*, ‘sweetness’.
 
 ## Lines 43–54 — The Blinding Flash and the Greeting of Love
@@ -366,13 +364,12 @@
 > (The visual spirits, so that it deprives)
 >
 > 48 In actibus oculos fortiorum obiectorum;  
-> (The eye of the act of seeing stronger objects,)
+> (The eyes in the acts of stronger objects,)
 
 - *Sicut* opens the comparison begun by *Come* and answered by *sic* in line 49. *Subitus lampus* keeps the adjective before the noun as in *subito lampo*; *lampus* is a Latinized counterpart of *lampo*, masculine nominative singular, with which both *subitus* and the relative subject *qui* agree.
 - *Disceptet* is third-person singular present subjunctive active of *discepto*. It echoes *discepti* in sound and mood: the relative describes the kind of flash in question rather than reporting a particular occurrence. The Latin verb is used in the Italian sense of scattering or disrupting, not in its usual Classical sense ‘debate, decide’. *Spiritus visivos* is its accusative plural object; the adjective *visivos* makes the number and case of fourth-declension *spiritus* clear. The article *Li* has no Latin equivalent.
 - *Ita quod privat* follows *sì che priva* closely. This is a consecutive clause with medieval *quod* and the indicative, rather than Classical *ita ut* with the subjunctive. *Privat* is third-person singular present indicative active of *privo*, with the flash still its subject.
 - *In actibus oculos fortiorum obiectorum* keeps the sequence of *Dell’acto l’ochio di più forti obiecti* but not its numbers or its first preposition. *Oculos* is the accusative plural object of *privat*, for singular *l’ochio*. Where Italian has *dell’acto*, Latin has *in* with *actibus*, ablative plural of *actus*, rather than the bare ablative normal for the thing of which someone is deprived. *Fortiorum obiectorum* is genitive plural: the comparative of *fortis* renders *più forti* in one word, and the genitive follows Italian *di*, specifying the objects of the visual acts.
-- Translation note: The Latin translation’s “The eye of the act” makes both nouns singular and treats *in actibus* as a complement of deprivation. The Latin has ‘the eyes’ and, literally, ‘in the acts’, with seeing understood from the context.
 
 > 49 Così mi circumfulse luce viva,  
 > (So a living light flashed all around me,)
@@ -530,7 +527,7 @@
 > (They plunged back into the wondrous whirlpool;)
 
 - *Postea, sicut inebriate* follows the order of *Poi, come inebbriate*. *Sicut* introduces the comparison without a finite verb; *inebriate* (for *inebriatae*, with medieval *e* for *ae*) is the nominative feminine plural of the perfect passive participle of *inebrio*, agreeing with the unexpressed subject of *reprofundabant*. Latin has a single *b* against the doubled *b* of *inebbriate*.
-- *Ab odoribus* follows *dagl'odori* in expressing the cause by a preposition: *ab* governs *odoribus* (abl. pl. of *odor*), where a bare ablative could express an inanimate cause. The Italian article has no Latin counterpart.
+- *Ab odoribus* follows *dagl’odori* in expressing the cause by a preposition: *ab* governs *odoribus* (abl. pl. of *odor*), where a bare ablative could express an inanimate cause. The Italian article has no Latin counterpart.
 - *Reprofundabant se* closely models *Riprofondavan sè*, down to the position of the reflexive. *Reprofundabant* (3rd pl. imperf. ind. act. of *reprofundo*) keeps both the repeated action of the imperfect and the sense ‘again’ of the prefix; *se* is its accusative object.
 - *In mirum gurgitem* renders *nel miro gurge*: Latin uses *in* with the accusative for movement into something. *Mirum* agrees with *gurgitem* (acc. sg. of *gurges*); the noun so closely echoed by Italian *gurge* shows its fuller stem *gurgit-* in the Latin accusative.
 
@@ -540,7 +537,7 @@
 > 69 Quando una intrabat, alia exibat foras.  
 > (When one entered, another came out.)
 
-- *Quando* replaces *E s'*: Serravalle drops the coordinating *E* and makes the relation temporal rather than conditional, ‘when’ rather than ‘if’. *Una* and *alia* are substantival feminine nominative singulars, ‘one’ and ‘another’; *alia* alone renders *un'altra*.
+- *Quando* replaces *E s’*: Serravalle drops the coordinating *E* and makes the relation temporal rather than conditional, ‘when’ rather than ‘if’. *Una* and *alia* are substantival feminine nominative singulars, ‘one’ and ‘another’; *alia* alone renders *un’altra*.
 - *Intrabat* and *exibat* (3rd sg. imperf. ind. act. of *intro* and *exeo*) retain the tenses and positions of *intrava* and *esciva*. The directional adverb *foras* ‘outwards’ reinforces *exibat*, just as *fori* reinforces *esciva*.
 
 > 70 L'alto desio che mo t' infiamma et urge  
@@ -561,8 +558,8 @@
 > 72 Tanto michi placet quanto plus urget.  
 > (Pleases me as much as it presses more.)
 
-- *Altum desiderium* renders *L'alto desio* without the article and keeps the adjective first. The phrase is nominative neuter singular, the subject of *placet* in line 72. In the intervening relative clause, *quod* is likewise nominative neuter singular: it refers to *desiderium* and is the subject of *inflammat et urget* (3rd sg. pres. ind. act. of *inflammo* and *urgeo*). *Nunc te* follows *mo t'*, with accusative *te* serving both verbs.
-- *Ad habendum notitiam* renders *D'haver notitia*. In place of *di* with the infinitive specifying the desire, Latin has *ad* with *habendum*, the accusative gerund of *habeo*, expressing the end to which the desire is directed. *Notitiam* is the gerund’s direct object; Serravalle retains the verbal construction rather than making a gerundive agree with the noun.
+- *Altum desiderium* renders *L’alto desio* without the article and keeps the adjective first. The phrase is nominative neuter singular, the subject of *placet* in line 72. In the intervening relative clause, *quod* is likewise nominative neuter singular: it refers to *desiderium* and is the subject of *inflammat et urget* (3rd sg. pres. ind. act. of *inflammo* and *urgeo*). *Nunc te* follows *mo t’*, with accusative *te* serving both verbs.
+- *Ad habendum notitiam* renders *D’haver notitia*. In place of *di* with the infinitive specifying the desire, Latin has *ad* with *habendum*, the accusative gerund of *habeo*, expressing the end to which the desire is directed. *Notitiam* is the gerund’s direct object; Serravalle retains the verbal construction rather than making a gerundive agree with the noun.
 - *Omnium que tu vides* expands *di ciò che tu vei*: *omnium* (gen. pl. of *omnis*, used substantivally as a neuter) depends on *notitiam* and adds the explicit sense ‘of all things’. *Que* (for *quae*) refers to *omnium* but is accusative neuter plural as the object of *vides* (2nd sg. pres. ind. act. of *video*). The subject *tu*, unnecessary to identify the person in Latin, follows the Italian.
 - *Tanto michi placet quanto plus urget* retains the proportional correlation of *Tanto mi piace più quanto più turge*. *Tanto* and *quanto* are ablatives of degree used adverbially; *plus* ‘more’ appears only in the second member, whereas Italian has *più* in both. *Michi* is the medieval spelling of *mihi*, the dative of the person pleased, governed by *placet* (3rd sg. pres. ind. act. of *placeo*).
 - In the second member *urget* repeats the verb of line 70, now without an expressed object: the desire ‘presses’ more. This represents a different reading or interpretation from the manuscript’s *turge* ‘swells’; it does not translate the image in that verb.
@@ -579,7 +576,7 @@
 > 74 Priusquam tanta sitis in te satietur.  
 > (Before such thirst in you is satisfied.)
 
-- *Sed de ista aqua* keeps *Ma di quest'acqua* in initial position. *Ista* (abl. fem. sg. of *iste*) renders the demonstrative *quest'*, and agrees with *aqua* under *de*. The phrase belongs with *bibas*: *de* marks that from which one drinks, preserving the partitive force of Italian *di*.
+- *Sed de ista aqua* keeps *Ma di quest’acqua* in initial position. *Ista* (abl. fem. sg. of *iste*) renders the demonstrative *quest’*, and agrees with *aqua* under *de*. The phrase belongs with *bibas*: *de* marks that from which one drinks, preserving the partitive force of Italian *di*.
 - *Oportet quod tu bibas* closely follows *convien che tu bei*. *Oportet* is impersonal (3rd sg. pres. ind. act.); the medieval *quod* clause states what is necessary, where Classical Latin could use an accusative and infinitive. *Quod* is a conjunction, not the object of *bibas* (2nd sg. pres. subj. act. of *bibo*); the explicit subject *tu* and the subjunctive both correspond to the Italian.
 - *Priusquam* introduces the anticipated event as *prima che* does. *Tanta sitis* is the nominative feminine singular subject of *satietur* (3rd sg. pres. subj. pass. of *satio*): the subjunctive presents the satisfaction of the thirst as still to come, and the Latin passive renders Italian *si satii*. *In te* retains its place before the verb, with ablative *te* after locative *in*.
 
@@ -590,7 +587,7 @@
 > (So spoke the sun of my eyes to me.)
 
 - *Sic michi dixit* follows *Così mi disse* word for word: adverb, dative recipient, then verb. *Dixit* (3rd sg. perf. ind. act. of *dico*) renders the Italian narrative past.
-- *Sol oculorum meorum* keeps the subject after the verb, as in *'l sol degl'ochi miei*. *Sol* is nominative singular; the articulated *degl'* gives way to the genitive plural *oculorum* dependent on *sol*, and *meorum* agrees with *oculorum*, retaining the position of *miei*.
+- *Sol oculorum meorum* keeps the subject after the verb, as in *’l sol degl’ochi miei*. *Sol* is nominative singular; the articulated *degl’* gives way to the genitive plural *oculorum* dependent on *sol*, and *meorum* agrees with *oculorum*, retaining the position of *miei*.
 
 ## Lines 76–87 — Shadowy Prefaces and Better Mirrors
 
@@ -690,7 +687,7 @@
 ## Lines 88–99 — The Two Courts Revealed
 
 > 88 E sì come di lei bever la gronda  
-> (And as soon as there drank of it the rims)
+> (And as soon as there drank of it the rim)
 >
 > 89 De le palpebre mie, così mi parve  
 > (Of my eyelids, so it seemed to me)
@@ -699,7 +696,7 @@
 > (From its long shape to have become round.)
 
 > 88 Et statim quod de ea bibit gronda  
-> (And as soon as there drank of it the rims)
+> (And as soon as there drank of it the rim)
 >
 > 89 Palpebrarum mearum, ita cito michi apparuit  
 > (Of my eyelids, just as swiftly it seemed to me)
@@ -709,7 +706,6 @@
 
 - *Et statim quod … ita cito* renders the temporal correlation *E sì come … così*: *statim quod* is a medieval conjunctional phrase, ‘as soon as’, and *cito* makes the temporal force of the answering *così* explicit, ‘just as swiftly’.
 - *De ea bibit gronda / Palpebrarum mearum* closely follows *di lei bever la gronda / De le palpebre mie*. *De ea* has the feminine singular ablative after *de*, ‘of it, from it’. *Bibit* is 3rd sg. perfect indicative active of *bibo* here (in this spelling identical with the present). Serravalle takes over *gronda* as a nominative singular, without the Italian article, and leaves it after the verb as in Italian. The plural is in the dependent genitive *palpebrarum mearum*, ‘of my eyelids’, not in the subject.
-- Translation note: Both English translations make “the rims” plural. Italian *la gronda* and Latin *gronda* are singular: ‘the rim of my eyelids’ drank.
 - *Michi apparuit* renders *mi parve*: *apparuit* is 3rd sg. perfect indicative active of *appareo*, with the experiencer in the dative *michi* (medieval spelling of *mihi*). *Devenisse* (perfect active infinitive of *devenio*) gives the change as already accomplished when perceived. Its subject is understood; Italian instead has the feminine participle *doventata* and predicate adjective *tonda*.
 - *De sua longinquitate … ad rotunditatem* retains *di sua lunghezza* as a phrase of departure (*de* with the ablative), but balances it with an explicit endpoint (*ad* with the accusative). Thus *longinquitas* is used of spatial extent, and the abstract noun *rotunditas*, ‘roundness’, replaces the adjective *tonda*.
 
@@ -757,7 +753,7 @@
 - *Sic* answers *sicut gens* as *Così* answers *come gente*. *Michi se cambiaverunt* keeps the two distinct pronouns of *mi si cambiaro*: dative *michi*, ‘for me’, and reflexive accusative *se*. *Cambiaverunt* (3rd pl. perfect indicative active of *cambio*) closely reproduces the Italian verb and its reflexive use for a change undergone by the subject, rather than using a Latin passive.
 - *In maioribus festivitatibus* follows *in maggior feste* in preposition, comparative and plural noun. *Maioribus* (comparative of *magnus*) agrees with *festivitatibus* (from *festivitas*) in the ablative plural; although the sense is a change *into* something, the Latin uses the ablative, not the accusative of an endpoint.
 - *Flores et faville* preserves the delayed compound subject *Li fiori e le faville*, omitting both articles. *Flores* is nominative plural of *flos*; *faville* is nominative plural of *favilla*, with medieval *-e* for *-ae*.
-- *Ita quod ego vidi* renders *sì ch'io vidi* as a result clause. *Ita quod* with the indicative closely follows the Italian rather than Classical *ita ut* with the subjunctive. *Ego* explicitly renders *io*, though *vidi* (1st sg. perfect indicative active of *video*) already marks the person.
+- *Ita quod ego vidi* renders *sì ch’io vidi* as a result clause. *Ita quod* with the indicative closely follows the Italian rather than Classical *ita ut* with the subjunctive. *Ego* explicitly renders *io*, though *vidi* (1st sg. perfect indicative active of *video*) already marks the person.
 - *Ambas curias celi manifestas* reproduces the order of *Ambo le corti del ciel manifeste*. *Ambas* (from *ambo*) agrees with the direct object *curias* in the feminine accusative plural; *manifestas* is predicative, ‘I saw both courts manifest’. *Celi* is genitive singular of *celum* (Classical *caeli*, from *caelum*).
 
 > 97 O divino splendor, per cu' io vidi  
@@ -778,10 +774,10 @@
 > 99 Da michi virtutem ad dicendum quomodo illum vidi.  
 > (Grant me the power to tell how I saw it.)
 
-- *O splendor divine* reverses *O divino splendor*. *Splendor* is vocative singular, identical in form to the nominative; *divine* is the distinct masculine vocative singular of *divinus*. *Per quem ego vidi* retains *per cu' io vidi*: *per* governs masculine accusative singular *quem*, referring to the splendor addressed, and again *ego* explicitly represents *io*.
-- *Altum triumphum regni veracis* keeps the order of *L'alto triumpho del regno verace* without the articles. *Altum triumphum* is the masculine accusative singular object of *vidi*; *veracis* (from *verax*) agrees not with *triumphum* but with the dependent genitive singular *regni*.
+- *O splendor divine* reverses *O divino splendor*. *Splendor* is vocative singular, identical in form to the nominative; *divine* is the distinct masculine vocative singular of *divinus*. *Per quem ego vidi* retains *per cu’ io vidi*: *per* governs masculine accusative singular *quem*, referring to the splendor addressed, and again *ego* explicitly represents *io*.
+- *Altum triumphum regni veracis* keeps the order of *L’alto triumpho del regno verace* without the articles. *Altum triumphum* is the masculine accusative singular object of *vidi*; *veracis* (from *verax*) agrees not with *triumphum* but with the dependent genitive singular *regni*.
 - *Da michi virtutem* separates the imperative and its recipient where Italian joins them in *Dammi*: *da* is the 2nd sg. present active imperative of *do*, *michi* the dative, and *virtutem* (acc. sg. of *virtus*) the power requested. *Ad dicendum*, ‘for telling’, replaces *di dirlo* with *ad* and the accusative gerund of *dico*. The object pronoun attached to *dirlo* has no separate equivalent after *dicendum*.
-- *Quomodo illum vidi* renders *com'io 'l vidi*. *Quomodo* introduces the manner of the seeing, ‘how’ or ‘in the way in which’; Serravalle retains the perfect indicative *vidi*, not a subjunctive of indirect question. Here *io* is left to the verb ending, but *'l* is made explicit as *illum*, masculine accusative singular of *ille*, referring back to *triumphum*.
+- *Quomodo illum vidi* renders *com’io ’l vidi*. *Quomodo* introduces the manner of the seeing, ‘how’ or ‘in the way in which’; Serravalle retains the perfect indicative *vidi*, not a subjunctive of indirect question. Here *io* is left to the verb ending, but *’l* is made explicit as *illum*, masculine accusative singular of *ille*, referring back to *triumphum*.
 
 ## Lines 100–108 — The Light and Its Circular Form
 
@@ -905,14 +901,13 @@
 > (I saw reflected in more than a thousand tiers)
 >
 > 114 Que a nobis sursum fecerunt regressum.  
-> (Those who from among us had returned above.)
+> (Those who from among us have returned above.)
 
 - *Sic suprastans* answers *sicut* and closely follows *sì soprastando*. In place of the Italian gerund, *suprastans* is the nominative singular present active participle of *suprasto*; its grammatical attachment is to the expressed *ego* of *vidi*. *Lumen circum circa* keeps *lume* before the doubled expression of position, *intorno intorno*: the sense is ‘all around the light’, with *lumen* accusative rather than a case visibly governed by an inflected equivalent of *al*.
 - *Vidi ego speculari* keeps *vidi* (1st singular perfect indicative active of *video*) and the following infinitive of perception, but adds the nominative pronoun *ego*, unnecessary to identify the person. *Speculari* is the present infinitive of the deponent *speculor*. Unlike *se speculatur* in 110, it has no expressed reflexive object; in context it does duty for *spechiarsi*, ‘be reflected’, not simply ‘observe’.
-- The principal difference is between *più di mille fogle* and *in plusquam millibus scioliis*. In the manuscript Italian the petals are what the speaker sees reflected; in the Latin the tiers are **where** he sees the reflection. The Latin thus corresponds to a reading *in più di mille soglie*, not to the supplied *più di mille fogle*. *Plusquam* writes *plus quam* ‘more than’ together. After locative *in*, both *millibus* (ablative plural of *milia*, ‘thousands’) and the unusual *scioliis*, the word answering to *soglie*, have ablative plural form. This is not the regular Classical construction for ‘in a thousand tiers’, which would use indeclinable *mille*.
+- The principal difference is between *più di mille fogle* and *in plusquam millibus scioliis*. In the manuscript Italian the petals are what the speaker sees reflected; in the Latin the tiers are where he sees the reflection. The Latin thus corresponds to a reading *in più di mille soglie*, not to the supplied *più di mille fogle*. *Plusquam* writes *plus quam* ‘more than’ together. After locative *in*, both *millibus* (ablative plural of *milia*, ‘thousands’) and the unusual *scioliis*, the word answering to *soglie*, have ablative plural form. This is not the regular Classical construction for ‘in a thousand tiers’, which would use indeclinable *mille*.
 - *Que* (medieval *e* for *ae* in *quae*) introduces the group seen reflected: ‘those who’. It is nominative plural as subject of *fecerunt*; the group it denotes supplies the understood subject of *speculari*. Where the Italian has quantitative *quante di noi*, the Latin has a relative with *a nobis* (*a* with the ablative), treating *di noi* as origin, ‘from among us’.
 - *Sursum* renders *lassù* by an adverb of direction. *Fecerunt regressum* gives the Italian *facte ritorno* an explicit finite construction: *fecerunt* is 3rd plural perfect indicative active of *facio*, and *regressum* is the accusative singular of the noun *regressus*, ‘return’, not a participle. The Latin thus keeps the expression ‘make a return’ rather than using a simple verb of returning.
-- Translation note: The English translation of the Latin gives “had returned above”; *fecerunt regressum* is perfect, not pluperfect: ‘returned above’ or ‘have returned above’.
 
 > 115 E se l'infimo grado in sè raccogle  
 > (And if the lowest tier gathers into itself)
@@ -1030,7 +1025,7 @@
 > 129 Quantus est conventus albarum stolarum!  
 > (How great is the assembly of white-robed souls!)
 
-- *Quantus est conventus* keeps the order and indicative of *quant'è'l convento*. *Quantus* is an exclamatory adjective, nominative masculine singular, predicated of *conventus* (‘assembly’, a fourth-declension noun); Latin needs no equivalent of the article. *Albarum stolarum* renders *de le bianche stole* by a dependent genitive plural, keeping adjective before noun and naming the robes rather than expressly naming their wearers.
+- *Quantus est conventus* keeps the order and indicative of *quant’è’l convento*. *Quantus* is an exclamatory adjective, nominative masculine singular, predicated of *conventus* (‘assembly’, a fourth-declension noun); Latin needs no equivalent of the article. *Albarum stolarum* renders *de le bianche stole* by a dependent genitive plural, keeping adjective before noun and naming the robes rather than expressly naming their wearers.
 
 > 130 Vedi nostra città quant'ella gira!  
 > (See how wide the circuit of our city is!)
@@ -1039,7 +1034,7 @@
 > (See how far our city extends!)
 
 - *Vide nostram civitatem* follows *vedi nostra città*: *vide* is the 2nd sg. present imperative active of *video*, and *nostram civitatem* its accusative feminine singular object. The city is then taken up again as the subject of *circuit* by nominative feminine singular *ipsa*, corresponding to *ella* rather than necessarily carrying the emphatic sense ‘itself’.
-- *Quantum* is adverbial, ‘how far’, unlike adjectival *quantus* in 129. *Circuit* (3rd sg. pres. ind. act. of *circueo*, also *circu­meo*) is used absolutely for *gira*. The exclamatory *quantum ipsa circuit* follows the Italian indicative rather than being recast as an indirect question with a subjunctive.
+- *Quantum* is adverbial, ‘how far’, unlike adjectival *quantus* in 129. *Circuit* (3rd sg. pres. ind. act. of *circueo*, also *circumeo*) is used absolutely for *gira*. The exclamatory *quantum ipsa circuit* follows the Italian indicative rather than being recast as an indirect question with a subjunctive.
 
 > 131 Vedi li nostri scanni sì ripieni,  
 > (See our seats so filled)
@@ -1079,11 +1074,10 @@
 > (Before you dine at this wedding feast,)
 
 > 135 Priusquam ad illas nuptias cenes,  
-> (Before you sit at this wedding feast,)
+> (Before you dine at that wedding feast,)
 
 - *Priusquam ... cenes* renders *prima che ... ceni* with a temporal conjunction and the 2nd sg. present subjunctive active of *ceno*: the dining is still prospective. The subject *tu*, explicit in the Italian, is left to the verb ending.
 - *Ad illas nuptias* follows *a queste nozze* with *ad* and the accusative plural of *nuptiae*, a feminine plural noun. The demonstrative changes from proximal *queste* to *illas* ‘those’.
-- Translation note: The Latin translation’s “sit at this wedding feast” gives *cenes* the sense of sitting; it means ‘dine’. Sitting is expressed by *sedebit* in the next clause, with a different subject.
 
 > 136 Sederà l'alma, che fie giù augosta,  
 > (Will sit the soul, which shall be imperial below,)
@@ -1159,13 +1153,12 @@
 > (In the holy office; for he will be thrust down)
 
 > 145 Sed modicum postea a Deo sustinebitur  
-> (But soon God will tolerate him no longer)
+> (But little afterward will he be tolerated by God)
 >
 > 146 In sancto officio; quod erit detrusus  
-> (In his holy office; for he will be thrust down)
+> (In the holy office; for he will be thrust down)
 
 - *Sed modicum postea a Deo sustinebitur* follows the order of *ma poco poi sarà da Dio sofferto*. *Modicum* is a neuter accusative used adverbially, *postea* renders *poi*, and *a Deo* marks the personal agent by *a* with the ablative. *Sustinebitur*, the 3rd sg. future indicative passive of *sustineo*, renders the Italian auxiliary and participle by one inflected verb.
-- Translation note: The Latin translation’s “soon God will tolerate him no longer” states the implied outcome rather than the construction of the line. *Sustinebitur* is affirmative: ‘he will be tolerated by God only a little longer’.
 - *In sancto officio* continues *sustinebitur* across the line break just as *nel sancto officio* continues *sarà ... sofferto*. Both noun and adjective are ablative singular after *in*. *Quod* then takes up explanatory *chè* in the sense ‘because’, introducing a finite indicative clause, not a relative clause. *Erit detrusus* follows *sarà detruso* even in the order of auxiliary and participle: *erit* with the nominative masculine singular perfect passive participle of *detrudo* has future passive force here, ‘will be thrust down’, rather than the Classical future perfect sense ‘will have been thrust down’.
 
 > 147 Là dove Symon Mago è per suo merto,  
