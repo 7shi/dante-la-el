@@ -1,11 +1,13 @@
 file	page	text	reason
 003-notizie-preliminari.md	XVI (0022)	Prato, 1826	author error: Prato, 1826 for 1846 (Batines, Bibliografia Dantesca); translated as printed; confirmed in scan 0022
 003-notizie-preliminari.md	XIX (0025)	alla decimaterza sessione	author error: decimaterza for decimaquarta (session of 4 July 1415, called decimaquarta on p. XX); translated as printed; confirmed in scan 0025
+003-notizie-preliminari.md	XX (0026)	Clemente V	author error: Clemente V for Clemente VII (the Avignon antipope, 1378–1394); translated as printed; kept as printed in ocr/la (readcheck.tsv)
 003-notizie-preliminari.md	XXII (0028)	Ammiano	author error: Ammiano for Amiani (Pietro Maria Amiani); translated as printed; confirmed in scan 0028
 003-notizie-preliminari.md	XXIV (0030)	Francesco di Csizár	author error: Francesco di Csizár for Ferenc Császár; translated as printed; confirmed in scan 0030
 003-notizie-preliminari.md	XXIV (0030)	*U magyar museum*	author error: U magyar museum for Új Magyar Múzeum; translated as printed; confirmed in scan 0030
 003-notizie-preliminari.md	XXIV (0030)	Geza Kuuns	author error: Geza Kuuns for Géza Kuun; translated as printed; confirmed in scan 0030
 003-notizie-preliminari.md	XXX (0036)	Essi: L'altra è, etc. »	misprint: the opening guillemet not printed (« L'altra); translated by the intended reading; confirmed in scan 0036
+003-notizie-preliminari.md	XXXI (0037)	nel 1417	author error: 1417 for 1447 (the death of Eugene IV); translated as printed; kept as printed in ocr/la (readcheck.tsv)
 004-documenta.md	XLVI (0052)	(23 April. 1410) / VIII Kal. Maii	author error: VIII Kal. Maii is 24 April; the heading has 23 April 1410; translated as printed; confirmed in scan 0052
 016-inferno-canto-09.md	125 (0179)	Amphytryone	author error: Amphytryone for Amphion (who moved stones by eloquence); translated as printed; confirmed in scan 0179
 021-inferno-canto-14.md	187 (0241)	Yeronimus propheta	author error: Yeronimus propheta for Jeremiah (stoned in Egypt); translated as printed; confirmed in scan 0241
@@ -41,3 +43,5 @@ file	page	text	reason
 086-paradiso-canto-11.md	[954] (1008)	alle quali,corrispondono	misprint: a stray point below the line (quali corrispondono); translated by the intended reading; confirmed in scan 1008
 091-paradiso-canto-16.md	[1018] (1072)	che 'ci aspetta	misprint: a stray apostrophe ('ci for ci); translated by the intended reading; confirmed in scan 1072
 092-paradiso-canto-17.md	[1019] (1073)	sicut Epaphus ivit ad Climenem	author error: Epaphus for Phaethon going to Clymene; translated as printed; confirmed in scan 1073
+102-paradiso-canto-27.md	[1131] (1185)	in celum novum	novum for nonum (the ninth heaven), a real word that reads; translated as printed; kept as printed in ocr/la (readcheck.tsv)
+106-paradiso-canto-31.md	[1189] (1243)	Ioan. VIII, 131	author error: 131 for 32 (John 8:32); translated as printed; kept as printed in ocr/la (readcheck.tsv)

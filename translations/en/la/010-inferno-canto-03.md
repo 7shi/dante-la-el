@@ -209,7 +209,7 @@ that is, circles. The author says that Charon had redness, to denote that time c
 
 *Batter i denti*: on account of the rage of despair.
 
-*Rapto*: that is, quickly, they blasphemed God and their parents, the human species, the place, the time, the seed of their seed and of their birth.
+*Racto*: that is, quickly, they blasphemed God and their parents, the human species, the place, the time, the seed of their seed and of their birth.
 
 Here the author speaks after the manner of the prophet Isaiah, who says: They blaspheme the king, the human species: they would rather have been of the species of brute beasts, whose souls die with their bodies.
 
