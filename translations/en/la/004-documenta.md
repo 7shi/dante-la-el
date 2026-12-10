@@ -90,7 +90,7 @@ In the year 1392, on the 25th day of August. Renewal of the number of the Lord C
 
 Cardinal Deacons — Amadeus of Santa Maria Nuova, of Saluzzo.
 
-(From the Vatican Archives, *Oblig. serv. commun*. 1388-1406, vol. 305, p. 58.) VI
+(From the Vatican Archives, *Oblig. serv. commun*. 1388-1406, vol. 305, p. 58.)
 
 <!-- p. XLII (0048) -->
 
