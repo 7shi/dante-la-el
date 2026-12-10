@@ -20,10 +20,11 @@ At the end of the run, the calls that had answers rejected are listed, each
 with the first problem of every rejected answer, and the count of all.
 
 Musurus's Greek with the Modern Greek translation of verse/el/grc/
-(-s grc -l el, grammar/el-grc/) is explained in the same way, with GRC_EL_PROMPT
-and GRC_EL_SUMMARY_PROMPT: for English readers, what has changed from Ancient
-to Modern Greek (constructions lost or replaced, the vocabulary), set against
-the translation; the forms of the Greek alone are explained in grammar/grc/.
+(-s grc -l el, grammar/en/el-grc/) is explained in the same way, with
+GRC_EL_PROMPT and GRC_EL_SUMMARY_PROMPT: for English readers, what has changed
+from Ancient to Modern Greek (constructions lost or replaced, the vocabulary),
+set against the translation; the forms of the Greek alone are explained in
+grammar/en/grc/.
 
 The model does not change the translation; where it finds the translation
 wrong, it says so in a paragraph opening with `Translation note:`. With
@@ -59,7 +60,7 @@ notes: the translation is a printed text, not one to be corrected. The
 commentary takes the name of the file of texts/ it explains: texts/en/
 007-canto-01.md is explained in <out>/007-canto-01.md.
 
-Serravalle's Latin (-s la-la, grammar/la/) is explained against the Italian
+Serravalle's Latin (-s la-la, grammar/en/la/) is explained against the Italian
 printed with it (la-it), in blocks of about --size lines (12 by default) cut
 where a sentence of the Italian ends, as the sections above. Each block is
 one call (LA_BLOCK_PROMPT), with the Italian in <italian> and the Latin in
@@ -95,7 +96,7 @@ from translate import CANTICLE_NAMES, LANGUAGES, same_line
 from source import (LA_DIR, OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks,
                     en_grc_lines, grc_lines, oelsner_passages, source_lines, text_path)
 
-# The literal English translations of texts/la (Step 5: grammar/la/)
+# The literal English translations of texts/la (Step 5: grammar/en/la/)
 VERSE_DIR = Path(__file__).resolve().parents[2] / "verse"
 LA_TRANSLATIONS = {"la-it": VERSE_DIR / "en" / "la-it", "la-la": VERSE_DIR / "en" / "la-la"}
 
@@ -271,7 +272,7 @@ LAYOUT = "each line followed by its translation into {lang} in parentheses"
 
 SECTION_RE = re.compile(r"^## Lines (\d+)\s*[–-]\s*(\d+)\b")
 SUMMARY_HEADING = "## Summary"
-# A translation note: a paragraph, or (in grammar/la/) a bullet
+# A translation note: a paragraph, or (in grammar/en/la/) a bullet
 NOTE_RE = re.compile(r"^(?:- )?Translation note:")
 # A sentence ends at the end of a line with one of these, before any closing
 # quote marks; the Greek ; is a question mark
@@ -645,19 +646,19 @@ def summarize(client: Client, messages: list[str], tries: int, canto: int,
 
 def is_grc_en(source: str, lang_code: str | None) -> bool:
     """Whether source is grc explained against Oelsner's Italian and English
-    with translations/en/grc/ (Step 3: grammar/grc/)."""
+    with translations/en/grc/ (Step 3: grammar/en/grc/)."""
     return source == "grc" and lang_code == "en"
 
 
 def is_grc_el(source: str, lang_code: str | None) -> bool:
     """Whether source is grc explained against the Modern Greek translation
-    of verse/el/grc/ (Step 4: grammar/el-grc/)."""
+    of verse/el/grc/ (Step 4: grammar/en/el-grc/)."""
     return source == "grc" and lang_code == "el"
 
 
 def is_la(source: str) -> bool:
     """Whether source is Serravalle's Latin, explained against the Italian
-    printed with it (Step 5: grammar/la/)."""
+    printed with it (Step 5: grammar/en/la/)."""
     return source == "la-la"
 
 
@@ -744,7 +745,7 @@ def explain(client: Client, canticle: str, canto: int, args: argparse.Namespace)
 
 
 def compare_grc(client: Client, canticle: str, canto: int, args: argparse.Namespace) -> bool:
-    """Write or continue the commentary on Musurus's Greek (grammar/grc/)
+    """Write or continue the commentary on Musurus's Greek (grammar/en/grc/)
     against Oelsner's Italian and English, spread by spread; False if a block
     failed."""
     source = SOURCES["grc"]
@@ -789,7 +790,7 @@ def compare_grc(client: Client, canticle: str, canto: int, args: argparse.Namesp
 
 
 def compare_la(client: Client, canticle: str, canto: int, args: argparse.Namespace) -> bool:
-    """Write or continue the commentary on Serravalle's Latin (grammar/la/)
+    """Write or continue the commentary on Serravalle's Latin (grammar/en/la/)
     against the Italian printed with it, block by block; False if a block
     failed."""
     italian = source_lines("la-it", canticle, canto)

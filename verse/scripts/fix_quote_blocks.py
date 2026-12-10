@@ -16,7 +16,7 @@ translation of its own (en, en-oelsner, en-purgatorio, en-paradiso) has no
 .txt: its commentaries, named as its files in texts/ (as 007-canto-01.md),
 quote the originals alone, `> N original` with the two-space hard break, and
 only these are rebuilt. The commentaries on Serravalle's Latin (-s la-la,
-grammar/la/), named as the files of texts/la/ (as
+grammar/en/la/), named as the files of texts/la/ (as
 008-inferno-canto-01.md), quote the Italian and the Latin of a range in two
 blocks, each line with its English; a block is taken as Italian or Latin by
 the source its numbered lines are closer to, and rebuilt from that source and
@@ -151,7 +151,7 @@ def rebuild_lines(path: Path, lines: list[str], originals: dict[int, str],
 
 def normalize_la(path: Path, dry_run: bool) -> bool:
     """Rewrite the Italian and Latin quote blocks of a commentary of
-    grammar/la/; True if changed."""
+    grammar/en/la/; True if changed."""
     m = LA_NAME_RE.search(path.name)
     if not m:
         print(f"{path}: can't resolve canticle/canto from path, file left as-is",

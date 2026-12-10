@@ -4,6 +4,8 @@ The items of [PLAN.md](PLAN.md) that are done.
 
 The line-by-line translations and their scripts named below under `commentary/` (`commentary/el-grc/`, `commentary/en-la-la/`, `commentary/scripts/`, and the like) have been in [`verse/`](../verse/) since 2026-12-10 (`verse/el/grc/`, `verse/en/la-la/`, `verse/scripts/`); the records keep the old paths.
 
+The commentaries named below as `grammar/<source>/` (`grammar/en/`, `grammar/grc/`, `grammar/la/`, and the like) have been in `grammar/en/<source>/` since 2026-12-10 (`grammar/en/en/`, `grammar/en/grc/`, `grammar/en/la/`), under the language they are written in; the records and their headings keep the old paths.
+
 ## 1. grammar/en
 
 `make grammar CANTICLE=inferno SOURCE=en`: the Italian of Carlyle's edition (`texts/en/`) compared block by block with his English (`editions/en-blocks.txt`): where the English departs from a word-for-word rendering, and how. Cantos 1–2 were tried and the prompt tuned on them; then all 34 cantos of the Inferno were generated (gpt-6-astra).

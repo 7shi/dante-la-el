@@ -24,9 +24,11 @@ BLOCK_MODE = $(or $(PROSE),$(GRC_EN),$(LA))
 NO_LANG = $(or $(PROSE),$(LA))
 # The translations quoted, in ../verse/ (see its Makefile)
 DIR = ../verse/$(LANG_CODE)/$(SOURCE)
-# The output: <lang>-<source>, or <source> for a block-mode source (prose or grc with LANG=en),
-# or la for la-la
-OUT = $(if $(LA),la,$(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE)))
+# The language the commentaries are written in (grammar.py writes English only)
+GRAMMAR_LANG = en
+# The output, under $(GRAMMAR_LANG)/: <lang>-<source>, or <source> for a block-mode
+# source (prose or grc with LANG=en), or la for la-la
+OUT = $(GRAMMAR_LANG)/$(if $(LA),la,$(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE)))
 
 .PHONY: help grammar grammar-notes fix-grammar-quotes
 
@@ -36,12 +38,12 @@ help:
 	@echo "       make fix-grammar-quotes"
 	@echo "       every target takes LANG=<el|eo|en> (default: el) and SOURCE=<it|grc> (default: it)"
 	@echo "       with SOURCE=grc LANG=en, Musurus's Greek (and translations/en/grc/) is explained"
-	@echo "       against Oelsner's Italian and English, in grc/"
+	@echo "       against Oelsner's Italian and English, in $(GRAMMAR_LANG)/grc/"
 	@echo "       every target also takes SOURCE=en (the Italian of Carlyle's Inferno) or"
 	@echo "       SOURCE=en-oelsner, en-purgatorio, en-paradiso (that of the Temple Classics),"
-	@echo "       explained against the English printed with it (without LANG), in <source>/"
+	@echo "       explained against the English printed with it (without LANG), in $(GRAMMAR_LANG)/<source>/"
 	@echo "       SOURCE=la-la explains Serravalle's Latin against the Italian of texts/la"
-	@echo "       (both with their literal English from ../verse/), in la/ (without LANG)"
+	@echo "       (both with their literal English from ../verse/), in $(GRAMMAR_LANG)/la/ (without LANG)"
 	@echo ""
 	@echo "  grammar      Write $(OUT)/<canticle>/NN.md (for en, the Temple Classics, and"
 	@echo "               SOURCE=grc LANG=en, named as in ../texts/<source>/), a grammar"
