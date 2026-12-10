@@ -41,7 +41,7 @@ Next it must be noted that in this canto mention is made of five wicked thieves,
 
 <!-- verse 2-7 -->
 
-(1) hands. — (2) O. — (3) O. — (4) ordain. — (5) burn yourself. — (6) your citizens. — (7) Capaneus. — (8) the aforesaid Vanni. — (9) Cacus. — (10) proud Vanni.
+(1) O. — (2) hands. — (3) O. — (4) ordain. — (5) burn yourself. — (6) your citizens. — (7) Capaneus. — (8) the aforesaid Vanni. — (9) Cacus. — (10) proud Vanni.
 
 Having set forth so stubborn an obstinacy, the author indicates the punishment of that same man, who says of himself: From that time—that is, when I committed the theft in the sacristy of Pistoia—onward, the serpents were friends to me. Because one, namely a serpent, coiled itself about his neck, as if saying: I do not wish you to speak any more.
 

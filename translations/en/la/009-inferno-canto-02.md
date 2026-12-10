@@ -250,7 +250,7 @@ Virgil therefore says: What is it that can hinder you in this work, seeing that 
 
 *Quale i fioricti*: now through a noble comparison Dante shows his restoration and recovery of strength to carry out the work. He wishes to speak thus: It happened to me just as it happens to spring flowers, which, when night comes on, bend toward the earth and are closed. Afterward, when the sun comes, they open and raise themselves upright. So it befell me, weary in my strength. And so much good boldness returns to my heart that I began thus to speak, like a confident person. Dante properly is this flower; for in the time of Aries, that is, of spring, he began this work; therefore he is a flower, namely a flowering intellect. The chill of the night is the fear of the she-wolf, that is, of avarice.
 
-*Stelo*: that is, on the stem [lit. leg].
+*Stelo*: that is, on the stem.
 
 *O pictosa coleya*: now he gives thanks, saying: O compassionate one, that is, O how compassionate is she who came to my aid; and you courteous, who swiftly obeyed the words that she held out to you.
 

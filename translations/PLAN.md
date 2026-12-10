@@ -152,7 +152,16 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   the lowest were read against the source and are whole. The 108 files were assembled into
   `en/la/` beside the trial, and all 110, expanded, pass `pages.py check
   --skip-italian-tercets`. The headings, the proper names, and the gloss lines (`var.`) were
-  checked across the files. Still open: the misprints and doubts of the parts (step 1 below).
+  checked across the files.
+- **Misprints and doubts of the parts** (2026-12-10): the 1,024 rows of the delegate were
+  set against `ocr/la/readcheck.tsv` (362 decided there) and the rest decided here. Facts are
+  translated as printed (years, numbers, chapter and verse, a wrong person or place, and the
+  errors of the modern prose) and recorded in `ja/la/misprints.tsv` (30 author errors, 2
+  misprints); corrupt Latin from the manuscript or the transcription (case, word form, a
+  garbled formula or spelling of a name) is translated by its sense. About 70 notes of the
+  delegate in the English (`[text: …]`, `[lit. …]`, `[i.e., …]`) were removed. Six signature
+  marks left in `texts/la`, one misread gloss line and the two misprints went to
+  `for-main.tsv`.
 - **Verse references** (2026-12-10): the verse of the cantos of `translations/{en,ja}/grc/`
   and `translations/{en,ja}/la/` is not written out: each run of it is a comment
   `<!-- verse N-M -->` (lines N to M for `grc`, cut at the page comments; tercets N to M for
@@ -168,7 +177,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
 ## Remaining steps
 
 1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files;
-   `en/la/` landed, its misprints and doubts still to be decided):
+   `en/la/` landed and its misprints decided):
    the verse from `verse/en/la-la/` (now checked) by reference; the prose translated anew
    from the prose alone, in smaller units, checked, and put together with the references; then `translations/en/la/` → `translations/ja/la/`, which takes its verse from the line-by-line Japanese of the Latin in `verse/ja/la-la/` (with that of the Italian in `verse/ja/la-it/`), now finished for all three canticles. Unify on landing:
    三行連 (not 三行詩), half-width `(1)` markers, `# 煉獄篇` for *Purgatorium*, one rendering
