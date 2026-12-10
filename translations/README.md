@@ -18,7 +18,7 @@ The workflow, which can be reused for other OCR-checked books, is in [GUIDE.md](
 | `ja/en-purgatorio/` | The Temple Classics *Purgatorio* (1904) | 40 |
 | `ja/en-paradiso/` | The Temple Classics *Paradiso* (1910) | 39 |
 | `en/grc/`, `ja/grc/` | Musurus's Greek verse translation of the *Inferno* (1882) | 38 |
-| `en/la/`, `ja/la/` | Serravalle's Latin verse translation and commentary (1416, printed 1891) | 110 (`ja/la/`: the trial `006`, `008` so far) |
+| `en/la/`, `ja/la/` | Serravalle's Latin verse translation and commentary (1416, printed 1891) | 110 |
 
 Each file holds the translation only, keeping the structure of its source one to one: the page comments (`<!-- p. N (NNN) -->`), the headings, the paragraphs, the footnote IDs, and the images. A paragraph that runs over a page is joined into the page where it begins, and the page comment it ran over is followed by `<!-- first paragraph joined to p. N (NNN) -->`. The source and the translation can then be set side by side, paragraph by paragraph.
 

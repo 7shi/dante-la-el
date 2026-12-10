@@ -172,6 +172,15 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   to `ja/la/misprints.tsv`; four italic spans and one period read again (0030, 0032, 0206,
   0564, 0902, 0463). `en/la/` follows: the signature marks out, two paragraphs joined where
   a period was read as the end (0463, 0596).
+- **Japanese landed** (2026-12-10): the 362 Japanese parts assembled into `ja/la/` beside the
+  trial, with what was decided after they were translated carried over from `en/la/`: the
+  signature marks and joined paragraphs of the reconverted source, the gloss lines read again,
+  the facts as printed (`ja/la/misprints.tsv`; one more author error, `033` Isiphile for
+  Ismene), and about 75 notes of the delegate on the printed form removed. All 110 files,
+  expanded, pass `pages.py check --skip-italian-tercets`. Unified: 三行連, half-width `(1)`,
+  `# 煉獄篇`, `# 序論` for *Preambula* (`007`, `042`) beside `# 予備的解説` for *Notizie
+  Preliminari* (`003`), and the variant spellings of proper names (with the `PROPER_NAMES.tsv`
+  of the Temple volumes).
 - **Verse references** (2026-12-10): the verse of the cantos of `translations/{en,ja}/grc/`
   and `translations/{en,ja}/la/` is not written out: each run of it is a comment
   `<!-- verse N-M -->` (lines N to M for `grc`, cut at the page comments; tercets N to M for
@@ -186,12 +195,12 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
 
 ## Remaining steps
 
-1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files;
-   `en/la/` landed and its misprints decided):
-   the verse from `verse/en/la-la/` (now checked) by reference; the prose translated anew
-   from the prose alone, in smaller units, checked, and put together with the references; then `translations/en/la/` → `translations/ja/la/`, which takes its verse from the line-by-line Japanese of the Latin in `verse/ja/la-la/` (with that of the Italian in `verse/ja/la-it/`), now finished for all three canticles. Unify on landing:
-   三行連 (not 三行詩), half-width `(1)` markers, `# 煉獄篇` for *Purgatorium*, one rendering
-   of *Preambula* (`007`, `042`) distinct from *Notizie Preliminari* (`003`).
+1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files):
+   `en/la/` and `ja/la/` landed (2026-12-10; see Japanese landed above). Open: how far the
+   translation of a Latin lemma quoting a whole line of the poem should agree with that line
+   in `verse/{en,ja}/la-la/`; and whether the bracketed printed or real forms of names kept
+   by the delegate (`Cesena [Sesena]`, `Pietola [Piectola]`, `ジャンチョット［ジャン・シャンカート］`)
+   stay, unlike the `[text: …]` notes removed.
 2. `translations/README.md`: written (2026-12-10).
 3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`.
 4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`): none open (2026-12-10).
