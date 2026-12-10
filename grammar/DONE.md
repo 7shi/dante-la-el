@@ -229,3 +229,7 @@ The review (2026-12-07 to 2026-12-10, `b22c3af7`, `4992c9bb`):
   - Words split by a space: *Retraxi*, *Ovicule*, *Facerent*, *Debeat*, *Debeam*, *Suum*, *sprevit*, *mortalium*, *Equales*, *ciascheduno*, *Erat* in the Purgatorio; *appareret*, *Impinguatur*, *Suum* (twice) in the Paradiso.
   - The Italian as in the manuscript: Purgatorio XXI 80 (*cotanti secoli*, with *per* added by the Latin), XXIV 137 (*E giammai*), XXX 3 (*d’altra nebbia*); Paradiso IV 125 (*’l ver*), V 50 (*per ben ch’*), V 96 (*’l pianeta*), IX 73 (*’l tuo veder*), XXVIII 32 (*’l messo di Iuno*).
 - Read: Purgatorio X 1–12 and Paradiso XVII 1–12 (with the summaries of those cantos) in full, and 40 bullets drawn at random from each canticle. No error was found in the forms, in the medieval spellings, or in the claims about Classical usage, beyond those corrected above.
+
+## Quote references
+
+On 2026-12-10 the quote blocks of all 302 commentaries of `en/` were written as references to their lines (`<!-- quote la-la 1-3 verse=en/la-la -->`, `<!-- quote en-oelsner 1-3 -->`), with `quote_refs.py collapse` of [`verse/scripts/`](../verse/scripts/), after checking that expanding every file gives it back exactly; the English prose quoted from `texts/` is written out as before. `make fix-grammar-quotes` was replaced by `make expand`; `scripts/grammar.py` expands a commentary when it reads it and collapses it when it writes it, and takes the English of the Greek for `en/grc/` from `verse/en/grc/` instead of `translations/en/grc/`.

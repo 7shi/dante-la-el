@@ -15,7 +15,9 @@ model has rewritten is caught. An answer that fails is sent back with its
 problems to be corrected (SECTION_REPAIR_PROMPT), up to --tries answers in
 all. Its quote blocks are then rebuilt from the sources of truth
 (as fix_quote_blocks.py does) and appended to <NN>.md, so an interrupted run
-resumes after the last section saved. A last call adds the closing summary.
+resumes after the last section saved. The saved commentary holds each quote
+block as a reference to its lines (quote_refs.py, `<!-- quote it 1-3
+verse=el/it -->`): it is expanded when read and collapsed when written. A last call adds the closing summary.
 At the end of the run, the calls that had answers rejected are listed, each
 with the first problem of every rejected answer, and the count of all.
 
@@ -92,6 +94,7 @@ from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from fix_quote_blocks import ORIG_RE, TRANS_RE, rebuild_lines
+from quote_refs import collapse_text, expand_text
 from translate import CANTICLE_NAMES, LANGUAGES, same_line
 from source import (LA_DIR, OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks,
                     en_grc_lines, grc_lines, oelsner_passages, source_lines, text_path)
@@ -99,6 +102,12 @@ from source import (LA_DIR, OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks
 # The literal English translations of texts/la (Step 5: grammar/en/la/)
 VERSE_DIR = Path(__file__).resolve().parents[2] / "verse"
 LA_TRANSLATIONS = {"la-it": VERSE_DIR / "en" / "la-it", "la-la": VERSE_DIR / "en" / "la-la"}
+# The sources quoted by a commentary, each with the directory of verse/ holding
+# its translation (see quote_refs.py): grammar/en/la/ quotes the Italian and the
+# Latin of texts/la; grammar/en/grc/ the Italian of Oelsner's Inferno alone and
+# the Greek with its English
+LA_QUOTES = [("la-it", "en/la-it"), ("la-la", "en/la-la")]
+GRC_QUOTES = [("en-oelsner", None), ("grc", "en/grc")]
 
 # The blocks of a source printed with a prose translation: lines of the
 # source and the part of the translation that renders exactly them (for
@@ -599,10 +608,10 @@ def print_rejections():
 
 
 def open_commentary(path: Path, canticle: str, canto: int) -> str | None:
-    """The commentary saved so far (or its title, if none), or None if it is
-    complete."""
+    """The commentary saved so far, its references expanded (or its title, if
+    none), or None if it is complete."""
     if path.exists():
-        saved = path.read_text()
+        saved = expand_text(path, path.read_text())
         if any(row.startswith(SUMMARY_HEADING) for row in saved.splitlines()):
             print(f"Skipped (already complete): {path}")
             return None
@@ -611,11 +620,13 @@ def open_commentary(path: Path, canticle: str, canto: int) -> str | None:
     return f"# {CANTICLE_NAMES[canticle]} {canto}\n"
 
 
-def save(path: Path, saved: str, part: str) -> str:
-    """saved with part appended, written to path."""
+def save(path: Path, saved: str, part: str, quotes: list[tuple[str, str | None]]) -> str:
+    """saved with part appended, written to path with its quote blocks
+    collapsed into references (quotes: the sources quoted, each with the
+    directory of verse/ holding its translation, as quote_refs.py -q)."""
     saved = saved.rstrip("\n") + "\n\n" + part.strip("\n") + "\n"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(saved)
+    path.write_text(collapse_text(path, saved, quotes))
     print(f"\nSaved to {path}")
     return saved
 
@@ -699,6 +710,7 @@ def explain(client: Client, canticle: str, canto: int, args: argparse.Namespace)
     text = canto_text(lines, translations)
     originals = {line.no: line.text for line in lines}
     grc_el = is_grc_el(args.source, args.lang_code)
+    quotes = [(args.source, args.dir.resolve().relative_to(VERSE_DIR).as_posix())]
 
     out_path = commentary_path(args.out, args.source, canticle, canto, args.lang_code)
     if (saved := open_commentary(out_path, canticle, canto)) is None:
@@ -708,7 +720,7 @@ def explain(client: Client, canticle: str, canto: int, args: argparse.Namespace)
     def append(part: str):
         nonlocal saved
         rows = rebuild_lines(out_path, part.splitlines(), originals, translations)
-        saved = save(out_path, saved, "\n".join(rows))
+        saved = save(out_path, saved, "\n".join(rows), quotes)
 
     for start, end in sections(lines, source["language"], args.size):
         if end in done:
@@ -776,7 +788,8 @@ def compare_grc(client: Client, canticle: str, canto: int, args: argparse.Namesp
             print(f"\ncanto {canto}, lines {block.start}-{block.end}: no answer passed, "
                   f"canto left unfinished", file=sys.stderr)
             return False
-        saved = save(out_path, saved, render_block(answer, block, greek))
+        saved = save(out_path, saved, render_block(answer, block, greek),
+                     GRC_QUOTES)
 
     print(f"\n--- canto {canto}, summary ---")
     text = "\n\n".join(block_text(block, greek) for block in blocks)
@@ -785,7 +798,7 @@ def compare_grc(client: Client, canticle: str, canto: int, args: argparse.Namesp
                             repair=True)) is None:
         print(f"\ncanto {canto}: no summary passed", file=sys.stderr)
         return False
-    saved = save(out_path, saved, answer)
+    saved = save(out_path, saved, answer, GRC_QUOTES)
     return True
 
 
@@ -830,7 +843,8 @@ def compare_la(client: Client, canticle: str, canto: int, args: argparse.Namespa
                   f"canto left unfinished", file=sys.stderr)
             return False
         saved = save(out_path, saved,
-                     render_la_block(answer, start, end, italian, latin, english))
+                     render_la_block(answer, start, end, italian, latin, english),
+                     LA_QUOTES)
 
     print(f"\n--- canto {canto}, summary ---")
     text = "\n\n".join(la_block_text(start, end, italian, latin, english)
@@ -840,7 +854,7 @@ def compare_la(client: Client, canticle: str, canto: int, args: argparse.Namespa
                             repair=True)) is None:
         print(f"\ncanto {canto}: no summary passed", file=sys.stderr)
         return False
-    saved = save(out_path, saved, answer)
+    saved = save(out_path, saved, answer, LA_QUOTES)
     return True
 
 
@@ -870,7 +884,8 @@ def compare(client: Client, canticle: str, canto: int, args: argparse.Namespace)
             print(f"\ncanto {canto}, lines {block.start}-{block.end}: no answer passed, "
                   f"canto left unfinished", file=sys.stderr)
             return False
-        saved = save(out_path, saved, render_block(answer, block))
+        saved = save(out_path, saved, render_block(answer, block),
+                     [(args.source, None)])
 
     print(f"\n--- canto {canto}, summary ---")
     text = "\n\n".join(block_text(block) for block in blocks)
@@ -880,7 +895,7 @@ def compare(client: Client, canticle: str, canto: int, args: argparse.Namespace)
                             english)) is None:
         print(f"\ncanto {canto}: no summary passed", file=sys.stderr)
         return False
-    saved = save(out_path, saved, answer)
+    saved = save(out_path, saved, answer, [(args.source, None)])
     return True
 
 
@@ -895,7 +910,7 @@ def list_notes(canticle: str, cantos, out: Path, source: str,
             continue
         quoted: list[int] = []
         last_quote = True
-        for row in path.read_text().splitlines():
+        for row in expand_text(path, path.read_text()).splitlines():
             if orig := ORIG_RE.match(row):
                 if not last_quote:
                     quoted = []

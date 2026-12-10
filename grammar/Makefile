@@ -30,12 +30,12 @@ GRAMMAR_LANG = en
 # source (prose or grc with LANG=en), or la for la-la
 OUT = $(GRAMMAR_LANG)/$(if $(LA),la,$(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE)))
 
-.PHONY: help grammar grammar-notes fix-grammar-quotes
+.PHONY: help grammar grammar-notes expand
 
 help:
 	@echo "Usage: make grammar CANTICLE=<inferno|purgatorio|paradiso> [CANTO=<spec>]"
 	@echo "       make grammar-notes CANTICLE=<canticle> [CANTO=<spec>]"
-	@echo "       make fix-grammar-quotes"
+	@echo "       make expand"
 	@echo "       every target takes LANG=<el|eo|en> (default: el) and SOURCE=<it|grc> (default: it)"
 	@echo "       with SOURCE=grc LANG=en, Musurus's Greek (and translations/en/grc/) is explained"
 	@echo "       against Oelsner's Italian and English, in $(GRAMMAR_LANG)/grc/"
@@ -49,8 +49,8 @@ help:
 	@echo "               SOURCE=grc LANG=en, named as in ../texts/<source>/), a grammar"
 	@echo "               commentary in English on every line of the $(SOURCE) source"
 	@echo "  grammar-notes List the translation notes of the grammar commentaries, without calling the model"
-	@echo "  fix-grammar-quotes Rebuild the quote blocks of the commentaries in $(OUT)/ from the source and $(DIR)/"
-	@echo "               (for en, the Temple Classics, and SOURCE=grc LANG=en, from texts/ and translations/)"
+	@echo "  expand       Write build/$(OUT)/, the commentaries of $(OUT)/ with their quote references"
+	@echo "               expanded into quote blocks from the sources and ../verse/"
 
 grammar:
 ifndef CANTICLE
@@ -64,5 +64,5 @@ ifndef CANTICLE
 endif
 	uv run scripts/grammar.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -n $(if $(NO_LANG),,-l $(LANG_CODE)) -s $(SOURCE) -o $(OUT)
 
-fix-grammar-quotes:
-	uv run ../verse/scripts/fix_quote_blocks.py -d $(OUT) -s $(SOURCE) $(if $(BLOCK_MODE),,-t $(DIR))
+expand:
+	uv run ../verse/scripts/quote_refs.py expand -d $(OUT) -o build/$(OUT)
