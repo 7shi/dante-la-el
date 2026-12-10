@@ -51,6 +51,11 @@ ADDED_MARKERS = {
     429: ("its way, directed", "its way,¹ directed"),
 }
 
+# The plate (the frontispiece), transcribed in ocr/en as a bracketed description: shown as
+# the image cut by crop_en_oelsner_images.py (texts/en/images/NNN.jpg), the description as
+# its alt text.
+IMAGES = {6: "Frontispiece: portrait of Dante Alighieri"}
+
 # Pages printed without a page number (besides the Argument pages).
 UNNUMBERED = {11, 19, 21, 32, 47, 477, 479} | {first for first, _ in CANTO_PAGES}
 
@@ -255,6 +260,8 @@ def parse_plain(n, first_page):
             p.notes[-1][1].append(b)
         elif b[0] in MID_HEADINGS:
             p.prose.append(("heading", title_case(b[0])))
+        elif n in IMAGES and b == [f"[{IMAGES[n]}]"]:
+            p.prose.append([f"![{IMAGES[n]}](images/{n:03d}.jpg)"])
         else:
             p.prose.append(b)
     k = CONT_BLOCKS.get(n, 0)

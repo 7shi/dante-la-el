@@ -49,6 +49,7 @@ INFERNO["PLATES"] = {25, 37, 133, 191, 249, 321, 345}
 # introduces them (IMAGE_AFTER_NOTE, the end of that note). Their names and captions
 # stay as text.
 INFERNO["IMAGES"] = {
+    10: "Frontispiece: Dante Alighieri, from the bronze bust at Naples",
     25: "Map: Dante's geographical description",
     37: "Section of the Earth: Hell, Purgatory and the passage of the poets",
     133: "The hours at which the signs of the Zodiac rise",
@@ -675,6 +676,7 @@ PURGATORIO["CANTO_PAGES"] = [(f, l - 1) for f, l in zip(_FIRST, _FIRST[1:] + [44
 # The plate of the Zodiac (p. 59), the family tables (pp. 86-91, 241), the map (pp. 376-377).
 PURGATORIO["PLATES"] = {71, 98, 99, 100, 101, 102, 103, 253, 388, 389}
 PURGATORIO["IMAGES"] = {
+    10: "Frontispiece: portrait of Dante with the Mount of Purgatory, by Domenico di Michelino",
     24: "The course of the Poets round and up the northern half of the Mount of Purgatory",
     25: "The mountain under light and shade at 6 a.m.",
     46: "Clock marking simultaneous hours at different regions of the earth",
@@ -746,6 +748,7 @@ PARADISO["CANTO_PAGES"] = [(f, l - 1) for f, l in zip(_FIRST, _FIRST[1:] + [420]
 # and the table of Dante's descent (p. 373), each at the end of a canto's notes.
 PARADISO["PLATES"] = {125, 201, 217, 250, 251, 252, 253, 383}
 PARADISO["IMAGES"] = {
+    8: "Frontispiece: after Botticelli, Paradiso III 19-33",
     22: "Diagram of the four circles and three crosses",
     69: "Diagram of the three mirrors",
     98: "Map illustrating the boundaries of Provence",

@@ -4,7 +4,7 @@ THE INFERNO.
 
 <!-- (006) -->
 
-[Frontispiece: portrait of Dante Alighieri]
+![Frontispiece: portrait of Dante Alighieri](images/006.jpg)
 
 <!-- (009) -->
 

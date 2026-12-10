@@ -21,6 +21,8 @@ M.A.
 
 <!-- (010) -->
 
+![Frontispiece: portrait of Dante with the Mount of Purgatory, by Domenico di Michelino](images/010.jpg)
+
 PORTRAIT OF DANTE WITH THE MOUNT OF PURGATORY IN THE BACKGROUND.\
 FROM THE PAINTING BY DOMENICO DI MICHELINO IN THE CATHEDRAL OF FLORENCE. 1465.
 

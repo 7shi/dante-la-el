@@ -15,6 +15,7 @@ As in [`../en-oelsner/README.md`](../en-oelsner/README.md):
 - **English**: one paragraph per tercet, as printed.
 - **Marginal labels**: comments at the end of the line or paragraph they stand beside: `<!-- label: Anti-purgatorio -->`, `<!-- label: The proud -->`.
 - **Notes**: keyed to verse numbers (`73-75. …`), as plain paragraphs. A note continued on the next page is joined to its start.
+- **Frontispiece**: the photogravure of Domenico di Michelino's painting is shown as an image cut from the scan (`images/010.jpg`), above its caption.
 - **Diagrams** printed below the notes of a page (pp. 12, 13, 34, 35, 47, 103) follow the notes of that page: the image, the labels line by line, the caption. The plate of the Zodiac (p. 59) and the map (pp. 376–377, one image for each page) are shown as images above their labels; the family tables are text only, line by line (`images/NNN.jpg`, NNN the scan).
 - **Signatures**: the notes and the end matter keep their signatures as paragraphs (`H. O.`, `T. O.`).
 - **Not transcribed**: the covers, endpapers, blank pages and the library label.

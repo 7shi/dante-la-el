@@ -18,6 +18,8 @@ DANTE ALIGHIERI
 
 <!-- (008) -->
 
+![Frontispiece: after Botticelli, Paradiso III 19-33](images/008.jpg)
+
 *After Botticelli.*\
 *Paradiso III 19-33.*
 

@@ -15,6 +15,7 @@ As in [`../en-purgatorio/README.md`](../en-purgatorio/README.md):
 - **English**: one paragraph per tercet, as printed.
 - **Marginal labels**: comments at the end of the line or paragraph they stand beside: `<!-- label: Paradiso Terrestre -->`, `<!-- label: The glory of God -->`.
 - **Notes**: keyed to verse numbers (`37-39. …`), as plain paragraphs. A note continued on the next page is joined to its start.
+- **Frontispiece**: the drawing after Botticelli (*Paradiso* III 19-33) is shown as an image cut from the scan (`images/008.jpg`), above its caption.
 - **Maps and diagrams** printed below the notes of a page follow the notes of that page: the image, the labels line by line, the caption; the diagram of p. 12, printed between two notes, follows the note before it. The maps with pages of their own (pp. 115, 191, 207) are the image, then their labels. The caption names the canto a figure illustrates, which may be another than the canto of the file (`images/NNN.jpg`, NNN the scan).
 - **Tables**: the Tables of Kings (pp. 240–243) and Dante's descent from Cacciaguida (p. 373), printed sideways, are text only, one person or couple per line; the persons named in Canto XIX are bold, as the thick letters of the print.
 - **Misprints** are given corrected; the printed forms are listed in [`ocr/en-paradiso/misprints.tsv`](../../ocr/en-paradiso/misprints.tsv).

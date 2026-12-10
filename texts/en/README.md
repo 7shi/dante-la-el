@@ -10,6 +10,7 @@ These files are generated from the proofread page transcriptions in [`ocr/en/`](
 - **Order**: as on the page: English prose, then the Italian verse, the verse notes (`40\. …`), and the footnotes.
 - **Verse**: tercets with the second and third lines indented; every fifth line ends with its number, as printed (`… muova, 5`). The text follows this edition, which differs in places from modern editions.
 - **Footnotes**: labelled by page and printed number, `[^2-1]` for note 1 on p. 2. A note continued on the next page is joined to its start. Three notes whose reference mark is missing in the print (pp. 78, 179, 375) are referenced at the place they belong.
+- **Frontispiece**: the book's only plate, the portrait of Dante engraved by R. Young, is shown as an image cut from the scan ([`images/006.jpg`](images/006.jpg), by [`crop_en_oelsner_images.py`](../scripts/crop_en_oelsner_images.py) `carlyle`); the engraver's line and the name below it are not transcribed.
 - **Not transcribed**: italics, and the physical copy's bookplate, blank pages, and the publisher's catalogue at the end.
 
 ## Contents

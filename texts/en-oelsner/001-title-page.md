@@ -18,6 +18,8 @@ Fourth Edition, December 1903
 
 <!-- (010) -->
 
+![Frontispiece: Dante Alighieri, from the bronze bust at Naples](images/010.jpg)
+
 Dante Alighieri\
 from the bronze bust at Naples.
 
