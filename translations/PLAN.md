@@ -196,11 +196,8 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
 ## Remaining steps
 
 1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files):
-   `en/la/` and `ja/la/` landed (2026-12-10; see Japanese landed above). Open: how far the
-   translation of a Latin lemma quoting a whole line of the poem should agree with that line
-   in `verse/{en,ja}/la-la/`; and whether the bracketed printed or real forms of names kept
-   by the delegate (`Cesena [Sesena]`, `Pietola [Piectola]`, `ジャンチョット［ジャン・シャンカート］`)
-   stay, unlike the `[text: …]` notes removed.
+   `en/la/` and `ja/la/` landed (2026-12-10; see Japanese landed above). The bracketed name
+   forms and the nouns of lemmas quoting the poem were settled (2026-12-10; see DONE.md).
 2. `translations/README.md`: written (2026-12-10).
 3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`.
 4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`): none open (2026-12-10).
