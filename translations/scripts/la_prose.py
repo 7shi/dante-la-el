@@ -15,7 +15,12 @@ length below --min-ratio, which is set by language), when it repeats a paragraph
 part, or (English only) when it has fewer italic spans than the source, as the lemmas are
 kept in italics (titles and quotations may add more).
 
-The verse is put back later from verse/en/la-la/ by the placeholders.
+assemble: join the translated parts of texts/la/{file} ({stem}-01.md, {stem}-02.md, … in the
+given directory) with blank lines, add the comments of `pages.py finish`, and write the result
+as {file} into the output directory (translations/<lang>/la/).
+
+The placeholders are kept in translations/<lang>/la/: verse_refs.py expands them with the
+lines of verse/<lang>/la-la/.
 """
 
 import argparse
@@ -151,9 +156,24 @@ def main():
     c.add_argument("--min-ratio", type=float,
                    help="shortest translation/source length of a paragraph "
                         "(default: en 0.8, ja 0.3)")
+    m = sub.add_parser("assemble", help="join the translated parts of a file")
+    m.add_argument("source", type=Path, nargs="+", help="texts/la/{file}.md")
+    m.add_argument("-p", "--parts", type=Path, required=True,
+                   help="directory of the translated parts {stem}-{PP}.md")
+    m.add_argument("-o", "--output", type=Path, required=True, help="directory")
     a = ap.parse_args()
 
-    if a.cmd == "split":
+    if a.cmd == "assemble":
+        a.output.mkdir(parents=True, exist_ok=True)
+        for src in a.source:
+            parts = sorted(a.parts.glob(f"{src.stem}-[0-9][0-9].md"))
+            if not parts:
+                print(f"{src.name}: no parts", file=sys.stderr)
+                continue
+            text = "\n\n".join(p.read_text(encoding="utf-8").strip("\n") for p in parts)
+            (a.output / src.name).write_text(pages.finish(src, text + "\n"), encoding="utf-8")
+            print(f"{src.name}\t{len(parts)}")
+    elif a.cmd == "split":
         a.output.mkdir(parents=True, exist_ok=True)
         total = 0
         for src in a.source:

@@ -86,3 +86,14 @@ The line-by-line translations and their scripts named below under `commentary/` 
   - **Two lines after the misprint fixes** (2026-11-26): XIX 5 and XIV 132 still rendered the misprinted `ἡμᾶς` and `ποίων` (fixed to `ὑμᾶς` and `τοίων` in `524fe966`); now "for you" / "from such streams" in `en/grc/` (and in `commentary/en-grc/`) and 「あなたたちのために」/「そのような流れから湧き出ると」 in `ja/grc/`. Found while checking `commentary/el-grc/` against the same fixes.
   - **`Κογνάζε` mark reverted** (2026-11-26): XXI 119 is printed `Κογνάζε` as XXII 106 is `Κογνάζος`, Musurus's spelling of Cagnazzo; the misprint mark of `524fe966` was reverted on `main` (`ocr/grc/DONE.md`) and the row in [`ja/grc/misprints.tsv`](ja/grc/misprints.tsv) annotated. The English and Japanese render the name as Cagnazzo either way.
   - **`verse/ja/grc/` taken out** (2026-12-10): the verse of `ja/grc/` was taken out line by line into `verse/ja/grc/`, as that of `en/grc/` is in `verse/en/grc/`; a fix of the verse is made there first and copied here (`make check-sync` in `verse/`).
+
+## Verse references
+
+On 2026-12-10 the verse of the cantos of `en/grc/`, `ja/grc/` (34 each), and the trial `008` of `en/la/` and `ja/la/` was replaced by references `<!-- verse N-M -->` to the lines of `verse/` ([`scripts/verse_refs.py`](scripts/verse_refs.py)). `grc` expands back to the files as they were; the verse of the trial `008`, older than `verse/en/la-la/` (8 lines differ) and `verse/ja/la-la/` (translated anew), is now that of `verse/`. A fix of the verse is made in `verse/` only (see PLAN.md, Verse references).
+
+## `la` in English (`en/la/`)
+
+- **Prose** (2026-12-10): the prose of the 108 files besides the trial, without the verse, in 362 parts (`scripts/la_prose.py split`), translated by agy (English, then Japanese from the source). All 362 English parts pass `la_prose.py check` with no paragraph listed; set against the source, no paragraph of 300 characters or more is below 0.88 of it (median 1.07), and the lowest, read beside the Latin, are whole.
+- **Assembled** with `la_prose.py assemble` (the parts joined, the comments of `pages.py finish` added, the verse kept as references): all 110 files of `en/la/`, expanded with `verse_refs.py`, pass `pages.py check --skip-italian-tercets`. Headings (`# Preambles` in `007` and `042`, `# Preliminary Notices` in `003`, `# Purgatorio`, `# Here Begins the Paradiso`), the proper names, and the 674 gloss lines (`var.` for `al.`; one left in `050`, fixed) were checked across the files.
+- **Not yet decided**: the 1,024 misprints and doubts the delegate recorded (456 of them already decided `printed` in `ocr/la/readcheck.tsv`).
+

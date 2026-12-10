@@ -145,18 +145,35 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   characters (the 108 files make 362 parts); `check` compares a translated part with its
   input (structure, then the paragraphs short for their source, repeated, or, in English,
   with fewer italic spans). The parts are delegated to agy, English first and then Japanese
-  from the source, part by part. Still to be written: putting a file together from its parts
-  and the verse of `verse/en/la-la/`, without gloss markers, before
-  `pages.py finish`.
+  from the source, part by part. `assemble` joins the parts of a file and adds the comments
+  of `pages.py finish`, keeping the placeholders (see Verse references below).
+- **English landed** (2026-12-10): the 362 English parts all pass `check` with no paragraph
+  listed (no paragraph of 300 characters or more below 0.88 of its source, median 1.07);
+  the lowest were read against the source and are whole. The 108 files were assembled into
+  `en/la/` beside the trial, and all 110, expanded, pass `pages.py check
+  --skip-italian-tercets`. The headings, the proper names, and the gloss lines (`var.`) were
+  checked across the files. Still open: the misprints and doubts of the parts (step 1 below).
+- **Verse references** (2026-12-10): the verse of the cantos of `translations/{en,ja}/grc/`
+  and `translations/{en,ja}/la/` is not written out: each run of it is a comment
+  `<!-- verse N-M -->` (lines N to M for `grc`, cut at the page comments; tercets N to M for
+  `la`, as `la_prose.py split` writes them), and
+  [`scripts/verse_refs.py`](scripts/verse_refs.py) `expand` puts in the lines of
+  `verse/<lang>/grc/` or `verse/<lang>/la-la/` in the layout of `texts/` (the numbers and
+  line-end backslashes of `texts/grc/`; the tercets of the Latin of `texts/la/`, without the
+  Italian). The verse is fixed in `verse/` only. `pages.py check` is run on expanded files.
+  The verse of the front and back matter (`grc` `001`–`003`, `038`) is written out as before.
+  The trial `008` of `la` was converted with `--force`: its verse, older than `verse/`, is now
+  that of `verse/en/la-la/` and `verse/ja/la-la/`.
 
 ## Remaining steps
 
-1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files):
-   the verse from `verse/en/la-la/` (now checked); the prose translated anew from the prose
-   alone, in smaller units, checked, and put together with the verse; then `translations/en/la/` → `translations/ja/la/`, which takes its verse from the line-by-line Japanese of the Latin in `verse/ja/la-la/` (with that of the Italian in `verse/ja/la-it/`), now finished for all three canticles. Unify on landing:
+1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files;
+   `en/la/` landed, its misprints and doubts still to be decided):
+   the verse from `verse/en/la-la/` (now checked) by reference; the prose translated anew
+   from the prose alone, in smaller units, checked, and put together with the references; then `translations/en/la/` → `translations/ja/la/`, which takes its verse from the line-by-line Japanese of the Latin in `verse/ja/la-la/` (with that of the Italian in `verse/ja/la-it/`), now finished for all three canticles. Unify on landing:
    三行連 (not 三行詩), half-width `(1)` markers, `# 煉獄篇` for *Purgatorium*, one rendering
    of *Preambula* (`007`, `042`) distinct from *Notizie Preliminari* (`003`).
-2. `translations/README.md` (structure, excluded files, usage).
+2. `translations/README.md`: written (2026-12-10).
 3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`.
 4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`).
 
