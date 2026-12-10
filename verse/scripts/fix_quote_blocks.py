@@ -1,5 +1,5 @@
 """
-Rebuild the block-quote pairs in a commentary (e.g. el/inferno/01.md) from
+Rebuild the block-quote pairs in a commentary (e.g. commentary/el/inferno/01.md) from
 the sources of truth, instead of trusting whatever text already sits in the
 quote block:
 
@@ -7,10 +7,10 @@ quote block:
     > (Στη μέση του δρόμου της ζωής μας)
 
 The original comes from dante_corpus (or another source of source.py, with
--s), the translation from the sibling <canticle>/<NN>.txt file (same line
-numbering, one verse per physical line), or from <canticle>/<NN>.txt under
-the directory given with -t (for the grammar commentaries of grammar.py,
-which are kept apart from the translations). A file whose .txt is missing is
+-s), the translation from <canticle>/<NN>.txt (same line numbering, one
+verse per physical line) under the directory given with -t, a directory of
+verse/ (as verse/el/it/), or else from the sibling <NN>.txt of the
+commentary. A file whose .txt is missing is
 skipped entirely and reported once. A source printed with a prose
 translation of its own (en, en-oelsner, en-purgatorio, en-paradiso) has no
 .txt: its commentaries, named as its files in texts/ (as 007-canto-01.md),
@@ -20,10 +20,10 @@ grammar/la/), named as the files of texts/la/ (as
 008-inferno-canto-01.md), quote the Italian and the Latin of a range in two
 blocks, each line with its English; a block is taken as Italian or Latin by
 the source its numbered lines are closer to, and rebuilt from that source and
-commentary/en-la-it/ or commentary/en-la-la/.
+verse/en/la-it/ or verse/en/la-la/.
 
 For each quote block (a maximal run of lines starting with ">") in a file
-that has a sibling .txt:
+that has a .txt:
 
 1. Flatten the block to a string.
 2. If it opens with `> <line-number> ...`, find the lowest and highest
@@ -60,8 +60,8 @@ PATH_RE = re.compile(r"(?:^|/)(inferno|purgatorio|paradiso)/(\d+)\.md$")
 TEXT_NAME_RE = re.compile(r"-canto-(\d+)\.md$")
 # A commentary on Serravalle's Latin, named as in texts/la/
 LA_NAME_RE = re.compile(r"-(inferno|purgatorio|paradiso)-canto-(\d+)\.md$")
-# The literal English translations of texts/la
-COMMENTARY_DIR = Path(__file__).resolve().parents[1]
+# The line translations; the literal English of texts/la is in en/la-it, en/la-la
+VERSE_DIR = Path(__file__).resolve().parents[1]
 
 SEPARATOR = ">"
 
@@ -161,7 +161,7 @@ def normalize_la(path: Path, dry_run: bool) -> bool:
     sides = {}
     for source in ("la-it", "la-la"):
         originals = {line.no: line.text for line in source_lines(source, canticle, number)}
-        txt = COMMENTARY_DIR / f"en-{source}" / canticle / f"{number:02d}.txt"
+        txt = VERSE_DIR / "en" / source / canticle / f"{number:02d}.txt"
         sides[source] = (originals, txt.read_text(encoding="utf-8").splitlines())
     lines = path.read_text().splitlines()
     out = list(lines)

@@ -19,7 +19,7 @@ resumes after the last section saved. A last call adds the closing summary.
 At the end of the run, the calls that had answers rejected are listed, each
 with the first problem of every rejected answer, and the count of all.
 
-Musurus's Greek with the Modern Greek translation of commentary/el-grc/
+Musurus's Greek with the Modern Greek translation of verse/el/grc/
 (-s grc -l el, grammar/el-grc/) is explained in the same way, with GRC_EL_PROMPT
 and GRC_EL_SUMMARY_PROMPT: for English readers, what has changed from Ancient
 to Modern Greek (constructions lost or replaced, the vocabulary), set against
@@ -63,8 +63,8 @@ Serravalle's Latin (-s la-la, grammar/la/) is explained against the Italian
 printed with it (la-it), in blocks of about --size lines (12 by default) cut
 where a sentence of the Italian ends, as the sections above. Each block is
 one call (LA_BLOCK_PROMPT), with the Italian in <italian> and the Latin in
-<latin>, every line followed by its literal English (commentary/en-la-it/,
-commentary/en-la-la/). The model writes a title, then a range `[a–b]` for
+<latin>, every line followed by its literal English (verse/en/la-it/,
+verse/en/la-la/). The model writes a title, then a range `[a–b]` for
 every sentence or clause, each followed by bullets on how the Latin renders
 the Italian and on the grammar of the Latin. An answer is checked for the
 ranges (every line once, in order) and for bullets under every range. The
@@ -87,17 +87,17 @@ from dante_corpus.api import CANTO_SPEC_HELP, check_canto_spec, select_cantos
 from llm7shi import Client
 from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 
-# The scripts shared with the commentaries
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "commentary" / "scripts"))
+# The scripts of the line translations
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from fix_quote_blocks import ORIG_RE, TRANS_RE, rebuild_lines
-from generate import CANTICLE_NAMES, LANGUAGES, same_line
+from translate import CANTICLE_NAMES, LANGUAGES, same_line
 from source import (LA_DIR, OELSNER_DIRS, SOURCES, Line, Passage, carlyle_blocks,
                     en_grc_lines, grc_lines, oelsner_passages, source_lines, text_path)
 
 # The literal English translations of texts/la (Step 5: grammar/la/)
-COMMENTARY_DIR = Path(__file__).resolve().parents[2] / "commentary"
-LA_TRANSLATIONS = {"la-it": COMMENTARY_DIR / "en-la-it", "la-la": COMMENTARY_DIR / "en-la-la"}
+VERSE_DIR = Path(__file__).resolve().parents[2] / "verse"
+LA_TRANSLATIONS = {"la-it": VERSE_DIR / "en" / "la-it", "la-la": VERSE_DIR / "en" / "la-la"}
 
 # The blocks of a source printed with a prose translation: lines of the
 # source and the part of the translation that renders exactly them (for
@@ -651,7 +651,7 @@ def is_grc_en(source: str, lang_code: str | None) -> bool:
 
 def is_grc_el(source: str, lang_code: str | None) -> bool:
     """Whether source is grc explained against the Modern Greek translation
-    of commentary/el-grc/ (Step 4: grammar/el-grc/)."""
+    of verse/el/grc/ (Step 4: grammar/el-grc/)."""
     return source == "grc" and lang_code == "el"
 
 

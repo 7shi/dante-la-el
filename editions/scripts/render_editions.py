@@ -28,8 +28,8 @@ import sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
-# The scripts shared with the commentaries
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "commentary" / "scripts"))
+# The scripts shared with the line translations (source.py)
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from compare_editions import is_form, plain, word_differences
 from source import oelsner_lines, source_lines

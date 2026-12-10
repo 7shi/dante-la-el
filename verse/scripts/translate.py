@@ -1,12 +1,13 @@
 """
-Explain a canto of the Divina Commedia in a target language, and translate
-every line of it into that language.
-The source (the Italian of dante_corpus, or another source of source.py, sent
-line by line with line numbers so the model can cite them) is sent as its own
-message, followed by the instructions in PROMPT. The translations quoted in
-the commentary seed the line-by-line translation, and TRANSLATE_PROMPT fills
-in the rest. For a source other than the Italian, only the translation is made
-(TRANSLATE_PROMPT fills in every line); its commentary is not written yet.
+Translate every line of a canto of the Divina Commedia into a target language.
+The source (the Italian of dante_corpus, or another source of source.py) is
+sent with the translation so far on alternating lines, the lines not yet
+translated marked with a placeholder, and TRANSLATE_PROMPT asks the model to
+fill them in, round after round until every line is translated. The result is
+<dir>/<canticle>/<NN>.txt, one translation per line of the source; an
+existing file is resumed. The translation from the Italian reads smoothly
+(STYLE), that from any other source is literal (LITERAL_STYLE). The
+commentaries of commentary/ quote the translations from the Italian.
 """
 
 import argparse
@@ -31,8 +32,9 @@ CANTICLE_NAMES = {
 #   taken as a copy of the original
 # - reject: (optional) a regex for characters a translation must not contain;
 #   such a line is taken as a copy of the original (polytonic Greek in el)
-# - closing: the word that opens the heading of the closing section
-# - note: an extra instruction appended to both prompts
+# - closing: the word that opens the heading of the closing section of a
+#   commentary (commentary/scripts/generate.py)
+# - note: an extra instruction appended to the prompts
 # - unquoted_note: (optional) the note for a source with no quote marks, in
 #   place of a note that asks for them; without it, NO_QUOTES_NOTE is appended
 # - quotes: the opening and closing quote marks of translations, counted by
@@ -76,20 +78,6 @@ LANGUAGES = {
     },
 }
 
-PROMPT = """
-Read the attached Italian text of canto {number} of Dante's Divine Comedy, {canticle}, and write an article in Markdown, in {lang}, that explains its allegory and background.
-
-- Give a heading to each scene or theme, and under each heading quote the lines that form the core of that passage. Aim for about ten headings.
-- Quote each line as `> line-number original`, followed on the next line by `> (translation in {lang})`.
-- Translate each quoted line on its own, keeping to what that line says even if the word order becomes forced; do not carry words or quotation marks over from a neighbouring line.
-- Put consecutive lines together in a single quote block, separated by lines containing only `>`. Do not open a separate block for each line.
-- After each quote, explain the allegory and background of those lines in prose.
-- Quote only the lines you actually discuss. There is no need to quote every line.
-- Even under one heading, alternate quotes and prose for each point you discuss. Do not quote the whole range of a heading first and then discuss it.
-- End with a section headed `## {closing} — <a title summing up the content>`, briefly summing up what the canto as a whole means.
-- Write the whole article in {lang}.{note}
-""".strip()
-
 TRANSLATE_PROMPT = """
 Attached are the {source} of canto {number} of Dante's Divine Comedy, {canticle}, and its translation into {lang}, on alternating lines. Fill in the translation for the lines whose translation is {placeholder}.
 
@@ -102,7 +90,7 @@ Attached are the {source} of canto {number} of Dante's Divine Comedy, {canticle}
 
 # The style of the translation in TRANSLATE_PROMPT: a readable one from the
 # Italian, a literal one from any other source
-STYLE = "- Follow the style of the existing translations, so that the text reads on smoothly from its context."
+STYLE = "- Write a natural translation that reads on smoothly from line to line, and follow the style of the translations already there, if any."
 LITERAL_STYLE = "- Translate as literally as possible, even where it reads stiffly: render every word, and keep the word order, the constructions (a participle as a participle, unless that changes who does what), and the tenses of the original, as far as the line stays correct {lang} that reads as the original means. Do not paraphrase, and add nothing to explain the text."
 
 
@@ -126,7 +114,6 @@ NO_QUOTES_NOTE = "The original has no quotation marks, so write none."
 # Set the path only when usage should be recorded
 USAGE_PATH = None
 
-QUOTE_RE = re.compile(r"^>\s*(\d+)\s+(.*?)\s*$")
 # Quote marks and apostrophes the model may restyle in a quoted original
 QUOTE_MARKS = str.maketrans({"«": '"', "»": '"', "“": '"', "”": '"', "’": "'", "‘": "'"})
 # Other characters a quoted original may differ by (a dropped diaeresis, a
@@ -158,7 +145,6 @@ def same_line(quoted: str, original: str) -> bool:
         quoted.translate(QUOTE_MARKS), original.translate(QUOTE_MARKS), MAX_QUOTE_DIFF
     ) <= MAX_QUOTE_DIFF
 
-TRANS_RE = re.compile(r"^>\s*\((.*)\)\s*$")
 FILLED_RE = re.compile(r"^\s*(\d+)\s+(.+?)\s*$")
 MARKER_RE = re.compile(rf"^\**\s*{re.escape(PLACEHOLDER.strip('*'))}\s*\**\s*")
 
@@ -184,33 +170,6 @@ def is_translated(
         and bool(letters.search(trans))
         and not (reject and reject.search(trans))
     )
-
-
-def canto_text(lines) -> str:
-    return "\n".join(f"{line.no} {line.text}" for line in lines)
-
-
-def extract_translations(commentary: str, lines) -> dict[int, str]:
-    """Collect `> N original` / `> (translation)` pairs from a commentary.
-
-    Pairs whose quoted original does not match the corpus line (quote marks
-    and a few other characters aside) are dropped, so that a partial or misquoted line is left
-    untranslated instead of wrong.
-    """
-    originals = {line.no: line.text for line in lines}
-    md_lines = commentary.splitlines()
-    translations: dict[int, str] = {}
-    for i, md_line in enumerate(md_lines[:-1]):
-        if not (quote := QUOTE_RE.match(md_line)):
-            continue
-        if not (trans := TRANS_RE.match(md_lines[i + 1])):
-            continue
-        no = int(quote.group(1))
-        if not same_line(quote.group(2), originals.get(no, "")):
-            print(f"skip line {no}: quoted text does not match", file=sys.stderr)
-            continue
-        translations[no] = trans.group(1)
-    return translations
 
 
 def interleaved_text(lines, translations: dict[int, str], placeholder: str) -> str:
@@ -261,11 +220,9 @@ def parse_filled(
 
 def generate(client: Client, canticle: str, canto: int, args: argparse.Namespace):
     lines = source_lines(args.source, canticle, canto)
-    text = canto_text(lines)
     language = LANGUAGES[args.lang_code]
     letters = re.compile(language["letters"])
     reject = re.compile(language["reject"]) if language.get("reject") else None
-    italian = args.source == "it"
     verbatim = VERBATIM_LINES.get(args.source, {}).get((canticle, canto), set())
     note = language.get("note", "")
     if SOURCES[args.source].get("unquoted"):
@@ -275,32 +232,19 @@ def generate(client: Client, canticle: str, canto: int, args: argparse.Namespace
         canticle=CANTICLE_NAMES[canticle], number=canto,
         lang=language["name"], note=note,
     )
-    style = STYLE if italian else LITERAL_STYLE.format(lang=language["name"])
+    style = STYLE if args.source == "it" else LITERAL_STYLE.format(lang=language["name"])
 
     out_dir = args.dir / canticle
-    out_path = out_dir / f"{canto:02d}.md"
     trans_path = out_dir / f"{canto:02d}.txt"
 
     if trans_path.exists():
-        # Resume: the saved file already holds every translation extracted so far.
+        # Resume: the saved file already holds every translation made so far.
         print(f"Resuming from {trans_path}")
         translations = parse_translations_only(
             trans_path.read_text(), lines, letters, verbatim, reject
         )
-    elif not italian:
-        translations = {}  # translation only: every line is filled in below
     else:
-        if out_path.exists():
-            print(f"Skipped (already exists): {out_path}")
-            commentary = out_path.read_text()
-        else:
-            prompt = PROMPT.format(**names, closing=language["closing"])
-            response = client([text, prompt])
-            commentary = response.text
-            out_dir.mkdir(parents=True, exist_ok=True)
-            out_path.write_text(commentary)
-            print(f"\nSaved to {out_path}")
-        translations = extract_translations(commentary, lines)
+        translations = {}
 
     saved = trans_path.read_text() if trans_path.exists() else ""
 
@@ -365,9 +309,9 @@ def main():
         "-s", "--source",
         choices=TRANSLATED_SOURCES,
         default="it",
-        help="Source text to explain and translate (default: it, the Italian; "
+        help="Source text to translate (default: it, the Italian; "
              "grc: Musurus's Greek Inferno; la-la, la-it: Serravalle's Latin and "
-             "the Italian printed with it; translation only)",
+             "the Italian printed with it)",
     )
     parser.add_argument(
         "-r", "--rounds",
@@ -384,7 +328,7 @@ def main():
         "-d", "--dir",
         type=Path,
         required=True,
-        help="Output directory holding <canticle>/<NN>.md",
+        help="Output directory holding <canticle>/<NN>.txt (e.g. el/it)",
     )
     parser.add_argument(
         "--save-usage",

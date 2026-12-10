@@ -15,7 +15,7 @@ length below --min-ratio, which is set by language), when it repeats a paragraph
 part, or (English only) when it has fewer italic spans than the source, as the lemmas are
 kept in italics (titles and quotations may add more).
 
-The verse is put back later from commentary/en-la-la/ by the placeholders.
+The verse is put back later from verse/en/la-la/ by the placeholders.
 """
 
 import argparse

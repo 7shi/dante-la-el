@@ -34,8 +34,8 @@ letter of the target language, the quote marks still follow the original
 canto has touched its lines; the others are reported and left out. The
 cantos changed are then stale and asked anew on the next run.
 
-Only the .txt files are read; the commentaries are synced from them
-afterwards with fix_quote_blocks.py.
+Only the .txt files are read; the commentaries (commentary/, grammar/) are
+synced from them afterwards with fix_quote_blocks.py.
 """
 
 import argparse
@@ -51,7 +51,7 @@ from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 from pydantic import BaseModel, Field
 
 from check_quotes import runs
-from generate import CANTICLE_NAMES, LANGUAGES
+from translate import CANTICLE_NAMES, LANGUAGES
 from source import SOURCES, TRANSLATED_SOURCES, source_lines
 
 CANTICLES = list(CANTICLE_NAMES)
@@ -241,7 +241,7 @@ def main():
     parser.add_argument("-s", "--source", choices=TRANSLATED_SOURCES, default="it",
                         help="Source text the translations follow (default: it)")
     parser.add_argument("-d", "--dir", type=Path, required=True,
-                        help="Directory holding <canticle>/<NN>.txt (e.g. el)")
+                        help="Directory holding <canticle>/<NN>.txt (e.g. el/it)")
     parser.add_argument("-o", "--out", type=Path, required=True,
                         help="Directory for the saved answers, <out>/<canticle>/<NN>.json")
     parser.add_argument("-r", "--report", action="store_true",

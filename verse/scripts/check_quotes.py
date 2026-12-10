@@ -34,7 +34,7 @@ import sys
 from pathlib import Path
 
 from dante_corpus.api import CANTO_SPEC_HELP, check_canto_spec, select_cantos
-from generate import LANGUAGES
+from translate import LANGUAGES
 from source import SOURCES, TRANSLATED_SOURCES, source_lines
 
 CANTICLES = ["inferno", "purgatorio", "paradiso"]
@@ -95,7 +95,7 @@ def main():
     parser.add_argument("-l", "--lang-code", choices=list(LANGUAGES), required=True,
                         help="Language code of the target language (e.g. el)")
     parser.add_argument("-d", "--dir", type=Path, required=True,
-                        help="Directory holding <canticle>/<NN>.txt (e.g. el)")
+                        help="Directory holding <canticle>/<NN>.txt (e.g. el/it)")
     parser.add_argument("-c", "--canto", help=CANTO_SPEC_HELP)
     parser.add_argument("-s", "--source", choices=TRANSLATED_SOURCES, default="it",
                         help="Source text the translations follow (default: it)")

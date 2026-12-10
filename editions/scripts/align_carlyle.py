@@ -32,8 +32,8 @@ import re
 import sys
 from pathlib import Path
 
-# The scripts shared with the commentaries
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "commentary" / "scripts"))
+# The scripts shared with the line translations (source.py)
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from source import (BLOCKS_PATH, carlyle_blocks, carlyle_english, carlyle_passages,
                     cut_positions)

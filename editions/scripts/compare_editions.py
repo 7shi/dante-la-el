@@ -31,8 +31,8 @@ from dataclasses import dataclass
 from difflib import SequenceMatcher
 from pathlib import Path
 
-# The scripts shared with the commentaries
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "commentary" / "scripts"))
+# The scripts shared with the line translations (source.py)
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from source import (Passage, carlyle_passages, oelsner_lines, oelsner_passages,
                     source_lines)
