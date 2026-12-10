@@ -15,9 +15,7 @@ In the first canto of the *Inferno*, which begins: *In the middle of the journey
 
 # Canto 1
 
-1 In the middle of the journey of our life\
-&emsp;I found myself in a dark wood,\
-&emsp;Whose straight way was astray.
+<!-- verse 1-1 -->
 
 EXPOSITION OF THE BOOK. — Approaching the exposition of the book, it must first be known that the book by its primary division is divided into a proem and a treatise. The treatise begins at the start of the third canto of this first book, namely the *Inferno*, which begins in the vernacular:
 
@@ -76,21 +74,7 @@ The middle of the journey of our life seems to be the span of thirty years, acco
 <!-- p. 28 (0082) -->
 <!-- first paragraph joined to p. [27] (0081) -->
 
-2 Alas, how hard a thing it is to tell what it was like,\
-&emsp;This savage wood, both harsh and dense,\
-&emsp;Which in thought renews my fear.
-
-3 So bitter is it that death is scarcely more bitter.\
-&emsp;Yet, to treat of the good that I found in it,\
-&emsp;I will speak of the other things that I perceived therein.
-
-4 I could not well say how I entered it;\
-&emsp;So full of sleep was I at that moment,\
-&emsp;That I forsook the true way.
-
-5 But after I came to the foot of a hill,\
-&emsp;Where that valley ended\
-&emsp;Which had pierced my heart with fear,
+<!-- verse 2-5 -->
 
 Note that the wood is the vicious worldly state; since, just as in a wood there are many kinds of barren trees, so is the vicious state, in which men are barren in good works. A wood is also an uncultivated place, a lair of wild beasts, and suited for ambushes; so sinners are without the cultivation of good works, deceivers and liers-in-wait against the good; etc. This wood is called dark, because sins blind men, and especially those habituated in sins, who sometimes lose the judgment of right reason. These have lost the straight way of the virtues. *Ay*: an adverb of one grieving or marveling. *How*: that is, it would be overly difficult, and it is a hard thing, to describe the things that were in this wood. Virgil says in the sixth book of the *Æneid*: *Not if I had a hundred tongues and as many mouths could I tell*; etc. Here the author says that the way of vices is bitter.
 
@@ -114,29 +98,7 @@ The mountain, up which it is difficult to climb, is penance, and figures the way
 
 <!-- p. 29 (0083) -->
 
-6 I looked on high, and saw its back\
-&emsp;Already clothed with the rays of the planet\
-&emsp;Which leads everyone straight along every path.
-
-7 Then the fear was somewhat quieted,\
-&emsp;Which in the depth of my heart had endured\
-&emsp;During the night that I passed with such anguish.
-
-8 And even as he who with spent breath,\
-&emsp;Having come forth from the sea unto the shore,\
-&emsp;Turns to the perilous water, and gazes;
-
-9 So my mind, which still was fleeing,\
-&emsp;Turned back to look upon the pass\
-&emsp;That never left a single person alive.
-
-10 After my weary body had been rested,\
-&emsp;I resumed my way along the desert ridge,\
-&emsp;So that the firm foot was always the lower.
-
-11 And behold, almost at the beginning of the slope,\
-&emsp;A leopard light and very swift,\
-&emsp;Which was covered with a spotted coat.
+<!-- verse 6-11 -->
 
 He says that his heart had been pierced, because many fears come upon sinners: namely, of God's judgment, of shame before men, and the remorse of conscience.
 
@@ -167,21 +129,7 @@ Here it must be noted that when a man wishes to repent of his sins, there comes 
 <!-- p. 30 (0084) -->
 <!-- first paragraph joined to p. 29 (0083) -->
 
-12 And it did not withdraw before my face,\
-&emsp;Nay, it hindered my journey so much\
-&emsp;That I was turned many times to go back.
-
-13 The time was at the beginning of the morning;\
-&emsp;And the sun was mounting up with those stars\
-&emsp;Which were with it, when divine love
-
-14 First set in motion those fair things;\
-&emsp;So that cause to hope well was given me\
-&emsp;Of the pleasant skin of that wild beast,
-
-15 The hour of the time, and the sweet season:\
-&emsp;Yet not so, but that fear was given me\
-&emsp;By the sight that appeared to me of a lion.
+<!-- verse 12-15 -->
 
 (1) var. *tollia*.
 
@@ -210,33 +158,7 @@ Say in reply: That the truth holds regarding the renewal of forces in spring; ye
 <!-- p. 31 (0085) -->
 <!-- first paragraph joined to p. 30 (0084) -->
 
-16 This seemed as though it were coming against me\
-&emsp;With head held high and with rabid hunger,\
-&emsp;So that it seemed the air feared it:
-
-17 And a she-wolf, that of all cravings\
-&emsp;Appeared laden in her leanness,\
-&emsp;Which has already forced many peoples to live in misery.
-
-18 She laid upon me so much heaviness\
-&emsp;With the fear that issued from her aspect,\
-&emsp;That I lost the hope of the height.
-
-19 And as is he who gladly acquires,\
-&emsp;And the time comes that makes him lose,\
-&emsp;Who in his every thought weeps and grieves;
-
-20 Such did the beast without peace make me,\
-&emsp;Which, advancing against me, little by little\
-&emsp;Drove me back to the place where the sun is silent.
-
-21 While I was falling downward into the lowest place,\
-&emsp;Before my eyes was offered one\
-&emsp;Who through long silence seemed hoarse.
-
-22 When I saw this one in the great desert,\
-&emsp;Have mercy on me, I cried out to him,\
-&emsp;Whoever you be, whether shade or actual man.
+<!-- verse 16-22 -->
 
 *With head held high*: the nature of a proud man is with rabid hunger. The proud man would like to grasp everything, and when he cannot, he rages and becomes as it were rabid.
 
@@ -258,25 +180,7 @@ She, namely the she-wolf, laid so much heaviness upon the author that he almost 
 
 <!-- p. 32 (0086) -->
 
-23 He answered me: Not a man, once I was a man,\
-&emsp;And my parents were Lombards,\
-&emsp;Both Mantuans by native land.
-
-24 I was born under Julius, albeit late,\
-&emsp;And I lived at Rome under good Augustus,\
-&emsp;In the time of the false and lying gods.
-
-25 I was a poet, and I sang of that just\
-&emsp;Son of Anchises, who came from Troy,\
-&emsp;After proud Ilium was burned,
-
-26 But you, why do you return to so great a hurt?\
-&emsp;Why do you not ascend the delectable mount,\
-&emsp;Which is the beginning and cause of all joy?
-
-27 Oh, are you then that Virgil, and that fount\
-&emsp;Who pour forth so broad a river of eloquence?\
-&emsp;I answered him with bashful brow.
+<!-- verse 23-27 -->
 
 A separated soul has no organs except in the manner that will be treated in *Purgatorio*, and as was touched upon in the sixth preamble. He confesses that he is now not a man, though once he was. And to make himself better known to Dante, as to his people he says that he is from Lombardy, which is in Italy and was formerly called Cisalpine Gaul; as to his native place he says he is from Mantua—yet he was not born in the city, but in a village near the city, named Pietole, as was said in one of the preambles. He also makes himself known by the time in which he was born, namely under Julius Cæsar, Gaius Julius the dictator, who had so great a struggle with the consul Pompey.
 
@@ -292,33 +196,7 @@ The text says: *Born under Julius, albeit late*: here *late* is taken as "not at
 
 <!-- p. 33 (0087) -->
 
-28 O honor and light of the other poets,\
-&emsp;May the long study and the great love avail me,\
-&emsp;Which made me search through your volume.
-
-29 You are my master and my author,\
-&emsp;You alone are he from whom I took\
-&emsp;The fair style that has done me honor.
-
-30 Behold the beast because of which I turned back:\
-&emsp;Help me from her, famous and wise one,\
-&emsp;For she makes my veins and pulses tremble.
-
-31 You must hold another course,\
-&emsp;He answered me, after he saw me weep,\
-&emsp;If you wish to escape from this savage place:
-
-32 Because that beast, on whose account you cry out,\
-&emsp;Suffers no one to pass along her way,\
-&emsp;But hinders him so much that she slays him:
-
-33 And she has a nature so wicked and depraved,\
-&emsp;That she never satisfies her greedy desire,\
-&emsp;And after feeding is more hungry than before.
-
-34 Many are the animals to which she is wedded,\
-&emsp;And more there will yet be, until the Greyhound\
-&emsp;Shall come, who will make her die with grief.
+<!-- verse 28-34 -->
 
 *With bashful brow*: as if Dante were saying: You were so excellent that I am ashamed to stand near you, just as a lowly man ought to be ashamed to stand near an excellent man.
 
@@ -342,9 +220,7 @@ but you must go up the mountain, that is, by the virtuous way, if you desire to 
 
 <!-- p. 34 (0088) -->
 
-35 He shall not feed on earth nor on pewter,\
-&emsp;But on wisdom, love, and virtue;\
-&emsp;And his birth shall be between Feltro and Feltro.
+<!-- verse 35-35 -->
 
 (1) this one. — (2) will be.
 
@@ -369,9 +245,7 @@ Here the author wishes to say: I said that the she-wolf, that is, avarice, will 
 <!-- p. 35 (0089) -->
 <!-- first paragraph joined to p. 34 (0088) -->
 
-36 He shall be the salvation of that humble Italy,\
-&emsp;For which the virgin Camilla died,\
-&emsp;Euryalus, Turnus, and Nisus of their wounds:
+<!-- verse 36-36 -->
 
 (1) low-lying in situation.
 
@@ -386,29 +260,7 @@ Some say *humble Italy*: *humble*, that is, fertile, mild, tangible, abundant; b
 <!-- p. 36 (0090) -->
 <!-- first paragraph joined to p. 35 (0089) -->
 
-37 He shall hunt her through every town,\
-&emsp;Until he has driven her back into Hell,\
-&emsp;Whence envy first separated her.
-
-38 Wherefore I for your better good think and discern\
-&emsp;That you should follow me, and I will be your guide,\
-&emsp;And lead you forth from here through an eternal place,
-
-39 Where you shall hear the desperate shrieks\
-&emsp;Of those ancient sorrowing spirits,\
-&emsp;Of whom each one cries out for the second death.
-
-40 And you shall see those who are content\
-&emsp;In the fire, because they hope to come,\
-&emsp;Whenever it may be, unto the blessed people.
-
-41 To whom if you thereafter wish to ascend,\
-&emsp;A soul shall be for this worthier than I;\
-&emsp;With her I will leave you at my departure:
-
-42 Because that Emperor who reigns there,\
-&emsp;Since I was rebellious to His law,\
-&emsp;Wills not that into His city one come through me.
+<!-- verse 37-42 -->
 
 (1) this one. — (2) better.
 
@@ -427,18 +279,7 @@ And Virgil assigns the reason why he will leave Dante: because he himself cannot
 <!-- p. 37 (0091) -->
 <!-- first paragraph joined to p. 36 (0090) -->
 
-43 In all parts He commands, and there He reigns;\
-&emsp;There is His city and His high throne:\
-&emsp;O happy he whom there He chooses.
-
-44 And I to him: Poet, I beseech you,\
-&emsp;And by that God whom you knew not,\
-&emsp;So that I may flee this evil and worse,
-
-45 That you lead me thither where you just said,\
-&emsp;So that I may see the gate of Saint Peter,\
-&emsp;And those whom you make out so sorrowful.\
-&emsp;Then he moved on, and I kept behind him.
+<!-- verse 43-45 -->
 
 (1) var. *ma prima quei che fai*.
 
