@@ -95,7 +95,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
 - **`pages.py` support**:
   - `prepare` / `finish` / `check` automatically skip leading verse blocks and `(1) ...`
     gloss lines when joining cross-page commentary paragraphs in `texts/la/`, and skip stray
-    signature marks (`III`/`IV`/`V`/`2`/`3`, logged in [`for-main.tsv`](for-main.tsv)).
+    signature marks (`III`/`IV`/`V`/`2`/`3`; since removed from `texts/la/` on `main`).
   - `check --skip-italian-tercets` skips Italian tercets (the first block of each numbered
     tercet pair) and verifies Latin tercets and all other verse blocks 1-to-1 (`V:N`).
   - All 7 doubtful boundaries and `110-index.md` p. 1236 (1290) are decided in
@@ -162,6 +162,16 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   delegate in the English (`[text: …]`, `[lit. …]`, `[i.e., …]`) were removed. Six signature
   marks left in `texts/la`, one misread gloss line and the two misprints went to
   `for-main.tsv`.
+- **`for-main.tsv` resolved** (2026-12-10): the 14 `la` rows applied in `ocr/la/` and
+  `texts/la/` reconverted. The converter drops a signature mark at the page foot in the front
+  matter as well (`III`, `2`) and one with a star (`154*`); six pages without the blank line
+  before the mark got it (0047, 0239, 0263, 0575, 1135, 1215). The gloss line of 0459 was
+  read again (five misreadings), and the two gloss numbers marked. The rows of the modern
+  prose were looked at again in the image: eight more misprints marked (a period inside a
+  verse quotation, a stray point or apostrophe, `Ç`, `verginita`, a missing `«`) and added
+  to `ja/la/misprints.tsv`; four italic spans and one period read again (0030, 0032, 0206,
+  0564, 0902, 0463). `en/la/` follows: the signature marks out, two paragraphs joined where
+  a period was read as the end (0463, 0596).
 - **Verse references** (2026-12-10): the verse of the cantos of `translations/{en,ja}/grc/`
   and `translations/{en,ja}/la/` is not written out: each run of it is a comment
   `<!-- verse N-M -->` (lines N to M for `grc`, cut at the page comments; tercets N to M for
@@ -184,6 +194,6 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
    of *Preambula* (`007`, `042`) distinct from *Notizie Preliminari* (`003`).
 2. `translations/README.md`: written (2026-12-10).
 3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`.
-4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`).
+4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`): none open (2026-12-10).
 
 Commits when the user asks.

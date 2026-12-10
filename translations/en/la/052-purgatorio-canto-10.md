@@ -177,6 +177,4 @@ The Virgin, clothed with grace and humility, royal and poor, higher than any cre
 
 While I was delighting to gaze upon the images of so many humilities, and precious to see for their Craftsman's sake, "Lo here—yet they make their steps few," murmured the Poet, "much people; these will direct us to the high steps."
 
-And therefore *his* eyes, which were intent on gazing, to see new things whereof they were eager.
-
-Turning toward him, were not slow.
+And therefore *his* eyes, which were intent on gazing, to see new things whereof they were eager, Turning toward him, were not slow.
