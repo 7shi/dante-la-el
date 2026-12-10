@@ -13,7 +13,7 @@ The plan is in [PLAN.md](PLAN.md), and what is done in [DONE.md](DONE.md).
 
 ## Output
 
-For each canto, `<code>/<canticle>/<NN>.md` (`<code>` is `el`, `eo`, or `en`): headings per scene or theme, each quoting the key lines as `> N original` followed by `> (translation)`, then discussing their allegory and background; it ends with a closing section (`## Επίλογος — ...` in `el`). The translation quoted is line N of `verse/<code>/it/<canticle>/<NN>.txt`.
+For each canto, `<code>/<canticle>/<NN>.md` (`<code>` is `el`, `eo`, or `en`): headings per scene or theme, each quoting the key lines as `> N original` followed by `> (translation)`, then discussing their allegory and background; it ends with a closing section (`## Επίλογος — ...` in `el`). The translation quoted is line N of `verse/<code>/it/<canticle>/<NN>.txt`. The files hold each quote block as a reference to its lines, one comment line (`<!-- quote it 1-3 verse=el/it -->`; see `quote_refs.py` in [verse/README.md](../verse/README.md#scriptsquote_refspy)); `make expand` writes them with the quote blocks put in, into `build/<code>/` (not committed).
 
 ## Usage
 
@@ -22,10 +22,10 @@ The scripts and the Makefile are run from this directory. The translation is mad
 ```bash
 cd ../verse && make generate CANTICLE=inferno CANTO=1-3 && make check-quotes
 cd ../commentary && make generate CANTICLE=inferno CANTO=1-3
-make fix-quotes
+make expand
 ```
 
-`CANTO` takes the SPEC syntax of dante-corpus (`N`, `N-M`, `N-`, `-M`, comma-separated); without it, every canto of the canticle is processed. After a translation of `verse/` is fixed, `fix-quotes` copies the translations into the quote blocks of every commentary and normalizes them (see `fix_quote_blocks.py` in [verse/README.md](../verse/README.md#scriptsfix_quote_blockspy)).
+`CANTO` takes the SPEC syntax of dante-corpus (`N`, `N-M`, `N-`, `-M`, comma-separated); without it, every canto of the canticle is processed. A translation is fixed in `verse/` only: the commentaries refer to its lines, and `expand` puts in the lines as they are then.
 
 Every target takes `LANG=<code>` to choose the target language (`el`, `eo` or `en`, default `el`), e.g. `make generate CANTICLE=inferno LANG=eo`; the output then goes to `<code>/`, quoting `../verse/<code>/it/`. Only a `LANG` given on the command line counts: the `LANG` of the environment is the locale and is ignored.
 
@@ -46,7 +46,7 @@ argument | description | default
 `--no-think` | disable thinking output | enabled
 `--save-usage` | record usage for any model (by default only `openai:` and `gpt-` models are recorded) | -
 
-The Italian text, numbered line by line, each line followed by its translation in parentheses, is sent with the commentary prompt, which asks the model to quote the lines with the translation given rather than translate them anew. A canto whose translation is not complete (one line per line of the Italian) is skipped and reported, and a canto whose `<NN>.md` already exists is left as it is. After the commentary is saved, its quote blocks are rebuilt from the Italian and the translation, as `make fix-quotes` does.
+The Italian text, numbered line by line, each line followed by its translation in parentheses, is sent with the commentary prompt, which asks the model to quote the lines with the translation given rather than translate them anew. A canto whose translation is not complete (one line per line of the Italian) is skipped and reported, and a canto whose `<NN>.md` already exists is left as it is. After the commentary is saved, its quote blocks are rebuilt from the Italian and the translation (`fix_quote_blocks.py`) and written as references to the lines (`quote_refs.py`).
 
 The prompt is written in English, with the language name, the word that opens the closing heading (`closing`), and the extra instruction of the language (`note`) filled in from `LANGUAGES`.
 

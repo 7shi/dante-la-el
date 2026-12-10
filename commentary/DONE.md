@@ -15,3 +15,7 @@ The same scripts then made line-by-line translations without a commentary: `el-g
 ## The split into verse/
 
 On 2026-12-10 the line-by-line translations were moved to [`verse/`](../verse/), as `verse/<lang>/<source>/`: the translations of the Italian (`el/`, `eo/`, `en/`, `<canticle>/<NN>.txt`) to `verse/el/it/`, `verse/eo/it/`, and `verse/en/it/`, and `el-grc/`, `en-grc/`, `en-la-la/`, and `en-la-it/` to `verse/el/grc/`, `verse/en/grc/`, `verse/en/la-la/`, and `verse/en/la-it/`, with the scripts of the translations and their checks (`source.py`, `generate.py` as `translate.py`, `check_quotes.py`, `check_lines.py`, `fix_quote_blocks.py`) and the plan and records of the translations. The order of generation was made one way: the translation of the whole canto is made first in `verse/`, and `scripts/generate.py`, written anew, writes the commentary quoting it. The commentaries done were not generated again.
+
+## Quote references
+
+On 2026-12-10 the quote blocks of all 300 commentaries were written as references to their lines, one comment line each (`<!-- quote it 1-3 verse=el/it -->`), with `quote_refs.py collapse` of [`verse/scripts/`](../verse/scripts/), after checking that expanding every file gives it back exactly; `make fix-quotes` was replaced by `make expand`, and `scripts/generate.py` writes its answers as references.

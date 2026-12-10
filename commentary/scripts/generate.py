@@ -7,7 +7,9 @@ PROMPT. The translation must be complete (one line per line of the Italian,
 see verse/scripts/translate.py); a canto with lines missing is skipped. The
 commentary is saved as <dir>/<canticle>/<NN>.md, and its quote blocks are
 then rebuilt from the Italian and the translation (fix_quote_blocks.py), so
-that they quote both exactly. An existing commentary is left as it is.
+that they quote both exactly, and written as references to their lines
+(quote_refs.py, `<!-- quote it 1-3 verse=el/it -->`). An existing commentary
+is left as it is.
 """
 
 import argparse
@@ -22,6 +24,7 @@ from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
 from fix_quote_blocks import normalize_file  # noqa: E402
+from quote_refs import collapse_text  # noqa: E402
 from source import source_lines  # noqa: E402
 from translate import CANTICLE_NAMES, LANGUAGES  # noqa: E402
 
@@ -77,6 +80,8 @@ def generate(client: Client, canticle: str, canto: int, args: argparse.Namespace
     print(f"\nSaved to {out_path}")
     if normalize_file(out_path, "it", args.translations, dry_run=False):
         print(f"Rebuilt the quote blocks of {out_path}")
+    verse = args.translations.resolve().relative_to(VERSE_DIR).as_posix()
+    out_path.write_text(collapse_text(out_path, out_path.read_text(), [("it", verse)]))
     return True
 
 
