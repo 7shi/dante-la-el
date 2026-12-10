@@ -151,14 +151,15 @@ class Passage:
 
 # The number printed at the end of every fifth verse line (`… στυγήρης, 5`)
 NUMBER_RE = re.compile(r"\s+(\d+)$")
-# The last line of the Inferno, after canto XXXIV (in texts/grc and translations/en/grc)
-END_MARKS = ("ΤΕΛΟΣ.", "THE END.")
+# The last line of the Inferno, after canto XXXIV (in texts/grc and translations/en/grc, ja/grc)
+END_MARKS = ("ΤΕΛΟΣ.", "THE END.", "完。")
 
 
 def grc_lines(canto: int, folder: Path = GRC_DIR) -> list[Line]:
-    """The verse of one canto of texts/grc (or its line-for-line English in
-    translations/en/grc): everything after the heading and the argument,
-    without the page comments, the line-end backslashes, and the line numbers."""
+    """The verse of one canto of texts/grc (or its line-for-line translation in
+    translations/en/grc or translations/ja/grc): everything after the heading
+    and the argument, without the page comments, the line-end backslashes, and
+    the line numbers."""
     (path,) = folder.glob(f"*-canto-{canto:02d}.md")
     lines: list[Line] = []
     heading = argument = False

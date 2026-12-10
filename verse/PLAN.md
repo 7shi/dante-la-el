@@ -2,7 +2,7 @@
 
 The line-by-line translations of this directory, for the grammar commentaries of [`grammar/`](../grammar/) (see [grammar/PLAN.md](../grammar/PLAN.md), which gives the order) and the translations of [`translations/`](../translations/). Each is generated with `make generate`, or, for a literal English translation of a printed translation (`en/grc/`, `en/la-la/`), converted from an English translation made in [`translations/en/`](../translations/en/), and checked with `check-quotes` and `check-lines` before it is used; the user runs the model. This directory is the reference for such a translation: the fixes of `check-lines` are reflected in the verse of `translations/en/`, so that the two stay the same.
 
-All those planned are done: `en/grc/`, `en/la-la/`, `en/la-it/`, `ja/la-la/`, and `ja/la-it/` (see [DONE.md](DONE.md)). What remains is below.
+All those planned are done: `en/grc/`, `ja/grc/`, `en/la-la/`, `en/la-it/`, `ja/la-la/`, and `ja/la-it/` (see [DONE.md](DONE.md)). What remains is below.
 
 ## The Italian and the Latin of texts/la
 
