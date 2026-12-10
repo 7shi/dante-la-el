@@ -96,6 +96,7 @@ The review (2026-11-21):
   - `012-canto-11.md` (line 58): fixed split word *fer mossi* → *fermossi*.
   - `016-canto-15.md` (line 514): cleaned up self-correction phrasing in `- *Saria tenuta allor tal maraviglia* ‘would be held then such a marvel’ → “Then” … “would have been as great a marvel”`.
   - `034-canto-33.md` (lines 455–456): merged the empty-quote bullet `- *guardando* ‘in looking’ → “”` into the preceding bullet on *s' avvalorava in me, guardando*.
+- Paradiso XXX 136 (2026-12-10): `texts/en-paradiso/` reads *giù agosta*, as printed, since `9e91311a` took it back from *già* (see [ocr/en-paradiso/DONE.md](../ocr/en-paradiso/DONE.md)); Wicksteed's “on earth” renders *giù*. `031-canto-30.md` had been written with *già*: its quote of line 136 was rebuilt with `fix_quote_blocks.py`, and the bullet that took “on earth” as supplied (line 537) was rewritten to render *giù*.
 
 ## 3. grammar/grc
 
