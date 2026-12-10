@@ -468,7 +468,7 @@ Tunc timui ego plus quam unquam mortem, quia inter tot pericula Inferni nunquam 
 &emsp;Quia vivit, et longam vitam adhuc expectat,\
 &emsp;Si ante tempus gratia ad se non vocaverit ipsum.
 
-(1) misure così dette. — (2) d'Affrica. — (3) affricano. — (4) herede. — (5) si fuggì. — (6) dalla caccia. — (7) Giganti. — (8) gli Dei. — (9) e Giganti. — (10) noi nel pozzo. — (11) fiume infernale. — (12) del ghiaccio. — (13) fama.
+(1) misure così dette. — (2) d'Affrica. — (3) affricano. — (4) herede. — (5) si fuggi. — (6) dalla caccia. — (7) Giganti. — (8) gli Dei. — (9) e Giganti. — (10) noi nel pozzo. — (11) fiume infernale. — (12) del ghiaccio. — (13) fama.
 
 se crollasset, vel si se movisset modicum, accepisset michi vitam, idest privasset me vita. Vel dicas *dotta*, idest timor: quasi dicat: Solus timor me occidisset, nisi vidissem vincula: si ego non vidissem retortuosas, scilicet catenas, quia catena habet annulos retortuosos.
 

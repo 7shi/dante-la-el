@@ -354,7 +354,7 @@ Unus alter qui perforatam habebat gulam, que format vocem, qua male usus fuerat,
 &emsp;Si vis quod ego portem sursum de te nova,\
 &emsp;Quis est ille de visione amara.
 
-(1) cittadini. — (2) città della Marca Anconitana. — (3) cioè. — (4) in mare. — (5) navicella. — (6) affogati. — (7) messer Malatestino. — (8) l'isola. — (9) tradimento. — (10) corsari. — (11) greca. — (12) dico messer Malatestino. — (13) occhio e non coll'altro. — (14) da Rimino. — (15) che. — (16) e decti cittadini. — (17) valle, o fiume. — (18) che non sieno occisi. — (19) che dicesti. — (20) da Rimino.
+(1) cittadini. — (2) città della Marca Anconitana. — (3) cioè. — (4) in mare. — (5) navicella. — (6) affogati. — (7) messer Malatestino. — (8) l'isola. — (9) tradimento. — (10) corsali. — (11) greca. — (12) dico messer Malatestino. — (13) occhio e non coll'altro. — (14) da Rimino. — (15) che. — (16) e decti cittadini. — (17) valle, o fiume. — (18) che non sieno occisi. — (19) che dicesti. — (20) da Rimino.
 
 Et facias intimari, idest notificari, duobus melioribus de Fano, domino Guidoni, Angelello etiam, quod si previdere, scilicet meum, hic non est vanum, eiecti erunt extra eorum vasculum, idest civitatem, vel castrum, et *mazzerati* prope Catholicam, idest tormentati (Catholica est unus burgus prope littus maris intra Arriminum et Pensaurum), propter proditionem unius tirampni follis, idest pravi, vel crudelis. Vel *mazzerati*: idest submersi, vel interfecti.
 
@@ -528,7 +528,7 @@ Quando recte ad pedes pontis fuit, idest prope pontem, levavit brachium alte cum
 &emsp;A suo principio quod est in isto truncone.\
 &emsp;Et sic observatur in me contrapassus.
 
-(1) dico sono. — (2) persuasioni. — (3) padre e figliuolo. — (4) capo. — (5) collo. — (6) che è in. — (7) al. s' osserva. — (8) el mio peccato.
+(1) dico sono. — (2) persuasioni. — (3) padre e figliuolo. — (4) capo. — (5) collo. — (6) che è in. — (7) al. s' observa. — (8) el mio peccato.
 
 Et ad hoc ut tu de me nova portes, scias quod ego sum Beltramus de Bornio, ille qui dedi regi Ioanni malas persuasiones, idest mala consilia. *Conforti*: idest persuasiones.
 

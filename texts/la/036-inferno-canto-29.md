@@ -460,7 +460,7 @@ Ego fui de Aretio, et Alberus de Senis, respondit ille, me fecit micti in ignem.
 &emsp;Caccia de Asciano vineam et grandem fundum,\
 &emsp;Et Abbagliatum qui suum sensum protulit.
 
-(1) volare. — (2) condennò. — (3) errare — (4) non è lecito. — (5) la gente franciosa. — (6) Capochio. — (7) eccettuane — (8) exceptuane. — (9) al. Caccia.
+(1) volare. — (2) condennò. — (3) errare — (4) non è lecito. — (5) la gente franciosa. — (6) Capochio. — (7) excetuamene — (8) exceptuane. — (9) al. Caccia.
 
 Verum est quod ego ad eum loquendo iocose dixi: Ego scirem me levare per aierem ad volandum. Et ille, qui habebat voluntatem, scilicet sciendi hoc facere, idest volare, et sensum paucum, quia erat parum prudens, voluit quod ego monstrarem sibi artem; et solum quia ego illum non feci Dedalum, me fecit comburi per talem, qui eum in filium retinebat (forte non erat, licet episcopus crederet eum esse filium suum; quia sepe tales meretrices nesciunt quorum hominum sint filii tales expurii, etc. De Dedalo dictum est superius: fuit ille qui fecit sibi alas et filio suo Ycharo ad volandum. Hec hystoria habetur superius in capitulo duodecimo confuse). Sed in ultima bolgia de decem, me propter alchimiam, qua in mundo usus fui, dampnavit Mynos, cui fallere non licet, idest qui nunquam errat, idest quia nunquam potest decipi iuditium conscientie.
 

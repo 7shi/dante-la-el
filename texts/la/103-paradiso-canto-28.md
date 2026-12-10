@@ -356,7 +356,7 @@ Pro intellectu sequentium notanda sunt hic aliqua. Primo, quod intellectus et vo
 &emsp;In mente mea, dixit: Circuli primi\
 &emsp;Tibi demonstrarunt Seraphin et Cherubin.
 
-(1) Beatrice — (2) dubii — (3) chori circolari delli angeli — (4) Seraphy e Cherubini.
+(1) Beatrice — (2) dubii — (3) chori circolari delli angeli — (4) Seraphyni e Cherubini.
 
 desiderant salutem eius, quod continue cantant in celo, Osanna, idest salva, o Deus, scilicet genus humanum. Nota etiam quod, quando sol est in Ariete, tunc est ver, et tunc arbores sunt et apparent virides, ubi in yeme apparent sicce et mortue: in vere florent, frondescunt; in Libra communiter cadunt folia, incipiunt arbores videri quasi sicce. Nota etiam quod bis in anno est equinoctium, scilicet in Ariete de mense martii, et in Libra de mense septembris. Poete vero propter naturam equinoctii, aliquando accipiunt unum pro alio: sic facit hic auctor, quando dicit, In hoc primo vere sempiterno, quod nocturnus Aries non expoliat (*nocturnus aries*, idest Libra, que habet expoliare arbores seu folia, que nescit aries diurnus). Nota etiam quod astrologi audent dicere et dicunt et a[d]struunt, quod aliqui planete et aliqua astra sunt masculina, aliqua femminina, aliqua calida, aliqua frigida, aliqua sicca, aliqua humida, supple effective, aliqua diurna, aliqua nocturna. Diurna communiter sunt estivalia, nocturna vero yemalia. Tunc ad textum.
 
@@ -478,7 +478,7 @@ Modo auctor vult exaltare istum trinarium. Et scire debes quod omnes habent dele
 &emsp;Unde, quam cito aperuit oculos\
 &emsp;In isto celo, de se ipso risit.
 
-(1) che ama — (2) el quale — (3) prospera — (4) la quale — (5) seconda — (6) balli angelici — (7) giuochi e feste — (8) gl'ordini — (9) detto Aryopagita — (10) nove — (11) Lib. De angelica Yerarchia — (12) de la sua opinione prima.
+(1) che ama — (2) el quale — (3) prospera — (4) la quale — (5) seconda — (6) balli angelici — (7) guochi e feste — (8) gl'ordini — (9) detto Aryopagita — (10) nove — (11) Lib. De angelica Yerarchia — (12) de la sua opinione prima.
 
 Iam vult ostendere auctor, quod felicitas prius, saltem natura vel origine, fundatur in cognitione quam voluntate, et dicit: Hinc potest videri, idest aperte cognosci, quomodo fundatur esse beatum, idest beatitudo, in alto quod videt, idest in visione, sive cognitione, idest principalius, non in illo quod amat, idest ita non principaliter, quod postea sequitur; et visionis est mensura merces, ita quod merces est ita secundum qualitatem et quantitatem visionis; quam, scilicet visionem, gratia Dei precurrit (quia nullus posset mereri vitam eternam, nisi adiuvaretur a divina gratia, et bona voluntas, scilicet divina, que est causa omnium rerum creatarum: sic de gradu in gradum proceditur, idest per bene capientem vel doctrinantem.
 
