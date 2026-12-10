@@ -29,8 +29,10 @@ GRAMMAR_LANG = en
 # The output, under $(GRAMMAR_LANG)/: <lang>-<source>, or <source> for a block-mode
 # source (prose or grc with LANG=en), or la for la-la
 OUT = $(GRAMMAR_LANG)/$(if $(LA),la,$(if $(BLOCK_MODE),$(SOURCE),$(LANG_CODE)-$(SOURCE)))
+# The Japanese translation of the commentaries of $(OUT) (scripts/translate_ja.py)
+JA_OUT = ja/$(patsubst $(GRAMMAR_LANG)/%,%,$(OUT))
 
-.PHONY: help grammar grammar-notes expand
+.PHONY: help grammar grammar-notes expand ja expand-ja
 
 help:
 	@echo "Usage: make grammar CANTICLE=<inferno|purgatorio|paradiso> [CANTO=<spec>]"
@@ -51,6 +53,8 @@ help:
 	@echo "  grammar-notes List the translation notes of the grammar commentaries, without calling the model"
 	@echo "  expand       Write build/$(OUT)/, the commentaries of $(OUT)/ with their quote references"
 	@echo "               expanded into quote blocks from the sources and ../verse/"
+	@echo "  ja           Translate the commentaries of $(OUT)/ into Japanese, into $(JA_OUT)/"
+	@echo "  expand-ja    Write build/$(JA_OUT)/, as expand does for $(OUT)/"
 
 grammar:
 ifndef CANTICLE
@@ -66,3 +70,12 @@ endif
 
 expand:
 	uv run ../verse/scripts/quote_refs.py expand -d $(OUT) -o build/$(OUT)
+
+ja:
+ifndef CANTICLE
+	$(error CANTICLE is required: inferno, purgatorio, or paradiso)
+endif
+	uv run scripts/translate_ja.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -m $(MODEL) -i $(OUT) -o $(JA_OUT)
+
+expand-ja:
+	uv run ../verse/scripts/quote_refs.py expand -d $(JA_OUT) -o build/$(JA_OUT)

@@ -2,6 +2,19 @@
 
 The grammar commentaries of this plan are done: step 1 (`grammar/en/en/`), step 2 (`grammar/en/en-oelsner/`, `grammar/en/en-purgatorio/`, `grammar/en/en-paradiso/`), step 3 (`grammar/en/grc/`), step 4 (`grammar/en/el-grc/`, the Inferno), and step 5 (`grammar/en/la/`, all three canticles) (see [DONE.md](DONE.md)). Each is written in English, under `grammar/en/`, by [scripts/grammar.py](README.md#scriptsgrammarpy); the user runs the model, and each set was reviewed once all its cantos were done. The translations they quote, in `verse/`, are done (see [verse/DONE.md](../verse/DONE.md)), and what remains on the reports of `editions/` in [editions/PLAN.md](../editions/PLAN.md).
 
+## Japanese translation (`grammar/ja/`)
+
+The English commentaries of `grammar/en/` are translated into Japanese by a script, into `grammar/ja/<source>/`, with the file names of `grammar/en/<source>/`.
+
+- **Quotes**: the quote references stay one comment line each and are expanded by `make expand-ja`. Where the translation quoted has a Japanese counterpart in `verse/ja/`, the reference takes it: `la` quotes `verse=ja/la-it` and `verse=ja/la-la` for `en/la-it` and `en/la-la`, and `grc` quotes `verse=ja/grc` for `en/grc` (its `en-oelsner` quotes, with no translation, stay as they are). `el-grc` keeps `verse=el/grc`, since the Modern Greek is what it explains, and `en` and `en-*` have no translation in their references.
+- **What is translated**: the titles of the headings, the bullets, the paragraphs, and the summaries; the glosses in single quotation marks (‘…’) become Japanese in 「…」.
+- **What is kept as it is**: the quote references; the words of the source in italics (`*…*`); the English of the translations quoted in double quotation marks (“…”), since in `en`, `en-*`, and `grc` the English is itself what is compared; and the English prose written out from `texts/` (Carlyle's and the Temple Classics'), as printed.
+- **Translation notes**: none are left in `grammar/en/` (`Translation note:` has no match), so the translation has none to deal with.
+- **Script** (`scripts/translate_ja.py`, `make ja`; see README.md): one call for each section (`##`), with the same `llm7shi` Client as `grammar.py`. What is kept is masked before the section is sent and put back after; the quoted lines, expanded, are given as context. An answer is checked (the count of bullets and paragraphs, the italic words, the phrases in double quotation marks) and sent back with its problems, up to `--tries` answers. The prompt holds a table of the grammatical terms in Japanese, so that they are rendered alike, and the Japanese proper names of the canto from the `PROPER_NAMES.tsv` of `translations/ja/` (`translations/scripts/proper_names.py`). The sections are appended as they are done, so an interrupted run resumes; `--save-usage` records the usage. The Makefile gets a target for it.
+- **Order**: first a trial of one canto of `la`, `grc`, `el-grc`, and `en-oelsner`, to check the form and the Japanese; then `la` (100 cantos); then `grc` and `el-grc`; then `en`, `en-oelsner`, `en-purgatorio`, and `en-paradiso`. Each set is reviewed once all its cantos are done.
+- **Size**: `grammar/en/` has 302 files, about 19.5 MB, of which `la` is 8.4 MB.
+- **Documents**: README.md (which says that `grammar.py` writes English only) gets a section on the script; this plan and DONE.md follow the work.
+
 ## Sync with main
 
 The `el`, `commentary`, and `la` branches have been merged into `main` (see [DONE.md](DONE.md)), and work now continues on `main`, with no branch. If `translations` or other work on `main` changes `texts/en*`, run `fix_quote_blocks.py`, check any affected English quotes and bullets in `grammar/`, and check the reports as [editions/PLAN.md](../editions/PLAN.md) says.
