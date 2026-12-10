@@ -204,7 +204,7 @@ Ego dixi ad eum: Quantum possum vos precor; et si vultis quod vobiscum sedeam, f
 
 19 Et ipse ad me: Si tu sequeris stellam,\
 &emsp;Non potes fallere gloriosum portum,\
-&emsp;Si bene comprehendi in vita pulchra:
+&emsp;Si bene comprehendidi in vita pulchra:
 
 20 E s'io non fussi sì per tempo morto,\
 &emsp;Vedendo 'l cielo a te così benigno,\
@@ -224,7 +224,7 @@ Ego dixi ad eum: Quantum possum vos precor; et si vultis quod vobiscum sedeam, f
 
 Respondet auctor, dicens: Superius, in vita serena, respondi ad eum, [deviavi] in una valle, antequam etas mea esset plena. *Valle*: idest in silva vitiorum: *vita serena*: vita temporalis respectu vite infernalis, que est tenebrosa, ut in primo capitulo continetur: *plena*: idest tempore adolescentie et iuventutis, prius quam haberem usum liberi arbitrii, scilicet ante quatuordecim annos; idest solum heri mane ad eam volvi *spatulas*, idest terga. Iste michi apparuit redeundo in illam, et reducit ad domum per istum callem. *Volsi le spalle*: *volvi terga*: scilicet illi silve; idest recessi a vitiis. Ecce quod stetit iam per diem in Inferno. *Ad domum*: idest ad beatitudinem: *calle*, per istam descriptionem et contemplationem.
 
-*Et ille michi*, scilicet ser Brunectus: *Si tu sequeris tuam stellam*: idest constellationem, sub qua natus es, vel influentiam istius constellationis, non potes fallere gloriosum portum, idest quin pervenias, si bene comprehendi in vita pulchra. Laudat Dantem de isto opere incepto, ut virtus laudata crescat. Si tu sequeris: quasi dicat: Licet tu habeas optimam constellationem, tu tamen habes
+*Et ille michi*, scilicet ser Brunectus: *Si tu sequeris tuam stellam*: idest constellationem, sub qua natus es, vel influentiam istius constellationis, non potes fallere gloriosum portum, idest quin pervenias, si bene comprehendidi in vita pulchra. Laudat Dantem de isto opere incepto, ut virtus laudata crescat. Si tu sequeris: quasi dicat: Licet tu habeas optimam constellationem, tu tamen habes
 
 <!-- p. 196 (0250) -->
 

@@ -372,7 +372,7 @@ Ad hoc ut cognoscas, dixit, scilicet Beatrix, illam scolam quam sequutus es, et 
 
 Unde respondi ad eam: Non recordor quod ego extraneus essem unquam a vobis, nec habeo conscientiam, que remordeat. Ecce hoc dicit auctor propter duo. Primum est quia vult esse absortus ita in Beatricem, quod ipse nullarum aliarum scientiarum, aut rerum temporalium, habet curam nec illarum recordatur. Secundum est ad fingendum, quod iam biberat de aqua Lethei fluminis, que inducit oblivionem omnium malorum. Ideo fingit hic non recordari unquam peccasse.
 
-Sed ad hoc ut Dantes cognoscat se peccasse, dat sibi unum documentum quod est tale: quod, sicut sequitur: Hic est fumus, ergo est et ignis; ita sequitur: Penitet, ergo delinquit; ita sequitur: Bibisti de Lethei fluminis aquam, de qua nulli bibunt nisi qui sunt purgati a commissis peccatis; ergo, ex quo bibisti de Lethe, scias te peccasse. Et si recordari non potes, subridendo respondit, or reminiscere sicut, idest quomodo, bibisti tu de Lethe hodie. Et [sicut] de fumo ignis argumentatur, idest concluditur; ita oblivio clare concludit culpam in tua voluntate alibi intenta.
+Sed ad hoc ut Dantes cognoscat se peccasse, dat sibi unum documentum quod est tale: quod, sicut sequitur: Hic est fumus, ergo est et ignis; ita sequitur: Penitet, ergo delinquit; ita sequitur: Bibisti de Lethei fluminis aquam, de qua nulli bibunt nisi qui sunt purgati a commissis peccatis; ergo, ex quo bibisti de Lethe, scias te peccasse. Et si recordari non potes, subridendo respondidit, or reminiscere sicut, idest quomodo, bibisti tu de Lethe hodie. Et [sicut] de fumo ignis argumentatur, idest concluditur; ita oblivio clare concludit culpam in tua voluntate alibi intenta.
 
 <!-- p. 812 (0866) -->
 

@@ -130,7 +130,7 @@ Modo describitur sonus suavis qui erat ibi. Et unum melos dulce currebat per aie
 
 10 Sub quo, si devota stetisset,\
 &emsp;Illas ineffabiles delitias\
-&emsp;Sensissem prius, et longiori tempore.
+&emsp;Sensisset prius, et longiori tempore.
 
 11 Mentr' io m' andava, tra tante primitie\
 &emsp;Dell'etterno piacer, tutto sospeso,\

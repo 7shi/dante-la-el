@@ -494,7 +494,7 @@ idest circulos. Dicit auctor quod Charon habebat rubedinem, ad denotandum, quod 
 
 *Batter i denti*: propter rabiem desperationis.
 
-*Rapto*: idest cito, blasphemabant Deum et suos genitores, humanam speciem, locum, tempus, semen eorum seminis et eorum nasciture.
+*Racto*: idest cito, blasphemabant Deum et suos genitores, humanam speciem, locum, tempus, semen eorum seminis et eorum nasciture.
 
 Loquitur hic auctor more Ysaye prophete, dicentis: Blasphemant regem, speciem humanam: potius voluissent esse de specie brutorum, quorum anime moriuntur cum corporibus.
 

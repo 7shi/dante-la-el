@@ -268,7 +268,7 @@ ebriosi consumunt et dextruunt personam; ita in brevi tempore non cognoscuntur p
 
 *Et ego anima tristis non sum sola hic; sed omnes iste in simili pena stant propter similem culpam: nec amplius loquutus fuit*: hic fecit miseram excusationem, allegando multos alios peccasse in vitio suo. Aliqui miseri, quando reprehenduntur de aliquo vitio, excusant se sic: Quare corrigis me, quia et multi hoc faciunt?
 
-*Ego respondi: Ciacche, tua pena me gravat in tantum, quod me invitat ad lacrymandum*.
+*Ego respondidi: Ciacche, tua pena me gravat in tantum, quod me invitat ad lacrymandum*.
 
 *Ma dimme, se tu sai*. *Sed dic michi, si tu scis*: hec est tertia pars huius capituli, in qua auctor interrogat hunc spiritum de tribus questionibus. Hic spiritus scivit multa, et fuit domesticus auctori.
 

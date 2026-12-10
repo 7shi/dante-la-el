@@ -40,7 +40,7 @@ Quivi il lasciammo:
 
 Hic eum dimisimus,
 
-ponuntur signa, per que monstratur sibi civitas Inferni. In quarta, que incipit ibi:
+ponuntur signa, per que mostratur sibi civitas Inferni. In quarta, que incipit ibi:
 
 Io vidi più di mille; Ego vidi plus quam mille,
 
