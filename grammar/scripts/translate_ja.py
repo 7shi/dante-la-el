@@ -59,10 +59,15 @@ SUMMARY_JA = "## まとめ"
 NAME_TABLES = [ROOT / "translations" / "ja" / d / "PROPER_NAMES.tsv"
                for d in ("en-oelsner", "en-purgatorio", "en-paradiso", "en")]
 
+# The translators and editors named in the commentaries, as the Japanese
+# translations of their books name them
+TRANSLATORS = {"Serravalle": "セッラヴァッレ", "Bartolommeo": "バルトロメオ",
+               "Musurus": "ムスルス", "Oelsner": "エルスナー"}
+
 # The grammatical terms, rendered alike in every commentary
 TERMS = """
 nominative 主格 / genitive 属格 / dative 与格 / accusative 対格 / ablative 奪格 / vocative 呼格 / partitive genitive 部分属格
-singular 単数 / plural 複数 / dual 双数 / masculine 男性 / feminine 女性 / neuter 中性
+1st/2nd/3rd person 1人称/2人称/3人称 / singular 単数 / plural 複数 / dual 双数 / masculine 男性 / feminine 女性 / neuter 中性
 indicative 直説法 / subjunctive 接続法 / optative 希求法 / imperative 命令法 / conditional 条件法
 infinitive 不定詞 / participle 分詞 / gerund ジェルンディオ（Latin: 動名詞） / gerundive 動形容詞 / supine 目的分詞
 present 現在 / imperfect 未完了過去 / perfect 完了 / pluperfect 過去完了 / future 未来 / future perfect 未来完了 / aorist アオリスト / passato remoto 遠過去
@@ -98,7 +103,7 @@ The units to translate:
 {units}
 """.strip()
 
-NAMES = """- Write the proper names as in the Japanese translation of the Temple Classics:
+NAMES = """- Write the proper names as in the Japanese translations of the books:
 {names}
 """
 
@@ -203,7 +208,7 @@ def ja_title(canticle: str, canto: int) -> str:
 def load_names() -> dict[str, str]:
     """The Japanese forms of the proper names (the first table that has a
     name wins), keyed by the English name."""
-    names: dict[str, str] = {}
+    names: dict[str, str] = dict(TRANSLATORS)
     for path in NAME_TABLES:
         for row in path.read_text().splitlines():
             parts = [p for p in row.split("\t") if p]
