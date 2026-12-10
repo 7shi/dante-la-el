@@ -869,6 +869,7 @@ page	line	form	decision	note
 0401	30	respicendum	printed	Serravalle's Latin; respiciendum in the commentary
 0401	38	Marchiam	printed	Serravalle's Latin
 0401	51	perforatum	printed	Serravalle's Latin
+0402	25	corsali	misread	corsari in the OCR; corsali in the image; fixed
 0402	89	Rulbacontis	printed	Serravalle's Latin
 0403	41	lapso	printed	Serravalle's Latin
 0403	57	utrumque	printed	Serravalle's Latin; utramque in the verse
@@ -880,6 +881,7 @@ page	line	form	decision	note
 0405	103	se	printed	Serravalle's Latin; sic in the verse
 0405	110	con-	printed	con-/spirando; Serravalle's Latin
 0405	113	ullam	printed	Serravalle's Latin
+0406	16	observa	misread	osserva in the OCR; observa in the image; fixed
 0406	25	lapso!	printed	Serravalle's Latin
 0406	36	subsurationibus	printed	Serravalle's Latin
 0407	36	felicita,	misprint	felicità; no accent visible
@@ -900,6 +902,7 @@ page	line	form	decision	note
 0414	94	amallias,	printed	Serravalle's Latin
 0415	44	vestro	printed	Serravalle's Latin
 0416	10	ch'io	printed	the manuscript's reading, kept against the Latin (was misprint: che l'; the Latin qui eum)
+0416	28	excetuamene	misread	eccettuane in the OCR; excetuamene in the image; fixed
 0416	40	nunquam	printed	Serravalle's Latin
 0416	43	Unus	printed	Serravalle's Latin
 0416	69	Eo disse	printed	Italian lemma in the commentary
@@ -972,6 +975,7 @@ page	line	form	decision	note
 0437	44	huic,	printed	Serravalle's Latin
 0437	60	removebat	printed	Serravalle's Latin
 0437	92	Antheus	printed	Serravalle's Latin
+0438	24	fuggi	misread	fuggì in the OCR; fuggi without the accent in the image; fixed
 0438	65	appareret	printed	Serravalle's Latin
 0438	78	non	printed	Serravalle's Latin
 0438	92	cyfum,	printed	Serravalle's Latin
@@ -1024,6 +1028,7 @@ page	line	form	decision	note
 0456	82	squamis,	printed	Serravalle's Latin
 0456	86	ante	misread	was aute
 0456	98	signum	printed	Serravalle's Latin
+0457	39	figluoli	misread	figliuoli in the OCR; figluoli in the image, as in the other glosses of the page; fixed
 0457	43	plangis	printed	Serravalle's Latin
 0457	65	quartum	printed	Serravalle's Latin
 0457	66	abrancolandum	printed	Serravalle's Latin
@@ -1454,6 +1459,7 @@ page	line	form	decision	note
 0613	32	Mostrabat	printed	Latin verse 17
 0613	81	sparento,	misprint	already in Suspected misprints
 0613	95	Na-	misprint	Na-/bar for Nabat
+0614	32	Judith	misread	Iudith in the OCR; Judith in the image (the Latin commentary has Iudith); fixed
 0614	33	redacta.	misread	was redacla.
 0614	91	similavit	printed	simulavit expected
 0615	35	quousquam	misprint	for quousque
@@ -3046,9 +3052,11 @@ page	line	form	decision	note
 1202	37	levior	misprint	Latin verse; the commentary lenior
 1202	52	movet	printed	Serravalle's grammar
 1202	70	maioritatem	misprint	Commentary; the verse minoritatem
+1204	9	Seraphyni	misread	Seraphy in the OCR; Seraphyni in the image; fixed
 1204	28	a[d]struunt	misread	a d'struunt in the OCR; a[d]struunt with the editors' brackets in the image; fixed
 1204	88	Dionysius	misread	Dionysiushabuit at the line end in the OCR; habuit begins the next line in the image; fixed
 1206	32	(2).	misprint	Italian verse; the footnote (12)
+1206	34	guochi	misread	giuochi in the OCR; guochi in the image; fixed
 1206	76	grado	misprint	Commentary; the verse gradu
 1206	89	duo	misprint	Commentary; the verse due
 1207	12	tanto	misprint	Latin verse; the commentary tantum

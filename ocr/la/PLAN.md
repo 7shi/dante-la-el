@@ -286,6 +286,15 @@ its page and gets its row in `misprints.tsv` at once.
   boxes, to locate a place in the image. Its readings are poor in general, but it does
   not normalize spellings (13 of the 15 suspected misprints read as printed), so for the
   letter marks of the image decisions its word is a second vote beside the model.
+  - **Gloss lines against Tesseract** (2026-12-10): a gloss misreading (0459, real words
+    in place of the printed forms) had passed the read-through, so every gloss paragraph
+    (the lines from `(1)`) was aligned word by word with Tesseract's words of the page.
+    Of the replaced words, 128 differed in letters; the image (at 4x where `u` and `n`
+    matter) found 8 misreadings, all normalizations toward the standard form (0402
+    `corsali`, 0406 `observa`, 0416 `excetuamene`, 0438 `fuggi`, 0457 `figluoli`, 0614
+    `Judith`, 1204 `Seraphyni`, 1206 `guochi`; readcheck.tsv). The rest was Tesseract's
+    noise (`c`/`e`, `f`/`t`, `u`/`n`, accents). Words one side lacks were not checked:
+    there Tesseract drops words or the alignment strays into the neighbouring text.
 
 ## Tools
 
