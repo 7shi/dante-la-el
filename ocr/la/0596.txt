@@ -82,5 +82,5 @@ Mormorava il Poeta, molte genti;
 Queste ne invieranno agli alti gradi.
 E però
 Gli occhi *suoi*, che a mirar erano intenti,
-Per veder novitati ond'eran vaghi.
+Per veder novitati ond'eran {{vaghi.|vaghi,}}
 Volgendosi ver lui, non furon lenti.

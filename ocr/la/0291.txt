@@ -29,7 +29,7 @@ Dall'altra sponda vanno verso il monte.
 
 Chi eran costoro? E per quale reità così puniti? Erano i
 seduttori di donne, nè il Poeta nomina alcuna persona di
-Chiesa. E primo, tra gli altri, l'Alighieri vede Venedico Çac-
+Chiesa. E primo, tra gli altri, l'Alighieri vede Venedico {{Çac-|Cac-}}
 cianimici da Bologna, reo dell'infamia, che il Serravalle, come
 la storia, spiega abbastanza. Il secondo è un nobile di Lucca,
 Alessio Interminelli che grida,

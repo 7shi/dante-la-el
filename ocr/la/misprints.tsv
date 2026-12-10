@@ -6,6 +6,7 @@ page	line	printed	fixed	applied	source	note
 0027	13	marzo	maggio	yes	edition	Editors' preface; 0026 has `sessione IX, del 13 maggio 1415`; found by the read-through.
 0027	33	16 gennaio	6 gennaio	yes	edition	Editors' preface; the paragraph before has `il 6 gennaio dell'anno seguente`; found by the read-through.
 0034	24	seconda	terza	yes	page	Editors' preface; the third hand writes to the end of the Purgatorio (0034, line 5); found by the read-through.
+0036	48	L'altra	« L'altra	yes	page	Editors' preface; the opening guillemet not printed, as the other readings of the list have it; found by the en translation.
 0037	26	1417	1447	yes	edition	Editors' preface; Eugene IV died in 1447; found by the read-through.
 0041	36	Ritlettendo	Riflettendo	yes	edition	Editors' preface; a `t`, without the hook of an `f`; found by the read-through.
 0045	60	moto	motu	yes	edition	Document; found by the read-through.
@@ -146,7 +147,9 @@ page	line	printed	fixed	applied	source	note
 0272	60	assen-	asse-	yes	page	Not a word (`assen-` / `ctat`; the Latin verse `se assectat`); found by the read-through.
 0273	11	scoppiano	scoppiava	yes	page	Italian verse XVII (the Latin `exibat dolor`, `oculus`); found by the read-through.
 0274	108	veluit	voluit	yes	edition	Found by check 2.
+0279	41	curro.	curro,	yes	edition	Essay, a verse quotation; a period inside the sentence (the verse on 0274 `curro (1),`); found by the en translation.
 0279	68	realta	realtà	yes	edition	Essay; no accent visible; found by the read-through.
+0291	32	Çac-	Cac-	yes	edition	Essay; `Caccianimici` on 0281 and 0285; found by the en translation.
 0295	70	st	est	yes	edition	Commentary; the `e` not printed; found by check 2.
 0299	31	Virgllio	Virgilio	yes	edition	Footnote; `l` for `i`; found by check 2.
 0301	55	ibis	ibi	yes	edition	Commentary; found by the read-through.
@@ -210,6 +213,7 @@ page	line	printed	fixed	applied	source	note
 0451	3	si	sì	yes	edition	Essay; no accent visible; found by the read-through.
 0451	27	restera	resterà	yes	edition	Essay; no accent visible; found by the read-through.
 0451	32	si	sì	yes	edition	Essay, a verse quoted; no accent visible; found by the read-through.
+0451	35	Tambernicch.	Tambernicch,	yes	edition	Essay, a verse quotation; a period inside the sentence (the verse on 0445 `Tambernichi (6)` goes on); found by the en translation.
 0451	93	cosi	così	yes	edition	Essay; no accent visible; found by the read-through.
 0455	31	ricinus	vicinus	yes	page	Latin verse runover; an italic `r` for `v`.
 0458	5	cho	con	yes	page	Italian verse XXXIII; found by the read-through.
@@ -272,6 +276,7 @@ page	line	printed	fixed	applied	source	note
 0594	6	L'ymagine	L'ymagini	yes	page	Italian verse X (the Latin `Ymagines`); found by the read-through.
 0596	57	sublimita	sublimità	yes	edition	Essay; no accent visible; found by the read-through.
 0596	71	d'intellettualita	d'intellettualità	yes	edition	Essay; no accent visible; found by the read-through.
+0596	85	vaghi.	vaghi,	yes	edition	Essay, a verse quotation; a period inside the sentence (`Volgendosi ver lui` follows); found by the en translation.
 0599	21	veuce	vence	yes	edition	Gloss of `s'adona`; `u` for `n`; found by the read-through.
 0605	14	Selvani	Salvani	yes	page	Italian verse 41; found by the verse reading.
 0605	37	ecplanas	explanas	yes	page	Latin verse 40, runover; found by the read-through.
@@ -306,6 +311,7 @@ page	line	printed	fixed	applied	source	note
 0637	97	exselamando	exclamando	yes	edition	Commentary; found by the read-through.
 0639	27	Farentia	Faventia	yes	page	Latin verse (Italian `Faenza`); an italic `r` for `v`, unlike the `v` of `parve` below; found by the verse reading.
 0639	47	vir	vir-	yes	edition	Commentary; no hyphen printed at the line end (`texts/la` joins it: `HYPHEN_MISSING` in `convert_la.py`); found by the read-through.
+0640	21	(3)	(4)	yes	page	Gloss number; the verse mark is (4), and (3) comes just before; found by the en translation.
 0640	52	qued	quod	yes	edition	Commentary; the third letter has no visible bar (`qucd` or `qued`); found by check 2; found again by the read-through.
 0641	16	suo	sua	yes	page	Italian verse XIV (the Latin `sua metam`); found by the read-through.
 0643	68	liberta	libertà	yes	edition	Essay; no accent visible; found by the read-through.
@@ -317,6 +323,7 @@ page	line	printed	fixed	applied	source	note
 0656	29	sara	sarà	yes	edition	Essay (`e vi sara` / `perdonato`); no accent visible; found by the read-through.
 0660	20	quelle	quella	yes	page	Italian verse XVI (the Latin `illa`); found by the read-through.
 0664	101	plicare	plificare	yes	edition	Commentary (`bene exem-` / `plicare`, for `exemplificare`); found by the read-through.
+0665	28	(3)	(13)	yes	page	Gloss number; the verse mark is (13), after (12); a gap where the 1 dropped; found by the en translation.
 0666	72	Couradus	Conradus	yes	edition	Commentary; `u` for `n`; found by the read-through.
 0668	1	LIBERTA	LIBERTÀ	yes	edition	Essay title; no accent visible; found by the read-through.
 0669	16	co	eo	yes	edition	Commentary; `c` for `e`; found by the read-through.
@@ -386,6 +393,7 @@ page	line	printed	fixed	applied	source	note
 0761	68	si	sì	yes	edition	Essay; no accents visible; found by the read-through.
 0762	5	splendito	splendido	yes	edition	Essay; `t` for `d`; found by check 2; found again by the read-through.
 0762	26	verginita	verginità	yes	edition	Essay; no accent visible; found by the read-through.
+0762	35	verginita	verginità	yes	page	Essay; no accent visible, as line 26; found by the en translation.
 0764	18	volca	volea	yes	page	Commentary quoting the Italian verse 1 (`volea`); an italic `c` without the eye; found again by the read-through.
 0764	37	venute	venuti	yes	page	Essay, a verse quoted (the verse `venuti`); found by the read-through.
 0765	42	Comsumpsit	Consumpsit	yes	page	Latin verse; found by the read-through.
@@ -572,6 +580,7 @@ page	line	printed	fixed	applied	source	note
 1008	34	delia	della	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1008	67	di	dì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1008	79	puo	può	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
+1008	81	quali,corrispondono	quali corrispondono	yes	edition	Essay; a stray point below the line, no space; found by the en translation.
 1008	82	pero	però	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1008	88	piu	più	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1011	61	iuria	iura	yes	edition	Commentary; found by the read-through.
@@ -622,6 +631,7 @@ page	line	printed	fixed	applied	source	note
 1071	12	Chel	Che	yes	page	Italian verse XVI 146 (the Latin `Que`); found by the read-through.
 1072	23	Si	Sì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1072	40	alia	alla	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
+1072	70	'ci	ci	yes	edition	Essay; a stray apostrophe; found by the en translation.
 1072	84	Cosi	Così	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1072	109	si	sì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.
 1072	111	Si	Sì	yes	edition	Essay; no accent visible; `li` for `ll`; found by the read-through.

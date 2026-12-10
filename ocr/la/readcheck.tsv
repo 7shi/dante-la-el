@@ -11,7 +11,10 @@ page	line	form	decision	note
 0026	39	1399	misprint	1394 expected
 0027	13	marzo	misprint	maggio expected
 0027	33	16	misprint	6 expected
+0030	44	Tudomànyos	misread	Tudományos in the OCR, and *Ungherese, …* in italics; the image has à, and Ungherese in roman; fixed
+0032	7	e	misread	in italics in the OCR; roman between the two italic quotations in the image; fixed
 0034	24	seconda	misprint	terza expected (the third hand writes to the end of the Purgatorio)
+0036	48	L'altra	misprint	« L'altra; the opening guillemet not printed
 0037	26	1417	misprint	1447 expected (Eugene IV)
 0038	34	*Preàmbula*	printed	accent printed; editors' Italian
 0040	36	rispondente	printed	rispondenti expected; the sense allows it
@@ -458,6 +461,7 @@ page	line	form	decision	note
 0205	21	qui	printed	quam expected
 0205	34	viam,	printed	vitam expected
 0205	42	admodum	printed	ammodo expected; the lemma as printed
+0206	74	Teologia	misread	*Teologia, … Theologiam*; in the OCR; Teologia in roman and a colon in the image; fixed
 0208	10	disconscesa,	misprint	discoscesa
 0208	14	discesa,	printed	the manuscript's reading, kept against the Latin (was misprint: distesa (the Latin distensa))
 0208	58	lucus,	misprint	already in Suspected misprints
@@ -574,6 +578,7 @@ page	line	form	decision	note
 0276	40	admodum:	printed	ammodo expected
 0276	86	Est	printed	Es expected
 0277	12	discendo,	printed	the print reads as Italian, kept (was misprint: discende (the Latin descendit))
+0279	41	curro.	misprint	curro,; a period inside the verse quotation
 0279	68	realta	misprint	realtà; no accent visible
 0282	8	ferrignus,	printed	ferrigni expected; Serravalle's Latin
 0282	44	latior	printed	the sense unclear; as printed
@@ -598,6 +603,7 @@ page	line	form	decision	note
 0290	57	acto	printed	actu expected
 0290	82	Tahys	printed	Serravalle's name
 0291	32	Çac-	printed	cedilla printed
+0291	32	Çac-	misprint	Cac-; Caccianimici on 0281 and 0285
 0295	53	propheta,	printed	a propheta expected
 0295	58	Zeizi	printed	as printed
 0295	70	id	misprint	already in Suspected misprints
@@ -1004,6 +1010,7 @@ page	line	form	decision	note
 0451	3	si	misprint	sì ... e sì; no accent visible
 0451	27	restera	misprint	resterà; no accent visible
 0451	32	si	misprint	sì; no accent visible
+0451	35	Tambernicch.	misprint	Tambernicch,; a period inside the verse quotation
 0451	93	cosi	misprint	così; no accent visible
 0454	24	Que fructificent	printed	Serravalle's Latin
 0454	41	faceano	printed	Italian lemma in the commentary
@@ -1030,6 +1037,11 @@ page	line	form	decision	note
 0459	10	Riempien	printed	the edition's Italian reading
 0459	29	reperit	printed	Serravalle's Latin
 0459	46	viso	printed	Serravalle's Latin
+0459	50	congielano	misread	congelano in the OCR; fixed
+0459	50	degl'ochi	misread	degl'occhi in the OCR; fixed
+0459	50	niente di meno.	misread	(8) si. in the OCR; fixed
+0459	50	o Virgilio.	misread	(9) Virgilio. in the OCR; fixed
+0459	50	gicta	misread	glcta in the OCR; fixed
 0459	54	suppini,	printed	Serravalle's Latin
 0459	58	mictunt	printed	Serravalle's Latin
 0459	61	stalli;	printed	de cri-/stalli; Serravalle's Latin
@@ -1041,6 +1053,7 @@ page	line	form	decision	note
 0460	109	morsum	printed	Serravalle's Latin
 0461	34	citernam;	misprint	already listed
 0462	23	solum,	printed	Serravalle's Latin
+0463	21	Ruggiero	misread	Ruggiero. in the OCR; no period in the image; fixed
 0464	14	cosi	misprint	così; no accent visible
 0464	29	Cosi	misprint	Così; no accent visible
 0465	20	sex	printed	Serravalle's Latin
@@ -1285,6 +1298,7 @@ page	line	form	decision	note
 0563	28	cantant,	printed	Serravalle's Latin
 0563	72	de Montisferrati,	printed	Serravalle's Latin
 0563	90	infra istos	printed	Serravalle's Latin
+0564	4	Berti	misread	*Berti, Della Dottrina* in the OCR; Berti in roman in the image; fixed
 0564	35	il di tien	misprint	dì; no accent visible
 0564	57	volontà	misread	was volonta; the accent is visible
 0566	5	e'dolci	printed	the print reads as Italian, kept (was misprint: a' dolci; the Latin dulcibus amicis)
@@ -1396,6 +1410,7 @@ page	line	form	decision	note
 0596	56	ciò	misread	was cio
 0596	57	sublimita	misprint	for sublimità; no accent visible
 0596	71	d'intellettualita	misprint	for d'intellettualità; no accent visible
+0596	85	vaghi.	misprint	vaghi,; a period inside the verse quotation
 0598	37	Auscultando	printed	Italian lemma in the commentary
 0598	74	tribulatione,	printed	retributione expected by the reader
 0599	8	buon voler	printed	the manuscript's reading, kept against the Latin (was misprint: voler; the Latin de suo velle)
@@ -1516,6 +1531,7 @@ page	line	form	decision	note
 0639	47	vir	misprint	vir/tuosus, no hyphen printed
 0639	51	ori[r]etur	misread	was ori’retur
 0639	97	illum	printed	the commentary
+0640	21	(3)	misprint	(4); the verse mark
 0640	37	visum	printed	Latin verse; fuit is there
 0640	52	qued	misprint	for quod
 0640	68	semite	printed	the commentary
@@ -1577,6 +1593,7 @@ page	line	form	decision	note
 0664	35	alto	printed	Latin verse (Italian lieto)
 0664	48	pravus	printed	the commentary
 0664	101	plicare.	misprint	exem-/plicare for exemplificare
+0665	28	(3)	misprint	(13); the verse mark
 0665	76	omnibus.	printed	the commentary
 0665	101	imita-	printed	the commentary
 0666	72	Couradus	misprint	for Conradus
@@ -1880,6 +1897,7 @@ page	line	form	decision	note
 0761	68	si	misprint	for sì; no accent visible
 0762	5	splendito	misprint	for splendido
 0762	26	verginita.	misprint	for verginità; no accent visible
+0762	35	verginita	misprint	verginità, as line 26
 0763	61	Elice	printed	the commentary
 0764	18	volca	misprint	lemma, for volea (the verse); an italic c for e
 0764	37	venute	misprint	essay, the verse quoted; for venuti
@@ -2295,6 +2313,7 @@ page	line	form	decision	note
 0901	52	cosi	misprint	for così; no accent visible; the essay
 0901	56	cosi	misprint	for così; no accent visible; the essay
 0901	95	di	misprint	ogni di for dì; no accent visible; the essay
+0902	18	e	misread	*e Della …* in the OCR; e in roman in the image; fixed
 0902	30	Trinita	misprint	for Trinità; no accent visible; the essay
 0903	18	ferendo	printed	the commentary
 0903	44	eorum	printed	the commentary
@@ -2615,6 +2634,7 @@ page	line	form	decision	note
 1008	34	delia	misprint	Essay; li for ll printed
 1008	67	di	misprint	Essay; dì expected; no accent visible
 1008	79	puo	misprint	Essay; no accent visible
+1008	81	quali,corrispondono	misprint	quali corrispondono; a stray point
 1008	82	pero	misprint	Essay; no accent visible
 1008	88	piu	misprint	Essay; no accent visible
 1011	61	iuria	misprint	Commentary; non-word for iura
@@ -2705,6 +2725,7 @@ page	line	form	decision	note
 1071	79	istum	printed	Serravalle's grammar
 1072	23	Si	misprint	Essay; no accent visible
 1072	40	alia	misprint	Essay; li for ll
+1072	70	'ci	misprint	ci; a stray apostrophe
 1072	84	Cosi	misprint	Essay; no accent visible
 1072	109	si	misprint	Essay; no accent visible
 1072	111	Si	misprint	Essay; no accent visible

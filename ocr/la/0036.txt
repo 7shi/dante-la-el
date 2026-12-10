@@ -45,5 +45,5 @@ Al canto terzo verso 51: « Non *ragioniam* di lor, ma guarda e passa. » Essi: 
 Al verso 114: « *Rende* alla terra tutte le sue spoglie, » essi: « *Vede* alla terra etc. »
 Al canto quarto verso 67: « Non era *lungi* ancor la nostra via. » Essi: « Non era *lunga*, etc. »
 Al verso 95: « Di *quel signor* dell'altissimo canto. » Essi: « Di *quei signor*, etc. »
-Al canto quinto verso 63: « *Poi* è Cleopatra lussuriosa. » Essi: L'altra è, etc. »
+Al canto quinto verso 63: « *Poi* è Cleopatra lussuriosa. » Essi: {{L'altra|« L'altra}} è, etc. »
 Al verso 66: « Che *con* amore alfine combatteo. » Essi: « Che *per* amore, etc. »

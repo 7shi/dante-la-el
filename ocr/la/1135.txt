@@ -106,4 +106,5 @@ locum quantum ad totum, partes eorum mutant locum;
 sed prima spera, nec {{quod ad|quoad}} se totam, nec quoad aliquam
 eius partem, mutat locum, quia est omnino immobilis);
 quia non est in loco, nec impolat se, idest non volvitur
+
 136

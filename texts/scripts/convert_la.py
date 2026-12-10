@@ -262,6 +262,14 @@ def text_of(n):
     return fixed((SRC / f"{n:04d}.txt").read_text(encoding="utf-8")).replace("’", "'")
 
 
+def drop_signature(lines):
+    """The lines without the signature mark at the foot: a number alone (`24`, `154*`, Roman
+    `III` in the front matter) after a blank line."""
+    if len(lines) >= 2 and re.fullmatch(r"\d+\*?|[IVXL]+", lines[-1].strip()) and not lines[-2].strip():
+        return lines[:-2]
+    return lines
+
+
 def marker(n, printed=True):
     p = n - OFFSET
     return f"<!-- p. {p if printed else f'[{p}]'} ({n:04d}) -->"
@@ -367,10 +375,7 @@ def read_page(n, errors):
         # an essay title printed on two lines (0303, 0324)
         while lines and re.fullmatch(r"[A-ZÀ-Ý' .,]+", lines[0].strip()) and len(lines[0]) > 4:
             title += " " + lines.pop(0).strip()
-    # signature mark: a number alone at the foot, after a blank line
-    if len(lines) >= 2 and re.fullmatch(r"\d+", lines[-1].strip()) and not lines[-2].strip():
-        lines = lines[:-2]
-    return number, title, lines
+    return number, title, drop_signature(lines)
 
 
 def split_verse(n, bs, errors):
@@ -621,7 +626,7 @@ def convert_front(scans, head, errors):
     parts = []
     carry = None
     for n in scans:
-        lines = text_of(n).rstrip("\n").split("\n")
+        lines = drop_signature(text_of(n).rstrip("\n").split("\n"))
         number = lines.pop(0) if re.fullmatch(r"[IVXLC]+|\d+", lines[0]) else None
         if number and number not in (roman(n - ROMAN_OFFSET), str(n - OFFSET)):
             errors.append(f"{n:04d}: page number {number}")
