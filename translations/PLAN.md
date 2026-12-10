@@ -153,7 +153,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
 
 1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files):
    the verse from `verse/en/la-la/` (now checked); the prose translated anew from the prose
-   alone, in smaller units, checked, and put together with the verse; then `translations/en/la/` → `translations/ja/la/`, which waits for the line-by-line Japanese of the Latin and the Italian in `commentary/ja-la-la/` and `commentary/ja-la-it/` to be finished for all three canticles. Unify on landing:
+   alone, in smaller units, checked, and put together with the verse; then `translations/en/la/` → `translations/ja/la/`, which takes its verse from the line-by-line Japanese of the Latin in `verse/ja/la-la/` (with that of the Italian in `verse/ja/la-it/`), now finished for all three canticles. Unify on landing:
    三行連 (not 三行詩), half-width `(1)` markers, `# 煉獄篇` for *Purgatorium*, one rendering
    of *Preambula* (`007`, `042`) distinct from *Notizie Preliminari* (`003`).
 2. `translations/README.md` (structure, excluded files, usage).

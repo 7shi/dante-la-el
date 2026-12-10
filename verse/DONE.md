@@ -24,3 +24,7 @@ In short:
 2. `en-la-it/`: done for all three canticles at once (`make generate LANG=en SOURCE=la-it`, `check-quotes`, four rounds of `check-lines`: 463, 89, 73, and 23 issues).
 
 The 2026-11-29 fix of Purgatorio 33, line 47 (`e metti` marked again as `e {{metti|men ti}}`, see [ocr/la/DONE.md](../ocr/la/DONE.md)) changed the Italian after the fourth round; the English was changed with it by hand (`and persuades you less`).
+
+## ja/la-la and ja/la-it
+
+Literal Japanese translations of Serravalle's Latin (`ja/la-la/`) and of the Italian printed with it (`ja/la-it/`), one line per line of the source, for all three canticles (14,233 lines in each language), for `translations/ja/la/`, which takes its verse from `ja/la-la/` as `translations/en/la/` takes it from `en/la-la/`. They were translated directly from the sources, line by line, with `en/la-la/` and `en/la-it/` (as corrected in the review of `grammar/la/`) for reference, the meaning of the source put first. They use no quote marks, brackets, or dashes; parentheses stand only where the source has them, as the full-width `（…）`. Their line counts match the sources in every canto, and the parentheses and the lines left as in the source (Inferno 7, line 1, and 31, line 67) were checked against them. A check of the lines much shorter than their English found one line left out in part, Inferno 34, line 113 (*opposito* and *contrapositum*, ‘set opposite’, not rendered in either language), which was corrected in both before the files were added here (2026-12-10).
