@@ -169,7 +169,7 @@ When he was directly at the foot of the bridge, that is, near the bridge, he rai
 
 <!-- verse 45-47 -->
 
-(1) I mean, I am. — (2) persuasions. — (3) father and son. — (4) head. — (5) neck. — (6) which is in. — (7) var. *s' osserva*. — (8) my sin.
+(1) I mean, I am. — (2) persuasions. — (3) father and son. — (4) head. — (5) neck. — (6) which is in. — (7) var. *s' observa*. — (8) my sin.
 
 And to the end that thou mayest bear news of me, know that I am Bertran de Born, he who gave to King John evil persuasions, that is, evil counsels. *Conforti*: that is, persuasions.
 
