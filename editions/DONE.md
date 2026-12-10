@@ -2,6 +2,8 @@
 
 The items of [PLAN.md](PLAN.md) that are done.
 
+The line-by-line translations and their scripts named below under `commentary/` (`commentary/el-grc/`, `commentary/en-la-la/`, `commentary/scripts/`, and the like) have been in [`verse/`](../verse/) since 2026-12-10 (`verse/el/grc/`, `verse/en/la-la/`, `verse/scripts/`); the records keep the old paths.
+
 ## After the rebase onto main (903e1f18)
 
 The rebase added the leaf of Oelsner's Inferno with pp. 385–386 (canto XXXIV: the English of lines 19–51 and the Italian of lines 52–84), and corrected three misprints of Oelsner's Italian.

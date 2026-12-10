@@ -18,7 +18,7 @@ disposition rules are documented in [`GUIDE.md`](GUIDE.md); completed work is re
 - **Next / In progress**: `la` (Serravalle Latin edition, 110 files), following the two-stage workflow
   in [`GUIDE.md`](GUIDE.md) Step 6. Trial completed (`006-epistola.md`, `008-inferno-canto-01.md`);
   the delegated draft of the other 108 files was not landed (see [`la` delegation
-  result](#la-delegation-result)): the verse has gone through `commentary/en-la-la/`, now
+  result](#la-delegation-result)): the verse has gone through `verse/en/la-la/`, now
   checked (2026-11-28), and the prose is to be delegated again in smaller units.
 
 ## Project-specific conventions
@@ -32,7 +32,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   explicit exception of `texts/en-{oelsner,purgatorio,paradiso}/PROPER_NAMES.tsv`); on
   `la` (from `main` at `8e162c88`, 2026-11-26, merged 2026-11-28), `commentary/` and
   `translations/`. The rest of `la` is done on `main`, with no branch (its verse goes
-  through `commentary/en-la-la/` first). Everything to fix in `ocr/` or `texts/` is still
+  through `verse/en/la-la/` first). Everything to fix in `ocr/` or `texts/` is still
   recorded in [`for-main.tsv`](for-main.tsv) and applied together (step 4 below).
 - **What is translated**: prefaces, essays, arguments, and notes (plus English prose and
   verse glosses for the English volumes, now complete), and translations of the Greek
@@ -129,7 +129,7 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   line count, with English about as long as the Latin line for line; but words are moved
   between the lines of a tercet (often in Japanese), and in `039` the English tercet numbers
   skip 22 while the Japanese text is shifted.
-- **Decision**: the verse is checked line by line in `commentary/en-la-la/` first (see
+- **Decision**: the verse is checked line by line in `verse/en/la-la/` first (see
   [commentary/DONE.md](../commentary/DONE.md)), and the verse of `translations/en/la/` is
   taken from it as it is: the Latin tercets have no gloss markers (`(1)` stands in the
   Italian only, as in the trial `008`), so none are added. The prose (summaries, commentary,
@@ -146,13 +146,13 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   input (structure, then the paragraphs short for their source, repeated, or, in English,
   with fewer italic spans). The parts are delegated to agy, English first and then Japanese
   from the source, part by part. Still to be written: putting a file together from its parts
-  and the verse of `commentary/en-la-la/`, without gloss markers, before
+  and the verse of `verse/en/la-la/`, without gloss markers, before
   `pages.py finish`.
 
 ## Remaining steps
 
 1. `la` (Latin front/back matter, verse-translation reading aids, and commentary; 110 files):
-   the verse from `commentary/en-la-la/` (now checked); the prose translated anew from the prose
+   the verse from `verse/en/la-la/` (now checked); the prose translated anew from the prose
    alone, in smaller units, checked, and put together with the verse; then `translations/en/la/` → `translations/ja/la/`, which waits for the line-by-line Japanese of the Latin and the Italian in `commentary/ja-la-la/` and `commentary/ja-la-it/` to be finished for all three canticles. Unify on landing:
    三行連 (not 三行詩), half-width `(1)` markers, `# 煉獄篇` for *Purgatorium*, one rendering
    of *Preambula* (`007`, `042`) distinct from *Notizie Preliminari* (`003`).

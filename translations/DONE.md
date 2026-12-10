@@ -2,6 +2,8 @@
 
 The record of completed work ([PLAN.md](PLAN.md)).
 
+The line-by-line translations and their scripts named below under `commentary/` (`commentary/el-grc/`, `commentary/en-la-la/`, `commentary/scripts/`, and the like) have been in [`verse/`](../verse/) since 2026-12-10 (`verse/el/grc/`, `verse/en/la-la/`, `verse/scripts/`); the records keep the old paths.
+
 ## Setup (`GUIDE.md`, `pages.py`, `joins.tsv`, `PROPER_NAMES`)
 
 - [`GUIDE.md`](GUIDE.md): reusable post-OCR translation guide (principles, 8-step workflow, batch review checklist, issue dispositions, and two-stage classical-language workflow; cf. [`ocr/GUIDE.md`](../ocr/GUIDE.md)).

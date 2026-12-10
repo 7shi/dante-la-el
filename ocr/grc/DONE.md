@@ -2,6 +2,8 @@
 
 The record of the check of `ocr/grc` planned in [PLAN.md](PLAN.md), step by step.
 
+The line-by-line translations and their scripts named below under `commentary/` (`commentary/el-grc/`, `commentary/en-la-la/`, `commentary/scripts/`, and the like) have been in [`verse/`](../../verse/) since 2026-12-10 (`verse/el/grc/`, `verse/en/la-la/`, `verse/scripts/`); the records keep the old paths.
+
 ## Step 0: setup (2026-11-10)
 
 - **Tables**: [misprints.tsv](misprints.tsv) (`page line printed fixed applied source

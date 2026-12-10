@@ -1,0 +1,12 @@
+# Plan
+
+The commentaries of `el/`, `eo/`, and `en/` are done for all three canticles (see [DONE.md](DONE.md)); no more are planned. A new commentary is written after its translation in [`verse/`](../verse/) (see [README.md](README.md)), whose plan is in [verse/PLAN.md](../verse/PLAN.md).
+
+## On hold
+
+- **The new order of generation** (the translation made first in `verse/`, then `scripts/generate.py` writing the commentary that quotes it) has not been tried with the model. No commentary is planned for now, so it is held (the user, 2026-12-10) until a language is wanted; it is then tried on that language first, and the scripts are fixed as needed.
+
+## Open
+
+- **Whether the commentaries are published**: they are made by the model with no printed source, so whether they are published as HTML is open (see [grammar/PLAN.md](../grammar/PLAN.md)).
+- **`en/`**: the English commentaries, with the translation of `verse/en/it/`, were made while the Temple Classics gave no English beyond the Inferno. With the printed English of the Purgatorio and the Paradiso (`texts/en-purgatorio/`, `texts/en-paradiso/`) they are no longer needed for that, but they are kept, as they cost much to generate; how they are to be used is open.

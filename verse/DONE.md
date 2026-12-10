@@ -2,6 +2,8 @@
 
 The translations of [PLAN.md](PLAN.md) that are done.
 
+These records were written in `commentary/` and keep its paths: `en-grc/`, `en-la-la/`, and `en-la-it/` are now `en/grc/`, `en/la-la/`, and `en/la-it/`, and the scripts are in `scripts/` of this directory (moved 2026-12-10; see [commentary/DONE.md](../commentary/DONE.md#the-split-into-verse)). The translations of the Italian (`el/it/`, `eo/it/`, `en/it/`) were made with the commentaries; see that file.
+
 ## en-grc
 
 A literal English translation of Musurus's Greek, one line per line of the Greek. The English of `translations/en/grc/` is made first, since there the translation is made together with its layout; `en-grc/` has been converted from it, checked with `check-quotes` and `check-lines` (four rounds over the Inferno: 285, 61, and 26 lines fixed, the last round leaving only issues rejected or with no fix), and the fixes reflected in `translations/en/grc/` (see [README.md](README.md)). It is done; `en-la-la/` is made the same way (see below).

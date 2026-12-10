@@ -61,7 +61,7 @@ Collects the differences between the editions of the Inferno, as material for th
 
 The judgments made by hand on its output, and the tables rendered from them by `scripts/render_editions.py`, are described under [How they are made](#how-they-are-made).
 
-`../commentary/scripts/source.py` reads the editions printed with an English translation passage by passage: Carlyle's edition one page at a time (the verse of the page and the English prose above it, which is cut where the page ends, often in mid-sentence, so that it may run a clause or a few lines ahead of the verse or behind it), Oelsner's one spread at a time (the Italian of an even page and the English of the odd page facing it, which renders the tercets that begin on the even page).
+`../verse/scripts/source.py` reads the editions printed with an English translation passage by passage: Carlyle's edition one page at a time (the verse of the page and the English prose above it, which is cut where the page ends, often in mid-sentence, so that it may run a clause or a few lines ahead of the verse or behind it), Oelsner's one spread at a time (the Italian of an even page and the English of the odd page facing it, which renders the tercets that begin on the even page).
 
 ## scripts/align_carlyle.py
 

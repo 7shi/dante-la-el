@@ -123,9 +123,9 @@ its page and gets its row in `misprints.tsv` at once.
   facts) are still to be reviewed on this rule. Among them are the marks of the Latin
   verse whose fix rests on the Italian alone, with no support from the commentary (0085,
   0113, 0227, 0530, 0606, 0615, 0639, 0744, 0810, 0816); a change there changes
-  `commentary/en-la-la/` and `translations/en/la/` as well. Held (the user, 2026-11-29)
+  `verse/en/la-la/` and `translations/en/la/` as well. Held (the user, 2026-11-29)
   until the `la` translation of `translations/` is done, since a reverted mark changes the
-  source lines of `commentary/en-la-la/` and `commentary/en-la-it/`.
+  source lines of `verse/en/la-la/` and `verse/en/la-it/`.
 
 ## Standing rules
 
