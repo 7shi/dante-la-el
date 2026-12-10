@@ -54,7 +54,7 @@ from dante_corpus import ref
 TEXTS_DIR = Path(__file__).resolve().parents[2] / "texts"
 GRC_DIR = TEXTS_DIR / "grc"
 LA_DIR = TEXTS_DIR / "la"
-EN_GRC_DIR = Path(__file__).resolve().parents[2] / "translations" / "en" / "grc"
+VERSE_DIR = Path(__file__).resolve().parents[1]
 CARLYLE_DIR = TEXTS_DIR / "en"
 # The Temple Classics volumes, per source: the same layout in all three
 OELSNER_DIRS = {source: TEXTS_DIR / source
@@ -156,10 +156,9 @@ END_MARKS = ("ΤΕΛΟΣ.", "THE END.", "完。")
 
 
 def grc_lines(canto: int, folder: Path = GRC_DIR) -> list[Line]:
-    """The verse of one canto of texts/grc (or its line-for-line translation in
-    translations/en/grc or translations/ja/grc): everything after the heading
-    and the argument, without the page comments, the line-end backslashes, and
-    the line numbers."""
+    """The verse of one canto of texts/grc (or of a file in its layout):
+    everything after the heading and the argument, without the page comments,
+    the line-end backslashes, and the line numbers."""
     (path,) = folder.glob(f"*-canto-{canto:02d}.md")
     lines: list[Line] = []
     heading = argument = False
@@ -199,7 +198,15 @@ def la_lines(canticle: str, canto: int, language: str) -> list[Line]:
     last ending with `\\`; the Italian tercet comes first, then the Latin
     with the same number. Page comments, numbers, indents, line-end
     backslashes, and (in the Italian) gloss markers are left out."""
+    return [line for tercet in la_tercets(canticle, canto, language) for line in tercet]
+
+
+def la_tercets(canticle: str, canto: int, language: str) -> list[list[Line]]:
+    """The verse of one canto of texts/la in one language, tercet by tercet
+    (tercet n is item n - 1; the lines numbered through the canto, as
+    la_lines)."""
     (path,) = LA_DIR.glob(f"*-{canticle}-canto-{canto:02d}.md")
+    tercet_list: list[list[Line]] = []
     lines: list[Line] = []
     seen: dict[int, int] = {}  # how many times each tercet number was printed
     tercets = 0  # the tercets of the language read so far
@@ -221,6 +228,7 @@ def la_lines(canticle: str, canto: int, language: str) -> list[Line]:
         tercets += 1
         if number != tercets:
             raise ValueError(f"{path}: tercet {tercets} numbered {number}")
+        tercet_list.append([])
         for row in rows:
             text = row.removesuffix("\\").removeprefix("&emsp;")
             if row is rows[0]:
@@ -228,13 +236,15 @@ def la_lines(canticle: str, canto: int, language: str) -> list[Line]:
             if language == "it":
                 text = GLOSS_MARK_RE.sub("", text)
             lines.append(Line(len(lines) + 1, text.strip()))
-    return lines
+            tercet_list[-1].append(lines[-1])
+    return tercet_list
 
 
 def en_grc_lines(canto: int) -> list[Line]:
-    """The English translation of one canto of texts/grc, read from
-    translations/en/grc/."""
-    return grc_lines(canto, EN_GRC_DIR)
+    """The line-by-line English translation of one canto of texts/grc, read
+    from verse/en/grc/ (the verse of translations/en/grc/)."""
+    path = VERSE_DIR / "en" / "grc" / "inferno" / f"{canto:02d}.txt"
+    return [Line(no, text) for no, text in enumerate(path.read_text().splitlines(), 1)]
 
 
 # A comment such as the page marker `<!-- p. 2 (056) -->`

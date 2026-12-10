@@ -55,7 +55,7 @@ converted, so that the whole *Comedy* in this translation can be read and used a
 
 ## Verse
 
-[verse/](verse/) holds line-by-line translations of the verse, one line per line of the source, in `<lang>/<source>/`: the Italian of dante-corpus in Modern Greek, Esperanto, and English (`el/it/`, `eo/it/`, `en/it/`); Musurus's Greek *Inferno* in Modern Greek, English, and Japanese (`el/grc/`, `en/grc/`, `ja/grc/`); and Serravalle's Latin and the Italian printed with it in English and Japanese (`en/la-la/`, `en/la-it/`, `ja/la-la/`, `ja/la-it/`). The commentaries and the translations quote them. See [verse/README.md](verse/README.md).
+[verse/](verse/) holds line-by-line translations of the verse, one line per line of the source, in `<lang>/<source>/`: the Italian of dante-corpus in Modern Greek, Esperanto, and English (`el/it/`, `eo/it/`, `en/it/`); Musurus's Greek *Inferno* in Modern Greek, English, and Japanese (`el/grc/`, `en/grc/`, `ja/grc/`); and Serravalle's Latin and the Italian printed with it in English and Japanese (`en/la-la/`, `en/la-it/`, `ja/la-la/`, `ja/la-it/`). The commentaries and the translations refer to their lines, which are put in when the files are expanded. See [verse/README.md](verse/README.md).
 
 > [!NOTE]
 > The translations are machine-generated and have not been reviewed by translators or scholars.

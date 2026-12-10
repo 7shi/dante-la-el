@@ -32,3 +32,7 @@ Literal Japanese translations of Serravalle's Latin (`ja/la-la/`) and of the Ita
 ## ja/grc
 
 The Japanese of Musurus's Greek, one line per line of the Greek: the verse of `translations/ja/grc/`, which was translated from the Greek with the English of `translations/en/grc/` for reference and followed the `check-lines` fixes of `en-grc`, taken out as it is with `make extract LANG=ja SOURCE=grc` (2026-12-10; 4,720 lines in 34 cantos, the line count of the Greek in every canto). As for `en/grc/`, a fix is made here first and copied into `translations/ja/grc/`; `make check-sync` reports where the two differ, and finds none for `en` and `ja`. Neither `check-quotes` (it writes `「」` instead of the marks of the Greek) nor `check-lines` has been run on it.
+
+## References instead of copies
+
+On 2026-12-10 the copies of these translations in the other directories were replaced by references to their lines: the quote blocks of `commentary/` and `grammar/` (`scripts/quote_refs.py`), and the verse of the cantos of `translations/{en,ja}/grc/` and `translations/{en,ja}/la/` (`translations/scripts/verse_refs.py`). Every file expands back to what it was, except the trial `008` of `translations/{en,ja}/la/`, whose verse is now that of `en/la-la/` and `ja/la-la/`. `scripts/extract_verse.py` and `make extract`, `make check-sync` were removed: there is nothing left to sync.

@@ -34,8 +34,8 @@ letter of the target language, the quote marks still follow the original
 canto has touched its lines; the others are reported and left out. The
 cantos changed are then stale and asked anew on the next run.
 
-Only the .txt files are read; the commentaries (commentary/, grammar/) are
-synced from them afterwards with fix_quote_blocks.py.
+Only the .txt files are read; the commentaries (commentary/, grammar/) and
+translations/ refer to their lines, so they follow without being synced.
 """
 
 import argparse
