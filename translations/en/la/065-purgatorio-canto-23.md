@@ -12,7 +12,7 @@ In this twenty-third canto, which begins: *While my eyes through the leaves*, et
 
 (1) of the aforesaid tree — (2) var. *ficcava io*, Dante — (3) seeking their nests — (4) mine, Virgil — (5) O — (6) assigned.
 
-*While my eyes through the green bough*. *Mentre che gli occhi per la fronde verde*: this is the twenty-third canto of this *Purgatorio*, in which the author continues the subject of gluttony; and it can be divided into four parts. For in the first is set forth and described the punishment and effect of the purgation of the sin of gluttony.
+*While my eyes through the green leaves*. *Mentre che gli occhi per la fronde verde*: this is the twenty-third canto of this *Purgatorio*, in which the author continues the subject of gluttony; and it can be divided into four parts. For in the first is set forth and described the punishment and effect of the purgation of the sin of gluttony.
 
 In the second part, which begins there:
 

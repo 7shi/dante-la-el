@@ -12,7 +12,7 @@ In this thirty-third canto, which begins: *His mouth he lifted from the fierce r
 
 (1) Count Ugolino. — (2) of Archbishop Ruggieri. — (3) gnawed with the teeth. — (4) to speak thus. — (5) O Dante. — (6) I should tell you anew. — (7) which made me despair. — (8) only. — (9) I should tell it with the tongue. — (10) ought, as you promise. — (11) this. — (12) me. — (13) me. — (14) you, Dante.
 
-*La bocca sollevò dal fiero pasto*. *He lifted his mouth from the fierce repast*: this is the thirty-third canto of this *Inferno*, in which the author connects what has been said with what is to be said, and especially the history of those two aforenamed persons, namely Archbishop Ruggieri and Count Ugolino of Pisa, and treats of the third species of traitors and their punishment. Now this canto is divided into four parts. In the first of which he connects what has been said with what is to be said. In the second part, which begins there.
+*La bocca sollevò dal fiero pasto*. *He lifted his mouth from the fierce meal*: this is the thirty-third canto of this *Inferno*, in which the author connects what has been said with what is to be said, and especially the history of those two aforenamed persons, namely Archbishop Ruggieri and Count Ugolino of Pisa, and treats of the third species of traitors and their punishment. Now this canto is divided into four parts. In the first of which he connects what has been said with what is to be said. In the second part, which begins there.
 
 Ay Pisa, vituperio; Ah Pisa, reproach, he cries out against the city of Pisa, setting forth and treating of the third species of traitors, who betrayed their friends and kinsmen at their own table.
 

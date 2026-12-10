@@ -14,7 +14,7 @@ In this seventeenth canto, which begins: *Such as came to Clymene*, etc., the au
 
 In the second part, which begins there:
 
-Not through ambiguities, in which; Non per ambage, in che, that spirit of Lord Cacciaguida answers the author, showing what his fortune, namely the author's, will be.
+Not through riddles, in which; Non per ambage, in che, that spirit of Lord Cacciaguida answers the author, showing what his fortune, namely the author's, will be.
 
 In the third part, which begins there:
 
@@ -52,7 +52,7 @@ Wherefore my will would be content to understand what fortune draws near to me, 
 
 Thus I spoke, namely Dante, to that same light, namely to the soul of Lord Cacciaguida, which had spoken to me before; and as Beatrice willed, was my will, that is, I obeyed.
 
-*Not through ambiguities, in which*. *Non per ambage, in che*: this is the second part of this canto, in which the spirit of Lord Cacciaguida shows the author what his fortune will be. For understanding which, it must be noted that in ancient times, before the Lamb of God, namely Christ, was crucified, the pagans consulted their false gods; and those gave enigmatic answers, which were not understood; and therefore those who sought counsels from such were deceived. Note that ambiguities (*ambages*), properly, are enigmatic words, having diverse and conflicting senses, and the hearers do not know which of those senses is to be held. Now this spirit did not answer the author through such ambiguities, but through clear and well-intelligible words. Not through ambiguities, that is, enigmatic words, in which the foolish folk, that is, the pagan folk, foolish, that is, deceived or stupid, was formerly limed, that is, caught like a bird in birdlime, before the Lamb of God who takes away sins, namely Christ, was slain, but through clear words and with precise speech, answered that paternal love, enclosed, namely in its own light, and apparent by its own smile.
+*Not through riddles, in which*. *Non per ambage, in che*: this is the second part of this canto, in which the spirit of Lord Cacciaguida shows the author what his fortune will be. For understanding which, it must be noted that in ancient times, before the Lamb of God, namely Christ, was crucified, the pagans consulted their false gods; and those gave enigmatic answers, which were not understood; and therefore those who sought counsels from such were deceived. Note that ambiguities (*ambages*), properly, are enigmatic words, having diverse and conflicting senses, and the hearers do not know which of those senses is to be held. Now this spirit did not answer the author through such ambiguities, but through clear and well-intelligible words. Not through ambiguities, that is, enigmatic words, in which the foolish folk, that is, the pagan folk, foolish, that is, deceived or stupid, was formerly limed, that is, caught like a bird in birdlime, before the Lamb of God who takes away sins, namely Christ, was slain, but through clear words and with precise speech, answered that paternal love, enclosed, namely in its own light, and apparent by its own smile.
 
 <!-- p. 1023 (1077) -->
 <!-- first paragraph joined to p. 1022 (1076) -->
