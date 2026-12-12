@@ -5,8 +5,8 @@ and leaving the quote references alone:
 
 - the labels of a form are put in the Japanese order of their terms: gender,
   number, case for a noun or adjective (男性単数主格); voice, mood, tense,
-  person, number (and case) for a verb or a pronoun (能動態直説法完了3人称単数,
-  3人称複数属格);
+  person, gender, number, case for a verb, a participle, or a pronoun
+  (能動態直説法完了3人称単数, 完了男性単数対格, 3人称複数属格);
 - a single ellipsis 「…」 becomes 「……」.
 
 With -n, only the counts are printed.
@@ -25,7 +25,7 @@ TENSE = ["未来完了", "過去完了", "未完了過去", "遠過去", "現在
 PERSON = ["1人称", "2人称", "3人称"]
 
 NOMINAL = [GENDER, NUMBER, CASE]
-VERBAL = [VOICE, MOOD, TENSE, PERSON, NUMBER, CASE]
+VERBAL = [VOICE, MOOD, TENSE, PERSON, GENDER, NUMBER, CASE]
 
 TERM = "|".join(sorted(map(re.escape, GENDER + NUMBER + CASE + VOICE + MOOD + TENSE + PERSON),
                        key=len, reverse=True))

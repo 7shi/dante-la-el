@@ -70,7 +70,7 @@ nominative 主格 / genitive 属格 / dative 与格 / accusative 対格 / ablati
 1st/2nd/3rd person 1人称/2人称/3人称 / singular 単数 / plural 複数 / dual 双数 / masculine 男性 / feminine 女性 / neuter 中性
 indicative 直説法 / subjunctive 接続法 / optative 希求法 / imperative 命令法 / conditional 条件法
 infinitive 不定詞 / participle 分詞 / gerund ジェルンディオ（Latin: 動名詞） / gerundive 動形容詞 / supine 目的分詞
-present 現在 / imperfect 未完了過去 / perfect 完了 / pluperfect 過去完了 / future 未来 / future perfect 未来完了 / aorist アオリスト / passato remoto 遠過去
+present 現在 / imperfect 未完了過去 / perfect 完了 / pluperfect 過去完了 / future 未来 / future perfect 未来完了 / aorist アオリスト / second aorist 第2アオリスト / passato remoto 遠過去
 active 能動態 / passive 受動態 / middle 中動態 / deponent 形式受動態動詞 / reflexive 再帰 / impersonal 非人称
 augment 加音 / reduplication 畳音 / stem 語幹 / ending 語尾 / dictionary form 辞書形
 article 冠詞 / articulated preposition 前置詞と冠詞の結合形 / pronoun 代名詞 / clitic 接語 / enclitic 前接語 / proclitic 後接語 / relative pronoun 関係代名詞 / demonstrative 指示詞 / possessive 所有詞 / particle 小辞 / conjunction 接続詞 / preposition 前置詞 / adverb 副詞 / interjection 間投詞
