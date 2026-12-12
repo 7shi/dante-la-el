@@ -103,3 +103,16 @@ make expand-ja SOURCE=la-la
 The commentaries of `en/` are translated into Japanese section by section (a `##` heading and what follows it), one call each. The script keeps, as they are, the quote references and the English prose written out from `texts/` after a quote of a source printed with a prose translation (in `en/en*` and `en/grc`). A reference takes the Japanese translation of `verse/ja/` where there is one (`verse=en/la-it`, `en/la-la`, and `en/grc` become `ja/la-it`, `ja/la-la`, and `ja/grc`); the Modern Greek of `el-grc` and the references without a translation stay as they are. Only the title of the heading and the bullets and paragraphs are sent, numbered, after the section expanded (and the Japanese translations of its quoted lines, where there are any) as context. The prompt holds a table of the grammatical terms in Japanese and the Japanese forms, from the `PROPER_NAMES.tsv` of `translations/ja/`, of the proper names found in the section.
 
 The answer gives each unit as `[n] translation`. It is kept only if every unit is given once, in Japanese; if every unit keeps the words of the text in italics (`*…*`) and the English quoted in double quotation marks (“…”) as they are, and adds none; and if no gloss is left in single quotation marks (‘…’, which become 「…」). A rejected answer is sent back with its problems to be corrected, up to `--tries` answers in all; if none passes, the canto is left unfinished and the run goes on with the next one (the exit status is then 1). The headings are written by the script (`# 地獄篇 第1歌`, `## 1–12行 — <title>`, `## まとめ — <title>`), and each section is appended to the output as it is done, so an interrupted run resumes after the last section saved. At the end, the calls that had answers rejected are listed, as in `grammar.py`.
+
+## scripts/fix_terms_ja.py
+
+```bash
+uv run scripts/fix_terms_ja.py [-n] PATH...
+```
+
+argument | description | default
+---|---|---
+`PATH` | Markdown files of `ja/`, or directories (searched recursively) | required
+`-n`, `--dry-run` | only print the counts | -
+
+Normalizes the Japanese commentaries in place, outside the words in italics (`*…*`) and the English in double quotation marks (“…”), and leaving the quote references alone. The labels of a form are put in the usual Japanese order of their terms, whatever order the translation gave them: gender, number, case for a noun or adjective (`男性単数主格`); voice, mood, tense, person, and number (with the case of a pronoun last) for a verb or a pronoun (`能動態直説法完了3人称単数`, `3人称複数属格`). A single ellipsis `…` becomes `……`. The prompt of `translate_ja.py` asks for both, and this script makes what was translated before, or against the prompt, follow it.

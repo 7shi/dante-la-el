@@ -87,10 +87,12 @@ The attached section is from a commentary, in English, on the grammar and usage 
 - Give every unit, in order, as `[n] translation`, one line each, and nothing else. Unit [T] is the title of the section: translate it as a short title.
 - Keep the words in italics (`*…*`, the words of the text explained) exactly as they are, with their asterisks; italicize nothing else.
 - Keep the phrases in double quotation marks (“…”, the English of the translation compared) exactly as they are, in English.
-- Translate the glosses in single quotation marks (‘…’) into Japanese, in 「…」, keeping the word order of a word-for-word rendering where the gloss is one.
+- Translate the glosses in single quotation marks (‘…’) into Japanese, in 「」 brackets, keeping the word order of a word-for-word rendering where the gloss is one.
+- In Japanese text, write an ellipsis as 「……」 (two characters), never a single 「…」.
 - Write line numbers as 「4–7行」, 「12行」.
 - Render the grammatical terms as in this table:
 {terms}
+- Order the terms of a form as is usual in Japanese, whatever the English order: gender, number, case for a noun or adjective (「女性単数主格」); voice, mood, tense, then person and number for a verb (「能動態直説法完了3人称単数」).
 {names}
 The section, with its quotes:
 
