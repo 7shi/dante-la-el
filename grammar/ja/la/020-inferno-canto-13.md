@@ -10,7 +10,7 @@
 - *Nexus* は主格の主語であり、名 *Nesso* にセッラヴァッレが用いた形である。イタリア語では主語を助動詞 *era* と分詞 *arrivato* の間に置くが、ラテン語では *pervenerat*（*pervenio* の直説法・過去完了・能動態・3人称単数）の直前に置く。この動詞一語で、過去のある時点よりさらに前の出来事を表す点は同じである。
 - *Quando nos misimus nos* は *quando noi ci mettemmo* に忠実に従っている。*Quando* は直説法を用いる時の節を導く。最初の *nos* は明示された主格の主語であり、二つ目は再帰的に用いられた対格である。こうして、単に行くことを表す動詞を使うのではなく、*Misimus*（*mitto* の直説法・完了・能動態・1人称複数）に再帰代名詞を伴わせて、*mettemmo* とその再帰代名詞の組み合わせを再現している。
 - *Per unum nemus* は *per un bosco* の構成を保つ。*per* は対格を支配し、*unum*（*unus* の中性・対格・単数）は数を強調するのではなく、イタリア語の不定冠詞の役割を果たす。
-- *Quod* は関係代名詞 *che* に対応する。中性・主格・単数で、*nemus* と一致し、*erat signatum* の主語を務める。*A nulla semita* は *da nessun sentier* の構成を保ち、森に印をつける無生物を *a* と奪格で表す。ラテン語では前置詞を伴わない手段の奪格も使える。*Erat signatum* は *era segnato* の語順を保つ。*signatum* は *signo* の完了受動分詞で、*quod* と同じく中性・主格・単数である。ここでは *erat* とともに森の状態を表すが、同じ形の組み合わせで過去完了の受動態も作れる。
+- *Quod* は関係代名詞 *che* に対応する。中性・主格・単数で、*nemus* と一致し、*erat signatum* の主語を務める。*A nulla semita* は *da nessun sentier* の構成を保ち、森に印をつける無生物を *a* と奪格で表す。ラテン語では前置詞を伴わない手段の奪格も使える。*Erat signatum* は *era segnato* の語順を保つ。*signatum* は *signo* の受動態完了分詞で、*quod* と同じく中性・主格・単数である。ここでは *erat* とともに森の状態を表すが、同じ形の組み合わせで過去完了の受動態も作れる。
 
 <!-- quote la-it 4 verse=ja/la-it -->
 
@@ -24,7 +24,7 @@
 <!-- quote la-la 5 verse=ja/la-la -->
 
 - *Non rami pulchri, sed nodosi et retorti* は動詞のない対比とイタリア語の語順を保つ。*Rami*（*ramus* の主格・複数）は綴りまでイタリア語の名詞と同じである。*Pulchri*「美しい」は、*schietti* を「まっすぐな」と直接訳すのではなく、枝に対する好意的な評価として解したものである。
-- *Nodosi*「節くれだった」は *nodolosi* に対応する。*retorti* は *retorqueo* の完了受動分詞を形容詞として用いたもので、*’nvolti* を「後ろへねじ曲がった」と訳している。三つの修飾語はいずれも *rami* と一致して男性・主格・複数である。
+- *Nodosi*「節くれだった」は *nodolosi* に対応する。*retorti* は *retorqueo* の受動態完了分詞を形容詞として用いたもので、*’nvolti* を「後ろへねじ曲がった」と訳している。三つの修飾語はいずれも *rami* と一致して男性・主格・複数である。
 
 <!-- quote la-it 6 verse=ja/la-it -->
 
@@ -38,7 +38,7 @@
 <!-- quote la-la 7-9 verse=ja/la-la -->
 
 - *Non habent*（*habeo* の直説法・現在・能動態・3人称複数）は、目的語と主語のどちらよりも前にある *non àn* の位置を保つ。*Ita ... nec ita* は *sì ... nè sì* を再現するが、*asperos* は比較の後半の *ita* の隣ではなく、*stipites* の隣に置かれる。*Stipites*（*stipes* の対格・複数）が指すのは *sterpi*「藪」ではなく、切り株や木の幹である。*asperos* と *fultos* はともにこれと一致して男性・対格・複数である。
-- *Fultos* は *folti*「密生した」の位置を占め、音も似ている。しかしラテン語の語形としては *fulcio* の完了受動分詞で、「つっかいをされた、支えられた」の意である。「密生した」はイタリア語から読み取れる意味であり、この分詞の通常の意味ではない。
+- *Fultos* は *folti*「密生した」の位置を占め、音も似ている。しかしラテン語の語形としては *fulcio* の受動態完了分詞で、「つっかいをされた、支えられた」の意である。「密生した」はイタリア語から読み取れる意味であり、この分詞の通常の意味ではない。
 - *Ille fere silvestres* は *habent* の後に置かれた主語である。*Ille fere* は *illae ferae*（女性・主格・複数で、両語とも *ae* を *e* と綴る）に当たる。*ille* は *quelle* の指示の働きを保ち、*fere* は「野獣」を意味する名詞である。*Silvestres*（*silvestris* の主格・複数）は *selvaggie* に対応する。
 - *Que odio habent* は *che in odio hanno* の関係節と直説法現在を保つ。*Que* は *quae* に当たり、女性・主格・複数で *fere* を指す。*odio* は成句 *odio habere*「憎む」に用いられる *odium* の与格であるため、ラテン語ではイタリア語の *in* に当たる前置詞を必要としない。
 - *Inter Cecinam et Cornetum loca culta* は、関係節で *habent* の目的語を後方に置く語順を保つ。*Inter* は *et* で結ばれた二つの対格の地名を支配する。*luoghi colti* の前の *e* は *Corneto* の前の *e* と違い、もう一つの接続詞ではなく冠詞である。したがってラテン語では *loca culta*（中性・対格・複数）だけを置き、*colo* の分詞を *loca* に一致させている。

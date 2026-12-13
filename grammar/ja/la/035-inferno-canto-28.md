@@ -291,7 +291,7 @@
 <!-- quote la-la 64-66 verse=ja/la-la -->
 
 - *Unus alter* は *Un altro* の逐語訳である。*alter* は名詞的に用いられて「他の一人」を意味し、*unus* はイタリア語の不定冠詞の働きをする。どちらも男性単数主格であり、この主語に対応する主節の動詞は68行の *aperuit* まで現れない。
-- *Qui perforatam habebat gulam* は *che forat’havea la gola* の語順を保つ。*Qui* は主格で、*habebat*（*habeo* の能動態直説法未完了過去3人称単数）の主語である。*perforatam* は *perforo* の完了受動分詞で、対格の目的語 *gulam* と一致する。この構文が述べるのは喉の状態であり、*habebat* にその目的語と一致する分詞を添えても、ここでは過去完了を表さない。
+- *Qui perforatam habebat gulam* は *che forat’havea la gola* の語順を保つ。*Qui* は主格で、*habebat*（*habeo* の能動態直説法未完了過去3人称単数）の主語である。*perforatam* は *perforo* の受動態完了分詞で、対格の目的語 *gulam* と一致する。この構文が述べるのは喉の状態であり、*habebat* にその目的語と一致する分詞を添えても、ここでは過去完了を表さない。
 - *Et truncum nasum* は *habebat* に二つ目の目的語を加える。イタリア語の *tronco* と同じく、*truncum* は「短く切り落とされた」を意味する形容詞で、ここでは *nasum* と一致する男性単数対格である。*Usque ad* は複数対格の *supercilia*（*supercilium* の複数形）を伴って、どこまで切り落とされたかを示す。これは *infin* に対応するが、*socto* が「下」と指定する点は訳に反映されない。
 - *Et non habebat nisi* は未完了過去を繰り返し、「……しか持っていなかった」という *non havea ma’ch’* の限定を表す。*Unam auriculam solam* は *un* と強調の *sola* の両方を残し、数詞と形容詞はいずれも *auriculam* と同じ女性単数対格である。*Auricula* はもともと *auris* の指小形であるが、ここでは「耳」の意味で用いられる。
 
@@ -299,7 +299,7 @@
 
 <!-- quote la-la 67-68 verse=ja/la-la -->
 
-- *Firmatus* は *firmo* の完了受動分詞で、男性単数主格である。これが受けるのは *unus alter* であって、*habebat* の目的語ではない。イタリア語の *restato* に対応し、「立ち止まって」という動作の結果としての状態を示す。*Ad respicendum* は *a riguardar* を、*ad* と *respicio* の動名詞の対格で訳し、目的を表す。
+- *Firmatus* は *firmo* の受動態完了分詞で、男性単数主格である。これが受けるのは *unus alter* であって、*habebat* の目的語ではない。イタリア語の *restato* に対応し、「立ち止まって」という動作の結果としての状態を示す。*Ad respicendum* は *a riguardar* を、*ad* と *respicio* の動名詞の対格で訳し、目的を表す。
 - *Propter mirum* は *per maravigla* と同じく、見るために立ち止まった理由を示す。*propter* に続く *mirum* は *mirus* の中性単数対格を名詞的に用いたもので、「不思議なもの」あるいは「驚くべきもの」を意味し、驚嘆の感情を表す抽象名詞ではない。
 - *Cum aliis* は直前の分詞句にかかり、*ante alios* は *aperuit* にかかる。したがって、繰り返される *altri* は、まず *cum* の後で複数奪格となり、次に *ante* の後で複数対格となる。*Aperuit*（*aperio* の能動態直説法完了3人称単数）は *aprì* に対応する。その対格の目的語 *cannam* は、イタリア語の *canna* を気管の意味で用いる語法を引き継ぐ。
 

@@ -301,7 +301,7 @@
 <!-- quote la-la 76-78 verse=ja/la-la -->
 
 - *Et ipse ad me* は、発話を表す動詞を明示しない点まで *Et elli a me* に倣っている。*Ipse*（男性単数主格）は人称代名詞「彼」として用いられ、*ad* は対格の *me* を取る。
-- *Honorata fama* は *L’honrata nominanza* を冠詞なしで訳している。*Honorata* は *honoro* の完了受動分詞を形容詞的に用いたもので、*acquirit* の主語 *fama*（女性単数主格）に一致する。イタリア語と同じく、主語とその動詞の間に関係節が入る。
+- *Honorata fama* は *L’honrata nominanza* を冠詞なしで訳している。*Honorata* は *honoro* の受動態完了分詞を形容詞的に用いたもので、*acquirit* の主語 *fama*（女性単数主格）に一致する。イタリア語と同じく、主語とその動詞の間に関係節が入る。
 - *Que de eis sonat superius in tua vita* は *Che di lor suona su, ne la tua vita* のほぼ逐語訳である。*Que*（*quae* に当たる女性単数主格）は *fama* を受け、*sonat*（*sono* の能動態直説法現在3人称単数）の主語となる。*De eis* は *di lor*「彼らについて」に当たり、*de* に *is* の複数奪格を伴う。比較級の副詞 *superius* は *su*「上の方で」に当たる。*In tua vita* では前置詞を残し、単数奪格を伴わせている。
 - *Gratiam acquirit in celo* では、*Gratia acquista in ciel* と同じく、目的語が動詞の前に置かれる。*gratiam* は単数対格、*acquirit* は *acquiro* の能動態直説法現在3人称単数である。*Celo* は *in* の後で場所を表す奪格であり、*caelo* の *ae* に代えて中世の綴り *e* を用いている。
 - *Que sic eos extollit* は、二つ目の *che* を *gratiam* を受ける関係代名詞と解している。*que* は先行詞と同じ女性単数であるが、*extollit*（*extollo* の能動態直説法現在3人称単数）の主語なので主格となる。*Sic* は *sì* に対応し、*eos*（男性複数対格）は *gl’avanza* の *gl’* が直接目的語であることを明示する。
@@ -310,7 +310,7 @@
 
 <!-- quote la-la 79 verse=ja/la-la -->
 
-- *Interim vox fuit per nos audita* は *Intanto voce fu per me udita* の語順を保つ。*Vox* は単数主格であり、*audio* の完了受動分詞 *audita* はこれに一致して女性単数となる。*Fuit*（*sum* の直説法完了3人称単数）は分詞と結びついて受動態完了の働きをし、*fu … udita* に対応する。古典ラテン語なら、ここで用いる助動詞は通常 *est* である。
+- *Interim vox fuit per nos audita* は *Intanto voce fu per me udita* の語順を保つ。*Vox* は単数主格であり、*audio* の受動態完了分詞 *audita* はこれに一致して女性単数となる。*Fuit*（*sum* の直説法完了3人称単数）は分詞と結びついて受動態完了の働きをし、*fu … udita* に対応する。古典ラテン語なら、ここで用いる助動詞は通常 *est* である。
 - *Per nos* は、人である動作主を示すのにイタリア語の *per* を残し、対格を伴わせている。古典ラテン語では通常 *a* または *ab* に奪格を伴わせる。人称は1人称のままであるが、数は異なる。写本の *me*「私」に対し、ラテン語では *nos*「我々」である。
 
 <!-- quote la-it 80 verse=ja/la-it -->

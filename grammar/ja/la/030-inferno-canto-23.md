@@ -526,7 +526,7 @@
 
 - *Tunc vidi ego admirari Virgilium* は *Allor vid’io maraviglar Virgilio* の語順に忠実に従う。*Vidi* は *video* の能動態直説法完了1人称単数であり、明示された主格の *ego* は *io* と同じく動詞の後に置かれる。知覚動詞の後では、*Virgilium* が *admirari* の対格主語である。後者は形式受動態動詞 *admiror* の現在不定詞で、形は受動態だが、意味は「驚嘆する」と能動的である。
 - *Super illo qui* は *sopra colui ch’* の訳である。セッラヴァッレは、その人物を *admirari* の直接目的語とせず、イタリア語の前置詞を保っている。*Super* は奪格の *illo* を支配する。関係代名詞 *qui* はその語を先行詞とし、男性単数である点では一致するが、*erat* の主語であるため主格となる。
-- *Erat extensus in cruce* は *era steso in croce* の語順を保つ。*Extensus* は *extendo* の完了受動分詞で、*qui* と一致する。*erat*（*sum* の直説法未完了過去3人称単数）とともに「引き伸ばされたままでいた」という持続する状態を表すが、同じ形の組合せが受動態過去完了を構成することもある。*In cruce* では *crux* の単数奪格が用いられている。
+- *Erat extensus in cruce* は *era steso in croce* の語順を保つ。*Extensus* は *extendo* の受動態完了分詞で、*qui* と一致する。*erat*（*sum* の直説法未完了過去3人称単数）とともに「引き伸ばされたままでいた」という持続する状態を表すが、同じ形の組合せが受動態過去完了を構成することもある。*In cruce* では *crux* の単数奪格が用いられている。
 - *Tantum viliter* は *tanto vilmente* を再現する。*tantum* は副詞として *viliter* の程度を示すが、古典ラテン語なら *tam viliter* のほうが普通である。*In eterno exilio* は *nell’etterno exilio* の前置詞と形容詞・名詞の語順を保つが、冠詞は引き継がない。ラテン語の形容詞と名詞はいずれも単数奪格であり、*eterno* では *aeterno* の *ae* に代えて中世の綴り *e* が用いられている。
 
 <!-- quote la-it 127 verse=ja/la-it -->

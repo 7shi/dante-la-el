@@ -250,14 +250,14 @@
 
 - *O Capanee* は直接の呼びかけ *O Kapaneo* の訳で、*Capanee* は *Capaneus* の単数呼格である。*In eo quod*「……という点において」は *in ciò che* に忠実に従う。*in* は中性奪格の *eo* を支配し、*quod* 節がそれがどの点であるかを具体的に示す。
 - *Non mortificatur*（*mortifico* の受動態直説法現在3人称単数）は、*non s’ammorza* を「抑えられない」の意に解した訳である。ラテン語の受動態がイタリア語の代名動詞に代わり、主語 *tua superbia*（単数主格）は後置されたままだが、冠詞 *la* はない。
-- *Es tu … punitus* は *se’tu … punito* の語順を保つ。*Es* は *sum* の直説法現在2人称単数であり、*punio* の完了受動分詞 *punitus* は *tu* と一致し、結果として生じた状態を表す。写本の *ben* に当たる箇所で、セッラヴァッレは比較級の副詞 *magis*「いっそう」を用いる。
+- *Es tu … punitus* は *se’tu … punito* の語順を保つ。*Es* は *sum* の直説法現在2人称単数であり、*punio* の受動態完了分詞 *punitus* は *tu* と一致し、結果として生じた状態を表す。写本の *ben* に当たる箇所で、セッラヴァッレは比較級の副詞 *magis*「いっそう」を用いる。
 
 <!-- quote la-it 65-66 verse=ja/la-it -->
 
 <!-- quote la-la 65-66 verse=ja/la-la -->
 
 - *Nullum martyrium* は *Nullo martiro* に従う。*nullum* は「責め苦」の意で用いられた中性単数主格の主語 *martyrium* と一致する。*Preter quam* は、例外を表す *fuor che* の二語からなる形を再現する。*Preter* は *praeter* の中世の綴りである（*ae* の代わりに *e*）。*tua rabies* は主格で、同じ動詞を補って解するもう一つの主語であり、*preter* に支配される対格ではない。
-- *Esset*（*sum* の接続法未完了過去3人称単数）は、条件法 *sarebbe* の仮定の意味を表す。セッラヴァッレは写本の *dolor* と *furor* の文法上の役割を入れ替え、*al tuo dolor* に対しては与格 *tuo furori*（*furor* の与格形）を、述語 *furor compito* に対しては *dolor completus* を用いる。*Completus* は *compleo* の完了受動分詞で、*dolor* と一致する男性単数主格で形容詞的に用いられている。
+- *Esset*（*sum* の接続法未完了過去3人称単数）は、条件法 *sarebbe* の仮定の意味を表す。セッラヴァッレは写本の *dolor* と *furor* の文法上の役割を入れ替え、*al tuo dolor* に対しては与格 *tuo furori*（*furor* の与格形）を、述語 *furor compito* に対しては *dolor completus* を用いる。*Completus* は *compleo* の受動態完了分詞で、*dolor* と一致する男性単数主格で形容詞的に用いられている。
 
 <!-- quote la-it 67-68 verse=ja/la-it -->
 
@@ -284,7 +284,7 @@
 
 - *Sed sicut ego dixi ad eum* は *Ma, com’io dissi a lui* に忠実に従う。*sicut* は比較を導き、*ego* は原文で明示された主語を残す。*dixi* は *dico* の能動態直説法完了1人称単数である。*Ad eum* は *a lui* に従い、与格だけを用いるのではなく、前置詞と対格で発話の相手を示す。
 - *Sui despectus* は *e suoi dispetti* の訳だが、イタリア語の複数の冠詞 *e* に対応する語はラテン語にはない。*Despectus* は第4変化名詞 *despectus*「軽蔑」の複数主格で、ここでは軽蔑を表す個々の行為を指す。*sui* はこれと一致する男性複数主格の所有詞で、話題となっている人物を指す。
-- *Sunt pectori suo satis debita frixia* は *Son al suo pecto assai debiti fregi* の語順を保つ。*Sunt* は *despectus* と一致する。*pectori suo* は前置詞を伴わない単数与格である（名詞の辞書形は *pectus*）。*Satis* は *assai* の訳で、*debita* を修飾する。これは *debeo* の完了受動分詞を「当然の」または「ふさわしい」の意で形容詞的に用いたものである。*Frixia* は *fregi*「飾り」に当たる中世ラテン語の中性複数形で、述語となる主格である。*debita* が一致するのは男性の *despectus* ではなく、この *frixia* である。
+- *Sunt pectori suo satis debita frixia* は *Son al suo pecto assai debiti fregi* の語順を保つ。*Sunt* は *despectus* と一致する。*pectori suo* は前置詞を伴わない単数与格である（名詞の辞書形は *pectus*）。*Satis* は *assai* の訳で、*debita* を修飾する。これは *debeo* の受動態完了分詞を「当然の」または「ふさわしい」の意で形容詞的に用いたものである。*Frixia* は *fregi*「飾り」に当たる中世ラテン語の中性複数形で、述語となる主格である。*debita* が一致するのは男性の *despectus* ではなく、この *frixia* である。
 
 ## 73–84行 — 小川沿いの通路
 
@@ -351,7 +351,7 @@
 <!-- quote la-la 88-89 verse=ja/la-la -->
 
 - *Res non fuit a tuis oculis visa* は *Cosa non fu da li tuoi ochi scorta* の語順を保ち、*fuit* と *visa* の間に動作主を表す句を挟む点まで同じである。*Res* は単数主格で、それ自体に否定の意味はない。そのようなものが見られたということを否定するのは *Non* である。*A tuis oculis* は *da li tuoi ochi* を保ち、目を道具として奪格だけで表すのではなく、動作主として *a* と奪格で表す。
-- *Visa* は *video* の完了受動分詞で、*res* と一致して女性単数主格である。*Fuit ... visa* は *sum* の完了形を助動詞とし、形の上で *fu ... scorta* に対応する。ラテン語の通常の受動態完了なら *visa est* となるところで、ここでは過去の受動態として働く。
+- *Visa* は *video* の受動態完了分詞で、*res* と一致して女性単数主格である。*Fuit ... visa* は *sum* の完了形を助動詞とし、形の上で *fu ... scorta* に対応する。ラテン語の通常の受動態完了なら *visa est* となるところで、ここでは過去の受動態として働く。
 - *Notabilis*（女性単数主格）は、*Notabil* が *Cosa* を次の行で修飾するのと同じく、行をまたいで *res* を修飾する。*Quantum*「～と同じほど」は副詞的に用いられ、*sì* に当たる語を別に立てずに、*sì come* が示す程度の比較を表す。*Presens rivus* は主格で、省略を補えば「目の前の小川が［注目に値する］のと同じほど」となる比較節の主語である。*presens* は *praesens* の *ae* を *e* とした綴りである。
 
 <!-- quote la-it 90 verse=ja/la-it -->
@@ -381,7 +381,7 @@
 <!-- quote la-la 94-95 verse=ja/la-la -->
 
 - *In medio maris* は *In mezzo mar* の訳である。*In* は場所を表す奪格 *medio* を支配する。これは「真ん中」の意味で名詞的に用いられ、*maris*（*mare* の単数属格）は何の真ん中なのかを、全体を示すことで明らかにする。
-- *Sedet una regio destructa* は *sied’un paese guasto* と同じく、動詞を主語の前に置く。*Sedet*（*sedeo* の能動態直説法現在3人称単数）は、*siede* が表す「位置する」という意味を保つ。*Una*（女性単数主格）は不定冠詞 *un* を再現しているが、ラテン語ではこれを明示する必要はない。*Destructa* は *destruo* の完了受動分詞で、*guasto* に対応する形容詞として用いられ、女性名詞 *regio* と一致する。
+- *Sedet una regio destructa* は *sied’un paese guasto* と同じく、動詞を主語の前に置く。*Sedet*（*sedeo* の能動態直説法現在3人称単数）は、*siede* が表す「位置する」という意味を保つ。*Una*（女性単数主格）は不定冠詞 *un* を再現しているが、ラテン語ではこれを明示する必要はない。*Destructa* は *destruo* の受動態完了分詞で、*guasto* に対応する形容詞として用いられ、女性名詞 *regio* と一致する。
 - *Dixit ipse tunc* は挿入句 *Diss’elli allora* の語順に従う。*dixit* は *dico* の能動態直説法完了3人称単数であり、*ipse* は *elli* に対応して主語を明示する代名詞であり、*tunc* は *allora* の訳である。
 - *Que appellatur Creta* は、*che si chiama Creta* が *paese* を受けるのと同じく、挿入句を隔てて *regio* を受ける。ここで *que*（*quae* の異綴り）は女性単数主格である。*Appellatur*（*appello* の受動態直説法現在3人称単数）はイタリア語の代名動詞形 *si chiama* を受動態で表す。*Creta* は主語の名を示す述語主格である。
 
