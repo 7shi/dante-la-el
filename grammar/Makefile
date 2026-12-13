@@ -54,7 +54,8 @@ help:
 	@echo "  expand       Write build/$(OUT)/, the commentaries of $(OUT)/ with their quote references"
 	@echo "               expanded into quote blocks from the sources and ../verse/"
 	@echo "  ja           Translate the commentaries of $(OUT)/ into Japanese, into $(JA_OUT)/"
-	@echo "  expand-ja    Write build/$(JA_OUT)/, as expand does for $(OUT)/"
+	@echo "  expand-ja    Write build/$(JA_OUT)/, as expand does for $(OUT)/, with the prose"
+	@echo "               references replaced with the English of $(OUT)/"
 
 grammar:
 ifndef CANTICLE
@@ -78,4 +79,4 @@ endif
 	uv run scripts/translate_ja.py $(CANTICLE) $(if $(CANTO),-c $(CANTO)) -m $(MODEL) -i $(OUT) -o $(JA_OUT)
 
 expand-ja:
-	uv run ../verse/scripts/quote_refs.py expand -d $(JA_OUT) -o build/$(JA_OUT)
+	uv run ../verse/scripts/quote_refs.py expand -d $(JA_OUT) -e $(OUT) -o build/$(JA_OUT)

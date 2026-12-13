@@ -5,16 +5,21 @@ ja/<source>/ (the same file names).
 Each section of a commentary (a `##` heading and what follows it up to the
 next) is one call. The script keeps, as they are, the quote references (with
 the translation quoted taken from verse/ja/ where there is one: en/la-it,
-en/la-la, and en/grc become ja/la-it, ja/la-la, and ja/grc) and the English
-prose written out from texts/ after a quote of a source printed with a prose
-translation (Carlyle's and the Temple Classics'). Only the title of the
-heading and the bullets and paragraphs are sent, numbered, with the section
-expanded (and the Japanese translations of the quoted lines, where there are
-any) as context. An answer is kept only if it gives every unit once; if every
-unit keeps the words in italics of its English, and the phrases in double
-quotation marks (“…”, the English of a translation quoted) as they are, and
-adds none of these; and if no gloss is left in single quotation marks (‘…’,
-which become 「…」). An answer that fails is sent back with its problems to be
+en/la-la, and en/grc become ja/la-it, ja/la-la, and ja/grc). Only the title
+of the heading and the bullets and paragraphs are sent, numbered, with the
+section expanded (and the Japanese translations of the quoted lines, where
+there are any) as context. The English prose written out from texts/ after a
+quote of a source printed with a prose translation (Carlyle's and the Temple
+Classics') is translated too, as a unit of its own: in its place go a
+reference to it, `<!-- prose en-oelsner 1-3 -->` for the paragraph after
+`<!-- quote en-oelsner 1-3 -->`, which takes the English from en/ when the
+commentary is expanded (quote_refs.py expand -e), and its Japanese. An answer is kept only if it gives every
+unit once; if every unit of the commentary keeps the words in italics of its
+English, and the phrases in double quotation marks (“…”, the English of a
+translation quoted) as they are, and adds none of these; if no gloss is left
+in single quotation marks (‘…’, which become 「…」); and if no unit of the
+prose keeps its double quotation marks (its speech becomes 「…」). An answer
+that fails is sent back with its problems to be
 corrected, up to --tries answers in all. The headings are written by the
 script: `# 地獄篇 第1歌`, `## 1–12行 — <title>`, `## まとめ — <title>`.
 
@@ -47,7 +52,7 @@ CANTO_SOURCE = {"la": "la-la", "grc": "grc", "el-grc": "grc", "en": "en",
 # The translations quoted that have a Japanese counterpart in verse/ja/
 VERSE_JA = {"en/la-it": "ja/la-it", "en/la-la": "ja/la-la", "en/grc": "ja/grc"}
 # The sources printed with a prose translation: the paragraph after a quote of
-# one of these is the English as printed, kept as it is
+# one of these is the English as printed, translated as prose (PROSE_RULE)
 PROSE_SOURCES = {"en", "en-oelsner", "en-purgatorio", "en-paradiso"}
 
 CANTICLE_JA = {"inferno": "地獄篇", "purgatorio": "煉獄篇", "paradiso": "天国篇"}
@@ -93,7 +98,7 @@ The attached section is from a commentary, in English, on the grammar and usage 
 - Render the grammatical terms as in this table:
 {terms}
 - Order the terms of a form as is usual in Japanese, whatever the English order: gender, number, case for a noun or adjective (「女性単数主格」); voice, mood, tense, then person and number for a verb (「能動態直説法完了3人称単数」).
-{names}
+{names}{prose}
 The section, with its quotes:
 
 <section>
@@ -115,6 +120,9 @@ The Japanese translations of the quoted lines (use them for the meaning of the l
 <japanese>
 {lines}
 </japanese>
+"""
+
+PROSE_RULE = """- {units} the English prose translation itself, printed after the lines it renders, not the commentary: translate {them} into Japanese prose in the plain style (である調), as a translation of the poem, with no explanation. The rules on italics and double quotation marks above do not apply: write speech in 「」, and keep the square brackets of words supplied by the editor (`[…]`) around the Japanese of those words.
 """
 
 REPAIR_PROMPT = """
@@ -148,17 +156,20 @@ class Section:
             raise ValueError(f"unknown heading: {heading}")
         self.rows = rows
         self.units: list[int] = []  # the rows to translate
+        # the units of the English as printed, with their prose references
+        self.prose: dict[str, str] = {}
         previous = None
         for i, row in enumerate(rows):
             if not row:
                 continue
             if m := REF_RE.match(row):
-                previous = m.group(1)
-            elif previous in PROSE_SOURCES and not row.startswith("- "):
-                previous = None  # the English as printed
-            else:
-                previous = None
-                self.units.append(i)
+                previous = m
+                continue
+            if previous and previous.group(1) in PROSE_SOURCES and not row.startswith("- "):
+                self.prose[str(len(self.units) + 1)] = \
+                    f"<!-- prose {previous.group(1)} {previous.group(2)} -->"
+            previous = None
+            self.units.append(i)
 
     def kept(self) -> list[str]:
         """The rows, with the references given their Japanese translation."""
@@ -172,6 +183,9 @@ class Section:
             heading = f"## {self.lines}行 — {units['T']}"
         rows = self.kept()
         for n, i in enumerate(self.units, 1):
+            if ref := self.prose.get(str(n)):
+                rows[i] = f"{ref}\n\n{units[str(n)]}"
+                continue
             prefix = "- " if rows[i].startswith("- ") else ""
             rows[i] = prefix + units[str(n)]
         return "\n".join([heading, *rows]).strip("\n")
@@ -219,6 +233,17 @@ def load_names() -> dict[str, str]:
     return names
 
 
+def prose_rule(section: Section) -> str:
+    """The prompt's rule for the units of the English prose, if any."""
+    if not section.prose:
+        return ""
+    units = sorted(section.prose, key=int)
+    named = ", ".join(f"[{n}]" for n in units)
+    return PROSE_RULE.format(units=f"Unit {named} is" if len(units) == 1
+                             else f"Units {named} are",
+                             them="it" if len(units) == 1 else "them")
+
+
 def section_names(names: dict[str, str], english: str) -> str:
     """The prompt's list of the proper names found in english."""
     found = [f"  - {name}: {ja}" for name, ja in names.items()
@@ -243,7 +268,7 @@ def prompt(path: Path, section: Section, names: dict[str, str], what: str,
     expanded = "\n".join(expand_lines(path, [section.heading, *section.rows])).strip("\n")
     return PROMPT.format(
         what=what, canticle=canticle.capitalize(), canto=canto, terms=TERMS,
-        names=section_names(names, "\n".join(units.values())),
+        names=section_names(names, "\n".join(units.values())), prose=prose_rule(section),
         section=expanded, japanese=japanese_lines(path, section),
         units="\n".join(f"[{n}] {text}" for n, text in units.items()),
     )
@@ -288,11 +313,22 @@ def check_unit(n: str, english: str, japanese: str) -> list[str]:
     return problems
 
 
-def check(answer: str, english: dict[str, str]) -> list[str]:
+def check_prose(n: str, japanese: str) -> list[str]:
+    problems = []
+    if not JAPANESE_RE.search(japanese):
+        problems.append(f"[{n}] is not translated into Japanese")
+    if re.search("[“”]", japanese):
+        problems.append(f"[{n}] keeps double quotation marks: write speech in 「」")
+    return problems
+
+
+def check(answer: str, english: dict[str, str], prose: dict[str, str] | None = None) -> list[str]:
     units, problems = parse_answer(answer)
     for n in english:
         if n not in units:
             problems.append(f"[{n}] is missing")
+        elif n in (prose or {}):
+            problems += check_prose(n, units[n])
         else:
             problems += check_unit(n, english[n], units[n])
     problems += [f"[{n}] is not a unit of the section" for n in units if n not in english]
@@ -320,7 +356,7 @@ def translate(client: Client, path: Path, out: Path, canticle: str, canto: int,
             print(text)
             return True
         units = section.unit_texts()
-        answer = ask(client, [text], lambda a: check(a, units), args.tries, label,
+        answer = ask(client, [text], lambda a: check(a, units, section.prose), args.tries, label,
                      repair=True, repair_prompt=REPAIR_PROMPT)
         if answer is None:
             print(f"\n{label}: no answer passed, left unfinished", file=sys.stderr)

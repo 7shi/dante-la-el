@@ -111,7 +111,7 @@ A separator line (`>` alone) is inserted between two pairs that have none; exist
 
 ```bash
 uv run scripts/quote_refs.py collapse -d DIR [-d DIR ...] -q SOURCE[:VERSE] [-q ...] [-n]
-uv run scripts/quote_refs.py expand -d DIR [-d DIR ...] -o OUT
+uv run scripts/quote_refs.py expand -d DIR [-d DIR ...] -o OUT [-e EN]
 uv run scripts/quote_refs.py check -d DIR [-d DIR ...] -q SOURCE[:VERSE] [-q ...]
 ```
 
@@ -121,7 +121,7 @@ The commentaries of `commentary/` and `grammar/` hold their quote blocks as refe
 <!-- quote it 1-3,7 verse=el/it -->
 ```
 
-`expand` writes the commentaries under `-o` (the same names, relative to each `-d`) with every reference replaced by its quote block, in the layout of `fix_quote_blocks.py` above: each original with the two-space hard break and its translation in parentheses on the next line, the pairs separated by `>` alone; lines without a translation follow one another (as `grammar/en/en/` quotes the Italian alone). The canticle and the canto come from the name of the commentary (`inferno/01.md`; `007-canto-01.md` for a source of one canticle; `008-inferno-canto-01.md`). This is what `make expand` runs in `commentary/` and `grammar/`, into `build/` (not committed), for reading or for a model.
+`expand` writes the commentaries under `-o` (the same names, relative to each `-d`) with every reference replaced by its quote block, in the layout of `fix_quote_blocks.py` above: each original with the two-space hard break and its translation in parentheses on the next line, the pairs separated by `>` alone; lines without a translation follow one another (as `grammar/en/en/` quotes the Italian alone). The canticle and the canto come from the name of the commentary (`inferno/01.md`; `007-canto-01.md` for a source of one canticle; `008-inferno-canto-01.md`). This is what `make expand` runs in `commentary/` and `grammar/`, into `build/` (not committed), for reading or for a model. A translated commentary of `grammar/ja/` refers to the English prose printed with a source (`en`, `en-oelsner`, `en-purgatorio`, `en-paradiso`) with a prose reference, followed by its own translation: `<!-- prose en-oelsner 1-3 -->` is replaced with the paragraph after `<!-- quote en-oelsner 1-3 -->` in the commentary it translates, of the directory given with `-e` (one `-d` only; the same names). This is what `make expand-ja` runs in `grammar/`.
 
 `collapse` replaces every quote block with its reference, if expanding the reference gives the block back exactly; any other block is left as it is and reported. `-q` gives the sources a directory quotes, each with the directory of its translation (as `-q it:el/it`; `grammar/en/la/` quotes `-q la-it:en/la-it -q la-la:en/la-la`, `grammar/en/grc/` `-q en-oelsner -q grc:en/grc`); a block of pairs is taken as one of the sources with a translation, a block of lines as one without, and of these as the one whose lines are closest to the quoted ones. `check` reports the files that are not collapsed as `collapse` would leave them.
 

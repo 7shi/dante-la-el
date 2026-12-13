@@ -33,7 +33,20 @@ pairs, those without for a block of lines, and of these the one whose lines
 are closest to the quoted ones.
 
 expand: replace every reference with its quote block, writing the files
-under -o (the same names, relative to the directory given).
+under -o (the same names, relative to the directory given). A translated
+commentary (grammar/ja/) refers to the English prose printed with a source
+(Carlyle's, the Temple Classics') with a comment of its own, followed by its
+translation:
+
+    <!-- quote en-oelsner 1-3 -->
+
+    <!-- prose en-oelsner 1-3 -->
+
+    人生の道の半ばで……
+
+The English is that of the commentary translated, given with -e (the
+directory of grammar/en/ with the same names): the paragraph after the
+reference <!-- quote en-oelsner 1-3 --> there.
 
 check: expand the references of every file and report the files whose
 collapse would not give them back, and the blocks left as they are.
@@ -55,6 +68,7 @@ TRANS_RE = re.compile(r"^> \((.*)\)$")
 SEPARATOR = ">"
 REF_RE = re.compile(r"^<!-- quote (\S+) (\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)"
                     r"(?: verse=(\S+))? -->$")
+PROSE_REF_RE = re.compile(r"^<!-- prose (\S+) (\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*) -->$")
 PATH_RE = re.compile(r"(?:^|/)(inferno|purgatorio|paradiso)/(\d+)\.md$")
 LA_NAME_RE = re.compile(r"-(inferno|purgatorio|paradiso)-canto-(\d+)\.md$")
 TEXT_NAME_RE = re.compile(r"-canto-(\d+)\.md$")
@@ -172,7 +186,36 @@ def collapse_lines(path: Path, lines: list[str], quotes: list[tuple[str, str | N
     return out
 
 
-def expand_lines(path: Path, lines: list[str]) -> list[str]:
+def paragraph_after(lines: list[str], i: int) -> list[str]:
+    """The lines of the paragraph after line i (past the blank lines), up to
+    a blank line, a comment, a bullet, or a heading."""
+    j = i + 1
+    while j < len(lines) and not lines[j]:
+        j += 1
+    k = j
+    while k < len(lines) and lines[k] and not lines[k].startswith(("<!--", "- ", "#")):
+        k += 1
+    return lines[j:k]
+
+
+def is_prose_ref(line: str) -> bool:
+    """Whether line is a reference to a source printed with a prose
+    translation, whose paragraph after it is the prose."""
+    return bool((m := REF_RE.match(line)) and "prose" in SOURCES.get(m.group(1), {}))
+
+
+def prose_paragraphs(lines: list[str]) -> list[tuple[str, list[str]]]:
+    """(reference, the paragraph after it) of every reference to a source
+    printed with a prose translation."""
+    return [(line, paragraph_after(lines, i))
+            for i, line in enumerate(lines) if is_prose_ref(line)]
+
+
+def expand_lines(path: Path, lines: list[str],
+                 english: dict[str, list[str]] | None = None) -> list[str]:
+    """lines with their references expanded; a prose reference takes its
+    English from english (prose_paragraphs of the commentary translated,
+    keyed by the quote reference)."""
     out = []
     for i, line in enumerate(lines):
         if m := REF_RE.match(line):
@@ -182,6 +225,13 @@ def expand_lines(path: Path, lines: list[str]) -> list[str]:
                 out.extend(render(source, parse_spec(spec), verse, canticle, canto))
             except (KeyError, IndexError):
                 raise ValueError(f"{path}:{i + 1}: line out of range in {line}")
+        elif m := PROSE_REF_RE.match(line):
+            key = f"<!-- quote {m.group(1)} {m.group(2)} -->"
+            if english is None:
+                raise ValueError(f"{path}:{i + 1}: {line} needs the English commentary (-e)")
+            if key not in english:
+                raise ValueError(f"{path}:{i + 1}: {line}: no {key} in the English commentary")
+            out.extend(english[key])
         else:
             out.append(line)
     return out
@@ -193,8 +243,13 @@ def collapse_text(path: Path, text: str, quotes: list[tuple[str, str | None]],
     return "\n".join(collapse_lines(path, text.split("\n"), quotes, report))
 
 
-def expand_text(path: Path, text: str) -> str:
-    return "\n".join(expand_lines(path, text.split("\n")))
+def expand_text(path: Path, text: str, english: Path | None = None) -> str:
+    """text with its references expanded; with english (the commentary
+    translated in text), its prose references too (expand_lines)."""
+    paragraphs = None
+    if english is not None:
+        paragraphs = dict(prose_paragraphs(english.read_text(encoding="utf-8").split("\n")))
+    return "\n".join(expand_lines(path, text.split("\n"), paragraphs))
 
 
 def parse_quote(arg: str) -> tuple[str, str | None]:
@@ -223,6 +278,10 @@ def main():
                              "repeatable; required by collapse and check")
     parser.add_argument("-o", "--output", type=Path,
                         help="expand: the directory to write to (required)")
+    parser.add_argument("-e", "--english", type=Path, metavar="DIR",
+                        help="expand: the directory of the commentaries translated "
+                             "(e.g. grammar/en/en-oelsner), whose English prose the "
+                             "prose references take")
     parser.add_argument("-n", "--dry-run", action="store_true",
                         help="collapse: report without writing")
     args = parser.parse_args()
@@ -230,6 +289,8 @@ def main():
         parser.error(f"{args.command} needs -q")
     if args.command == "expand" and not args.output:
         parser.error("expand needs -o")
+    if args.english and (args.command != "expand" or len(args.dirs) != 1):
+        parser.error("-e is for expand, with one -d")
 
     paths = commentaries(args.dirs)
     if not paths:
@@ -240,7 +301,8 @@ def main():
         if args.command == "expand":
             out = args.output / path.relative_to(base)
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(expand_text(path, text), encoding="utf-8")
+            english = args.english / path.relative_to(base) if args.english else None
+            out.write_text(expand_text(path, text, english), encoding="utf-8")
             changed += 1
             continue
         expanded = expand_text(path, text)

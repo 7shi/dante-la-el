@@ -1,7 +1,8 @@
 """
 Normalize the Japanese commentaries of ja/<source>/ in place, outside the
 words in italics (`*…*`) and the English in double quotation marks (“…”),
-and leaving the quote references alone:
+and leaving alone the quote references and the paragraph after a prose
+reference (`<!-- prose en-oelsner 1-3 -->`, the Japanese of the English prose):
 
 - the labels of a form are put in the Japanese order of their terms: gender,
   number, case for a noun or adjective (男性単数主格); voice, mood, tense,
@@ -33,6 +34,8 @@ RUN = re.compile(f"(?:{TERM}){{2,}}")
 ONE = re.compile(TERM)
 KEEP = re.compile(r"(\*[^*\n]+\*|“[^”\n]*”)")
 ELLIPSIS = re.compile(r"(?<!…)…(?!…)")
+# A reference to the English prose, followed by its Japanese (translate_ja.py)
+PROSE_REF = re.compile(r"^<!-- prose ")
 
 
 def order(terms):
@@ -78,7 +81,20 @@ def main():
     for path in files:
         counts = {"terms": 0, "ellipsis": 0}
         old = path.read_text(encoding="utf-8")
-        new = "".join(fix_line(l, counts) for l in old.splitlines(keepends=True))
+        rows, prose = [], None  # "ref": after a prose reference, "text": in its Japanese
+        for line in old.splitlines(keepends=True):
+            if PROSE_REF.match(line):
+                prose = "ref"
+            elif not line.strip():
+                prose = None if prose == "text" else prose
+            elif prose and not line.startswith(("<!--", "- ", "#")):
+                prose = "text"
+                rows.append(line)  # the prose, up to the next blank line
+                continue
+            else:
+                prose = None
+            rows.append(fix_line(line, counts))
+        new = "".join(rows)
         if new != old:
             total["files"] += 1
             if not args.dry_run:
