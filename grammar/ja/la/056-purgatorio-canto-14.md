@@ -221,7 +221,7 @@
 <!-- quote la-la 58-60 verse=ja/la-la -->
 
 - *Ego video tuum nepotem* は、省いてもよい主語の代名詞を明示する点でも *io veggio tuo nipote* に従っている。*Video* は *video* の能動態直説法現在1人称単数で、*tuum nepotem* はその単数対格の目的語である。*nipote* と同じく、*nepos* は孫息子と甥のいずれをも指しうる。
-- *Nipote* と *nepotem* はここでは「孫息子」の意である。フルチエーリ・ダ・カルボリはリニエーリの孫息子であった。
+- *Nipote* と *nepotem* はここでは「孫息子」の意である。フルチエーリ・ダ・カルボリはリニエリの孫息子であった。
 - *Qui efficitur venator* は関係節 *che diventa cacciator* を保っている。*qui* は *nepotem* を指すが、*efficitur* の主語であるため主格である。*efficitur* は *efficio* の受動態直説法現在3人称単数で、「……にされる」を「……になる」の意味で用いている。したがって *venator* は述語主格であり、*nepotem* に一致する対格ではない。複数属格 *luporum* は彼が何を狩るのかを特定する。*quei* に相当する指示詞はない。
 - *Super ripam feri fluminis* は *in sulla riva del fiero fiume* を一つの前置詞で訳し、*super* に対格 *ripam* を伴わせて「岸の上で」という場所の意味を表している。*Feri* と *fluminis* は単数属格で、形容詞が中性名詞に一致している。
 - *Et omnes eos pavitat* は引き続き関係代名詞を主語とし、*tutti gli sgomenta* の *tutti* と *gli* にそれぞれ対応する *omnes* と *eos* をともに複数対格にしている。*Pavitat*（*pavito* の能動態直説法現在3人称単数）は「怯えさせる」という使役の意味で他動詞として用いられているが、古典ラテン語では通常「震える」という自動詞の意味である。
