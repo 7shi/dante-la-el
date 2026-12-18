@@ -233,3 +233,7 @@ The review (2026-12-07 to 2026-12-10, `b22c3af7`, `4992c9bb`):
 ## Quote references
 
 On 2026-12-10 the quote blocks of all 302 commentaries of `en/` were written as references to their lines (`<!-- quote la-la 1-3 verse=en/la-la -->`, `<!-- quote en-oelsner 1-3 -->`), with `quote_refs.py collapse` of [`verse/scripts/`](../verse/scripts/), after checking that expanding every file gives it back exactly; the English prose quoted from `texts/` is written out as before. `make fix-grammar-quotes` was replaced by `make expand`; `scripts/grammar.py` expands a commentary when it reads it and collapses it when it writes it, and takes the English of the Greek for `en/grc/` from `verse/en/grc/` instead of `translations/en/grc/`.
+
+## The models of ja/en*
+
+The commit messages of `c67274d5` (`en`), `c74ead9d` (`en-oelsner`), `77807867` (`en-purgatorio`), and `4672d578` (`en-paradiso`) say "Translate … with gpt-6.3-astra", but these sets were not translated by `make ja`. Only the trial canto 1 of `en-oelsner` (`a3bcd6bb`) was translated with `gpt-6.3-astra`; the rest of the four sets (`en` 1–34, `en-oelsner` 2–34, `en-purgatorio`, `en-paradiso`) and their prose paragraphs, with the 60 of `grc` canto 1, were translated in Antigravity CLI by subagents on Gemini 4 Hydrogen orchestrated by Gemini 4 Neon, taking that trial canto as their model and following the prompt, the terms, the names, and the checks of `translate_ja.py`. The commits had been pushed, so their messages were left as they are.
