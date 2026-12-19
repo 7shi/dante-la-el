@@ -12,6 +12,9 @@ Contents tables list the files, and generates:
 - dist/texts/BOOK/NNN-NAME.html          a section file, with an anchor for
                                          each printed page (#p-23) and each
                                          numbered verse (#v5)
+- dist/texts/BOOK/NNN-NAME-en.html       its English translation from
+                                         translations/en/DIR/ (grc and la),
+                                         with the verse beside its original
 - dist/texts/temple/index.html           the Temple Classics, whose three
   dist/texts/temple/VOLUME/...           volumes are pages like a book
 - dist/assets/                           static assets (style.css)
@@ -26,6 +29,7 @@ from __future__ import annotations
 import os
 import re
 import shutil
+import sys
 import xml.etree.ElementTree as etree
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -40,8 +44,25 @@ TEMPLATES_DIR = ROOT / "templates"
 STATIC_DIR = TEMPLATES_DIR / "static"
 DIST_DIR = ROOT / "dist"
 TEXTS_DIR = ROOT / "texts"
+TRANSLATIONS_DIR = ROOT / "translations"
 REPO_URL = "https://github.com/7shi/dante-la-el"
 SITE_TITLE = "Dante in English, Greek and Latin"
+
+sys.path.insert(0, str(TRANSLATIONS_DIR / "scripts"))
+from verse_refs import (  # noqa: E402
+    GRC_DIR, LA_NAME_RE, NUMBER_RE, REF_RE, grc_positions, la_tercets, verse_lines,
+)
+
+# The variants of a text page: "" the transcription, and its translations
+# (translations/LANG/DIR/, where there is one), by the name of their tab.
+VARIANT_NAMES = {"": {"grc": "Greek", "la": "Latin"}, "en": "English"}
+TRANSLATIONS = ["en"]
+DRAFT_NOTE = (
+    'Machine-generated translation (by LLM agents, then checked and reviewed as '
+    'recorded in <a href="{url}/blob/main/translations/DONE.md">DONE.md</a>); it has not been '
+    'reviewed by translators or scholars.  The verse is translated line for line, '
+    'as a reading aid beside the original.'
+)
 
 # The books of the site, in the order of the sidebar: a key (the directory
 # on the site), the name of a book of several volumes, and its volumes: the
@@ -97,6 +118,21 @@ LABELS = {
     "la/110-index": "Index",
 }
 
+# The titles of the files in the English translations, where they are not
+# those of the transcription: a canto is "Canto" and its Roman numeral.
+LABELS_EN = {
+    "grc/002-prologos": "Prologue",
+    "grc/003-table-of-contents": "Table of Contents of Each Canto",
+    "grc/038-notes": "Notes",
+    "la/003-notizie-preliminari": "Preliminary Notices",
+    "la/004-documenta": "Documents",
+    "la/005-dedicatio": "Commentary",
+    "la/006-epistola": "Dedicatory Epistle",
+    "la/007-preambula": "Preambles",
+    "la/042-purgatorio-preambula": "Preambles",
+    "la/109-appendix": "Fragments of a Commentary (Bartolommeo da Colle)",
+}
+
 # The words printed on the maps and diagrams are transcribed in the block
 # after the image; the site leaves them to the image. Some blocks end with the
 # printed caption, which stays: its number of lines, by image.
@@ -111,6 +147,8 @@ FIGURE_CAPTIONS = {
 PAGE_RE = re.compile(r"<!-- p\. (\S+) \((\d+)\)(?:, (text|notes))? -->")
 IMAGE_BLOCK_RE = re.compile(r"^(!\[[^\n]*\]\(([^)\n]*)\)\n\n)(.*?)(?=\n\n|\n?\Z)", re.M | re.S)
 SCAN_RE = re.compile(r"^<!-- \(\d+\) -->\n\n?", re.M)
+# The page a translated paragraph was joined to (see translations/README.md).
+JOINED_RE = re.compile(r"^<!-- first paragraph joined to .*? -->\n", re.M)
 LABEL_RE = re.compile(r" ?<!-- label: (.*?) -->")
 FN_DEF_RE = re.compile(r"^\[\^([\w-]+)\]: ?(.*)$")
 FN_REF_RE = re.compile(r"\[\^([\w-]+)\]")
@@ -132,7 +170,8 @@ class TextFile:
     section: str  # the Section of the README, or "" for a canto
     printed: str  # printed pages, e.g. "[1]–12"
     part: str | None  # the heading of its group in the README
-    pages: list[dict] = field(default_factory=list)
+    titles: dict[str, str] = field(default_factory=dict)  # label by variant
+    pages: dict[str, list[dict]] = field(default_factory=dict)  # by variant
     section_html: str = ""
 
     @property
@@ -149,6 +188,18 @@ class TextFile:
     def out(self) -> str:
         return f"{self.out_dir}/{self.stem}.html"
 
+    def srcs(self, variant: str) -> Path:
+        if variant:
+            return TRANSLATIONS_DIR / variant / self.volume / f"{self.stem}.md"
+        return self.src
+
+    def name(self, variant: str) -> str:
+        """The name of the page of a variant, beside the others."""
+        return f"{self.stem}{'-' + variant if variant else ''}.html"
+
+    def outs(self, variant: str) -> str:
+        return f"{self.out_dir}/{self.name(variant)}"
+
 
 @dataclass
 class Volume:
@@ -158,6 +209,7 @@ class Volume:
     short: str | None  # name within its book
     files: list[TextFile] = field(default_factory=list)
     contents: list[dict] = field(default_factory=list)  # parts of the README
+    variants: list[str] = field(default_factory=lambda: [""])
 
     @property
     def out(self) -> str:
@@ -216,6 +268,9 @@ def site_target(repo_path: str) -> str | None:
     m = re.fullmatch(r"texts/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
     if m and m.group(1) in VOLUME_DIRS:
         return f"{VOLUME_DIRS[m.group(1)]}/{m.group(2)}.html"
+    m = re.fullmatch(r"translations/([a-z]+)/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
+    if m and m.group(1) in TRANSLATIONS and m.group(2) in VOLUME_DIRS:
+        return f"{VOLUME_DIRS[m.group(2)]}/{m.group(3)}-{m.group(1)}.html"
     return None
 
 
@@ -302,7 +357,7 @@ def hard_breaks(text: str) -> str:
     return re.sub(r"\\\n", "<br>\n", text)
 
 
-def extract_footnotes(body: str, tf: TextFile, stash: dict[str, str]) -> str:
+def extract_footnotes(body: str, src: Path, out: str, stash: dict[str, str]) -> str:
     """Render each footnote definition where it stands, at the foot of its
     page, and leave a placeholder paragraph for it.  A definition runs
     over the lines that follow it and over the blocks indented by four
@@ -338,7 +393,7 @@ def extract_footnotes(body: str, tf: TextFile, stash: dict[str, str]) -> str:
             break
         text = hard_breaks("\n".join(note))
         text = FN_REF_RE.sub(lambda r: fn_ref(r.group(1)), text)
-        html = render(text, tf.src, tf.out)
+        html = render(text, src, out)
         key = f"FOOTNOTE{len(stash)}X"
         stash[key] = (
             f'<div class="footnote" id="fn-{label}">'
@@ -439,17 +494,82 @@ def drop_figure_words(body: str, tf: TextFile) -> str:
     return IMAGE_BLOCK_RE.sub(repl, body)
 
 
-def drop_title(body: str, tf: TextFile) -> str:
+def drop_title(body: str, title: str) -> str:
     """Drop the heading of the file that repeats the title of the page."""
-    return re.sub(rf"^# {re.escape(tf.label)}\n\n?", "", body, count=1, flags=re.M)
+    return re.sub(rf"^# {re.escape(title)}\n\n?", "", body, count=1, flags=re.M)
 
 
-def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str]) -> str:
+def inline(text: str, src: Path, out: str) -> str:
+    return render(text, src, out).removeprefix("<p>").removesuffix("</p>")
+
+
+def verse_pairs(body: str, tf: TextFile, variant: str, stash: dict[str, str]) -> str:
+    """Set the verse of a translated canto, written as references to its
+    lines (`<!-- verse N-M -->`, see translations/scripts/verse_refs.py),
+    beside its original, line for line: Musurus's Greek, with the numbers
+    printed in it, or Serravalle's tercets with their numbers, each in the
+    Italian of the manuscript (with its gloss markers) and then in the
+    Latin, as printed, the Italian with the English of verse/en/la-it/ and
+    the Latin with that of verse/en/la-la/.  The anchors are those of the
+    transcription (#v5, and #t1 at the Italian)."""
+    if "<!-- verse " not in body:
+        return body
+    src, out = tf.srcs(variant), tf.outs(variant)
+    if tf.volume == "grc":
+        canto = tf.canto
+        rows = next(GRC_DIR.glob(f"*-canto-{canto:02d}.md")).read_text().split("\n")
+        originals = [rows[i].removesuffix("\\") for i in grc_positions(rows)]
+        texts = verse_lines(variant, "grc", "inferno", canto)
+    elif m := LA_NAME_RE.search(tf.stem + ".md"):
+        canticle, canto = m.group(1), int(m.group(2))
+        tercets = {"it": la_tercets(canticle, canto, "it", marks=True),
+                   "la": la_tercets(canticle, canto, "la")}
+        texts = {"it": verse_lines(variant, "la-it", canticle, canto),
+                 "la": verse_lines(variant, "la-la", canticle, canto)}
+
+    def row(number: str, prefix: str, original: str, text: str, cls: str = "",
+            lang: str = tf.volume, anchor: bool = True) -> str:
+        num = (f'<a class="pair-vnum" id="{prefix}{number}" href="#{prefix}{number}">{number}</a>'
+               if number and anchor else
+               f'<a class="pair-vnum" href="#{prefix}{number}">{number}</a>' if number else "")
+        return (f'<tr{cls}><td class="pair-num">{num}</td>'
+                f'<td class="pair-original" lang="{lang}">{inline(original, src, out)}</td>'
+                f'<td class="pair-translation">{inline(text, src, out)}</td></tr>')
+
+    def table(m: re.Match) -> str:
+        first, last = int(m.group(1)), int(m.group(2))
+        rows_html = []
+        for n in range(first, last + 1):
+            if tf.volume == "grc":
+                number = NUMBER_RE.search(originals[n - 1])
+                original = originals[n - 1][: number.start()] if number else originals[n - 1]
+                rows_html.append(row(number.group().strip() if number else "", "v",
+                                     original, texts[n - 1]))
+                continue
+            for lang in ("it", "la"):
+                for k, line in enumerate(tercets[lang][n - 1]):
+                    indent = "&emsp;" if k else ""
+                    rows_html.append(row("" if k else str(n), "t", indent + line.text,
+                                         indent + texts[lang][line.no - 1],
+                                         "" if k else ' class="tercet"', lang, lang == "it"))
+        key = f"VERSE{len(stash)}X"
+        stash[key] = '<table class="verse-pair">' + "".join(rows_html) + "</table>"
+        return key
+
+    return re.sub(REF_RE.pattern.strip("^$"), table, body)
+
+
+def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str], variant: str = "") -> str:
+    src, out = tf.srcs(variant), tf.outs(variant)
     body = SCAN_RE.sub("", body)
-    body = drop_title(body, tf)
+    body = JOINED_RE.sub("", body)
+    body = drop_title(body, tf.titles[variant])
     body = drop_figure_words(body, tf)
-    body = extract_footnotes(body, tf, stash)
-    body = number_verses(body, tf, lang)
+    body = extract_footnotes(body, src, out, stash)
+    if variant:
+        body = verse_pairs(body, tf, variant, stash)
+    else:
+        body = number_verses(body, tf, lang)
     body = FN_REF_RE.sub(lambda m: fn_ref(m.group(1)), body)
     body = place_labels(body)
     body = hard_breaks(body)
@@ -464,13 +584,13 @@ def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str]) -> str
             pid += "-2"
         ids.add(pid)
         if not band:
-            tf.pages.append({"label": label, "id": pid, "scan": scan})
+            tf.pages[variant].append({"label": label, "id": pid, "scan": scan})
         return f'<div class="page-mark" id="{pid}"><a href="#{pid}">p. {label}</a></div>'
 
     body = PAGE_RE.sub(page_mark, body)
     left = re.findall(r"<!--.*?-->", body)
     if left:
-        print(f"warning: {tf.src.relative_to(ROOT)}: comments left: {left[:3]}")
+        print(f"warning: {src.relative_to(ROOT)}: comments left: {left[:3]}")
     return body
 
 
@@ -485,13 +605,15 @@ def postprocess(html: str, stash: dict[str, str]) -> str:
     )
 
 
-def render_text(tf: TextFile, lang: str) -> str:
+def render_text(tf: TextFile, lang: str, variant: str = "") -> str:
     stash: dict[str, str] = {}
-    body = preprocess(tf.src.read_text(), tf, lang, stash)
-    html = postprocess(render(body, tf.src, tf.out), stash)
+    src, out = tf.srcs(variant), tf.outs(variant)
+    tf.pages[variant] = []
+    body = preprocess(src.read_text(), tf, lang, stash, variant)
+    html = postprocess(render(body, src, out), stash)
     for key in stash:
         if key in html:
-            print(f"warning: {tf.src.relative_to(ROOT)}: footnote left as {key}")
+            print(f"warning: {src.relative_to(ROOT)}: {key} left")
     return html
 
 
@@ -530,11 +652,18 @@ def load_volume(key: str, out_dir: str, short: str | None) -> Volume:
                 section = cells["Section"]
                 label = LABELS.get(f"{key}/{stem}", section)
             tf = TextFile(key, stem, out_dir, label, section, cells["Pages"], part["heading"])
+            tf.titles[""] = label
+            if (TRANSLATIONS_DIR / "en" / key).is_dir():
+                if tf.canto is not None and key == "grc":
+                    tf.titles["en"] = "Canto " + re.search(r"\((\w+)\)", cells["Canto"]).group(1)
+                else:
+                    tf.titles["en"] = LABELS_EN.get(f"{key}/{stem}", label)
             html = render(section, tf.src, tf.out) if section else ""
             tf.section_html = html.removeprefix("<p>").removesuffix("</p>")
             vol.files.append(tf)
             part["rows"].append((tf, cells))
     vol.contents = [p for p in vol.contents if p["rows"]]
+    vol.variants += [v for v in TRANSLATIONS if (TRANSLATIONS_DIR / v / key).is_dir()]
     return vol
 
 
@@ -642,11 +771,13 @@ def main() -> None:
             if images.is_dir():
                 shutil.copytree(images, DIST_DIR / vol.out_dir / "images")
             for tf in vol.files:
-                rendered[tf.out] = render_text(tf, book.lang)
+                for variant in vol.variants:
+                    rendered[tf.outs(variant)] = render_text(tf, book.lang, variant)
 
     def write(out: str, template: str, **ctx) -> None:
         base = os.path.relpath(".", os.path.dirname(out) or ".")
         base = "" if base == "." else base + "/"
+        ctx.setdefault("variant", "")
         html = env.get_template(template).render(
             base=base, books=books, site_title=SITE_TITLE, repo_url=REPO_URL, **ctx
         )
@@ -684,19 +815,26 @@ def main() -> None:
                 current_volume=vol.key,
             )
             for i, tf in enumerate(vol.files):
-                write(
-                    tf.out,
-                    "text.html",
-                    book=book,
-                    volume=vol,
-                    text=tf,
-                    body=rendered[tf.out],
-                    prev=vol.files[i - 1] if i > 0 else None,
-                    next=vol.files[i + 1] if i + 1 < len(vol.files) else None,
-                    current_book=book.key,
-                    current_volume=vol.key,
-                    current_file=tf.stem,
-                )
+                for variant in vol.variants:
+                    write(
+                        tf.outs(variant),
+                        "text.html",
+                        book=book,
+                        volume=vol,
+                        text=tf,
+                        variant=variant,
+                        variant_names={
+                            v: VARIANT_NAMES[v].get(book.lang, "") if v == "" else VARIANT_NAMES[v]
+                            for v in vol.variants
+                        },
+                        draft_note=DRAFT_NOTE.format(url=REPO_URL),
+                        body=rendered[tf.outs(variant)],
+                        prev=vol.files[i - 1] if i > 0 else None,
+                        next=vol.files[i + 1] if i + 1 < len(vol.files) else None,
+                        current_book=book.key,
+                        current_volume=vol.key,
+                        current_file=tf.stem,
+                    )
     print(f"Built {DIST_DIR.relative_to(ROOT)}/")
 
 

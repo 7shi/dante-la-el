@@ -1,18 +1,51 @@
 {% extends "base.html" %}
-{% block title %}{{ text.label }} — {{ volume.name }} — {{ site_title }}{% endblock %}
+{% set title = text.titles[variant] %}
+{% block title %}{{ title }}{% if variant %} ({{ variant_names[variant] }}){% endif %} — {{ volume.name }} — {{ site_title }}{% endblock %}
+{% block meta %}
+{% if volume.variants|length > 1 %}
+{% for v in volume.variants %}
+<link rel="alternate" hreflang="{{ v or book.lang }}" href="{{ text.name(v) }}">
+{% endfor %}
+{% endif %}
+{% endblock %}
 {% block content %}
 <header class="page-header">
     <p class="eyebrow"><a href="index.html">{{ volume.name }}</a>{% if text.part %} · {{ text.part }}{% endif %} · pp. {{ text.printed }}</p>
-    <h1>{{ text.label }}</h1>
-    {% if text.section and text.section != text.label %}
+    <h1>{{ title }}</h1>
+    {% if volume.variants|length > 1 %}
+    <nav class="variant-tabs" aria-label="Text">
+        {% for v in volume.variants %}
+        {% if v == variant %}<span aria-current="page">{{ variant_names[v] }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v or book.lang }}">{{ variant_names[v] }}</a>{% endif %}
+        {% endfor %}
+    </nav>
+    {% endif %}
+    {% if variant %}
+    <p class="draft-note">{{ draft_note|safe }}</p>
+    {% elif text.section and text.section != text.label %}
     <div class="source-note">{{ text.section_html|safe }}</div>
     {% endif %}
 </header>
-<article class="transcription" lang="{{ book.lang }}">
+<article class="transcription" lang="{{ variant or book.lang }}">
     {{ body|safe }}
 </article>
 <nav class="pager">
-    {% if prev %}<a class="prev" href="{{ prev.stem }}.html">&larr; {{ prev.label }}</a>{% else %}<span></span>{% endif %}
-    {% if next %}<a class="next" href="{{ next.stem }}.html">{{ next.label }} &rarr;</a>{% else %}<span></span>{% endif %}
+    {% if prev %}<a class="prev" href="{{ prev.name(variant) }}">&larr; {{ prev.titles[variant] }}</a>{% else %}<span></span>{% endif %}
+    {% if next %}<a class="next" href="{{ next.name(variant) }}">{{ next.titles[variant] }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
+{% if volume.variants|length > 1 %}
+<script>
+// Carry the printed page in view over to the other variants: they share the
+// anchors of the pages (#p-5).
+document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+    a.addEventListener("click", function () {
+        var marks = document.querySelectorAll(".page-mark"), id = "";
+        for (var i = 0; i < marks.length; i++) {
+            if (marks[i].getBoundingClientRect().top > 80) break;
+            id = marks[i].id;
+        }
+        if (id) a.href = a.href.split("#")[0] + "#" + id;
+    });
+});
+</script>
+{% endif %}
 {% endblock %}

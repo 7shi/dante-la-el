@@ -201,10 +201,10 @@ def la_lines(canticle: str, canto: int, language: str) -> list[Line]:
     return [line for tercet in la_tercets(canticle, canto, language) for line in tercet]
 
 
-def la_tercets(canticle: str, canto: int, language: str) -> list[list[Line]]:
+def la_tercets(canticle: str, canto: int, language: str, marks: bool = False) -> list[list[Line]]:
     """The verse of one canto of texts/la in one language, tercet by tercet
     (tercet n is item n - 1; the lines numbered through the canto, as
-    la_lines)."""
+    la_lines).  With `marks`, the gloss markers of the Italian are kept."""
     (path,) = LA_DIR.glob(f"*-{canticle}-canto-{canto:02d}.md")
     tercet_list: list[list[Line]] = []
     lines: list[Line] = []
@@ -233,7 +233,7 @@ def la_tercets(canticle: str, canto: int, language: str) -> list[list[Line]]:
             text = row.removesuffix("\\").removeprefix("&emsp;")
             if row is rows[0]:
                 text = text[match.end():]
-            if language == "it":
+            if language == "it" and not marks:
                 text = GLOSS_MARK_RE.sub("", text)
             lines.append(Line(len(lines) + 1, text.strip()))
             tercet_list[-1].append(lines[-1])

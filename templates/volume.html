@@ -13,6 +13,9 @@
 </section>
 <section class="contents">
     <h2>Contents</h2>
+    {% if volume.variants|length > 1 %}
+    <p>Each file also has an English translation, linked from the tabs of its page.</p>
+    {% endif %}
     {{ contents|safe }}
 </section>
 {% endblock %}

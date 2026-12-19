@@ -4,16 +4,18 @@ Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site follows
 the design of ilias-latina, with the contents in a sidebar on the left,
 and is built in stages.  At present it publishes the transcriptions of
-[../texts/](../texts/README.md) only, without the translations.
+[../texts/](../texts/README.md), and the English translations of
+Musurus's Greek and Serravalle's Latin from
+[../translations/](../translations/README.md).
 
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
 [_sidebar.html](_sidebar.html) | sidebar: the four books, always shown; under the current book its files, grouped by the parts of its README (the volumes first for the Temple Classics): the cantos as tiles of their numbers in Arabic numerals (the title of each in the tooltip), the other files by name, and the printed pages of the current file under its name, or under the tiles for a canto
-[index.html](index.html) | landing page (`index.html`): the opening line of the root [README.md](../README.md), the books, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions
+[index.html](index.html) | landing page (`index.html`): the opening line of the root [README.md](../README.md), the books, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions and translations
 [book.html](book.html) | the Temple Classics (`texts/temple/index.html`): their part of the Source section of the root README without its list, and their three volumes
-[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents
-[text.html](text.html) | a section file (`texts/en/007-canto-01.html`), with the pager to the previous and next files of its volume
+[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents, which link to the transcriptions (a line above them says that each file has an English translation, where it has)
+[text.html](text.html) | a section file (`texts/en/007-canto-01.html`), or its English translation (`texts/grc/004-canto-01-en.html`), with the pager to the previous and next files of its volume in the same variant
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
@@ -75,8 +77,38 @@ file|description
     it, are left to the image; a caption at the end of that block stays
     (`FIGURE_CAPTIONS` in build.py gives its lines).
 
+- **Translations**: each section file of `grc` and `la` has one more
+  page, its English translation from `translations/en/DIR/`
+  (`004-canto-01-en.html`).  Tabs under the title link the two pages
+  (Greek or Latin, English), and a small script carries the printed page
+  in view over as the anchor (`#p-5`), since the two share the page
+  marks; the `hreflang` alternates name both.  On a translation the
+  sidebar and the pager link to the translations of the files, under
+  English titles: a canto is "Canto I", and the other files have the
+  heading of their translation, or a name in `LABELS_EN` in build.py.
+  A line under the tabs says that the translation is machine-generated
+  and has not been reviewed by translators or scholars, as the README
+  of translations/ does, with a link to its DONE.md on GitHub; it
+  replaces the full Section under the title.  A translation is
+  processed like its original (page marks, footnotes, the heading that
+  repeats the title), and the mark of a paragraph joined to the page
+  where it begins (`<!-- first paragraph joined to p. 2 (022) -->`) is
+  dropped.  Its verse, written as references to the lines
+  (`<!-- verse 1-8 -->`, see
+  [../translations/scripts/verse_refs.py](../translations/scripts/verse_refs.py)),
+  becomes a table of the original and its translation, line for line,
+  from `texts/` and `verse/en/`: Musurus's lines with the numbers
+  printed in them (`#v5`, with `verse/en/grc/`), or Serravalle's
+  tercets with their numbers, each in the Italian of the manuscript
+  (with its gloss markers, and the anchor `#t1`; with `verse/en/la-it/`)
+  and then in the Latin (with `verse/en/la-la/`), as printed; the
+  translation files leave out the Italian tercets, which `translations/`
+  does not translate.  On a narrow screen the
+  translation goes under each line.
+
 Links to a file published on the site (a README or section file of
-`texts/`) are rewritten to its page.  Links to any other file of the
+`texts/`, or a file of `translations/en/` published as a translation)
+are rewritten to its page.  Links to any other file of the
 repository point to it on GitHub on the landing page and are dropped
 elsewhere, keeping their text.
 

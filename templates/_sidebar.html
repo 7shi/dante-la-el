@@ -1,6 +1,6 @@
 {% macro page_list(tf) %}
 <ul class="sidebar-pages" aria-label="Pages">
-    {% for p in tf.pages %}
+    {% for p in tf.pages[variant] %}
     <li><a href="#{{ p.id }}">{{ p.label }}</a></li>
     {% endfor %}
 </ul>
@@ -19,17 +19,17 @@
             {% for tf in item.cantos %}
             {% set active = current_file is defined and current_volume == vol.key and current_file == tf.stem %}
             {% if active %}{% set ns.active = tf %}{% endif %}
-            <li><a href="{{ base }}{{ tf.out }}" title="{{ tf.label }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.canto }}</a></li>
+            <li><a href="{{ base }}{{ tf.outs(variant) }}" title="{{ tf.titles[variant] }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.canto }}</a></li>
             {% endfor %}
         </ul>
-        {% if ns.active and ns.active.pages %}{{ page_list(ns.active) }}{% endif %}
+        {% if ns.active and ns.active.pages[variant] %}{{ page_list(ns.active) }}{% endif %}
     </li>
     {% else %}
     {% set tf = item.file %}
     {% set active = current_file is defined and current_volume == vol.key and current_file == tf.stem %}
     <li>
-        <a href="{{ base }}{{ tf.out }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.label }}</a>
-        {% if active and tf.pages %}{{ page_list(tf) }}{% endif %}
+        <a href="{{ base }}{{ tf.outs(variant) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.titles[variant] }}</a>
+        {% if active and tf.pages[variant] %}{{ page_list(tf) }}{% endif %}
     </li>
     {% endif %}
     {% endfor %}
