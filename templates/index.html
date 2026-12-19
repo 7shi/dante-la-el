@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block meta %}<meta name="description" content="Translations of Dante's Divine Comedy in English, Greek and Latin, transcribed page by page: Carlyle's Inferno, the Temple Classics, Musurus's Greek Inferno and Serravalle's Latin translation and commentary.">{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow">Dante Alighieri</p>
+    <h1>{{ site_title }}</h1>
+</header>
+<section class="prose">
+    {{ intro|safe }}
+    <h2>The books</h2>
+    <ul>
+        {% for book in books %}
+        <li><a href="{{ book.out }}">{{ book.name }}</a></li>
+        {% endfor %}
+    </ul>
+</section>
+<section class="prose">
+    <h2>Sources</h2>
+    {{ sources|safe }}
+</section>
+<section class="prose">
+    <h2>License</h2>
+    <p>The books are in the public domain.  The transcriptions on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be used, including copying and changing them, without asking permission.</p>
+</section>
+{% endblock %}

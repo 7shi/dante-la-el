@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ volume.name }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow">{% if book.single %}Book{% else %}<a href="../index.html">{{ book.name }}</a>{% endif %}</p>
+    <h1>{{ volume.name }}</h1>
+</header>
+<section class="prose">
+    {{ intro|safe }}
+</section>
+<section class="contents">
+    <h2>Contents</h2>
+    {{ contents|safe }}
+</section>
+{% endblock %}

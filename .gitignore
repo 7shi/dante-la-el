@@ -14,3 +14,6 @@ tmp/
 
 # Answers saved by make check-lines in verse/
 verse/check/
+
+# GitHub Pages deployment
+/.gh-pages-worktree/

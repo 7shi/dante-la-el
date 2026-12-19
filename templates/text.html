@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{ text.label }} — {{ volume.name }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow"><a href="index.html">{{ volume.name }}</a>{% if text.part %} · {{ text.part }}{% endif %} · pp. {{ text.printed }}</p>
+    <h1>{{ text.label }}</h1>
+    {% if text.section and text.section != text.label %}
+    <div class="source-note">{{ text.section_html|safe }}</div>
+    {% endif %}
+</header>
+<article class="transcription" lang="{{ book.lang }}">
+    {{ body|safe }}
+</article>
+<nav class="pager">
+    {% if prev %}<a class="prev" href="{{ prev.stem }}.html">&larr; {{ prev.label }}</a>{% else %}<span></span>{% endif %}
+    {% if next %}<a class="next" href="{{ next.stem }}.html">{{ next.label }} &rarr;</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endblock %}

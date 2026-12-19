@@ -78,6 +78,10 @@ converted, so that the whole *Comedy* in this translation can be read and used a
 
 [editions/](editions/) holds reports comparing the Italian and the English of Carlyle's edition, dante-corpus, and Oelsner's edition, on which the commentaries of `grammar/en/en/` and `grammar/en/en-oelsner/` rest. See [editions/README.md](editions/README.md).
 
+## Website
+
+[templates/](templates/README.md) builds a static website for GitHub Pages, published in stages: at present it gives the transcriptions of `texts/` as four books (Carlyle's *Inferno*, the three volumes of the Temple Classics, Musurus's Greek *Inferno* and Serravalle's edition), each with the description and the contents from its README. `make build` in this directory builds it into `dist/`, `make serve` shows it locally and `make deploy` publishes it to the `gh-pages` branch.
+
 ## Earlier work
 
 [Inferno/](Inferno/), [summaries/](summaries/), and [scripts/](scripts/) are from earlier experiments: the opening cantos of the *Inferno* in Latin, Greek, and English, compared with translations by AI and machine translation; summaries of Longfellow's translation by Claude; and the scripts that processed their logs.
