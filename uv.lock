@@ -308,6 +308,9 @@ dependencies = [
 [package.metadata]
 requires-dist = [{ name = "llm7shi", extras = ["statusline"], git = "https://github.com/7shi/llm7shi.git" }]
 
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=8" }]
+
 [[package]]
 name = "dante-la-el"
 version = "0.1.0"
