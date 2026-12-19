@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{% block lang %}en{% endblock %}">
+<html lang="{{ lang }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,7 +17,7 @@
             {% block content %}{% endblock %}
             <footer class="page-footer">
                 {% block footer %}{% endblock %}
-                <p>Transcriptions of public-domain books, checked against the page images. <a href="{{ repo_url }}">Source on GitHub</a>.</p>
+                <p>{{ ui.footer }}{{ " " if lang == "en" }}<a href="{{ repo_url }}">{{ ui.github }}</a>{{ "。" if lang == "ja" else "." }}</p>
             </footer>
         </main>
     </div>

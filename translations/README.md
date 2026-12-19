@@ -22,6 +22,8 @@ The workflow, which can be reused for other OCR-checked books, is in [GUIDE.md](
 
 Each file holds the translation only, keeping the structure of its source one to one: the page comments (`<!-- p. N (NNN) -->`), the headings, the paragraphs, the footnote IDs, and the images. A paragraph that runs over a page is joined into the page where it begins, and the page comment it ran over is followed by `<!-- first paragraph joined to p. N (NNN) -->`. The source and the translation can then be set side by side, paragraph by paragraph.
 
+[`ja/README.md`](ja/README.md) and `ja/<dir>/README.md` are not translations of files but the Japanese of the website's landing and contents pages (see [../templates/README.md](../templates/README.md)): the opening and the Source section of the root README, and the description of each book in its README.
+
 The Italian verse is not translated: the English volumes have their own English beside it, and `la` prints the Italian tercets beside the Latin. The verse translations of `grc` and `la` are translated line for line, as reading aids beside the Greek and the Latin, not in place of them.
 
 ## Verse references

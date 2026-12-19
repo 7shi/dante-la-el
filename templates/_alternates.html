@@ -1,0 +1,3 @@
+{% for alt in alternates %}
+<link rel="alternate" hreflang="{{ alt.lang }}" href="{{ base }}{{ alt.href }}">
+{% endfor %}

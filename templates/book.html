@@ -1,16 +1,18 @@
 {% extends "base.html" %}
-{% block title %}{{ book.name }} — {{ site_title }}{% endblock %}
+{% block title %}{{ book.names[lang] }} — {{ site_title }}{% endblock %}
+{% block meta %}{% include "_alternates.html" %}{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow">Book</p>
-    <h1>{{ book.name }}</h1>
+    <p class="eyebrow">{{ ui.book }}</p>
+    <h1>{{ book.names[lang] }}</h1>
+    {% include "_lang_tabs.html" %}
 </header>
 <section class="prose">
     {{ intro|safe }}
-    <h2>The volumes</h2>
+    <h2>{{ ui.volumes }}</h2>
     <ul class="volume-list">
         {% for vol in book.volumes %}
-        <li><a href="{{ base }}{{ vol.out }}">{{ vol.name }}</a></li>
+        <li><a href="{{ base }}{{ vol.index(lang) }}">{{ vol.names[lang] }}</a></li>
         {% endfor %}
     </ul>
 </section>

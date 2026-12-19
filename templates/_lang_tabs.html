@@ -1,0 +1,5 @@
+<nav class="variant-tabs" aria-label="{{ ui.language }}">
+    {% for alt in alternates %}
+    {% if alt.lang == lang %}<span aria-current="page">{{ ui.lang_names[alt.lang] }}</span>{% else %}<a href="{{ base }}{{ alt.href }}" hreflang="{{ alt.lang }}">{{ ui.lang_names[alt.lang] }}</a>{% endif %}
+    {% endfor %}
+</nav>

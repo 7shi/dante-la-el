@@ -15,6 +15,16 @@ Contents tables list the files, and generates:
 - dist/texts/BOOK/NNN-NAME-en.html       its English translation from
                                          translations/en/DIR/ (grc and la),
                                          with the verse beside its original
+- dist/texts/BOOK/NNN-NAME-ja.html       its Japanese translation from
+                                         translations/ja/DIR/, with the
+                                         verse beside its original (grc
+                                         and la), or the English of the
+                                         poem with the Japanese after
+                                         each paragraph (the English books)
+- dist/index-ja.html, .../index-ja.html  the Japanese of the landing and
+                                         contents pages, from
+                                         translations/ja/README.md and
+                                         translations/ja/DIR/README.md
 - dist/texts/temple/index.html           the Temple Classics, whose three
   dist/texts/temple/VOLUME/...           volumes are pages like a book
 - dist/assets/                           static assets (style.css)
@@ -49,20 +59,97 @@ REPO_URL = "https://github.com/7shi/dante-la-el"
 SITE_TITLE = "Dante in English, Greek and Latin"
 
 sys.path.insert(0, str(TRANSLATIONS_DIR / "scripts"))
+from pages import blocks as md_blocks, is_verse, prepare as join_paragraphs  # noqa: E402
 from verse_refs import (  # noqa: E402
     GRC_DIR, LA_NAME_RE, NUMBER_RE, REF_RE, grc_positions, la_tercets, verse_lines,
 )
 
 # The variants of a text page: "" the transcription, and its translations
-# (translations/LANG/DIR/, where there is one), by the name of their tab.
-VARIANT_NAMES = {"": {"grc": "Greek", "la": "Latin"}, "en": "English"}
-TRANSLATIONS = ["en"]
-DRAFT_NOTE = (
-    'Machine-generated translation (by LLM agents, then checked and reviewed as '
-    'recorded in <a href="{url}/blob/main/translations/DONE.md">DONE.md</a>); it has not been '
-    'reviewed by translators or scholars.  The verse is translated line for line, '
-    'as a reading aid beside the original.'
-)
+# (translations/LANG/DIR/, where there is one).  The Japanese of the English
+# books is set beside the English, paragraph by paragraph ("ja" of a book
+# whose lang is "en"); the others are pages of the translation alone, with
+# the verse beside its original.
+TRANSLATIONS = ["en", "ja"]
+
+# The wording of the site in each language of its pages: the English pages
+# (the transcriptions and the English translations) and the Japanese ones.
+# The Japanese site title, the introduction of the landing page and the
+# Japanese of the READMEs are in translations/ja/README.md and
+# translations/ja/DIR/README.md.
+UI = {
+    "en": {
+        "home": "index.html",
+        "books": "Books",
+        "book": "Book",
+        "the_books": "The books",
+        "volumes": "The volumes",
+        "source": "Source",
+        "contents": "Contents",
+        "pages": "Pages",
+        "cantos": "Cantos",
+        "language": "Language",
+        "lang_names": {"en": "English", "ja": "Japanese"},
+        "footer": "Transcriptions of public-domain books, checked against the page images.",
+        "github": "Source on GitHub",
+        # The tabs of a text page: "" by the language of the book.
+        "variants": {
+            "": {"en": "English", "grc": "Greek", "la": "Latin"},
+            "en": "English",
+            "ja": "Japanese",
+        },
+        "translated": {
+            "en": "Each file also has a Japanese translation, linked from the tabs of its page, where the English of the poem stays beside the Italian, with the Japanese after each paragraph.",
+            "grc": "Each file also has English and Japanese translations, linked from the tabs of its page.",
+        },
+        "draft_note": (
+            'Machine-generated translation (by LLM agents, then checked and reviewed as '
+            'recorded in <a href="{url}/blob/main/translations/DONE.md">DONE.md</a>); it has not been '
+            'reviewed by translators or scholars.'
+        ),
+        "verse_note": "  The verse is translated line for line, as a reading aid beside the original.",
+        "license_heading": "License",
+        "license": 'The books are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be used, including copying and changing them, without asking permission.',
+    },
+    "ja": {
+        "home": "index-ja.html",
+        "books": "書籍",
+        "book": "書籍",
+        "the_books": "書籍",
+        "volumes": "各巻",
+        "source": "底本",
+        "contents": "目次",
+        "pages": "ページ",
+        "cantos": "歌",
+        "language": "言語",
+        "lang_names": {"en": "英語", "ja": "日本語"},
+        "footer": "パブリックドメインの書籍の翻刻（ページ画像と照合済み）。",
+        "github": "GitHub のソース",
+        "variants": {
+            "": {"en": "英語", "grc": "ギリシア語", "la": "ラテン語"},
+            "en": "英語",
+            "ja": "日本語",
+        },
+        "translated": {
+            "en": "各ファイルには日本語訳があり、ページのタブから切り替えられます。日本語訳のページでも詩はイタリア語と英訳のままで、英訳の段落ごとに日本語訳を添えています。",
+            "grc": "各ファイルには英訳と日本語訳があり、ページのタブから切り替えられます。",
+        },
+        "draft_note": (
+            'LLM エージェントによる機械翻訳です（点検と見直しの記録は '
+            '<a href="{url}/blob/main/translations/DONE.md">DONE.md</a>）。'
+            '翻訳者や研究者による校閲は受けていません。'
+        ),
+        "verse_note": "詩は原文の傍らで読むための逐行訳です。",
+        "license_heading": "ライセンス",
+        "license": '書籍はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの部分と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a> によってパブリックドメインに提供されており、複製や改変を含め、許可を求めることなく利用できます。',
+    },
+}
+UI["ja"]["translated"]["la"] = UI["ja"]["translated"]["grc"]
+UI["en"]["translated"]["la"] = UI["en"]["translated"]["grc"]
+
+
+def ui_lang(variant: str) -> str:
+    """The language of the wording of a page of a variant."""
+    return "ja" if variant == "ja" else "en"
 
 # The books of the site, in the order of the sidebar: a key (the directory
 # on the site), the name of a book of several volumes, and its volumes: the
@@ -132,6 +219,52 @@ LABELS_EN = {
     "la/042-purgatorio-preambula": "Preambles",
     "la/109-appendix": "Fragments of a Commentary (Bartolommeo da Colle)",
 }
+
+# The titles of the files in Japanese, where the heading of the Japanese
+# translation is not one: a canto is 第N歌.
+LABELS_JA = {
+    "en/001-title-page": "扉",
+    "en/003-preface-second-and-third-editions": "第2版・第3版への序文",
+    "en-oelsner/001-title-page": "扉",
+    "en-oelsner/038-plan-of-concentric-spheres": "図I：同心球の配置図",
+    "en-oelsner/039-section-of-the-universe": "図II：回転する8つの天の断面図",
+    "en-purgatorio/001-title-page": "扉",
+    "en-purgatorio/037-general-editorial-note": "編集に関する一般的注記",
+    "en-paradiso/001-title-page": "扉",
+    "en-paradiso/036-epigraph": "題辞",
+    "en-paradiso/037-general-editorial-note": "編集に関する一般的注記",
+    "grc/001-title-page": "扉",
+    "la/001-title-page": "扉",
+    "la/002-dedication-to-leo-xiii": "レオ13世への献辞",
+    "la/006-epistola": "献呈書簡",
+    "la/042-purgatorio-preambula": "序論",
+    "la/109-appendix": "注釈断片（バルトロメオ・ダ・コッレ）",
+}
+
+# The Japanese of the names that the READMEs give in English: the Temple
+# Classics, the short names of its volumes, the parts of the Contents and
+# the heads of their tables.
+BOOK_NAMES_JA = {"temple": "テンプル・クラシックス（1903、1904、1910）"}
+SHORT_JA = {"Inferno": "地獄篇", "Purgatorio": "煉獄篇", "Paradiso": "天国篇"}
+PARTS_JA = {
+    "Front matter": "前付",
+    "The Inferno": "地獄篇",
+    "The Purgatorio": "煉獄篇",
+    "The Paradiso": "天国篇",
+    "Notes": "注",
+    "Back matter": "後付",
+    "End matter": "後付",
+    "Appendix and index": "付録と索引",
+}
+HEADS_JA = {
+    "Section": "節",
+    "Canto": "歌",
+    "Pages": "ページ",
+    "First line": "冒頭行",
+    "After the notes": "注の後",
+    "Essay": "論考",
+}
+HEADS_EN = {v: k for k, v in HEADS_JA.items()}
 
 # The words printed on the maps and diagrams are transcribed in the block
 # after the image; the site leaves them to the image. Some blocks end with the
@@ -210,10 +343,15 @@ class Volume:
     files: list[TextFile] = field(default_factory=list)
     contents: list[dict] = field(default_factory=list)  # parts of the README
     variants: list[str] = field(default_factory=lambda: [""])
+    names: dict[str, str] = field(default_factory=dict)  # by language
+    shorts: dict[str, str] = field(default_factory=dict)  # by language
 
     @property
     def out(self) -> str:
         return f"{self.out_dir}/index.html"
+
+    def index(self, lang: str) -> str:
+        return f"{self.out_dir}/{UI[lang]['home']}"
 
     def sidebar(self) -> list[dict]:
         """The files in the sidebar, by the parts of the README: each part a
@@ -239,10 +377,17 @@ class Book:
     name: str
     lang: str
     volumes: list[Volume]
+    names: dict[str, str] = field(default_factory=dict)  # by language
 
     @property
     def out(self) -> str:
         return f"texts/{self.key}/index.html"
+
+    def index(self, lang: str) -> str:
+        """The page of the book: of its volume, if it has only one."""
+        if self.single:
+            return self.volumes[0].index(lang)
+        return f"texts/{self.key}/{UI[lang]['home']}"
 
     @property
     def single(self) -> bool:
@@ -260,13 +405,19 @@ VOLUME_DIRS: dict[str, str] = {
 }
 
 
-def site_target(repo_path: str) -> str | None:
-    """The page on the site that publishes a repository file, if any."""
-    m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
+def site_target(repo_path: str, lang: str = "en") -> str | None:
+    """The page on the site that publishes a repository file, if any: in
+    `lang`, the language of the page that links to it, where the file has
+    a page in it (a Japanese page links to the Japanese pages)."""
+    if lang == "ja" and repo_path in ("README.md", "translations/ja/README.md"):
+        return "index-ja.html"
+    m = re.fullmatch(r"(?:texts|translations/ja)/([^/]+)/(?:README\.md)?", repo_path)
     if m and m.group(1) in VOLUME_DIRS:
-        return f"{VOLUME_DIRS[m.group(1)]}/index.html"
+        return f"{VOLUME_DIRS[m.group(1)]}/{UI[lang]['home']}"
     m = re.fullmatch(r"texts/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
     if m and m.group(1) in VOLUME_DIRS:
+        if lang == "ja" and (TRANSLATIONS_DIR / "ja" / m.group(1) / f"{m.group(2)}.md").exists():
+            return f"{VOLUME_DIRS[m.group(1)]}/{m.group(2)}-ja.html"
         return f"{VOLUME_DIRS[m.group(1)]}/{m.group(2)}.html"
     m = re.fullmatch(r"translations/([a-z]+)/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
     if m and m.group(1) in TRANSLATIONS and m.group(2) in VOLUME_DIRS:
@@ -286,7 +437,8 @@ def rewrite_href(href: str, src: Path, out: str, github: bool, repo: bool = Fals
     repo_path = os.path.relpath(os.path.normpath(src.parent / path), ROOT)
     if path.endswith("/"):
         repo_path += "/"
-    target = None if repo else site_target(repo_path)
+    lang = "ja" if out.endswith("-ja.html") else "en"
+    target = None if repo else site_target(repo_path, lang)
     if target is None:
         if not github:
             return None
@@ -315,7 +467,7 @@ class SiteTreeprocessor(Treeprocessor):
                 else:
                     a.set("href", new)
         for table in root.iter("table"):
-            heads = [(th.text or "").strip() for th in table.iter("th")]
+            heads = [HEADS_EN.get(h, h) for h in ((th.text or "").strip() for th in table.iter("th"))]
             classes = ["col-" + re.sub(r"\W+", "-", h.lower()).strip("-") for h in heads]
             for row in table.iter("tr"):
                 for cell, cls in zip(list(row), classes):
@@ -404,9 +556,12 @@ def extract_footnotes(body: str, src: Path, out: str, stash: dict[str, str]) -> 
     return "\n".join(out)
 
 
-def fn_ref(label: str) -> str:
+def fn_ref(label: str, anchor: bool = True) -> str:
+    """A footnote reference; the Japanese beside the English refers to the
+    same note without an anchor of its own."""
+    rid = f' id="fnref-{label}"' if anchor else ""
     return (
-        f'<sup class="fnref" id="fnref-{label}">'
+        f'<sup class="fnref"{rid}>'
         f'<a href="#fn-{label}">{note_number(label)}</a></sup>'
     )
 
@@ -499,7 +654,14 @@ def drop_title(body: str, title: str) -> str:
     return re.sub(rf"^# {re.escape(title)}\n\n?", "", body, count=1, flags=re.M)
 
 
+# Text that Markdown leaves as it is (a line of verse, mostly): no marks of
+# Markdown, entities or HTML, line breaks, or a number that starts a list.
+PLAIN_RE = re.compile(r"(?:&emsp;)?(?!\d+\.)[^*_\[\]`<>\\!&#|+=~\n-]*")
+
+
 def inline(text: str, src: Path, out: str) -> str:
+    if PLAIN_RE.fullmatch(text) and text == text.strip():
+        return text
     return render(text, src, out).removeprefix("<p>").removesuffix("</p>")
 
 
@@ -559,14 +721,146 @@ def verse_pairs(body: str, tf: TextFile, variant: str, stash: dict[str, str]) ->
     return re.sub(REF_RE.pattern.strip("^$"), table, body)
 
 
+def block_kind(block: str) -> str:
+    """The kind of a block of a section file, to pair the English with its
+    Japanese: a page comment as it is, a heading by its level, a footnote
+    by its label, an image, verse, or a paragraph."""
+    b = block.strip()
+    if b.startswith("<!--"):
+        return b
+    if b.startswith("#"):
+        return b.split(" ", 1)[0]
+    if b.startswith("[^"):
+        return b.split(":", 1)[0]
+    if b.startswith("!["):
+        return "image"
+    return "verse" if is_verse(b) else "paragraph"
+
+
+# A short note on a line in Carlyle's cantos (`130\. Introcque, ...`).
+VERSE_NOTE_RE = re.compile(r"^\d{1,3}\\\. ")
+
+
+def pair_blocks(en: list[str], ja: list[str]) -> list[tuple[str | None, str | None]]:
+    """Pair the blocks of an English file with those of its Japanese
+    translation, which keeps its blocks with the paragraphs joined over
+    the pages and leaves out the Italian verse (see translations/README.md):
+    page by page, by their kinds.  Where verse and paragraphs stand alike
+    in both, they pair as they stand (lines of the title pages that are a
+    paragraph in Japanese); a run that does not pair is tried so, and else
+    left unpaired, None on the other side."""
+    import difflib
+
+    def kinds(bs: list[str], loose: bool = False) -> list[str]:
+        ks = [block_kind(b) for b in bs]
+        return ["text" if loose and k in ("verse", "paragraph") else k for k in ks]
+
+    def merge(en: list[str], ja: list[str], loose: bool = False) -> list[tuple]:
+        if kinds(en, True) == kinds(ja, True):
+            return list(zip(en, ja))
+        out: list[tuple] = []
+        matcher = difflib.SequenceMatcher(None, kinds(en, loose), kinds(ja, loose), autojunk=False)
+        for op, i1, i2, j1, j2 in matcher.get_opcodes():
+            if op == "equal":
+                out += zip(en[i1:i2], ja[j1:j2])
+            elif not loose and i1 < i2 and j1 < j2:
+                out += merge(en[i1:i2], ja[j1:j2], loose=True)
+            else:
+                out += [(e, None) for e in en[i1:i2]] + [(None, j) for j in ja[j1:j2]]
+        return out
+
+    def pages_of(bs: list[str]) -> list[list[str]]:
+        """The blocks by page: each run starts at a page comment."""
+        runs: list[list[str]] = [[]]
+        for b in bs:
+            if b.lstrip().startswith("<!--") and runs[-1]:
+                runs.append([])
+            runs[-1].append(b)
+        return runs
+
+    en_pages, ja_pages = pages_of(en), pages_of(ja)
+    heads = lambda runs: [r[0].strip() if r[0].lstrip().startswith("<!--") else "" for r in runs]
+    out: list[tuple] = []
+    matcher = difflib.SequenceMatcher(None, heads(en_pages), heads(ja_pages), autojunk=False)
+    for op, i1, i2, j1, j2 in matcher.get_opcodes():
+        if op == "equal":
+            for e, j in zip(en_pages[i1:i2], ja_pages[j1:j2]):
+                out += merge(e, j)
+        else:
+            out += merge(sum(en_pages[i1:i2], []), sum(ja_pages[j1:j2], []))
+    return out
+
+
+def beside(tf: TextFile, stash: dict[str, str]) -> str:
+    """The Japanese page of a file of an English book: its Japanese
+    translation, with the poem as in the English book: the Italian verse,
+    and the English translation of it, each paragraph followed by its
+    Japanese.  The rest (the front and back matter, the argument, the
+    notes and footnotes) is in Japanese only.  The English of the poem is
+    the prose of a canto after its argument (in the Temple Classics from
+    the first band of text of a spread, `<!-- p. 2 (014), text -->`), up
+    to its Notes, but for the notes of the Temple Classics at the foot of
+    a spread (`, notes`) and Carlyle's short notes on lines
+    (VERSE_NOTE_RE)."""
+    src, out = tf.srcs("ja"), tf.outs("ja")
+
+    def load(text: str) -> list[str]:
+        text = drop_figure_words(JOINED_RE.sub("", SCAN_RE.sub("", text)), tf)
+        return [b for b in md_blocks(text) if b.strip()]
+
+    def stashed(block: str, lang: str, cls: str, anchor: bool) -> str:
+        """A paragraph of the poem, rendered apart in its language."""
+        if anchor:
+            text = place_labels(block)
+        else:
+            text = LABEL_RE.sub("", block)
+        text = FN_REF_RE.sub(lambda r: fn_ref(r.group(1), anchor=anchor), hard_breaks(text))
+        key = f"POEM{len(stash)}X"
+        stash[key] = f'<div class="{cls}" lang="{lang}">{render(text, src, out)}</div>'
+        return key
+
+    state = "front"  # front, argument, poem, notes
+    band = ""
+    blocks: list[str] = []
+    for e, j in pair_blocks(load(join_paragraphs(tf.src)[0]), load(src.read_text())):
+        kind = block_kind(e if e is not None else j)
+        if kind.startswith("<!--"):
+            if e is not None:
+                band = "notes" if e.rstrip().endswith(", notes -->") else ""
+                if state == "argument" and (tf.volume == "en" or e.rstrip().endswith(", text -->")):
+                    state = "poem"
+                blocks.append(e)
+            continue
+        if kind == "##" and e is not None:
+            title = e.split(" ", 1)[1].strip()
+            if tf.canto is not None and title == "Argument":
+                state = "argument"
+            elif title == "Notes":
+                state = "notes"
+        if (
+            e is not None and j is not None and kind == "paragraph"
+            and state == "poem" and band != "notes" and not VERSE_NOTE_RE.match(e)
+        ):
+            blocks += [stashed(e, "en", "original", True), stashed(j, "ja", "beside", False)]
+        elif j is not None:
+            blocks.append(j)
+        elif kind == "verse":  # the Italian, which is not translated
+            blocks.append(e)
+    return "\n\n".join(blocks) + "\n"
+
+
 def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str], variant: str = "") -> str:
     src, out = tf.srcs(variant), tf.outs(variant)
+    paired = variant == "ja" and lang == "en"
+    if paired:
+        src, body = tf.src, beside(tf, stash)
     body = SCAN_RE.sub("", body)
     body = JOINED_RE.sub("", body)
     body = drop_title(body, tf.titles[variant])
-    body = drop_figure_words(body, tf)
+    if not paired:  # dropped by beside()
+        body = drop_figure_words(body, tf)
     body = extract_footnotes(body, src, out, stash)
-    if variant:
+    if variant and not paired:
         body = verse_pairs(body, tf, variant, stash)
     else:
         body = number_verses(body, tf, lang)
@@ -595,8 +889,10 @@ def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str], varian
 
 
 def postprocess(html: str, stash: dict[str, str]) -> str:
-    for key, note in stash.items():
-        html = html.replace(f"<p>{key}</p>", note)
+    # Twice: the Japanese of a footnote is in its note.
+    for _ in range(2):
+        for key, note in stash.items():
+            html = html.replace(f"<p>{key}</p>", note)
     # Verse paragraphs leave room for their numbers in the margin.
     return PARA_RE.sub(
         lambda m: ('<p class="verse">' if 'class="vnum' in m.group(1) else "<p>")
@@ -611,6 +907,8 @@ def render_text(tf: TextFile, lang: str, variant: str = "") -> str:
     tf.pages[variant] = []
     body = preprocess(src.read_text(), tf, lang, stash, variant)
     html = postprocess(render(body, src, out), stash)
+    if variant == "ja" and lang == "en":  # the Italian verse on a Japanese page
+        html = html.replace('<p class="verse">', '<p class="verse" lang="it">')
     for key in stash:
         if key in html:
             print(f"warning: {src.relative_to(ROOT)}: {key} left")
@@ -627,6 +925,12 @@ def split_row(line: str) -> list[str]:
 def load_volume(key: str, out_dir: str, short: str | None) -> Volume:
     readme = (TEXTS_DIR / key / "README.md").read_text()
     vol = Volume(key, out_dir, readme.splitlines()[0].lstrip("# ").strip(), short)
+    ja_readme = TRANSLATIONS_DIR / "ja" / key / "README.md"
+    vol.names = {
+        "en": vol.name,
+        "ja": ja_readme.read_text().splitlines()[0].lstrip("# ").strip() if ja_readme.exists() else vol.name,
+    }
+    vol.shorts = {"en": short, "ja": SHORT_JA.get(short, short)}
     contents = readme.split("\n## Contents\n", 1)[1]
     part: dict = {"heading": None, "heads": None, "rows": []}
     vol.contents.append(part)
@@ -658,6 +962,12 @@ def load_volume(key: str, out_dir: str, short: str | None) -> Volume:
                     tf.titles["en"] = "Canto " + re.search(r"\((\w+)\)", cells["Canto"]).group(1)
                 else:
                     tf.titles["en"] = LABELS_EN.get(f"{key}/{stem}", label)
+            if tf.srcs("ja").exists():
+                heading = re.search(r"^# (.+)$", tf.srcs("ja").read_text(), re.M)
+                tf.titles["ja"] = (
+                    f"第{tf.canto}歌" if tf.canto is not None
+                    else LABELS_JA.get(f"{key}/{stem}", heading.group(1) if heading else label)
+                )
             html = render(section, tf.src, tf.out) if section else ""
             tf.section_html = html.removeprefix("<p>").removesuffix("</p>")
             vol.files.append(tf)
@@ -667,38 +977,63 @@ def load_volume(key: str, out_dir: str, short: str | None) -> Volume:
     return vol
 
 
-def volume_intro(key: str) -> tuple[str, str]:
+def volume_intro(key: str, lang: str = "en") -> tuple[Path, str, str]:
     """The README of a volume: its first paragraph, the description of the
     book, and apart from it its sections other than the notes on reading
-    the files and the contents."""
-    readme = (TEXTS_DIR / key / "README.md").read_text()
-    head, *sections = re.split(r"\n(?=## )", readme.split("\n", 1)[1])
-    first = head.strip().split("\n\n")[0]
+    the files and the contents.  In Japanese, translations/ja/DIR/README.md,
+    whose first paragraph tells what it is the draft of, and the
+    description after it, and its sections; the English, while there is no
+    Japanese."""
+    src = TRANSLATIONS_DIR / "ja" / key / "README.md"
+    if lang == "en" or not src.exists():
+        src = TEXTS_DIR / key / "README.md"
+        lang = "en"
+    head, *sections = re.split(r"\n(?=## )", src.read_text().split("\n", 1)[1])
+    first = head.strip().split("\n\n")[1 if lang == "ja" else 0]
     keep = [s for s in sections if not s.startswith(("## Reading the files", "## Contents"))]
-    return first, "\n\n".join(keep)
+    return src, first, "\n\n".join(keep)
 
 
-def volume_contents(vol: Volume) -> str:
+def volume_contents(vol: Volume, lang: str = "en") -> str:
     """The Contents of a README as Markdown: its tables without the File
-    column, the first cell of each row linked to the page of its file."""
+    column, the first cell of each row linked to the page of its file.  In
+    Japanese the headings, and the first cells as the titles of the
+    Japanese pages; the other cells are as in the README."""
     out = []
     for part in vol.contents:
         if part["heading"]:
-            out.append(f"### {part['heading']}\n")
+            heading = PARTS_JA.get(part["heading"], part["heading"]) if lang == "ja" else part["heading"]
+            out.append(f"### {heading}\n")
         heads = [h for h in part["heads"] if h != "File"]
-        out.append("| " + " | ".join(heads) + " |")
+        out.append("| " + " | ".join(HEADS_JA[h] if lang == "ja" else h for h in heads) + " |")
         out.append("|" + "---|" * len(heads))
         for tf, cells in part["rows"]:
             row = [cells[h] for h in heads]
+            if lang == "ja" and "ja" in tf.titles:
+                row[0] = tf.titles["ja"]
             row[0] = f"[{row[0]}]({tf.stem}.md)"
             out.append("| " + " | ".join(row) + " |")
         out.append("")
     return "\n".join(out)
 
 
-def root_section(name: str) -> str:
-    root = (ROOT / "README.md").read_text()
+JA_README = TRANSLATIONS_DIR / "ja" / "README.md"
+
+
+def root_section(name: str, src: Path = ROOT / "README.md") -> str:
+    root = src.read_text() + "\n## "
     return re.search(rf"\n## {name}\n(.*?)\n## ", root, re.S).group(1).strip()
+
+
+def landing(lang: str) -> tuple[Path, str, str]:
+    """The landing page: the README it comes from, the site title and the
+    introduction (the paragraph under the heading of the root README; in
+    Japanese, translations/ja/README.md, its heading and its section
+    このサイトについて)."""
+    if lang == "ja" and JA_README.exists():
+        title = JA_README.read_text().splitlines()[0].lstrip("# ").strip()
+        return JA_README, title, root_section("このサイトについて", JA_README)
+    return ROOT / "README.md", SITE_TITLE, (ROOT / "README.md").read_text().split("\n\n")[1]
 
 
 # The groups of the Source section of the root README, by the start of
@@ -709,17 +1044,26 @@ SOURCE_GROUPS = {
     "Ancient Greek": "grc",
     "English (Carlyle": "en",
     "English (The Temple": "temple",
+    # The Japanese of the section, in translations/ja/README.md (底本).
+    "ラテン語": "la",
+    "古代ギリシア語": "grc",
+    "英語（カーライル": "en",
+    "英語（テンプル": "temple",
 }
 
 
-def root_sources() -> dict[str, str]:
+def root_sources(lang: str = "en") -> tuple[Path, dict[str, str]]:
     """The Source section of the root README split by book: for each, its
     heading line and paragraphs (the introduction) and its list.  The list
     of the Temple Classics is split by volume, keyed by the texts/ directory
     named in each item."""
     groups: dict[str, list[list[str]]] = {}
     current = None
-    for chunk in root_section("Source").split("\n\n"):
+    src = ROOT / "README.md"
+    section = "Source"
+    if lang == "ja" and JA_README.exists():
+        src, section = JA_README, "底本"
+    for chunk in root_section(section, src).split("\n\n"):
         if chunk.startswith("* "):
             groups[current][1].append(chunk)
             continue
@@ -735,11 +1079,11 @@ def root_sources() -> dict[str, str]:
         if key == "temple":
             out[key] = "\n\n".join(intro)
             for item in re.split(r"\n(?=\* )", items):
-                vol = re.search(r"\(texts/([^/]+)/\)", item).group(1)
+                vol = re.search(r"\((?:\.\./\.\./)?texts/([^/]+)/\)", item).group(1)
                 out[vol] = item
         else:
             out[key] = "\n\n".join([*intro, items])
-    return out
+    return src, out
 
 
 # --- build --------------------------------------------------------------
@@ -755,7 +1099,9 @@ def main() -> None:
     books = []
     for key, name, lang, vols in BOOKS:
         volumes = [load_volume(*v) for v in vols]
-        books.append(Book(key, name or volumes[0].name, lang, volumes))
+        book = Book(key, name or volumes[0].name, lang, volumes)
+        book.names = {"en": book.name, "ja": BOOK_NAMES_JA.get(key) or volumes[0].names["ja"]}
+        books.append(book)
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
@@ -774,48 +1120,78 @@ def main() -> None:
                 for variant in vol.variants:
                     rendered[tf.outs(variant)] = render_text(tf, book.lang, variant)
 
+    titles = {lang: landing(lang)[1] for lang in UI}
+
     def write(out: str, template: str, **ctx) -> None:
+        """A page; `lang` is the language of its wording, and `alternates`
+        the page in the other language (the landing and contents pages)."""
         base = os.path.relpath(".", os.path.dirname(out) or ".")
         base = "" if base == "." else base + "/"
         ctx.setdefault("variant", "")
+        lang = ctx.setdefault("lang", ui_lang(ctx["variant"]))
         html = env.get_template(template).render(
-            base=base, books=books, site_title=SITE_TITLE, repo_url=REPO_URL, **ctx
+            base=base, books=books, site_title=titles[lang], ui=UI[lang], parts_ja=PARTS_JA, repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
-    root = ROOT / "README.md"
-    intro = (ROOT / "README.md").read_text().split("\n\n")[1]
-    write("index.html", "index.html", intro=render(intro, root, "index.html", github=True))
+    def alternates(page) -> list[dict]:
+        return [{"lang": lang, "href": page(lang)} for lang in UI]
 
-    sources = root_sources()
+    for lang in UI:
+        src, _, intro = landing(lang)
+        out = UI[lang]["home"]
+        write(
+            out,
+            "index.html",
+            lang=lang,
+            alternates=alternates(lambda l: UI[l]["home"]),
+            intro=render(intro, src, out, github=True),
+        )
+
+    for lang in UI:
+        root, sources = root_sources(lang)
+        for book in books:
+            if not book.single:
+                out = book.index(lang)
+                write(
+                    out,
+                    "book.html",
+                    lang=lang,
+                    alternates=alternates(book.index),
+                    book=book,
+                    intro=render(sources[book.key], root, out, github=True, repo=True),
+                    current_book=book.key,
+                )
+            for vol in book.volumes:
+                out = vol.index(lang)
+                src, first, rest = volume_intro(vol.key, lang)
+                contents_src = TEXTS_DIR / vol.key / "README.md"
+                write(
+                    out,
+                    "volume.html",
+                    lang=lang,
+                    alternates=alternates(vol.index),
+                    book=book,
+                    volume=vol,
+                    intro=render(first, src, out),
+                    sections=render(rest, src, out),
+                    source=render(sources[vol.key], root, out, github=True, repo=True),
+                    contents=render(volume_contents(vol, lang), contents_src, out),
+                    current_book=book.key,
+                    current_volume=vol.key,
+                )
+
     for book in books:
-        if not book.single:
-            write(
-                book.out,
-                "book.html",
-                book=book,
-                intro=render(sources[book.key], root, book.out, github=True, repo=True),
-                current_book=book.key,
-            )
         for vol in book.volumes:
-            src = TEXTS_DIR / vol.key / "README.md"
-            first, rest = volume_intro(vol.key)
-            write(
-                vol.out,
-                "volume.html",
-                book=book,
-                volume=vol,
-                intro=render(first, src, vol.out),
-                sections=render(rest, src, vol.out),
-                source=render(sources[vol.key], root, vol.out, github=True, repo=True),
-                contents=render(volume_contents(vol), src, vol.out),
-                current_book=book.key,
-                current_volume=vol.key,
-            )
             for i, tf in enumerate(vol.files):
                 for variant in vol.variants:
+                    lang = ui_lang(variant)
+                    note = UI[lang]["draft_note"].format(url=REPO_URL)
+                    if book.lang != "en":
+                        note += UI[lang]["verse_note"]
+                    names = UI[lang]["variants"]
                     write(
                         tf.outs(variant),
                         "text.html",
@@ -824,10 +1200,10 @@ def main() -> None:
                         text=tf,
                         variant=variant,
                         variant_names={
-                            v: VARIANT_NAMES[v].get(book.lang, "") if v == "" else VARIANT_NAMES[v]
-                            for v in vol.variants
+                            v: names[v][book.lang] if v == "" else names[v] for v in vol.variants
                         },
-                        draft_note=DRAFT_NOTE.format(url=REPO_URL),
+                        draft_note=note,
+                        article_lang=variant or book.lang,
                         body=rendered[tf.outs(variant)],
                         prev=vol.files[i - 1] if i > 0 else None,
                         next=vol.files[i + 1] if i + 1 < len(vol.files) else None,

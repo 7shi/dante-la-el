@@ -4,18 +4,22 @@ Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site follows
 the design of ilias-latina, with the contents in a sidebar on the left,
 and is built in stages.  At present it publishes the transcriptions of
-[../texts/](../texts/README.md), and the English translations of
-Musurus's Greek and Serravalle's Latin from
-[../translations/](../translations/README.md).
+[../texts/](../texts/README.md), and from
+[../translations/](../translations/README.md) the English and Japanese
+translations of Musurus's Greek and Serravalle's Latin and the Japanese
+translations of the English books.  Every page is in English or in
+Japanese (`-ja.html`, `index-ja.html`), with the wording of the site in
+its language (`UI` in build.py).
 
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
-[_sidebar.html](_sidebar.html) | sidebar: the four books, always shown; under the current book its files, grouped by the parts of its README (the volumes first for the Temple Classics): the cantos as tiles of their numbers in Arabic numerals (the title of each in the tooltip), the other files by name, and the printed pages of the current file under its name, or under the tiles for a canto
-[index.html](index.html) | landing page (`index.html`): the opening line of the root [README.md](../README.md), the books, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions and translations
-[book.html](book.html) | the Temple Classics (`texts/temple/index.html`): their part of the Source section of the root README without its list, and their three volumes
-[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents, which link to the transcriptions (a line above them says that each file has an English translation, where it has)
-[text.html](text.html) | a section file (`texts/en/007-canto-01.html`), or its English translation (`texts/grc/004-canto-01-en.html`), with the pager to the previous and next files of its volume in the same variant
+[_lang_tabs.html](_lang_tabs.html), [_alternates.html](_alternates.html) | the tabs (English, Japanese) and the `hreflang` alternates of the landing page, the Temple Classics and the volumes, which link each page to the other language
+[_sidebar.html](_sidebar.html) | sidebar, in the language of the page, linking to the pages in it: the four books, always shown; under the current book its files, grouped by the parts of its README (the volumes first for the Temple Classics): the cantos as tiles of their numbers in Arabic numerals (the title of each in the tooltip), the other files by name, and the printed pages of the current file under its name, or under the tiles for a canto
+[index.html](index.html) | landing page (`index.html`, `index-ja.html`): the opening line of the root [README.md](../README.md), the books, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions and translations
+[book.html](book.html) | the Temple Classics (`texts/temple/index.html`, `index-ja.html`): their part of the Source section of the root README without its list, and their three volumes
+[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents, which link to the transcriptions (a line above them says that each file has translations, linked from its tabs)
+[text.html](text.html) | a section file (`texts/en/007-canto-01.html`), or a translation of it (`texts/grc/004-canto-01-en.html`, `texts/grc/004-canto-01-ja.html`, `texts/en/007-canto-01-ja.html`), with the pager to the previous and next files of its volume in the same variant
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
@@ -77,15 +81,29 @@ file|description
     it, are left to the image; a caption at the end of that block stays
     (`FIGURE_CAPTIONS` in build.py gives its lines).
 
-- **Translations**: each section file of `grc` and `la` has one more
-  page, its English translation from `translations/en/DIR/`
-  (`004-canto-01-en.html`).  Tabs under the title link the two pages
-  (Greek or Latin, English), and a small script carries the printed page
-  in view over as the anchor (`#p-5`), since the two share the page
-  marks; the `hreflang` alternates name both.  On a translation the
-  sidebar and the pager link to the translations of the files, under
-  English titles: a canto is "Canto I", and the other files have the
-  heading of their translation, or a name in `LABELS_EN` in build.py.
+- **Japanese pages**: the Japanese of the landing page, of the Source
+  section of the root README and of the volume pages is in
+  [../translations/ja/README.md](../translations/ja/README.md) (its
+  heading is the Japanese site title; its sections このサイトについて and
+  底本, the latter split by book as the English) and in
+  `translations/ja/DIR/README.md` (its heading the name of the volume;
+  after the paragraph that tells what it is, the description of the
+  book and the sections, as in the English).  The name of the Temple
+  Classics, the short names of its volumes, the parts of the Contents
+  and the heads of their tables are in build.py (`BOOK_NAMES_JA`,
+  `SHORT_JA`, `PARTS_JA`, `HEADS_JA`).  The Contents of a Japanese
+  volume page link to the Japanese pages, with their titles in the first
+  column; the other cells are as in the README.
+- **Translations**: each section file has a page for each of its
+  translations in `translations/LANG/DIR/` (`004-canto-01-en.html`,
+  `004-canto-01-ja.html`).  Tabs under the title link the pages (Greek
+  or Latin, English, Japanese; English, Japanese), and a small
+  script carries the printed page in view over as the anchor (`#p-5`),
+  since they share the page marks; the `hreflang` alternates name all.
+  On a translation the sidebar and the pager link to the translations
+  of the files, under titles in their language: a canto is "Canto I" or
+  第1歌, and the other files have the heading of their translation, or a
+  name in `LABELS_EN` or `LABELS_JA` in build.py.
   A line under the tabs says that the translation is machine-generated
   and has not been reviewed by translators or scholars, as the README
   of translations/ does, with a link to its DONE.md on GitHub; it
@@ -103,12 +121,34 @@ file|description
   (with its gloss markers, and the anchor `#t1`; with `verse/en/la-it/`)
   and then in the Latin (with `verse/en/la-la/`), as printed; the
   translation files leave out the Italian tercets, which `translations/`
-  does not translate.  On a narrow screen the
-  translation goes under each line.
+  does not translate.  The Japanese pages take the verse from
+  `verse/ja/`.  On a narrow screen the translation goes under each line.
+- **The Japanese of the English books** (Carlyle and the Temple
+  Classics, `007-canto-01-ja.html`) is a page of the Japanese
+  translation, like the others, but for the poem, which stays as in the
+  book: the Italian verse, and the English translation of it, each
+  paragraph followed by its Japanese (`.beside`).  The front and back
+  matter, the arguments, the notes and the footnotes are in Japanese
+  only, as in ilias-latina.  The English of the poem is the prose of a
+  canto after its argument (in the Temple Classics from the first band
+  of text of a spread, `<!-- p. 2 (014), text -->`) up to its Notes,
+  but for the notes at the foot of a spread of the Temple Classics
+  (`, notes`) and Carlyle's short notes on lines (`130\. ...`).  To
+  find the English and the Italian, the Japanese is paired with the
+  English: the Japanese keeps the blocks of the English with the
+  paragraphs joined over the pages and leaves out the Italian verse (see
+  [../translations/README.md](../translations/README.md)), so the
+  English is joined as `translations/scripts/pages.py prepare` joins it
+  and the blocks are paired page by page by their kinds (page comment,
+  heading, footnote, image, verse, paragraph); where the kinds differ,
+  as on the title pages, verse and paragraphs pair as they stand.  The
+  Italian verse that the Japanese leaves out (also when quoted in the
+  front matter) stays in its place.
 
 Links to a file published on the site (a README or section file of
-`texts/`, or a file of `translations/en/` published as a translation)
-are rewritten to its page.  Links to any other file of the
+`texts/`, or a file of `translations/LANG/` published as a translation)
+are rewritten to its page; on a Japanese page, to its Japanese page
+where it has one.  Links to any other file of the
 repository point to it on GitHub on the landing page and are dropped
 elsewhere, keeping their text.
 

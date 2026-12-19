@@ -332,6 +332,20 @@ a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
 .variant-tabs span { color: var(--ink); font-weight: 600; background: var(--paper); border-color: var(--rule); }
 .draft-note { margin: 0.75rem 0 0; font-family: var(--font-ui); font-size: 0.875rem; color: var(--ink-soft); }
 
+/* The Japanese pages; on those of the English books, the Japanese of the
+   English of the poem after each paragraph (.beside). */
+html[lang="ja"] body, .beside { font-family: var(--font-text), "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+html[lang="ja"] body { line-height: 1.8; }
+html[lang="ja"] .sidebar, html[lang="ja"] .page-footer, html[lang="ja"] .eyebrow,
+html[lang="ja"] .variant-tabs, html[lang="ja"] .draft-note, html[lang="ja"] .contents th {
+    font-family: var(--font-ui), "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+}
+html[lang="ja"] .sidebar-title a { font-style: normal; }
+.transcription div.beside { margin: -0.4rem 0 1.1rem; padding-left: 0.9rem; border-left: 3px solid var(--rule); font-size: 0.95rem; line-height: 1.8; color: var(--ink-soft); }
+.transcription div.original p:last-child { margin-bottom: 0.9rem; }
+.transcription div.beside p { margin: 0 0 0.5rem; }
+.transcription div.beside p:last-child { margin-bottom: 0; }
+
 /* The verse of a translation beside its original, line for line. */
 .transcription table.verse-pair { width: 100%; margin: 0 0 1.25rem; font-size: 1rem; }
 .verse-pair td { padding: 0 0.75rem 0 0; border: none; line-height: 1.6; }

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set title = text.titles[variant] %}
-{% block title %}{{ title }}{% if variant %} ({{ variant_names[variant] }}){% endif %} — {{ volume.name }} — {{ site_title }}{% endblock %}
+{% block title %}{{ title }}{% if variant == "en" %} ({{ variant_names[variant] }}){% endif %} — {{ volume.names[lang] }} — {{ site_title }}{% endblock %}
 {% block meta %}
 {% if volume.variants|length > 1 %}
 {% for v in volume.variants %}
@@ -10,10 +10,10 @@
 {% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow"><a href="index.html">{{ volume.name }}</a>{% if text.part %} · {{ text.part }}{% endif %} · pp. {{ text.printed }}</p>
+    <p class="eyebrow"><a href="{{ ui.home }}">{{ volume.names[lang] }}</a>{% if text.part %} · {{ parts_ja.get(text.part, text.part) if lang == "ja" else text.part }}{% endif %} · pp. {{ text.printed }}</p>
     <h1>{{ title }}</h1>
     {% if volume.variants|length > 1 %}
-    <nav class="variant-tabs" aria-label="Text">
+    <nav class="variant-tabs" aria-label="{{ ui.language }}">
         {% for v in volume.variants %}
         {% if v == variant %}<span aria-current="page">{{ variant_names[v] }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v or book.lang }}">{{ variant_names[v] }}</a>{% endif %}
         {% endfor %}
@@ -25,7 +25,7 @@
     <div class="source-note">{{ text.section_html|safe }}</div>
     {% endif %}
 </header>
-<article class="transcription" lang="{{ variant or book.lang }}">
+<article class="transcription" lang="{{ article_lang }}">
     {{ body|safe }}
 </article>
 <nav class="pager">

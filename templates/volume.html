@@ -1,20 +1,22 @@
 {% extends "base.html" %}
-{% block title %}{{ volume.name }} — {{ site_title }}{% endblock %}
+{% block title %}{{ volume.names[lang] }} — {{ site_title }}{% endblock %}
+{% block meta %}{% include "_alternates.html" %}{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow">{% if book.single %}Book{% else %}<a href="../index.html">{{ book.name }}</a>{% endif %}</p>
-    <h1>{{ volume.name }}</h1>
+    <p class="eyebrow">{% if book.single %}{{ ui.book }}{% else %}<a href="../{{ ui.home }}">{{ book.names[lang] }}</a>{% endif %}</p>
+    <h1>{{ volume.names[lang] }}</h1>
+    {% include "_lang_tabs.html" %}
 </header>
 <section class="prose">
     {{ intro|safe }}
-    <h2>Source</h2>
+    <h2>{{ ui.source }}</h2>
     {{ source|safe }}
     {{ sections|safe }}
 </section>
 <section class="contents">
-    <h2>Contents</h2>
+    <h2>{{ ui.contents }}</h2>
     {% if volume.variants|length > 1 %}
-    <p>Each file also has an English translation, linked from the tabs of its page.</p>
+    <p>{{ ui.translated[book.lang] }}</p>
     {% endif %}
     {{ contents|safe }}
 </section>

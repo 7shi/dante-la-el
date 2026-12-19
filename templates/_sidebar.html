@@ -1,5 +1,5 @@
 {% macro page_list(tf) %}
-<ul class="sidebar-pages" aria-label="Pages">
+<ul class="sidebar-pages" aria-label="{{ ui.pages }}">
     {% for p in tf.pages[variant] %}
     <li><a href="#{{ p.id }}">{{ p.label }}</a></li>
     {% endfor %}
@@ -9,13 +9,13 @@
 <ul class="sidebar-files">
     {% for part in vol.sidebar() %}
     {% if part.heading %}
-    <li class="sidebar-part">{{ part.heading }}</li>
+    <li class="sidebar-part">{{ parts_ja.get(part.heading, part.heading) if lang == "ja" else part.heading }}</li>
     {% endif %}
     {% for item in part["items"] %}
     {% if item.cantos %}
     {% set ns = namespace(active=None) %}
     <li>
-        <ul class="sidebar-cantos" aria-label="Cantos">
+        <ul class="sidebar-cantos" aria-label="{{ ui.cantos }}">
             {% for tf in item.cantos %}
             {% set active = current_file is defined and current_volume == vol.key and current_file == tf.stem %}
             {% if active %}{% set ns.active = tf %}{% endif %}
@@ -36,13 +36,13 @@
     {% endfor %}
 </ul>
 {% endmacro %}
-<nav class="sidebar" aria-label="Contents">
-    <div class="sidebar-title"><a href="{{ base }}index.html">{{ site_title }}</a></div>
-    <p class="sidebar-group">Books</p>
+<nav class="sidebar" aria-label="{{ ui.contents }}">
+    <div class="sidebar-title"><a href="{{ base }}{{ ui.home }}">{{ site_title }}</a></div>
+    <p class="sidebar-group">{{ ui.books }}</p>
     {% for book in books %}
     {% set current = current_book is defined and current_book == book.key %}
     <section class="sidebar-book{% if current %} current{% endif %}">
-        <h2><a href="{{ base }}{{ book.out }}"{% if current and current_volume is not defined %} class="active" aria-current="page"{% endif %}>{{ book.name }}</a></h2>
+        <h2><a href="{{ base }}{{ book.index(lang) }}"{% if current and current_volume is not defined %} class="active" aria-current="page"{% endif %}>{{ book.names[lang] }}</a></h2>
         {% if current %}
         {% if book.single %}
         {{ file_list(book.volumes[0]) }}
@@ -51,7 +51,7 @@
             {% for vol in book.volumes %}
             {% set here = current_volume is defined and current_volume == vol.key %}
             <li>
-                <h3><a href="{{ base }}{{ vol.out }}"{% if here and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ vol.short }}</a></h3>
+                <h3><a href="{{ base }}{{ vol.index(lang) }}"{% if here and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ vol.shorts[lang] }}</a></h3>
                 {% if here %}{{ file_list(vol) }}{% endif %}
             </li>
             {% endfor %}
