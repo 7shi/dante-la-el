@@ -154,7 +154,7 @@ Now Conrad answers the author, and promises him a good reward on account of the 
 
 <!-- p. [520] (0574) -->
 
-THE *AVE MARIA* OF THE EVENING AND THE *DE PROFUNDIS*
+# The *Ave Maria* of the Evening and the *De Profundis*
 
 Who is there who, reading—were it even for the thousandth time—the first two tercets of this canto:
 
