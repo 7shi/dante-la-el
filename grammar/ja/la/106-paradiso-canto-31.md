@@ -29,10 +29,10 @@
 
 <!-- quote la-la 7-9 verse=ja/la-la -->
 
-- *Sicut acies apum* は *Sì come schiera d’ape* の訳である。接続詞 *sicut* 一語で比較を導入し、*acies*「隊列、陣列」（単数主格）は *schiera* の集合的な意味を保っている。*apis* の複数属格 *Apum* が *d’ape* に代わっている。
+- *Sicut acies apum* は *Sì come schiera d’ape* の訳である。接続詞 *sicut* 1語で比較を導入し、*acies*「隊列、陣列」（単数主格）は *schiera* の集合的な意味を保っている。*apis* の複数属格 *Apum* が *d’ape* に代わっている。
 - *que se inflorat* の *que*（*quae*、女性単数主格）は、*apum* ではなく集合名詞 *acies* と一致する。*Se inflorat*（*infloro* の能動態直説法現在3人称単数に再帰代名詞 *se* を添えたもの）は、*s’infiora*「花々の間に入っていく」の語と構文を忠実に写している。
 - *Una vice* は *Una fiata* を時の奪格で訳したもので、「ある時に」の意である。*et una revertitur* では再び *vice* を補って読む。イタリア語では *una* の次に *altra* と語を変えているが、ラテン語では *una* を繰り返している。*Revertitur*（形式受動態動詞 *revertor* の直説法現在3人称単数）は *inflorat* と同じく関係代名詞 *que* を主語とし、*si* に対応する再帰代名詞を別に用いずに、戻ることを表している。
-- *Illuc ubi* は *Là dove* を訳すにあたり、方向を表す「そこへ」と場所を表す「……するところで」とを区別している。*Suus labor* は単数主格で、*efficitur* の主語である。*suus* は *suo* を写したもので、主語 *labor* そのものではなく、その働きをする集団を指している。*s’insapora* という一つの動詞に対して、セッラヴァッレは *efficitur sapidus* を用いている。*efficitur*（*efficio* の受動態直説法現在3人称単数）は、述語形容詞 *sapidus* を伴って「……となる」の意を表し、*sapidus* は男性単数主格で *labor* と一致する。
+- *Illuc ubi* は *Là dove* を訳すにあたり、方向を表す「そこへ」と場所を表す「……するところで」とを区別している。*Suus labor* は単数主格で、*efficitur* の主語である。*suus* は *suo* を写したもので、主語 *labor* そのものではなく、その働きをする集団を指している。*s’insapora* という1つの動詞に対して、セッラヴァッレは *efficitur sapidus* を用いている。*efficitur*（*efficio* の受動態直説法現在3人称単数）は、述語形容詞 *sapidus* を伴って「……となる」の意を表し、*sapidus* は男性単数主格で *labor* と一致する。
 
 <!-- quote la-it 10-12 verse=ja/la-it -->
 
@@ -65,13 +65,13 @@
 <!-- quote la-la 16 verse=ja/la-la -->
 
 - *Quando descendebant in florem* は *Quando scendean nel fior* を踏襲している。時を表す *quando* が直説法の節を導き、*descendebant*（*descendo* の能動態直説法未完了過去3人称複数）はイタリア語の未完了過去を保っている。降下があるものの中への移動であるため、*In* は対格 *florem*（*flos* に由来）を取る。
-- *De albo in album* は形容詞の反復に至るまで *di bianco in bianco* を再現している。*albus* の二つの形はいずれも名詞化した中性単数形であり、*de* の後の奪格は起点を、*in* の後の対格は到達点を示す。
+- *De albo in album* は形容詞の反復に至るまで *di bianco in bianco* を再現している。*albus* の2つの形はいずれも名詞化した中性単数形であり、*de* の後の奪格は起点を、*in* の後の対格は到達点を示す。
 
 <!-- quote la-it 17-18 verse=ja/la-it -->
 
 <!-- quote la-la 17-18 verse=ja/la-la -->
 
-- *Porrigebant*（*porrigo* の能動態直説法未完了過去3人称複数）は *Porgevan* に対応し、時を表す従属節を受ける主節の動詞となる。*De pace et de ardore* はイタリア語で2度現れる *de* をいずれも保つが、冠詞は二つとも省いている。*Pace* と *ardore*（それぞれ *pax* と *ardor* の単数奪格）は部分を表す *de* に支配される。差し出されるのはそれぞれ「のうちの」いくらかであり、対格の目的語は明示されていない。
+- *Porrigebant*（*porrigo* の能動態直説法未完了過去3人称複数）は *Porgevan* に対応し、時を表す従属節を受ける主節の動詞となる。*De pace et de ardore* はイタリア語で2度現れる *de* をいずれも保つが、冠詞は2つとも省いている。*Pace* と *ardore*（それぞれ *pax* と *ardor* の単数奪格）は部分を表す *de* に支配される。差し出されるのはそれぞれ「のうちの」いくらかであり、対格の目的語は明示されていない。
 - イタリア語の *che* は性も数も示さないが、ラテン語の *quem*（*qui* の男性単数対格）は、より近い名詞 *ardore* だけを先行詞とする。その格は *acquirebant* の目的語としての機能によって決まり、先行詞の奪格によるものではない。セッラヴァッレは場所を表す *lì* を省き、強調のために主語 *ipsi*「彼ら自身が」（*ipse* の男性複数主格）を補っている。*Acquirebant*（*acquiro* の能動態直説法未完了過去3人称複数）では、現在の *acquistan* を主節の動詞と同じ未完了過去に変えている。
 - *Ventilando latus* は *ventilando el fianco* を踏襲している。ラテン語の *ventilando* は *ventilo* の動名詞の単数奪格で、「扇ぐことで」と手段を表す。動詞としての格支配を保っており、*latus*「脇腹」がその中性単数対格の目的語である。*el* に相当する語はない。
 
@@ -80,9 +80,9 @@
 <!-- quote la-la 19-21 verse=ja/la-la -->
 
 - *Nec* は *Nè* の訳であるが、文法上の主語が変わる。イタリア語では *l’interporsi … di tanta moltitudine volante* が *impediva* の主語である。ラテン語では名詞化した再帰不定詞を動作名詞 *interpositionem*（*interpositio* の単数対格）に変え、原因を表す *propter* に支配させており、「間に挟まることのために」の意となる。再帰を表す独立の語はない。
-- *Inter partem superiorem et florem* は *tra ’l di sopra e ’l fiore* と同じ位置に置かれている。*Inter* は二つの対格をともに支配する。セッラヴァッレは *’l di sopra* を、名詞にそれと一致する比較級の形容詞を添えた *partem superiorem*「上の部分」に拡げている。
+- *Inter partem superiorem et florem* は *tra ’l di sopra e ’l fiore* と同じ位置に置かれている。*Inter* は2つの対格をともに支配する。セッラヴァッレは *’l di sopra* を、名詞にそれと一致する比較級の形容詞を添えた *partem superiorem*「上の部分」に拡げている。
 - *Tante multitudinis volantis* は *interpositionem* に従属する。イタリア語の *di* に代わって属格が、間に挟まる群衆を示す。*Tante* は *tantae* の *ae* を中世の表記で *e* とした形である。これと *volantis*（*volo*「飛ぶ」の能動態現在分詞 *volans* の単数属格）は、*multitudo* の女性単数形 *multitudinis* と一致する。
-- *Impediebat*（*impedio* の能動態直説法未完了過去3人称単数）は *impediva* の語形と位置を保っているが、並列された二つの目的語は保っていない。目的語は *Visionem*（*visio* の単数対格）だけであり、*la vista e lo splendore* の接続詞は消え、行末の *splendor* は単数主格で *impediebat* の主語となっている。これはイタリア語写本の語順を単に入れ替えたものではなく、写本とは異なる構文である。
+- *Impediebat*（*impedio* の能動態直説法未完了過去3人称単数）は *impediva* の語形と位置を保っているが、並列された2つの目的語は保っていない。目的語は *Visionem*（*visio* の単数対格）だけであり、*la vista e lo splendore* の接続詞は消え、行末の *splendor* は単数主格で *impediebat* の主語となっている。これはイタリア語写本の語順を単に入れ替えたものではなく、写本とは異なる構文である。
 
 <!-- quote la-it 22-23 verse=ja/la-it -->
 
@@ -104,10 +104,10 @@
 
 <!-- quote la-la 25-27 verse=ja/la-la -->
 
-- *Istud securum et gaudiosum regnum* は *Questo sicuro e gaudioso regno* の語順を保っている。*Istud*（*iste* の中性単数主格）はイタリア語の指示詞 *questo* と同じ働きをし、二つの形容詞とともに、後に置かれた動詞 *habebat* の主語 *regnum* に一致する。
+- *Istud securum et gaudiosum regnum* は *Questo sicuro e gaudioso regno* の語順を保っている。*Istud*（*iste* の中性単数主格）はイタリア語の指示詞 *questo* と同じ働きをし、2つの形容詞とともに、後に置かれた動詞 *habebat* の主語 *regnum* に一致する。
 - *Frequens in gente antiqua et novella* は *Frequente in gente antica et in novella* に倣っている。*Frequens*（単数主格）は *regnum* に一致し、「頻繁な」ではなく「賑わっている」の意である。ラテン語なら奪格だけでもよいところで、セッラヴァッレはイタリア語の *in* を残して奪格の *gente* とともに用いるが、前置詞は繰り返さない。*antiqua* と *novella* はともに女性単数奪格で、集合名詞 *gente* を修飾する。
 - *Visum et amorem habebat* は *Viso et amor havea* の、目的語を動詞の前に置く語順と未完了過去の両方を保っている。*Visum* は第4変化名詞 *visus*「視線」の単数対格、*amorem* は *amor* の単数対格である。*Habebat* は *habeo* の能動態直説法未完了過去3人称単数である。
-- *Totum ad unum signum* は *tutto ad un segno* を忠実に再現している。目的語が二つあるにもかかわらず、*Totum* は単数である。より近い *amorem* に一致すると解しうるが、意味の上では視線と愛をひとまとめにして「すべて」の意を表す。*Ad* は対格を伴って方向を表し、*unum* は冠詞として働くのではなく、「ただ一つの同じ」という数詞本来の意味を保っている。
+- *Totum ad unum signum* は *tutto ad un segno* を忠実に再現している。目的語が2つあるにもかかわらず、*Totum* は単数である。より近い *amorem* に一致すると解しうるが、意味の上では視線と愛をひとまとめにして「すべて」の意を表す。*Ad* は対格を伴って方向を表し、*unum* は冠詞として働くのではなく、「ただ一つの同じ」という数詞本来の意味を保っている。
 
 <!-- quote la-it 28-29 verse=ja/la-it -->
 
@@ -145,8 +145,8 @@
 <!-- quote la-la 37-39 verse=ja/la-la -->
 
 - *Ego, qui* は *Io* に強意の主格 *ego* を当てるが、写本の *Dante* は省いている。*Qui* は男性単数主格で、先行詞が1人称であるため、動詞 *veneram* も1人称となる。*Ad divinum ab humano* は到達点を出発点の前に置くイタリア語の語順を保っている。名詞化された中性形容詞は *ad* の後では対格、*ab* の後では奪格となっている。
-- *Et ad eternum a temporali* はこの構文を繰り返し、*All’eterno* の前にはない等位接続詞 *et* を補っている。*Eternum* は *aeternum* の中世の綴りで、*temporali* は *temporalis* の中性単数奪格である。こうしてセッラヴァッレは名詞 *tempus* ではなく *eternum* と並行する形容詞を用い、*dal tempo* を「時間的なものから」としている。*Veneram*（*venio* の能動態直説法過去完了1人称単数）は複合形 *era venuto* を一語の動詞で訳したものである。
-- *Et de Florentie populo iusto et sano* は *E di Firenze in popol iusto e sano* の構文を変えている。イタリア語では出発点（*di Firenze*）と到達点（*in popol*）を区別するが、ラテン語には二つ目の前置詞に当たる語がない。現に記された形では、*de* が *populo* を支配し、*Florentie* は所有の属格（*Florentiae* に当たる）で、*iusto et sano* は奪格で *populo* に一致する。その結果、イタリア語のように一方から他方への移動を表すのではなく、「フィレンツェの正しく健全な民から」という出発点を表す一つの句となっている。
+- *Et ad eternum a temporali* はこの構文を繰り返し、*All’eterno* の前にはない等位接続詞 *et* を補っている。*Eternum* は *aeternum* の中世の綴りで、*temporali* は *temporalis* の中性単数奪格である。こうしてセッラヴァッレは名詞 *tempus* ではなく *eternum* と並行する形容詞を用い、*dal tempo* を「時間的なものから」としている。*Veneram*（*venio* の能動態直説法過去完了1人称単数）は複合形 *era venuto* を1語の動詞で訳したものである。
+- *Et de Florentie populo iusto et sano* は *E di Firenze in popol iusto e sano* の構文を変えている。イタリア語では出発点（*di Firenze*）と到達点（*in popol*）を区別するが、ラテン語には2つ目の前置詞に当たる語がない。現に記された形では、*de* が *populo* を支配し、*Florentie* は所有の属格（*Florentiae* に当たる）で、*iusto et sano* は奪格で *populo* に一致する。その結果、イタリア語のように一方から他方への移動を表すのではなく、「フィレンツェの正しく健全な民から」という出発点を表す1つの句となっている。
 
 <!-- quote la-it 40 verse=ja/la-it -->
 
@@ -163,7 +163,7 @@
 
 - *Certe inter ipsum et gaudium* は語順・構文ともに *Certo tra esso e ’l gaudio* に従っている。*Certe* は副詞であり、*inter* は *ipsum*（*ipse* の単数対格で、*esso* と同じく名詞的に用いて前出のものを指す）と *gaudium*（中性単数対格）の両方を支配する。イタリア語の *gaudio* の前にある冠詞に相当するものはラテン語にはない。
 - *Michi faciebat libitum* は、*libitum* を動詞の後に置く点まで含めて、*mi facea libito* を忠実に再現している。*Michi* は *mihi* の中世の綴りで、喜びを感じる人を表す与格である。*Faciebat*（*facio* の能動態直説法未完了過去3人称単数）は、*libet* に由来する中性単数の名詞 *libitum* を対格目的語に取り、「私に喜びを与えていた」の意となる。
-- *Non audire et stare mutum* は何が喜びを与えていたかを明示する。二つの不定詞はいずれも能動態現在で、それぞれ *audio* と *sto* に由来する。*non* が否定するのは *audire* であって *stare* ではない。ラテン語では *starmi* の代名詞部分 *-mi* は再現されていない。その代わりに、*mutus* の男性単数対格 *mutum* が、*stare* の暗黙の主語「私」を叙述する補語となっている。
+- *Non audire et stare mutum* は何が喜びを与えていたかを明示する。2つの不定詞はいずれも能動態現在で、それぞれ *audio* と *sto* に由来する。*non* が否定するのは *audire* であって *stare* ではない。ラテン語では *starmi* の代名詞部分 *-mi* は再現されていない。その代わりに、*mutus* の男性単数対格 *mutum* が、*stare* の暗黙の主語「私」を叙述する補語となっている。
 
 <!-- quote la-it 43-45 verse=ja/la-it -->
 
@@ -178,9 +178,9 @@
 
 <!-- quote la-la 46-48 verse=ja/la-la -->
 
-- イタリア語の *Sì* が *quasi* に呼応するのと同じく、*Sic* は *quasi* に呼応する。*Per vivam lucem* は冠詞を除いて *per la viva luce* を保っており、*per* の後で *vivam* は *lucem*（*lux* の単数対格）と一致する。*Passim eundo* は *passeggiando* を二語に展開したもので、*eo* の動名詞の奪格 *eundo* が行く動作を表し、副詞 *passim* が「あちこちに」の意味を補っている。
+- イタリア語の *Sì* が *quasi* に呼応するのと同じく、*Sic* は *quasi* に呼応する。*Per vivam lucem* は冠詞を除いて *per la viva luce* を保っており、*per* の後で *vivam* は *lucem*（*lux* の単数対格）と一致する。*Passim eundo* は *passeggiando* を2語に展開したもので、*eo* の動名詞の奪格 *eundo* が行く動作を表し、副詞 *passim* が「あちこちに」の意味を補っている。
 - *Ducebam ego oculos per gradus* は *Menava io gl’ochi per li gradi* の語順を保ち、*ducebam*（*duco* の能動態直説法未完了過去1人称単数）ですでに人称が示されているにもかかわらず、主語 *ego* を動詞の後に明示する点もそのままである。*Oculos* は複数対格の目的語であり、第4変化名詞 *gradus* の複数対格 *gradus* は *per* に支配される。
-- *Nunc sursum, nunc deorsum, et nunc recirculando* は *hor* の3度の反復を *nunc* の3度の反復で再現している。イタリア語と同じく、最初の二つの方向は副詞で表すが、三つ目の表現では構文が変わり、*recirculo* の動名詞の奪格 *recirculando* が目の向け方を描写する。その接頭辞 *re-* に単独で対応する要素は *circulando* にはない。
+- *Nunc sursum, nunc deorsum, et nunc recirculando* は *hor* の3度の反復を *nunc* の3度の反復で再現している。イタリア語と同じく、最初の2つの方向は副詞で表すが、3つ目の表現では構文が変わり、*recirculo* の動名詞の奪格 *recirculando* が目の向け方を描写する。その接頭辞 *re-* に単独で対応する要素は *circulando* にはない。
 
 <!-- quote la-it 49-51 verse=ja/la-it -->
 
@@ -188,9 +188,9 @@
 
 - *Videbam*（*video* の能動態直説法未完了過去1人称単数）は *Vedeavi* の訳であるが、場所を表す *-vi*「そこに」は別に訳出していない。*Visus* はここでは分詞ではなく、第4変化名詞 *visus* の複数対格で、イタリア語の *visi* と同じく顔つきを指す。
 - *Caritatem persuadentes* は *di carità soadi* の意味を明示的に能動態で表している。*Persuadentes* は *persuadeo* の能動態現在分詞で、*visus* と一致して男性複数対格となっている。*caritatem*（*caritas* の単数対格）が表すのは、顔々が説き勧める事柄であって、説得される人ではない。こうしてイタリア語の前置詞句が分詞の目的語となる。
-- *De alienis luminibus frixiatos et de suo risu* は、分詞の前後で前置詞を繰り返す点も含めて、*D’altrui lume fregiati e di suo riso* の語の配列を保っている。*Frixiatos* は *fregiati*「飾られた」によく対応する中世の分詞形で、*visus* と一致して男性複数対格となっている。二つの *de* 句はいずれも何で飾られているかを明示するもので、ラテン語なら前置詞なしで道具の奪格を用いることもできるところを、イタリア語の *di* に従っている。
+- *De alienis luminibus frixiatos et de suo risu* は、分詞の前後で前置詞を繰り返す点も含めて、*D’altrui lume fregiati e di suo riso* の語の配列を保っている。*Frixiatos* は *fregiati*「飾られた」によく対応する中世の分詞形で、*visus* と一致して男性複数対格となっている。2つの *de* 句はいずれも何で飾られているかを明示するもので、ラテン語なら前置詞なしで道具の奪格を用いることもできるところを、イタリア語の *di* に従っている。
 - *Alienis luminibus* では単数の *lume* を複数奪格 *luminibus*（*lumen* から）に変え、所有を表す *altrui* を、名詞と一致する形容詞 *alienis* で訳している。これに対して *suo risu* は *suo riso* の単数を保っている。*risu* は第4変化名詞 *risus* の単数奪格で、*suo* は「それぞれ自らの微笑みで」と配分的に解される。
-- *Et actus* は、*et acti* が *Vedeavi* に対してそうするように、*videbam* に二つ目の目的語を加える。*Actus* は第4変化名詞 *actus* の複数対格で、*orno* の受動態完了分詞 *ornatos* はこれと男性複数対格で一致する。ここでは *di tutte honestadi* が、手段または具備を表す前置詞なしの奪格 *omnibus honestatibus* となり、*omnibus* は *honestas* の複数奪格と一致している。
+- *Et actus* は、*et acti* が *Vedeavi* に対してそうするように、*videbam* に2つ目の目的語を加える。*Actus* は第4変化名詞 *actus* の複数対格で、*orno* の受動態完了分詞 *ornatos* はこれと男性複数対格で一致する。ここでは *di tutte honestadi* が、手段または具備を表す前置詞なしの奪格 *omnibus honestatibus* となり、*omnibus* は *honestas* の複数奪格と一致している。
 
 ## 52–63行 — ベアトリーチェに代わって現れる長老
 
@@ -199,7 +199,7 @@
 <!-- quote la-la 52-54 verse=ja/la-la -->
 
 - *Formam generalem Paradisi* は *La forma general di Paradiso* を節の冒頭にそのまま置いている。*Formam* は *comprehenderat* の目的語で単数対格であり、*generalem* はこれに一致する。*Paradisi* は *paradisus* の単数属格で、*di* とそれに続く名詞に代わる。ラテン語には定冠詞に相当するものがない。
-- *Iam totus meus aspectus comprehenderat* では、*già* に相当する語を主語 *Tutto mio sguardo* の前に移している。*Totus* と *meus* は男性単数主格で、いずれも「視線」を意味する *aspectus*（第4変化）を修飾する。*Comprehenderat*（*comprehendo* の能動態直説法過去完了3人称単数）は *havea compresa* を一つの動詞で訳している。*compresa* が *forma* に一致するように女性の目的語に一致する分詞は、別個には用いられていない。
+- *Iam totus meus aspectus comprehenderat* では、*già* に相当する語を主語 *Tutto mio sguardo* の前に移している。*Totus* と *meus* は男性単数主格で、いずれも「視線」を意味する *aspectus*（第4変化）を修飾する。*Comprehenderat*（*comprehendo* の能動態直説法過去完了3人称単数）は *havea compresa* を1つの動詞で訳している。*compresa* が *forma* に一致するように女性の目的語に一致する分詞は、別個には用いられていない。
 - *In nulla parte adhuc firmatus fixe* は *In nulla parte ancor fermato fiso* に忠実に従っている。*In* は場所を表す奪格を取り、*nulla* は *parte* に一致する。否定の意味は *nulla* に含まれるので、*adhuc* は「今のところまだ」の意となる。*Firmatus*（*firmo* の受動態完了分詞）は男性単数主格で、*formam* ではなく *aspectus* の状態を表す。イタリア語で形容詞の *fiso* が用いられているところに、ラテン語では「じっと」を意味する副詞 *Fixe* が用いられている。この分詞句に接続詞はない。
 
 <!-- quote la-it 55-57 verse=ja/la-it -->
@@ -287,7 +287,7 @@
 - *Magis fiunt tonitrua* は単数の動詞 *tona* を複数の名詞と動詞に置き換えている。*Tonitrua* は *tonitru*「雷鳴」の中性複数主格であり、*fiunt*（*fio* の直説法現在3人称複数）はここでは「生じる」の意である。*Magis* は *più* を程度の比較として訳しており、*su* の表す高さに対応する語はない。
 - *Oculus mortalis aliquis* は *Ochio mortal alcun* の語順に従っている。*Aliquis* は不定を表す語であって、否定を表す語ではない。節に否定の意味を与えるのは *non tantum distat* の *non* である。*Distat*（*disto* の能動態直説法現在3人称単数）は冒頭の *ab illa regione* を支配する。*Tantum … quantum* は *tanto … quanto* に対応する程度の相関語で、「それほど遠く……と同じほど」の意である。
 - *Quantumcumque*「どれほど遠くまで……ようとも」は *Qualunque* を副詞的に訳したものである。ラテン語では、最も深く沈むのがいかなる目であろうともというのではなく、その目がどれほど深く沈もうともというのである。*In mari* では *mare* の単数奪格が用いられ、*infra*「下方へ」は比較級の形を用いずに *più giuso* を訳している。*Se* は *derelinquit*（*derelinquo* の能動態直説法現在3人称単数）の再帰代名詞の目的語で、*s’abbandona* を忠実に再現している。
-- *Quantum a Beatrice mea visio* は *Quanto da Beatrice la mia vista* の語順と省略を保っている。*A Beatrice* は分離を表す二つ目の句である（*Beatrice* は *Beatrix* の単数奪格）。*mea visio* は主格で、*distat* から補って解される距離を表す動詞の主語である。
+- *Quantum a Beatrice mea visio* は *Quanto da Beatrice la mia vista* の語順と省略を保っている。*A Beatrice* は分離を表す2つ目の句である（*Beatrice* は *Beatrix* の単数奪格）。*mea visio* は主格で、*distat* から補って解される距離を表す動詞の主語である。
 
 <!-- quote la-it 77-78 verse=ja/la-it -->
 
@@ -307,7 +307,7 @@
 
 <!-- quote la-la 80-81 verse=ja/la-la -->
 
-- *Et que* は二つ目の関係節を *in qua* で始まる関係節と等位に結ぶ。ここでの *que* は女性単数主格 *quae* の中世の綴り（*ae* に代えて *e*）であり、今度は関係代名詞自体が主語である。*Sustinuisti*（*sustineo* の能動態直説法完了2人称単数）は呼びかけの相手である貴婦人に人称を合わせて *soffristi* を訳している。
+- *Et que* は2つ目の関係節を *in qua* で始まる関係節と等位に結ぶ。ここでの *que* は女性単数主格 *quae* の中世の綴り（*ae* に代えて *e*）であり、今度は関係代名詞自体が主語である。*Sustinuisti*（*sustineo* の能動態直説法完了2人称単数）は呼びかけの相手である貴婦人に人称を合わせて *soffristi* を訳している。
 - *Propter meam salutem* は *propter* と対格を用いて *per la mia salute* を訳したもので、「私の救いのために」の意である。イタリア語と同じく、「耐え忍んだ」の意味を補う不定詞がこの句の後に続く。*in Inferno* では場所の奪格が用いられ、*dimictere* は *dimittere*（*dimitto* の能動態不定詞現在）の *-tt-* を *-ct-* とした写本の綴りで、*lassar*「後に残す」を訳している。
 - *Tua vestigia* は不定詞の直接目的語である。*Vestigia* は *vestigium* の中性複数対格で、*tua* はこれと一致する。ラテン語では *le tue vestige* の所有詞は保たれているが、冠詞は保たれていない。
 
@@ -315,9 +315,9 @@
 
 <!-- quote la-la 82-84 verse=ja/la-la -->
 
-- *De tot rebus, quot ego vidi* は不変化の相関語 *tot … quot*「それほど多くの……と同じ数の」を用いて *Di tante cose, quant’ io ho vedute* を再現している。*Rebus* は *de* に続く複数奪格であるのに対し、*quot* は見た事柄を指し、*vidi* の目的語として働く。*Ego* は明示された *io* を保っている。*vidi*（*video* の能動態直説法完了1人称単数）はイタリア語の助動詞と目的語に一致する分詞を一つの定動詞に置き換えている。
-- *A tua posse et a tua bonitate* は二度用いられる *da* をいずれも訳に残し、認められるものの出所を示している。セッラヴァッレは *potere* の訳に *possum* の不定詞現在 *posse* を不変化名詞「権能」として用いている。名詞化された不定詞は通常中性であるから、これに *tua* の形を添えるのは変則的である。この形は *a tua bonitate* における規則的な女性奪格 *tua* と並行している（*bonitate* は *bonitas* の単数奪格）。
-- *Recognosco*（*recognosco* の能動態直説法現在1人称単数）は *Ricognosco* の語形も、後ろに置かれるという語順上の特徴も保っている。*Gratiam et virtutem* はその二つの単数対格の目的語で、*la gratia e la virtute* に対応するが、イタリア語で繰り返される冠詞は伴わない。
+- *De tot rebus, quot ego vidi* は不変化の相関語 *tot … quot*「それほど多くの……と同じ数の」を用いて *Di tante cose, quant’ io ho vedute* を再現している。*Rebus* は *de* に続く複数奪格であるのに対し、*quot* は見た事柄を指し、*vidi* の目的語として働く。*Ego* は明示された *io* を保っている。*vidi*（*video* の能動態直説法完了1人称単数）はイタリア語の助動詞と目的語に一致する分詞を1つの定動詞に置き換えている。
+- *A tua posse et a tua bonitate* は2度用いられる *da* をいずれも訳に残し、認められるものの出所を示している。セッラヴァッレは *potere* の訳に *possum* の不定詞現在 *posse* を不変化名詞「権能」として用いている。名詞化された不定詞は通常中性であるから、これに *tua* の形を添えるのは変則的である。この形は *a tua bonitate* における規則的な女性奪格 *tua* と並行している（*bonitate* は *bonitas* の単数奪格）。
+- *Recognosco*（*recognosco* の能動態直説法現在1人称単数）は *Ricognosco* の語形も、後ろに置かれるという語順上の特徴も保っている。*Gratiam et virtutem* はその2つの単数対格の目的語で、*la gratia e la virtute* に対応するが、イタリア語で繰り返される冠詞は伴わない。
 
 ## 85–93行 — 祈りと微笑み
 
@@ -327,8 +327,8 @@
 
 - *Tu me de servo traxisti ad libertatem* は、複合時制から単純時制への変更を除き、*Tu m’ hai di servo tracto a libertate* の語順を保っている。*Tu* は明示された主格の主語、*me* は対格の目的語であり、*traxisti*（*traho* の能動態直説法完了2人称単数）が *hai … tracto* の働きを担う。
 - *De servo* は *di servo* に忠実に従っている。*de* は *servus* の単数奪格を取り、奴隷の境遇を表す抽象名詞を用いずに、人を指す名詞をそのまま残している。こうして出発点となる状態は「奴隷である状態から」と表され、到達点は *a libertate* と同様に、*ad* と単数対格 *libertatem* で表される。
-- *Per omnes illas vias, et per omnes modos* は複数対格を伴う *per* を繰り返し、*per tutte quelle vie, per tutt’ i modi* と句ごとに対応している。*Illas* は指示詞 *quelle* を訳したものであり、冠詞 *i* に当たる語はラテン語にはない。セッラヴァッレは二つの句の間に *et* を補っている。
-- *Qui hoc faciendi habebant potestatem* では、権能を持つ主体が変わっている。*che di ciò fare havevi in potestate* では、*havevi* の主語は語りかけられている相手であるが、ラテン語では *qui* は男性複数主格で、二つの先行詞のうち近い方の *modos* と一致し、道と手段そのものが権能を持つと解される。そのため、イタリア語の2人称単数に代わって *habebant*（*habeo* の能動態直説法未完了過去3人称複数）が用いられている。
+- *Per omnes illas vias, et per omnes modos* は複数対格を伴う *per* を繰り返し、*per tutte quelle vie, per tutt’ i modi* と句ごとに対応している。*Illas* は指示詞 *quelle* を訳したものであり、冠詞 *i* に当たる語はラテン語にはない。セッラヴァッレは2つの句の間に *et* を補っている。
+- *Qui hoc faciendi habebant potestatem* では、権能を持つ主体が変わっている。*che di ciò fare havevi in potestate* では、*havevi* の主語は語りかけられている相手であるが、ラテン語では *qui* は男性複数主格で、2つの先行詞のうち近い方の *modos* と一致し、道と手段そのものが権能を持つと解される。そのため、イタリア語の2人称単数に代わって *habebant*（*habeo* の能動態直説法未完了過去3人称複数）が用いられている。
 - *Potestatem* は *habebant* の対格の目的語であり、*in potestate* のような前置詞を伴う句ではない。これに属格 *faciendi*（*facio* の動名詞）「なすことの」が従属し、*hoc* はこの動名詞の中性単数対格の目的語である。こうして *Hoc faciendi* は不定詞構文を改めながらも、*ciò fare* の語順を保っている。
 
 <!-- quote la-it 88-90 verse=ja/la-it -->
@@ -353,7 +353,7 @@
 
 <!-- quote la-la 93 verse=ja/la-la -->
 
-- *Postmodum* は *poi* に対応し、時間的な継起を表す副詞である。*Redivit*（*redeo* の能動態直説法完了3人称単数で、より一般的な *rediit* ではなく、*-iv-* をもつ完了形）は *si tornò* を自動詞一語で訳している。戻るという意味は *red-* に含まれ、再帰代名詞は用いられていない。
+- *Postmodum* は *poi* に対応し、時間的な継起を表す副詞である。*Redivit*（*redeo* の能動態直説法完了3人称単数で、より一般的な *rediit* ではなく、*-iv-* をもつ完了形）は *si tornò* を自動詞1語で訳している。戻るという意味は *red-* に含まれ、再帰代名詞は用いられていない。
 - *Ad eternum fontem* は *all’eterna fontana* に従い、*ad* と到達点を表す対格を用い、冠詞を省いている。*Fontem*（*fons* の単数対格）はここでは男性であるため、形容詞はイタリア語の女性形 *eterna* と異なり、男性単数対格 *eternum* となる。*Eternum* では、中世の綴りに従い、*aeternum* の *ae* に代えて *e* が用いられている。
 
 ## 94–102行 — ベルナールが視線を導く
@@ -432,7 +432,7 @@
 
 <!-- quote la-la 109-110 verse=ja/la-la -->
 
-- *Talis eram ego* は *qualis est ille* と呼応し、*Tal era io* に一語ずつ従っている。*Talis* は述語として用いられ（男性単数主格）、*eram* は *sum* の直説法未完了過去1人称単数である。人称を示すには不要な *ego* を明示することで、*io* と *colui* の対比を保っている。
+- *Talis eram ego* は *qualis est ille* と呼応し、*Tal era io* に1語ずつ従っている。*Talis* は述語として用いられ（男性単数主格）、*eram* は *sum* の直説法未完了過去1人称単数である。人称を示すには不要な *ego* を明示することで、*io* と *colui* の対比を保っている。
 - *Admirando vivacem / Caritatem* は *mirando* のジェルンディオを動名詞で受け、形容詞と名詞が行をまたいで分かれている点も含め、*la vivace / Carità* の語順を保っている。*Admirando* は形式受動態動詞 *admiror* の動名詞の単数奪格で、意味は能動である。この奪格は *eram* に伴う動作を表す。この動詞は *mirando* に「驚嘆して見つめながら」の意味を与え、*vivacem caritatem*（女性単数対格）を直接支配する。
 - *Illius, qui in isto mundo* は *di colui, che ’n questo mondo* を訳したものである。名詞的に用いられた指示詞 *illius*（*ille* の単数属格）は *caritatem* にかかり、*di* に代えて属格が用いられている。関係代名詞 *qui* は先行する *illius* を指すが、111行の *gustavit* の主語であるため主格となる。場所を表す *in* は奪格 *isto mundo* を取り、*isto* が *questo* に対応する。
 
@@ -450,7 +450,7 @@
 <!-- quote la-la 112-114 verse=ja/la-la -->
 
 - *Fili gratie* は呼格を保ち、*di gratia* を属格に置き換えている。*fili* は *filius* の単数呼格であり、*gratie* は *gratiae* に相当し、中世の綴りに従って *ae* の代わりに *e* を用いている。
-- *Istud esse iocundum* は *quest’esser giocondo* に一語ずつ従っている。現在不定詞 *esse*（*sum* に由来）は中性単数の名詞として用いられ、*fiet* の主語となっている。指示詞 *istud* と形容詞 *iocundum* はこれに一致している。
+- *Istud esse iocundum* は *quest’esser giocondo* に1語ずつ従っている。現在不定詞 *esse*（*sum* に由来）は中性単数の名詞として用いられ、*fiet* の主語となっている。指示詞 *istud* と形容詞 *iocundum* はこれに一致している。
 - *Incepit ipse* は *Cominciò elli* の挿入句としての位置も、動詞・主語の語順も保っている。*Incepit* は *incipio* の能動態直説法完了3人称単数で、「話すこと」が省略されている。主格の *ipse* は人称代名詞の働きをし、必ずしも「彼自身」を意味するわけではない。
 - *Non fiet tibi notum* は *non ti sarà noto* の「知られないだろう」を「知られるようにはならないだろう」に変えている。*Fiet* は *fio* の直説法未来3人称単数である。*notum* は中性単数主格の述語形容詞であり、*tibi* は主語の指すものが誰に知られるようになるかを示す与格である。
 - *Tenendo oculos* は *teneo* の動名詞の単数奪格に複数対格を支配させて、*Tenendo gl’ochi* を再現している。両テクストとも定形動詞を用いた条件節はないが、この句は「お前が保っているならば」という条件の意味をもつ。*Solum* は副詞的に用いられ、*pur* を訳している。*hic infra* は *quaggiù* を「ここ」と「下に」に分け、*ad fundum* は *al fondo* に倣って *ad* と対格を用いている。
@@ -459,7 +459,7 @@
 
 <!-- quote la-la 115-117 verse=ja/la-la -->
 
-- *Sed respice circulos* は *Ma guarda e cerchi* の訳である。*respice* は *respicio* の能動態命令法現在2人称単数であり、*circulos* はその複数対格の目的語である。したがって、セッラヴァッレは *cerchi* の前の *e* を、二つの動詞を結ぶ「そして」ではなく、冠詞と解している。それに応じて *et* もない。
+- *Sed respice circulos* は *Ma guarda e cerchi* の訳である。*respice* は *respicio* の能動態命令法現在2人称単数であり、*circulos* はその複数対格の目的語である。したがって、セッラヴァッレは *cerchi* の前の *e* を、2つの動詞を結ぶ「そして」ではなく、冠詞と解している。それに応じて *et* もない。
 - *Usque ad remotiorem* は *infin al più remoto* の訳である。*Usque ad* は限界を示し、*remotiorem* は *remotus* の比較級の男性単数対格で、*circulum* が省略されている。イタリア語では冠詞と *più* の組み合わせが最上級の意味をもつところに、ラテン語では比較級の語形を用いている。
 - *Tantum quod videas* は *Tanto che vegghi* に忠実に従っている。中世ラテン語の *quod* が、どこまで見続けるべきかを明示する節を導いているが、ここには「……するまで」を意味するラテン語の表現を用いることもできる。*Videas* は *video* の能動態接続法現在2人称単数である。*vegghi* と同じく、知覚の内容を表す不定詞を支配している。*sedere*（*sedeo* の能動態現在不定詞）は、その対格の主語 *Reginam* に先立つ位置を保っている。
 - *Cui istud regnum est subiectum et devotum* はイタリア語の語順を保っている。*Cui* は関係代名詞の単数与格で、*Reginam* を先行詞とし、両方の述語の補語となっている。*Istud regnum* は中性単数主格である。*subiectum*（*subicio* に由来）と *devotum*（*devoveo* に由来）は受動態完了分詞で、*est* とともに形容詞的に用いられ、*subdito e devoto* に対応している。
@@ -470,7 +470,7 @@
 
 - *Ego levavi oculos* は、主語 *Io* を明示する点を保っている。*Levavi* は *levo* の能動態直説法完了1人称単数で、*levai* に対応する。*oculos* はその直接目的語で、*gl’ochi* の冠詞に相当するものはない。
 - *Et sicut de mane* は *e come la mattina* に対応し、比較の表現を導く。*sicut* には後に *sic* が呼応する。イタリア語の冠詞を伴う時の表現は、*de mane*「朝に」という副詞句になっている。
-- *Pars orientalis de orizzonte* は *La parte oriental* の名詞と形容詞の語順を保っている。両語とも女性単数主格である。*De orizzonte* は *del oryzonte* に倣い、古典ラテン語なら所有の属格または部分属格を用いるのが普通のところに、*de* と奪格を用いている。*orizzonte* は語頭に *h* がなく、*z* を二つ重ねたイタリア語の語形である。
+- *Pars orientalis de orizzonte* は *La parte oriental* の名詞と形容詞の語順を保っている。両語とも女性単数主格である。*De orizzonte* は *del oryzonte* に倣い、古典ラテン語なら所有の属格または部分属格を用いるのが普通のところに、*de* と奪格を用いている。*orizzonte* は語頭に *h* がなく、*z* を2つ重ねたイタリア語の語形である。
 - *Superat illam, ubi sol declinat* は *Soverchia quella dove ’l sol declina* に従っている。*Superat* と *declinat* はそれぞれ *supero* と *declino* の能動態直説法現在3人称単数である。*Illam* は女性単数対格で、*quella* が *quella parte* を表すのと同じく、*partem* が省略されている。関係副詞 *ubi* がどの部分であるかを明示している。単数主格の *Sol* は *declinat* の主語である。
 
 <!-- quote la-it 121-123 verse=ja/la-it -->
@@ -488,16 +488,16 @@
 
 <!-- quote la-la 124-126 verse=ja/la-la -->
 
-- *Et sicut hic* は *E come quivi* に対応し、比較の表現を導く。*sicut*「ちょうど……のように」は後続の127行の *sic* と呼応するが、*hic*「ここで」は *quivi*「そこで」と異なる。関係副詞 *ubi* は *ove* を訳したもので、比較の表現の中に一つの節を導く。
+- *Et sicut hic* は *E come quivi* に対応し、比較の表現を導く。*sicut*「ちょうど……のように」は後続の127行の *sic* と呼応するが、*hic*「ここで」は *quivi*「そこで」と異なる。関係副詞 *ubi* は *ove* を訳したもので、比較の表現の中に1つの節を導く。
 - *Ubi expectatur themus* は *ove s’aspecta el temo* と同じく、動詞を主語の前に置く語順を保っている。*Expectatur*（*expecto* の受動態直説法現在3人称単数。*exspecto* とも綴る）は *s’aspecta* の受動の意味を明示している。*Themus* は馬車の轅を表す非古典的な主格形である（古典ラテン語では *temo*、属格 *temonis*）。冠詞 *el* に単独で対応する語はない。
 - *Quem male conduxit Phetont* は主語を末尾に置く点でも *che mal guidò Phetonte* に従っている。*Quem*（*qui* の男性単数対格）は *themus* を指すが、その格は「導いた」の意味で用いられた *conduxit*（*conduco* の能動態直説法完了3人称単数）の目的語であることによって決まる。*Phetont* は主格の主語として機能する。
-- *Magis inflamma[tur]* は二つの節を挟んで比較の表現を再開する。*Magis* は *più* を訳したものであり、*inflammatur*（*inflammo* の受動態直説法現在3人称単数）は *s’infiamma* を「燃え立たされる」という受動態の形で表している。*Et hinc et inde* は *e quinci e quindi* によく対応し、一対の副詞で両側を表している。*Lumen*（中性単数主格）は *diminuitur*（*diminuo* の受動態直説法現在3人称単数）の主語である。「少なくなる」を意味する *si fa scemo* に代えて、「減じられる」という一つの動詞を用いている。
+- *Magis inflamma[tur]* は2つの節を挟んで比較の表現を再開する。*Magis* は *più* を訳したものであり、*inflammatur*（*inflammo* の受動態直説法現在3人称単数）は *s’infiamma* を「燃え立たされる」という受動態の形で表している。*Et hinc et inde* は *e quinci e quindi* によく対応し、一対の副詞で両側を表している。*Lumen*（中性単数主格）は *diminuitur*（*diminuo* の受動態直説法現在3人称単数）の主語である。「少なくなる」を意味する *si fa scemo* に代えて、「減じられる」という1つの動詞を用いている。
 
 <!-- quote la-it 127-129 verse=ja/la-it -->
 
 <!-- quote la-la 127-129 verse=ja/la-la -->
 
-- *Sic illa pacifica aurea flamma* は、*Così* が *E come* に呼応するのと同じく、*Et sicut* に呼応する。*Illa* は指示詞 *quella* を、*pacifica* はそれに伴う形容詞をそのまま受け継いでいる。セッラヴァッレは一語の名詞 *oryafiamma* を「黄金の炎」と解し、これに代えて *aurea flamma* と記している。指示詞と二つの形容詞はいずれも女性単数主格で、*flamma* と一致する。
+- *Sic illa pacifica aurea flamma* は、*Così* が *E come* に呼応するのと同じく、*Et sicut* に呼応する。*Illa* は指示詞 *quella* を、*pacifica* はそれに伴う形容詞をそのまま受け継いでいる。セッラヴァッレは1語の名詞 *oryafiamma* を「黄金の炎」と解し、これに代えて *aurea flamma* と記している。指示詞と2つの形容詞はいずれも女性単数主格で、*flamma* と一致する。
 - *In medio* は *in* と、名詞化した *medius* の奪格を用いて *nel mezzo* を訳している。*Vivifica[ba]tur*（*vivifico* の受動態直説法未完了過去3人称単数）は、未完了過去という時制の点でも動詞の喚起するイメージの点でも *s’avvivava* に従っており、炎は「活気づけられていた」のである。
 - *Et ab omni parte* は *e d’ogni parte* の語順を保ち、*ab* に単数奪格 *omni parte* を伴わせて「あらゆる側から」の意を表している。*Per equalem modum* は *per egual modo* のほぼ逐語訳で、*per* が対格を支配する。*equalem* は *aequalem* に当たり、中世の綴りで *ae* の代わりに *e* を用いている。
 - *Alleviabatur flamma* は *allentava la fiamma* の構文を変えている。イタリア語では先に出た主語が能動態の動詞の目的語として *la fiamma* を取るのに対し、ラテン語では *flamma* が「和らげられていた」を意味する *alleviabatur*（*allevio* の受動態直説法未完了過去3人称単数）の主格の主語である。
@@ -507,8 +507,8 @@
 <!-- quote la-la 130-132 verse=ja/la-la -->
 
 - *Et ad illud medium* は *et in quel mezzo* の指示詞を保っているが、前置詞を変えている。128行のように *in* と奪格を用いるのではなく、*Ad* に中性単数対格 *illud medium* を伴わせて、語り手の目に映ったものの位置を示している。*Cum pennis expansis* は *colle penne sparte* に従っており、*cum* が *pennis*（*penna* の複数奪格）を支配し、*expansis*（*expando* の受動態完了分詞）がこれと一致して、「翼を広げて」の意を表す。この句は天使たちの様子を描いている。
-- *Vidi ego*（*video* の能動態直説法完了1人称単数に主格の代名詞を伴わせたもの）は *Vid’io* の動詞・主語という語順を再現している。*Plusquam* は比較を表す *più di* を *plus quam*「……より多く」で訳し、続けて一語に書いたものである。数詞 *mille* は格変化しない。*angelos* は *vidi* の目的語であるため対格となる。
-- *Festantes* は *festo* の能動態現在分詞で、男性複数対格で *angelos* と一致し、*festanti* と同じく、天使たちが喜び祝っている様子を描いている。次いで *ciascun* に当たる *Quemlibet*（*quilibet* の男性単数対格）が、複数の目的語を「一人ひとり」と個別に取り上げる。*Distinctum* は *distinguo* の受動態完了分詞を形容詞として用いたもので、この単数形と一致する。*Et fulgore et arte* は対をなす *e … e* を保っているが、二つの *di* 句を限定の奪格に置き換え、「輝きにおいても技においても異なる」の意を表している。
+- *Vidi ego*（*video* の能動態直説法完了1人称単数に主格の代名詞を伴わせたもの）は *Vid’io* の動詞・主語という語順を再現している。*Plusquam* は比較を表す *più di* を *plus quam*「……より多く」で訳し、続けて1語に書いたものである。数詞 *mille* は格変化しない。*angelos* は *vidi* の目的語であるため対格となる。
+- *Festantes* は *festo* の能動態現在分詞で、男性複数対格で *angelos* と一致し、*festanti* と同じく、天使たちが喜び祝っている様子を描いている。次いで *ciascun* に当たる *Quemlibet*（*quilibet* の男性単数対格）が、複数の目的語を「一人ひとり」と個別に取り上げる。*Distinctum* は *distinguo* の受動態完了分詞を形容詞として用いたもので、この単数形と一致する。*Et fulgore et arte* は対をなす *e … e* を保っているが、2つの *di* 句を限定の奪格に置き換え、「輝きにおいても技においても異なる」の意を表している。
 
 <!-- quote la-it 133-135 verse=ja/la-it -->
 
@@ -517,7 +517,7 @@
 - *Vidi ego* は131行のラテン語の表現をそのまま繰り返し、イタリア語では今度は *vidi* しかないところに *ego* を補っている。*Ad eorum ludos et ad eorum cantus* は *a’lor giuochi … et a’lor canti* に忠実に従っている。*ad* はそれぞれ複数対格を支配して機会を示し、繰り返される *eorum*（*is* の男性複数属格）は天使たちを指す。*quivi* に単独で対応する訳語はない。
 - *Ridere unam pulchritudinem* は *rider una bellezza* の語順を保っている。知覚動詞の後で、*ridere*（*rideo* の能動態現在不定詞）が知覚された動作を表し、*pulchritudinem*（*pulchritudo* の単数対格）がその主語となる。すなわち、微笑むのは美そのものである。*Unam* は *pulchritudinem* と一致し、イタリア語の不定冠詞 *una* に従ったものであるが、ラテン語では通常これに当たる語を必要としない。
 - *Que letitia erat* は述語名詞を動詞の前に置く点でも *che letitia era* に従っている。*Que*（*quae* の *ae* を *e* とした形）は *pulchritudinem* を指すが、*erat*（*sum* の直説法未完了過去3人称単数）の主語であるため女性単数主格となる。*Letitia*（*laetitia* に当たる）は述語主格であり、美は「喜びであった」のである。
-- *In oculis* は *in* と *oculus* の複数奪格を用いて *negl’ochi* を訳している。*Omnibus aliis sanctis* は *a tutti gl’altri sancti* に忠実に従っている。三語はいずれも *oculis* に従属する所有の属格ではなく、複数与格で、目が誰のものであるかを示している。
+- *In oculis* は *in* と *oculus* の複数奪格を用いて *negl’ochi* を訳している。*Omnibus aliis sanctis* は *a tutti gl’altri sancti* に忠実に従っている。3語はいずれも *oculis* に従属する所有の属格ではなく、複数与格で、目が誰のものであるかを示している。
 
 ## 136–142行 — 語ることと一心に見つめるまなざし
 
@@ -555,10 +555,10 @@
 
 ## まとめ — 語句の緊密な対応と構文の変化
 
-セッラヴァッレはしばしばイタリア語に一語ずつ従い、句内の語順ばかりでなく、文全体の中でその句が占める位置をも保っている。主語 *alia* は *l’altra* と同じく、主動詞 *descendebat* が現れるまでに6行を隔てる。イタリア語の冠詞は概して消えるが、明示された主語代名詞は、ラテン語の動詞が人称を一義的に示す場合にも残る。すなわち、*ducebam ego* は *menava io* の語順を保っている。小辞にも同様に細かな注意が払われている。繰り返し現れる *là dove* は *illuc ubi* となり、「そこへ」と「……するところ」とが区別される。また、*sì che* は *ita quod* となり、古典ラテン語ならば通常 *ut* に接続法を伴わせるところで、*quod* と直説法とによって結果を表している。
+セッラヴァッレはしばしばイタリア語に1語ずつ従い、句内の語順ばかりでなく、文全体の中でその句が占める位置をも保っている。主語 *alia* は *l’altra* と同じく、主動詞 *descendebat* が現れるまでに6行を隔てる。イタリア語の冠詞は概して消えるが、明示された主語代名詞は、ラテン語の動詞が人称を一義的に示す場合にも残る。すなわち、*ducebam ego* は *menava io* の語順を保っている。小辞にも同様に細かな注意が払われている。繰り返し現れる *là dove* は *illuc ubi* となり、「そこへ」と「……するところ」とが区別される。また、*sì che* は *ita quod* となり、古典ラテン語ならば通常 *ut* に接続法を伴わせるところで、*quod* と直説法とによって結果を表している。
 
 *di Paradiso* に対する属格 *Paradisi* のように、格語尾がイタリア語の前置詞に取って代わることがある。他方、前置詞そのものが残る箇所もある。*de illa pace* は部分を表す *di quella pace* をそのまま保ち、*cum oculis* は前置詞なしの手段の奪格で足りるところで *cogl’ochi* に従っている。とりわけ頻繁に現れるのが動名詞の奪格であり、*ventilando latus*「あおぐことによって、脇腹を」のようにイタリア語のジェルンディオに直接対応する場合もあれば、*passeggiando* を *passim eundo*「あちらこちらへ行きながら」と訳す例のように、ジェルンディオを敷衍する場合もある。目的を表す句にはさらに多様な訳し方が見られる。*ad ascendendum* はラテン語の動名詞を用いて *a montar* を組み替えているのに対し、*propter interrogare* は前置詞の後に不定詞を置く点に至るまで *per domandar* に従っている。所有詞の用法も同じほどイタリア語に近いことがある。*suus* と *sibi* は、それらが属する節の主語以外の人物を指すことがある。
 
-*mihi* に対する *michi*、*quae* に対する *que*、*laetitia* に対する *letitia* など、中世の綴りが全篇にわたって繰り返し現れる。*candide rose* では、属格の句をなす形容詞と名詞の双方に、*-ae* に代わる *-e* という綴りが見られる。綴りそのもの以上に目を引くのは、イタリア語の語彙をラテン語に持ち込んだ語形である。*lontana* はそのままの形で移される一方、*soggiornat* では *soggiorna* の語幹にラテン語の動詞語尾が付されている。他方、イタリア語の一語を複数の語に分けて表す箇所もあり、*s’insapora* は *efficitur sapidus*「なる、味わい深く」となる。
+*mihi* に対する *michi*、*quae* に対する *que*、*laetitia* に対する *letitia* など、中世の綴りが全篇にわたって繰り返し現れる。*candide rose* では、属格の句をなす形容詞と名詞の双方に、*-ae* に代わる *-e* という綴りが見られる。綴りそのもの以上に目を引くのは、イタリア語の語彙をラテン語に持ち込んだ語形である。*lontana* はそのままの形で移される一方、*soggiornat* では *soggiorna* の語幹にラテン語の動詞語尾が付されている。他方、イタリア語の1語を複数の語に分けて表す箇所もあり、*s’insapora* は *efficitur sapidus*「なる、味わい深く」となる。
 
-語句が緊密に対応していても、構文が同じとは限らず、解釈さえ同じとは限らない。イタリア語では *la vista e lo splendore* を *impediva* の二つの目的語としているのに対し、ラテン語では対格 *visionem* と主格 *splendor* とを区別し、輝きが *impediebat* の主語となっている。末尾では、*si fer più attenti*「よりいっそう注意を集中するようになった」に代わって使役表現 *fecit plus ardentes*「彼らをいっそう熱烈にした」が用いられ、文法上の主語も、繰り返される形容詞も変わっている。その他の相違は、両テクストの対照として示すのが最も適切である。*gloriam* はバルトロメオの *gratia* ではなく *gloria* に対応し、*eterno Patri*「永遠の父に」は *a tenero padre*「優しい父に」とは異なる。これらは語句の相違であって、単にイタリア語をラテン語に移した結果ではない。
+語句が緊密に対応していても、構文が同じとは限らず、解釈さえ同じとは限らない。イタリア語では *la vista e lo splendore* を *impediva* の2つの目的語としているのに対し、ラテン語では対格 *visionem* と主格 *splendor* とを区別し、輝きが *impediebat* の主語となっている。末尾では、*si fer più attenti*「よりいっそう注意を集中するようになった」に代わって使役表現 *fecit plus ardentes*「彼らをいっそう熱烈にした」が用いられ、文法上の主語も、繰り返される形容詞も変わっている。その他の相違は、両テクストの対照として示すのが最も適切である。*gloriam* はバルトロメオの *gratia* ではなく *gloria* に対応し、*eterno Patri*「永遠の父に」は *a tenero padre*「優しい父に」とは異なる。これらは語句の相違であって、単にイタリア語をラテン語に移した結果ではない。
