@@ -14,17 +14,20 @@
 
 第2部においては、すなわち次の箇所から始まるが、
 
-> 私がかくも多くの初穂の間を歩んでいた間に、Mentre io m'andava tra tante primitie、
+> 私がかくも多くの初穂の間を歩んでいた間に；\
+> Mentre io m'andava tra tante primitie,
 
 かの灯火に続く驚くべき旗印が描写される。
 
 第3部においては、すなわち次の箇所から始まるが、
 
-> 貴婦人は私に叫んだ、La donna me sgridò、
+> 貴婦人は私に叫んだ；\
+> La donna me sgridò,
 
 軍勢とその指導者たちが全般的に描写される。第4部においては、すなわち次の箇所から始まるが、
 
-> 彼ら4つのものの間の空間は、Lo spatio dentro a lor quatro、
+> 彼ら4つのものの間の空間は；\
+> Lo spatio dentro a lor quatro,
 
 凱旋の戦車と、前述のかの戦車を引くお方とが描写される。
 

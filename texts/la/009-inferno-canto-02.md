@@ -36,7 +36,9 @@ In tertia Virgilius removet dubium, confortans ipsum auctorem, ibi:
 
 > S'io ò bene la tua parola intesa.
 
-In quarta parte ponitur bonus effectus procedens ex comfortamine Virgilii, qui subcucurrit illi et a quo missus est, ibi: Doncha che haie; perchè, perchè ristaie?
+In quarta parte ponitur bonus effectus procedens ex comfortamine Virgilii, qui subcucurrit illi et a quo missus est, ibi:
+
+> Doncha che haie; perchè, perchè ristaie?
 
 Ad primam partem procedendo, dico quod auctor premictit descriptionem temporis, scilicet quando se movit ad descendendum ad Infernum, idest ad considerationem vitiorum et tormentorum, seu suppliciorum descriptionem. Et breviter dicit, quod fuit hoc post occasum solis, in principio noctis iam obscure.
 

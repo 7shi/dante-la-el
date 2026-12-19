@@ -36,15 +36,24 @@ In isto vicesimoquarto capitulo, quod incipit: *O sodalitium electum ad magnam c
 
 In secunda parte, que incipit ibi:
 
-O sancta soror mea; O santa sorella mia, auctor ponit quomodo Beatrix rogavit Sanctum Petrum, ut examinaret Dantem de fide; et etiam quod ipse examinaretur de spe et caritate, idest de tribus virtutibus theologicis, sicut fiet in sequentibus capitulis.
+> O sancta soror mea;\
+> O santa sorella mia,
+
+auctor ponit quomodo Beatrix rogavit Sanctum Petrum, ut examinaret Dantem de fide; et etiam quod ipse examinaretur de spe et caritate, idest de tribus virtutibus theologicis, sicut fiet in sequentibus capitulis.
 
 In tertia parte, que incipit:
 
-Tunc audivi ego: Recte sentis; Allora audii: Dirittamente senti, auctor ponit quomodo, data per ipsum diffinitione fidei, Sanctus Petrus vult quod ipse auctor declararet partes definitionis fidei, et quomodo ipse auctor bene intelligit eas.
+> Tunc audivi ego: Recte sentis;\
+> Allora audii: Dirittamente senti,
+
+auctor ponit quomodo, data per ipsum diffinitione fidei, Sanctus Petrus vult quod ipse auctor declararet partes definitionis fidei, et quomodo ipse auctor bene intelligit eas.
 
 In quarta parte, que incipit ibi:
 
-Finito hoc, alta curia; Finito questo, l'alta corte, auctor ponit quomodo tota curia istorum spirituum laudavit Deum, et quomodo Sanctus Petrus approbavit dicta ipsius auctoris. Et iterum interrogavit eum dicens: Ex quo bene dixisti quid est fides, exprimas illa que credis. Redeundo ad primam partem, auctor, continuans dicta dicendis, ponit quomodo Beatrix et exorditur, [et] petit et confirmat. Et primo et ante omnia, rogat Sanctum Petrum, ut dignetur examinare ipsum auctorem, quem ipsa conduxerat huc. Et loquitur in generali toti collegio Apostolorum, qui erant hic in forma liliorum, dicens: O sodalitium, vel o sodalitie (sodalis proprie est sotius commensalis; sodalitium est sotietas commensalis) electe, scilicet a Christo, ad grandem cenam (scilicet ad esum carnis Domini Nostri Iesu Christi; nam in ultima cena Christus consecravit corpus suum et sanguinem sub speciebus panis et vini, et ipsis discipulis dedit, ut habetur Matthei vicesimoquinto capitulo) benedicti Agni (idest Christi, qui fuit agnus benedictus, innocentissimus, qui permisit se tradi et interfici et crucifigi pro nobis), qui, supple Agnus, vos cibat (idest pascit, non quidem imperfecte nec diminute, sed taliter quod vester appetitus semper est satur, quia ibi animus est contentus et nihil aliud desiderat) ita quod voluntas vestra semper est plena (modo, quasi adiurando, Beatrix, istos
+> Finito hoc, alta curia;\
+> Finito questo, l'alta corte,
+
+auctor ponit quomodo tota curia istorum spirituum laudavit Deum, et quomodo Sanctus Petrus approbavit dicta ipsius auctoris. Et iterum interrogavit eum dicens: Ex quo bene dixisti quid est fides, exprimas illa que credis. Redeundo ad primam partem, auctor, continuans dicta dicendis, ponit quomodo Beatrix et exorditur, [et] petit et confirmat. Et primo et ante omnia, rogat Sanctum Petrum, ut dignetur examinare ipsum auctorem, quem ipsa conduxerat huc. Et loquitur in generali toti collegio Apostolorum, qui erant hic in forma liliorum, dicens: O sodalitium, vel o sodalitie (sodalis proprie est sotius commensalis; sodalitium est sotietas commensalis) electe, scilicet a Christo, ad grandem cenam (scilicet ad esum carnis Domini Nostri Iesu Christi; nam in ultima cena Christus consecravit corpus suum et sanguinem sub speciebus panis et vini, et ipsis discipulis dedit, ut habetur Matthei vicesimoquinto capitulo) benedicti Agni (idest Christi, qui fuit agnus benedictus, innocentissimus, qui permisit se tradi et interfici et crucifigi pro nobis), qui, supple Agnus, vos cibat (idest pascit, non quidem imperfecte nec diminute, sed taliter quod vester appetitus semper est satur, quia ibi animus est contentus et nihil aliud desiderat) ita quod voluntas vestra semper est plena (modo, quasi adiurando, Beatrix, istos
 
 <!-- p. 1099 (1153) -->
 
@@ -538,7 +547,15 @@ Divinamente bello è l'ordine intero di verità, che in Dio si sostanzia, da lui
 
 Leggiamo i seguenti versi del nostro Poeta.
 
-> . . . . . . . . . . . . . . . . Credo in uno Dio Solo ed eterno, che tutto il ciel muove, Non moto, con amore e con desio; Ed a tal creder non ho io pur prove Fisiche e metafisiche, ma dalmi Anche la verità che quinci piove Per Moisè, per Profeti e per li Salmi Per l'Evangelio, e per voi che scriveste Perchè l'ardente Spirto vi fece almi.
+> . . . . . . . . . . . . . . . . Credo in uno Dio\
+> Solo ed eterno, che tutto il ciel muove,\
+> Non moto, con amore e con desio;\
+> Ed a tal creder non ho io pur prove\
+> Fisiche e metafisiche, ma dalmi\
+> Anche la verità che quinci piove\
+> Per Moisè, per Profeti e per li Salmi\
+> Per l'Evangelio, e per voi che scriveste\
+> Perchè l'ardente Spirto vi fece almi.
 
 Chi non vede in essi la sentenza nostra, dipoi approvata solennemente al Poeta da Pietro, il quale tanto se ne compiacque che per tre volte se lo strinse al seno? Ed è la sentenza del Serafico Dottor San Bonaventura e della sua scuola. Egli, dopo aver mostrato che la fede è atto di intelletto e atto di volontà, atti che poi si partono, ma in principio si uniscono in radicale unità (*Sent*. III, Dis. XXIII, art. II, p. II), insegna (Ibid. Dis. XXIV, art. II, p. III) che la fede in Dio non esclude punto la scienza che si ha di lui per fisiche e metafisiche dimostrazioni, *sicut per experientiam patet*. E ne dà questa ragione profondissima, che cioè, se per comune consenso non è possibile atto di fede, a cui non si accompagni raggio di razionale conoscimento, da che la fede sia ossequio di ragione, e quindi debba essere ragionevole; non è men vero che nello stato presente niuna verità lampeggia di così intera evidenza allo spirito, da ottenerne di necessità l'assentimento. Difatti, non vi è verità che non sia stata negata, come fin da'suoi tempi affermava Cicerone, e come noi per cotidiana esperienza ne siano ammaestrati.
 

@@ -28,15 +28,24 @@ In isto vicesimoquinto capitulo, quod incipit: *Hora erat in qua ascendere noleb
 
 In secunda, que incipit ibi:
 
-Sanguis perfectus qui unquam non bibitur; Sangue perfecto che mai non se beve, Statius, precibus Virgilii, volendo solvere dictam questionem in speciali, movet se multum a longe et tractat generationem partus.
+> Sanguis perfectus qui unquam non bibitur;\
+> Sangue perfecto che mai non se beve,
+
+Statius, precibus Virgilii, volendo solvere dictam questionem in speciali, movet se multum a longe et tractat generationem partus.
 
 In tertia parte, que incipit:
 
-Sed qualiter de animali efficitur infans; Ma como d'animal doventa infante, ponitur productio anime rationalis sive humane.
+> Sed qualiter de animali efficitur infans;\
+> Ma como d'animal doventa infante,
+
+ponitur productio anime rationalis sive humane.
 
 In quarta parte, que incipit ibi:
 
-Et iam ventum ad ultimam torturam; E già venuti all'ultima tortura, transit auctor ad materiam luxurie, que purgatur in septimo circulo.
+> Et iam ventum ad ultimam torturam;\
+> E già venuti all'ultima tortura,
+
+transit auctor ad materiam luxurie, que purgatur in septimo circulo.
 
 Circa primam partem, auctor volens proponere unam difficilem questionem, primo continuat dicta dicendis, ponens horam temporis prius, et dicit quod hora erat talis quod non erat habendum impedimentum, quia iam transiverat meridies; et ideo faciebant isti tres, sicut facit qui vadit viam suam, non curans de aliqua re sibi apparente, quia stimulatur ad eundum. Ita iverunt isti per introytum, unus ante alium saliendo scalas, que sunt valde arte in tantum, quod ascendentes oportet incedere dispares. Notandum est hic quod Thaurus, quod est unum signum de duodecim Zodiaci, quod Scorpio, quod est aliud, sunt sibi invicem opposita; ideo si sol dimisit iam meridiem Thauro, ergo sequitur quod mediam noctem dimiserat Scorpion[i]. Vult in effectu dicere, quod meridies erat preteritus, idest transierat in emispirio inferiori; ergo in emispirio superiori transierat media nox. Quod patet per exemplum astroloycum: existentibus Thauro et Scorpione signis oppositis, ergo si circulus meridianus erat in Thauro, sequitur necessario quod ad oppositum erat media nox in Scorpione; et sol, per totum tempus quo factum fuit istud opus, erat in Ariete; modo transivit in Thaurum: ergo erat plusquam meridies duabus horis. Quasi dicens: Hora erat tarda; ergo non erat tempus perdendum. Hora erat, in qua ascensus nolebat storpium, idest disturbium, sive impedimentum, quia sol iam circulum meridiei dimiserat Thauro, et noctem, scilicet mediam, Scorpioni; et sic due erant hore post meridiem.
 
@@ -500,11 +509,23 @@ La poesia generalmente, e quella dell'Alighieri in ispecie, nella quale egli sim
 
 La dottrina di alcuni Padri, prevalsa al tempo della Scolastica, è espressa dal Poeta ne' versi seguenti:
 
-> Tosto che luogo lì la circoscrive, La virtù formativa raggia intorno Così e quanto nelle membra vive.
+> Tosto che luogo lì la circoscrive,\
+> La virtù formativa raggia intorno\
+> Così e quanto nelle membra vive.
 
-> E come l'aer, quand'è ben piorno, Per l'altrui raggio che in sè si riflette, Di diversi color si mostra adorno; Così l'aer vicin quivi si mette In quella forma, che in lui suggella Virtualmente l'alma che ristette:
+> E come l'aer, quand'è ben piorno,\
+> Per l'altrui raggio che in sè si riflette,\
+> Di diversi color si mostra adorno;\
+> Così l'aer vicin quivi si mette\
+> In quella forma, che in lui suggella\
+> Virtualmente l'alma che ristette:
 
-> E simigliante poi alla fiammella Che segue il fuoco là'vunque si muta, Segue allo spirto sua forma novella Perocchè quindi ha poscia sua paruta, È chiamat'ombra; e quindi organa poi Ciascun sentire insino alla veduta.
+> E simigliante poi alla fiammella\
+> Che segue il fuoco là'vunque si muta,\
+> Segue allo spirto sua forma novella\
+> Perocchè quindi ha poscia sua paruta,\
+> È chiamat'ombra; e quindi organa poi\
+> Ciascun sentire insino alla veduta.
 
 Ma, indubitato il fatto, può ella la ragione nostra spiegarlo, pur confortata dallo splendore del sovrannaturale per fede ricevuto? E vale ella qualcosa questa spiegazione del Poeta? E quanto al primo, rispondiamo di no: a penetrarlo vi bisognerebbe una veduta chiara della realtà sovrasensibile, sciolta da ogni parvenza di senso, il che nel presente nostro stato non si dà. Bensì gli stessi traviamenti più singolari degli antichi e de' moderni, per esempio dello Svedenborg, nascondono alcune verità e danno alcuni criteri, quasi raggi di luce nascosta, i quali rischiarano in parte il fondo oscuro delle misteriose relazioni tra il mondo della materia e quello degli spiriti. L'idea degli spiriti, disciolti da ogni vincolo de' sensi, fu sempre, e non può non essere, chiarissima nella coscienza umana; ma per l'altra verità, egualmente profonda e chiarissima, dell'unità del Cosmos, tutto accolto nell'unica e semplicissima unità del concetto divino, di cui è ombra, non sapendo noi concepire gli spiriti separati del tutto dal mondo de'corpi, nè una loro relazione meramente intellettuale con questi, sempre si è creduto che essi, ed anche le anime umane, divise dal corpo mortale, rimanessero ad un corpo ombratile e sottilissimo congiunti, per il cui mezzo le comunicazioni col mondo presente si mantenessero: opinione che poi, presso i dotti, chiarita la vera natura dello spirito, svanì. E ve ne fu sostituita un'altra, vagliata, discussa ed ammessa da quasi tutti i Teologi, e che a' poeti antichi e moderni fornì leggiadrissime rappresentazioni; ed è il condensare che questi spiriti, a piacer loro, facevano l'aria, i vapori, le nebbie, insomma i corpi ridotti a stato aeriforme, e così pigliare quell'aspetto che meglio lor paresse, rendendosi visibili od invisibili, e pur sempre, od almeno il più delle volte, impalpabili. Oggi i progredimenti dell'ottica, mentre rendono più che mai agevole il proiettare, in un dato punto, un'immagine reale di cosa in quel luogo non presente nella sua sostanza, chiariscono inutile, e fors'anco impossibile, l'immaginata condensazione degli antichi: e con ciò è risposto anche alla seconda domanda, cioè quale valore abbia la spiegazione di Dante.
 

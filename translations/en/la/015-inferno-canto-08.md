@@ -16,7 +16,8 @@ The eighth canto, in which he continues the subject of the punishments of which 
 
 In the second, which begins there:
 
-> Mentre noi correvam; While we were running,
+> Mentre noi correvam;\
+> While we were running,
 
 mention is made of a modern spirit, who was supremely proud.
 
@@ -28,7 +29,8 @@ In the third, which begins there:
 
 the signs are set forth by which the city of Hell is shown to him. In the fourth, which begins there:
 
-> Io vidi più di mille; I saw more than a thousand,
+> Io vidi più di mille;\
+> I saw more than a thousand,
 
 is described the great resistance made to the author himself and to his leader, lest they enter the city. First it must be noted, before coming down to the literal text, that this canto, although it is of low, that is, base material, is nevertheless artfully wrought.
 

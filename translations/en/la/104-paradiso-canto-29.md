@@ -14,19 +14,22 @@ In the twenty-ninth canto, which begins: *When both children of Latona*, the aut
 
 In the second part, which begins there:
 
-> Nor would one come by counting; Nè se veneria numerando al vinti,
+> Nor would one come by counting;\
+> Nè se veneria numerando al vinti,
 
 the author treats thoroughly the ruin and fall of the angels, and removes certain doubts concerning the angelic nature.
 
 In the third part, which begins there:
 
-> You do not go below along one path; Voi non andate giù per un sentiero,
+> You do not go below along one path;\
+> Voi non andate giù per un sentiero,
 
 the author inveighs against those who subordinate and pervert Sacred Scripture.
 
 In the fourth part, which begins there:
 
-> But because we have digressed; Ma perchè siam disgressi,
+> But because we have digressed;\
+> Ma perchè siam disgressi,
 
 the author describes, as best he can, the number of the angels.
 

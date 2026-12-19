@@ -16,19 +16,22 @@ In this last canto, namely the thirty-third of the *Paradiso*, and the last of t
 
 In the second part, which begins there:
 
-> The eyes of God, beloved and venerated; Gli occhi de Dio diletti et venerati,
+> The eyes of God, beloved and venerated;\
+> Gli occhi de Dio diletti et venerati,
 
 the author shows how by the intercession of the Virgin Mary he attained to the vision of the highest good, namely God.
 
 In the third part, which begins there:
 
-> O highest light, that dost so lift thyself up; O summa luce, che tanto te lieve,
+> O highest light, that dost so lift thyself up;\
+> O summa luce, che tanto te lieve,
 
 the author makes a supplication to God, that he may be able to make manifest something of this excellence.
 
 In the fourth part, which begins there:
 
-> In the deep and clear subsistence; Nella profonda e chiara subsistenzia,
+> In the deep and clear subsistence;\
+> Nella profonda e chiara subsistenzia,
 
 the author describes humanity conjoined with the deity and brings his work to an end.
 

@@ -14,19 +14,22 @@ In the thirtieth canto, which begins: *Perhaps six thousand miles*, etc., the au
 
 In the second part, which begins there:
 
-> Such as I leave her; Cotal la quale io lascio,
+> Such as I leave her;\
+> Cotal la quale io lascio,
 
 the author describes the Empyrean heaven and Paradise under a fair figure.
 
 In the third part, which begins there:
 
-> There is no child; Non è fante,
+> There is no child;\
+> Non è fante,
 
 the author describes the Empyrean heaven in its proper form.
 
 In the fourth part, which begins there:
 
-> And in that great seat; E [in] quel gran seggio,
+> And in that great seat;\
+> E [in] quel gran seggio,
 
 the author places a great, empty seat, which was prepared for a certain illustrious soul.
 

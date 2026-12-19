@@ -52,19 +52,22 @@ In isto decimotertio capitulo, quod incipit: *Ymaginetur qui bene intelligere cu
 
 In secunda parte, que incipit ibi:
 
-> Ex quo tantum ultra nostrum usum; Poich'è tanto di là [da] nostra usancia,
+> Ex quo tantum ultra nostrum usum;\
+> Poich'è tanto di là [da] nostra usancia,
 
 introducitur Spiritus Sancti Thome de Aquino iterum ad loquendum, qui demonstrat auctori opinionem quam habebat de illo dicto auctor, scilicet, Non surrexit secundus.
 
 In tertia parte, que incipit ibi:
 
-> Nunc si ego non procederem ulterius; Or s'io non procedessi avante più,
+> Nunc si ego non procederem ulterius;\
+> Or s'io non procedessi avante più,
 
 Sanctus Thomas declarat suam intentionem.
 
 In quarta parte, que incipit ibi:
 
-> Cum ista distinctione apprehende meum dictum; Con questa distintion prendi il mio dicto.
+> Cum ista distinctione apprehende meum dictum;\
+> Con questa distintion prendi il mio dicto.
 
 auctori dat Sanctus Thomas unum bonum consilium.
 

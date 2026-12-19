@@ -16,19 +16,22 @@ In this second canto the first kind of delay is treated, namely that which comes
 
 In the second part, which begins there:
 
-> The crowd that remained there wild; La turba che rimase [li] selvaggia,
+> The crowd that remained there wild;\
+> La turba che rimase [li] selvaggia,
 
 a crowd of souls carried by the angel and their condition are described.
 
 In the third part, which begins there:
 
-> I saw one of them; Eo vidi una di loro,
+> I saw one of them;\
+> Eo vidi una di loro,
 
 special mention is made of one of them, which was a modern soul.
 
 In the fourth, which begins there:
 
-> And I: If a new law; E io: Se nova legge,
+> And I: If a new law;\
+> E io: Se nova legge,
 
 the author invites that soul to sing.
 

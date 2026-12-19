@@ -16,7 +16,8 @@ In this eighth canto, which begins: *It was already the hour*, the author pursue
 
 In the second, which begins there:
 
-> And Sordello too; E Sordello anchor,
+> And Sordello too;\
+> E Sordello anchor,
 
 the author describes one modern soul in particular, and of their number, with whom he speaks familiarly. In the third he describes the appearing of a serpent, which was coming to tempt the souls.
 

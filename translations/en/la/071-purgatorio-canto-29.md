@@ -14,17 +14,20 @@ In the twenty-ninth canto, which begins: *Singing* like *an enamored lady*, the 
 
 In the second part, which begins there:
 
-> While I was going among so many first-fruits; Mentre io m'andava tra tante primitie,
+> While I was going among so many first-fruits;\
+> Mentre io m'andava tra tante primitie,
 
 are described the wondrous standards that follow those lights.
 
 In the third part, which begins there:
 
-> The lady cried out to me; La donna me sgridò,
+> The lady cried out to me;\
+> La donna me sgridò,
 
 the army with its princes is described in general. In the fourth part, which begins:
 
-> The space within the four of them; Lo spatio dentro a lor quatro,
+> The space within the four of them;\
+> Lo spatio dentro a lor quatro,
 
 is described the triumphal chariot and He who draws that aforesaid chariot.
 

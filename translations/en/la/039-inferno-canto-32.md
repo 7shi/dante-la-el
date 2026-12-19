@@ -21,13 +21,15 @@ Now in one canto is set forth in general the punishment of these traitors, which
 
 In the second, which begins there:
 
-> After I had looked around a little; Quando io ebbe,
+> After I had looked around a little;\
+> Quando io ebbe,
 
 the first species of traitors is treated in particular, and he names some traitors against their own blood.
 
 In the third, which begins there:
 
-> Afterward I saw a thousand; Poscia vid'io mille visi,
+> Afterward I saw a thousand;\
+> Poscia vid'io mille visi,
 
 the second species of traitors is treated, who betrayed their own homeland or Commune.
 
@@ -170,7 +172,8 @@ O you who show, by so bestial a sign, hatred upon him whom you eat, tell me why,
 
 Alighieri being ever most severe both in his conceptions and in his modes of expressing them wherever dogma is concerned, it cannot fail to cause wonder that, having arrived at the bottom of his Inferno, he finds there, instead of a furnace of most ardent fire,
 
-> . . . . . . . . . . . . . . . a lake which, through frost, had the semblance of glass and not of water,
+> . . . . . . . . . . . . . . . a lake which, through frost,\
+> had the semblance of glass and not of water,
 
 in which,
 

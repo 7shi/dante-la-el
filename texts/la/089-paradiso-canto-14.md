@@ -28,13 +28,22 @@ In isto quartodecimo capitulo, quod incipit: *A centro ad circulum et a circulo 
 
 In secunda parte, que incipit ibi:
 
-Et ego audivi in voce magis divina; Eo udii nella voce più divina, solvit dubium dictum.
+> Et ego audivi in voce magis divina;\
+> Eo udii nella voce più divina,
 
-In tertia parte ponitur ascensus auctoris in speram Martis, scilicet quintum planetam, que pars tertia incipit ibi: Inde reassumpserunt oculi mei; Quindi ripreser gli occhi miei.
+solvit dubium dictum.
+
+In tertia parte ponitur ascensus auctoris in speram Martis, scilicet quintum planetam, que pars tertia incipit ibi:
+
+> Inde reassumpserunt oculi mei;\
+> Quindi ripreser gli occhi miei.
 
 In quarta parte, que incipit ibi:
 
-Sed qui apprehendit crucem suam; Ma chi apprehende sua croce, ponitur apparitio animarum beatificatarum sub influentia Martis.
+> Sed qui apprehendit crucem suam;\
+> Ma chi apprehende sua croce,
+
+ponitur apparitio animarum beatificatarum sub influentia Martis.
 
 Primo igitur, more solito et laudabili, auctor ponit continuationem predictorum cum sequentibus. Ad quam continuationem intelligendum, notandum quod si quis habet unum vas rotundum et latum, et ponant in eo aquam, inplendo ipsum, vel saltem usque ad medium, tunc si percutiatur vas de foris a manu dextra, aqua movetur interius a circumferentia versus centrum; sed per oppositum, ut si vas percutitur a manu sinistra, aqua movetur ad dexteram, veniens ad centrum et e converso; si vero vas percutitur a parte interiori, aqua movetur a centro versus circumferentiam. Hoc experimentabiliter est verum. Modo vult dicere hic auctor, quod cum ipse cum Beatrice esset in centro illarum duarum coronarum illarum vigintiquatuor animarum, hucusque loquebatur Sanctus Thomas de Aquino, qui erat in circumferentia, qui erat in corona minori, idest in tertia, quia alia maior circumdabat illam in qua erat Sanctus Thomas, et tunc [vox] veniebat a circulo, idest a circumferentia, ad centrum, ubi erant Beatrix et auctor ipse; sed modo incepit loqui Beatrix, que erat in centro, et vox Beatricis ibat ad Sanctum Thomam, qui erat in circumferentia: ita quod, primo, loquente Sancto Thoma, vox procedebat a circulo ad centrum; sed postmodum, loquente Beatrice, procedebat a centro ad circulum. Istius modi loquendi et istorum doctorum, in mente auctoris factus est casus, statim sicut tacuit Thomas, propter similitudinem ortam de verbis Sancti Thome et Beatricis, que cepit loqui de dubio. Tunc ad textum.
 
@@ -506,9 +515,13 @@ Lasciando da parte le opinioni manifestamente erronee, le quali disconoscono la 
 
 Ed ecco perchè le due scuole, Francescana e Domenicana, non in tutto si accordano sulla natura dell'aumento del gaudio ne' Beati, e conseguentemente della pena ne' Dannati, quando ripiglieranno i loro corpi; la prima concependolo come accrescimento di entità e di estensione, cioè in quanto abbraccia più cose e si estende a più oggetti, e in quanto nella sua sostanza addiventa più vigoroso, pieno e perfetto per la ricoverata integrezza di natura nell'unione dell'anima al suo corpo; l'altra limitandolo alla prima proprietà, cioè all'acquisto di maggiore estensione. Ora ascoltiamo Dante.
 
-> Come la carne glorïosa e santa Fia rivestita, la nostra persona Più grata fia, per esser tutta quanta:
+> Come la carne glorïosa e santa\
+> Fia rivestita, la nostra persona\
+> Più grata fia, per esser tutta quanta:
 
-> Perchè s'accrescerà ciò che ne dona Di gratüito lume il sommo Bene, Lume ch'a lui veder ne condiziona.
+> Perchè s'accrescerà ciò che ne dona\
+> Di gratüito lume il sommo Bene,\
+> Lume ch'a lui veder ne condiziona.
 
 Questi versi sono una stupenda spiegazione della prima sentenza. La quale, mentre da una parte fa notare con tanta forza la distinzione del corpo e dello spirito, sicchè quello risulti di vari principii formali, raccolti, armonizzati e uniti nell'anima, che ne è la forma suprema e perfezionante; nello stesso tempo (e vorrem dire per la distinzione stessa resa più viva) ne pone maravigliosamente in rilievo la radicale, sostanzialissima ed intimissima unione in un unico principio naturale di operazione, soltanto diverso virtualmente; diverso, cioè, per diversi rispetti nelle varie potenze o attitudini, nelle quali svolge l'ingenita sua virtù; donde avviene, che, per questa sua maggiore perfezione ed integrezza, fa rifluire nelle operazioni di tutte le potenze suddette, meno che l'altre escluse le intellettuali, energia maggiore.
 

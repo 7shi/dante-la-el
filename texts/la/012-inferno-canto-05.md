@@ -30,25 +30,29 @@ In quinto capitulo, quod incipit: *Sic descendimus*, auctor ponit secundum circu
 
 In secunda, que incipit ibi:
 
-> Ora s'incomenza le dolente note; Nunc incipiunt dolentes note,
+> Ora s'incomenza le dolente note;\
+> Nunc incipiunt dolentes note,
 
 ponitur in generali pena luxuriosorum.
 
 In tertia, que incipit ibi:
 
-> La prima de cuye tu voie, Prima illarum de qua tu vis scire nova,
+> La prima de cuye tu voie,\
+> Prima illarum de qua tu vis scire nova,
 
 fit expressa mentio de spiritibus antiquis.
 
 In quarta, que incipit ibi:
 
-> E poi che io ebbi il mio dottore, ec.; Postquam audivi doctorem meum,
+> E poi che io ebbi il mio dottore, ec.;\
+> Postquam audivi doctorem meum,
 
 tractatur de duobus spiritibus modernis.
 
 In quinta, que incipit ibi:
 
-> Poi me revolsi a lui; Postmodum verti me,
+> Poi me revolsi a lui;\
+> Postmodum verti me,
 
 petit ab illis duobus spiritibus modernis unam questionem. Diviso capitulo, notandum est, quod sicut luxuriosi homines et philocapti, vitio luxurie dediti, nunquam sunt in quiete, sed semper sunt in continuo motu, semper vexantur, nunc sunt in uno loco, nunc in alio, nunc cantant, nunc plorant, nunc rident, nunc suspirant, nunc respiciunt ad finestras, nunc vadunt ad nundinas ad videndum amasiam, nunc ad ecclesias, nunc ad indulgentias, nunc ad nuptias, nunc ad astiludia, et sic nunquam quiescunt; sic fingit auctor quod hic, in isto secundo circulo Inferni, aier tremit, est ventus impetuosus, qui transportat spiritus per aierem tenebrosum, luridum et obscurum, sicut et in hoc mundo philocapti sunt ceci, nec vident lumen cum intellectu, non discernunt honorem a verecundia, proficuum a nocivo, nec credunt consulentibus eis et corrigentibus eos, propter amorem in quo sunt submersi; qui amor fingitur a poetis cecus; qui spiritus sine fine sic molestantur ab illo vento, sine spe diminutionis talis pene. His dictis, ad expositionem prime partis.
 

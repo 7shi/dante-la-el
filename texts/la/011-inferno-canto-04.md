@@ -30,31 +30,36 @@ In quarto capitulo, quod incipit: *Rupit michi altum sompnum in capite*, auctor 
 
 In secunda, que incipit ibi:
 
-> Quivi segondo ch'io per ascultare; Hic secundum quod ego propter auscultare,
+> Quivi segondo ch'io per ascultare;\
+> Hic secundum quod ego propter auscultare,
 
 describitur pena illorum, qui sunt in isto circulo, in generali.
 
 In tertia, que incipit ibi:
 
-> Dimmi, maiestro, dimmi, signore; Dic michi, magister, dic michi, domine,
+> Dimmi, maiestro, dimmi, signore;\
+> Dic michi, magister, dic michi, domine,
 
 facit auctor unam petitionem a Virgilio circa predictam materiam.
 
 In quarta, que incipit ibi:
 
-> No[n] lasciavam l'andar, perch'ei dicesse; Non dimictebamus iter, licet loqueretur,
+> No[n] lasciavam l'andar, perch'ei dicesse;\
+> Non dimictebamus iter, licet loqueretur,
 
 vadit ad locum et habitaculum poetarum.
 
 In quinta, que incipit ibi:
 
-> Cusi andando in fina a la lumera; Sic eundo usque ad lumeriam,
+> Cusi andando in fina a la lumera;\
+> Sic eundo usque ad lumeriam,
 
 describitur hospitium sapientie, in quod intravit cum aliis sapientibus.
 
 In sexta et ultima, que incipit ibi:
 
-> Poi che'nalzai un poco piò; Postquam elevavi aliquantulum plus cilia,
+> Poi che'nalzai un poco piò;\
+> Postquam elevavi aliquantulum plus cilia,
 
 ponit auctor philosophos magnos, etc.
 

@@ -14,7 +14,8 @@ In this twenty-ninth canto, which begins: *The many people and the diverse wound
 
 In the second, which begins there:
 
-> Cosi parlammo insino; Thus we spoke until the first place,
+> Cosi parlammo insino;\
+> Thus we spoke until the first place,
 
 the punishment of false alchemists is treated.
 
@@ -28,7 +29,8 @@ he treats of the punishment of alchemists in the persons of two modern spirits, 
 
 In the fourth, which begins there:
 
-> Ed io disse al Poeta; And I said to the Poet,
+> Ed io disse al Poeta;\
+> And I said to the Poet,
 
 the author makes an exclamation and mockery of the Sienese people.
 

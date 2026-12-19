@@ -14,15 +14,24 @@ In this third canto, which begins: *Albeit sudden flight*, the author wishes to 
 
 In the second part, which begins there:
 
-The sun which behind was blazing; Lo sole che di drieto flammeggiava, he subtly resolves two unspoken questions.
+> The sun which behind was blazing;\
+> Lo sole che di drieto flammeggiava,
+
+he subtly resolves two unspoken questions.
 
 In the third, which begins there:
 
-We came meanwhile; Nui devenimmo intanto; the author treats in general of the condition of this second kind.
+> We came meanwhile;\
+> Nui devenimmo intanto;
+
+the author treats in general of the condition of this second kind.
 
 In the fourth, which begins there:
 
-And one of them began; E un di loro cominciò, the author treats of a modern and noble soul, which was always rebellious and contumacious toward the Church, yet at the last was converted. As to the first part, the author says that in the preceding canto, at the end, after a rebuke had been made by Cato to Virgil and to Dante and to all those spirits, all fled. One went thither, another hither; one to one part, another to another, across the plain. He turned back for recourse to him to whom he was wont to have recourse, namely to Virgil, saying: Although sudden flight, that is, hasty, scattered them across the plain, turned toward the mountain whither, that is, to which, reason goads them, that is, drives them on, for the purging of their sins, I drew close to my faithful companion, that is, I clung to Virgil, my faithful companion. And how should I have run without him? Who would have drawn me upward through the mountain? As if to say: Only Virgil, that is, reason, which is that which directs along the straight path to penance.
+> And one of them began;\
+> E un di loro cominciò,
+
+the author treats of a modern and noble soul, which was always rebellious and contumacious toward the Church, yet at the last was converted. As to the first part, the author says that in the preceding canto, at the end, after a rebuke had been made by Cato to Virgil and to Dante and to all those spirits, all fled. One went thither, another hither; one to one part, another to another, across the plain. He turned back for recourse to him to whom he was wont to have recourse, namely to Virgil, saying: Although sudden flight, that is, hasty, scattered them across the plain, turned toward the mountain whither, that is, to which, reason goads them, that is, drives them on, for the purging of their sins, I drew close to my faithful companion, that is, I clung to Virgil, my faithful companion. And how should I have run without him? Who would have drawn me upward through the mountain? As if to say: Only Virgil, that is, reason, which is that which directs along the straight path to penance.
 
 He appeared to me stung with remorse by himself, that is, pricked with remorse of conscience, and with shame, namely because he had attentively given his time to that singing; to signify that a good and wise man is straightway pricked in his mind by a small error and failing, nor does he wait for correction from another, so that a wise man is afflicted by even the slightest failing whatsoever. How much more would he be afflicted by a great one? By contrast, the foolish reckon even a great failing as nothing. O noble conscience (he breaks forth in praise of a good conscience) and spotless, how bitter a bite is a small failing to you! Blessed Gregory says: It belongs to good minds to recognize faults there where there is no fault.
 

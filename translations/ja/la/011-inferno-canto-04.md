@@ -16,31 +16,36 @@
 
 第2の部分では、次の箇所から始まるが、
 
-> Quivi segondo ch'io per ascultare; ここで私が聴き入ることによって察したところでは、
+> Quivi segondo ch'io per ascultare;\
+> ここで私が聴き入ることによって察したところでは、
 
 この圏にいる者たちの罰が一般的に描写される。
 
 第3の部分では、次の箇所から始まるが、
 
-> Dimmi, maiestro, dimmi, signore; 私に語れ、師よ、私に語れ、主よ、
+> Dimmi, maiestro, dimmi, signore;\
+> 私に語れ、師よ、私に語れ、主よ、
 
 著者は前述の事柄に関してウェルギリウスに1つの請願をする。
 
 第4の部分では、次の箇所から始まるが、
 
-> No[n] lasciavam l'andar, perch'ei dicesse; 彼が語っていたとはいえ、我々は歩みを止めなかった、
+> No[n] lasciavam l'andar, perch'ei dicesse;\
+> 彼が語っていたとはいえ、我々は歩みを止めなかった、
 
 彼は詩人たちの場所および住処へと赴く。
 
 第5の部分では、次の箇所から始まるが、
 
-> Cusi andando in fina a la lumera; かくしてその光の方へと進みながら、
+> Cusi andando in fina a la lumera;\
+> かくしてその光の方へと進みながら、
 
 知恵の宿所が描かれ、その中へ彼は他の賢者たちとともに入った。
 
 第6にして最後の部分では、次の箇所から始まるが、
 
-> Poi che'nalzai un poco piò; 私がもう少し高く瞼を上げた後で、
+> Poi che'nalzai un poco piò;\
+> 私がもう少し高く瞼を上げた後で、
 
 著者は偉大な哲学者たちを置いている、云々。
 

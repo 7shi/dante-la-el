@@ -14,15 +14,24 @@ In this twenty-fifth canto, which begins: *The hour was that in which ascending 
 
 In the second, which begins there:
 
-Perfect blood, which is never drunk; Sangue perfecto che mai non se beve, Statius, at the prayers of Virgil, wishing to solve the said question in particular, begins very far back and treats of the generation of offspring.
+> Perfect blood, which is never drunk;\
+> Sangue perfecto che mai non se beve,
+
+Statius, at the prayers of Virgil, wishing to solve the said question in particular, begins very far back and treats of the generation of offspring.
 
 In the third part, which begins:
 
-But how from an animal it becomes a child; Ma como d'animal doventa infante, is set forth the production of the rational or human soul.
+> But how from an animal it becomes a child;\
+> Ma como d'animal doventa infante,
+
+is set forth the production of the rational or human soul.
 
 In the fourth part, which begins there:
 
-And already come to the last torment; E già venuti all'ultima tortura, the author passes to the subject of lust, which is purged in the seventh circle.
+> And already come to the last torment;\
+> E già venuti all'ultima tortura,
+
+the author passes to the subject of lust, which is purged in the seventh circle.
 
 Concerning the first part, the author, wishing to propose a difficult question, first connects what has been said with what is to be said, setting down the hour of the day beforehand, and says that the hour was such that no hindrance was to be admitted, because noon had already passed; and therefore these three were acting just as one does who goes his way, paying no heed to anything that appears to him, because he is spurred on to walk. Thus they went through the entrance, one before another, mounting the stairs, which are so exceedingly narrow that those ascending must walk unpaired. It must be noted here that Taurus, which is one sign of the twelve of the Zodiac, [and] Scorpio, which is another, are mutually opposite to each other; therefore, if the sun had already left noon to Taurus, then it follows that it had left midnight to Scorpio. He means in effect to say that noon was past, that is, had passed in the lower hemisphere; therefore in the upper hemisphere midnight had passed. Which is clear from the astrological example: since Taurus and Scorpio are opposite signs, therefore if the meridian circle was in Taurus, it follows necessarily that at the opposite point it was midnight in Scorpio; and the sun, throughout the whole time in which this work took place, was in Aries; now it has passed into Taurus: therefore it was more than two hours after noon. As if to say: The hour was late; therefore no time was to be lost. The hour was that in which the ascent willed no *storpium*, that is, disturbance or hindrance, because the sun had already left the circle of noon to Taurus, and night, namely midnight, to Scorpio; and thus it was two hours past noon.
 
@@ -144,11 +153,23 @@ Poetry in general, and that of Alighieri in particular, in which he symbolized t
 
 The doctrine of certain Fathers, which prevailed in the time of Scholasticism, is expressed by the Poet in the following verses:
 
-> As soon as place circumscribes it there, the formative virtue radiates around in such manner and degree as in the living limbs.
+> As soon as place circumscribes it there,\
+> the formative virtue radiates around\
+> in such manner and degree as in the living limbs.
 
-> And as the air, when it is thoroughly rainy, through another's ray that is reflected in it, shows itself adorned with diverse colors; so the neighboring air there puts itself into that form which the soul that has come to rest virtually seals upon it:
+> And as the air, when it is thoroughly rainy,\
+> through another's ray that is reflected in it,\
+> shows itself adorned with diverse colors;\
+> so the neighboring air there puts itself\
+> into that form which is sealed upon it\
+> virtually by the soul that has come to rest:
 
-> And similar thereafter to the little flame that follows the fire wherever it shifts, its new form follows the spirit; because thence it afterward has its appearance, it is called a shade; and thence it afterward organizes every sense even unto sight.
+> And similar thereafter to the little flame\
+> that follows the fire wherever it shifts,\
+> its new form follows the spirit;\
+> because thence it afterward has its appearance,\
+> it is called a shade; and thence it afterward organizes\
+> every sense even unto sight.
 
 But, the fact being undoubted, can our reason explain it, even when fortified by the splendor of the supernatural received through faith? And is this explanation of the Poet worth anything? As to the first, we answer no: to penetrate it there would be needed a clear view of supersensible reality, freed from every semblance of sense, which is not given in our present state. Yet the very most singular aberrations of the ancients and of the moderns—for example, of Swedenborg—conceal certain truths and afford certain criteria, like rays of hidden light, which partly illuminate the dark depths of the mysterious relations between the world of matter and that of spirits. The idea of spirits, loosed from every bond of the senses, has always been, and cannot but be, clearest in human consciousness; yet owing to the other truth, equally profound and clearest, of the unity of the Cosmos, all gathered up into the single and most simple unity of the divine concept, of which it is a shadow, since we do not know how to conceive spirits wholly separated from the world of bodies, nor a merely intellectual relation of theirs with these, it has always been believed that they, and also human souls when parted from the mortal body, remained joined to a shadowy and most subtle body, by means of which communications with the present world were maintained: an opinion which afterward, among the learned, once the true nature of spirit was clarified, vanished. And another was substituted for it, sifted, discussed, and admitted by almost all Theologians, and one which supplied ancient and modern poets with most graceful representations; and that is the condensing which these spirits, at their pleasure, made of the air, vapors, mists—in short, bodies reduced to an aeriform state—and thus taking on whatever aspect seemed best to them, rendering themselves visible or invisible, yet always, or at least for the most part, impalpable. Today the advances of optics, while they render more easy than ever the projecting, at a given point, of a real image of a thing not present in that place in its substance, show to be useless, and perhaps even impossible, the imagined condensation of the ancients: and with this the second question is also answered, namely, what value Dante's explanation has.
 

@@ -44,11 +44,18 @@ In isto vicesimoquinto capitulo, quod incipit: *Si unquam contingat*, auctor pon
 
 In secunda parte, que incipit ibi:
 
-Ridendo tunc Beatrix dixit; Ridendo allora Beatrice disse, auctor ostendit quomodo predictus spiritus Sancti Iacobi, ad instantiam Beatricis, facit triplicem petitionem auctori. In tertia parte, que incipit ibi:
+> Ridendo tunc Beatrix dixit;\
+> Ridendo allora Beatrice disse,
 
-Interim quod ego dicebam; Mentre ch'io dicea, predictus spiritus facit unam aliam petitionem auctori. In quarta parte, que incipit ibi:
+auctor ostendit quomodo predictus spiritus Sancti Iacobi, ad instantiam Beatricis, facit triplicem petitionem auctori. In tertia parte, que incipit ibi:
 
-> Postmodum inter ipsas; Poscia tra esse,
+> Interim quod ego dicebam;\
+> Mentre ch'io dicea,
+
+predictus spiritus facit unam aliam petitionem auctori. In quarta parte, que incipit ibi:
+
+> Postmodum inter ipsas;\
+> Poscia tra esse,
 
 auctor introducit unum alium spiritum, qui debet examinare ipsum auctorem de tertia virtute theologica, scilicet de Caritate, qui est spiritus Sancti Ioannis Evangeliste. Primo igitur auctor, continuans dicta dicendis, ostendit quomodo circa finem capituli precedentis auctor finxit quod spiritus Sancti Petri amplexus est eum, laudando eum de optima responsione. Modo, volens de Spe tractare, premictit de una spe quam habebat, scilicet de redeundo ad patriam, de qua iniuste erat exclusus; et dicit hoc conditionaliter, quod si unquam eveniat casus, quod propter compilationem istius operis reducatur in patriam, ipse tunc coronabitur, idest laureabitur, corona laurea in loco illo ubi prius sumpsit fidem, ubi fuit baptizatus, scilicet in Sancto Ioanne, ubi est baptismus: que fides reddi[di]t ipsum gratum Deo, et perduxit eum usque ad gratiam divinam. Dicit igitur textus: Si (pro non, ut patuit ex eventu) unquam contingat, quod poema sacrum (istud opus est sacrum et sanctum, quia est de materia sacra, scilicet theologica: dicit etiam Tullius, quod poetam oportet habere intellectum divinum; quod procedit a celo), ad quod posuit manum celum et terra (celum in scientia divina, terra in scientia naturali et philosophica seculari, acquisita per industriam humanam: vel dicas, celum et terram, idest
 

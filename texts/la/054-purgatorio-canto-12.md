@@ -38,15 +38,22 @@ In isto duodecimo capitulo, quod incipit: *De pari, sive pariter, sicut boves*, 
 
 In secunda, que incipit:
 
-> Vidi illum qui fuit nobilis creatus:
+> Vidi illum qui fuit nobilis creatus:\
+> Vidi colui che fu nobile creato,
 
-Vidi colui che fu nobile creato, inducit sub brevitate multa exempla, ostendendo mirabiles effectus secutos ex superbia et vanagloria, et ille est optimus modus refrenandi huius vitium.
+inducit sub brevitate multa exempla, ostendendo mirabiles effectus secutos ex superbia et vanagloria, et ille est optimus modus refrenandi huius vitium.
 
 In tertia, que incipit ibi:
 
-Plus erat iam de monte; Più era già del monte, auctor ostendit quomodo fuit purgatus a vitio superbie. In quarta parte, que incipit ibi:
+> Plus erat iam de monte;\
+> Più era già del monte,
 
-Sicut ad manum dexteram; Come a man destra, auctor describit ascensum suum in secundum circulum, in quo purgatur vitium invidie.
+auctor ostendit quomodo fuit purgatus a vitio superbie. In quarta parte, que incipit ibi:
+
+> Sicut ad manum dexteram;\
+> Come a man destra,
+
+auctor describit ascensum suum in secundum circulum, in quo purgatur vitium invidie.
 
 Quantum ad primam partem auctor continuat dicta dicendis. Nam superius, loquens cum Oderisio, miniatore, oportebat eum ire inclinatum propter posse loqui cum ipso Oderisio, qui propter pondus valde grave ibat valde versus terram inclinatus, et tantum inclinatus ibat Dantes, ita quod duo ibant pariter inclinati sicut boves sub iugo. De pari, idest pares, sicut boves, qui vadunt ad iugum, ibam ego cum illa anima onerata, quousque sustulit, idest permisit, dulcis pedagogus, idest magister meus Virgilius. Pedagogus proprie est magister pueri, docens ipsum tam scientiam quam mores; sed quia pedagogus solet infestus esse et amarus puero, quia ipsum sepe verberat corrigendo, et Virgilius non verberabat Dantem, ideo vocat eum dulcem pedagogum.
 
@@ -527,13 +534,19 @@ Il Poeta
 
 Egli guardò, e
 
-Come, perchè di lor memoria sia, Sovr'a' sepolti le tombe terragne Portan segnato quel ch'egli era pria; • • • • • • • • • • • • • • • • • • • • • • • • • • • Sì vid'ei lì, ma di miglior sembianza, Secondo l'artificio, figurato Quanto, per via, di fuor del monte avanza.
+> Come, perchè di lor memoria sia,\
+> Sovr'a' sepolti le tombe terragne\
+> Portan segnato quel ch'egli era pria;\
+> • • • • • • • • • • • • • • • • • • • • • • • • • • •\
+> Sì vid'ei lì, ma di miglior sembianza,\
+> Secondo l'artificio, figurato\
+> Quanto, per via, di fuor del monte avanza.
 
 E primamente
 
-*Vide* colui, che fu nobil creato\
-Più ch'altra creatura, giù dal cielo,\
-Folgoreggiando, scendere da un lato.
+> *Vide* colui, che fu nobil creato\
+> Più ch'altra creatura, giù dal cielo,\
+> Folgoreggiando, scendere da un lato.
 
 E poi seguita per altri lunghi esempi, fino a Troia « ridotta in cenere e in caverne.» Che cosa è ella la superbia? La superbia è tumor di mente, che, racchiudendoci in sè, ci fa credere di essere quel che non siamo; di essere qualcosa di grande, mentre siam nulla: è offuscamento dell'intelletto, che non ci lascia vedere l'origine e l'infinità della virtù, il nulla che noi siamo rispetto ad essa, e l'attitudine che ad acquistarla e possederla hanno quanti sono simili a noi: insomma, è l'io che si chiude in sè stesso e che nel suo nulla si dichiara l'assoluto ed infinito. A tale delirio deve necessariamente seguir la caduta: non di rado visibile, se la vita del superbo si prolunghi, o la sanzione del male si affretti a verificarsi su questa terra; ma inevitabile, o nella presente vita o nell'altra, o temporalmente o eternalmente, per non essere, il superbo, in sè, altro che nulla, il quale illude sè stesso ed inganna altrui, se pur accada che per un tempo possiamo travisarci. E qui si noti che al superbo appunto perchè è nulla, torna impossibile l'abbassarsi, non avendo che dare ad altri, i quali reputa minori di sè; dove naturale e dolce riesce l'inchinarsi a chi è ricco di virtù, per farne parte altrui: e però Dio, virtù infinita e somma, si abbassa creandoci, redimendoci, sublimandoci alla sua gloria. Da ciò segue, come profondamente già avvisava Agostino, che nell'umiltà stia il fondamento d'ogni verace grandezza. In verità, per aspirare a cose grandi, bisogna riconoscerci piccoli, disposti a sottostare all'ordine debito di ragione, in cui gli esseri vennero graduati nelle diverse altezze alle quali furono destinati, perchè conseguano, ciascuno in quella a cui appartiene, la propria perfezione. Quindi dall'umiltà nasce la carità; dove la superbia inaridisce il cuore. L'umiltà pertanto, essendo vincolo di unione, e l'unione conformando l'amante all'amato, mentre par che deprima, è regola morale, che, senza togliere le necessarie e varie disuguaglianze, le armonizza, le accorda, le perfeziona, ed ha per ultimo risultato il sollevare a grandezza. All'opposto, la superbia, per disordinato sentimento d'egoismo gonfiando sè medesima, tende a disuguaglianza, e il suo ultimo termine non può essere che la depressione.
 

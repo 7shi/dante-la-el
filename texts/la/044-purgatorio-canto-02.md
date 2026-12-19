@@ -22,19 +22,22 @@ In isto secundo capitulo tractatur de prima specie retardationis, scilicet que f
 
 In secunda parte, que incipit ibi:
 
-> Turba que remansit ibi silvestris; La turba che rimase [li] selvaggia,
+> Turba que remansit ibi silvestris;\
+> La turba che rimase [li] selvaggia,
 
 describitur una turba animarum ab angelo portatarum et earum conditio.
 
 In tertia parte, que incipit ibi:
 
-> Ego vidi unam illarum; Eo vidi una di loro,
+> Ego vidi unam illarum;\
+> Eo vidi una di loro,
 
 fit singularis mentio de una illarum, que erat anima moderna.
 
 In quarta, que incipit ibi:
 
-> Et ego: Si nova lex; E io: Se nova legge,
+> Et ego: Si nova lex;\
+> E io: Se nova legge,
 
 invitat auctor illam animam ad cantandum.
 

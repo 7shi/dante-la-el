@@ -30,13 +30,22 @@ In decimonono capitulo, quod incipit: *O Symon Mage*, auctor describit penam sym
 
 In secunda, que incipit ibi:
 
-Chi è colui; Quis est ille, introducit auctor in speciali penam unius summi pontificis.
+> Chi è colui;\
+> Quis est ille,
+
+introducit auctor in speciali penam unius summi pontificis.
 
 In tertia, que incipit ibi:
 
-Se de saper chi sia; Si scire quis sim, predictus pontifex nominat aliquos alios symoniacos. In quarta parte, que incipit ibi:
+> Se de saper chi sia;\
+> Si scire quis sim,
 
-Io non so; Ego nescio, auctor reprehendit predictum spiritum et sequaces.
+predictus pontifex nominat aliquos alios symoniacos. In quarta parte, que incipit ibi:
+
+> Io non so;\
+> Ego nescio,
+
+auctor reprehendit predictum spiritum et sequaces.
 
 Redeundo ad primam partem, auctor primo exclamat contra symoniacos cum ira et indignatione, dicens: O Symon
 

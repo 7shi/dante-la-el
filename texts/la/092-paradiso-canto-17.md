@@ -28,15 +28,24 @@ In isto decimoseptimo capitulo, quod incipit: *Qualis devenit Climene*, etc., au
 
 In secunda parte, que incipit ibi:
 
-Non per ambages, in quibus; Non per ambage, in che, ille spiritus domini Cacciaguide respondet auctori, ostendendo qualis erit fortuna sua, scilicet auctoris.
+> Non per ambages, in quibus;\
+> Non per ambage, in che,
+
+ille spiritus domini Cacciaguide respondet auctori, ostendendo qualis erit fortuna sua, scilicet auctoris.
 
 In tertia parte, que incipit ibi:
 
-Primum tuum refugium; Lo primo tuo rifugio, predictus spiritus ad consolationem auctoris narrat remedium quod habebit in illa adversitate.
+> Primum tuum refugium;\
+> Lo primo tuo rifugio,
+
+predictus spiritus ad consolationem auctoris narrat remedium quod habebit in illa adversitate.
 
 In quarta, que incipit ibi:
 
-Postquam, tacendo, se monstravit; Poichè, tacendo, si mostrò, auctor ponit unum consilium a predicto spiritu circa pubblicationem istius sui operis.
+> Postquam, tacendo, se monstravit;\
+> Poichè, tacendo, si mostrò,
+
+auctor ponit unum consilium a predicto spiritu circa pubblicationem istius sui operis.
 
 Circa primam partem, primo oportet notare unam fabulam, que ponitur in principio secundi libri Methamorphoseos, que est hec quoad spectat ad propositum. Sol ex quadam domina, nomine Climene, genuit unum filium nomine Phetont. Qui vadens per mundum, portabat arcum et sagiptas, qui obviavit Epapho, iuveni ferenti etiam arcum et sagiptas, cui dixit Phetont: Cur tu portas insignia mea, scilicet arcum et sagiptas cum pharetra? Dixit sibi Epaphus: Et tu quis es, qui sic michi loqueris? Cui ait Phetont: Ego sum filius dei Solis. Phetonti dixit Epaphus: Nihil dicis tu: nequaquam es filius dei Solis; sed mater tua mentitur tibi, dum asserit te ex deo Sole genuisse. Quod audiens Phetont, tristis abiit ad matrem, hec sibi que audierat indicando. Tunc Climene dixit filio suo Phetont: Ecce, dixi tibi verum; et si michi non credis, vadas ad orientem: quando pater Sol tuus orietur cras mane, interroga ipsum, si sic est, an non, et sic scies veritatem. Phetont sic fecit: ivit ad orientem, et mane orientem patrem suum interrogavit, si sic esset, quod ipse esset filius suus. Cui Sol dixit, quod sic erat. Tunc dixit Phetont Soli: Ut totus mundus sciat, quod ego sum filius tuus, volo quod facias michi unam gratiam. Dixit Sol: Faciam libenter. Dixit filius: Iura quod facias michi gratiam hanc. Tunc Pater iuravit per fluvios et Stigias infernales; quod iuramentum non potest retrotrahi. Tunc petiit Phetont conducere una [vice] currum Solis. Cui dixit pater: Male petis, fili; tu non poteris nec scies conducere, et male eveniet tibi. Dixit Phetont: Non, pater; omnino volo hanc gratiam. Cui
 

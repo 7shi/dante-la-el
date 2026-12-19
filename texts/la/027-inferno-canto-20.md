@@ -28,15 +28,24 @@ In vicesimo capitulo, quod incipit: *De nova pena me oportet facere versus*, etc
 
 *De nova pena me oportet facere versus*: istud est vicesimum capitulum Inferni, in quo auctor tractat de divinatoribus et auguribus; quod dividitur in quatuor partes. In quarum prima ponitur pena divinatorum in generali. In secunda, que incipit ibi:
 
-> Drizza la testa; Erige caput, in speciali ponit aliquos divinatores.
+> Drizza la testa;\
+> Erige caput,
+
+in speciali ponit aliquos divinatores.
 
 In tertia, que incipit:
 
-Suso in Italia; Sursum in Ytalia, Virgilius facit unam disgressionem, describendo civitatem suam Mantuanam.
+> Suso in Italia;\
+> Sursum in Ytalia,
+
+Virgilius facit unam disgressionem, describendo civitatem suam Mantuanam.
 
 In quarta, que incipit ibi:
 
-E io: Maiestro; Et ego: Magister, redit ad primam materiam.
+> E io: Maiestro;\
+> Et ego: Magister,
+
+redit ad primam materiam.
 
 In prima igitur parte, volens describere penam divinatorum, primo premictit quoddam dictum; scilicet quod de nova materia vult tractare, scilicet de divinatoribus. Est nova materia, quia nunquam talem materiam descripsit aliquis poeta, nec aliquis alius: et dicit novam penam, ad reddendum auditores attentos, et ad ostendendum difficultatem ad scribendum dictam materiam. Etiam dat secundam causam, scilicet ad dandum materiam vicesimo cantui, idest vicesimo capitulo totius Inferni. Quare dicatur cantus, dictum fuit in uno preambulorum, scilicet propter dulcedinem modi dicendi in carminibus, vel in rithymis. De prima cantione, que est de submersis: prima cantilena huius libri est Infernus; secunda, Purgatorium; tertia, Paradisus: sed istud est vicesimum capitulum prime cantilene, scilicet Inferni, que est de submersis, quia omnes dampnati sunt submersi inferius in Inferno; ubi purgandi sunt, supra montem; salvati, sunt in celo empyreo, quod est supremum celum. Dicit igitur auctor: De nova pena michi convenit, idest oportet, facere versus, et dare materiam vicesimo cantui prime cantilene, idest Inferni, que est de submersis, idest dampnatis.
 

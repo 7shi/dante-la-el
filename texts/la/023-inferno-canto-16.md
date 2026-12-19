@@ -30,19 +30,22 @@ In sextodecimo capitulo, quod incipit: *Iam eram in loco, ubi audiebatur*, aucto
 
 In secunda, que incipit ibi:
 
-> E se miseria d'esto luoco sollo; Et si miseria istius loci solli,
+> E se miseria d'esto luoco sollo;\
+> Et si miseria istius loci solli,
 
 idest mobilis, introducitur unus illorum spirituum ad loquendum et manifestandum se ipsos.
 
 In tertia, que incipit ibi:
 
-> Se longamente l'anima conduca; Si longo tempore anima conducat,
+> Se longamente l'anima conduca;\
+> Si longo tempore anima conducat,
 
 auctor loquitur cum predicto de mutatione morum civitatis Florentie.
 
 In quarta, que incipit ibi:
 
-> E io lo siguiva, e poco; Ego sequebar illum et modicum iveramus,
+> E io lo siguiva, e poco;\
+> Ego sequebar illum et modicum iveramus,
 
 incipit tractare de nova materia auctor, volens ostendere, quod multum ambulaverat loquendo cum Ser Brunecto, et iam appropinquaverat ad alium circulum, ubi audivit unum magnum sonum aque; et dicit ambulando: Iam eram in loco, ubi audiebatur sonus aque, que cadebat in alium girum, idest circulum, similis illi, quem arnie faciunt confusum.
 

@@ -16,17 +16,20 @@ In this second canto, which begins: *O you who are in a little boat*, the author
 
 In the second, which begins there:
 
-> The concreated and perpetual thirst; La concreata et perpetua sete,
+> The concreated and perpetual thirst;\
+> La concreata et perpetua sete,
 
 the author shows how he entered the sphere of the moon, and describes it, namely the moon.
 
 In the third, which begins there:
 
-> But tell me, what are those dark signs; Ma ditemi, che son li segni scuri,
+> But tell me, what are those dark signs;\
+> Ma ditemi, che son li segni scuri,
 
 the author raises a question concerning that little cloud, or spot, which is in the moon, and argues against the common opinion. In the fourth part, which begins there:
 
-> Now as from the blows; Or come ai colpi,
+> Now as from the blows;\
+> Or come ai colpi,
 
 the author sets forth the cause of this spot, etc.
 

@@ -14,19 +14,22 @@
 
 第2部においては、そこは次の箇所から始まるが、
 
-> 私たちの習慣をそれほど超えているゆえに；Poich'è tanto di là [da] nostra usancia,
+> 私たちの習慣をそれほど超えているゆえに；\
+> Poich'è tanto di là [da] nostra usancia,
 
 再び語るために聖トマス・アクィナスの霊が登場させられ、彼は著者がかの言葉、すなわち「2人目は起きなかった」について抱いていた見解を著者に示して見せる。
 
 第3部においては、そこは次の箇所から始まるが、
 
-> 今やもし私がさらに先へ進まないならば；Or s'io non procedessi avante più,
+> 今やもし私がさらに先へ進まないならば；\
+> Or s'io non procedessi avante più,
 
 聖トマスは自らの意図を解き明かす。
 
 第4部においては、そこは次の箇所から始まるが、
 
-> この区別をもって私の言葉を受け取れ；Con questa distintion prendi il mio dicto.
+> この区別をもって私の言葉を受け取れ；\
+> Con questa distintion prendi il mio dicto.
 
 聖トマスは著者に1つの良き助言を与える。
 

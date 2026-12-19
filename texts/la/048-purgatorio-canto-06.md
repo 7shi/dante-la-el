@@ -38,17 +38,28 @@ In sexto capitulo, scilicet in illo, quod incipit: *Quando separatur ludus*, etc
 
 In secunda, que incipit ibi:
 
-> Et ego: Bone dux; E io: Buon duca, (alia littera habet:
+> Et ego: Bone dux;\
+> E io: Buon duca,
 
-E io Maestro; Et ego Magister) auctor facit expressam mentionem de una anima, quasi contemporanea Virgilio, quam introducit propter facere disgressionem, invehendo contra Ytaliam.
+(alia littera habet:
+
+> E io Maestro;\
+> Et ego Magister)
+
+auctor facit expressam mentionem de una anima, quasi contemporanea Virgilio, quam introducit propter facere disgressionem, invehendo contra Ytaliam.
 
 In tertia parte, que incipit ibi:
 
-Ay Italia serva, invehit contra Ytaliam, exclamando contra multos.
+> Ay Italia serva,
+
+invehit contra Ytaliam, exclamando contra multos.
 
 In quarta, que incipit ibi:
 
-Florentia mea; Fiorenza mea, invehit specialiter contra propriam patriam, scilicet Florentiam.
+> Florentia mea;\
+> Fiorenza mea,
+
+invehit specialiter contra propriam patriam, scilicet Florentiam.
 
 Quantum ad primam partem notandum, quod tres species ludorum communiter ponuntur a tangentibus talem materiam: quarum una est ab arte; secunda a fortuna; tertia ab utraque. Prima species est ludus scacchorum, qui inter alios minus inhonestus est: secundus est ludus taxillorum ad azaram: tertius est ludus alearum. Quando in ludo taxillorum sunt tres taxilli, numerus punctorum vocatur volta. Modo omnes qui habent voltas, scilicet numeros punctorum inter septem et tria, dicuntur habere malas voltas, quia cum tribus taxillis raro veniunt sex vel quinque, et rarius quatuor vel tria. Eodem modo accidit illis, qui habent voltas inter quatuordecim et decem et octo; quia raro veniunt cum tribus taxillis, quatuordecim, quindecim et sexdecim, sed rarius decemseptem et decemocto. Sed volte, que sunt inter tredecim et septem, dicuntur bone volte, quia frequentius eveniunt. Modo in ludo taxillorum, alius vincit, alius perdit. Completo ludo, ille, qui perdit, remanet tristis et dolens, recogitat suas malas voltas, et conatur addiscere pro alia vice eligere meliores voltas. Illum, qui vincit, multi sequuntur, congratulando ei dicentes: Bene placuit michi, etc. Modo, per comparationem talis ludi, et illius, qui vicit ludum, quem quasi omnes alloquuntur, et cui quasi omnes congratulantur, ostendit auctor quomodo faciebant ille anime, que erant hic cum ipso auctore, dicens, quasi continuando dicta
 

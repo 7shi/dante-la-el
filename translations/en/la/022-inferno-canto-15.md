@@ -14,15 +14,24 @@ In the fifteenth canto, which begins: *Now bears us*, the author sets forth furt
 
 In the second, which begins there:
 
-El comenzò; And he began: What fortune, he introduces a soul to speak concerning the author's own fortune.
+> El comenzò;\
+> And he began: What fortune,
+
+he introduces a soul to speak concerning the author's own fortune.
 
 In the third, which begins there:
 
-Se fosse tucto pieno; If my request were wholly fulfilled, he sets forth his answer, which he made to that soul.
+> Se fosse tucto pieno;\
+> If my request were wholly fulfilled,
+
+he sets forth his answer, which he made to that soul.
 
 In the fourth, which begins there:
 
-Nè pertanto di men; Nor for all that any less did I come, there are described in particular some who were entangled in the vice of sodomy. First the path is described, thus connecting what has been said with what is to be said. *Now bears us*, that is, affords a way, one of the hard, that is, stony, margins, that is, embankments or borders, because they were walking along a hard margin, since it was of stone.
+> Nè pertanto di men;\
+> Nor for all that any less did I come,
+
+there are described in particular some who were entangled in the vice of sodomy. First the path is described, thus connecting what has been said with what is to be said. *Now bears us*, that is, affords a way, one of the hard, that is, stony, margins, that is, embankments or borders, because they were walking along a hard margin, since it was of stone.
 
 *And the smoke of the brook*: that is, of the streamlet, namely the dense mist that rose from the streamlet, or exhaled, overshadows from above—*aduggiat*, that is, shades over—just as when the branch of a tree takes away the fruit of a vine, that is, hinders the vine from bearing fruit so well. So that from the fire it saves the water and the banks, that is, the borders; thus, that is, in such a way, that the flames did not fall upon the water of this streamlet nor upon the embankments.
 

@@ -30,17 +30,20 @@ In tricesimoprimo capitulo, quod incipit: *Et tu qui es ultra sacrum flumen*, au
 
 In secunda parte, que incipit ibi:
 
-> Semper ad hoc ut minorem verecundiam portes; Tuttavia perchè men vergogna porte,
+> Semper ad hoc ut minorem verecundiam portes;\
+> Tuttavia perchè men vergogna porte,
 
 arguitur contra Dantem, et probatur quod nulla ratio, nulla causa, debebat eum facere ita turpiter errare. In tertia parte, que incipit ibi:
 
-> Et statim quod mea facies se extendit; Et come la mia faccia se distese,
+> Et statim quod mea facies se extendit;\
+> Et come la mia faccia se distese,
 
 ostendit quomodo fuit lotus et oblatus predictis dominabus et assignatus illis.
 
 In quarta, que incipit:
 
-> Sic cantando inceperunt, et postea; Così cantando cominciar, e poi,
+> Sic cantando inceperunt, et postea;\
+> Così cantando cominciar, e poi,
 
 ostendit auctor quomodo pervenit in perfectam cognitionem Beatricis.
 

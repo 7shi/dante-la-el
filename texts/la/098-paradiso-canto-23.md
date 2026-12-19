@@ -52,15 +52,24 @@ In vicesimotertio capitulo, quod incipit: *Sicut avis inter amatas frondes*, auc
 
 *Sicut avis inter amatas frondes*. *Come l'aucello intra l'amate fronde*: hoc est vicesimumtertium capitulum huius Paradisi, in quo auctor describit figuraliter Ecclesiam triumphantem. Et dividitur in quatuor partes. In prima quarum auctor introducit Beatricem, que invitat eum ad contemplandum illam militiam que hic apparet. In secunda parte, que incipit ibi:
 
-Qualis in pleniluniis serenis; Quale nei plenilunii sereni, auctor describit principem et ducem huius exercitus triumphalis.
+> Qualis in pleniluniis serenis;\
+> Quale nei plenilunii sereni,
+
+auctor describit principem et ducem huius exercitus triumphalis.
 
 In tertia parte, que incipit ibi:
 
-Quare facies mea ita te; Perchè la faccia mia, describitur militia, que sequitur illum ducem.
+> Quare facies mea ita te;\
+> Perchè la faccia mia,
+
+describitur militia, que sequitur illum ducem.
 
 In quarta parte, que incipit ibi:
 
-Regale mantum omnium voluminum; Lo reale manto de tutti i volumi, auctor describit nonam speram.
+> Regale mantum omnium voluminum;\
+> Lo reale manto de tutti i volumi,
+
+auctor describit nonam speram.
 
 Continuans autem auctor dicta dicendis, primo describit dispositionem ipsius Beatricis versus ipsum auctorem per comparationem avis intra frondes arboris, habentis filios in nido, que per totam noctem stat, et avide expectat diem ut possit ire ad portandum filiis suis cibum; et veniente tempore, ardenter expectat solem, respiciendo versus orientem, si aurora oriatur. Sic dicit ipse, Beatricem stetisse erectam et actentam ad partem orientalem; et ipse auctor stabat sicut ille qui aliud appetit et in spe manet. Sicut avis inter amatas frondes (illas frondes amat propter filios, qui in eis occultantur), quieta ad nidum suorum dulcium natorum, in nocte que res nobis abscondit, idest.
 

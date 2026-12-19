@@ -16,13 +16,15 @@ Here ends the *Inferno*, etc.
 
 *The banners of the King of Hell come forth*: this is the thirty-fourth and last canto of this *Inferno*, in which the author treats of the fourth species of treason, namely of those who betrayed their lords, to whom they pledged faith, and from whom they received great benefits; which canto indeed is divided into four parts. In the first of these the author describes the form of the king of Hell, namely Lucifer. In the second, which begins there:
 
-> Quando noi fum[m]o; When we were,
+> Quando noi fum[m]o;\
+> When we were,
 
 he describes the universal lord of this place.
 
 In the third, which begins there:
 
-> Ma la notte resurge; But night rises again and now,
+> Ma la notte resurge;\
+> But night rises again and now,
 
 their departure from Hell is described.
 

@@ -38,21 +38,25 @@ In sexto capitulo, quod incipit: *Ad regressum mentis*, vel rediens ad mentem, e
 
 In secunda que incipit ibi:
 
-> Noi passavam; Nos transiebamus,
+> Noi passavam;\
+> Nos transiebamus,
 
 fit expressa mentio unius spiritus moderni.
 
 In tertia que incipit ibi:
 
-> Ma dimme, se tu sai; Sed dic michi, si tu scis,
+> Ma dimme, se tu sai;\
+> Sed dic michi, si tu scis,
 
 movet ipse Dantes aliquas questiones predicto spiritui. In quarta que incipit ibi:
 
-> El duca disse; Et dux dixit: Plus non excitatur,
+> El duca disse;\
+> Et dux dixit: Plus non excitatur,
 
 tangitur aliquid de vita futura et de resurrectione. Redeundo ad primam partem, notandum est primitus, quod auctor continuat finem capituli precedentis cum principio istius, sic:
 
-> Al tornare de la mente; Ad reditum mentis, que clausa fuit,
+> Al tornare de la mente;\
+> Ad reditum mentis, que clausa fuit,
 
 idest, postquam recuperavi mentem, idest, postquam reasumpsi speculationem mentalem.
 
@@ -504,14 +508,20 @@ Come rallegra questa parola! segno della sublime verità che in sè racchiude. M
 
 Nel terzo cerchio dell'Inferno, incontra Ciacco suo concittadino; e dopo di aver ragionato insieme delle tristi condizioni di Firenze, veduto quell'infelice, con gli occhi orribilmente stravolti, ricadere al suolo, donde erasi per un istante rilevato, si fa dir da Virgilio: Or egli più non si ridesterà
 
-Di qua dal suon dell'angelica tromba,\
-Quando verrà la nemica potestà;\
-quando\
-Ciascun ritroverà la trista tomba,\
-e\
-Ripiglierà sua carne e sua figura,\
-e\
-Udirà quel che in eterno rimbomba.
+> Di qua dal suon dell'angelica tromba,\
+> Quando verrà la nemica potestà;
+
+quando
+
+> Ciascun ritroverà la trista tomba,
+
+e
+
+> Ripiglierà sua carne e sua figura,
+
+e
+
+> Udirà quel che in eterno rimbomba.
 
 Ecco l'universale risurrezione dei corpi, che è l'articolo undecimo del *Credo* Apostolico, *Credo carnis resurrectionem*, così altamente trattato nelle sue lettere da San Paolo: *Omnes quidem resurgemus, sed non omnes immutabimur* (I Cor. XV, 51): buoni e tristi risorgeremo tutti, in un attimo, in un muover d'occhi, *in ictu oculi*; al suono dell'arcangelica tromba, *in novissima tuba*: ma non tutti egualmente ci tramuteremo. La sublimità de' versi, co' quali l'Alighieri ritrae quel futuro avvenimento dell'universo, ha colpito quanti cattolicamente si occuparono del suo poema divino; e tra gli altri il già lodato insigne teologo Agostiniano, Gianlorenzo Berti, encomiatane la scienza somma nel determinare la specie del peccato degli angioli caduti dal cielo, prosegue: « In simigliante maniera favellar si potrebbe del risorgimento dei corpi, della distinzione di quelli dall'anima, e della cognizione delle separate spirituali sostanze; argomenti tutti, ne' quali, e come filosofo e come teologo, non ha chi lo agguagli. »
 

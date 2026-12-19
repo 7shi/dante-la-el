@@ -16,19 +16,22 @@
 
 第2の部分は、次の箇所から始まるが、
 
-> 愛され崇められる神の御目。Gli occhi de Dio diletti et venerati、
+> 愛され崇められる神の御目。；\
+> Gli occhi de Dio diletti et venerati,
 
 ここで著者は、いかにして処女マリアの執り成しによって自らが最高善すなわち神の観照に到達したかを示す。
 
 第3の部分は、次の箇所から始まるが、
 
-> おお、それほどまでに自らを高く掲げたまう至高の光よ。O summa luce, che tanto te lieve、
+> おお、それほどまでに自らを高く掲げたまう至高の光よ。；\
+> O summa luce, che tanto te lieve,
 
 ここで著者は、この卓越性についていくらかでも明らかにすることができるようにと、神に懇願を行う。
 
 第4の部分は、次の箇所から始まるが、
 
-> 深く澄みわたった実在のうちに。Nella profonda e chiara subsistenzia、
+> 深く澄みわたった実在のうちに。；\
+> Nella profonda e chiara subsistenzia,
 
 ここで著者は神性と結合した人間性を描写し、自らの作品に終わりを置く。
 

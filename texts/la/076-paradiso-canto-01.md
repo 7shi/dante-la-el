@@ -34,19 +34,22 @@ Incipit tertia Cantica Dantis de Aldegheriis de Florentia, que dicitur Paradisus
 
 In secunda, que incipit ibi:
 
-> Surgit, sive oritur, mortalibus; Sorge ai mortali,
+> Surgit, sive oritur, mortalibus;\
+> Sorge ai mortali,
 
 auctor ostendit, quomodo per opera[m] Beatricis fuit paratus et dispositus ad ascendendum in celum.
 
 In tertia parte, que incipit ibi:
 
-> Si ego eram solus de me; Se io era solo di me,
+> Si ego eram solus de me;\
+> Se io era solo di me,
 
 auctor describit ascensum suum in celum cum sua magna admiratione.
 
 In quarta parte, que incipit ibi:
 
-> Si ego fui de primo dubio; Se io fui del primo dubbio,
+> Si ego fui de primo dubio;\
+> Se io fui del primo dubbio,
 
 ostenditur quomodo omnia naturaliter tendunt in bonum finem et quomodo verax finis hominis est summa beatitudo eterna.
 

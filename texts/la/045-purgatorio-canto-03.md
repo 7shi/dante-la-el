@@ -36,15 +36,24 @@ In isto tertio capitulo, quod incipit: *Esto quod subita fuga*, auctor vult proc
 
 In secunda parte, que incipit ibi:
 
-Sol qui retro flammescebat; Lo sole che di drieto flammeggiava, solvit duas questiones tacitas subtiliter.
+> Sol qui retro flammescebat;\
+> Lo sole che di drieto flammeggiava,
+
+solvit duas questiones tacitas subtiliter.
 
 In tertia, que incipit ibi:
 
-Nos devenimus interim; Nui devenimmo intanto; tractat auctor in generali de conditione huius secunde speciei.
+> Nos devenimus interim;\
+> Nui devenimmo intanto;
+
+tractat auctor in generali de conditione huius secunde speciei.
 
 In quarta, que incipit ibi:
 
-Et unus de ipsis incepit; E un di loro cominciò, tractat auctor de una anima moderna et nobili, que semper fuit rebellis et contumax Ecclesie, sed ultimo se convertit. Quantum ad primam partem dicit auctor quod in precedenti capitulo, in fine, facta reprensione Virgilio et Danti et omnibus illis spiritibus a Cathone, omnes fugierunt. Quidam ibat illuc, quidam istuc; quidam ad unam partem, quidam in aliam, per campaniam. Ipse recurrit ad illum, ad quem erat solitus recurrere, scilicet ad Virgilium, dicens: Quamquam subita fuga, idest festina, dispergeret istos per campaniam, conversos ad montem, quo, idest ad quem, ratio eos frugat, idest impellit, propter purganda eorum peccata, ego restrinsi me ad fidam sotiam, idest ego adhesi Virgilio, fido sotio meo. Et quomodo ego sine illo cucurrissem? quis me traxisset sursum per montaneam? Quasi dicat: Solus Virgilius, idest ratio, que est illa, que dirigit per iter rectum ad penitentiam.
+> Et unus de ipsis incepit;\
+> E un di loro cominciò,
+
+tractat auctor de una anima moderna et nobili, que semper fuit rebellis et contumax Ecclesie, sed ultimo se convertit. Quantum ad primam partem dicit auctor quod in precedenti capitulo, in fine, facta reprensione Virgilio et Danti et omnibus illis spiritibus a Cathone, omnes fugierunt. Quidam ibat illuc, quidam istuc; quidam ad unam partem, quidam in aliam, per campaniam. Ipse recurrit ad illum, ad quem erat solitus recurrere, scilicet ad Virgilium, dicens: Quamquam subita fuga, idest festina, dispergeret istos per campaniam, conversos ad montem, quo, idest ad quem, ratio eos frugat, idest impellit, propter purganda eorum peccata, ego restrinsi me ad fidam sotiam, idest ego adhesi Virgilio, fido sotio meo. Et quomodo ego sine illo cucurrissem? quis me traxisset sursum per montaneam? Quasi dicat: Solus Virgilius, idest ratio, que est illa, que dirigit per iter rectum ad penitentiam.
 
 Ipse apparebat michi a seipso remorsus, idest compunctus remorsu conscientie, et verecundia, quia scilicet attencte vacaverat circa illum cantum; ad denotandum quod homo bonus et sapiens, de parvo errore et defectu in mente sua subito compungitur, nec expectat ab alio disciplinam, ita quod homo sapiens quocumque etiam minimo defectu affligitur. Quanto magis affligeretur de magno? Per oppositum imprudentes etiam magnum defectum pro nihilo reputant. O dignitosa conscientia (prorumpit in laudem bone conscientie) et nitida, quam tibi est parvus defectus amarus morsus! Dicit Beatus Gregorius: Bonarum mentium est ibi culpas cognoscere ubi culpa non est.
 

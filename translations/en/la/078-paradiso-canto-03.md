@@ -16,15 +16,24 @@ In this third canto, which begins: *That sun which first*, the author says that 
 
 In the second, which begins there:
 
-And I to the shade that to me; E io all'ombra che parea, the author speaks specifically with a modern soul, known to him in life, who reveals herself to him, the author.
+> And I to the shade that to me;\
+> E io all'ombra che parea,
+
+the author speaks specifically with a modern soul, known to him in life, who reveals herself to him, the author.
 
 In the third, which begins there:
 
-Wherefore I to her; Onde io a lei, the author raises a doubt to this spirit with whom he spoke, which arises from the condition of these spirits. And that spirit solves the doubt.
+> Wherefore I to her;\
+> Onde io a lei,
+
+the author raises a doubt to this spirit with whom he spoke, which arises from the condition of these spirits. And that spirit solves the doubt.
 
 In the fourth part, which begins there:
 
-Now as it happens that one food; Or siccom'elli addivene, that aforesaid shade continues the narration begun, and reveals a shade most excellently endowed with the virtue of honorableness.
+> Now as it happens that one food;\
+> Or siccom'elli addivene,
+
+that aforesaid shade continues the narration begun, and reveals a shade most excellently endowed with the virtue of honorableness.
 
 First, however, the author connects what has been said with what is to be said, saying that Beatrice, who had bound the author's breast by warming it with love, had uncovered to him the truth concerning the aforementioned doubt, namely the cause of the spot which is in the moon, proving her own opinion and disproving the contrary. And since Dante had been enlightened concerning the doubt, he wished to thank Beatrice for the good instruction. Already he had raised his head to give thanks; but because he suddenly had another vision, it held him back from giving thanks. Historically, it was true that Beatrice, daughter of Messer Folco de' Portinari, at nine years of age, drew Dante to love of her, as has often been said: morally also, because Sacred Theology, whom he figures here by Beatrice, the author himself greatly loved, and studied her, learned her, and profited in her, as appears in this work. And deservedly does the author here figure Beatrice by the sun, because just as the sun is alone shining, that is, having light in itself and for illuminating others, so Sacred Theology is alone shining (that is, having light and truth in itself and for all other sciences, and it puts to flight every heresy, ignorance, and darkness, and illuminates every world, that is, man, who is a *microcosmus* world, that is, a lesser world), and shining among all secular sciences.
 
@@ -136,11 +145,25 @@ Note: why are these spirits placed in the lowest heaven, that is, in the moon? L
 
 In touching upon this theme, first we must recall the tercet from the twenty-eighth canto of this third part of our Alighieri's immortal canticle, where he says:
 
-"Hence may be seen how blessedness is founded on the act that sees, not on that which loves, which follows after"; inasmuch as from this tercet the majority of Commentators, among whom are also the very greatest, inferred that without any doubt he held the opinion which places the *formal principle* of eternal beatitude in the act of understanding, as opposed to the other opinion which places it in the act of the will. Yet in this present canto he expressly determines its formal principle to lie in the will, made one single thing with the divine will. Piccarda instructs us in this, saying:
+> Hence may be seen how is founded\
+> blessedness on the act that sees,\
+> not on that which loves, which follows after;
 
-> "Brother, the power of charity quiets our will, making us long only for what we have, and gives us thirst for nothing else.
+inasmuch as from this tercet the majority of Commentators, among whom are also the very greatest, inferred that without any doubt he held the opinion which places the *formal principle* of eternal beatitude in the act of understanding, as opposed to the other opinion which places it in the act of the will. Yet in this present canto he expressly determines its formal principle to lie in the will, made one single thing with the divine will. Piccarda instructs us in this, saying:
 
-> If we desired to be higher up, our desires would be discordant with the will of Him who here assigns our lot; which, you will see, has no place in these circles, if to be in charity is here *necesse* [of necessity], and if you rightly consider its nature; nay, it is *formal* [essential] to this blessed *esse* [being] to hold ourselves within the divine will, whereby our own wills themselves are made one."
+> "Brother, our will is quieted\
+> by the power of charity, which makes us long\
+> only for what we have, and gives us thirst for nothing else.
+
+> If we desired to be higher up,\
+> our desires would be discordant\
+> with the will of Him who here assigns our lot;\
+> which, you will see, has no place in these circles,\
+> if to be in charity is here *necesse* [of necessity],\
+> and if you rightly consider its nature;\
+> nay, it is *formal* [essential] to this blessed *esse* [being]\
+> to hold ourselves within the divine will,\
+> whereby our own wills themselves are made one."
 
 The first opinion belongs to the Thomistic school, the second to the Franciscan, led by the Subtle Doctor Scotus.
 

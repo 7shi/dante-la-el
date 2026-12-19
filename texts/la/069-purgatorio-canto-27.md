@@ -28,17 +28,24 @@ In isto vicesimoseptimo capitulo, quod incipit: *Sicut quando primi radii*, auct
 
 In secunda, que incipit ibi:
 
-> Postea intra ignem:
+> Postea intra ignem:\
+> Poi dentro lo foco,
 
-Poi dentro lo foco, ponitur transitus suus per illum ignem.
+ponitur transitus suus per illum ignem.
 
 In tertia, que incipit ibi:
 
-Sic ruminando; Sì ruminando, describit unum spiritum supremum.
+> Sic ruminando;\
+> Sì ruminando,
+
+describit unum spiritum supremum.
 
 In quarta parte, que incipit:
 
-Sicut scale; Como la scala, describitur informatio Virgilii, quomodo scilicet informavit auctorem, et licentiam quomodo sumpsit Virgilius ab auctore.
+> Sicut scale;\
+> Como la scala,
+
+describitur informatio Virgilii, quomodo scilicet informavit auctorem, et licentiam quomodo sumpsit Virgilius ab auctore.
 
 Primo igitur auctor ponit continuationem suo more solito et laudabili, describendo tempus quod erat tunc. Vult dicere in effectu, quod ibi ubi erat Dantes cum suis ducibus et in emispirio inferiori fiebat nox, et per consequens in nostro superiori, scilicet poli arthici, fiebat dies. Dicit igitur quod sol stabat ibi in occidente inferiori, idest emictebat radios transversales versus orientem. Sicut quando radios vibrat, sive agitat, de mane, quando oritur in nostro emispirio superiori, in quo auctor ipsius solis et omnium creaturarum, sanguinem sparsit pro redemptione humani generis; scilicet in monte Calvarie, ubi erat locus iustitie prope Hierusalem, quia in nostro superiori emispirio fuit crucifixus Christus: cadendo Ybero (Yberus est flumen regale in Hyspania, dividens Hyspanias, sicut Padus dividit Lombardiam) sub alia Libra. *Ybero*: idest occidente, cuius oriens nostrum est oppositum. Dicitur hic Libra, quia sepe poete vocant Arietem Libram, quia facit equinoxium sicut Libra. Fiebat ibi nox; in nostro emispirio fiebat dies. Tunc sol quando oritur, reardet, idest cum suis radiis reilluminat undas in Gange. Ganges est fluvius regalis in oriente, ita quod sol videbatur ferire Gangem. Sicut igitur sol mictit radios suos, oriendo, transversaliter versus occidentem, ita tunc sol in emispirio inferiori mictebat radios suos versus orientem transversaliter, et ibi fiebat nox; et ideo dies recedebat, quando angelus Dei cum magna letitia apparuit eis. Sicut quando primos radios vibrat, idest agitat, scilicet sol, ubi suus factor, idest Deus Iesus Christus, qui fecit solem et omnes creaturas, sanguinem sparsit, scilicet in Hierusalem ubi est crucifixus; cadendo Ybero, idest flumine sic dicto in Hispania, scilicet in occidente, sub alia Libra, idest sub Ariete, scilicet in emispirio inferiori (Aries vocatur hic Libra, quia facit equinoxium); et undas in Gange, fluvio sic dicto in
 

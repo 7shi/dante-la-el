@@ -36,15 +36,24 @@ In capitulo decimoquinto, quod incipit: *Nunc portat nos*, auctor ponit etiam pe
 
 In secunda, que incipit ibi:
 
-El comenzò; Et ipse incepit: Qualis fortuna, introducit unam animam ad loquendum de fortuna ipsius auctoris.
+> El comenzò;\
+> Et ipse incepit: Qualis fortuna,
+
+introducit unam animam ad loquendum de fortuna ipsius auctoris.
 
 In tertia, que incipit ibi:
 
-Se fosse tucto pieno; Si esset tota plena mea petitio, ponit suam responsionem, quam fecit illi anime.
+> Se fosse tucto pieno;\
+> Si esset tota plena mea petitio,
+
+ponit suam responsionem, quam fecit illi anime.
 
 In quarta, que incipit ibi:
 
-Nè pertanto di men; Nec propter hoc minus veni, describuntur in speciali aliqui, qui fuerunt involuti in vitio sodomie. Primitus describitur passus, sic continuando dicta dicendis. *Nunc nos portat*, idest iter prebet, unus de duris, idest lapideis, ymarginibus, idest aggeribus, vel limitibus, quia ibant per unum ymarginem durum, quia lapideum.
+> Nè pertanto di men;\
+> Nec propter hoc minus veni,
+
+describuntur in speciali aliqui, qui fuerunt involuti in vitio sodomie. Primitus describitur passus, sic continuando dicta dicendis. *Nunc nos portat*, idest iter prebet, unus de duris, idest lapideis, ymarginibus, idest aggeribus, vel limitibus, quia ibant per unum ymarginem durum, quia lapideum.
 
 *Et fumus ruscelli*: idest rivoli, scilicet nebula densa, que ascendebat de rivulo, vel exhalabat, superius adugiat idest adumbrat desuper: sicut quando ramus unius arboris tollit fructum unius vitis, idest impedit vitem, ne producat ita bene fructum. Ita quod ab igne salvat aquam et argines, idest limites; sic, idest per talem modum, quod non cadebant flamme super aquam huius rivuli nec super aggeres.
 

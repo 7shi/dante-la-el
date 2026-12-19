@@ -14,19 +14,22 @@ In this thirteenth canto, which begins: *Let him imagine who desires well to und
 
 In the second part, which begins there:
 
-> Since so far beyond our custom; Poich'è tanto di là [da] nostra usancia,
+> Since so far beyond our custom;\
+> Poich'è tanto di là [da] nostra usancia,
 
 there is introduced the spirit of Saint Thomas of Aquino again to speak, who shows the author the opinion which the author had concerning that saying, namely: There has not risen a second.
 
 In the third part, which begins there:
 
-> Now if I should not proceed further; Or s'io non procedessi avante più,
+> Now if I should not proceed further;\
+> Or s'io non procedessi avante più,
 
 Saint Thomas explains his meaning.
 
 In the fourth part, which begins there:
 
-> With this distinction take my saying; Con questa distintion prendi il mio dicto.
+> With this distinction take my saying;\
+> Con questa distintion prendi il mio dicto.
 
 Saint Thomas gives the author a good counsel.
 

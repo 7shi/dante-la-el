@@ -30,19 +30,22 @@ In isto undecimo capitulo, quod incipit: *O Pater noster, qui in celis stas*, pr
 
 In secunda, que incipit ibi:
 
-> De! si iustitia et pietas; De! se iustitia et pietà,
+> De! si iustitia et pietas;\
+> De! se iustitia et pietà,
 
 ponitur unus spiritus modernus, qui fuit superbus propter suum sanguinem generosum.
 
 In tertia, que incipit ibi:
 
-> Auscultando inclinavi; Auscultando mi chinai giù,
+> Auscultando inclinavi;\
+> Auscultando mi chinai giù,
 
 ponitur alter spiritus modernus, qui fuit superbus et vanagloriosus propter excellentiam sue artis.
 
 In quarta, que incipit ibi:
 
-> Ille qui de itinere; Colui che del cammino;
+> Ille qui de itinere;\
+> Colui che del cammino;
 
 ponitur alius spiritus, valde superbus et presumptuosus ratione sui status et potentie.
 

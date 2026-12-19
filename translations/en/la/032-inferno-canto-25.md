@@ -16,19 +16,22 @@ In the twenty-fifth canto, which begins: *At the end, or toward the end, of his 
 
 In the second part, which begins there:
 
-> Mentre ch'io parlava; While I was speaking,
+> Mentre ch'io parlava;\
+> While I was speaking,
 
 he treats of the second species of robbery, in which one modern spirit is named.
 
 In the third part, which begins there:
 
-> Com'el ramarro; Like the lizard,
+> Com'el ramarro;\
+> Like the lizard,
 
 he treats of the third species of robbery in another modern spirit.
 
 In the fourth part, which begins there:
 
-> Insieme si risposero; Together thus they answered one another.
+> Insieme si risposero;\
+> Together thus they answered one another.
 
 there is described in detail the transformation of this last robber limb by limb.
 

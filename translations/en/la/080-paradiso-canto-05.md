@@ -14,15 +14,24 @@ In this fifth canto, which begins: *If I inflame [you]*, etc., the author shows 
 
 In the second, which begins there:
 
-The greatest good which God out of His bounty; Lo maggior ben che Dio per sua larghezza, he resolves the doubt, namely whether a vow can be changed, that is, whether a dispensation can be granted in a vow.
+> The greatest good which God out of His bounty;\
+> Lo maggior ben che Dio per sua larghezza,
+
+he resolves the doubt, namely whether a vow can be changed, that is, whether a dispensation can be granted in a vow.
 
 In the third part, which begins there:
 
-Let mortals not take a vow as a jest; Non prendino i mortali il voto a ciancia, Beatrice gives the best counsel to those making vows.
+> Let mortals not take a vow as a jest;\
+> Non prendino i mortali il voto a ciancia,
+
+Beatrice gives the best counsel to those making vows.
 
 In the fourth part, which begins there:
 
-And like an arrow which into the target; E come saietta che nel segno, is set forth the ascent of Beatrice and the author into another planet, namely into Mercury.
+> And like an arrow which into the target;\
+> E come saietta che nel segno,
+
+is set forth the ascent of Beatrice and the author into another planet, namely into Mercury.
 
 First, then, he joins what has been said to what is to be said in this way; for at the end of the preceding canto it was told how Beatrice flashed upon the author in his eyes so splendidly that the author could not endure it, but had to cast his countenance down toward the earth. Now, concerning such flashing, under the metaphor of warm love, Beatrice says: If I inflame you with my light from the heat of love (namely of the Holy Spirit, to whom love is attributed here, namely in heaven), and this beyond human power (because as long as you were on earth, you could not be so warmed and inflamed), to such a degree that I overcome the worth and power of your intellectual eyes (that is, I make you surpass the strength which you had on earth, because here you have greater strength, for your eyes were not accustomed to see with so much vigor), you ought not to marvel, because you have come from earth to heaven, and are in heaven. Otherwise: if I am inflamed in the heat of love beyond the measure which—or, as a variant, by which—it is seen on earth, so that I overcome the worth, that is, the power, of your faculty (because you could not endure my flashing, but bowed your eyes to the earth), do not marvel; because this proceeds from perfect seeing, which, just as it apprehends, namely the good, so near, namely to that good, moves its foot, that is, its affection. For one seeing the good and apprehending and clearly knowing it moves his affection toward it, that is, desires it.
 

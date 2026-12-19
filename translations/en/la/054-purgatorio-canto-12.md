@@ -16,15 +16,22 @@ In this twelfth canto, which begins: *Side by side, or equally, like oxen*, the 
 
 In the second, which begins:
 
-> I saw him who was created noble:
+> I saw him who was created noble:\
+> Vidi colui che fu nobile creato,
 
-Vidi colui che fu nobile creato, he brings forward many examples in brief, showing the wondrous effects that followed from pride and vainglory, and that is the best way of curbing this vice.
+he brings forward many examples in brief, showing the wondrous effects that followed from pride and vainglory, and that is the best way of curbing this vice.
 
 In the third, which begins there:
 
-More of the mountain was already; Più era già del monte, the author shows how he was purged from the vice of pride. In the fourth part, which begins there:
+> More of the mountain was already;\
+> Più era già del monte,
 
-As on the right hand; Come a man destra, the author describes his ascent into the second circle, in which the vice of envy is purged.
+the author shows how he was purged from the vice of pride. In the fourth part, which begins there:
+
+> As on the right hand;\
+> Come a man destra,
+
+the author describes his ascent into the second circle, in which the vice of envy is purged.
 
 As for the first part, the author links what has been said with what is to be said. For above, speaking with Oderisi, the illuminator, it was necessary for him to walk bowed down in order to be able to speak with Oderisi himself, who because of his exceedingly heavy burden walked greatly bowed down toward the ground, and Dante walked just as bowed down, so that the two walked equally bowed down like oxen under the yoke. Side by side, that is, as equals, like oxen that go to the yoke, I went with that burdened soul, as long as my sweet pedagogue, that is, my master Virgil, suffered it, that is, permitted it. A pedagogue is properly the master of a boy, teaching him both knowledge and morals; but because a pedagogue is wont to be harsh and bitter to a boy, since he often beats him while correcting him, and Virgil did not beat Dante, therefore he calls him a sweet pedagogue.
 
@@ -178,13 +185,19 @@ The Poet
 
 He looked, and
 
-As, that there may be memory of them, over the buried the floor-tombs bear figured what he was before; • • • • • • • • • • • • • • • • • • • • • • • • • • • so saw he there, but of better semblance, according to the craftsmanship, imaged all that projects out from the mountain for a pathway.
+> As, that there may be memory of them,\
+> over the buried the floor-tombs\
+> bear figured what he was before;\
+> • • • • • • • • • • • • • • • • • • • • • • • • • • •\
+> so saw he there, but of better semblance,\
+> according to the craftsmanship, imaged\
+> all that projects out from the mountain for a pathway.
 
 And first
 
-*He saw* him who was created more noble\
-Than any other creature, down from heaven,\
-Flashing like lightning, descend on one side.
+> *He saw* him who was created more noble\
+> Than any other creature, down from heaven,\
+> Flashing like lightning, descend on one side.
 
 And then he continues through other long examples, as far as Troy "reduced to ashes and to caverns." What is pride? Pride is a swelling of the mind, which, enclosing us within itself, makes us believe ourselves to be what we are not—to be something great, while we are nothing: it is a darkening of the intellect, which does not let us see the origin and the infinity of virtue, the nothingness that we are in comparison with it, and the aptitude which all who are like us have to acquire and possess it: in short, it is the self that closes itself within itself and in its nothingness declares itself the absolute and infinite. Upon such delirium must necessarily follow the fall: not rarely visible, if the life of the proud man be prolonged, or the sanction of evil hasten to come to pass upon this earth; yet inevitable, either in the present life or in the other, either temporally or eternally, since the proud man is, in himself, nothing else than nothingness, which deludes itself and deceives others, even if it happen that for a time we may disguise ourselves. And here let it be noted that to the proud man, precisely because he is nothing, it becomes impossible to humble himself, having nothing to give to others, whom he deems lesser than himself; whereas natural and sweet does stooping prove to him who is rich in virtue, to impart a share thereof to others: and therefore God, infinite and supreme virtue, humbles Himself in creating us, redeeming us, and exalting us to His glory. From this it follows, as Augustine already profoundly observed, that in humility lies the foundation of all true greatness. In truth, to aspire to great things, we must recognize ourselves as little, disposed to submit to the due order of reason, wherein beings were graduated in the diverse heights to which they were destined, so that they might attain, each in that to which it belongs, their own perfection. Hence from humility is born charity; whereas pride parches the heart. Humility therefore, being a bond of union, and union conforming the lover to the beloved, while it seems to abase, is a moral rule which, without taking away the necessary and varied inequalities, harmonizes them, attunes them, perfects them, and has for its ultimate result the raising up to greatness. On the contrary, pride, puffing itself up through an inordinate sentiment of selfishness, tends toward inequality, and its ultimate end cannot be other than abasement.
 

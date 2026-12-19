@@ -42,15 +42,24 @@ Mutii Scevole versum brachium suum; aliquando voluntas, licet nullo modo per se 
 
 In secunda, que incipit ibi:
 
-De Seraphim ille qui plus deificatur; De' Serafin colui che più s'india, Beatrix solvit secundum dubium, tamquam difficilius et periculosius.
+> De Seraphim ille qui plus deificatur;\
+> De' Serafin colui che più s'india,
+
+Beatrix solvit secundum dubium, tamquam difficilius et periculosius.
 
 In tertia parte, que incipit:
 
-Alia dubitatio que te movet; L'altra dubitacione che te commove, Beatrix solvit primum dubium.
+> Alia dubitatio que te movet;\
+> L'altra dubitacione che te commove,
+
+Beatrix solvit primum dubium.
 
 In quarta parte, que incipit ibi:
 
-Sed nunc tibi obiicitur; Ma or ti s'attraversa, Beatrix removet unam conditionem, que videtur oriri ex dictis.
+> Sed nunc tibi obiicitur;\
+> Ma or ti s'attraversa,
+
+Beatrix removet unam conditionem, que videtur oriri ex dictis.
 
 Auctor igitur volens continuare dicta dicendis, ostendit dispositionem suam per tres comparationes. Quarum prima est, quod quemadmodum homo famescens, stans in medio duorum ciborum omnino moventium equaliter eius appetitum, prius periret fame quam moveretur ad accipiendum aliquem illorum. Secunda comparatio, quod sicut unus agnus, existens in medio duorum luporum, quos omnino equaliter timet, non fugeret nec ad unam partem nec ad aliam, sed staret immobilis. Tertia comparatio est, quod sicut unus canis esuriens, existens inter duas dammas (damma est quasi species cervi vel caprioli) equaliter moventes appetitum ipsius, non moveretur ad aliquam illarum. Ita stabat iste auctor inter duo dubia equaliter ipsum moventia, desiderosus scire et declarari de quolibet illorum dubiorum, omnino equaliter animum suum moventium.
 

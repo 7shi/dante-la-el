@@ -30,7 +30,8 @@ In isto vicesimosecundo capitulo, quod incipit: *Iam erat angelus*, auctor prose
 
 In secunda, que incipit ibi:
 
-> Or quando tu cantasti arma cruda; Or quando tu cantasti le crude armi,
+> Or quando tu cantasti arma cruda;\
+> Or quando tu cantasti le crude armi,
 
 Virgilius petit a Statio formam sue conversionis.
 
@@ -42,7 +43,8 @@ In tertia, que incipit ibi:
 
 Statius petit a Virgilio de aliquibus poetis illustribus. In quarta, que incipit ibi:
 
-> Tacebant iam ambo illi poete; Taceansi amendui già li poeti.
+> Tacebant iam ambo illi poete;\
+> Taceansi amendui già li poeti.
 
 tangitur purgatio et pena peccati gule, sive gulosorum. Primo tamen auctor continuat dicta dicendis. Iam angelus retro nos remanserat, angelus qui nos converterat ad sextum gyrum, idest circulum, et iam a facie mea unum ictum, unum P, sive signum de illis que sculpserat angelus cum cuspide ensis, abraserat; et illi qui habent ad iustitiam eorum desiderium, dixerant: Beati, in suis vocibus, consitio, sine aliqua re, idest nullam rem dicendo, hoc compleverunt.
 

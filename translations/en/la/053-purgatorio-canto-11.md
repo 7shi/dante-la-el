@@ -16,19 +16,22 @@ In this eleventh canto, which begins: *O Our Father, who standest in the heavens
 
 In the second, which begins there:
 
-> Ah! if justice and mercy; De! se iustitia et pietà,
+> Ah! if justice and mercy;\
+> De! se iustitia et pietà,
 
 is set forth a modern spirit, who was proud on account of his noble blood.
 
 In the third, which begins there:
 
-> Listening I bent down; Auscultando mi chinai giù,
+> Listening I bent down;\
+> Auscultando mi chinai giù,
 
 is set forth another modern spirit, who was proud and vainglorious on account of the excellence of his art.
 
 In the fourth, which begins there:
 
-> He who of the way; Colui che del cammino;
+> He who of the way;\
+> Colui che del cammino;
 
 is set forth another spirit, very proud and presumptuous by reason of his station and power.
 

@@ -14,15 +14,22 @@
 
 「より善き意志に抗して」。*Contra meglior volere*：これはこの『煉獄篇』の第20歌であり、ここで著者は、前の歌においてここ煉獄の第5圏で浄められる貪欲な者たちの一般的な罰を述べたのに続いて、自らの貪欲を避けることを教えている。この歌は4つの部分に分けられる。その第1の部分において、著者は貪欲に対立する寛大さと寛容さの多くの善き結果を挙げ、かくしてこの第1の部分では貪欲の反対である寛容さが称賛される。第2の部分は、
 
-「かくも善く語る魂よ」、O anima che tanto ben parli から始まり、そこでは貪欲の悪徳に巻き込まれた1人の現代の霊が置かれ、その霊が自分の相続人たちおよび後継者たちによって犯されるべき多くの罪を語る。
+> かくも善く語る魂よ；\
+> O anima che tanto ben parli,
+
+そこでは貪欲の悪徳に巻き込まれた1人の現代の霊が置かれ、その霊が自分の相続人たちおよび後継者たちによって犯されるべき多くの罪を語る。
 
 第3の部分では、それは次の箇所から始まるが、
 
-「聖霊の唯一の花嫁について私が語っていたことは何でも」、Ch'io che diceva de quella unica sposa de lo Spirito Sancto において、著者は貪欲そのものの邪悪な諸結果を数え上げる。
+> 聖霊の唯一の花嫁について私が語っていたことは何でも；\
+> Ch'io che diceva de quella unica sposa de lo Spirito Sancto,
+
+著者は貪欲そのものの邪悪な諸結果を数え上げる。
 
 第4の部分では、それは次の箇所から始まるが、
 
-> 「我々はすでに彼から立ち去っていた」、Nui eravam partiti già de esso。
+> 我々はすでに彼から立ち去っていた；\
+> Nui eravam partiti già de esso.
 
 そこで起こり、そしてこの貪欲の圏において現れ、すなわち生じた1つの驚くべき出来事が描かれる。
 
@@ -203,11 +210,18 @@
 
 私たちは（詩人は言う）、ユーグ・カペー（彼は詩人に自らの家系と、それによってイタリアが被らされた重大な災厄とを語った）のもとを離れたばかりであったが、
 
-> Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
+> Quando io sentii, come cosa che cada,\
+> Tremar lo monte: onde mi prese un gelo,\
+> Qual suol prender colui ch'a morte vada.
 
-> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Poi cominciò da tutte parti un grido\
+> Tal, che 'l maestro inver di me si feo,\
+> Dicendo: Non dubbiar, mentr'io ti guido.
 
-*Gloria in Excelsis*, tutti, *Deo* Dicean, per quel ch'io da vicin compresi, Onde intender lo grido si poteo.
+> *Gloria in Excelsis*, tutti, *Deo*\
+> Dicean, per quel ch'io da vicin compresi,\
+> Onde intender lo grido si poteo.
 
 > Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
 

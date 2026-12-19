@@ -14,19 +14,22 @@ In this twenty-eighth canto, which begins: *Who could ever*, etc., the author tr
 
 In the second, which begins there:
 
-> Dum vegghia per mezzul; Already a *vegia*, that is, a barrel, on account of a *mezulium*,
+> Dum vegghia per mezzul;\
+> Already a *vegia*, that is, a barrel, on account of a *mezulium*,
 
 it treats in particular of a most wicked and schismatic spirit, namely Mahomet.
 
 In the third, which begins there:
 
-> Un altro, che forato avea la gola; Another, who [had his throat] pierced,
+> Un altro, che forato avea la gola;\
+> Another, who [had his throat] pierced,
 
 it treats of a certain modern schismatic, namely Pier da Medicina.
 
 In the fourth, which begins there:
 
-> Eo a lui: Dimonstrami; And I to him: Show me,
+> Eo a lui: Dimonstrami;\
+> And I to him: Show me,
 
 it treats of a modern spirit, namely the spirit of Bertran de Born, etc., who sowed discord between father and son.
 

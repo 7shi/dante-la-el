@@ -46,11 +46,13 @@ movetur questio ex solutione dicte petitionis, sive responsione.
 
 In tertia, que incipit
 
-> Luna quasi in media nocte tarda; La luna quasi a mezza notte tarda,
+> Luna quasi in media nocte tarda;\
+> La luna quasi a mezza notte tarda,
 
 tractatur in generali de pena et purgatione accidiosorum. In quarta, que incipit ibi:
 
-> O gentes, in quibus fervor acutus; O gente, in cui [fervore] acuto,
+> O gentes, in quibus fervor acutus;\
+> O gente, in cui [fervore] acuto,
 
 tractatur de uno spiritu moderno valde accidioso, [et quomodo] docendo potest corrigi vitium accidie. Quantum ad primum, continuando dicta dicendis, auctor vult scire a Virgilio quid sit amor. Nam talis petitio erat necessaria: quia dixerat quod omnia peccata, etiam virtutes, habebant ortum ab amore: nunc posset dici, Nescio quid est amor: ideo, ut ne quid relinquatur incognitum, vult scire quid sit iste amor, a quo sunt omnia vitia et omnes virtutes. Dicit ergo textus: Posuerat finem suo ratiocinio, idest finierat loqui, nec plura loquebatur, altus doctor, scilicet Virgilius excellens (quia dixerat quomodo omne vitium nascebatur ab amore, et sic omnis virtus moralis). et attentus respiciebat in meam faciem, si videbar contentus, idest si plene michi erat satisfactum de dictis suis, idest si ad plenum intellexeram: et ego, quem nova sitis, idest desiderium, adhuc frangebat, idest urgebat, extra tacebam, et intra me dicebam: Forsan nimium interrogare, quod ego facio, ipsum gravat; idest, novum desiderium sciendi fatigat. Intra auctor forsan disputabat cum ratione, si sibi videbatur, satis bene Virgilium tractasse materiam amoris, et dicebat intra se: Non certe, quia oporteret me scire quid est amor, quod nondum declaratum est. Sed hoc non petebam cum lingua, timens ne nimia petitio mea ipsum gravaret. Per hoc datur doctrina, ne quis nimium gravet doctorem, quando ipse non est dispositus ad respondendum.
 

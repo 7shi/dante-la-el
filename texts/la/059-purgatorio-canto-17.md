@@ -38,19 +38,22 @@ In isto decimoseptimo capitulo, quod incipit: *Recorderis, lector*, auctor ponit
 
 In secunda parte, que incipit ibi:
 
-> Sicut frangitur sompnus; Come se frangie el sonno.
+> Sicut frangitur sompnus;\
+> Come se frangie el sonno.
 
 ponitur apparitio angeli, qui purgat et lavat auctorem a vitio ire.
 
 In tertia, que incipit ibi:
 
-> Iam erant supra nos; Già eran sopra noi,
+> Iam erant supra nos;\
+> Già eran sopra noi,
 
 auctor subtiliter investigat unde nascatur accidia.
 
 In quarta, que incipit ibi:
 
-> Hinc apprehendere potes; Quinci comprender poie,
+> Hinc apprehendere potes;\
+> Quinci comprender poie,
 
 concludit auctor quod amor est semen, ex quo oriuntur omnes actus meritorii et etiam demeritorii.
 
@@ -524,7 +527,11 @@ Amor, qui ad illud nimis se tradit, idest communicat, supra nos plangitur, idest
 
 In questo e nel canto seguente ci dà il Poeta un così profondo ragionamento su l'amore, e « un capo d'opera » di tanta sapienza e di così pellegrine bellezze, da non riuscire facilmente, come già scriveva il nostro Padre Lombardi, « pane da tutti, ma per quei soli, e pochi, i quali, penetrando oltre la scorza, possono alla sugosa sostanza della midolla arrivare. » Egli comincia:
 
-Nè creator nè creatura mai . . . . . . fu senza amore O naturale o d'animo; e i sapienti lo sanno (egli aggiunge), quelli, cioè, che intendono l'opera della potenza e della sapienza divina, vale a dire che hanno un vero concetto dell'universo.
+> Nè creator nè creatura mai\
+> . . . . . . fu senza amore\
+> O naturale o d'animo;
+
+e i sapienti lo sanno (egli aggiunge), quelli, cioè, che intendono l'opera della potenza e della sapienza divina, vale a dire che hanno un vero concetto dell'universo.
 
 In verità, chi guardi ai tanti e così svariati giri di tante e sì diverse creature che lo compongono; del sole, della luna, delle stelle, di tutto il cielo; con tante vicende che ne conseguono: di luce e di tenebre, di anni e di stagioni, di procelle e di riposi, di nascite, di morti e di risorgimenti: e consideri che da tanto e sì svariato movimento, anzichè disordine e confusione, ne risulta un accordo, un'armonia, un inno che ci rapisce fuor di noi medesimi; certo, non può non intendere che un'arcana forza ed infinita tutti gl'infrena, li stringe, li governa, e li tiene a sè soggetti. Questa forza è l'amore. Ma se ciò addivenne a tutti chiarissimo dopo che il Cristianesimo ci ebbe rivelato il concetto vero di creazione, e di colui che la fece e la governa, fu impenetrabile mistero al mondo pagano, il quale pertanto nella discordia delle cose pose l'origine loro; discordia dipoi in qualche modo sol frenata dalla virtù dell'amore che prevalse. Leggete quanti sono i cantici maggiori e minori che quella poesia ci ebbe lasciati, e invano vi aspetterete l'incantatrice armonia, che nel Cristianesimo risulta dall'accordo della scienza e della fede, della specolazione e dell'estro poetico, che ci danno nell'universo un inno ineffabile di amore. E chi ritrasse quest'inno in tutta la sua pienezza fu l'immortale Alighieri.
 

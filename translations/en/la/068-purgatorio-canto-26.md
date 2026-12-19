@@ -14,13 +14,22 @@ In the twenty-sixth canto, which begins: *While thus along the edge of the corni
 
 In the second, which begins there:
 
-I who twice; Io che due volte, the author replies to a request made to him by one of them. In the third, which begins there:
+> I who twice;\
+> Io che due volte,
 
-Now you know our acts; Or sai i nostri atti, that first soul makes himself known to the author.
+the author replies to a request made to him by one of them. In the third, which begins there:
+
+> Now you know our acts;\
+> Or sai i nostri atti,
+
+that first soul makes himself known to the author.
 
 In the fourth and last, which begins:
 
-O brother, he said; O frate, disse quello, che mo' te scerno, the aforesaid soul reveals to the author two other modern souls, each of whom was of great worth.
+> O brother, he said;\
+> O frate, disse quello, che mo' te scerno,
+
+the aforesaid soul reveals to the author two other modern souls, each of whom was of great worth.
 
 First, in his accustomed manner, the author connects [what has been said] with what is to be said, touching upon the hour that then was, as he and his guides were going along the edge of the cornice. And he says that the sun was already sinking toward its setting; and while his master was admonishing him, the sun struck him on the right shoulder; and because the sun was sinking toward its setting, the air was already turning a white color, because evening was approaching: and because the sun, or the ray of the sun, was blocked by Dante's body, a shadow was cast, on account of which shadow those souls marveled. Because of this marveling, they began to say: It seems that his body is not fictitious. And then one of them asked the author how it was that he cast a shadow, asserting that he and those spirits had the greatest desire to know why he cast a shadow. Whom the author would willingly have satisfied, except that he was marveling at a new sight: for he saw a folk, whom he had not seen before, coming toward this one; and these folks coming toward, or opposite to, those others kissed one another, just as ants do when they gather grains for themselves while running to and fro upon the ground. At last those folks pass beyond these, and these go their ways, and meanwhile they meet one another again, and weeping they said certain things which will become clear in the text: and those who had first questioned the author, and drew close to him, [stood] attentive to listen to the author himself. Now I descend to the text.
 
@@ -150,7 +159,14 @@ Now I pray you, [by] that power which leads you to the top of the stairs, or to 
 
 # The Punishment of Fire in Purgation of the Sins of the Senses
 
-At last the Poet has arrived among the lustful; and advancing along that edge, he is warned by his Master to guard himself against the flame that there burned fiercely. Many were the shades enveloped in it, who, perceiving that he bore a true body from the flame showing itself more glowing because of his shadow, drew near to him . . . . . as far as they could make themselves, in order to make sure of it, yet . . . . . always with care Not to come out where they would not be burned.
+At last the Poet has arrived among the lustful; and advancing along that edge, he is warned by his Master to guard himself against the flame that there burned fiercely. Many were the shades enveloped in it, who, perceiving that he bore a true body from the flame showing itself more glowing because of his shadow, drew near to him
+
+> . . . . . as far as they could make themselves,
+
+in order to make sure of it, yet
+
+> . . . . . always with care\
+> not to come out where they would not be burned.
 
 This conflagration, which in the Poet's conception purges carnal sins in the last circle of Purgatory with the same fire that burns the reprobate in Hell—or otherwise with a whirlwind that lashes and sweeps away—is most just; besides which, it corresponds fully to divine revelation. For it is wholly fitting that a bodily punishment, and among bodily punishments the most agonizing, should be the purgation of those faults which, if on the one hand they are most grievous on account of the offense against abused human nature, on the other hand, on account of the voluntary element—diminished by the vehemence of the temptation from which they proceed—can have a lesser degree of imputability. The fierce torment of the heat of the flame indicates their gravity; and the punishment, almost merely outward, shows that the fault to be expiated, rather than inward, was outward, and therefore there were almost always circumstances or reasons that lessened its imputability. Whence Saint Gregory said that such sensual sins are of lesser guilt than spiritual ones, and therefore in the diminishing scale imagined by the Poet they hold the summit.
 

@@ -28,15 +28,24 @@ In nono capitulo, quod incipit: *Postquam Karolus tuus*, auctor prosequitur adhu
 
 In secunda parte, que incipit ibi:
 
-Et hoc non cogitat turba presens; Et ciò non pensa la turba presente, illa anima tractat multa de Provintia, unde ipsa oriunda fuit.
+> Et hoc non cogitat turba presens;\
+> Et ciò non pensa la turba presente,
+
+illa anima tractat multa de Provintia, unde ipsa oriunda fuit.
 
 In tertia parte, que incipit ibi:
 
-Alia letitia que michi erat iam nota; L'altra letitia che m'era già nota, auctor tractat de una alia anima, que sibi fuit nota in presenti vita.
+> Alia letitia que michi erat iam nota;\
+> L'altra letitia che m'era già nota,
+
+auctor tractat de una alia anima, que sibi fuit nota in presenti vita.
 
 In quarta parte, que incipit ibi:
 
-Sed ad hoc ut omnes tuas voluntates; Ma perchè tutte le tue voglie, auctor ponit unam animam antiquam in ista spera Veneris, de qua Sacra Scriptura facit mentionem.
+> Sed ad hoc ut omnes tuas voluntates;\
+> Ma perchè tutte le tue voglie,
+
+auctor ponit unam animam antiquam in ista spera Veneris, de qua Sacra Scriptura facit mentionem.
 
 Primo igitur auctor continuat dicta dicendis, a primo, apostrophando ad Karolum Martello, cum quo loquebatur diu. Pro intelligenda tamen littera, notandum est quod iste Karolus Martello, ut dictum est, fuit filius Karoli Ciocti, germanus Sancti Lodovici et Ruberti regis. Et iste Karolus fuit primogenitus, Sanctus Ludovicus fuit secundus genitus, Robertus fuit tertius genitus. Iste Karolus habuit uxorem, nomine Clementiam, filiam Rodolphi Imperatoris, filii Alberti, ex qua genuit filios: sed moriebatur ante patrem suum Karolum, scilicet Cioctum; et primogenitus eius Karoli Martello debebat esse rex, quia erat primogenitus primogeniti. Sed mortuo Karolo Ciocto, videns Rubertus tertius genitus, quod Sanctus Ludovicus, ad quem spectasset regnum citius quam ipsi Ruberto, [intravit Ordinem Minorum], et videns quod nepos suus, filius Karoli Martello, ad quem de iure spectabat regnum Cicilie et Ungarie, erat puer, decepit puerum et recepit coronam pro se in regno Cicilie, et puer nunquam habuit tale regnum, bene habuit regnum Ungarie. Et ille filius Karoli ivit ad Ungariam, et fuit pater illius boni regis Ludovici, penultimi regis Ungarie, et regis Andree, qui fuit rex Cicilie et maritus domine Ioanne, quem ipsa domina Ioanna fecit suspendi in castro civitatis Adverse, sive adversane civitatis; quam mortem frater suus rex Ludovicus, rex Ungarie, mirabiliter vindicavit. Iste rex Ludovicus fuit pater domine Marie, que fuit uxor et coniux istius inclitissimi et invictissimi principis et domini, domini Sigismundi, De[i] gratia Romanorum regis et Cesaris semper Augusti ac Ungarie regis; quod Ungarie regnum ipse adeptus est propter illam illustrissimam dominam Mariam predictam, etc. Nunc iste Karolus
 
@@ -541,7 +550,7 @@ e il movimento all'astro era dato da forze, non che solo nobilissime, come a sì
 
 Così l'Alighieri, nella luce del Cristianesimo, tornava poeticamente a quella stella il vero suo concetto, banditone il pagano; e senza dubbio in quel momento egli pensò a Colei, a significar la quale con un incanto che rapisce, e che tanto corrisponde alla sua eccelsa e divina virtù e alla missione che misticamente compie in conforto di noi naviganti nel mar tenebroso di questa vita, la Chiesa, con quella sapienza che le è propria, tolse dalla suddetta stella il vocabolo, cantando:
 
-*Stella matutina, ora pro nobis*.
+> *Stella matutina, ora pro nobis*.
 
 Di tal modo questo universo, che negli aberramenti pagani era addivenuto un caos tenebroso di ibride favole, di sozze orgie, di strane contraddizioni, in somma un disordine di morte; nella luce del Cristianesimo riacquistava tutte le originarie significazioni che ebbe nel concetto di Dio creante, e tornava a mostrare splendidissime tutte e singole le sue attinenze col fine ultimo della creazione.
 

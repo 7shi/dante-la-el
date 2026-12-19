@@ -38,13 +38,15 @@ Explicit Infernus, etc.
 
 *Vexilla regis prodeunt Inferni*: istud est tricesimumquartum et ultimum capitulum huius Inferni, in quo auctor tractat de quarta specie proditionis, scilicet illorum qui prodiderunt dominos suos, quibus promiserunt fidem, et a quibus receperunt beneficia magna; quod quidem capitulum dividitur in quatuor partes. In quarum prima auctor describit formam regis Inferni, scilicet Luciferi. In secunda, que incipit ibi:
 
-> Quando noi fum[m]o; Quando nos fuimus,
+> Quando noi fum[m]o;\
+> Quando nos fuimus,
 
 describit universalem dominum huius loci.
 
 In tertia, que incipit ibi:
 
-> Ma la notte resurge; Sed nox resurgit et ammodo,
+> Ma la notte resurge;\
+> Sed nox resurgit et ammodo,
 
 describitur eorum recessus ab Inferno.
 

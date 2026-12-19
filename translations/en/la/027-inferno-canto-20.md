@@ -14,15 +14,24 @@ In the twentieth canto, which begins: *Of a new punishment I must make verses*, 
 
 *Of a new punishment I must make verses*: this is the twentieth canto of *Inferno*, in which the author treats of diviners and augurs; which is divided into four parts. In the first of which is set forth the punishment of the diviners in general. In the second, which begins there:
 
-> Drizza la testa; Lift up your head, he sets forth certain diviners in particular.
+> Drizza la testa;\
+> Lift up your head,
+
+he sets forth certain diviners in particular.
 
 In the third, which begins:
 
-Suso in Italia; Up in Italy, Virgil makes a certain digression, describing his own city of Mantua.
+> Suso in Italia;\
+> Up in Italy,
+
+Virgil makes a certain digression, describing his own city of Mantua.
 
 In the fourth, which begins there:
 
-E io: Maiestro; And I: Master, he returns to the first subject.
+> E io: Maiestro;\
+> And I: Master,
+
+he returns to the first subject.
 
 In the first part, therefore, wishing to describe the punishment of the diviners, he first premises a certain remark: namely, that he wishes to treat of a new subject, that is, of diviners. It is a new subject, because no poet, nor anyone else, ever described such a subject; and he says "a new punishment" in order to render the hearers attentive and to show the difficulty in writing of the said subject. He also gives a second reason, namely, to give matter to the twentieth canto, that is, the twentieth chapter of the whole *Inferno*. Why it is called a canto was stated in one of the preambles, namely, because of the sweetness of the manner of speaking in songs or in rhymes. Of the first canticle, which is of the submerged: the first canticle of this book is *Inferno*; the second, *Purgatorio*; the third, *Paradiso*; but this is the twentieth canto of the first canticle, namely *Inferno*, which is of the submerged, because all the damned are submerged below in Hell; whereas those who are to be purged are upon the mountain; the saved are in the empyrean heaven, which is the highest heaven. The author therefore says: Of a new punishment it behooves me—that is, I must—make verses, and give matter to the twentieth canto of the first canticle, namely *Inferno*, which is of the submerged, that is, the damned.
 

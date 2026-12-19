@@ -19,15 +19,24 @@ Finally, these things having been said concerning Saint Dominic and his Order, L
 
 In the second part, which begins there:
 
-After the dance; Poichè el tripudio, this spirit, namely of Blessed Bonaventura, praises and extols the life of Saint Dominic.
+> After the dance;\
+> Poichè el tripudio,
+
+this spirit, namely of Blessed Bonaventura, praises and extols the life of Saint Dominic.
 
 In the third part, which begins there:
 
-If such was the one wheel; Si tal fu l' una rota, the aforesaid spirit corrects the wicked Friars Minor and censures their morals.
+> If such was the one wheel;\
+> Si tal fu l' una rota,
+
+the aforesaid spirit corrects the wicked Friars Minor and censures their morals.
 
 In the fourth part, which begins there:
 
-I am the life of Bonaventura; Eo son la vita di Bonaventura, that same spirit indicates himself and his companions, who are in this second crown.
+> I am the life of Bonaventura;\
+> Eo son la vita di Bonaventura,
+
+that same spirit indicates himself and his companions, who are in this second crown.
 
 In the first part, therefore, the author sets forth first a new company of souls, which come beside the first and encircled it; and here the author uses great art. For because Saint Francis was wholly devoted to charity and wholly inflamed with the love of the Holy Spirit, yet was without learning, therefore the author did not care to speak over-subtly in the preceding canto, but spoke devoutly and sweetly of the contemplation of divine things. Blessed Dominic, however, was a very great doctor and full of learning; therefore the author says that he is cherubic. In this canto he speaks very subtly and obscurely, more than in the preceding canto. When, therefore, an end had been made to the narrative of Saint Thomas, suddenly and in an instant that crown, in which Saint Thomas of Aquino was, began to revolve and turn itself and sing, just as it had done before, so that it returned to its exercise: for it had ceased from motion and song while Saint Thomas was speaking. But when Saint Thomas himself fell silent, the wheel, or crown, began to move and sing; and suddenly another crown came upon them, also of twelve stars, like the first, which the author calls a millstone, because it moved circularly like a millstone. Therefore the text says: The holy millstone began to revolve. This which began to revolve or move was the crown of twelve stars, in which Saint Thomas was. Why, however, and from what motive was the author led to call these spirits stars? It can be clear that he did this on account of those things which Isaiah says, namely: They that instruct others unto justice shall shine as stars for all eternity. Just as the stars shine and give light, so these Doctors shone forth and illumined the Holy Church of God. Why, moreover, did the author feign them to revolve, that is, to move circularly? The reason is that motion made circularly is the most perfect, and is the motion of the heaven in which they are. Why does he call those souls holy flames? He says this because they were inflamed by the fire of the Holy Spirit. Why does he feign them to sing? It must be believed that the author feigns this in order to denote their inward and eternal joy, because singing and the desire to sing proceed from joy of mind. The author therefore wishes to say at the beginning of the canto that, when Saint Thomas ceased from speaking, suddenly, as soon as the last word was finished, the millstone, or crown, in which he was, began to move circularly.
 

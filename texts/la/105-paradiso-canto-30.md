@@ -52,19 +52,22 @@ In tricesimo capitulo, quod incipit: *Forsan sex millia milliaria*, etc., auctor
 
 In secunda parte, que incipit ibi:
 
-> Talis qualem illam dimicto; Cotal la quale io lascio,
+> Talis qualem illam dimicto;\
+> Cotal la quale io lascio,
 
 auctor describit celum Empyreum et Paradisum sub pulchra figura.
 
 In tertia parte, que incipit ibi:
 
-> Non est puer; Non è fante,
+> Non est puer;\
+> Non è fante,
 
 auctor describit celum Empyreum in propria forma.
 
 In quarta parte, que incipit ibi:
 
-> Et illa grandi sede; E [in] quel gran seggio,
+> Et illa grandi sede;\
+> E [in] quel gran seggio,
 
 auctor ponit unam sedem magnam, vacuam, que erat parata pro quadam anima illustri.
 

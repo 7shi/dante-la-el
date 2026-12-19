@@ -44,19 +44,22 @@
 
 *Iam erant oculi mei reflexi ad vultum*. *Già era[n] l'occhi mei refixi al volto*: istud est vicesimumprimum capitulum huius Paradisi, in quo, finito tractatu animarum Iovialium in capitulo precedenti, ponit auctor et tractat de animabus saturnalibus, idest de illis que sunt beatificate in stella, sive planeta, Saturni. Quod dividitur in quatuor partes. In quarum prima auctor describit ascensum suum et Beatricis in Saturnum, et demirat[ur] signum quod apparet, scilicet, supra, unam scalam, et animas ibi repositas. In secunda parte, que incipit ibi:
 
-> Et illud quod propinquius me se retinuit; E quello che presso me più se ritenne,
+> Et illud quod propinquius me se retinuit;\
+> E quello che presso me più se ritenne,
 
 auctor inducit unum spiritum modernum contemplativum, cui movet dubia.
 
 In tertia parte, que incipit ibi:
 
-> Ego video bene, dixi ego, sacra lucerna; Eo veggio bene, diss'io, sacra lucerna,
+> Ego video bene, dixi ego, sacra lucerna;\
+> Eo veggio bene, diss'io, sacra lucerna,
 
 auctor movet, seu ponit, unum dubium, quod oritur ex solutione facte questionis.
 
 In quarta parte, que incipit ibi:
 
-> Inter duo lictora Italie; Tra dui liti de Italia,
+> Inter duo lictora Italie;\
+> Tra dui liti de Italia,
 
 iste spiritus manifestat se et vitam suam, defamando et reprehendendo cardinales hodiernos, etc.
 

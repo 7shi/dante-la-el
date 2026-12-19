@@ -14,7 +14,8 @@ In this twenty-seventh canto, which begins: *To the Father, to the Son, and to t
 
 In the second part, which begins there:
 
-> Just as from frozen vapors; Siccome de vapor gelato,
+> Just as from frozen vapors;\
+> Siccome de vapor gelato,
 
 is described the return of all the triumphant souls to heaven and his gaze toward the earth.
 

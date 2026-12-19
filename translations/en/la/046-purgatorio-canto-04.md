@@ -14,17 +14,22 @@ In this fourth canto, which begins: *When through delight, or through sorrow*, t
 
 this is the fourth canto of this *Purgatorio*, which is divided into four parts. In the first of which he connects what has been said with what is to be said, setting forth his disposition, which he then had. In the second part, which begins there:
 
-And I had not perceived; Et io non m'era accorto, he treats of the way and of the place through which they had to pass. In the third part, which begins there:
+> And I had not perceived;\
+> Et io non m'era accorto,
 
-> First I directed my eyes:
+he treats of the way and of the place through which they had to pass. In the third part, which begins there:
 
-Gli occhi prima drizzai, he describes the disposition of the heaven, how it was in this lower hemisphere astrologically.
+> First I directed my eyes:\
+> Gli occhi prima drizzai,
+
+he describes the disposition of the heaven, how it was in this lower hemisphere astrologically.
 
 In the fourth part, which begins there:
 
-> But if it pleases you, I would gladly know:
+> But if it pleases you, I would gladly know:\
+> Ma se te piace, volentier saperei,
 
-Ma se te piace, volentier saperei, the author treats of a modern soul.
+the author treats of a modern soul.
 
 Concerning the first part of this canto it must be noted that in this canto is treated the third species of negligence, of those who on account of natural sloth delayed penance until death; therefore in this third circle he places those negligent by nature: yet while setting forth his own disposition, he sets down certain notable points. The first is, that very intense delights and sorrows sometimes so occupy the soul around one act that it attends to nothing else around other things. I say that on account of a great sorrow, or on account of a great delight, the soul stands so intent that it attends to nothing else nor understands anything else: and this often happened to the author, who was a very abstracted man. And that the soul stands so intent upon one thing, and so abstracted toward it that it perceives nothing else, seems to be contrary to that erroneous opinion which posits that there are three souls in men, really and essentially distinct: because if there were in us such three souls thus distinct, if one were occupied and intent upon one thing, it would not be necessary that another should attend to the same thing; rather it could freely attend to another thing, and the third to another. But it must be held, according to truth, that there are not three souls in us really distinct; rather there is only one, having three distinct powers, etc. The first opinion imagines that the vegetative soul is really other than the sensitive, and the sensitive is other than the rational; and that one supervenes upon another, or one above the other. If it were so, that those souls were really distinct, then when one was occupied about its object, it would not follow from this that another would be occupied: yet we see that when the good soul, that is, the rational (it is called good because it is likened to God, and [is] His image; according to that saying of the first chapter of Genesis: Let us make man, that is, the soul of man, to our image and likeness), is occupied on account of some sorrow or some delight, it seems to attend to nothing else, neither to hearing, nor to seeing, nor to anything else of the things pertaining to the outer senses. And this is when the rational soul itself recollects itself, that is, when it draws together all the forces of the intellect into one speculation, in which it most greatly delights or is saddened, so that it seems to attend to nothing else. Now if the rational soul itself were really distinct from the sensitive, while it attended to one thing, the sensitive would freely attend to another; but if the rational soul is really the same as the sensitive, then while attending to one thing it could not attend to another. So it happened to the author while he spoke with King Manfred. So attentive did the author stand to the words of Manfred himself that the sun ascended many degrees, nor would the author notice this, nor did he notice it. Secondly it must be noted that it is an error to say that there are in us three souls really distinct; rather there is only one, having several powers. Thirdly, however, it must be noted that it can come about that a living man becomes ecstatic, that is, is so drawn up in his intellect that with the outer senses he perceives nothing according to the sensitive soul. Whether, however, it be possible for a man to be so abstracted that, just as he perceives nothing through the exterior senses, so the nutritive soul has every intrinsic and extrinsic operation suspended—for now I leave aside such a difficulty.
 

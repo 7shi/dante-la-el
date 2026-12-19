@@ -14,15 +14,24 @@ In the ninth canto, which begins: *After your Charles*, the author continues fur
 
 In the second part, which begins there:
 
-And this the present crowd thinks not; Et ciò non pensa la turba presente, that soul treats of many things concerning the province whence she herself was sprung.
+> And this the present crowd thinks not;\
+> Et ciò non pensa la turba presente,
+
+that soul treats of many things concerning the province whence she herself was sprung.
 
 In the third part, which begins there:
 
-Another gladness that was already known to me; L'altra letitia che m'era già nota, the author treats of another soul, which was known to him in the present life.
+> Another gladness that was already known to me;\
+> L'altra letitia che m'era già nota,
+
+the author treats of another soul, which was known to him in the present life.
 
 In the fourth part, which begins there:
 
-But to the end that all your desires; Ma perchè tutte le tue voglie, the author places an ancient soul in this sphere of Venus, of whom Sacred Scripture makes mention.
+> But to the end that all your desires;\
+> Ma perchè tutte le tue voglie,
+
+the author places an ancient soul in this sphere of Venus, of whom Sacred Scripture makes mention.
 
 First, therefore, the author links what is to be said with what has been said, from the first, apostrophizing Charles Martel, with whom he had been speaking for a long time. For the understanding of the literal text, however, it must be noted that this Charles Martel, as has been said, was the son of Charles Ciotto [the Lame], brother of Saint Louis and of King Robert. And this Charles was the firstborn, Saint Louis was the second-born, Robert was the third-born. This Charles had a wife named Clemence, daughter of Emperor Rudolf, son of Albert, by whom he begot children; but he died before his father Charles, namely the Lame; and the firstborn of this Charles Martel ought to have been king, because he was the firstborn of the firstborn. Yet after Charles the Lame died, Robert the third-born, seeing that Saint Louis—to whom the kingdom would have belonged sooner than to Robert himself—[had entered the Order of Friars Minor], and seeing that his nephew, the son of Charles Martel, to whom by right belonged the kingdom of Sicily and Hungary, was a boy, deceived the boy and took the crown for himself in the kingdom of Sicily, and the boy never had that kingdom, though he indeed had the kingdom of Hungary. And that son of Charles went to Hungary, and was the father of that good King Louis, the penultimate king of Hungary, and of King Andrew, who was king of Sicily and husband of Lady Giovanna, whom that same Lady Giovanna caused to be hanged in the castle of the city of Aversa, or the Aversan city; which death his brother King Louis, king of Hungary, marvelously avenged. This King Louis was the father of Lady Maria, who was the wife and consort of this most renowned and invincible prince and lord, Lord Sigismund, by the grace of God King of the Romans and Cæsar ever Augustus and King of Hungary; which kingdom of Hungary he himself obtained on account of that most illustrious Lady Maria aforesaid, etc. Now this Charles Martel complains of the deception practiced upon his son by King Robert, who fraudulently took the kingdom from him, prophesying future evils threatening King Robert himself. And so they came to pass. For King Robert had only one son, named Charles, a man indeed of the greatest virtue, who had only two daughters, namely Lady Giovanna the First and Lady Maria; and this Charles, son of King Robert, died before his father, leaving behind these two granddaughters of his, the daughters of his son Charles, who was Duke of Calabria. Drawing near to death, King Robert himself, seeing that he had no son, and mindful of the wrong and deception which he had inflicted upon his nephew the king of Hungary, ordained that the first of these two granddaughters of his should remain at Naples as queen of Sicily, and that the second-born son of his nephew the king, namely Andrew, should be her husband and be crowned king of Sicily, and that his second granddaughter should be the wife of the firstborn son of his nephew, namely Louis, who was the penultimate king of Hungary, of whom mention has been made. Andrew came from Hungary into the kingdom of Sicily, and wedded Queen Giovanna, and was crowned, and had a son by her, and stayed two years at Naples. At length, at the instigation of the devil, Queen Giovanna, his wife, caused him one night to be hanged in the castle of Aversa with a silken noose. To avenge whose death came his brother, the king of Hungary, King Louis, and entered the kingdom, and wrought a great slaughter of men and the greatest vengeance.
 
@@ -178,7 +187,7 @@ and the motion was given to the star by powers not merely most noble, as was fit
 
 Thus Alighieri, in the light of Christianity, poetically restored to that star its true conception, banishing the pagan one therefrom; and without doubt at that moment he thought of Her, to signify whom—with a charm that enraptures, and that so well corresponds to her sublime and divine virtue and to the mission which she mystically fulfills for the comfort of us voyagers upon the dark sea of this life—the Church, with that wisdom which is her own, took the name from the aforesaid star, singing:
 
-*Morning Star, pray for us*.
+> *Morning Star, pray for us*.
 
 In this way this universe, which in pagan aberrations had become a dark chaos of hybrid fables, of filthy orgies, of strange contradictions—in short, a disorder of death—in the light of Christianity recovered all the original meanings that it had in the conception of God creating, and once more displayed in utmost splendor each and every one of its relations to the ultimate end of creation.
 

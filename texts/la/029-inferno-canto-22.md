@@ -38,15 +38,24 @@ In vicesimosecundo capitulo, quod incipit: *Iam vidi milites*, etc., auctor de u
 
 In secunda parte, que incipit ibi:
 
-Io vidi, et ancora; Ego vidi, et adhuc, introducit in speciali unum spiritum, famosum baractarium, qui fuit pexime tractatus a demonibus.
+> Io vidi, et ancora;\
+> Ego vidi, et adhuc,
+
+introducit in speciali unum spiritum, famosum baractarium, qui fuit pexime tractatus a demonibus.
 
 In tertia, que incipit ibi:
 
-Lo duca meo; Dux meus, ille spiritus manifestat aliquot alios spiritus.
+> Lo duca meo;\
+> Dux meus,
+
+ille spiritus manifestat aliquot alios spiritus.
 
 In quarta, que incipit ibi:
 
-Oimè, vedete; Heu michi, videte, auctor ostendit quomodo ille spiritus sagacissimus decipit omnes istos demones in questione et scandalo magno. Dicit igitur, primo, auctor, continuando: Ego vidi iam milites movere campum, idest mutare et incipere stormum, idest tumultum; et facere eorum monstram, demonstrationem, idest resignam, sicut faciunt stipendiarii, quando se ostendunt in publico, ut scribantur, vel numerentur; et aliquando fugere per eorum evasionem. Vult auctor in effectu dicere, quod querebat dignam comparationem ad describendum illum turpem actum, quem faciebat ille demon, qui trullabat cum ano, qui erat capitaneus illorum decem. Nec poterat auctor invenire aliquod signum proprium ad indicandum illud, nec in terra, nec in mari, nec in aliquo loco mundi, nec in pace, nec in guerra; et tamen in diversis locis et diversis temporibus fiunt diversa signa. Quando campi hominum armorum levantur, idest mutantur, fiunt aliqua signa, et oportet uti magna cautela. Et sic auctor notat se interfuisse in talibus campis. *Stormo*: idest tumultu.
+> Oimè, vedete;\
+> Heu michi, videte,
+
+auctor ostendit quomodo ille spiritus sagacissimus decipit omnes istos demones in questione et scandalo magno. Dicit igitur, primo, auctor, continuando: Ego vidi iam milites movere campum, idest mutare et incipere stormum, idest tumultum; et facere eorum monstram, demonstrationem, idest resignam, sicut faciunt stipendiarii, quando se ostendunt in publico, ut scribantur, vel numerentur; et aliquando fugere per eorum evasionem. Vult auctor in effectu dicere, quod querebat dignam comparationem ad describendum illum turpem actum, quem faciebat ille demon, qui trullabat cum ano, qui erat capitaneus illorum decem. Nec poterat auctor invenire aliquod signum proprium ad indicandum illud, nec in terra, nec in mari, nec in aliquo loco mundi, nec in pace, nec in guerra; et tamen in diversis locis et diversis temporibus fiunt diversa signa. Quando campi hominum armorum levantur, idest mutantur, fiunt aliqua signa, et oportet uti magna cautela. Et sic auctor notat se interfuisse in talibus campis. *Stormo*: idest tumultu.
 
 Cursores vidi per terram nostram, o Aretini, idest territori[um]; et vidi ire gualdanas, idest masnadas, sive multitudines hominum armatorum, ferire torniamenta, idest in torn[ia]mentis, et currere ad hastiludia. In Ytalia fuerunt
 

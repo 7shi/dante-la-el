@@ -14,15 +14,24 @@ In the twenty-third canto, which begins: *Like a bird among the beloved leaves*,
 
 *Like a bird among the beloved leaves*. *Come l'aucello intra l'amate fronde*: this is the twenty-third canto of this *Paradiso*, in which the author figuratively describes the Church Triumphant. And it is divided into four parts. In the first of these the author introduces Beatrice, who invites him to contemplate that host which appears here. In the second part, which begins there:
 
-As in serene full moons; Quale nei plenilunii sereni, the author describes the prince and leader of this triumphal army.
+> As in serene full moons;\
+> Quale nei plenilunii sereni,
+
+the author describes the prince and leader of this triumphal army.
 
 In the third part, which begins there:
 
-Why does my face so [enamor] you; Perchè la faccia mia, the host which follows that leader is described.
+> Why does my face so [enamor] you;\
+> Perchè la faccia mia,
+
+the host which follows that leader is described.
 
 In the fourth part, which begins there:
 
-The royal mantle of all the revolving spheres; Lo reale manto de tutti i volumi, the author describes the ninth sphere.
+> The royal mantle of all the revolving spheres;\
+> Lo reale manto de tutti i volumi,
+
+the author describes the ninth sphere.
 
 Continuing, then, what has been said with what is to be said, the author first describes the disposition of Beatrice herself toward the author himself by a comparison of a bird among the boughs of a tree, having young in its nest, which stays throughout the whole night and eagerly awaits the day so that it may go to bring food to its young; and as the time approaches, it ardently awaits the sun, looking toward the east to see if the dawn is rising. So, he says, Beatrice stood upright and intent toward the eastern quarter; and the author himself stood like one who desires something else and remains in hope. As a bird among the beloved boughs (it loves those boughs because of its young, who are hidden in them), resting by the nest of its sweet offspring, in the night that hides things from us, that is, [from] sight, which in order to see the longed-for looks—that is, the desired looks—namely of its young, and in order to find the food wherewith to feed them, wherein, or how, heavy labors are pleasing to it, anticipates the time upon an open bough or tree, and with ardent affection awaits the sun, gazing fixedly only to see if the dawn, namely the morning light, is born; so my lady, namely Beatrice, stood upright and intent, turned and facing toward the quarter beneath which the sun shows less haste (it seems to move less slowly, because in the east it seems to ascend slowly and to endure great labor in ascending); so that I, seeing her in suspense and longing, made myself like one who, desiring, would wish for something else, and in hoping is quieted. And from this the effect is plain. As if to say: When I saw this, I had good hope, and thus, as it were, one is quieted; for hope takes the place of the thing itself, namely when it is full.
 

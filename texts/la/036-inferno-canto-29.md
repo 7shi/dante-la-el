@@ -36,7 +36,8 @@ In isto capitulo vicesimonono, quod incipit: *Multa gens et diverse plage*, auct
 
 In secunda, que incipit ibi:
 
-> Cosi parlammo insino; Sic loquuti fuimus usque ad locum primum,
+> Cosi parlammo insino;\
+> Sic loquuti fuimus usque ad locum primum,
 
 tractatur de pena falsorum alchimistarum.
 
@@ -50,7 +51,8 @@ tractat de pena alchimistarum in duobus spiritibus modernis, magnis alchimistis.
 
 In quarta, que incipit ibi:
 
-> Ed io disse al Poeta; Et ego dixi Poete,
+> Ed io disse al Poeta;\
+> Et ego dixi Poete,
 
 auctor facit unam exclamationem et irrisionem gentis senensis.
 

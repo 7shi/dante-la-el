@@ -24,11 +24,13 @@ a question is raised from the solution of the said petition, or from the reply.
 
 In the third, which begins
 
-> The moon, delayed as it were to midnight; La luna quasi a mezza notte tarda,
+> The moon, delayed as it were to midnight;\
+> La luna quasi a mezza notte tarda,
 
 the punishment and purgation of the slothful is treated in general. In the fourth, which begins there:
 
-> O folk, in whom keen fervor; O gente, in cui [fervore] acuto,
+> O folk, in whom keen fervor;\
+> O gente, in cui [fervore] acuto,
 
 a certain very slothful modern spirit is treated of, and how by teaching the vice of sloth can be corrected. As to the first, linking what has been said with what is to be said, the author wishes to know from Virgil what love is. For such a request was necessary: because he had said that all sins, and also virtues, had their origin from love: now it could be said, I do not know what love is: therefore, lest anything be left unknown, he wishes to know what this love is, from which are all vices and all virtues. The text says therefore: He had put an end to his reasoning, that is, he had finished speaking and spoke no more, the lofty teacher, namely the excellent Virgil (because he had said how every vice was born from love, and so every moral virtue), and intently gazed into my face, to see if I appeared content, that is, if I was fully satisfied with his words, that is, if I had understood completely: and I, whom a new thirst, that is, desire, still goaded, that is, urged, kept silent outwardly, and within myself said: Perhaps too much questioning, which I make, troubles him; that is, a new desire of knowing wearies. Within himself the author perhaps was disputing with reason, whether it seemed to him that Virgil had treated the matter of love well enough, and was saying within himself: Certainly not, because it would be needful for me to know what love is, which has not yet been explained. Yet I did not ask this with my tongue, fearing lest my excessive questioning might trouble him. Hereby teaching is given that no one should overly trouble a teacher when he is not disposed to answer.
 

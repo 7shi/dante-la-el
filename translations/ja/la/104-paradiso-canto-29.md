@@ -14,19 +14,22 @@
 
 第2の部分は、次の箇所から始まり、
 
-> 数えても達しないであろう、Nè se veneria numerando al vinti、
+> 数えても達しないであろう；\
+> Nè se veneria numerando al vinti,
 
 著者は天使たちの破滅と堕落を詳しく論じ、天使の本性に関するいくつかの疑念を取り除く。
 
 第3の部分は、次の箇所から始まり、
 
-> あなたがたは下で1つの小道を進むのではない、Voi non andate giù per un sentiero、
+> あなたがたは下で1つの小道を進むのではない；\
+> Voi non andate giù per un sentiero,
 
 著者は聖書を軽んじ歪曲する者たちを激しく非難する。
 
 第4の部分は、次の箇所から始まり、
 
-> しかし我々は脱線したゆえに、Ma perchè siam disgressi、
+> しかし我々は脱線したゆえに；\
+> Ma perchè siam disgressi,
 
 著者はできる限りにおいて天使たちの数を描写する。
 

@@ -27,19 +27,22 @@ Here begins the third Cantica of Dante Alighieri of Florence, which is called *P
 
 In the second, which begins there:
 
-> It rises, or comes forth, for mortals; Sorge ai mortali,
+> It rises, or comes forth, for mortals;\
+> Sorge ai mortali,
 
 the author shows how by the work of Beatrice he was prepared and disposed to ascend into heaven.
 
 In the third part, which begins there:
 
-> If I was only of myself; Se io era solo di me,
+> If I was only of myself;\
+> Se io era solo di me,
 
 the author describes his ascent into heaven with his great wonder.
 
 In the fourth part, which begins there:
 
-> If I was of the first doubt; Se io fui del primo dubbio,
+> If I was of the first doubt;\
+> Se io fui del primo dubbio,
 
 it is shown how all things naturally tend toward a good end and how the true end of man is the supreme eternal beatitude.
 

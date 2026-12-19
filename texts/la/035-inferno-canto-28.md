@@ -28,19 +28,22 @@ In isto vicesimoctavo capitulo, quod incipit: *Quis posset unquam*, etc., auctor
 
 In secunda, que incipit ibi:
 
-> Dum vegghia per mezzul; Iam vegia si dolium propter mezulium,
+> Dum vegghia per mezzul;\
+> Iam vegia si dolium propter mezulium,
 
 tractatur in speciali de uno spiritu peximo et scysmatico, scilicet Machometo.
 
 In tertia, que incipit ibi:
 
-> Un altro, che forato avea la gola; Unus alter, qui perforatam,
+> Un altro, che forato avea la gola;\
+> Unus alter, qui perforatam,
 
 tractatur de quodam scysmatico moderno, scilicet de Petro de Medicina.
 
 In quarta, que incipit ibi:
 
-> Eo a lui: Dimonstrami; Et ego ad eum: Demonstra michi,
+> Eo a lui: Dimonstrami;\
+> Et ego ad eum: Demonstra michi,
 
 tractatur de uno spiritu moderno, scilicet de spiritu Beltrandi de Bornio, etc., qui posuit discordiam inter patrem et filium.
 

@@ -38,7 +38,8 @@ In isto octavo capitulo, quod incipit: *Iam erat hora*, auctor prosequitur predi
 
 In secunda, que incipit ibi:
 
-> Et Sordellus etiam; E Sordello anchor,
+> Et Sordellus etiam;\
+> E Sordello anchor,
 
 auctor describit unam animam modernam in particulari, et de numero illarum, cum qua loquitur familiariter. In tertia describit apparitionem unius serpentis, qui veniebat ad temptandum animas.
 

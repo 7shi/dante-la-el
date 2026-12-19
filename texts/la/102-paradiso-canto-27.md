@@ -36,7 +36,8 @@ In isto vicesimoseptimo capitulo quod incipit: *Patri, Filio et Spiritui Sancto*
 
 In secunda parte, que incipit ibi:
 
-> Sicut de vaporibus gelatis; Siccome de vapor gelato,
+> Sicut de vaporibus gelatis;\
+> Siccome de vapor gelato,
 
 describitur redditus omnium animarum triumphantium ad celum et suum aspectum ad terram.
 

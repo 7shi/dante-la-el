@@ -22,7 +22,9 @@ In the third, Virgil removes the doubt, comforting the author himself, there:
 
 > S'io ò bene la tua parola intesa.
 
-In the fourth part is set forth the good effect proceeding from the comfort of Virgil, who came to his aid and by whom he was sent, there: Doncha che haie; perchè, perchè ristaie?
+In the fourth part is set forth the good effect proceeding from the comfort of Virgil, who came to his aid and by whom he was sent, there:
+
+> Doncha che haie; perchè, perchè ristaie?
 
 Proceeding to the first part, I say that the author sets forth first a description of the time, namely when he set out to descend into Hell, that is, to the consideration of vices and the description of torments, or punishments. And briefly he says that this was after sunset, at the beginning of night now dark.
 

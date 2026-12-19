@@ -14,19 +14,22 @@ In the ninth canto, which begins: *That color*, the author shows how, in despite
 
 In the second, which begins there:
 
-> E altro disse; ma non l'ho a mente; And other things he said; but I do not remember,
+> E altro disse; ma non l'ho a mente;\
+> And other things he said; but I do not remember,
 
 he describes the infernal monsters that appeared upon that tower above the gate, for the sake of denying entry to the aforesaid.
 
 In the third, however, which begins there:
 
-> E già veneva; And already he was coming over the turbid waves,
+> E già veneva;\
+> And already he was coming over the turbid waves,
 
 is described he who brought them into the city, the gate having been opened.
 
 In the fourth, which is placed there:
 
-> E io che avea di riguardar disio; And I who had the desire of seeing,
+> E io che avea di riguardar disio;\
+> And I who had the desire of seeing,
 
 is described the first punishment of those who are in the city, which is found there at the entrance of the gate, namely the punishment of the heretics, etc.
 
@@ -199,7 +202,9 @@ The Poet with his master is at the gates of the city of Dis, where he feels hims
 
 > Whence is this arrogance harbored in you?
 
-> Why do you kick against that will whose end can never be cut off, and which has many times increased your sorrow?
+> Why do you kick against that will\
+> whose end can never be cut off,\
+> and which has many times increased your sorrow?
 
 And the two enter into the dreaded city.
 

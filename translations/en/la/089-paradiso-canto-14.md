@@ -14,13 +14,22 @@ In this fourteenth canto, which begins: *From the center to the circle and from 
 
 In the second part, which begins there:
 
-And I heard in a voice more godlike; Eo udii nella voce più divina, he resolves the aforesaid doubt.
+> And I heard in a voice more godlike;\
+> Eo udii nella voce più divina,
 
-In the third part is set forth the author's ascent into the sphere of Mars, namely the fifth planet, which third part begins there: Thence my eyes regained; Quindi ripreser gli occhi miei.
+he resolves the aforesaid doubt.
+
+In the third part is set forth the author's ascent into the sphere of Mars, namely the fifth planet, which third part begins there:
+
+> Thence my eyes regained;\
+> Quindi ripreser gli occhi miei.
 
 In the fourth part, which begins there:
 
-But he who takes up his cross; Ma chi apprehende sua croce, is set forth the apparition of the souls beatified under the influence of Mars.
+> But he who takes up his cross;\
+> Ma chi apprehende sua croce,
+
+is set forth the apparition of the souls beatified under the influence of Mars.
 
 First, therefore, in his customary and praiseworthy manner, the author sets forth the connection of the foregoing with what follows. To understand which connection, it must be noted that if someone has a round and wide vessel, and puts water in it, filling it, or at least up to the middle, then if the vessel be struck from the outside by the right hand, the water moves within from the circumference toward the center; but on the opposite side, as when the vessel is struck by the left hand, the water moves to the right, coming to the center and conversely; if, however, the vessel is struck from the inside, the water moves from the center toward the circumference. This is true by experiment. Now the author wishes to say here that since he with Beatrice was at the center of those two crowns of those twenty-four souls, hitherto Saint Thomas of Aquino had been speaking, who was in the circumference, who was in the smaller crown—that is, in the third—because another, larger one surrounded that in which Saint Thomas was, and then the voice came from the circle, that is, from the circumference, to the center, where Beatrice and the author himself were; but now Beatrice, who was in the center, began to speak, and Beatrice's voice went to Saint Thomas, who was in the circumference: so that, at first, while Saint Thomas spoke, the voice proceeded from the circle to the center; but afterward, while Beatrice spoke, it proceeded from the center to the circle. Of this manner of speaking and of these doctors, there suddenly occurred an instance in the author's mind, as soon as Thomas fell silent, on account of the likeness arisen from the words of Saint Thomas and of Beatrice, who began to speak of the doubt. Now to the text.
 
@@ -150,9 +159,13 @@ Leaving aside the manifestly erroneous opinions, which deny the reality of the b
 
 And behold why the two schools, Franciscan and Dominican, do not agree in everything concerning the nature of the increase of joy in the Blessed, and consequently of the pain in the Damned, when they shall resume their bodies; the former conceiving it as an increase of entity and of extension, that is, inasmuch as it embraces more things and extends to more objects, and inasmuch as in its substance it becomes more vigorous, full, and perfect through the recovered wholeness of nature in the union of the soul with its body; the latter limiting it to the first property, that is, to the acquisition of greater extension. Now let us hear Dante.
 
-> When the glorious and holy flesh shall be put on again, our person shall be more pleasing, through being all complete:
+> When the glorious and holy flesh\
+> shall be put on again, our person\
+> shall be more pleasing, through being all complete:
 
-> Because there shall be increased what the highest Good gives us of gratuitous light, light that conditions us to see Him.
+> Because there shall be increased what the highest Good gives us\
+> of gratuitous light,\
+> light that conditions us to see Him.
 
 These verses are a stupendous explanation of the first position. Which, while on the one hand it causes one to note with so much force the distinction of body and spirit, so that the former consists of various formal principles, gathered, harmonized, and united in the soul, which is its supreme and perfecting form, at the same time (and we would say through the very distinction itself rendered more vivid) wondrously brings into relief their radical, most substantial, and most intimate union in a single natural principle of operation, diverse only virtually; diverse, that is, in different respects in the various powers or aptitudes in which it unfolds its innate virtue; whence it comes about that, through this its greater perfection and wholeness, it causes greater energy to flow back into the operations of all the aforesaid powers, the intellectual ones least of all excluded.
 

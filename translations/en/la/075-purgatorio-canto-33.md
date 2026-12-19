@@ -16,15 +16,24 @@ Here ends *Purgatorio*.
 
 *O God, the nations are come, alternating*: this is the thirty-third and last canto of this *Purgatorio*, in which, after setting forth in the preceding canto the tribulations and persecutions which the Church Militant suffers, the author sets forth the weeping and lamentation which are made there by the seven nymphs, or seven ladies, with Beatrice. Which is divided into four parts. In the first of these is set forth the lamentation and weeping. In the second, which begins there:
 
-And she to me: From fear and shame; Ella a me: Da tema e da vergogna, the author sets forth the vengeance and punishment which must swiftly follow upon the aforesaid guilt.
+> And she to me: From fear and shame;\
+> Ella a me: Da tema e da vergogna,
+
+the author sets forth the vengeance and punishment which must swiftly follow upon the aforesaid guilt.
 
 In the third part, which begins there:
 
-Thy wit sleeps, if it does not deem; Dorme lo ingegno tuo, si non estima, Beatrice reproves the author for his ignorance, since he does not seem to understand the form of the things here feigned.
+> Thy wit sleeps, if it does not deem;\
+> Dorme lo ingegno tuo, si non estima,
+
+Beatrice reproves the author for his ignorance, since he does not seem to understand the form of the things here feigned.
 
 In the fourth part, which begins there:
 
-And more gleaming and with slower steps; E più corusco e più con lenti passi, the author shows how he attained to the ultimate state of true virtue.
+> And more gleaming and with slower steps;\
+> E più corusco e più con lenti passi,
+
+the author shows how he attained to the ultimate state of true virtue.
 
 First, however, the author after his wonted manner connects what has been said with what is to be said, declaring how these seven virgins, namely the seven virtues, four cardinal and three theological, complained of these persecutions inflicted upon the Church Militant, reciting a psalm which David made, complaining of those who defiled the temple of God and the city of Jerusalem. Which psalm is this: O God, the heathens are come into Thy inheritance, into the land of Thy inheritance (because God chose the promised land and the people of Israel for His inheritance), they have defiled and contaminated Thy holy temple and destroyed the holy city of Jerusalem, etc. So to the purpose, these ladies complain of those persecuting this Church Militant, and especially of the four persecutions aforesaid. O God, the [heathens] are come, that is, the gentile peoples, that is, persons who were not of Israel, nor of the law, nor of the faith, but barbarous, into Thy inheritance, to trample and despoil it, [and] Thy holy temple they have defiled. O God, the heathens are come, as has been said, alternating (because three spoke one verse of this psalm, and four spoke another verse), now three, now four, the ladies namely began to sing a sweet psalmody.
 

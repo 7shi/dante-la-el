@@ -16,19 +16,22 @@ In this twenty-seventh canto, which begins: *Already the flame had raised itself
 
 In the second part, which begins there:
 
-> I was still down below; Io era giuso ancora,
+> I was still down below;\
+> Io era giuso ancora,
 
 the author, at the request of the said spirit, describes the entire province of Romagna.
 
 In the third, which begins there:
 
-> After the fire somewhat; Poichè 'l fuoco,
+> After the fire somewhat;\
+> Poichè 'l fuoco,
 
 that spirit makes known the circumstances of his life.
 
 In the fourth, which begins there:
 
-> Francis came afterward; Francesco venne poi per me,
+> Francis came afterward;\
+> Francesco venne poi per me,
 
 the said spirit relates his damnation.
 

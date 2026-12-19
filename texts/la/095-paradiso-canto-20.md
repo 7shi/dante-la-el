@@ -38,13 +38,22 @@ In isto vicesimo capitulo, quod incipit: *Quando ille qui totum mundum illuminat
 
 In secunda parte, que incipit ibi:
 
-Postquam clari et lucidi lapilli; Poscia che i chiari e lucidi lapilli, auctor depingit locutionem Aquile et formationem vocis. In tertia, que incipit ibi:
+> Postquam clari et lucidi lapilli;\
+> Poscia che i chiari e lucidi lapilli,
 
-Pars in me que videt; La parte in me che vede, Aquila recenset aliquos spiritus valde iustos.
+auctor depingit locutionem Aquile et formationem vocis. In tertia, que incipit ibi:
+
+> Pars in me que videt;\
+> La parte in me che vede,
+
+Aquila recenset aliquos spiritus valde iustos.
 
 In parte quarta, que incipit ibi:
 
-Et quamquam esset dubitare meum; Et avvegna che fosse el dubbiar mio, auctor pertractat unum dubium, quod nascitur de duobus spiritibus valentibus et iustis.
+> Et quamquam esset dubitare meum;\
+> Et avvegna che fosse el dubbiar mio,
+
+auctor pertractat unum dubium, quod nascitur de duobus spiritibus valentibus et iustis.
 
 In prima parte auctor continuat dicta dicendis, quod contingit de Aquila, que sibi in capitulo precedenti locuta est, et de animabus istis, que contexerunt eam, sicut contingit de sole et stellis. Pro quo intelligendo notandum est, quod sol illuminat omnes stellas, et non e converso: et ideo dum sol est super terram, nullam stellam videmus preter lunam, quia maius lumen occupat minus; sed quando sol occidit et absconditur, stelle incipiunt apparere et apparent absconso sole, qui totum mundum illuminat: et sic celum, quod prius, idest, existente sole super terram, non videbatur, absconso sole, fit apparens propter multitudinem stellarum apparentium. Pulchra similitudo. Sic talis actus celi venit in mentem auctoris, quando perpendit de signo Aquile, de suis ducibus, quando ipsa Aquila tacuit et cessavit a cantu; quia ipsa Aquila tacente, omnes ille anime distincte ceperunt cantare cantum adeo dulcem, quod ipse non potest reminisci illius dulcedinis. Currit comparatio in hoc et continuatio dicendorum cum dictis, quia sicut, sole occidente, multe stelle apparent, que non apparebant sole exsistente supra terram; ita multe anime distincte ceperunt cantare, tacente Aquila, que diu prius loquuta fuerat. Demum auctor exclamat ad amorem caritatis, qui amor erat causa istius cantus, faciendo differentiam ab ipso qui est in celo, ad amorem qui est in terris. Et nota quod amor est sepe causa cantus in hoc mundo. Secundum intensionem amoris, cantus fit dulcis plus et
 

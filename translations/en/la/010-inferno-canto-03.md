@@ -16,39 +16,48 @@ Per me se va ne la città dolente; Through me one goes into the city of the sorr
 
 Here, the proem having been completed in the two preceding cantos, begins the book, or treatise, which by its primary division is divided into three principal parts. In the first of these it treats of the vices and crimes of those obstinate in sins, which is called *Inferno*. In the second it treats of penitent sinners not yet thoroughly cleansed, which is called *Purgatorio*, which begins there, at the beginning of *Purgatorio*:
 
-> Per correre meglior acqua; In order to run better water.
+> Per correre meglior acqua;\
+> In order to run better water.
 
 In the third it treats of the virtues and the virtuous and their rewards. This is called *Paradiso*, which begins there at the beginning of the first canto of *Paradiso*, namely:
 
-> La gloria de coluio che tucto move; The glory of Him who moves all things.
+> La gloria de coluio che tucto move;\
+> The glory of Him who moves all things.
 
 Furthermore, the first part is divided into three principal parts: in the first of which it treats of sinners obstinate in sins not excessively foul; which part is called Ante-Hell. In the second it treats of sinners obstinate in foul sins; which part begins there, at the beginning of the ninth canto:
 
-> Quel color che viltà fuori me depenxe; That color which cowardice outward, etc.
+> Quel color che viltà fuori me depenxe;\
+> That color which cowardice outward, etc.
 
 In the third it treats of the worst obstinate sinners, sinning exceedingly foully; which is called the pit, or depth, or well of the abyss; and it begins there, at the beginning of the thirtieth canto:
 
-> Una medesma lengua, One and the same tongue.
+> Una medesma lengua,\
+> One and the same tongue.
 
 Furthermore, the first is divided into two parts; in the first part of which it treats of the punishment of certain tormented ones outside every circle of Hell; in the second he enters the first circle of Ante-Hell. The second part begins there, at the beginning of the fourth canto:
 
-> Ruppemi l'alto sompno; It broke my deep sleep.
+> Ruppemi l'alto sompno;\
+> It broke my deep sleep.
 
 Furthermore, the first part is divided into five parts; in the first of which he describes the entrance into Hell, and by whom Hell was made, and why and when. In the second part, which begins there:
 
-> E poie che la sua mano a la mia pose; After his hand,
+> E poie che la sua mano a la mia pose;\
+> After his hand,
 
 he describes the punishment of one sect of wretched sinners in general. In the third part, which begins there:
 
-> Mentre che io reguardava; While I was gazing,
+> Mentre che io reguardava;\
+> While I was gazing,
 
 he made special mention of one spirit who was among these; and he makes, or sets forth, a particular punishment. In the fourth, which begins there:
 
-> Poie che a reguardare ultra me diedi; After I looked farther ahead,
+> Poie che a reguardare ultra me diedi;\
+> After I looked farther ahead,
 
 he sets forth the passage through which all must cross who go to Hell. In the fifth, which begins there:
 
-> Figliolo mio, disse il maiestro; My son, said the master,
+> Figliolo mio, disse il maiestro;\
+> My son, said the master,
 
 he resolves certain doubts. For the understanding of the first part it must be noted that the author places an open gate, which is not closed now; it used to be closed before the death of Christ. And this gate is outside the circles of Hell, through which nevertheless pass all who go into Hell; above which is a gloomy inscription full of dread.
 

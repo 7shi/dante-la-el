@@ -30,13 +30,22 @@ In isto capitulo vicesimosexto, quod incipit: *Dum dubitabam propter visum extin
 
 In secunda parte, que incipit ibi:
 
-Et ego audivi per intellectum humanum; E io odii per intelletto humano, predictus Evangelista facit petitionem auctori de Caritate. In tertia parte, que incipit ibi:
+> Et ego audivi per intellectum humanum;\
+> E io odii per intelletto humano,
 
-Et sicut ad lumen acutum; E come al lume acuto, auctor introducit quartum spiritum, scilicet spiritum Ade, primi hominis creati, cui proponit ipse auctor aliquas questiones.
+predictus Evangelista facit petitionem auctori de Caritate. In tertia parte, que incipit ibi:
+
+> Et sicut ad lumen acutum;\
+> E come al lume acuto,
+
+auctor introducit quartum spiritum, scilicet spiritum Ade, primi hominis creati, cui proponit ipse auctor aliquas questiones.
 
 In quarta parte, que incipit ibi:
 
-O fili mi, non gustatio ligni; O figliuol mio, non il gustar del ligno, Adam solvit questiones sibi propositas in tertia parte superiori. Caritas figuratur in Ioanne Evangelista; tum quia fuit maxime dilectus a Christo, et ipse valde dilexit Christum, sicut satis in Evangelio apparet, Ioannis ultimo. Hic est discipulus ille quem diligebat Ihesus; tum etiam quia Ioannes multum tractavit et multa scripsit tam in Evangelio, quam in Epistola sua canonica de Caritate, ut patet bene intuenti.
+> O fili mi, non gustatio ligni;\
+> O figliuol mio, non il gustar del ligno,
+
+Adam solvit questiones sibi propositas in tertia parte superiori. Caritas figuratur in Ioanne Evangelista; tum quia fuit maxime dilectus a Christo, et ipse valde dilexit Christum, sicut satis in Evangelio apparet, Ioannis ultimo. Hic est discipulus ille quem diligebat Ihesus; tum etiam quia Ioannes multum tractavit et multa scripsit tam in Evangelio, quam in Epistola sua canonica de Caritate, ut patet bene intuenti.
 
 Continuans igitur auctor dicta in precedenti capitulo dicendis in isto, ostendit quomodo dubitabat perdidisse potentiam visivam propter aspectum in sancto spiritu Ioannis Evangeliste, et quomodo in taliter dubitando Sanctus Ioannes persuasit sibi, quod tempus non perderet, sed quousque potentia videndi sibi redderetur occuparet se in aliquo bono exercitio. Ideo Sanctus Ioannes dixit sibi auctori: Incipias et dicas ubi tua terminatur ultimate voluntas in suis volitionibus, idest quid supra omnia amas, et cogita quod non perdidisti potentiam videndi, sed aliquantulum recessit a te, reversura cito tamen. Cui Sancto Ioanni auctor respondens, dixit quod voluntas sua ultimate terminabatur in Deo et quia ipsum super omnia diligebat. Et iterum Sanctus Ioannes, qui predixerat sibi, quomodo reacquireret visionem, iterum voluit quod auctor plus procederet et dixit: Oportet quod tu crebres adhuc clarius dicta tua; idest, oportet quod tu dicas que sunt illa que te induxerunt ad amandum Deum super omnia. Cui auctor respondens dixit, quod tam dicta philosophica, quam auctoritas Sacre Scripture et Sanctorum dicta, accenderunt amorem suum ad diligendum Deum. Nam philosophica naturalia indicant Deum esse primum motorem, causam
 

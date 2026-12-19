@@ -28,19 +28,22 @@ In quartodecimo capitulo, quod incipit: *Quis est iste, qui nostrum montem circu
 
 *Quis est iste qui nostrum montem*. *Chi è costui ch'el nostro monte cerchia*? istud est capitulum decimumquartum huius Purgatorii, in quo auctor prosequitur materiam purgationis invidie, ponendo aliquos spiritus modernos, qui fuerunt valde invidi; et dividitur in quatuor partes quantum ad substantiam. In quarum prima introducit duos spiritus modernos, loquentes de conditionibus ipsius auctoris. In secunda, que incipit:
 
-> Et ego per medium Tuscie; Ed io per mezza Tuschana,
+> Et ego per medium Tuscie;\
+> Ed io per mezza Tuschana,
 
 auctor facit unam disgressionem, in qua describit vallem fluvii Arni a suis habitatoribus.
 
 In tertia parte, que incipit ibi:
 
-> Dictum unius et alterius visio; Lo dir dell'una e dell'altra la vista,
+> Dictum unius et alterius visio;\
+> Lo dir dell'una e dell'altra la vista,
 
 auctor describit provintiam Romandiole in generali et in speciali ab habitatoribus suis.
 
 In quarta parte, que incipit ibi:
 
-> Postquam fuimus facti soli; Poi fummo fatti soli,
+> Postquam fuimus facti soli;\
+> Poi fummo fatti soli,
 
 auctor, rediens ad principalem materiam invidie, ostendit frenum, quo refrenari debet et potest vitium invidie. Primo ergo auctor continuat dicta dicendis, dicens verba, que dicebat dominus Guido de[l] Duca de Bertenorio, scilicet hec: Quis est iste, qui nostrum montem circuit, idest circumeundo perambulat, priusquam mors dederit sibi volum, idest volatum (idest, antequam sit mortuus; quia quando anima recedit a corpore per mortem, vadit tam velociter quo eam divina iustitia destinat, quod dicitur volare), et aperit oculos ad suam vogliam, idest voluntatem, et cooperit: quod non possumus facere nos, qui sumus invidi; nam auctor [de] se dicit quod fuit parum invidus.
 

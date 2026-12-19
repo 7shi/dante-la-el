@@ -34,7 +34,8 @@ Here a certain doubt is raised, as follows. Those children who died before the u
 
 In the second part, which begins there:
 
-> And know that from the lower tier downward; E sappi che del grado in giù,
+> And know that from the lower tier downward;\
+> E sappi che del grado in giù,
 
 the author describes the glory and beatitude of the innocent little ones, and treats thoroughly a subtle doubt concerning that matter.
 
@@ -48,7 +49,8 @@ the author describes the felicity and glory of the Blessed Virgin Mary, which su
 
 In the fourth part, which begins there:
 
-> But come now; Ma vieni omai,
+> But come now;\
+> Ma vieni omai,
 
 the author describes certain illustrious spirits both of the Old and of the New Testament.
 

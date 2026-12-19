@@ -16,7 +16,8 @@ In this twenty-second canto, which begins: *Already was the angel*, the author c
 
 In the second, which begins there:
 
-> Now when you sang of cruel arms; Or quando tu cantasti le crude armi,
+> Now when you sang of cruel arms;\
+> Or quando tu cantasti le crude armi,
 
 Virgil asks Statius the manner of his conversion.
 
@@ -28,7 +29,8 @@ In the third, which begins there:
 
 Statius asks Virgil about certain illustrious poets. In the fourth, which begins there:
 
-> Both those poets were now silent; Taceansi amendui già li poeti.
+> Both those poets were now silent;\
+> Taceansi amendui già li poeti.
 
 the purgation and punishment of the sin of gluttony, or of the gluttonous, is touched upon. First, however, the author connects what has been said with what is to be said. Already the angel had remained behind us, the angel who had turned us to the sixth round, that is, circle, and already from my brow he had erased one stroke, one P, or mark of those which the angel had carved with the point of his sword; and those who have their desire set on justice had said: Blessed, in their voices, consitio [I thirst together], without anything else, that is, saying nothing else, they completed this.
 

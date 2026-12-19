@@ -16,13 +16,22 @@ In the nineteenth canto, which begins: *O Simon Magus*, the author describes the
 
 In the second, which begins there:
 
-Chi è colui; Who is that, the author introduces in particular the punishment of one Supreme Pontiff.
+> Chi è colui;\
+> Who is that,
+
+the author introduces in particular the punishment of one Supreme Pontiff.
 
 In the third, which begins there:
 
-Se de saper chi sia; If to know who I am, the aforesaid pontiff names certain other simoniacs. In the fourth part, which begins there:
+> Se de saper chi sia;\
+> If to know who I am,
 
-Io non so; I know not, the author rebukes the aforesaid spirit and his followers.
+the aforesaid pontiff names certain other simoniacs. In the fourth part, which begins there:
+
+> Io non so;\
+> I know not,
+
+the author rebukes the aforesaid spirit and his followers.
 
 Returning to the first part, the author first cries out against simoniacs with wrath and indignation, saying: O Simon
 

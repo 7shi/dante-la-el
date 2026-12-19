@@ -30,17 +30,22 @@ In tricesimo capitulo, quod incipit: *In tempore quo Iuno*, auctor prosequitur m
 
 In secunda, que incipit ibi:
 
-Ma nè di Tebe furie; Sed nunquam Thebenarum furie, auctor tractat de pena illorum, qui falsaverunt propriam personam.
+> Ma nè di Tebe furie;\
+> Sed nunquam Thebenarum furie,
+
+auctor tractat de pena illorum, qui falsaverunt propriam personam.
 
 In tertia, que incipit ibi:
 
-> Io vidi uno a guisa di liuto:
+> Io vidi uno a guisa di liuto:\
+> Ego vidi unum factum,
 
-Ego vidi unum factum, ponitur pena illorum, qui falsaverunt monetam.
+ponitur pena illorum, qui falsaverunt monetam.
 
 In quarta, que ponitur ibi:
 
-> E io a lui: Chi son; Et ego ad eum: Qui sunt illi?
+> E io a lui: Chi son;\
+> Et ego ad eum: Qui sunt illi?
 
 ponitur pena illorum, qui falsaverunt ligam auri; cum uno bono documento.
 

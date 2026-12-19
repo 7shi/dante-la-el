@@ -14,17 +14,20 @@
 
 「第一の天の七つ星が」。*Quando 'l septemtrion del primo celo*。これはこの『煉獄篇』の第30歌であり、そこでは戦う教会全体の配慮と守護を司る、かの高貴で待ち望まれたベアトリーチェ、すなわち聖なる神学が描かれる。そしてこの歌は4つの部分に分けられる。その第1部では、いかにしてこの軍勢が陣を敷き、配置についたかが示される。第2部では、次の箇所から始まるが、
 
-> 私はかつて日の始まりに見た。Io vidi già nel comenciar del giorno,
+> 私はかつて日の始まりに見た。；\
+> Io vidi già nel comenciar del giorno,
 
 著者はベアトリーチェを、その装いと効果と感情に関して描写する。
 
 第3部では、次の箇所から始まるが、
 
-> 私は先に私に現れた貴婦人を見た。Vidi la donna che prima m'appario,
+> 私は先に私に現れた貴婦人を見た。；\
+> Vidi la donna che prima m'appario,
 
 ベアトリーチェがダンテ自身に対して行った叱責が置かれる。第4部では、次の箇所から始まるが、
 
-> 大いなる車輪の働きによるのみならず。Non pur per l'opre de le rote magne,
+> 大いなる車輪の働きによるのみならず。；\
+> Non pur per l'opre de le rote magne,
 
 ベアトリーチェが著者自身をより自由に非難できるようにするために行った、著者に対する称賛が置かれる。
 

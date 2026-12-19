@@ -16,13 +16,22 @@ In this twentieth canto, which begins: *When he who illuminates the whole world*
 
 In the second part, which begins there:
 
-After the clear and lucid gems; Poscia che i chiari e lucidi lapilli, the author depicts the speech of the Eagle and the formation of its voice. In the third, which begins there:
+> After the clear and lucid gems;\
+> Poscia che i chiari e lucidi lapilli,
 
-The part in me that sees; La parte in me che vede, the Eagle recounts certain exceedingly just spirits.
+the author depicts the speech of the Eagle and the formation of its voice. In the third, which begins there:
+
+> The part in me that sees;\
+> La parte in me che vede,
+
+the Eagle recounts certain exceedingly just spirits.
 
 In the fourth part, which begins there:
 
-And although my doubting were; Et avvegna che fosse el dubbiar mio, the author treats thoroughly a doubt which arises concerning two worthy and just spirits.
+> And although my doubting were;\
+> Et avvegna che fosse el dubbiar mio,
+
+the author treats thoroughly a doubt which arises concerning two worthy and just spirits.
 
 In the first part the author continues what has been said with what is to be said, regarding what happens with the Eagle, which spoke to him in the preceding canto, and with those souls which wove it together, just as happens with the sun and the stars. For understanding which, it must be noted that the sun illuminates all the stars, and not conversely: and therefore while the sun is above the earth, we see no star except the moon, because the greater light occupies the lesser; but when the sun sets and is hidden, the stars begin to appear and are visible once the sun, which illuminates the whole world, is hidden: and thus the sky, which before, that is, while the sun was above the earth, was not seen, becomes visible once the sun is hidden, on account of the multitude of appearing stars. A beautiful simile. Thus such an act of the sky came into the author's mind when he perceived concerning the sign of the Eagle, concerning its leaders, when the Eagle itself fell silent and ceased from singing; because while the Eagle itself was silent, all those distinct souls began to sing a song so sweet that he cannot recall that sweetness. The comparison and the continuation of what is to be said with what has been said run together in this, because just as, when the sun sets, many stars appear which did not appear while the sun was above the earth; so many distinct souls began to sing when the Eagle fell silent, which had spoken for a long time before. Finally, the author exclaims to the love of charity, which love was the cause of that song, making a distinction between that which is in heaven and the love which is on earth. And note that love is often the cause of song in this world. According to the intensity of love, the song becomes more or less sweet: so it happens in heaven; because the love [which] is there gives a good spirit, that is, vigor for singing. Now to the text.
 

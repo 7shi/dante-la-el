@@ -22,17 +22,20 @@ In vicesimosecundo capitulo, quod incipit: *Oppressus stupore ad meam ducem*, au
 
 In secunda parte, que incipit ibi:
 
-> Et ego ad eum: Affectus quem demonstras; Ed io a lui: L'affecto che dimostri,
+> Et ego ad eum: Affectus quem demonstras;\
+> Ed io a lui: L'affecto che dimostri,
 
 auctor movet dubium isti spiritui, qui respondet sibi. In tertia parte, que incipit ibi:
 
-> Dulcis domina tunc retro me pinxit; La dolce donna di retro allor me pinse,
+> Dulcis domina tunc retro me pinxit;\
+> La dolce donna di retro allor me pinse,
 
 auctor ponit ascensum suum in octavam speram, idest in firmamentum, sive celum stellatum.
 
 In quarta parte, que incipit ibi:
 
-> Tu es ita prope; Tu se' sì presso,
+> Tu es ita prope;\
+> Tu se' sì presso,
 
 ipse auctor de precepto Beatricis revolvit oculos versus terram, et intuitus est terram et omnia elementa, et omnes septem speras, per quas ascenderat.
 
@@ -556,10 +559,29 @@ Uola, idest areola, sive superficies terre, que nos facit tantum feroces, volven
 
 I grandi uomini han tutti dell'eroico; ma i soli Santi lo posseggono veramente e pienamente, perchè in essi soli s'imprime in tutta la sua integrezza la forma divina del bene, per cui meritano culto dagli uomini, cioè ammirazione, gratitudine e riverenza. Il quale culto è eccitamento ed aiuto a noi, per attingere quell'ideale di perfezione a cui essi pervennero; opera umana e divina ad un tempo: umana, in quanto è opera nostra; divina, in quanto il fine a cui tende è di là e sopra i confini della natura, e ci porta immediatamente nel seno eterno di Dio, nè può compiersi senza la sua grazia.
 
-Ma cotesta complessiva integrità del bene ne' Santi, non impedisce punto la bella varietà che fa tanto vaga e splendida l'immortale ghirlanda che lor cinge le tempia in cielo; varietà che specchia in ciascuno di essi, ed in tutti insieme congiunti, le infinite perfezioni divine, come luce nei vari colori ritratta. Quindi giustamente, e con acutezza di filosofo ed estro sovrano di poeta, l'Alighieri, il quale già aveva cantato Domenico e Francesco, che furono L'un . . . . . tutto serafico in ardore, L'altro per sapienza . . . . .
+Ma cotesta complessiva integrità del bene ne' Santi, non impedisce punto la bella varietà che fa tanto vaga e splendida l'immortale ghirlanda che lor cinge le tempia in cielo; varietà che specchia in ciascuno di essi, ed in tutti insieme congiunti, le infinite perfezioni divine, come luce nei vari colori ritratta. Quindi giustamente, e con acutezza di filosofo ed estro sovrano di poeta, l'Alighieri, il quale già aveva cantato Domenico e Francesco, che furono
 
-Di cherubica luce uno splendore, qui canta e celebra Benedetto, creatore del Monachismo in Occidente, di quel Monachismo da cui, nelle tenebre del morto Paganesimo, usciva in Europa l'aurora della civiltà cristiana. Questo venerabile Patriarca, straordinariamente grande perchè straordinariamente santo, acceso . . . . . . . . di quel caldo Che fa nascere i fiori e i frutti santi, sentì il bisogno, non già che cessasse l'interiore raccoglimento della parte più eletta della società cristiana de'suoi dì, ma che anzi tale raccoglimento addiventasse in essa più intimo e potente, a fine di spandersi in più potente azione esteriore, incivilitrice delle signorie e delle plebi dominanti, sicchè esteriormente come interiormente avesse universale trionfo l'idea cristiana. Egli creava, insomma, un Monachismo, che, sulle rovine del Paganesimo giunto a fine, inaugurasse l'edificio dell'incivilimento cristiano. L'eremo aveva rigenerato lo spirito nell'altissimo ideale inchiuso nelle dottrine evangeliche;
+> L'un . . . . . tutto serafico in ardore,\
+> L'altro per sapienza . . . . .\
+> Di cherubica luce uno splendore,
 
-il monastero successe ad attuarlo in tutti gli ordini sociali. E ci par singolare e notevole, che il Poeta, prevenendo i tempi, facciasi chiamare dal Santo con l'appellazione di Frate. La grande missione religiosa e sociale di Benedetto fu questa: che mirando egli a portare fra gli uomini Il nome di Colui che in terra addusse La verità che tanto ci sublima, diboscava e riduceva a coltura le terre, e apriva scuole, dalle quali usciva una maravigliosa luce di sapienza; e così, senza predicarsi redentore di plebi, emancipatore di schiavi, nè sollevar tumultuose passioni con fantastiche idealità, alle quali nulla corrisponde, operava, quanto al suo tempo era consentito, una vera redenzione ed emancipazione, chiamando ed invitando e con l'esempio traendo efficacemente la gente al lavoro, solo mezzo di riscatto, pratico, giusto, efficace e glorioso. Che se a Dante, in distanza di non molti secoli, la figura del grande Archimandrita apparve come fonte di tutto quel bene che il Poeta vedeva nella società, non certo felicissima, dei suoi giorni, ma pure, in confronto di quella che aveva trovata il Santo, tanto più potente, ampia e civilmente perfezionata: a noi che, retrocedendo col pensiero in tanti secoli scorsi, possiamo raccogliere in sintetica unità il mirabile germogliamento di tanti frutti di arte, di scienza, d'incivilimento, da Cristo santificati, e fecondati dall'opera monastica sino al presente maravigliosissimo spandersi in sociale e cristiana beneficenza d'ogni maniera; a noi, dico, l'immagine del Santo deve risplendere anche più luminosa per l'aureola di tanta perfezione, sicchè gli sia ottimamente appropriato il nome di Margarita, la maggiore e più luculenta tra quante ne vide il Poeta ingemmate nel cielo di Saturno, e debba riguardarsi come una tra le più stupende apparizioni del mistico cielo della Chiesa, sotto cui compie il laborioso suo corso la civile società per conseguire, dopo il terreno, il suo fine immortale.
+qui canta e celebra Benedetto, creatore del Monachismo in Occidente, di quel Monachismo da cui, nelle tenebre del morto Paganesimo, usciva in Europa l'aurora della civiltà cristiana. Questo venerabile Patriarca, straordinariamente grande perchè straordinariamente santo, acceso
 
-> Io stava come quei che'n sè ripreme La punta del disio, e non s'attenta Di dimandar, sì del troppo si teme; E la maggiore e la più luculenta Di quelle margarite innanzi fessi, Per far di sè la mia voglia contenta.
+> . . . . . . . . di quel caldo\
+> Che fa nascere i fiori e i frutti santi,
+
+sentì il bisogno, non già che cessasse l'interiore raccoglimento della parte più eletta della società cristiana de'suoi dì, ma che anzi tale raccoglimento addiventasse in essa più intimo e potente, a fine di spandersi in più potente azione esteriore, incivilitrice delle signorie e delle plebi dominanti, sicchè esteriormente come interiormente avesse universale trionfo l'idea cristiana. Egli creava, insomma, un Monachismo, che, sulle rovine del Paganesimo giunto a fine, inaugurasse l'edificio dell'incivilimento cristiano. L'eremo aveva rigenerato lo spirito nell'altissimo ideale inchiuso nelle dottrine evangeliche;
+
+il monastero successe ad attuarlo in tutti gli ordini sociali. E ci par singolare e notevole, che il Poeta, prevenendo i tempi, facciasi chiamare dal Santo con l'appellazione di Frate. La grande missione religiosa e sociale di Benedetto fu questa: che mirando egli a portare fra gli uomini
+
+> Il nome di Colui che in terra addusse\
+> La verità che tanto ci sublima,
+
+diboscava e riduceva a coltura le terre, e apriva scuole, dalle quali usciva una maravigliosa luce di sapienza; e così, senza predicarsi redentore di plebi, emancipatore di schiavi, nè sollevar tumultuose passioni con fantastiche idealità, alle quali nulla corrisponde, operava, quanto al suo tempo era consentito, una vera redenzione ed emancipazione, chiamando ed invitando e con l'esempio traendo efficacemente la gente al lavoro, solo mezzo di riscatto, pratico, giusto, efficace e glorioso. Che se a Dante, in distanza di non molti secoli, la figura del grande Archimandrita apparve come fonte di tutto quel bene che il Poeta vedeva nella società, non certo felicissima, dei suoi giorni, ma pure, in confronto di quella che aveva trovata il Santo, tanto più potente, ampia e civilmente perfezionata: a noi che, retrocedendo col pensiero in tanti secoli scorsi, possiamo raccogliere in sintetica unità il mirabile germogliamento di tanti frutti di arte, di scienza, d'incivilimento, da Cristo santificati, e fecondati dall'opera monastica sino al presente maravigliosissimo spandersi in sociale e cristiana beneficenza d'ogni maniera; a noi, dico, l'immagine del Santo deve risplendere anche più luminosa per l'aureola di tanta perfezione, sicchè gli sia ottimamente appropriato il nome di Margarita, la maggiore e più luculenta tra quante ne vide il Poeta ingemmate nel cielo di Saturno, e debba riguardarsi come una tra le più stupende apparizioni del mistico cielo della Chiesa, sotto cui compie il laborioso suo corso la civile società per conseguire, dopo il terreno, il suo fine immortale.
+
+> Io stava come quei che'n sè ripreme\
+> La punta del disio, e non s'attenta\
+> Di dimandar, sì del troppo si teme;\
+> E la maggiore e la più luculenta\
+> Di quelle margarite innanzi fessi,\
+> Per far di sè la mia voglia contenta.

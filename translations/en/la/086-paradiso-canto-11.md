@@ -14,13 +14,22 @@ In this eleventh canto, which begins: *O senseless concern of mortals*, the auth
 
 In the second part, which begins there:
 
-After each one; Poichè ciascuno, the author brings in Blessed Thomas of Aquino, who spoke in the preceding canto, to speak certain very subtle things concerning the divine ordering with regard to the divine Church. In the third part, which begins there:
+> After each one;\
+> Poichè ciascuno,
 
-Between the Tupino and the water that descends; Intra Tupino e l'acqua che descende, the author dutifully describes the life of Blessed Francis.
+the author brings in Blessed Thomas of Aquino, who spoke in the preceding canto, to speak certain very subtle things concerning the divine ordering with regard to the divine Church. In the third part, which begins there:
+
+> Between the Tupino and the water that descends;\
+> Intra Tupino e l'acqua che descende,
+
+the author dutifully describes the life of Blessed Francis.
 
 In the fourth part, which begins there:
 
-Think henceforth who he was; Pensa oramai che fo, Blessed Thomas of Aquino censures, or at least corrects, the Friars of the Order of Saint Dominic.
+> Think henceforth who he was;\
+> Pensa oramai che fo,
+
+Blessed Thomas of Aquino censures, or at least corrects, the Friars of the Order of Saint Dominic.
 
 Concerning the first part, it must be noted that the author wishes to make a prelude to the life of Saint Francis, who was wholly given to despising and holding in contempt the present world:
 

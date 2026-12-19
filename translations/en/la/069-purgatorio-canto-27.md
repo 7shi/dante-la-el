@@ -14,17 +14,24 @@ In this twenty-seventh canto, which begins: *As when the first rays*, the author
 
 In the second, which begins there:
 
-> Afterward within the fire:
+> Afterward within the fire:\
+> Poi dentro lo foco,
 
-Poi dentro lo foco, is set forth his passage through that fire.
+is set forth his passage through that fire.
 
 In the third, which begins there:
 
-Thus ruminating; Sì ruminando, he describes a supreme spirit.
+> Thus ruminating;\
+> Sì ruminando,
+
+he describes a supreme spirit.
 
 In the fourth part, which begins:
 
-As the stairs; Como la scala, is described Virgil's instruction—namely how he instructed the author—and how Virgil took his leave from the author.
+> As the stairs;\
+> Como la scala,
+
+is described Virgil's instruction—namely how he instructed the author—and how Virgil took his leave from the author.
 
 First, therefore, the author sets forth a continuation in his usual and praiseworthy manner, describing the time that it then was. He means to say in effect that there where Dante was with his guides, and in the lower hemisphere, night was falling, and consequently in our upper hemisphere, namely that of the Arctic pole, day was breaking. He says, therefore, that the sun stood there in the lower west, that is, it sent forth transverse rays toward the east. Just as when it darts, or stirs, its rays in the morning, when it rises in our upper hemisphere, in which the Maker of the sun itself and of all creatures shed His blood for the redemption of the human race—namely on Mount Calvary, where was the place of execution near Jerusalem, because Christ was crucified in our upper hemisphere—while the Ebro (the Ebro is a royal river in Spain, dividing the Spains, just as the Po divides Lombardy) falls beneath the other Libra. *Ebro*: that is, in the west, to which our east is opposite. Here it is called Libra, because poets often call Aries Libra, since it makes the equinox just as Libra does. Night was falling there; in our hemisphere day was breaking. Then the sun, when it rises, burns anew [*reardet*], that is, with its rays illuminates anew the waves in the Ganges. The Ganges is a royal river in the east, so that the sun seemed to strike the Ganges. Just as, therefore, the sun sends its rays, in rising, transversely toward the west, so then the sun in the lower hemisphere was sending its rays toward the east transversely, and there night was falling; and therefore day was departing, when the angel of God appeared to them with great joy. As when it darts, that is, stirs, its first rays—namely the sun—where its Maker, that is, God Jesus Christ, who made the sun and all creatures, shed His blood, namely in Jerusalem where He was crucified; while the Ebro, that is, the river so called in Spain, namely in the west, falls beneath the other Libra, that is, beneath Aries, namely in the lower hemisphere (Aries is here called Libra, because it makes the equinox); and the waves in the Ganges, the river so called in the east, it burned anew, that is, illuminates anew: so stood the sun, namely there where the author was with his guides; wherefore day was departing, that is, night was falling; when the angel of God appeared joyful to us, because he was coming to purge the last sin, namely that of lust.
 

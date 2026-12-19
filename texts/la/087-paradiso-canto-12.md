@@ -34,15 +34,24 @@ Demum, hiis dictis de Sancto Dominico et de Ordine suo, ipse dominus Bonaventura
 
 In secunda parte, que incipit ibi:
 
-Postquam tripudium; Poichè el tripudio, iste spiritus, scilicet Beati Bonaventure, laudat et excellit vitam Sancti Dominici.
+> Postquam tripudium;\
+> Poichè el tripudio,
+
+iste spiritus, scilicet Beati Bonaventure, laudat et excellit vitam Sancti Dominici.
 
 In tertia parte, que incipit ibi:
 
-Si talis fuit una rota; Si tal fu l' una rota, spiritus predictus corrigit Fratres Minores malos et vituperat mores illorum.
+> Si talis fuit una rota;\
+> Si tal fu l' una rota,
+
+spiritus predictus corrigit Fratres Minores malos et vituperat mores illorum.
 
 In quarta parte, que incipit ibi:
 
-Ego sum vita Bonaventure; Eo son la vita di Bonaventura, ille idem spiritus indicat se et suos sotios, qui sunt in ista secunda corona.
+> Ego sum vita Bonaventure;\
+> Eo son la vita di Bonaventura,
+
+ille idem spiritus indicat se et suos sotios, qui sunt in ista secunda corona.
 
 In prima igitur parte auctor premictit novam aciem animarum, que veniunt iuxta primam et cinxerunt ipsam; et utitur hic auctor magna arte. Nam quia Sanctus Franciscus fuit totus deditus caritati et totus inflammatus amore Spiritus Sancti, sed fuit sine scientia; ideo auctor non curavit loqui nimis subtiliter in capitulo precedenti, sed loquebatur devote et dulciter de contemplatione divinorum. Beatus vero Dominicus fuit maximus doctor et plenus scientia; ideo auctor dicit eum esse cherubicum. In isto capitulo multum subtiliter loquitur et obscure, plus quam in precedenti capitulo. Facto igitur fine narrationi Sancti Thome, subito et in instanti illa corona, in qua erat Sanctus Thomas de Aquino, cepit rotare et volvere se et canere, sicut prius fecerat, ita quod rediit ad suum exercitium: cessaverat enim a motu et cantu quousque Sanctus Thomas loquebatur. Sed tacente ipso Sancto Thoma, rota, seu corona, cepit moveri et cantare; et subito supervenit alia corona, etiam duodecim stellarum, sicut prima, quam auctor vocat molam, quia circulariter movebatur ut mola. Ideo dicit textus: Rotare cepit sancta mola. Hec que cepit rotari sive moveri, erat corona duodecim stellarum, in qua erat Sanctus Thomas. Quare autem et unde movebatur auctor vocare istos spiritus stellas? Clarum potest esse, quod hoc fecit propter ea que dicit Isaias, scilicet: Qui ad iustitiam erudiunt alios, fulgebunt quasi stelle in
 

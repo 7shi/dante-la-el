@@ -18,13 +18,24 @@ Draghignazzo, tusked Ciriatto, Graffiacane, Farfarello, and mad Rubicante. These
 
 In the second, which begins there:
 
-Mentre laggiù fixamente; While down there, he describes a demon who carries a modern spirit, deeply entangled in this vice of barratry.
+> Mentre laggiù fixamente;\
+> While down there,
 
-In the third, which begins there: Lo buono maiestro; The good master, it is shown how Virgil and he himself approached these tormentors without harm.
+he describes a demon who carries a modern spirit, deeply entangled in this vice of barratry.
+
+In the third, which begins there:
+
+> Lo buono maiestro;\
+> The good master,
+
+it is shown how Virgil and he himself approached these tormentors without harm.
 
 In the fourth, which begins there:
 
-Poi disse a noi; Then he said to us, the author tells how there was given to them as an escort a guide who would lead them through this *bolgia*.
+> Poi disse a noi;\
+> Then he said to us,
+
+the author tells how there was given to them as an escort a guide who would lead them through this *bolgia*.
 
 First, therefore, the author, continuing what is to be said with what has been said, says: *Cosi*, thus, going from bridge to bridge, namely, speaking of other things which my *Comedy* cares not to sing, we came and held the summit, namely of the bridge, when [etc.]. *Comedy*: thus the author called this book. Because many things came to the author's mind concerning the aforesaid matter, namely because he was drawn away by this other matter, he did not care to say more about the first. *The summit*: at the very top.
 

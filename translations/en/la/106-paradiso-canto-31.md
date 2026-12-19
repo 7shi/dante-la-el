@@ -14,19 +14,22 @@ In this thirty-first canto, which begins: *In the form therefore of a white rose
 
 *In the form therefore of a white rose*. *In forma adonche de candida rosa*: this is the thirty-first canto of this *Paradiso*, in which the author describes the aforesaid form of the heavenly court and of the Empyrean heaven, which is the seat of God and of the blessed souls. It is divided into four principal parts. In the first of these the author describes the action and attire of the angels, who are the many courtiers of this court. In the second part, which begins there:
 
-> O threefold light, that art a single star; O trina luce, che in unica stella,
+> O threefold light, that art a single star;\
+> O trina luce, che in unica stella,
 
 the author describes his prayer and happy contemplation.
 
 In the third part, which begins there:
 
-> The general form of Paradise; La forma generale del Paradiso,
+> The general form of Paradise;\
+> La forma generale del Paradiso,
 
 are described the apparition of a great contemplative man and the ascent of Beatrice to the seat assigned to her.
 
 In the fourth part, which begins there:
 
-> And the holy old man: So that you; E'l santo sene: Acciò che tu,
+> And the holy old man: So that you;\
+> E'l santo sene: Acciò che tu,
 
 the author shows first how, by the guidance and help of this holy elder, he came to the knowledge of this entire heavenly court and especially of the lady Queen of this kingdom.
 

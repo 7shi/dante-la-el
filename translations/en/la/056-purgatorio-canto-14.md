@@ -14,19 +14,22 @@ In the fourteenth canto, which begins: *Who is this who goes round our mountain*
 
 *Who is this who goes round our mountain*. *Chi è costui ch'el nostro monte cerchia*? This is the fourteenth canto of this *Purgatorio*, in which the author pursues the matter of the purgation of envy, setting forth some modern spirits who were exceedingly envious; and it is divided into four parts as to substance. In the first of these he introduces two modern spirits, speaking of the conditions of the author himself. In the second, which begins:
 
-> And I through the midst of Tuscany; Ed io per mezza Tuschana,
+> And I through the midst of Tuscany;\
+> Ed io per mezza Tuschana,
 
 the author makes a digression, in which he describes the valley of the river Arno from its inhabitants.
 
 In the third part, which begins there:
 
-> The speech of the one and the sight of the other; Lo dir dell'una e dell'altra la vista,
+> The speech of the one and the sight of the other;\
+> Lo dir dell'una e dell'altra la vista,
 
 the author describes the province of Romagna in general and in particular from its inhabitants.
 
 In the fourth part, which begins there:
 
-> After we had been made alone; Poi fummo fatti soli,
+> After we had been made alone;\
+> Poi fummo fatti soli,
 
 the author, returning to the principal matter of envy, shows the bridle by which the vice of envy ought to be and can be curbed. First therefore the author joins what has been said to what is to be said, relating the words which Lord Guido del Duca of Brettinoro was speaking, namely these: Who is this, who goes round our mountain—that is, walks around it in a circle—before death has given him *volum*, that is, flight (that is, before he is dead; because when the soul departs from the body through death, it goes so swiftly whither divine justice destines it that it is said to fly), and opens his eyes at his *vogliam*, that is, his will, and covers them: which we cannot do, who are envious; for the author says of himself that he was little envious.
 

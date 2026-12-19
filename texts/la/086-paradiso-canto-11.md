@@ -20,13 +20,22 @@ In isto undecimo capitulo, quod incipit: *O insensata cura mortalium*, auctor pr
 
 In secunda parte, que incipit ibi:
 
-Postquam quilibet; Poichè ciascuno, auctor inducit Beatum Thomam de Aquino, qui loquutus fuit in superiori capitulo, ad loquendum aliqua bene subtilia de ordinatione divina circa Ecclesiam divinam. In tertia parte, que incipit ibi:
+> Postquam quilibet;\
+> Poichè ciascuno,
 
-Intra Tupinum et aquam, que descendit; Intra Tupino e l'acqua che descende, auctor officiose describit vitam Beati Francisci.
+auctor inducit Beatum Thomam de Aquino, qui loquutus fuit in superiori capitulo, ad loquendum aliqua bene subtilia de ordinatione divina circa Ecclesiam divinam. In tertia parte, que incipit ibi:
+
+> Intra Tupinum et aquam, que descendit;\
+> Intra Tupino e l'acqua che descende,
+
+auctor officiose describit vitam Beati Francisci.
 
 In quarta parte, que incipit ibi:
 
-Cogita ammodo qui fuit ille; Pensa oramai che fo, Beatus Thomas de Aquino vituperat, saltem corrigit, Fratres Ordinis Sancti Dominici.
+> Cogita ammodo qui fuit ille;\
+> Pensa oramai che fo,
+
+Beatus Thomas de Aquino vituperat, saltem corrigit, Fratres Ordinis Sancti Dominici.
 
 Circa primam partem, notandum quod auctor vult facere preludium ad vitam Sancti Francisci, qui fuit in toto ad despiciendum et contempnendum mundum presentem:
 

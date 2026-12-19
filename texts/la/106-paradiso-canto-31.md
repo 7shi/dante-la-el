@@ -28,19 +28,22 @@ In isto tricesimoprimo capitulo, quod incipit: *In forma igitur candide rose*, a
 
 *In forma igitur candide rose*. *In forma adonche de candida rosa*: istud est tricesimumprimum capitulum huius Paradisi, in quo auctor predictam formam curie celestis et celi Empyrei, quod sedes Dei et animarum beatarum est, describit. Quod dividitur in quatuor partes principales. In quarum prima auctor describit actum et habitum angelorum, qui sunt multi aulici huius curie. In secunda parte, que incipit ibi:
 
-> O trina lux, que es unica stella; O trina luce, che in unica stella,
+> O trina lux, que es unica stella;\
+> O trina luce, che in unica stella,
 
 auctor describit orationem suam et felicem contemplationem.
 
 In tertia parte, que incipit ibi:
 
-> Forma generalis Paradisi; La forma generale del Paradiso,
+> Forma generalis Paradisi;\
+> La forma generale del Paradiso,
 
 describitur apparitio unius magni contemplativi viri et ascensum Beatricis in suam sedem deputatam sibi.
 
 In quarta parte, que incipit ibi:
 
-> Et sanctus senex: Ut tu; E'l santo sene: Acciò che tu,
+> Et sanctus senex: Ut tu;\
+> E'l santo sene: Acciò che tu,
 
 auctor ostendit primo, quomodo, inductione et adiutorio huius sancti senis, ipse devenit ad cognitionem totius huius curie celestis et maxime domine Regine huius regni.
 

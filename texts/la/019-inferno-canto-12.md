@@ -46,17 +46,20 @@ In duodecimo capitulo, quod incipit: *Locus per quem descendere*, etc., auctor d
 
 In secunda, que ponitur ibi:
 
-> Ma ficca [gli occhi] a valle; Sed fige inferius oculos,
+> Ma ficca [gli occhi] a valle;\
+> Sed fige inferius oculos,
 
 ponitur in generali pena horum violentorum.
 
 In tertia, que incipit ibi:
 
-> Noi ci appressammo; Nos appropinquavimus,
+> Noi ci appressammo;\
+> Nos appropinquavimus,
 
 narrat auctor quomodo receptus fuit ab hiis qui erant ibi. In quarta, que ponitur ibi:
 
-> Ora ci movemmo co' la scorta fida; Iam movimus nos, etc.,
+> Ora ci movemmo co' la scorta fida;\
+> Iam movimus nos, etc.,
 
 ponit aliquos violentos famosos. Primo describit auctor passum, per quem debebant descendere in istum circulum violentorum. Et si capitulum precedens fuit difficile, istud est magis.
 

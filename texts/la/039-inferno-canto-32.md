@@ -44,13 +44,15 @@ beati sunt in maximo calore Spiritus Sancti, ita isti in maximo frigore livoroso
 
 In secunda, que incipit ibi:
 
-> Postquam ego aliquantulum circum vidi; Quando io ebbe,
+> Postquam ego aliquantulum circum vidi;\
+> Quando io ebbe,
 
 tractatur in speciali de prima specie proditorum, et nominat aliquos proditores contra suum sanguinem.
 
 In tertia, que incipit ibi:
 
-> Postea vidi ego mille; Poscia vid'io mille visi,
+> Postea vidi ego mille;\
+> Poscia vid'io mille visi,
 
 tractatur de secunda specie proditorum, qui suam patriam vel Commune prodiderunt.
 
@@ -530,7 +532,8 @@ O tu qui monstras, per tam bestiale signum, odium super illum quem tu comedis, d
 
 Severissimo sempre l'Alighieri sì ne'concetti e sì ne'modi di esprimerli ove si tratti del domma, non può non far maraviglia, che arrivato al fondo del suo Inferno, trovi quivi, invece di una fornace di ardentissimo fuoco,
 
-> . . . . . . . . . . . . . . . un lago che, per gelo Avea di vetro, e non d'acqua sembiante,
+> . . . . . . . . . . . . . . . un lago che, per gelo\
+> Avea di vetro, e non d'acqua sembiante,
 
 in cui,
 

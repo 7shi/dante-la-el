@@ -28,19 +28,22 @@ In isto quintodecimo capitulo, quod incipit: *Quanto, a termino hore tertie*, au
 
 In secunda parte, que incipit ibi:
 
-> Meus magister et ego; Lo mio maiestro e io,
+> Meus magister et ego;\
+> Lo mio maiestro e io,
 
 auctor declarat quoddam dubium positum in capitulo precedenti, et solvit quamdam dubitationem, que oritur de solutione dicti dubii.
 
 In tertia parte, que incipit ibi:
 
-> Quando ego volebam dicere; Quando io voleva dicere,
+> Quando ego volebam dicere;\
+> Quando io voleva dicere,
 
 auctor describit quamdam visionem, per quam potest haberi bona doctrina ad temperandum vitium ire.
 
 In quarta parte, que incipit ibi:
 
-> Quando anima mea; Quando l'anima mia,
+> Quando anima mea;\
+> Quando l'anima mia,
 
 ponit auctor interpretationem et causam visionis, et causam huius visionis facte.
 

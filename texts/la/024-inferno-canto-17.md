@@ -20,17 +20,20 @@ In decimoseptimo capitulo, quod incipit: *Ecce feram cum cauda acuta*, auctor de
 
 *Ecco la fiera con la coda*. *Ecce feram cum cauda acuta*: istud est decimumseptimum capitulum huius Inferni, in quo auctor vult describere fraudem per figuram unius feri animalis et complere materiam violentie, scilicet loqui de usuris; et demum intrabit circulum fraudulentie. Quod quidem capitulum dividitur in quatuor partes. In quarum prima auctor describit in generali istam feram. In secunda, que incipit ibi:
 
-> E quando a lei venuti semo; Et quando ad ipsam venimus,
+> E quando a lei venuti semo;\
+> Et quando ad ipsam venimus,
 
 auctor reflectit se retro ad tractandum de una alia specie violentie, de qua nondum dixerat in speciali.
 
 In tertia, que incipit ibi:
 
-> E io temendo; Et ego timendo,
+> E io temendo;\
+> Et ego timendo,
 
 describit quomodo super bestiam ascendit propter transire de circulo violentorum in istam aliam fossam profundam. In quarta, que ponitur ibi:
 
-> E disse: Gerion, movete; E dixit: Gerion, moveas te,
+> E disse: Gerion, movete;\
+> E dixit: Gerion, moveas te,
 
 describit transportationem, scilicet quomodo Gerion transportabat eos ad aliud fossum.
 

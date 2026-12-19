@@ -40,7 +40,8 @@ Movetur unum dubium hic tale. Illi pueri, qui moriebantur ante usum rationis, no
 
 In secunda parte, que incipit ibi:
 
-> Et scias quod a gradu inferiori; E sappi che del grado in giù,
+> Et scias quod a gradu inferiori;\
+> E sappi che del grado in giù,
 
 auctor describit gloriam et beatitudinem parvorum innocentium, et pertractat unum dubium subtile circa materiam illam.
 
@@ -54,7 +55,8 @@ auctor describit felicitatem et gloriam Beate Virginis Marie, que omnes excedit.
 
 In quarta parte, que incipit ibi:
 
-> Sed venias ammodo; Ma vieni omai,
+> Sed venias ammodo;\
+> Ma vieni omai,
 
 auctor describit aliquos spiritus illustres tam veteris quam novi Testamenti.
 

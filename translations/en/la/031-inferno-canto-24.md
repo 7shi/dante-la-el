@@ -14,15 +14,22 @@ In the twenty-fourth canto, which begins: *In that part of the younger year*, Vi
 
 *In that part of the youthful year*. *E'n quella parte del giovenecto anno*: this is the twenty-fourth canto of this *Inferno*, in which the author treats of the seventh species of fraud, namely of robbery, or theft; which canto is divided into four parts. In the first of which he describes the disposition of Virgil and their departure from the sixth bolgia. In the second, Virgil gives good counsel and good words to the author; which begins there:
 
-> Omai convien che tu [te] spoltre; Now it is altogether fitting that you shake off sloth [te spoltres].
+> Omai convien che tu [te] spoltre;\
+> Now it is altogether fitting that you shake off sloth [te spoltres].
 
 In the third, which begins there:
 
-Nui descendemmo; We descended, the punishment of robbers is set forth in general.
+> Nui descendemmo;\
+> We descended,
+
+the punishment of robbers is set forth in general.
 
 In the fourth, which begins there:
 
-Ed ecco ad un che; And behold, at one who was [there], the punishment of robbers is described in particular, by setting forth one modern spirit, namely Vanni Fucci of Pistoia. In the first part the author sets forth the disposition of Virgil through a certain comparison, which is such. In the month of the youthful year, namely in the month of January, sometimes hoarfrost descends, which is like snow and as it were the sister of snow; and in such a month the sun is in Aquarius, when the nights begin to grow shorter: yet the hoarfrost lasts but a little while, because, as the sun rises, the hoarfrost immediately melts. A poor peasant, who has nothing except some few sheep, seeing the earth and the countryside white, as though snow had fallen, strikes his thigh, and returns home sorrowful, not knowing what to do or what he ought to do. After a little while he goes back outside the house, and now sees the earth uncovered, because the hoarfrost has melted: he takes hope, seeing the world changed in aspect in a short space of time, and taking his staff, leads the little sheep outside to pasture. So Dante, seeing Virgil troubled, was dismayed, like the peasant seeing the hoarfrost. But afterward, when he saw him speaking to him and treating him so placably, he was comforted, like the peasant seeing that the world had changed its aspect, once the hoarfrost had melted.
+> Ed ecco ad un che;\
+> And behold, at one who was [there],
+
+the punishment of robbers is described in particular, by setting forth one modern spirit, namely Vanni Fucci of Pistoia. In the first part the author sets forth the disposition of Virgil through a certain comparison, which is such. In the month of the youthful year, namely in the month of January, sometimes hoarfrost descends, which is like snow and as it were the sister of snow; and in such a month the sun is in Aquarius, when the nights begin to grow shorter: yet the hoarfrost lasts but a little while, because, as the sun rises, the hoarfrost immediately melts. A poor peasant, who has nothing except some few sheep, seeing the earth and the countryside white, as though snow had fallen, strikes his thigh, and returns home sorrowful, not knowing what to do or what he ought to do. After a little while he goes back outside the house, and now sees the earth uncovered, because the hoarfrost has melted: he takes hope, seeing the world changed in aspect in a short space of time, and taking his staff, leads the little sheep outside to pasture. So Dante, seeing Virgil troubled, was dismayed, like the peasant seeing the hoarfrost. But afterward, when he saw him speaking to him and treating him so placably, he was comforted, like the peasant seeing that the world had changed its aspect, once the hoarfrost had melted.
 
 Here the author says: In that part of the youthful year. Here the author calls the youthful year the beginning of the month of January, in which January the sun is in Aquarius, in which the sun tempers its locks beneath Aquarius, and already the nights go toward midday, when the hoarfrost upon the earth copies, that is, exemplifies, the image of its white sister, namely snow: yet short-lived is the tempering of its pen, namely because the hoarfrost quickly melts. The peasant, whose *rauba*, that is, abundance of goods, fails, or whose provisions begin to fail, rises, namely from bed, very early in the morning, and looks out and sees the countryside, that is, the broad land, all turning white; wherefore he strikes his thigh, goes back into the house, and here and there pines, that is, laments within himself, like a sorrowful man who knows not what to do, that is, what he ought to do: afterward he goes back, that is, goes outside the house, and takes up hope again, seeing the world to have changed its aspect in a little hour, and grasps his crook, that is, his staff, and sends out, that is, leads outside the house, his little sheep to pasture. Thus did my master make me afraid, when I saw his brow so troubled; and just as quickly to the hurt, that is, to the trouble, came the salve, that is, quickly I took up good hope again. The author means to say that, just as the peasant is troubled on seeing the hoarfrost, yet afterward, when the hoarfrost has melted, rejoices; so my master, troubled on account of the lying words, or falsehoods, of Malacoda, was the cause of my being dismayed: yet immediately my master grew cheerful, and I took up good hope again and was glad. *The locks of the sun*: namely its rays. *A mezzodi*: toward midday, that is, toward the equinox. Hoarfrost is called the sister of white snow by reason of its matter, because it is the same, though somewhat finer; by reason of its form also, because both are white: yet hoarfrost lasts no longer, when the sun rises, than the trimming of a pen. It is a metaphorical way of speaking. Provisions fail the peasant when he has no straw, or hay, for his sheep. *Ringavagna*: that is, recovers. He saw the earth changed in aspect, because now it appeared green in the pastures, whereas before it appeared white because of the hoarfrost.
 
@@ -171,10 +178,11 @@ But at the same time he lets us know elsewhere that vainglory
 > That comes and goes, and He discolors it\
 > Through whom it springs green from the earth;
 
-and that\
-Worldly renown is nothing other than a breath\
-Of wind, which now blows hence and now blows thence,\
-And changes name because it changes quarter.
+and that
+
+> Worldly renown is nothing other than a breath\
+> Of wind, which now blows hence and now blows thence,\
+> And changes name because it changes quarter.
 
 To act, then, in correspondence with the aptitudes which God has bestowed upon us, and according to the ends of His infinite wisdom; and in acting to contribute to the work of civilization, begun in Eden, then vitiated and entangled by the first fault and its consequences, yet not extinguished, nor hindered from somehow going forward; restored at last in Christ and by Christ, so that it may attain the completion assigned to it here below; and thus acting, to look to nothing save the work itself and the wisdom of the Creator who ordained it, forgetful of ourselves, who shall have our reward on high where it is destined to receive its full completion, being transformed—pardon the impropriety of the phrase—into the celestial civilization, or rather into the blessed kingdom of God; this is true virtue, this is the true glory that dies no more, and that shines even here below, making our name eternal therein; and all the more so the more we shall have forgotten ourselves, and shall have looked only to that work and to our duty to contribute to it according to the intentions of the Creator and the impulses which He has given us thereto.
 

@@ -14,15 +14,24 @@ In this nineteenth canto, which begins: *Before me appeared the image with open 
 
 In the second, which begins there:
 
-Then I, drawing near; Ond'io appresso, the author proposes to this eagle a difficult question concerning divine justice.
+> Then I, drawing near;\
+> Ond'io appresso,
+
+the author proposes to this eagle a difficult question concerning divine justice.
 
 In the third part, which begins there:
 
-Afterward he who turns began; Poi comenzò colui che volve, the aforesaid eagle solves the question proposed to it by the author.
+> Afterward he who turns began;\
+> Poi comenzò colui che volve,
+
+the aforesaid eagle solves the question proposed to it by the author.
 
 In the fourth part, which begins there:
 
-It began again: to this kingdom; Esso ricomenciò a questo regno, this sign of the eagle reproves Christian kings, who hold themselves in opposition to divine justice, and are nearly all enemies of justice.
+> It began again: to this kingdom;\
+> Esso ricomenciò a questo regno,
+
+this sign of the eagle reproves Christian kings, who hold themselves in opposition to divine justice, and are nearly all enemies of justice.
 
 In the first part, therefore, the author follows his custom, namely the continuation of what has been said with what is to be said. He says that the aforesaid eagle stood with open wings. It must be noted here, as was said above, that these souls of kings and illustrious lords, which thus came together here in this planet of Jupiter, did so in such a way among themselves that they wove together an eagle. Imagine a mosaic work, when on a church pavement, or on a wall, out of tiny colored, gilded, or silvered stones, a figure of a man or of some animal is made—just as at Rome there are many such works, as in the atrium of Saint Peter's of Rome there is that little boat of Peter above the door of the atrium, and as at Venice in Saint Mark's, and also elsewhere. So it is imagined here. By those souls of kings an eagle is woven and constructed, having a neck, beak, wings, and the other members of an eagle, and that eagle speaks to the author as one bird, as one animal, although that eagle is many souls. And that eagle spoke using these terms, "I" and "Mine," although in its meaning "We" and "Ours" were understood: because, inasmuch as those souls wove together one eagle, that eagle speaks as one animal, hence "I" and "Mine"; but inasmuch as there are a thousand and more souls there, "We" and "Ours" are understood. Now, therefore, the author wishes to say that this eagle stood with open wings, and enjoyed fruition, and in that fruition all the souls interwoven—that is, woven together—there became joyful. Each of those souls in that eagle appeared like a little ruby (which is a precious stone of a most beautiful fiery color, tending as it were toward redness) when a ray of the sun strikes upon it, for then it appears exceedingly beautiful. Note that these two verbs in the infinitive mood, *to enjoy* [*fruor*] and *to use* [*utor*], and likewise in all other moods and tenses, differ from one another among theologians; for theologians use this term *to enjoy* [*frui*] only for eternal and immense things, such as the Deity and the divine Persons, and in no way for other things. Hence theologians rightly say: "We enjoy God, the Deity, the divine Persons—the Father, and the Son, and the Holy Spirit"—and in no way things other than these. Because *to enjoy* is to cleave in love to something for its own sake and not for the sake of another, and thus by cleaving to God alone; whereas *to use* is to cleave in love to something not solely for its own sake, but for the sake of another. So Blessed Augustine holds, and other Doctors hold. Master Peter Lombard treats this matter in the first book of his *Sentences*, in the first distinction. Whoever should enjoy any created thing, it would be called not fruition, but abuse. The text therefore says: Before me appeared with open wings the fair image, which in sweet *Frui*—that is, fruition—made joyful the souls interwoven, that is, woven together.
 

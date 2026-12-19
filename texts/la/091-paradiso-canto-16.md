@@ -28,13 +28,22 @@ In isto sextodecimo capitulo, quod incipit: *O pauca nostra nobilitas sanguinis*
 
 In secunda parte, que incipit ibi:
 
-Sicut vivificatur ad spirationem ventorum; Come s'aviva a lo spirare de'venti, idem spiritus narrat auctori qualitatem sue civitatis, que erat tempore suo.
+> Sicut vivificatur ad spirationem ventorum;\
+> Come s'aviva a lo spirare de'venti,
+
+idem spiritus narrat auctori qualitatem sue civitatis, que erat tempore suo.
 
 In tertia parte, que incipit ibi:
 
-Si tu respicis Lunim et Urbisaliam; Si tu riguardi Luni et Urbisaglia, ille idem spiritus recitat multas familias civitatis Florentie. In quarta parte, que incipit:
+> Si tu respicis Lunim et Urbisaliam;\
+> Si tu riguardi Luni et Urbisaglia,
 
-Sed bene conveniebat illi; Ma conveniasi a quella petra, dictus spiritus concludit quod divisiones et partialitates civitatis Florentine, dicebant cuidam ydolo Martis, quod Florentini ante Christianismum adorabant.
+ille idem spiritus recitat multas familias civitatis Florentie. In quarta parte, que incipit:
+
+> Sed bene conveniebat illi;\
+> Ma conveniasi a quella petra,
+
+dictus spiritus concludit quod divisiones et partialitates civitatis Florentine, dicebant cuidam ydolo Martis, quod Florentini ante Christianismum adorabant.
 
 Circa primam partem dico, quod auctor introducit Cacciaguidam ad ostendendum auctori genealogiam antiquorum suorum; primo tamen, more suo solito, continuat dicta dicendis. Si bene perpenditur, dictus spiritus ostendit Danti suam stirpem fuisse nobilem et generosam, unde auctor ex hoc gloriatus est, imo vanagloriatus; et ideo dicit bene et notabiliter, corrigendo se et alios, qui gloriantur de nobilitate sanguinis. Narrans quod talis nobilitas est pro maiori parte vanitas (et dicit vere, si videro aliquem gloriantem de sua nobilitate, sive sanguine) quasi nunquam audebat reprehendere eum, quia in celo, ubi neminem contingit peccare, ipse auctor de suo sanguine gloriatus est; et ideo non est mirum, si in terra, ubi est facultas peccandi, imo continuatio peccatorum, quis gloriatur. Nobilitas sanguinis non est virtus, ut probat Aristotiles in sua Rethorica, licet honorificum sit habere progenitores, et habuisse, probos, virtuosos et strenuos; et forte, large loquendo, huiusmodi nobilitas est una pars felicitatis, practice saltem est unum de ornamentis felicitatis.
 

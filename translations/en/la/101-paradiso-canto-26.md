@@ -16,13 +16,22 @@ In this twenty-sixth canto, which begins: *While I was in doubt because of my ex
 
 In the second part, which begins there:
 
-And I heard through human intellect; E io odii per intelletto humano, the aforesaid Evangelist makes a demand of the author concerning Charity. In the third part, which begins there:
+> And I heard through human intellect;\
+> E io odii per intelletto humano,
 
-And just as at a sharp light; E come al lume acuto, the author introduces the fourth spirit, namely the spirit of Adam, the first created man, to whom the author himself proposes certain questions.
+the aforesaid Evangelist makes a demand of the author concerning Charity. In the third part, which begins there:
+
+> And just as at a sharp light;\
+> E come al lume acuto,
+
+the author introduces the fourth spirit, namely the spirit of Adam, the first created man, to whom the author himself proposes certain questions.
 
 In the fourth part, which begins there:
 
-O my son, not the tasting of the tree; O figliuol mio, non il gustar del ligno, Adam resolves the questions proposed to him in the third part above. Charity is figured in John the Evangelist; both because he was most greatly beloved by Christ, and he himself greatly loved Christ, as sufficiently appears in the Gospel, in the last chapter of John: This is that disciple whom Jesus loved; and also because John treated much and wrote many things concerning Charity both in his Gospel and in his canonical Epistle, as is clear to one who looks carefully.
+> O my son, not the tasting of the tree;\
+> O figliuol mio, non il gustar del ligno,
+
+Adam resolves the questions proposed to him in the third part above. Charity is figured in John the Evangelist; both because he was most greatly beloved by Christ, and he himself greatly loved Christ, as sufficiently appears in the Gospel, in the last chapter of John: This is that disciple whom Jesus loved; and also because John treated much and wrote many things concerning Charity both in his Gospel and in his canonical Epistle, as is clear to one who looks carefully.
 
 Continuing therefore the things said in the preceding canto to the things to be said in this one, the author shows how he was in doubt whether he had lost his visual power because of gazing upon the holy spirit of John the Evangelist, and how while he was thus in doubt Saint John persuaded him that he should not lose time, but until the power of seeing should be restored to him he should occupy himself in some good exercise. Therefore Saint John said to the author: Begin and tell where your will ultimately terminates in its volitions, that is, what you love above all things, and consider that you have not lost the power of seeing, but it has withdrawn somewhat from you, yet will soon return. Responding to whom, Saint John, the author said that his will ultimately terminated in God and that he loved him above all things. And again Saint John, who had foretold to him how he would recover his vision, again wished the author to proceed further and said: It is fitting that you sift your words yet more clearly; that is, it is fitting that you tell what those things are that have induced you to love God above all things. Responding to whom, the author said that both philosophical sayings and the authority of Sacred Scripture and the sayings of the Saints kindled his love to love God. For natural philosophy shows that God is the first mover, the first cause, the supreme single principle, as is clear at the end of the eighth book of the *Physics*, and at the end of the tenth book of the *Metaphysics*; and thus it is concluded philosophically and naturally that God is the supreme good. Moral philosophy shows how the good, as good, is lovable; because the good, or the apparent good, is the object of our will, as Aristotle says at the beginning of the first book of the *Ethics*: therefore the supreme good is supremely lovable and to be loved. The authorities of Sacred Scripture declare the same, as in Exodus, in the thirty-third chapter, where to Moses asking of God that he show him his face, God said: Come, I will show you all good, which God is. This also you, O Saint John, said the author, show me in your Gospel, where, proclaiming most loftily, you unlocked the arcane and hidden mystery above all who have spoken of profound things. Now to the text.
 

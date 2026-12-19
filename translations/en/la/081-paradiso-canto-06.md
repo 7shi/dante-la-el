@@ -16,17 +16,20 @@ Troy, which was situated at the extremity of Europe; some victories were won by 
 
 In the second part, which begins there:
 
-> Now to the first question; Or qui alla question prima,
+> Now to the first question;\
+> Or qui alla question prima,
 
 the aforesaid spirit briefly runs through and touches upon the wondrous deeds and achievements wrought under the standard of the imperial eagle.
 
 In the third part, which begins there:
 
-> Henceforth you can judge; Ormai poi iudicare,
+> Henceforth you can judge;\
+> Ormai poi iudicare,
 
 he reproves those who act against the aforesaid standard, both Guelfs and Ghibellines, and he argues and speaks wisely. In the fourth part, which begins there:
 
-> And within this present pearl; E dentro alla presente margherita,
+> And within this present pearl;\
+> E dentro alla presente margherita,
 
 this Justinian describes a modern shade, who is blessed in the aforesaid sphere of Mercury.
 

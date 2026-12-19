@@ -14,17 +14,20 @@ In the seventeenth canto, which begins: *Behold the beast with the sharp tail*, 
 
 *Ecco la fiera con la coda*. *Behold the beast with the sharp tail*: this is the seventeenth canto of this *Inferno*, in which the author wishes to describe fraud through the figure of a fierce animal and to complete the subject of violence, namely to speak of usury; and finally he will enter the circle of fraudulence. This canto is divided into four parts. In the first of these the author describes this beast in general. In the second, which begins there:
 
-> E quando a lei venuti semo; And when we came to it,
+> E quando a lei venuti semo;\
+> And when we came to it,
 
 the author turns back to treat of another species of violence, of which he had not yet spoken in particular.
 
 In the third, which begins there:
 
-> E io temendo; And I, fearing,
+> E io temendo;\
+> And I, fearing,
 
 he describes how he mounted upon the beast in order to cross from the circle of the violent into that other deep pit. In the fourth, which is placed there:
 
-> E disse: Gerion, movete; And he said: Geryon, move yourself,
+> E disse: Gerion, movete;\
+> And he said: Geryon, move yourself,
 
 he describes the transport, namely how Geryon carried them across to the other pit.
 

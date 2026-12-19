@@ -30,7 +30,8 @@ Octavum capitulum, in quo sequitur materiam penarum, de quibus tetigit in fine p
 
 In secunda, que incipit ibi:
 
-> Mentre noi correvam; Dum nos currebamus,
+> Mentre noi correvam;\
+> Dum nos currebamus,
 
 fit mentio de uno spiritu moderno, qui fuit summe superbus.
 
@@ -42,7 +43,8 @@ In tertia, que incipit ibi:
 
 ponuntur signa, per que mostratur sibi civitas Inferni. In quarta, que incipit ibi:
 
-> Io vidi più di mille; Ego vidi plus quam mille,
+> Io vidi più di mille;\
+> Ego vidi plus quam mille,
 
 describitur magna resistentia facta sibi auctori et duci suo, ne intrarent civitatem. Primo notandum est, antequam descendatur ad litteram, quod istud capitulum, licet sit de materia bassa, idest vili, est tamen artificiosum.
 

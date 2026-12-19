@@ -30,17 +30,22 @@ non recte volve[re]tur, porta non aperiretur. Has, scilicet claves, a Petro tene
 
 *La concubina de Titone antiquo*. *Concubina Titonis antiqui*: hoc est nonum capitulum huius Purgatorii, in quo auctor, ex quo in octo capitulis precedentibus tractavit de Antipurgatorio, in quo sunt religati negligentes, qui tardaverunt penitere suorum peccatorum usque ad mortem, ponendo quinque species negligentie, incipit tractare de Purgatorio vero: et dividitur istud capitulum in quatuor partes. In quarum prima auctor ponit suum mirabile sompnium.
 
-> In secunda, que incipit ibi; Non aliter Achilles; Non altramente Achille,
+In secunda, que incipit ibi;
+
+> Non aliter Achilles;\
+> Non altramente Achille,
 
 ponitur expositio sompnii.
 
 In tertia parte, que incipit ibi:
 
-> Lector, tu vides bene; Lettor, tu vedi bene,
+> Lector, tu vides bene;\
+> Lettor, tu vedi bene,
 
 ponit portam et ianitorem, sive portanarium Purgatorii. In quarta parte, que incipit ibi:
 
-> Cinis, sive terra; Cinere, o terra,
+> Cinis, sive terra;\
+> Cinere, o terra,
 
 ponit auctor quomodo intravit Purgatorium, et quomodo fuit introductus a ianitore.
 

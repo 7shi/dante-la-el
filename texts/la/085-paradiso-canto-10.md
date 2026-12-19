@@ -28,19 +28,22 @@ In isto decimo capitulo, quod incipit: *Intuendo, seu respiciendo, in suum filiu
 
 In secunda parte, que incipit ibi:
 
-> Minister maior nature; Lo ministro maior de la natura,
+> Minister maior nature;\
+> Lo ministro maior de la natura,
 
 auctor describit ascensum suum in speram solis.
 
 In tertia parte, que incipit ibi:
 
-> Et Beatrix incepit: Regratiare; Et Beatrice commenzò: Rengratia,
+> Et Beatrix incepit: Regratiare;\
+> Et Beatrice commenzò: Rengratia,
 
 auctor edocetur a Beatrice, ut regratietur Deo, qui eum conduxerat ad speram solis.
 
 In quarta parte, que incipit ibi:
 
-> Et intra unum sensi; Ed entro all'un sentii,
+> Et intra unum sensi;\
+> Ed entro all'un sentii,
 
 describitur unus spiritus singularis modernus, magne excellentie, qui indicat se et suos sotios in illa spera. Quantum ad primam partem auctor, ut possit pervenire ad materiam quam intendit, primo premictit dispositionem celi, quod de istis ternariis oportet habere bonam considerationem, quia in eis tangitur pulcherrima materia et subtilis theologia et bona astrologia. Dicit igitur auctor: Deus, qui est trinus et unus, per suam potentiam, sapientiam et amorem, dedit ordinem naturalibus rebus debitum et creaturis cunctis, per quem omnia conservantur, et sine eo nihil posset stare. Primus et ineffabilis valor; idest, prima persona in divinis, qui est fons et fontale principium omnis productionis, idest Pater omnipotens; valor, cui attribuitur immensa potentia, sicut attribuitur sapientia Filio et amor Spiritui Sancto; respiciendo in Filium suum, quem eternaliter producit gignitive, cum Amore, idest Spiritu Sancto, quem Pater et Filius producunt spirative, equaliter, omnem ordinem, qui comprehendi potest vel mente vel loco, produxit. Nemo posset illum ordinem clare intueri, sine participatione virtutis illius divine; vel sic, quod creature non possent diu durare nec stare sine participatione illius divinitatis. Nos videmus tot contraria, sicut sunt ignis, aqua, aier, terra, que simul conservantur; et hoc non posset esse, nisi esset aliquod primum principium, quod illa teneret et conservaret invicem. Et invitat auctor ex hiis auditorem ad contemplandum speras celestes et maxime circa zodiacum circulum. Pro quo notandum, quod nona spera movetur ab oriente in occidentem motu diurno: alie vero spere omnes moventur motu proprio ab occidente in orientem; motu vero raptus, quo rapit eas primum mobile, moventur etiam motu diurno. Sed in firmamento ponitur circulus zodiacus, in quo sunt duodecim signa; et ibi sunt duo motus, scilicet diurnus et motus proprius firmamenti. Nota quod circulus zodiacus stat in spera obliquus; et pars superior, in qua est Cancri signum, tendit versus polum Arthicum; pars inferior nobis, in qua est Capricornus, tendet versus polum Antarthicum. Declinat autem zodiacus a tropico Cancri usque
 

@@ -14,15 +14,24 @@ In this thirty-third canto, which begins: *His mouth he lifted from the fierce r
 
 *La bocca sollevò dal fiero pasto*. *He lifted his mouth from the fierce meal*: this is the thirty-third canto of this *Inferno*, in which the author connects what has been said with what is to be said, and especially the history of those two aforenamed persons, namely Archbishop Ruggieri and Count Ugolino of Pisa, and treats of the third species of traitors and their punishment. Now this canto is divided into four parts. In the first of which he connects what has been said with what is to be said. In the second part, which begins there.
 
-Ay Pisa, vituperio; Ah Pisa, reproach, he cries out against the city of Pisa, setting forth and treating of the third species of traitors, who betrayed their friends and kinsmen at their own table.
+> Ay Pisa, vituperio;\
+> Ah Pisa, reproach,
+
+he cries out against the city of Pisa, setting forth and treating of the third species of traitors, who betrayed their friends and kinsmen at their own table.
 
 In the third part, which begins there:
 
-Innocenti faceano l'età novella; Their tender age made them innocent, he makes mention of two modern spirits, each of whom committed treason of the third species.
+> Innocenti faceano l'età novella;\
+> Their tender age made them innocent,
+
+he makes mention of two modern spirits, each of whom committed treason of the third species.
 
 In the fourth, which begins there:
 
-E un de'tristi della fredda costa, And one of the wretches, he treats of two other spirits, altogether like the aforesaid, who betrayed their kinsmen and their benefactors. As to the first part, the author connects what has been said with what is to be said: for at the end of the preceding canto he exhorted him who was gnawing the brain of the other to speak with him and relate the cause of such great hatred, etc. Then that one, namely Count Ugolino, ceased from such gnawing and lifted his mouth from so fierce and cruel a repast, because it is fierce and cruel to eat raw human flesh.
+> E un de'tristi della fredda costa,\
+> And one of the wretches,
+
+he treats of two other spirits, altogether like the aforesaid, who betrayed their kinsmen and their benefactors. As to the first part, the author connects what has been said with what is to be said: for at the end of the preceding canto he exhorted him who was gnawing the brain of the other to speak with him and relate the cause of such great hatred, etc. Then that one, namely Count Ugolino, ceased from such gnawing and lifted his mouth from so fierce and cruel a repast, because it is fierce and cruel to eat raw human flesh.
 
 *La bocca sollevò*, his mouth, that sinner lifted from the fierce—that is, cruel—repast, wiping (*forbendo*, or *forbiendo*) it—feminine *illam*, or else neuter *illud*—upon the hair of the head, that is, of the archbishop, which he had destroyed behind, namely, had laid waste by biting.
 
@@ -179,25 +188,62 @@ Ah, Genoese, men estranged from every custom and full of all malice, why are you
 
 We are with the Poet in the vast ice-pit, which he found as the lowest stratum of his *Inferno*, and in which thousands of traitors are fixed in icy jelly that makes their teeth chatter: traitors to kinsmen, traitors to their country, traitors to friends who had done them kindnesses, traitors to civil and ecclesiastical authorities; each punished in that degree of intensity which corresponds to the treachery committed: the greatest, among the last, gripped in the mouth of Satan, who fiercely crunches them; and the most infamous of all, the blackest soul that ever appeared upon earth, Judas Iscariot, with his legs outside kicking in pain, and his head inside near the heart of the hybrid spirit that had entered into him at the moment of the crime.
 
-But amid this throng of traitors, the soul is moved to pity at an unexpected scene: a terrible scene, if ever another could be; yet at the same time of such deep emotion that it is impossible for you to restrain your tears. It is the scene of Count Ugolino and his sons destroyed by hunger. For, if it makes you shudder to see that wretch fastened with his teeth to the head of Archbishop Ruggieri, There where the brain joins with the nape; and then raise his mouth from the fierce repast, . . . . . . . wiping it on the hair of the head which he had laid waste behind; and if at last the words he turns to the Poet wring your heart still more, . . . . . you will have me renew desperate grief which presses upon my heart, even in thinking of it, before I speak thereof; all the rest is a drama of pity, which will never be equaled by any other, on account of the part that domestic affections have in it, and the innocence of the unhappy man's sons put to so cruel a death.
+But amid this throng of traitors, the soul is moved to pity at an unexpected scene: a terrible scene, if ever another could be; yet at the same time of such deep emotion that it is impossible for you to restrain your tears. It is the scene of Count Ugolino and his sons destroyed by hunger. For, if it makes you shudder to see that wretch fastened with his teeth to the head of Archbishop Ruggieri
+
+> There where the brain joins with the nape;
+
+and then
+
+> raise his mouth from the fierce repast,\
+> . . . . . . . wiping it on the hair\
+> of the head which he had laid waste behind;
+
+and if at last the words he turns to the Poet wring your heart still more,
+
+> . . . . . you will have me renew\
+> desperate grief which presses upon my heart,\
+> even in thinking of it, before I speak thereof;
+
+all the rest is a drama of pity, which will never be equaled by any other, on account of the part that domestic affections have in it, and the innocence of the unhappy man's sons put to so cruel a death.
 
 This place, assigned to such a scene by the Poet, is of most wondrous effect, because it renders all the darker the picture which he gives us before and afterward of the traitors: whose crime, as one that proceeds almost solely from intellect and from a perverted will, does not touch the sensibility of the heart at all, but is a pride that wounds and repels; and that ice, which grips and sears them, is the very punishment that corresponds to it. To the motive of every other misdeed some seduction may be joined, which touches our sensitive part, so easily moved; to treachery, no: it is nothing but a calculated machination of cruel malice for the satanic pleasure of the ruin to which it will drag either kinsmen, or friends, or country, or any virtue, at which the traitor grieves and whose annihilation he wills.
 
-Hence, once the Poet had seen . . . . . before him and beneath his feet *the* lake which through frost had the semblance of glass, and not of water, he shows a certain grim satisfaction in describing the manner in which the traitors are immersed and gripped therein:
+Hence, once the Poet had seen
 
-> And as the frog stands croaking with its muzzle out of the water, when the peasant woman often dreams of gleaning, livid, up to where shame appears, were the sorrowful shades in the ice, chattering their teeth in the note of a stork.
+> . . . . . before him\
+> and beneath his feet *the* lake which through frost\
+> had the semblance of glass, and not of water,
 
-> Each held its face turned downward; by the mouth the cold, and by the eyes the sad heart, procures testimony among them.
+he shows a certain grim satisfaction in describing the manner in which the traitors are immersed and gripped therein:
 
-Which satisfaction you would say increased in him, once he had found two joined together. Of whom having asked who they were—Tell me, you who so press your breasts together, said I: Who are you? . . . . .
+> And as the frog stands croaking\
+> with its muzzle out of the water, when\
+> the peasant woman often dreams of gleaning,\
+> livid, up to where shame appears,\
+> were the sorrowful shades in the ice,\
+> chattering their teeth in the note of a stork.
+
+> Each held its face turned downward;\
+> by the mouth the cold, and by the eyes the sad heart,\
+> procures testimony among them.
+
+Which satisfaction you would say increased in him, once he had found two joined together. Of whom having asked who they were,
+
+> Tell me, you who so press your breasts together,\
+> said I: Who are you? . . . . .
 
 straightway he portrays them so vividly to the life that it seems to us we have them before us and behold them in their cruel torment:
 
-> And after they had lifted their faces toward me, their eyes, which before were moist only within, dripped down over their lips; and the frost bound the tears between them, and locked them shut again.
+> And after they had lifted their faces toward me,\
+> their eyes, which before were moist only within,\
+> dripped down over their lips; and the frost bound\
+> the tears between them, and locked them shut again.
 
 Finally, here must be recalled the fierce words which the Poet answered to one of them, Bocca, whose shame he swore to renew as soon as he had made his return upon earth:
 
-> Now, said I, I will not have you speak any more, wicked traitor; for to your shame I will carry true tidings of you.
+> Now, said I, I will not have you speak any more,\
+> wicked traitor; for to your shame\
+> I will carry true tidings of you.
 
 In short, one feels that his soul is deeply indignant against such villains. Nor, indeed, will there ever be—except apostate men who have renounced the entire civilization created by Christianity—anyone who dares to attempt their social rehabilitation; as a few years ago a novelist dared to do for the most infamous of them, in writing a book purporting to be a history of Christ—we mean Ernest Renan.
 

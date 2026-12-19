@@ -16,19 +16,22 @@ In this twenty-third canto, which begins: *While my eyes through the leaves*, et
 
 In the second part, which begins there:
 
-> Already I was wondering; Già era in admirar,
+> Already I was wondering;\
+> Già era in admirar,
 
 the author introduces one spirit in particular deeply involved in the vice of gluttony.
 
 In the third part, which begins there:
 
-> Ah! brother, now do so that no longer; De! frate, or fa',
+> Ah! brother, now do so that no longer;\
+> De! frate, or fa',
 
 he raises a question to this spirit.
 
 In the fourth, which begins there:
 
-> And I: Forese, from that day; E io a lui: Forese, da quel dì,
+> And I: Forese, from that day;\
+> E io a lui: Forese, da quel dì,
 
 the author discloses and makes known himself and his guides, namely Virgil and Statius.
 
@@ -174,20 +177,28 @@ Virgil is this one, who speaks thus to me. And I pointed to him with my finger. 
 
 Two things especially have always arrested our attention in this canto: the piety with which Dante lets us know that he wept for his friend Forese when he died, and which he now feels no less keenly toward him; and the dear figure of Nella, so good, so compassionate, and so faithful to the love of her beloved husband even after having lost him, that not only did she never lay aside the loving thought of him, but with continual prayers and fervent sighs she has brought him nearer to heaven. The Poet, having chanced upon his friend, all disfigured by the pains he was suffering, and entreated by him not to abhor him for that disfigurement, all moved answers him:
 
-> Your face, which I wept over once when dead, gives me now no lesser grief for weeping.
+> Your face, which I wept over once when dead,\
+> gives me now no lesser grief for weeping.
 
 Behold for believers the perpetuity of the affections, which, beginning upon this earth, are not broken by death, nor is their mutual communication arrested thereby; nay, in that momentary separation they are strengthened all the more: in the former through the faith and piety that makes them compassionate toward those already departed; in the latter through that pure love, as Catherine of Genoa calls it, with which they already blaze in Purgatory, swiftly advancing toward the supreme good, where stands the fulfillment of our life, and where therefore one day we shall all rejoin one another in an ineffable embrace, made, in spirit and body, one immense celestial society. Dear doctrine, whereby those who are already on the other side receive the suffrage of our love, and their trial is thereby alleviated and shortened, and which to us who still remain is of immense comfort for the blessings that it draws down upon us and the assurance that it gives us of seeing one another again, all together, in heaven.
 
-And then Nella, so dear and so beloved to God, for having, with her devout prayers and with sighs, made her dear husband ascend on high from the hillside where without her suffrages he would still have remained waiting long; this figure gives us the type of the truly Christian woman of old, and such as we would fain believe the greater part of Florentine women still were in the days of the Poet, although he so harshly scourges certain loose manners, which alas in some of them seem to have gone so far as to outrage public Christian modesty. This subject, of the woman of Florence, and more properly of the woman of the first centuries of that Commune, has been treated with noble wisdom and full knowledge of the historical particulars relating thereto by the illustrious Professor and our dear friend Isidoro Del Lungo (*La donna fiorentina nei primi secoli del Comune*, Florence, 1887), and upon it a fair light is likewise cast by that precious book, *Le lettere di una gentildonna fiorentina del secolo XV a' suoi figliuoli*, published (Florence, Sansoni, 1877) by our other friend, Cesare Guasti, whose most sorrowful loss Italy has not yet ceased to mourn. Returning to Nella, besides her tender piety toward her beloved departed companion, in the devout prayers and in the sighs with which she hastened his ascent to heaven, we have always admired, and even more especially, the resolve that she kept to remain in her widowhood, although still in the flower of life: "Young enough she maintained her widowhood, doing many good works for the soul of her husband." For this was the sign of a full, noble, and Christianly whole love, like that of the heroines of the first three centuries of Christianity, and which brings to our mind the memorable words that Tertullian addressed to a widow of his time who had let herself be tempted by a second husband, alluding precisely to the state in which the first perchance found himself in Purgatory.
+And then Nella, so dear and so beloved to God, for having,
+
+> with her devout prayers and with sighs,
+
+made her dear husband ascend on high from the hillside where without her suffrages he would still have remained waiting long; this figure gives us the type of the truly Christian woman of old, and such as we would fain believe the greater part of Florentine women still were in the days of the Poet, although he so harshly scourges certain loose manners, which alas in some of them seem to have gone so far as to outrage public Christian modesty. This subject, of the woman of Florence, and more properly of the woman of the first centuries of that Commune, has been treated with noble wisdom and full knowledge of the historical particulars relating thereto by the illustrious Professor and our dear friend Isidoro Del Lungo (*La donna fiorentina nei primi secoli del Comune*, Florence, 1887), and upon it a fair light is likewise cast by that precious book, *Le lettere di una gentildonna fiorentina del secolo XV a' suoi figliuoli*, published (Florence, Sansoni, 1877) by our other friend, Cesare Guasti, whose most sorrowful loss Italy has not yet ceased to mourn. Returning to Nella, besides her tender piety toward her beloved departed companion, in the devout prayers and in the sighs with which she hastened his ascent to heaven, we have always admired, and even more especially, the resolve that she kept to remain in her widowhood, although still in the flower of life: "Young enough she maintained her widowhood, doing many good works for the soul of her husband." For this was the sign of a full, noble, and Christianly whole love, like that of the heroines of the first three centuries of Christianity, and which brings to our mind the memorable words that Tertullian addressed to a widow of his time who had let herself be tempted by a second husband, alluding precisely to the state in which the first perchance found himself in Purgatory.
 
 "Tell me, my sister (he wrote to her): were you at peace with your husband, or at variance, when he left this life? If at variance, you are bound to restore him now more than ever to your love, compensating him for the bitternesses that he endured for you, and reflecting that you have a common cause with him before the divine tribunal. If, on the other hand, when he passed away, you were at peace with him, then you are bound to preserve for him the affection that you bore him, and by which you are now more than ever requited by him, and no other thought should occupy you save that of praying for him and asking the divine goodness that he may be in a place of refreshment and comfort, and have part in the first resurrection—that is, be assured, once he shall have satisfied offended justice, of being admitted to glory. And take good heed, that if you behave otherwise, all would reckon you a woman who repudiated the companion of her life, and all the more unjustly and unworthily, inasmuch as he did not deserve so cruel an abandonment!" (*Bk. On Monogamy*, ch. X).
 
 This canto of the Poet, precisely because of such thoughts as it contains, has always seemed to us exceedingly beautiful and most moving: and he himself hints that he felt delight in the matter that he treated therein, saying:
 
-> I turned my gaze and my step no less swiftly after the sages, who spoke in such wise that they made the going of no cost to me.
+> I turned my gaze and my step no less swiftly\
+> after the sages, who spoke in such wise\
+> that they made the going of no cost to me.
 
 > And behold, weeping and singing were heard:
 
-*Labia mea Domine*, in such a way that it brought forth delight and grief.
+> *Labia mea Domine*, in such a way\
+> that it brought forth delight and grief.
 
 Such a sentiment of love and of piety always awakens in believers at the remembrance of Purgatory!

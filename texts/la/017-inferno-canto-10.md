@@ -30,23 +30,27 @@ In decimo capitulo, quod incipit: *Iam, vel nunc, itur per unum secretum callem*
 
 In secunda que incipit ibi:
 
-> Allora surse; Tunc surrexit,
+> Allora surse;\
+> Tunc surrexit,
 
 ponitur alius spiritus modernus, qui similiter fuit de illa secta.
 
 In tertia que incipit ibi:
 
-> Quillo altro magnanimo; Sed ille alter magnanimus,
+> Quillo altro magnanimo;\
+> Sed ille alter magnanimus,
 
 reddit auctor ad loquendum cum primo spiritu, et ad finiendum unam materiam quam inceperat tractare.
 
 In quarta que incipit ibi:
 
-> De, si ripose; Si pauset unquam semen vestrum,
+> De, si ripose;\
+> Si pauset unquam semen vestrum,
 
 incidenter movet unam questionem predicto spiritui. In quinta que incipit ibi:
 
-> Già el maiestro mio; Et iam magister meus me revocabat, [etc.]
+> Già el maiestro mio;\
+> Et iam magister meus me revocabat, [etc.]
 
 Quantum ad primam partem dicit: Iam per unum strictum callem ibat inter murum terre et martyria, idest loca martyriorum, meus magister, et ego post, idest ipsum. Quia in capitulo precedenti facta fuit descriptio pene hereticorum in generali, et nulla facta fuit expressio particularis: ideo petit a Virgilio, captando benevolentiam ab eo, de aliqua specie in particulari.
 

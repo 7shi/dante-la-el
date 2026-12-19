@@ -32,13 +32,24 @@ Dra[ga]gnatium, Ciriaccum sannutum, Graffiacanem, Farfarellum et Rubican[t]em pa
 
 In secunda, que incipit ibi:
 
-Mentre laggiù fixamente; Dum illic infra, describit unum demonem, qui portat unum spiritum modernum, multum involutum in hoc vitio baractarie.
+> Mentre laggiù fixamente;\
+> Dum illic infra,
 
-In tertia, que incipit ibi; Lo buono maiestro; Bonus magister, ostenditur quomodo Virgilius et ipse appulerunt ad istos tormentatores sine offensione.
+describit unum demonem, qui portat unum spiritum modernum, multum involutum in hoc vitio baractarie.
+
+In tertia, que incipit ibi;
+
+> Lo buono maiestro;\
+> Bonus magister,
+
+ostenditur quomodo Virgilius et ipse appulerunt ad istos tormentatores sine offensione.
 
 In quarta, que incipit ibi:
 
-Poi disse a noi; Postea dixit nobis, dicit auctor, quomodo fuit data eis scorta unus dux, qui conduceret ipsos per istam bolgiam.
+> Poi disse a noi;\
+> Postea dixit nobis,
+
+dicit auctor, quomodo fuit data eis scorta unus dux, qui conduceret ipsos per istam bolgiam.
 
 Primo igitur auctor, continuando dicta dicendis, dicit: *Cosi*, sic, de ponte in pontem euntes scilicet, aliud loquendo, quod mea Comedia cantare non curat, venimus et tenebamus culmen, scilicet pontis, quando [etc.]. *Comedia*: sic vocavit auctor librum istum. Quoniam multa veniebant ad mentem auctoris circa materiam pretactam, scilicet quia trahebatur ab ista alia materia, non curavit plus dicere de prima. *Culmen*: in cacumine.
 

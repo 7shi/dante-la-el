@@ -14,19 +14,22 @@
 
 第2の部分では、それは次の箇所から始まるが、
 
-> E altro disse; ma non l'ho a mente; 「そして彼は他のことを言った。しかし私はそれを覚えていない」、
+> E altro disse; ma non l'ho a mente;\
+> そして彼は他のことを言った。しかし私はそれを覚えていない、
 
 先に述べた者たちに入場することを拒むために、門の上のかの塔に現れた地獄の怪物たちが描写される。
 
 しかし第3の部分では、それは次の箇所から始まるが、
 
-> E già veneva; 「そしてすでに彼は濁った波の上をやって来つつあった」、
+> E già veneva;\
+> 「そしてすでに彼は濁った波の上をやって来つつあった」、
 
 門が開かれた後、彼らを都へと導き入れた者が描写される。
 
 第4の部分では、それは次の箇所に置かれているが、
 
-> E io che avea di riguardar disio; 「そして見る望みを持っていた私は」、
+> E io che avea di riguardar disio;\
+> 「そして見る望みを持っていた私は」、
 
 都の中にいる者たちの最初の罰、すなわち門の入口のそこに見いだされる罰、つまり異端者たちの罰などが描写される。
 
@@ -199,7 +202,9 @@
 
 > Ond'esta tracotanza in voi s'alletta?
 
-> Perchè ricalcitrate a quella voglia A cui non puote mai il fin esser mozzo, E che più volte v'ha cresciuto doglia?
+> Perchè ricalcitrate a quella voglia\
+> A cui non puote mai il fin esser mozzo,\
+> E che più volte v'ha cresciuto doglia?
 
 そして二人は恐れられていた都の中へと入る。
 

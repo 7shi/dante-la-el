@@ -12,19 +12,22 @@ In the thirteenth canto, which begins: *We were at the summit of the stairs*, th
 
 *We were at the summit of the stairs*. *Noi eravamo al summo della scala*: this is the thirteenth canto of this *Purgatorio*, in which the author treats of the purgation of the vice of envy; and it is divided into four parts. In the first of these he describes the manner of the second circle with its circumstances. In the second, which begins there:
 
-> As far from here as a mile; Quanto de qua per un miglio,
+> As far from here as a mile;\
+> Quanto de qua per un miglio,
 
 the author describes in general the punishment and purgation of the envious.
 
 In the third part, which begins there:
 
-> But fix your gaze through the air; Ma ficca il viso per l'aere,
+> But fix your gaze through the air;\
+> Ma ficca il viso per l'aere,
 
 the author describes the way by which the vice of envy can be avoided.
 
 In the fourth, which begins there:
 
-> To me it seemed as I went; A me appareva andando,
+> To me it seemed as I went;\
+> A me appareva andando,
 
 the author makes express mention of a certain exceedingly envious spirit. First, however, the author joins what has been said to what is to be said. Because at the end of the preceding canto the author said that at the entrance of this circle there was a stair so that the ascent might be easier, therefore he says: We were at the summit of the stairs, where a second time is bound around, where is girdled (that is, where the second circle is) the mountain which, as one ascends it, delivers others from evil [*dismalat*], that is, unburdens from evil, or purges. The author means to say: Already we had come to the entrance of this way, through which one begins to go upward, through the second circle; for the second cornice is bound with the first. Such a mountain purges the man who has sinned in the vice of envy, and this is done by ascending, because through Purgatory one always ascends, just as through Hell one always descends.
 
@@ -158,7 +161,9 @@ Never has it happened to us to think again upon the moving prayer which the Poet
 
 who on the second ledge of Purgatory pay the penalty for the sin of envy, without receiving therefrom deep emotion. The prayer is this:
 
-> And after we were a little further forward, I heard them cry out: "Mary, pray for us"; cry out: "Michael, and Peter, and all the Saints."
+> And after we were a little further forward,\
+> I heard them cry out: "Mary, pray for us";\
+> cry out: "Michael, and Peter, and all the Saints."
 
 This prayer of the poor creatures, first to Mary, true Mother of God, most mighty in intercession before her Son; then to Michael, captain of all the heavenly hosts and our special defender against Satan, so long as we remain here below on trial, and especially in the final hour of our life; next to Peter, to whom Christ entrusted the supreme power of His Church for the dispensation of the infinite merits with which He redeemed us; and finally to all the Saints, so that they too may strengthen its swift and full effect; this prayer, we say, of the poor creatures, covered with coarse haircloth, supporting one another, like the blind who stand together to beg charity at the pardons; blind because of an iron wire that pierces their eyelids, so that no ray of heavenly light may penetrate to gladden them: shows us, in the Poet's intention, the ineffable depth of the sorrow that racks them; chiefly "because of the opposition (says Catherine of Genoa) which they find themselves to have against the will of God, whom they clearly see kindled with an extreme and pure love toward them...; a love *that* with *its* unitive gaze draws so strongly and continually, as if it had nothing else to do than this. Therefore, seeing this, if they could find another Purgatory above that one, in order to be able to remove so great an impediment more quickly, they would right soon cast themselves into it through the impulse of that conforming love between God and them." (*Treat. on Purg.* ch. IX.) They express, in short, the terrible force of the desire that draws them, and the corresponding pain that they feel from it, invoking—though as regards themselves without fruit—all the intercession which through us, who are still in the earthly trial, can bring them relief. And it is a pain all the more ineffable (continues the Saint) inasmuch as they see the divine essence to be of such purity and cleanliness that, if there remained in them as much imperfection as would be the tiniest mote, they would sooner cast themselves into a thousand hells than find themselves in the presence of the divine majesty with that stain (Ibid., ch. VIII). And therefore the Poet puts upon their lips the Litany of the Saints: a solemn prayer instituted by the Church to implore divine mercy in the greatest tribulations of Christian society.
 

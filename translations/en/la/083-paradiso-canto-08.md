@@ -18,19 +18,22 @@ and because the heavens exert influence in diverse ways, when they exert influen
 
 In the second part, which begins there:
 
-> Thence one made itself more; Indi fecesi l'un,
+> Thence one made itself more;\
+> Indi fecesi l'un,
 
 the author describes an illustrious, modern, and royal soul.
 
 In the third part, which begins there:
 
-> Wherefore I said: I believe; Perch'io dissi: Io credo,
+> Wherefore I said: I believe;\
+> Perch'io dissi: Io credo,
 
 the author raises a question to the aforesaid soul, which that soul beautifully resolves.
 
 In the fourth part, which begins there:
 
-> Now that which was to you; Or quel che te era,
+> Now that which was to you;\
+> Or quel che te era,
 
 that soul sets forth a general conclusion concerning the matter of the question explained.
 

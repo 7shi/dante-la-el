@@ -42,13 +42,22 @@ que tertia etas figuratur per es. Quarta etas fuit ferrea. Ista statua tenet ter
 
 In secunda, que incipit ibi:
 
-Io commenzai; Ego incepi, ponitur unus spiritus antiquus, qui semper fuit violentus contra Deum, blasphemando ipsum et negando eum.
+> Io commenzai;\
+> Ego incepi,
+
+ponitur unus spiritus antiquus, qui semper fuit violentus contra Deum, blasphemando ipsum et negando eum.
 
 In tertia, que ponitur ibi:
 
-Ora mi vien; Or veni post me, ponit subtiliter originem omnium fluminum infernalium. In quarta, que incipit ibi:
+> Ora mi vien;\
+> Or veni post me,
 
-E io a lui: Se'l presente; Et ego illi, movet duo parva dubia Virgilio, circa premissa.
+ponit subtiliter originem omnium fluminum infernalium. In quarta, que incipit ibi:
+
+> E io a lui: Se'l presente;\
+> Et ego illi,
+
+movet duo parva dubia Virgilio, circa premissa.
 
 Redeundo ad primum, auctor continuat finem capituli precedentis cum principio istius, dicens: Ex quo dominus Lottus de Alliis rogavit me, ut ego recolligerem membra sua dispersa, quia ipse erat de Florentia, sicut ego sum, volui facere quod ipse me rogavit, et feci.
 

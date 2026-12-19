@@ -16,19 +16,22 @@ In this thirty-first canto, which begins: *One and the same tongue stung me*, et
 
 In the second, which begins there:
 
-> E io scorgeva già; I was already discerning.
+> E io scorgeva già;\
+> I was already discerning.
 
 it treats in particular of one Giant famous in Sacred Scripture, namely Nimrod.
 
 In the third, which begins there:
 
-> Facemmo adoncha; We therefore made a longer journey,
+> Facemmo adoncha;\
+> We therefore made a longer journey,
 
 mention is made of another Giant, of whom the poets speak, namely Ephialtes.
 
 In the fourth, which begins there:
 
-> Noi procedemmo più avante; We then proceeded farther,
+> Noi procedemmo più avante;\
+> We then proceeded farther,
 
 it treats of another Giant, distinct from the others, of whom mention is made among historians and also among poets, who with his own hands placed Virgil and the author in the circle of the pit of the abyss.
 
@@ -175,7 +178,7 @@ Arriving with his guide at the ninth and last circle of his Inferno, he seems to
 
 Then, with no less surprise, he begins to hear his strange speech:
 
-*Rafel mai amech zabi almi*:
+> *Rafel mai amech zabi almi*:
 
 words, perhaps, drawn from several tongues of the East, where the confusion took place with which God struck the builders of the Tower of Babel, and the formation of the new languages began. And Virgil then points out to him the one who had perhaps proposed to the others that proud design, although Scripture makes no mention of this:
 

@@ -28,15 +28,22 @@ In isto vicesimo capitulo, quod incipit: *Contra melius velle*, etc., auctor mal
 
 *Contra melius velle*. *Contra meglior volere*: istud est vicesimum capitulum huius Purgatorii, in quo, posita generali pena avarorum in precedenti capitulo, que purgatur hic, in hoc quinto circulo Purgatorii, auctor docet vitare propriam avaritiam. Quod capitulum dividitur in quatuor partes. In quarum prima auctor ponit multos bonos effectus largitatis et liberalitatis, que opponuntur avaritie, ita quod in ista prima parte laudatur liberalitas, opposita avaritie. In secunda, que incipit:
 
-O anima, que tantum bene loqueris; O anima che tanto ben parli, ponitur unus spiritus modernus, involutus in vitio avaritie, qui narrat multa peccata commictenda per suos heredes et successores.
+> O anima, que tantum bene loqueris;\
+> O anima che tanto ben parli,
+
+ponitur unus spiritus modernus, involutus in vitio avaritie, qui narrat multa peccata commictenda per suos heredes et successores.
 
 In tertia, que incipit ibi:
 
-Quidquid dicebam de illa unica sponsa Spiritus Sancti; Ch'io che diceva de quella unica sposa de lo Spirito Sancto, auctor enumerat effectus pravos ipsius avaritie.
+> Quidquid dicebam de illa unica sponsa Spiritus Sancti;\
+> Ch'io che diceva de quella unica sposa de lo Spirito Sancto,
+
+auctor enumerat effectus pravos ipsius avaritie.
 
 In quarta parte, que incipit ibi:
 
-> Nos iam recesseramus ab ipso; Nui eravam partiti già de esso.
+> Nos iam recesseramus ab ipso;\
+> Nui eravam partiti già de esso.
 
 describitur unum mirabile accidens, quod evenit ibi, et apparuit, sive emersit, in isto circulo avaritie.
 
@@ -590,11 +597,18 @@ ante. Terremotus ille et cantus ille fuerunt causa quod auctor habebat maximum d
 
 Ci eravam partiti appena (dice il Poeta) da Ugo Capeto (che gli narrò la propria progenie e i gravi mali fatti da essa patire all' Italia),
 
-> Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
+> Quando io sentii, come cosa che cada,\
+> Tremar lo monte: onde mi prese un gelo,\
+> Qual suol prender colui ch'a morte vada.
 
-> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Poi cominciò da tutte parti un grido\
+> Tal, che 'l maestro inver di me si feo,\
+> Dicendo: Non dubbiar, mentr'io ti guido.
 
-*Gloria in Excelsis*, tutti, *Deo* Dicean, per quel ch'io da vicin compresi, Onde intender lo grido si poteo.
+> *Gloria in Excelsis*, tutti, *Deo*\
+> Dicean, per quel ch'io da vicin compresi,\
+> Onde intender lo grido si poteo.
 
 > Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
 

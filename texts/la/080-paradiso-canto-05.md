@@ -36,15 +36,24 @@ In isto quinto capitulo, quod incipit: *Si ego [te] inflammo*, etc., auctor oste
 
 In secunda, que incipit ibi:
 
-Maius bonum quod Deus ex sua largitate; Lo maggior ben che Dio per sua larghezza, declarat dubium, scilicet si votum potest transmutari, idest si in voto potest dispensari.
+> Maius bonum quod Deus ex sua largitate;\
+> Lo maggior ben che Dio per sua larghezza,
+
+declarat dubium, scilicet si votum potest transmutari, idest si in voto potest dispensari.
 
 In tertia parte, que incipit ibi:
 
-Non capiant mortales votum ad trufam; Non prendino i mortali il voto a ciancia, dat Beatrix optimum consilium voventibus.
+> Non capiant mortales votum ad trufam;\
+> Non prendino i mortali il voto a ciancia,
+
+dat Beatrix optimum consilium voventibus.
 
 In quarta parte, que incipit ibi:
 
-Et sicut sagipta que in signum; E come saietta che nel segno, ponitur ascensio Beatricis et auctoris in alium planetam, scilicet in Mercurium.
+> Et sicut sagipta que in signum;\
+> E come saietta che nel segno,
+
+ponitur ascensio Beatricis et auctoris in alium planetam, scilicet in Mercurium.
 
 Primo namque continuat dicta dicendis sic; nam in fine capituli precedentis dictum fuit quomodo Beatrix fulguravit auctorem in oculis ita splendide, quod auctor non potuit sufferre, sed oportuit ipsum deprimere vultum ad terram. Modo de tali fulguratione, sub methaphora calidi amoris, dicit Beatrix: Si ego te inflammo luce mea de calore amoris (scilicet Spiritus Sancti, cui attribuitur amor hic, scilicet in celo), et hoc ultra posse humanum (quia donec eras in terra, non poteras tantum calefieri et inflammari) in tantum, quod vinco valorem et virtutem oculorum tuorum intellectualium (idest te vincere facio valorem quem habebas in terra, quia hic habes maiorem, nam oculi tui non erant usi videre cum tanto vigore), non debes admirari, quia de terra venisti ad celum, et in celo es. Alias: si ego inflammor in calore amoris ultra modum, qui, alias quo, in terra videtur, ita quod tue virtutis vinco valorem, idest potentiam (quia non potuisti sufferre fulgurationem meam, sed inclinasti oculos tuos ad terram) non mireris; quia hoc procedit a perfecto videre, quod, sicut apprehendit, scilicet bonum, sic prope, scilicet illud bonum, movet pedem, idest affectionem. Nam videns bonum et apprehendens et clare cognoscens illud, movet affectionem suam ad illud, idest appetit illud.
 

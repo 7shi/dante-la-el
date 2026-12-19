@@ -16,17 +16,20 @@ In the thirty-first canto, which begins: *And you who are beyond the sacred stre
 
 In the second part, which begins there:
 
-> Always to the end that you may bear less shame; Tuttavia perchè men vergogna porte,
+> Always to the end that you may bear less shame;\
+> Tuttavia perchè men vergogna porte,
 
 it is argued against Dante, and it is proved that no reason, no cause, ought to have made him err so shamefully. In the third part, which begins there:
 
-> And as soon as my face stretched itself forth; Et come la mia faccia se distese,
+> And as soon as my face stretched itself forth;\
+> Et come la mia faccia se distese,
 
 he shows how he was washed and offered to the aforesaid ladies and committed to them.
 
 In the fourth, which begins:
 
-> Thus singing they began, and afterward; Così cantando cominciar, e poi,
+> Thus singing they began, and afterward;\
+> Così cantando cominciar, e poi,
 
 the author shows how he attained to the perfect knowledge of Beatrice.
 

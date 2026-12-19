@@ -30,15 +30,24 @@ Explicit Purgatorium.
 
 *Deus venerunt gentes, alternando*: istud est tricesimumtertium et ultimum capitulum huius Purgatorii, in quo positis tribulationibus et persecutionibus, quas patitur Ecclesia militans, in capitulo precedenti, auctor ponit planctum et lamentum, que ibi fiunt per septem nymphas, sive septem dominas, cum Beatrice. Quod dividitur in quatuor partes. In quarum prima ponitur lamentum et planctus. In secunda, que incipit ibi:
 
-Et ipsa ad me: A timore et verecundia; Ella a me: Da tema e da vergogna, auctor ponit ultionem et vindictam, que cito debet sequi ad predictam culpam.
+> Et ipsa ad me: A timore et verecundia;\
+> Ella a me: Da tema e da vergogna,
+
+auctor ponit ultionem et vindictam, que cito debet sequi ad predictam culpam.
 
 In tertia parte, que incipit ibi:
 
-Dormit ingenium tuum, si non existimat; Dorme lo ingegno tuo, si non estima, Beatrix reprehendit auctorem de sua ignorantia, qui non videtur intelligere formam rerum hic fictarum.
+> Dormit ingenium tuum, si non existimat;\
+> Dorme lo ingegno tuo, si non estima,
+
+Beatrix reprehendit auctorem de sua ignorantia, qui non videtur intelligere formam rerum hic fictarum.
 
 In quarta parte, que incipit ibi:
 
-Et magis coruscum et cum lentioribus passibus; E più corusco e più con lenti passi, auctor ostendit quomodo pervenit ad ultimum statum vere virtutis.
+> Et magis coruscum et cum lentioribus passibus;\
+> E più corusco e più con lenti passi,
+
+auctor ostendit quomodo pervenit ad ultimum statum vere virtutis.
 
 Primo tamen auctor more suo solito continuat dicta dicendis, declarando quomodo iste septem virgines, scilicet septem virtutes, quatuor cardinales et tres theologice, conquerebantur de istis persecutionibus illatis in militantem Ecclesiam, dicentes unum psalmum, quem fecit David, conquerendo de illis contaminantibus templum Dei et civitatem Hierusalem. Qui psalmus est iste: Deus venerunt gentes in hereditatem tuam, in terram hereditatis tue (quia Deus pro hereditate sua terram promissionis elegit et populum Israel), polluerunt et contaminaverunt templum sanctum tuum et destruxerunt civitatem sanctam Hierusalem, etc. Ita ad propositum, iste domine conqueruntur de istis persequentibus Ecclesiam istam militantem, et maxime de quatuor persecutionibus supradictis. Deus venerunt [gentes], idest populi gentiles, idest persone que non erant de Israel, nec de lege, nec de fide, sed barbare, in hereditatem tuam, ad conculcandum et spoliandum [et] templum sanctum polluerunt. Deus venerunt gentes, sicut dictum est, alternando (quia tres dicebant unum versum istius psalmi, et quatuor dicebant alium versum) nunc tres, nunc quatuor, dulcem psalmodiam domine scilicet, cantare inceperunt.
 

@@ -19,15 +19,24 @@ In this fourth canto, which begins: *Between two viands, or between two foods*, 
 
 In the second, which begins there:
 
-He of the Seraphim who is most deified; De' Serafin colui che più s'india, Beatrice solves the second doubt, as more difficult and more perilous.
+> He of the Seraphim who is most deified;\
+> De' Serafin colui che più s'india,
+
+Beatrice solves the second doubt, as more difficult and more perilous.
 
 In the third part, which begins:
 
-The other doubt that moves you; L'altra dubitacione che te commove, Beatrice solves the first doubt.
+> The other doubt that moves you;\
+> L'altra dubitacione che te commove,
+
+Beatrice solves the first doubt.
 
 In the fourth part, which begins there:
 
-But now there is objected to you; Ma or ti s'attraversa, Beatrice removes a condition which seems to arise from what has been said.
+> But now there is objected to you;\
+> Ma or ti s'attraversa,
+
+Beatrice removes a condition which seems to arise from what has been said.
 
 The author therefore, wishing to connect what has been said with what is to be said, shows his disposition by three comparisons. The first of these is that just as a starving man, standing in the midst of two foods altogether moving his appetite equally, would perish of hunger before he would be moved to take either of them. The second comparison, that just as a lamb, being in the midst of two wolves whom it fears altogether equally, would flee neither to the one side nor to the other, but would stand motionless. The third comparison is that just as a hungry dog, being between two does (a *damma* [doe] is as it were a species of stag or roe-deer) moving its appetite equally, would not be moved toward either of them. So stood this author between two doubts moving him equally, desirous to know and to have explained to him each of those doubts, which moved his mind altogether equally.
 

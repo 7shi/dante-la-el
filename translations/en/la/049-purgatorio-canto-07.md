@@ -16,17 +16,20 @@ In the seventh canto, namely in this one, which begins: *After the affectionate 
 
 In the second, which begins there:
 
-> O glory of the Latins; O gloria di Latini,
+> O glory of the Latins;\
+> O gloria di Latini,
 
 the author sets forth the praise of Sordello, spoken concerning the eloquence of Virgil.
 
 In the third, which begins there:
 
-> But if you know; Ma si tu sai,
+> But if you know;\
+> Ma si tu sai,
 
 the author describes in general the place where those worthy princes and lords are shown, who are here for the aforesaid reason. In the fourth, which begins there:
 
-> Before the little sun; Prima che il poco sole,
+> Before the little sun;\
+> Prima che il poco sole,
 
 the author sets forth and names in particular some of them.
 
@@ -164,28 +167,32 @@ He who lowest among these bows himself to the ground—that is, stands lowest up
 
 # Grace
 
-In this canto the Poet, profound theologian as he was (as the distinguished Augustinian Gian Lorenzo Berti already noted, *On the Theological Doctrine Contained in the Divine Comedy*, etc., Venice, 1757), touches upon the subject of grace in relation to reason and to the will. What is grace? Grace, with respect to our reason, is a light that descends from on high to make it know that to which of itself it could never attain, with a view to its ultimate end; and with respect to the will, it is a strength that descends from on high to make it capable of acting so as to attain it. Without it man is powerless to believe and to act with merit of eternal life. Virgil having asked Sordello to be led by him thither where Purgatory has its true beginning,
+In this canto the Poet, profound theologian as he was (as the distinguished Augustinian Gian Lorenzo Berti already noted, *On the Theological Doctrine Contained in the Divine Comedy*, etc., Venice, 1757), touches upon the subject of grace in relation to reason and to the will. What is grace? Grace, with respect to our reason, is a light that descends from on high to make it know that to which of itself it could never attain, with a view to its ultimate end; and with respect to the will, it is a strength that descends from on high to make it capable of acting so as to attain it. Without it man is powerless to believe and to act with merit of eternal life. Virgil having asked Sordello to be led by him
 
-the latter answers him as follows:\
-..... No fixed place is set for us:\
-It is permitted me to go upward and around\
-.........\
-But see already how the day declines,\
-And to go upward by night is not possible.
+> thither where Purgatory has its true beginning,
 
-Virgil replies:\
-How is that?…… Whoever wished\
-To climb by night, would he be hindered\
-By another? or would it be that he could not?\
-And the good Sordello rubbed his finger on the ground,\
-Saying: See, even this line alone\
-You would not cross after the sun has departed:\
-Not, however, that anything else would give hindrance\
-Than the nocturnal darkness to going upward;\
-That entangles the will with inability.\
-Well could one with it turn back downward,\
-And wander walking around the hillside,\
-While the horizon holds the day shut fast.
+the latter answers him as follows:
+
+> ..... No fixed place is set for us:\
+> It is permitted me to go upward and around\
+> .........\
+> But see already how the day declines,\
+> And to go upward by night is not possible.
+
+Virgil replies:
+
+> How is that?…… Whoever wished\
+> To climb by night, would he be hindered\
+> By another? or would it be that he could not?\
+> And the good Sordello rubbed his finger on the ground,\
+> Saying: See, even this line alone\
+> You would not cross after the sun has departed:\
+> Not, however, that anything else would give hindrance\
+> Than the nocturnal darkness to going upward;\
+> That entangles the will with inability.\
+> Well could one with it turn back downward,\
+> And wander walking around the hillside,\
+> While the horizon holds the day shut fast.
 
 The most sublime metaphysics is enclosed in these verses of the immortal Poet. What is liberty? Liberty, in its pure concept, is the power of doing good without constraint of any sort, which in an absolute manner belongs to God alone, in acting outside Himself, since He is not moved thereto by any law, not even of fittingness, but solely by a most free will. Next follows human liberty, infinitely inferior to the divine, yet patterned upon it—the greatest gift that God, in His goodness, bestowed upon us—and it consists in being able to do good with no other impelling forces (we do not say without motives) than the eternal law, whether it commands or counsels: that is, through moral constraints, never physical ones, internal or external, which introduce necessity into the action. And it is divided into two kinds: into heroic and common. The first has counsel for its law, and fittingness—not the obligation of acting in this or that determinate way—for its rule; and it is the highest form, inasmuch as it is subject to fittingness alone, insofar as it is created and subject to the eternal will: yet outside this bond of necessary dependence, it has no other obligations of any sort. The second is the lowest liberty, beneath which lies servitude; and it is the power to do good under a law that induces absolute obligation, yet is apprehended only by the intellect, to which the will can offer resistance. It is the lowest form of liberty, because it is indissolubly bound to the power of doing evil, which is sin, and because absolute is the command to do good that is morally imposed upon us by the law. After this liberty nothing remains save the servitude of the passions. To place in this lowest liberty, as some do today, the essence of true human liberty, and to affirm that it is no longer liberty if it yields to the moral constraint of doing good alone, would be like saying that it belongs to the essence of man to degrade and annihilate himself.
 

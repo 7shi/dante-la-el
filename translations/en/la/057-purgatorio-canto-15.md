@@ -14,19 +14,22 @@ In this fifteenth canto, which begins: *Quanto, from the end of the third hour*,
 
 In the second part, which begins there:
 
-> My master and I; Lo mio maiestro e io,
+> My master and I;\
+> Lo mio maiestro e io,
 
 the author explains a certain doubt set forth in the preceding canto, and resolves a certain perplexity that arises from the solution of the said doubt.
 
 In the third part, which begins there:
 
-> When I wished to say; Quando io voleva dicere,
+> When I wished to say;\
+> Quando io voleva dicere,
 
 the author describes a certain vision, through which good teaching can be had for tempering the vice of wrath.
 
 In the fourth part, which begins there:
 
-> When my soul; Quando l'anima mia,
+> When my soul;\
+> Quando l'anima mia,
 
 the author sets forth the interpretation and the cause of the vision, and the cause of this vision that occurred.
 

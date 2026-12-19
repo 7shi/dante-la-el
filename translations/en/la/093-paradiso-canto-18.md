@@ -14,15 +14,24 @@ In this eighteenth canto, which begins: *Already he was rejoicing in his own wor
 
 In the second part, which begins there:
 
-As is seen at some time; Como se vede per alcuna volta, there is set forth the magnificence of certain illustrious spirits existing in this sphere of Mars.
+> As is seen at some time;\
+> Como se vede per alcuna volta,
+
+there is set forth the magnificence of certain illustrious spirits existing in this sphere of Mars.
 
 In the third part, which begins there:
 
-I turned to my right side, Io me rivolsi a mio destro lato, the author sets forth and describes his ascent into the sphere of Jove, giving the sentence which those spirits sing who are beatified in the planet Jove.
+> I turned to my right side,\
+> Io me rivolsi a mio destro lato,
+
+the author sets forth and describes his ascent into the sphere of Jove, giving the sentence which those spirits sing who are beatified in the planet Jove.
 
 In the fourth part, which begins there:
 
-Wherefore I pray the mind; Perchè prego la mente, the author supplicates God that He take vengeance and retribution upon those who stain justice.
+> Wherefore I pray the mind;\
+> Perchè prego la mente,
+
+the author supplicates God that He take vengeance and retribution upon those who stain justice.
 
 First, therefore, the author, in his accustomed manner, connects what has been said with what is to be said, saying that Lord Cacciaguida was rejoicing solely in his own word, that is, in those things which he had said to me. For he had told me of my fortune; he had also told me the remedy which I was going to have; he had heard from me how I felt myself to be tetragon, that is, steadfast, against the assault of fortune: in these things he was rejoicing. And I—supply, was rejoicing—in certain things, namely in my long life and in the fame which I was going to attain: I was also rejoicing in the vengeance which I heard was to be taken upon my enemies: and thus I was tempering the bitter with the sweet: that is, partly I was rejoicing in the remedy which I was going to have, and in the vengeance upon my enemies, and partly I was grieving over the blows of my fortune, adverse to me. Wherefore my lady, namely Beatrice, reproved him because he was rejoicing in vengeance, since this is not fitting for a wise man, but all vengeance to be taken must be left aside. And at the words of Beatrice he turned to her; whom he saw so beautiful and bright that he left off describing her here, not because he distrusts his eloquence, but his memory, which cannot recall all those things which the intellect perceives. One thing he says: that on account of Beatrice's reproof, he corrected himself so that he desired nothing more of vengeance.
 

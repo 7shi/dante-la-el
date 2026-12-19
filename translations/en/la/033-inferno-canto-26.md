@@ -14,17 +14,20 @@ In the twenty-sixth canto, which begins: *Rejoice, Florence, since you are so gr
 
 In the second, which begins there:
 
-> Io stava sott'al ponte; I stood near the bridge,
+> Io stava sott'al ponte;\
+> I stood near the bridge,
 
 he makes mention of two famous spirits, namely Ulysses and Diomed.
 
 In the third, which begins there:
 
-> O voi, che sete; O you, who are,
+> O voi, che sete;\
+> O you, who are,
 
 that most astute spirit narrates his wandering. In the fourth, which begins there:
 
-> O Fratri, dissi; O Brothers, I said,
+> O Fratri, dissi;\
+> O Brothers, I said,
 
 he indicates his death and the place of his death and that of his companions.
 
@@ -219,13 +222,17 @@ Keeping to the symbol, in this brief and mournful story of the intrepid navigato
 
 And such truly is the great mission that man received from Providence upon this earth: to make of his life a continual aspiration toward the supreme ideal, which informs and stirs his intelligence, in order to attain it and in it find the light of which he has need, and in this light to rest and have peace. The ancient world did not fail to recognize this destination of ours. Yet, a navigator without a compass, and with scarcely some distant glimmer to turn toward in so vast an ocean, if it came to catch a glimpse of *the new land* it was seeking, it did not succeed in setting foot upon it; nay, it suffered shipwreck, and the sea closed over it. Thus Socrates had a presentiment of the truth of the unity of God, and Plato of that of the immortality of the soul; but these and other like truths, broken remnants of a lost revelation, appeared to their intellect only as wrapped in dark shadows in an immense distance. This perhaps Alighieri wished to indicate in the *dark mountain and so high*, immersed in the vapors of the west, which Ulysses and his companions glimpsed, when from it
 
-. . . . . a whirlwind arose\
-which\
-. . . struck the forepart of the ship,\
-and\
-Three times made it spin round with all the waters,\
-At the fourth to lift the stern on high,\
-And the prow to go down, as pleased another,\
-Until the sea was closed over us.
+> . . . . . a whirlwind arose
+
+which
+
+> . . . struck the forepart of the ship,
+
+and
+
+> Three times made it spin round with all the waters,\
+> At the fourth to lift the stern on high,\
+> And the prow to go down, as pleased another,\
+> Until the sea was closed over us.
 
 Returning then to the literal sense, we do not disagree with the Commentators who saw in that *new land* either the Atlantis of Plato or America. And we repeat that he who even from those times knew how to divine the solemn law of gravity of nature, and to formulate it, may very well have preceded Columbus in holding as certain the existence of the New World, which the latter afterward discovered. And today we are confirmed yet more in such an opinion by the most recent historical investigations, which place it beyond doubt that the Norsemen had certain knowledge of it as early as the tenth century.

@@ -14,15 +14,24 @@ In this seventeenth canto, which begins: *Such as came to Clymene*, etc., the au
 
 In the second part, which begins there:
 
-Not through riddles, in which; Non per ambage, in che, that spirit of Lord Cacciaguida answers the author, showing what his fortune, namely the author's, will be.
+> Not through riddles, in which;\
+> Non per ambage, in che,
+
+that spirit of Lord Cacciaguida answers the author, showing what his fortune, namely the author's, will be.
 
 In the third part, which begins there:
 
-Your first refuge; Lo primo tuo rifugio, the aforesaid spirit, for the consolation of the author, narrates the remedy which he will have in that adversity.
+> Your first refuge;\
+> Lo primo tuo rifugio,
+
+the aforesaid spirit, for the consolation of the author, narrates the remedy which he will have in that adversity.
 
 In the fourth, which begins there:
 
-After, by keeping silent, it showed itself; Poichè, tacendo, si mostrò, the author sets down a counsel from the aforesaid spirit concerning the publication of this work of his.
+> After, by keeping silent, it showed itself;\
+> Poichè, tacendo, si mostrò,
+
+the author sets down a counsel from the aforesaid spirit concerning the publication of this work of his.
 
 Concerning the first part, it is first necessary to note a fable which is set down at the beginning of the second book of the *Metamorphoses*, which, insofar as it pertains to the purpose, is this. The Sun, by a certain lady named Clymene, begot a son named Phaëton. Going through the world, he carried a bow and arrows, and met Epaphus, a youth also bearing a bow and arrows, to whom Phaëton said: Why do you carry my insignia, namely the bow and arrows with the quiver? Epaphus said to him: And who are you, who speak to me thus? To whom Phaëton said: I am the son of the god of the Sun. To Phaëton Epaphus said: You say nothing: by no means are you the son of the god of the Sun; rather your mother lies to you, when she asserts that she bore you from the god of the Sun. Hearing this, Phaëton went away sad to his mother, telling her what he had heard. Then Clymene said to her son Phaëton: Behold, I told you the truth; and if you do not believe me, go to the east: when your father the Sun rises tomorrow morning, ask him whether it is so or not, and thus you will know the truth. Phaëton did so: he went to the east, and in the morning he asked his rising father whether it were so, that he was his son. To whom the Sun said that it was so. Then Phaëton said to the Sun: That the whole world may know that I am your son, I wish you to grant me one favor. The Sun said: I will do it gladly. The son said: Swear that you will grant me this favor. Then the Father swore by the rivers and the infernal Styx; which oath cannot be retracted. Then Phaëton asked to drive the chariot of the Sun for one [turn]. To whom his father said: You ask ill, my son; you will not be able nor know how to drive it, and ill will befall you. Phaëton said: No, father; by all means I wish this favor. To whom his father said: I cannot deny it, but I grieve that I promised you: from this you will die, because you will not know how to drive the horses, which are strong: tonight they have had the best fodder and grain in abundance. Nevertheless, the father instructed his son as much as was possible for him. The boy, driving the chariot, when he was in the middle of the sky, the horses did not obey him; for they felt that the boy was unskilled; and thus the Sun, or the chariot of the Sun, stood in the south for a long time. Wherefore the earth, which was being burned, cried out and prayed devoutly and suppliantly to Jove; which Jupiter took pity on the earth, and struck Phaëton with a thunderbolt. And behold that the favor which his father granted him was harmful to him. Wherefore fathers ought to say to sons asking unprofitable things that they should not ask; and fathers ought to learn through this example to be sparing, that is, not to grant to sons asking unjust things. The author therefore, continuing what was said to what is to be said, since in the preceding canto that spirit, namely of Lord Cacciaguida, had narrated to the author his genealogy, and had spoken of the houses of the city of Florence, and the author saw and knew that that spirit, who sees in God all future things, would know how to inform him concerning those things which were to come to him, the author; therefore the author desired to be enlightened, because he, the author, stood doubtful and bewildered on account of many things that had been said to him, and doubted what he ought to do. Now he wished to have recourse to that spirit, just as Phaëton did, having recourse to his mother Clymene, to know whether he were the son of the Sun or not; because it had been reproached to him that he was not the son of the Sun, therefore he went to Clymene that he might be certified.
 

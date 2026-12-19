@@ -22,23 +22,27 @@ nec ego sum ligatus a Mynoi; ideo bene possumus ire per has vias: hic querit lib
 
 *Propter currere meliorem aquam elevat vela*. *Per correr miglior acqua alza le vele*: iste est secundus liber Comedie Dantis, etc., etc., sive est Purgatorium; et talis liber dividitur sua primaria divisione in prohemium et tractatum. Prohemium continetur in primo capitulo; tractatus incipit in principio secundi capituli:
 
-> Già era; Iam sol pervenerat.
+> Già era;\
+> Iam sol pervenerat.
 
 In prohemio aliqua auctor premictit, invocat, et describit tempus; et sic istud primum capitulum primi Purgatorii, in quo continetur prohemium, potest dividi, et debet, in quatuor partes. In quarum prima parte patefacit quod dictum est, aliqua proponit, invocat et tempus describit. In secunda parte, que incipit ibi:
 
-> Como del loro sguardo; Quam cito ab eorum aspectu,
+> Como del loro sguardo;\
+> Quam cito ab eorum aspectu,
 
 describit auctor custodem, seu ianitorem, huius passus, facientem Virgilio et auctori aliquas petitiones.
 
 In tertia parte, que incipit ibi:
 
-> Marcia piacque tanto; Marcia placuit tantum,
+> Marcia piacque tanto;\
+> Marcia placuit tantum,
 
 ianitor, sive custos, concedit passum, faciendo sibi aliqua precepta.
 
 In quarta parte, que incipit ibi:
 
-> Così sparì, e io su mi levai; Sic disparuit, et ego sursum,
+> Così sparì, e io su mi levai;\
+> Sic disparuit, et ego sursum,
 
 ostendit quomodo auctor fecit ea, que fuerunt sibi imposita.
 
@@ -530,13 +534,17 @@ Come l'abisso immaginato dall'Alighieri è un cono immenso rovescio dentro il no
 
 Invece, il domma del Purgatorio non importa che una temporanea espiazione di pena nell'assicurato possesso dell'amor divino, alla quale debbono sottostare le anime trapassate in grazia e destinate alla gloria: e perciò Dante, non appena fu uscito con la sua guida dall'aura infernale, che fisicamente e moralmente lo aveva tanto contristato, ed ebbe sporto il capo nell'opposto emisferio, rivide delle cose belle, le quali di nuovo gli allietarono la mente ed il cuore. E in prima,
 
-Lo bel pianeta che ad amar conforta,\
-il quale\
-Faceva tutto rider l'oriente\
-Velando i Pesci, ch'erano in sua scorta:\
-poi, a man destra, all'altro polo,\
-. . . . . . . . . . . quattro stelle,\
-Non viste mai fuor ch'alla prima gente,
+> Lo bel pianeta che ad amar conforta,
+
+il quale
+
+> Faceva tutto rider l'oriente\
+> Velando i Pesci, ch'erano in sua scorta:
+
+poi, a man destra, all'altro polo,
+
+> . . . . . . . . . . . quattro stelle,\
+> Non viste mai fuor ch'alla prima gente,
 
 del cui splendore pareva che il cielo si allietasse. In somma, siamo nel regno della luce e dell'amore, che s'identificano, e la cui piena rivelazione si avrà in cielo.
 

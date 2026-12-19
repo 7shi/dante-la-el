@@ -38,13 +38,22 @@ In decimonono capitulo, scilicet isto, quod incipit: *In hora, qua calor diurnus
 
 In secunda parte, que incipit ibi:
 
-Ego revolvi Ulixem; Io volsi Ulisse, ponit apparitionem angeli, qui purgat eum de vitio accidie. In tertia parte, que incipit ibi:
+> Ego revolvi Ulixem;\
+> Io volsi Ulisse,
 
-Sicut ego in quinto gyrone; Como io nel quinto girone, describit auctor penam et purgationem avaritie in uno spiritu moderno.
+ponit apparitionem angeli, qui purgat eum de vitio accidie. In tertia parte, que incipit ibi:
+
+> Sicut ego in quinto gyrone;\
+> Como io nel quinto girone,
+
+describit auctor penam et purgationem avaritie in uno spiritu moderno.
 
 In quarta parte, que incipit ibi:
 
-Ego me iam genuflexeram; Io m'era ingionecchiato, auctor solvit aliqua dubia circa predictum spiritum. Primo auctor, volens describere sompnium suum, primo describit tempus quod tunc erat, quia erat aurora iam, quam auroram describit per viam naturalem et artificialem. Notandum est hic, quod sol inde mictit radios suos ad terram, qui reflectuntur ad terram, qui reflectuntur in aierem percutiendo sic terram; et in tali reflexione radiorum calefit terra, et etiam aliqua pars aieris sibi propinqua. Qui aier remanet calidus post occasum solis; sed abeunte sole, luna cum suis radiis et Saturnus aierem et etiam terram, que est de sui natura frigida et sicca, infrigidant. Ista tria concurrunt ad intepidandum et reducendum ad frigiditatem illum aierem, sic in die a radiis solaribus relictum calidum, et terram, etc. Faciunt ista, tria, scilicet Luna, Saturnus et Terra: tamen redeunte iterum sole in alio die, iterum calefit ille aier sic intepidatus, nec adeo semper intepidatur sic, quin aliquid de calore remaneat in illo aiere, licet sit multum intepidatus, idest valde diminutus ille calor. Sed redeunte sole, per modicum antequam sol sit super terram, fit aurora: et in illa hora, idest modicum ante ortum solis, Dantes sompniavit sompnium suum; et communiter sompnia, que fiunt tali hora, sunt presagia vera. Secundo notandum est, quod est una species divinationis, que vocatur geomantia: et dicitur geomantia a *geo*, quod est terra, et *mantia*, quod est notitia, quasi notitia habita in terra; et fit sic. Geomantici habent stilum, cum quo faciunt et scribunt aliquas lineas in terra transversaliter; demum habent taxillos et proiiciunt
+> Ego me iam genuflexeram;\
+> Io m'era ingionecchiato,
+
+auctor solvit aliqua dubia circa predictum spiritum. Primo auctor, volens describere sompnium suum, primo describit tempus quod tunc erat, quia erat aurora iam, quam auroram describit per viam naturalem et artificialem. Notandum est hic, quod sol inde mictit radios suos ad terram, qui reflectuntur ad terram, qui reflectuntur in aierem percutiendo sic terram; et in tali reflexione radiorum calefit terra, et etiam aliqua pars aieris sibi propinqua. Qui aier remanet calidus post occasum solis; sed abeunte sole, luna cum suis radiis et Saturnus aierem et etiam terram, que est de sui natura frigida et sicca, infrigidant. Ista tria concurrunt ad intepidandum et reducendum ad frigiditatem illum aierem, sic in die a radiis solaribus relictum calidum, et terram, etc. Faciunt ista, tria, scilicet Luna, Saturnus et Terra: tamen redeunte iterum sole in alio die, iterum calefit ille aier sic intepidatus, nec adeo semper intepidatur sic, quin aliquid de calore remaneat in illo aiere, licet sit multum intepidatus, idest valde diminutus ille calor. Sed redeunte sole, per modicum antequam sol sit super terram, fit aurora: et in illa hora, idest modicum ante ortum solis, Dantes sompniavit sompnium suum; et communiter sompnia, que fiunt tali hora, sunt presagia vera. Secundo notandum est, quod est una species divinationis, que vocatur geomantia: et dicitur geomantia a *geo*, quod est terra, et *mantia*, quod est notitia, quasi notitia habita in terra; et fit sic. Geomantici habent stilum, cum quo faciunt et scribunt aliquas lineas in terra transversaliter; demum habent taxillos et proiiciunt
 
 <!-- p. 641 (0695) -->
 

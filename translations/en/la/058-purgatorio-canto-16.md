@@ -14,17 +14,20 @@ In the sixteenth canto, which begins: *Buium, or darkness, or obscurity, of Hell
 
 *Obscurity of Hell*. *Oscuro d'Inferno*: this is the sixteenth canto of this *Purgatorio*, in which is treated the punishment through which the angry and wrathful are purged, or in which the vice of wrath is purged; and it is divided into four parts. In the first of these the purgation of wrath is treated in general. In the second, which begins there:
 
-> Now you who are, who cleave our smoke; Or tu chi sei, che'l nostro fumo fendi,
+> Now you who are, who cleave our smoke;\
+> Or tu chi sei, che'l nostro fumo fendi,
 
 the author introduces a singular modern spirit, who was most especially prompt to wrath.
 
 In the third he proposes a fair question to the aforesaid spirit, who nobly solves it; which third part begins there:
 
-> I to him by faith; E io a lui per fide,
+> I to him by faith;\
+> E io a lui per fide,
 
 In the fourth part, which begins there:
 
-> Upon the country which; In sul paese ch'Adice riga,
+> Upon the country which;\
+> In sul paese ch'Adice riga,
 
 the aforesaid spirit recounts to the author the change in the morals of the modern Lombards.
 

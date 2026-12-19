@@ -54,17 +54,20 @@ In isto secundo capitulo, quod incipit: *O vos qui estis in parvula barcha*, auc
 
 In secunda, que incipit ibi:
 
-> Concreata et perpetua sitis; La concreata et perpetua sete,
+> Concreata et perpetua sitis;\
+> La concreata et perpetua sete,
 
 auctor ostendit quomodo intravit speram lune, et describit illam, scilicet lunam.
 
 In tertia, que incipit ibi:
 
-> Sed dicatis michi, que sunt illa signa obscura; Ma ditemi, che son li segni scuri,
+> Sed dicatis michi, que sunt illa signa obscura;\
+> Ma ditemi, che son li segni scuri,
 
 auctor movet questionem de nubecula illa, sive macula, que est in luna, et arguit contra communem opinionem. In quarta parte, que incipit ibi:
 
-> Or sicut ab ictibus; Or come ai colpi,
+> Or sicut ab ictibus;\
+> Or come ai colpi,
 
 auctor ponit causam huius macule, etc.
 

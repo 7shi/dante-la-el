@@ -30,13 +30,22 @@ In isto quintodecimo capitulo, quod incipit: *Benigna voluntas, in qua liquefit*
 
 In secunda parte, que incipit ibi:
 
-Inde ad videndum et audiendum; Inde a vedere e odire, illa anima reddit gratias Deo de adventu auctoris in celum. In tertia parte, que incipit ibi:
+> Inde ad videndum et audiendum;\
+> Inde a vedere e odire,
 
-O frons mea in qua; O fronda mia in che, anima illa ostendit auctori cognationem suam et quomodo auctor descenderat ab ipsa anima.
+illa anima reddit gratias Deo de adventu auctoris in celum. In tertia parte, que incipit ibi:
+
+> O frons mea in qua;\
+> O fronda mia in che,
+
+anima illa ostendit auctori cognationem suam et quomodo auctor descenderat ab ipsa anima.
 
 In quarta parte, que incipit:
 
-In tam quieto et tam pulchro vivere; A così riposato e a così bello, eadem anima indicat auctori nomen suum et regionem suam in Florentia ubi nascebatur, et quomodo cognatio auctoris sumpsit nomen de Aldigheriis.
+> In tam quieto et tam pulchro vivere;\
+> A così riposato e a così bello,
+
+eadem anima indicat auctori nomen suum et regionem suam in Florentia ubi nascebatur, et quomodo cognatio auctoris sumpsit nomen de Aldigheriis.
 
 In prima igitur parte, auctor primo continuat dicta dicendis, asserens, quod ille anime beatificate quieverunt a motu et a cantu solum propter dare materiam auctori interrogandi ipsas de quibus vellet: quod fecerunt ille anime ex benigna voluntate quam habebant. Nam benigna voluntas est causa boni amoris, in benigna et bona voluntate liquescit, idest liquidus fit, sive liquendo apparet, amor bonus, qui recte spirat et amat. Sic, e contrario, ex prava et mala voluntate, et in ipsa, cupidus amor et mala cupiditas liquescit, idest clare apparet in iniqua voluntate. Ista igitur benigna voluntas imposuit silentium illis animabus, idest ex bona voluntate ille anime tacuerunt et cessaverunt a cantu et motu; quas animas dextera celi, idest potentia Dei, exaltat unam plusquam aliam. Et ex quo ex sua mera liberalitate sic se exibuerunt ille anime auctori, quomodo est credendum, quod ipse rogate de aliqua re, negarent petitum? idest, non est credendum.
 

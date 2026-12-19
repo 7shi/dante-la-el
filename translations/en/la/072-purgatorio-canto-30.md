@@ -14,17 +14,20 @@ In this thirtieth canto, which begins: *When the septentrion of the first heaven
 
 *When the septentrion of the first heaven*. *Quando 'l septemtrion del primo celo*: this is the thirtieth canto of this *Purgatorio*, in which is described that noble and longed-for Beatrice, namely Sacred Theology, who has the care and guardianship of the entire Church Militant. Which canto indeed is divided into four parts. In the first of which it is shown how this army encamped and stationed itself. In the second part, which begins there:
 
-> I have seen ere now at the beginning of day; Io vidi già nel comenciar del giorno,
+> I have seen ere now at the beginning of day;\
+> Io vidi già nel comenciar del giorno,
 
 the author describes Beatrice, as to her array and effect and affection.
 
 In the third, which begins there:
 
-> I saw the lady who first appeared to me; Vidi la donna che prima m'appario,
+> I saw the lady who first appeared to me;\
+> Vidi la donna che prima m'appario,
 
 is set forth the rebuke of Beatrice, which she made to Dante himself. In the fourth, which begins there:
 
-> Not only through the working of the great wheels; Non pur per l'opre de le rote magne,
+> Not only through the working of the great wheels;\
+> Non pur per l'opre de le rote magne,
 
 is set forth the praise which Beatrice made of the author himself, in order to be able to reprove him more freely.
 

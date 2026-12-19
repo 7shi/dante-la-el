@@ -24,13 +24,15 @@ he treats in general of the punishment of the avaricious and the prodigal.
 
 In the third, which begins there:
 
-> Maiestro mio; My master,
+> Maiestro mio;\
+> My master,
 
 he incidentally declares what Fortune is.
 
 In the fourth, which begins there:
 
-> Or discendiamo omai; Now let us descend straightway,
+> Or discendiamo omai;\
+> Now let us descend straightway,
 
 he will treat of the wrathful and the slothful together.
 

@@ -36,15 +36,24 @@ sed omnia, que tu vides, nota bene, et scribas. Tunc auctor vidit hic multas per
 
 *Tantum erant oculi mei fixi*. *Tant'eran li ochi mei fixi*: istud est tricesimumsecundum capitulum huius Purgatorii, in quo ponitur reditus descripti [exercitus] ad celum. Quod dividitur in quatuor partes. In prima auctor ponit dispositionem huius exercitus Ecclesie militantis. In secunda parte, que incipit ibi:
 
-Ego sentiebam ab omnibus murmurare Adam; Io sentiva mormorare a tutti Adamo, auctor describit reditum dicti exercitus ad celum.
+> Ego sentiebam ab omnibus murmurare Adam;\
+> Io sentiva mormorare a tutti Adamo,
+
+auctor describit reditum dicti exercitus ad celum.
 
 In tertia, que incipit ibi:
 
-Si ego possem retrahere; Se io podesse ritrarre, auctor describit fundationem Ecclesie Dei.
+> Si ego possem retrahere;\
+> Se io podesse ritrarre,
+
+auctor describit fundationem Ecclesie Dei.
 
 In quarta parte, que incipit, ibi:
 
-Hic eris tu pauco tempore; Quivi sarai tu poco tempo, auctor describit sub figura multas persecutiones, quas debet pati Ecclesia Dei militans in terra.
+> Hic eris tu pauco tempore;\
+> Quivi sarai tu poco tempo,
+
+auctor describit sub figura multas persecutiones, quas debet pati Ecclesia Dei militans in terra.
 
 Primo igitur auctor premictit continuationem, quia in fine capituli precedentis dicit se vidisse clare oculos Beatricis, quos non viderat per decem annos, quia decem fluxerunt a morte Beatricis usquequo venit huc et vidit eam; ideo stabat omnino actentus ut satiaretur de siti quam habuerat per decem annos, ita quod cum aliis sensibus nihil sentiebat, nec oculi sui curabant de alio, scilicet quam videre oculos Beatricis, quia risus Beatricis traxit oculos suos ad se, et postmodum volvit se versus manum sinistram, commotus ab illis [divis], quia ipse audivit sic quod noviter [nimis fixe] intuebatur.
 

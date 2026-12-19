@@ -20,13 +20,22 @@ In vicesimosexto capitulo, quod incipit: *Dum sic per extremitatem cornicis*, au
 
 In secunda, que incipit ibi:
 
-Ego qui duabus vicibus; Io che due volte, auctor respondet uni petitioni facte sibi ab una illarum. In tertia, que incipit ibi:
+> Ego qui duabus vicibus;\
+> Io che due volte,
 
-Nunc scis nostros actus; Or sai i nostri atti, illa anima prima manifestat se auctori.
+auctor respondet uni petitioni facte sibi ab una illarum. In tertia, que incipit ibi:
+
+> Nunc scis nostros actus;\
+> Or sai i nostri atti,
+
+illa anima prima manifestat se auctori.
 
 In quarta et ultima, que incipit:
 
-O frater, dixit ille; O frate, disse quello, che mo' te scerno, predicta anima pandit auctori duas alias animas modernas, quarum quelibet fuit magni valoris.
+> O frater, dixit ille;\
+> O frate, disse quello, che mo' te scerno,
+
+predicta anima pandit auctori duas alias animas modernas, quarum quelibet fuit magni valoris.
 
 Primo, more solito, auctor continuat [dicta] dicendis, tangens horam que tunc erat, unde ipse et sui duces ibant per extremitatem cornicis. Et dicit quod sol iam tendebat ad occasum; et magistro suo eum admonente, sol eum feriebat in humero dextro; et quia sol tendebat ad occasum, iam aier efficiebatur coloris albi, quia appropinquabat sero: et quia sol impediebatur, sive radius solis, a corpore Dantis, fiebat umbra, propter quam umbram illi mirabantur. Propter quam admirationem, illi inceperunt dicere: Videtur quod corpus illius non sit fictitium. Et tunc unus illorum interrogabat auctorem, quomodo erat quod ipse faciebat umbram, asserens se et illos spiritus habere maximum appetitum sciendi, quare faciebat umbram. Cui auctor libenter satisfecisset, nisi quia ipse admirabatur novum: quia ipse vidit gentem, quam non viderat, venire versus istam: et iste gentes versus, sive contra, istas venientes, osculabantur se invicem, sicut faciunt formice quando procurant sibi grana discurrentes per terram. Demum ille gentes pretereunt istas, et iste vadunt vias, et interim iterum reinveniunt se, et lacrymando dicebant aliqua que patebunt in textu: et illi qui primo interrogaverant auctorem, et adheserunt ei, [stabant] attenti ad auscultandum ipsum auctorem. Nunc ad textum descendo.
 
@@ -528,7 +537,14 @@ Nunc ego precor vos, [per] illam virtutem que conducit vos ad summum scalarum, v
 
 # La pena del fuoco a purgazione delle colpe del senso
 
-Finalmente il Poeta è arrivato tra' lussuriosi; e avanzando su quell'orlo, viene dal suo Maestro avvertito a guardarsi dalla fiamma che quivi fortemente ardeva. Molte eran l'ombre in essa avvolte, le quali avvedendosi che egli recava un corpo vero dal mostrarsi, per l'ombra di lui, la fiamma più rovente, gli si fecero da presso . . . . . quanto potevan farsi, per accertarsene, ma . . . . . sempre con riguardo Di non uscir dove non fossero arsi.
+Finalmente il Poeta è arrivato tra' lussuriosi; e avanzando su quell'orlo, viene dal suo Maestro avvertito a guardarsi dalla fiamma che quivi fortemente ardeva. Molte eran l'ombre in essa avvolte, le quali avvedendosi che egli recava un corpo vero dal mostrarsi, per l'ombra di lui, la fiamma più rovente, gli si fecero da presso
+
+> . . . . . quanto potevan farsi,
+
+per accertarsene, ma
+
+> . . . . . sempre con riguardo\
+> Di non uscir dove non fossero arsi.
 
 Questo incendio, che nel concetto del Poeta purga le carnali colpe nell'ultimo giro del Purgatorio col medesimo fuoco che brucia i riprovati nell'Inferno, o altrimenti con un turbine che flagella e travolge, è giustissimo; oltre che corrisponde appieno alla rivelazione divina. Imperocchè è ben conveniente che una pena corporea, e fra le corporee la più straziante, sia purgazione di que' falli, i quali, se da un lato per l'offesa alla natura umana abusata sono gravissimi, dall'altra, per il volontario, diminuito dalla veemenza della tentazione da cui procedono, possono avere un minor grado d'imputazione. Il fiero tormento dell'ardor della fiamma n'accenna la gravità; e la pena, quasi meramente esteriore, mostra che il fallo da espiare, più che interno, fu esteriore, e quindi vi furon quasi sempre circostanze o ragioni che ne scemarono l'imputabilità. Onde disse San Gregorio, che tali colpe sensuali sono di minor colpa delle spirituali, e perciò nella scala digradante, immaginata dal Poeta, tengono la sommità.
 

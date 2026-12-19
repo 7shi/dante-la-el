@@ -30,15 +30,24 @@ In capitulo vicesimotertio, quod incipit: *Taciti, soli, sine sotietate*, auctor
 
 In secunda, que incipit:
 
-Laggiù trovammo; Ibi inferius reperimus, auctor describit penam ypocritarum in generali.
+> Laggiù trovammo;\
+> Ibi inferius reperimus,
+
+auctor describit penam ypocritarum in generali.
 
 In tertia, que incipit ibi:
 
-Perch'io al duca mio; Ex quo ego duci meo, auctor describit in speciali duos spiritus modernos, qui enormiter peccarunt in ypocrisi.
+> Perch'io al duca mio;\
+> Ex quo ego duci meo,
+
+auctor describit in speciali duos spiritus modernos, qui enormiter peccarunt in ypocrisi.
 
 In quarta, que incipit ibi:
 
-Io comenzai, Frati, i vostri mali; Ego incepi, Fratres, vestra mala, describuntur aliqui antiqui spiritus, radix et fundamentum ypocrisis qui fuerunt.
+> Io comenzai, Frati, i vostri mali;\
+> Ego incepi, Fratres, vestra mala,
+
+describuntur aliqui antiqui spiritus, radix et fundamentum ypocrisis qui fuerunt.
 
 Primo igitur, continuando dicta dicendis, volens ostendere, quomodo ipse et Virgilius pervenerunt de quinta bolgia ad sextam, dicit: Taciti, soli, sine sotietate; ad denotandum quomodo erant intenti ad novam fictionem, quam erant facturi, meditando et speculando, et speculationem impedit societas; ideo erant taciti et soli (etiam clamores impediunt); vel soli, qui hucusque habuerunt sodalitium decem demonum, nunc non erant plus sotiati. Ibamus unus ante et alter post, sicut Fratres Minores vadunt per viam; tamen dignior, scilicet Virgilius, ibat ante ad passum.
 

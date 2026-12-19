@@ -16,15 +16,24 @@ In the twenty-second canto, which begins: *I have already seen knights*, etc., t
 
 In the second part, which begins there:
 
-Io vidi, et ancora; I saw, and still, he introduces in particular one spirit, a notorious barrator, who was most wickedly treated by the demons.
+> Io vidi, et ancora;\
+> I saw, and still,
+
+he introduces in particular one spirit, a notorious barrator, who was most wickedly treated by the demons.
 
 In the third, which begins there:
 
-Lo duca meo; My leader, that spirit makes known several other spirits.
+> Lo duca meo;\
+> My leader,
+
+that spirit makes known several other spirits.
 
 In the fourth, which begins there:
 
-Oimè, vedete; Woe is me, behold, the author shows how that most shrewd spirit deceives all those demons amid great dispute and strife. The author says therefore, first, continuing: I have already seen knights move camp, that is, break camp and begin the storm, that is, the tumult; and make their muster, their display, that is, their review, as mercenary soldiers do when they show themselves in public so that they may be enrolled or counted; and sometimes retreat for their escape. The author means in effect to say that he was seeking a fitting comparison to describe that foul act which that demon was doing, who was trumpeting with his rump, who was captain of those ten. Nor could the author find any proper signal to indicate it, neither on land, nor on sea, nor in any place in the world, neither in peace, nor in war; and yet in diverse places and at diverse times diverse signals are made. When camps of men-at-arms are raised, that is, shifted, certain signals are made, and it is necessary to use great caution. And thus the author notes that he himself had been present in such camps. *Stormo*: that is, tumult.
+> Oimè, vedete;\
+> Woe is me, behold,
+
+the author shows how that most shrewd spirit deceives all those demons amid great dispute and strife. The author says therefore, first, continuing: I have already seen knights move camp, that is, break camp and begin the storm, that is, the tumult; and make their muster, their display, that is, their review, as mercenary soldiers do when they show themselves in public so that they may be enrolled or counted; and sometimes retreat for their escape. The author means in effect to say that he was seeking a fitting comparison to describe that foul act which that demon was doing, who was trumpeting with his rump, who was captain of those ten. Nor could the author find any proper signal to indicate it, neither on land, nor on sea, nor in any place in the world, neither in peace, nor in war; and yet in diverse places and at diverse times diverse signals are made. When camps of men-at-arms are raised, that is, shifted, certain signals are made, and it is necessary to use great caution. And thus the author notes that he himself had been present in such camps. *Stormo*: that is, tumult.
 
 Forerunners I saw throughout our land, O Aretines, that is, territory; and I saw raiding bands go forth, that is, troops, or multitudes of armed men, strike tournaments, that is, in tournaments, and run at jousts. In Italy there were great factional divisions, and still more in Tuscany; but most of all in Arezzo. The author means to say that, while he was a young man, he was present when the city of Arezzo was all in tumult. *Giostre*, jousts. This he was able to see in several cities of Italy. Sometimes with trumpets, sometimes with bells, with timbrels, drums, and with signals of castles, and with things native to us, that is, which are in our use, and with foreign things, that is, which are outside our use. Nor ever, that is, never, with so strange a pipe, shawm (*cialamella*), or *busso* (it is a kind of instrument which is blown with the mouth), did I see horsemen move, nor foot-soldiers, nor a ship at signal of land or star. Those two signals are made at sea, given by star or beacon light.
 

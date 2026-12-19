@@ -20,19 +20,22 @@ In nono capitulo, quod incipit: *Ille color*, auctor ostendit quomodo, in despec
 
 In secunda, que incipit ibi:
 
-> E altro disse; ma non l'ho a mente; Et aliud dixit; sed non recordor,
+> E altro disse; ma non l'ho a mente;\
+> Et aliud dixit; sed non recordor,
 
 describit monstra infernalia, que apparuerunt in ista turri super portam, causa denegandi introytum predictis.
 
 In tertia vero, que incipit ibi:
 
-> E già veneva; Et iam veniebat super turbidas undas,
+> E già veneva;\
+> Et iam veniebat super turbidas undas,
 
 describitur ille, qui introduxit eos in civitatem, aperta ianua.
 
 In quarta, que ponitur ibi:
 
-> E io che avea di riguardar disio; Et ego qui habebam desiderium videndi,
+> E io che avea di riguardar disio;\
+> Et ego qui habebam desiderium videndi,
 
 describitur prima pena illorum, qui sunt in civitate, que reperitur ibi in introytu porte, scilicet pena hereticorum, etc.
 
@@ -540,7 +543,9 @@ Il Poeta col suo maestro è alle porte della città di Dite, dove si sente terri
 
 > Ond'esta tracotanza in voi s'alletta?
 
-> Perchè ricalcitrate a quella voglia A cui non puote mai il fin esser mozzo, E che più volte v'ha cresciuto doglia?
+> Perchè ricalcitrate a quella voglia\
+> A cui non puote mai il fin esser mozzo,\
+> E che più volte v'ha cresciuto doglia?
 
 E i due entrano nella temuta città.
 

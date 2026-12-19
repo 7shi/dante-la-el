@@ -16,13 +16,22 @@ In this fifteenth canto, which begins: *Benign will, in which melts*, etc., the 
 
 In the second part, which begins there:
 
-Thence to seeing and hearing; Inde a vedere e odire, that soul renders thanks to God for the author's coming into heaven. In the third part, which begins there:
+> Thence to seeing and hearing;\
+> Inde a vedere e odire,
 
-O bough of mine in which; O fronda mia in che, that soul shows the author its kindred and how the author had descended from that soul.
+that soul renders thanks to God for the author's coming into heaven. In the third part, which begins there:
+
+> O bough of mine in which;\
+> O fronda mia in che,
+
+that soul shows the author its kindred and how the author had descended from that soul.
 
 In the fourth part, which begins:
 
-In so quiet and so fair a life; A così riposato e a così bello, the same soul makes known to the author its name and its district in Florence where it was born, and how the author's kindred took the name of the Alighieri.
+> In so quiet and so fair a life;\
+> A così riposato e a così bello,
+
+the same soul makes known to the author its name and its district in Florence where it was born, and how the author's kindred took the name of the Alighieri.
 
 In the first part, therefore, the author first joins what has been said to what is to be said, asserting that those beatified souls rested from motion and from singing solely in order to give the author occasion to question them about whatever he wished: which those souls did out of the benign will which they had. For a benign will is the cause of good love; in a benign and good will melts, that is, becomes liquid, or by melting appears, the good love that breathes and loves rightly. Thus, on the contrary, from a depraved and evil will, and in it, covetous love and evil cupidity melts, that is, clearly appears in an iniquitous will. This benign will, therefore, imposed silence upon those souls, that is, out of a good will those souls fell silent and ceased from singing and motion; which souls the right hand of heaven, that is, the power of God, exalts one more than another. And since out of their pure liberality those souls thus offered themselves to the author, how is it to be believed that they, when asked about anything, would refuse what was asked?—that is, it is not to be believed.
 

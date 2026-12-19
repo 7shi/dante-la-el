@@ -36,15 +36,24 @@ In isto tricesimotertio capitulo, quod incipit: *Os suum amovit a fero pastu*, a
 
 *La bocca sollevò dal fiero pasto*. *Os sublevavit a fero pastu*: hoc est tricesimumtertium capitulum huius Inferni, in quo auctor continuat dicta dicendis, et maxime hystoriam istorum duorum dictorum, scilicet archiepiscopi Rogerii, et comitis Ugolini de Pisis, et de tertia specie proditorum et eorum pena. Dividitur autem hoc capitulum in quatuor partes. In quarum prima continuat dicta dicendis. In secunda parte, que incipit ibi.
 
-Ay Pisa, vituperio; Ay Pise, vituperium, exclamat contra civitatem Pisarum, ponendo et tractando de tertia specie proditorum, qui prodiderunt amicos et consanguineos ad mensam propriam.
+> Ay Pisa, vituperio;\
+> Ay Pise, vituperium,
+
+exclamat contra civitatem Pisarum, ponendo et tractando de tertia specie proditorum, qui prodiderunt amicos et consanguineos ad mensam propriam.
 
 In tertia parte, que incipit ibi:
 
-Innocenti faceano l'età novella; Innocentes eos faciebat etas nova, facit mentionem de duobus spiritibus modernis, quorum quilibet commisit proditionem de tertia specie.
+> Innocenti faceano l'età novella;\
+> Innocentes eos faciebat etas nova,
+
+facit mentionem de duobus spiritibus modernis, quorum quilibet commisit proditionem de tertia specie.
 
 In quarta, que incipit ibi:
 
-E un de'tristi della fredda costa, Et unus de tristibus, tractat de duobus aliis spiritibus, consimilibus predictis, qui prodiderunt suos consanguineos et benefactores suos. Quantum ad primum, auctor continuat dicta dicendis: nam in fine capituli precedentis hortatus fuit illum, qui corrodebat cerebrum alterius, ut loqueretur secum, et narraret causam tanti odii, etc. Tunc ille, scilicet comes Ugolinus, destitit a tali corrosione et levavit os suum a tam fero et crudeli pastu, quia ferum et crudele est comedere carnem humanam et crudam.
+> E un de'tristi della fredda costa,\
+> Et unus de tristibus,
+
+tractat de duobus aliis spiritibus, consimilibus predictis, qui prodiderunt suos consanguineos et benefactores suos. Quantum ad primum, auctor continuat dicta dicendis: nam in fine capituli precedentis hortatus fuit illum, qui corrodebat cerebrum alterius, ut loqueretur secum, et narraret causam tanti odii, etc. Tunc ille, scilicet comes Ugolinus, destitit a tali corrosione et levavit os suum a tam fero et crudeli pastu, quia ferum et crudele est comedere carnem humanam et crudam.
 
 *La bocca sollevò*, os, sublevavit a fero pastu, idest crudeli, ille peccator, forbendo, sive forbiendo, illam, alias illud, ad capillos capitis, idest archiepiscopi, quod ipse retro destruxerat, scilicet, mordendo devastaverat.
 
@@ -584,25 +593,62 @@ Ay Ianuenses, homines diversi ab omni more et pleni malitia omni, quare non esti
 
 Siamo col Poeta nella vasta ghiacciaia, che trovò ultimo strato del suo Inferno, e in cui migliaia di traditori son fissi in gelatina che lor fa battere i denti: traditori di parenti, traditori della patria, traditori di amici che gli ebbero beneficati, traditori delle potestà civili ed ecclesiastiche; ciascuno punito in quel grado d'intensità che corrisponde al tradimento commesso: i sommi, tra gli ultimi, stretti in bocca a Satana, che fieramente li maciulla; e il più infame di tutti, l'anima più nera che apparve su la terra, Giuda Iscariot, con le gambe di fuora che si dibattono per dolore, e il capo dentro presso al cuore dell'ibrido spirito, che avevalo invaso nel momento del delitto.
 
-Ma in mezzo a questa turba de' traditori, l'animo s'impietosisce ad una scena inaspettata: scena terribile, se altra mai potesse darsene; ma ad un tempo di tanta commozione, che ti è impossibile frenar le lagrime. È la scena del conte Ugolino e de' figliuoli spenti dalla fame. Perchè, se ti fa rabbrividire il veder quel misero co' denti afferrato al capo dell'arcivescovo Ruggiero Là 've 'l cervel s'aggiunge con la nuca; e poi La bocca sollevar dal fiero pasto, . . . . . . . forbendola a' capegli Del capo ch'egli avea di retro guasto; e se infine ti stringono viepiù il cuore le parole che volge al Poeta, . . . . . tu vuoi ch' io rinnovelli Disperato dolor che 'l cuor mi preme, Già pur pensando, pria ch'io ne favelli; tutto il rimanente è un dramma di pietà, che non sarà mai agguagliato da altri, per la parte che vi hanno gli affetti domestici e l'innocenza de' figli dell'infelice messi a morte sì crudele.
+Ma in mezzo a questa turba de' traditori, l'animo s'impietosisce ad una scena inaspettata: scena terribile, se altra mai potesse darsene; ma ad un tempo di tanta commozione, che ti è impossibile frenar le lagrime. È la scena del conte Ugolino e de' figliuoli spenti dalla fame. Perchè, se ti fa rabbrividire il veder quel misero co' denti afferrato al capo dell'arcivescovo Ruggiero
+
+> Là 've 'l cervel s'aggiunge con la nuca;
+
+e poi
+
+> La bocca sollevar dal fiero pasto,\
+> . . . . . . . forbendola a' capegli\
+> Del capo ch'egli avea di retro guasto;
+
+e se infine ti stringono viepiù il cuore le parole che volge al Poeta,
+
+> . . . . . tu vuoi ch' io rinnovelli\
+> Disperato dolor che 'l cuor mi preme,\
+> Già pur pensando, pria ch'io ne favelli;
+
+tutto il rimanente è un dramma di pietà, che non sarà mai agguagliato da altri, per la parte che vi hanno gli affetti domestici e l'innocenza de' figli dell'infelice messi a morte sì crudele.
 
 Questo luogo, assegnato a tale scena dal Poeta, è di mirabilissimo effetto, perchè rende maggiormente fosca la dipintura, che prima e dopo ci dà de' traditori: il delitto dei quali, come quello che procede quasi unicamente da intelletto e da volontà traviata, non tocca punto la sensibilità del cuore, ma è un orgoglio che ferisce e ributta; e quel ghiaccio, che gli stringe e cuoce, è la propria punizione che gli corrisponde. Al movente d'ogni altro misfatto può andar congiunta qualche seduzione, che tocchi la parte nostra sensitiva, tanto facile a commoversi; al tradimento no: esso non è che calcolata macchinazione di malizia crudele per il satanico gusto della rovina, a cui trarrà o parenti, o amici, o patria, o qualunque virtù, di cui il traditore si attrista e vuole l'annientamento.
 
-Quindi, veduto che s'ebbe il Poeta . . . . . davante E sotto i piedi *il* lago che per gelo Avea di vetro, e non d'acqua, sembiante, mostra una tal quale compiacenza nel descrivere il modo con cui i traditori vi sono dentro immersi e stretti:
+Quindi, veduto che s'ebbe il Poeta
 
-> E come a gracidar si sta la rana Col muso fuor dell'acqua, quando sogna Di spigolar sovente la villana, Livide, infin là dove appar vergogna, Eran l'ombre dolenti nella ghiaccia Mettendo i denti in nota di cicogna.
+> . . . . . davante\
+> E sotto i piedi *il* lago che per gelo\
+> Avea di vetro, e non d'acqua, sembiante,
 
-> Ognuna tenea in giù volta la faccia; Da bocca il freddo, e dagli occhi 'l cuor tristo, Tra lor testimonianza si procaccia.
+mostra una tal quale compiacenza nel descrivere il modo con cui i traditori vi sono dentro immersi e stretti:
 
-La qual compiacenza diresti che in lui s'accrescesse, trovati che n'ebbe due insieme congiunti. Ai quali dimandato chi fossero, Ditemi, voi, che sì stringete i petti, Diss' io: Chi sete? . . . . .
+> E come a gracidar si sta la rana\
+> Col muso fuor dell'acqua, quando sogna\
+> Di spigolar sovente la villana,\
+> Livide, infin là dove appar vergogna,\
+> Eran l'ombre dolenti nella ghiaccia\
+> Mettendo i denti in nota di cicogna.
+
+> Ognuna tenea in giù volta la faccia;\
+> Da bocca il freddo, e dagli occhi 'l cuor tristo,\
+> Tra lor testimonianza si procaccia.
+
+La qual compiacenza diresti che in lui s'accrescesse, trovati che n'ebbe due insieme congiunti. Ai quali dimandato chi fossero,
+
+> Ditemi, voi, che sì stringete i petti,\
+> Diss' io: Chi sete? . . . . .
 
 immediatamente li ritrae così al vivo che ci par di averli presenti e di vederli nel crudele loro martirio:
 
-> E poi ch'ebber li visi a me eretti, Gli occhi lor, ch'eran pria pur dentro molli, Gocciâr su per le labbra; e 'l gelo strinse Le lagrime tra essi, e riserrolli.
+> E poi ch'ebber li visi a me eretti,\
+> Gli occhi lor, ch'eran pria pur dentro molli,\
+> Gocciâr su per le labbra; e 'l gelo strinse\
+> Le lagrime tra essi, e riserrolli.
 
 Finalmente son qui da ricordare le fiere parole, che il Poeta rispondeva ad un d'essi, il Bocca, di cui giurava rinnovar l'onta, appena avesse fatto sopra terra ritorno:
 
-> Omai, diss' io, non vo' che più favelle, Malvagio traditor; ch'alla tua onta Io porterò di te vere novelle.
+> Omai, diss' io, non vo' che più favelle,\
+> Malvagio traditor; ch'alla tua onta\
+> Io porterò di te vere novelle.
 
 In somma, si sente che egli ha l'animo profondamente indignato contro tali ribaldi. Nè, invero, vi sarà mai, fuori che uomini apostati, i quali abbiano rinnegata l'intera civiltà creata dal Cristianesimo, chi ardisca tentarne la reintegrazione so-
 

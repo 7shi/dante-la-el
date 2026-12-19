@@ -14,15 +14,22 @@ In this twentieth canto, which begins: *Against a better will*, etc., the author
 
 *Against a better will*. *Contra meglior volere*: this is the twentieth canto of this *Purgatorio*, in which, the general punishment of the avaricious—which is purged here in this fifth circle of Purgatory—having been set forth in the preceding canto, the author teaches us to avoid one's own avarice. Which canto is divided into four parts. In the first of these the author sets forth many good effects of generosity and liberality, which are opposed to avarice, so that in this first part liberality, the opposite of avarice, is praised. In the second, which begins:
 
-O soul, who speak so well; O anima che tanto ben parli, there is set forth a modern spirit, entangled in the vice of avarice, who narrates many sins to be committed by his heirs and successors.
+> O soul, who speak so well;\
+> O anima che tanto ben parli,
+
+there is set forth a modern spirit, entangled in the vice of avarice, who narrates many sins to be committed by his heirs and successors.
 
 In the third, which begins there:
 
-Whatever I said of that sole spouse of the Holy Spirit; Ch'io che diceva de quella unica sposa de lo Spirito Sancto, the author enumerates the wicked effects of avarice itself.
+> Whatever I said of that sole spouse of the Holy Spirit;\
+> Ch'io che diceva de quella unica sposa de lo Spirito Sancto,
+
+the author enumerates the wicked effects of avarice itself.
 
 In the fourth part, which begins there:
 
-> We had already departed from him; Nui eravam partiti già de esso.
+> We had already departed from him;\
+> Nui eravam partiti già de esso.
 
 there is described a marvelous occurrence, which came to pass there, and appeared, or emerged, in this circle of avarice.
 
@@ -203,11 +210,18 @@ Afterward we resumed our holy journey, looking back at the shades who lay upon t
 
 Scarcely had we departed (says the Poet) from Hugh Capet (who narrated to him his own lineage and the grievous ills that it caused Italy to suffer),
 
-> When I felt, like a thing that falls, the mountain tremble: whereupon a chill seized me, such as is wont to seize him who goes to death.
+> When I felt, like a thing that falls,\
+> the mountain tremble: whereupon a chill seized me,\
+> such as is wont to seize him who goes to death.
 
-> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Then began on all sides a cry such that the master drew toward me, saying: Fear not, while I guide you.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Then began on all sides a cry\
+> such that the master drew toward me,\
+> saying: Fear not, while I guide you.
 
-*Gloria in Excelsis*, all, *Deo* they were saying, from what I gathered close by, whence the cry could be understood.
+> *Gloria in Excelsis*, all, *Deo*\
+> they were saying, from what I gathered close by,\
+> whence the cry could be understood.
 
 > We stood motionless and in suspense, like the shepherds who first heard that song, until the trembling ceased, and it was ended.
 

@@ -15,17 +15,22 @@ In this ninth canto, which is very noteworthy, which begins: *The concubine of a
 
 *La concubina de Titone antiquo*. *The concubine of ancient Tithonus*: this is the ninth canto of this *Purgatorio*, in which the author—since in the eight preceding cantos he treated of Antepurgatory, in which the negligent who delayed repenting of their sins until death are confined, setting forth five species of negligence—begins to treat of true Purgatory; and this canto is divided into four parts. In the first of which the author sets forth his wondrous dream.
 
-> In the second, which begins there: Not otherwise did Achilles; Non altramente Achille,
+In the second, which begins there:
+
+> Not otherwise did Achilles;\
+> Non altramente Achille,
 
 is set forth the exposition of the dream.
 
 In the third part, which begins there:
 
-> Reader, you see well; Lettor, tu vedi bene,
+> Reader, you see well;\
+> Lettor, tu vedi bene,
 
 he sets forth the gate and the doorkeeper, or porter, of Purgatory. In the fourth part, which begins there:
 
-> Ash, or earth; Cinere, o terra,
+> Ash, or earth;\
+> Cinere, o terra,
 
 the author sets forth how he entered Purgatory, and how he was brought in by the doorkeeper.
 

@@ -19,13 +19,22 @@ which third age is figured by brass. The fourth age was of iron. This statue hol
 
 In the second, which begins there:
 
-Io commenzai; I began, there is set forth an ancient spirit, who was ever violent against God, blaspheming Him and denying Him.
+> Io commenzai;\
+> I began,
+
+there is set forth an ancient spirit, who was ever violent against God, blaspheming Him and denying Him.
 
 In the third, which is placed there:
 
-Ora mi vien; Now come after me, he subtly sets forth the origin of all the infernal rivers. In the fourth, which begins there:
+> Ora mi vien;\
+> Now come after me,
 
-E io a lui: Se'l presente; And I to him, he proposes two small doubts to Virgil concerning the foregoing matters.
+he subtly sets forth the origin of all the infernal rivers. In the fourth, which begins there:
+
+> E io a lui: Se'l presente;\
+> And I to him,
+
+he proposes two small doubts to Virgil concerning the foregoing matters.
 
 Returning to the first part, the author joins the end of the preceding canto with the beginning of this one, saying: Since Messer Lotto degli Agli besought me to gather up his scattered members, because he was of Florence just as I am, I wished to do what he besought of me, and I did so.
 

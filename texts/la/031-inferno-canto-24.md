@@ -28,15 +28,22 @@ In capitulo vicesimoquarto, quod incipit: *In illa parte iunioris anni*, dat Vir
 
 *In illa parte iuvenculi anni*. *E'n quella parte del giovenecto anno*: istud est vicesimumquartum capitulum huius Inferni, in quo auctor tractat de septima specie fraudis, scilicet de latrocinio, sive de furto; quod capitulum dividitur in quatuor partes. In quarum prima describit dispositionem Virgilii et recessum a sexta bolgia. In secunda dat Virgilius bonum consilium auctori et bona verba; que incipit ibi:
 
-> Omai convien che tu [te] spoltre; Admodum oportet quod tu te spoltres.
+> Omai convien che tu [te] spoltre;\
+> Admodum oportet quod tu te spoltres.
 
 In tertia, que incipit ibi:
 
-Nui descendemmo; Nos descendimus, ponitur in generali pena latronum.
+> Nui descendemmo;\
+> Nos descendimus,
+
+ponitur in generali pena latronum.
 
 In quarta, que incipit ibi:
 
-Ed ecco ad un che; Et ecce ad unum, qui erat, describitur in speciali de pena latronum, ponendo unum spiritum modernum, scilicet Vannem Fucci de Pistorio. In prima parte ponit auctor dispositionem Virgilii per quamdam comparationem, que est talis. In mense iuvenculi anni, scilicet de mense ianuarii, aliquando descendit pruina, que est nivi similis et quasi soror nivis; et in tali mense sol est in Aquario, quando noctes incipiunt decrescere: tamen pruina modicum durat, quia, oriente sole, subito pruina liquefit. Rusticus pauper, qui non habet nisi aliquas paucas oves, videns terram et campaniam albam, ac si descendisset nix, percutit sibi crus, et revertitur domum mestus, nesciens quid faciat aut debeat facere. Post modicum redit extra domum, et iam videt terram discopertam, quia pruina est liquefacta: assumit spem, videndo mundum facie mutatum in modico spatio temporis, et accipiens virgam, extra oviculas ad pascua ducit. Ita Dantes, videns Virgilium turbatum, fuit scandalizatus, sicut rusticus videns pruinam. Sed postea, quando vidit tam placabiliter eum ad se loquentem et se tractantem, fuit consolatus, sicut rusticus, videns mundum faciem mutasse, liquefacta pruina.
+> Ed ecco ad un che;\
+> Et ecce ad unum, qui erat,
+
+describitur in speciali de pena latronum, ponendo unum spiritum modernum, scilicet Vannem Fucci de Pistorio. In prima parte ponit auctor dispositionem Virgilii per quamdam comparationem, que est talis. In mense iuvenculi anni, scilicet de mense ianuarii, aliquando descendit pruina, que est nivi similis et quasi soror nivis; et in tali mense sol est in Aquario, quando noctes incipiunt decrescere: tamen pruina modicum durat, quia, oriente sole, subito pruina liquefit. Rusticus pauper, qui non habet nisi aliquas paucas oves, videns terram et campaniam albam, ac si descendisset nix, percutit sibi crus, et revertitur domum mestus, nesciens quid faciat aut debeat facere. Post modicum redit extra domum, et iam videt terram discopertam, quia pruina est liquefacta: assumit spem, videndo mundum facie mutatum in modico spatio temporis, et accipiens virgam, extra oviculas ad pascua ducit. Ita Dantes, videns Virgilium turbatum, fuit scandalizatus, sicut rusticus videns pruinam. Sed postea, quando vidit tam placabiliter eum ad se loquentem et se tractantem, fuit consolatus, sicut rusticus, videns mundum faciem mutasse, liquefacta pruina.
 
 Dicit hic auctor: In illa parte iuvenculi anni. Vocat hic auctor annum iuvenculum, principium mensis ianuarii, in quo ianuario sol est in Aquario, in quo sol crines sub Aquario temperat, et iam noctes ad meridiem, scilicet versus, vadunt, quando pruina super terram exemplat, idest exemplificat, ymaginem sue sororis albe, scilicet nivis: sed parum durat sue penne moderamen, scilicet quia pruina cito liquefit. Rusticus, cui *rauba*, idest rerum copia, deficit, vel cui victualia incipiunt deficere, surgit, scilicet de lecto, valde mane, et respicit et videt campaniam, idest terram latam, albefieri totam; unde ipse sibi percutit crus, redit domum, et hinc illinc languet, idest conqueritur intra se, sicut mestus, qui nescit id quod faciat, idest quod facere debeat: postmodum redit, idest vadit extra domum, et spem reassumit, videndo mundum permutasse faciem in
 
@@ -560,10 +567,11 @@ Ma ad un tempo ci fa sapere altrove, che la vana gloria
 > Che viene e va, e quei la discolora\
 > Per cui ell'esce della terra acerba;
 
-e che\
-Non è il mondan rumore altro che un fiato\
-Di vento, ch'or vien quinci e or vien quindi,\
-E muta nome perchè muta lato.
+e che
+
+> Non è il mondan rumore altro che un fiato\
+> Di vento, ch'or vien quinci e or vien quindi,\
+> E muta nome perchè muta lato.
 
 Operare, adunque, in rispondenza delle attitudini che Dio ci ebbe largite, e secondo i fini della sua infinita sapienza; e operando contribuire all'opera della civiltà, cominciata nell'Eden, poi dalla prima colpa e dalle sue conseguenze viziata e intralciata, ma non spenta, nè impedita dal come che sia proseguire; ristorata finalmente in Cristo e da Cristo, perchè raggiunga il compimento assegnatole quaggiù; e così operando, non mirare che all'opera stessa e alla sapienza del Creatore, il quale la ordinava, dimentichi di noi medesimi, che ne averemo il guiderdone lassù dove è destinata a ricevere il pieno suo compimento, tramutandosi, ci si perdoni l'improprietà della frase, nell'incivilimento celeste, o meglio nel beato regno di Dio; questa è la vera virtù, questa la vera gloria che più non muore, e che splende anche quaggiù, eternandovi il nostro nome; e tanto maggiormente quanto più avremo dimenticato noi stessi, e non avremo mirato che ad essa opera e al debito nostro di contribuirvi secondo le intenzioni del Creatore e gl'impulsi che ce n'ebbe dati.
 

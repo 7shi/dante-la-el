@@ -20,17 +20,20 @@ In vicesimonono capitulo, quod incipit: *Cantando* sic[ut] *domina philocapta*, 
 
 In secunda parte, que incipit ibi:
 
-> Dum ego ibam inter tot primitias; Mentre io m'andava tra tante primitie,
+> Dum ego ibam inter tot primitias;\
+> Mentre io m'andava tra tante primitie,
 
 describuntur mirabilia insignia, que sequuntur illa luminaria.
 
 In tertia parte, que incipit ibi:
 
-> Domina michi clamavit; La donna me sgridò,
+> Domina michi clamavit;\
+> La donna me sgridò,
 
 describuntur in generali exercitus cum suis principibus. In quarta parte, que incipit:
 
-> Spatium intra eorum quatuor; Lo spatio dentro a lor quatro,
+> Spatium intra eorum quatuor;\
+> Lo spatio dentro a lor quatro,
 
 describitur currus triumphalis et ille qui ducit illum currum predictum.
 

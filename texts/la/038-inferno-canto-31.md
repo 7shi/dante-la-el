@@ -30,19 +30,22 @@ In isto tricesimoprimo capitulo, quod incipit: *Vnamet lingua me momordit*, etc.
 
 In secunda, que incipit ibi:
 
-> E io scorgeva già; Ego discernebam iam.
+> E io scorgeva già;\
+> Ego discernebam iam.
 
 tractatur in speciali de uno gigante famoso in Sacra Scriptura, scilicet de Nembroth.
 
 In tertia, que incipit ibi:
 
-> Facemmo adoncha; Fecimus igitur longius iter,
+> Facemmo adoncha;\
+> Fecimus igitur longius iter,
 
 fit mentio de uno alio Gigante, de quo poete loquuntur, scilicet Fialte.
 
 In quarta, que incipit ibi:
 
-> Noi procedemmo più avante; Nos processimus ulterius tunc,
+> Noi procedemmo più avante;\
+> Nos processimus ulterius tunc,
 
 tractatur de uno alio Gigante, distincto ab aliis, de quo fit mentio penes hystoricos et etiam apud poetas, qui posuit manibus suis Virgilium et auctorem in circulum puthei abyssi.
 
@@ -551,7 +554,7 @@ Arrivando egli con la sua guida al nono ed ultimo cerchio del suo Inferno, gli p
 
 Poi, con sorpresa non minore, ne comincia a sentire lo strano linguaggio:
 
-*Rafel mai amech zabi almi*:
+> *Rafel mai amech zabi almi*:
 
 parole, forse, tratte da più lingue d'Oriente, dove avvenne la confusione, di cui colpiva Iddio i costruttori della torre Babelica, e cominciò la formazione delle lingue nuove. E Virgilio gli addita allora colui, che forse aveva proposto agli altri il superbo pensiero, benchè di questo la Scrittura non faccia parola:
 

@@ -15,23 +15,27 @@
 
 *To run over better water it raises its sails*. *Per correr miglior acqua alza le vele*: this is the second book of the *Comedy* of Dante, etc., etc., or it is *Purgatorio*; and this book is divided in its primary division into a proem and a treatise. The proem is contained in the first canto; the treatise begins at the start of the second canto:
 
-> Già era; Now the sun had reached.
+> Già era;\
+> Now the sun had reached.
 
 In the proem the author sets forth certain things beforehand, invokes, and describes the time; and thus this first canto of the [book of] *Purgatorio*, in which the proem is contained, can and ought to be divided into four parts. In the first part of which he sets forth what has been said, proposes certain things, invokes, and describes the time. In the second part, which begins there:
 
-> Como del loro sguardo; As soon as from their gaze,
+> Como del loro sguardo;\
+> As soon as from their gaze,
 
 the author describes the guardian, or doorkeeper, of this pass, making certain inquiries of Virgil and the author.
 
 In the third part, which begins there:
 
-> Marcia piacque tanto; Marcia pleased so much,
+> Marcia piacque tanto;\
+> Marcia pleased so much,
 
 the doorkeeper, or guardian, grants passage, laying certain commands upon him.
 
 In the fourth part, which begins there:
 
-> Così sparì, e io su mi levai; Thus he vanished, and I upward,
+> Così sparì, e io su mi levai;\
+> Thus he vanished, and I upward,
 
 he shows how the author did those things which were enjoined upon him.
 
@@ -180,13 +184,17 @@ Just as the abyss imagined by Alighieri is an immense inverted cone within our g
 
 On the other hand, the dogma of Purgatory implies only a temporary expiation of punishment in the assured possession of divine love, to which the souls that have passed over in grace and are destined for glory must submit: and therefore Dante, no sooner had he come forth with his guide from the infernal air, which had so saddened him both physically and morally, and had put forth his head into the opposite hemisphere, beheld again fair things, which gladdened anew his mind and heart. And first,
 
-The fair planet that encourages to love,\
-which\
-Made all the east smile,\
-Veiling the Fishes that were in her train:\
-then, on the right hand, toward the other pole,\
-. . . . . . . . . . . four stars,\
-Never seen save by the first people,
+> The fair planet that encourages to love,
+
+which
+
+> Made all the east smile,\
+> Veiling the Fishes that were in her train:
+
+then, on the right hand, toward the other pole,
+
+> . . . . . . . . . . . four stars,\
+> Never seen save by the first people,
 
 in whose splendor the heaven seemed to rejoice. In short, we are in the kingdom of light and of love, which are identical with one another, and whose full revelation will be had in heaven.
 

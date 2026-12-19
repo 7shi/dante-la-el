@@ -16,17 +16,22 @@ In the thirtieth canto, which begins: *In the time when Juno*, the author contin
 
 In the second, which begins there:
 
-Ma nè di Tebe furie; But never furies of the Thebans, the author treats of the punishment of those who falsified their own person.
+> Ma nè di Tebe furie;\
+> But never furies of the Thebans,
+
+the author treats of the punishment of those who falsified their own person.
 
 In the third, which begins there:
 
-> Io vidi uno a guisa di liuto:
+> Io vidi uno a guisa di liuto:\
+> I saw one made,
 
-I saw one made, the punishment of those who falsified coin is set forth.
+the punishment of those who falsified coin is set forth.
 
 In the fourth, which is placed there:
 
-> E io a lui: Chi son; And I to him: Who are they?
+> E io a lui: Chi son;\
+> And I to him: Who are they?
 
 the punishment of those who falsified the alloy of gold is set forth, together with one good lesson.
 

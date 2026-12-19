@@ -32,15 +32,22 @@ The Church Triumphant is that which is in heaven, which is already in the father
 
 In the second part, [which] begins there:
 
-There appeared to me just as sometimes appears; E li ci apparve, siccom'egli appare, there is described a lady whom the author found there, who was gathering flowers while singing sweetly.
+> There appeared to me just as sometimes appears;\
+> E li ci apparve, siccom'egli appare,
+
+there is described a lady whom the author found there, who was gathering flowers while singing sweetly.
 
 In the third part the author raised a question to this lady concerning the wind and the water, which are there contrary to the natural course; which begins there:
 
-> And you who are in front; E tu che dinanze.
+> And you who are in front;\
+> E tu che dinanze.
 
 In the fourth part, which begins there:
 
-And although [avegnat], that is, let us grant that enough; Et avvegna assai, the author subjoins a notable meaning in confirmation of all the aforesaid things. This canto is wholly to be expounded and understood figuratively and morally.
+> And although [avegnat], that is, let us grant that enough;\
+> Et avvegna assai,
+
+the author subjoins a notable meaning in confirmation of all the aforesaid things. This canto is wholly to be expounded and understood figuratively and morally.
 
 First, however, the author sets forth the continuation of what is to be said with [what has been said], and says that he had now become wholly eager and desirous to see this Paradise, on account of the words which Virgil spoke to him; and not only did he desire to go around that garden, but also within, that is, into the midst, and to go through all its parts and banks. He calls this wood of trees a divine forest, because it was made by the hand of God. A forest, that is, a thick and dense wood: or a forest, because it is a place of solitude, since few dwell there. Morally, few attain to the state of perfect virtue, which this Paradise figures. It is called living, because never do the trees nor the plants dry up there. This wood tempered the new day, that is, strengthened [it]. Nor did the author wait there long; rather he straightway left the bank and entered, walking slowly through the open plain, yet going upon the ground: and in every place there was a good odor; and there was there a light wind, which struck the face of the author as he went, which wind moved the leaves, and all the boughs bent toward the east. Yet that wind did not prevent the birds from singing upon the branches of the trees, and the rustling of the leaves was a good tenor to the singing of the birds. Now let us proceed to the text, thus.
 

@@ -30,13 +30,15 @@ tractat in generali penam avarorum et prodigorum.
 
 In tertia, que incipit ibi:
 
-> Maiestro mio; Magister mi,
+> Maiestro mio;\
+> Magister mi,
 
 incidenter declarat quid sit fortuna.
 
 In quarta, que incipit ibi:
 
-> Or discendiamo omai; Or descendamus admodum,
+> Or discendiamo omai;\
+> Or descendamus admodum,
 
 tractabit de iracundis et accidiosis simul.
 

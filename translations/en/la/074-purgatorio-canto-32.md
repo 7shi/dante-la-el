@@ -14,15 +14,24 @@ but all things that you see, note well, and write them down. Then the author saw
 
 *So fixed were my eyes*. *Tant'eran li ochi mei fixi*: this is the thirty-second canto of this *Purgatorio*, in which is set forth the return of the described [army] to heaven. Which is divided into four parts. In the first the author sets forth the disposition of this army of the Church Militant. In the second part, which begins there:
 
-I heard Adam murmured by all; Io sentiva mormorare a tutti Adamo, the author describes the return of the said army to heaven.
+> I heard Adam murmured by all;\
+> Io sentiva mormorare a tutti Adamo,
+
+the author describes the return of the said army to heaven.
 
 In the third, which begins there:
 
-If I could portray; Se io podesse ritrarre, the author describes the foundation of the Church of God.
+> If I could portray;\
+> Se io podesse ritrarre,
+
+the author describes the foundation of the Church of God.
 
 In the fourth part, which begins there:
 
-Here shall you be for a little time; Quivi sarai tu poco tempo, the author describes under a figure many persecutions which the Church Militant of God must suffer on earth.
+> Here shall you be for a little time;\
+> Quivi sarai tu poco tempo,
+
+the author describes under a figure many persecutions which the Church Militant of God must suffer on earth.
 
 First, therefore, the author sets forth the connection, because at the end of the preceding canto he says that he clearly saw the eyes of Beatrice, which he had not seen for ten years, because ten had passed from the death of Beatrice until he came hither and saw her; therefore he stood wholly intent to sate himself from the thirst which he had had for ten years, so that with his other senses he perceived nothing, nor did his eyes care for aught else, namely than to see the eyes of Beatrice, because the smile of Beatrice drew his eyes to itself, and afterward he turned toward the left hand, moved by those [goddesses], because he heard that he was gazing anew [too fixedly].
 

@@ -28,15 +28,24 @@ In isto decimoctavo capitulo, quod incipit: *Iam gaudebat solo suo verbo*, aucto
 
 In secunda parte, que incipit ibi:
 
-Sicut videtur per aliquam vicem; Como se vede per alcuna volta, ponitur magnificentia aliquorum spirituum illustrium existentium in ista spera Martis.
+> Sicut videtur per aliquam vicem;\
+> Como se vede per alcuna volta,
+
+ponitur magnificentia aliquorum spirituum illustrium existentium in ista spera Martis.
 
 In tertia parte, que incipit ibi:
 
-Ego me revolvi ad meum dextrum latus, Io me rivolsi a mio destro lato, ponit auctor et describit suum ascensum in speram Iovis, ponendo orationem quam cantant illi spiritus qui sunt beatificati in planeta Iovis.
+> Ego me revolvi ad meum dextrum latus,\
+> Io me rivolsi a mio destro lato,
+
+ponit auctor et describit suum ascensum in speram Iovis, ponendo orationem quam cantant illi spiritus qui sunt beatificati in planeta Iovis.
 
 In quarta parte, que incipit ibi:
 
-Quare ego precor mentem; Perchè prego la mente, auctor supplicat Deo, ut faciat vindictam et ultionem de hiis qui maculant iustitiam.
+> Quare ego precor mentem;\
+> Perchè prego la mente,
+
+auctor supplicat Deo, ut faciat vindictam et ultionem de hiis qui maculant iustitiam.
 
 Primo igitur auctor, more suo solito, continuat dicta dicendis, dicens, quod dominus Cacciaguida gaudebat solum de suo verbo, idest de hiis que michi dixerat. Dixerat enim michi de mea fortuna; etiam dixerat michi remedium, quod eram habiturus; audiverat a me quomodo sentiebam me thetragonum, idest stabilem, ad impetum fortune: de hiis gaudebat. Et ego, supple, gaudebam de aliquibus, scilicet de mea longa vita et de fama, quam eram consecuturus: gaudebam etiam de vindicta, quam audiebam faciendam de inimicis meis: et sic temperabam amarum cum dulci: idest, partim gaudebam de remedio quod eram habiturus, et de vindicta inimicorum meorum, et partim dolebam de ictibus fortune mee et michi adverse. Unde mea domina, scilicet Beatrix, reprehendit ipsum, ex eo quia gaudebat de vindicta, quia hoc non licet homini sapienti, sed relaxanda est omnis vindicta facienda. Et ad verba Beatricis se revolvit ad ipsam; quam vidit ita pulchram et lucidam, quod eam hic describere reliquit, non quia diffidat de eloquentia, sed de memoria, que non potest recordari omnium eorum que intellectus percipit. Unum dicit, quod propter reprehensionem Beatricis, corripuit se sic, quod de vindicta nil plus appetiit.
 

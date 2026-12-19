@@ -16,15 +16,24 @@ In this twenty-fourth canto, which begins: *Neither speech the journey*, etc., t
 
 In the second part, which begins there:
 
-But just as he does who looks; Ma come fa chi guarda, one of these spirits is introduced in particular, who commends the author for his eloquence and names certain other eloquent men.
+> But just as he does who looks;\
+> Ma come fa chi guarda,
+
+one of these spirits is introduced in particular, who commends the author for his eloquence and names certain other eloquent men.
 
 In the third part, which begins there:
 
-And as a man who from trotting; E come l'uomo che de troctare, the author finds another tree, which is also for the punishment of the gluttonous.
+> And as a man who from trotting;\
+> E come l'uomo che de troctare,
+
+the author finds another tree, which is also for the punishment of the gluttonous.
 
 In the fourth, which begins there:
 
-And when before us; E quando innanti a nui, Forese tells him certain future things concerning the city of Florence; setting forth also how he was purged by the angel of the vice of gluttony, and the sixth sin was erased from his forehead. First, therefore, the author connects what has been said with what is to be said, saying: Neither did the speaking of these hinder the journey, nor did the journey hinder their speaking, that is, their discourse. Almost always it happens that those who are walking and speaking grow wearied in their speech because of the journey. But here this came about, that the one did not hinder the other. Therefore the text says: Neither did speaking make the journey, nor the journey make speaking, more slow, but discoursing we went strongly on, like a ship driven by a good wind, that is, the mind by a good affection.
+> And when before us;\
+> E quando innanti a nui,
+
+Forese tells him certain future things concerning the city of Florence; setting forth also how he was purged by the angel of the vice of gluttony, and the sixth sin was erased from his forehead. First, therefore, the author connects what has been said with what is to be said, saying: Neither did the speaking of these hinder the journey, nor did the journey hinder their speaking, that is, their discourse. Almost always it happens that those who are walking and speaking grow wearied in their speech because of the journey. But here this came about, that the one did not hinder the other. Therefore the text says: Neither did speaking make the journey, nor the journey make speaking, more slow, but discoursing we went strongly on, like a ship driven by a good wind, that is, the mind by a good affection.
 
 And the shades, which appeared *smorte*, that is, pale, squalid things, through the pits, that is, the hollows, of their eyes drew marvel from me, *accorte*—that is, aware, or observant—of my living, after they saw that I was alive, that is, not corrupted in the vice of gluttony. For the gluttonous marvel greatly when they see among themselves someone sober or temperate. *Rimorte*, or *smorte*: because they were wasted away by hunger and thirst.
 
@@ -172,19 +181,40 @@ Now by a fair comparison he sets forth how the angel erased the sixth sin. Zephy
 
 # Piccarda Donati and the Heroism of Virginity
 
-The Poet shows a special sympathy toward a virgin whom he introduces in this canto, Piccarda, daughter of Simone de' Donati of Florence; and not only here, but afterward in the third canto of the *Paradiso*: here asking his friend Forese whether he knows how to give him news of her: "But tell me, if you know, where is Piccarda"; in the third canto of the *Paradiso* feigning to meet her where those spirits show their degree of glory who for whatsoever reason did not fulfill or could not fulfill the vows sworn to God. He perceives her from the eagerness she shows to speak to him, and is so touched thereby that straightway, "Like a man whom too great a longing bewilders," he says to her:
+The Poet shows a special sympathy toward a virgin whom he introduces in this canto, Piccarda, daughter of Simone de' Donati of Florence; and not only here, but afterward in the third canto of the *Paradiso*: here asking his friend Forese whether he knows how to give him news of her:
 
-> O well-created spirit, who in the rays of eternal life feel the sweetness which, untasted, is never understood, gracious will it be to me if you content me with your name and with your lot.
+> But tell me, if you know, where is Piccarda;
+
+in the third canto of the *Paradiso* feigning to meet her where those spirits show their degree of glory who for whatsoever reason did not fulfill or could not fulfill the vows sworn to God. He perceives her from the eagerness she shows to speak to him, and is so touched thereby that straightway,
+
+> Like a man whom too great a longing bewilders,
+
+he says to her:
+
+> O well-created spirit, who in the rays\
+> of eternal life feel the sweetness\
+> which, untasted, is never understood,\
+> gracious will it be to me if you content me\
+> with your name and with your lot.
 
 To whom she:
 
-> I was in the world a virgin sister; and if your memory looks well upon me, my being fairer will not hide me from you, but you will recognize that I am Piccarda, who, placed here with these other blessed ones, am blessed in the slowest sphere.
+> I was in the world a virgin sister;\
+> and if your memory looks well upon me,\
+> my being fairer will not hide me from you,\
+> but you will recognize that I am Piccarda,\
+> who, placed here with these other blessed ones,\
+> am blessed in the slowest sphere.
 
-> Our affections, which are inflamed solely in the pleasure of the Holy Spirit, rejoice in being conformed to His order.
+> Our affections, which are inflamed solely\
+> in the pleasure of the Holy Spirit,\
+> rejoice in being conformed to His order.
 
 The Poet is enraptured thereby, and replies:
 
-> . . . . . in your wondrous aspects there shines forth I know not what of the divine, which transmutes you from our first conceptions.
+> . . . . . in your wondrous aspects\
+> there shines forth I know not what of the divine,\
+> which transmutes you from our first conceptions.
 
 The sympathy that he feels for this creature, besides the twofold affectionate mention that he makes of her here in the *Purgatorio* and afterward in the *Paradiso*, is manifested in every word of the most beautiful verses that he consecrates to her in both cantos, in which you feel something celestial. Therefore, whenever we read them, we asked ourselves whence this could derive, and it always seemed to us that we saw the reason for it in the most ardent and heroic love that she had for chastity, to preserve which, when torn by violent force from the cloister where she had consecrated it to her heavenly Spouse, she heroically besought and obtained not to lose it, overtaken by sudden death. "Piccarda, most fair, most modest, of her own accord and when she was already grown, with full knowledge had vowed her virginity to Christ, in the monastery of Santa Chiara of Florence. But her brother, Master Corso de' Donati, a most famous knight, with his men violently dragged her from the place, since he had betrothed her to a layman, namely a certain Rossellino of the nobles della Tosa. Piccarda, persevering in her holy resolve, most devoutly besought God that she might incur death, or an infirmity, whereby she might preserve her virginity inviolate. And straightway a grievous disease (leprosy) invaded her flesh; dying whereof, she passed to a better Spouse." This heroism of hers out of love for chastity, which is the most ethereal and divine thing that can be conceived in a human creature, and which recalls the fairest and most moving episodes especially of the first three centuries of the Church; this heroism so enraptured toward her the great and supereminently Christian soul of Alighieri that he shows himself enamored of her. Nor otherwise could so great an enthusiasm of his be explained. And therefore to call attention to it seems to us today more opportune than ever—today, when poetry and science know no longer how to draw inspiration save from matter and from the forms through which it is manifested, with intellect and heart closed to the *divine*, by which they are conceived, and which in creating them gives them life.
 

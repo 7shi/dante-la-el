@@ -16,17 +16,20 @@ In the twelfth canto, which begins: *The place through which to descend*, etc., 
 
 In the second, which is placed there:
 
-> Ma ficca [gli occhi] a valle; But fix your eyes below,
+> Ma ficca [gli occhi] a valle;\
+> But fix your eyes below,
 
 is set forth in general the punishment of these violent ones.
 
 In the third, which begins there:
 
-> Noi ci appressammo; We drew near,
+> Noi ci appressammo;\
+> We drew near,
 
 the author narrates how he was received by those who were there. In the fourth, which is placed there:
 
-> Ora ci movemmo co' la scorta fida; Now we moved on, etc.,
+> Ora ci movemmo co' la scorta fida;\
+> Now we moved on, etc.,
 
 he sets forth some famous violent ones. First the author describes the pass through which they had to descend into this circle of the violent. And if the preceding canto was difficult, this one is more so.
 

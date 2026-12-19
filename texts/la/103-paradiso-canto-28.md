@@ -44,17 +44,20 @@ In isto vicesimoctavo capitulo, quod incipit: *Postquam contra presentem vitam*,
 
 In secunda parte, que incipit ibi:
 
-> Domina mea que videbat; La mia donna che me vedea,
+> Domina mea que videbat;\
+> La mia donna che me vedea,
 
 disputatur subtiliter una questio circa motum angelorum. In tertia parte, que incipit ibi:
 
-> Et postquam verba sua; E poie che le parole sue,
+> Et postquam verba sua;\
+> E poie che le parole sue,
 
 auctor specificat in speciali omnes supradictos ordines angelorum.
 
 In quarta parte, que incipit ibi:
 
-> Isti ordines sursum; Questi ordini de su, .
+> Isti ordines sursum;\
+> Questi ordini de su, .
 
 auctor ponit actus ierargicos angelorum.
 
@@ -518,7 +521,10 @@ Et si tantum veridice protulit mortalis in terra, nolo quod mireris; quia qui vi
 
 La feconda immaginazione di Dante, il quale ne' cieli trova il moto delle spere spirituali tanto più celeri quanto son più presso al punto fisso che le tiene all'ubi, mentre nell'ordine materiale vediamo il moto accelerarsi secondo che più son larghe le orbite de' corpi giranti, de' due fatti, in apparenza contrari, assegna la stessa ragione: cioè l'assomigliarsi all'archetipo eterno, che nella materia si esempla per spandimento e moltiplicazione, per lo che questa tanto più a lui s'accosta, quanto più si spande ampiamente e largamente; dove il contrario accade nello spirito, in cui Dio improntava l'orma sua in quanto è uno e trino.
 
-Difatti, invitato da Beatrice a mirare il cerchio che più a Dio è congiunto, e dettogli . . . . . . che il suo muover è sì tosto Per l'affocato amore ond'egli è punto,
+Difatti, invitato da Beatrice a mirare il cerchio che più a Dio è congiunto, e dettogli
+
+> . . . . . . che il suo muover è sì tosto\
+> Per l'affocato amore ond'egli è punto,
 
 L'Alighieri risponde:
 

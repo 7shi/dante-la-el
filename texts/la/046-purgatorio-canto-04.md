@@ -28,17 +28,22 @@ In isto quarto capitulo, quod incipit: *Quando per delectacionem, vel per dolore
 
 hoc est quartum capitulum huius Purgatorii, quod dividitur in quatuor partes. In quarum prima continuat dicta dicendis, ponendo dispositionem suam, quam tunc habebat. In secunda parte, que incipit ibi:
 
-Et ego non perpenderam; Et io non m'era accorto, tractat de via et de loco, unde oportebat eos transire. In tertia parte, que incipit ibi:
+> Et ego non perpenderam;\
+> Et io non m'era accorto,
 
-> Oculos prius direxi:
+tractat de via et de loco, unde oportebat eos transire. In tertia parte, que incipit ibi:
 
-Gli occhi prima drizzai, describit dispositionem celi, quomodo erat in isto emispirio inferiori astrologice.
+> Oculos prius direxi:\
+> Gli occhi prima drizzai,
+
+describit dispositionem celi, quomodo erat in isto emispirio inferiori astrologice.
 
 In quarta parte, que incipit ibi:
 
-> Sed si tibi placet, libenter scirem:
+> Sed si tibi placet, libenter scirem:\
+> Ma se te piace, volentier saperei,
 
-Ma se te piace, volentier saperei, auctor tractat de una anima moderna.
+auctor tractat de una anima moderna.
 
 Circa primam partem huius capituli notandum est, quod in hoc capitulo tractatur de tertia specie negligentie illorum, qui propter pigritiam naturalem tardaverunt penitentiam usque ad mortem; ideo in isto tertio circulo ponit negligentes a natura: sed ponendo dispositionem suam, ponit aliqua notabilia. Primum est, quod delectationes et dolores valde intensi aliquando ita occupant animam circa unum actum, quod circa alia nihil intendit. Dico quod propter unum magnum dolorem, vel propter unam magnam delectationem, anima stat ita intenta, quod ad nihil aliud intendit nec aliud intelligit: et hoc sepe contingebat auctori, qui erat homo valde astractus. Et quod anima stat ita intenta ad unum, et ita astracta ad illud, quod de nullo alio perpendit, videtur esse contrarium illi opinioni erronee, que ponit, quod tres anime sint in hominibus distincte realiter et essentialiter: quia si sint in nobis tales tres anime sic distincte, si una esset occupata et intenta circa unum, non opporteret quod alia intenderet circa idem; sed posset libere attendere ad aliud, et tertia ad aliud. Sed tenendum est, secundum veritatem, quod non sunt tres anime in nobis distincte realiter; sed est solum una, habens tres potentias distinctas, etc. Ymaginatur opinio prima, quod anima vegetativa sit alia a sensitiva realiter: et sensitiva sit alia a rationali; et quod una superveniat alteri, vel super alteram. Si ita esset, quod ille anime distincte essent realiter, tunc una occupata circa suum obiectum, non oporteret ex hoc aliam occupari: sed videmus quod, quando anima bona, idest rationalis (dicitur bona, quia similatur Deo, et [est] imago eius; iuxta illud Geneseos primo: Formamus hominem, idest animam hominis, ad imaginem et similitudinem nostram) propter aliquem dolorem vel aliquam delectationem occupatur, ad nihil aliud videtur intendere, nec ad audiendum, nec ad videndum, nec ad aliud aliquid pertinentium ad sensus extrinsecos. Et hoc est quando ipsa anima rationalis se recolligit, idest quando contrahit omnes vires intellectus in unam speculationem, in
 

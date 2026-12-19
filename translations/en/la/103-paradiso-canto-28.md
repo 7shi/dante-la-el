@@ -14,17 +14,20 @@ In this twenty-eighth canto, which begins: *After against the present life*, the
 
 In the second part, which begins there:
 
-> My lady who saw me; La mia donna che me vedea,
+> My lady who saw me;\
+> La mia donna che me vedea,
 
 a question concerning the motion of the angels is subtly disputed. In the third part, which begins there:
 
-> And after her words; E poie che le parole sue,
+> And after her words;\
+> E poie che le parole sue,
 
 the author specifies in particular all the aforesaid orders of angels.
 
 In the fourth part, which begins there:
 
-> These orders above; Questi ordini de su.
+> These orders above;\
+> Questi ordini de su.
 
 the author sets forth the hierarchical acts of the angels.
 
@@ -161,7 +164,10 @@ And if a mortal on earth uttered so much truth, I would not have you marvel; bec
 
 The fertile imagination of Dante—who in the heavens finds the motion of the spiritual spheres to be all the swifter the nearer they are to the fixed point that holds them to their ubi, whereas in the material order we see motion accelerate in proportion as the orbits of the revolving bodies are wider—assigns to the two facts, in appearance contrary, the same reason: namely, the growing like the eternal archetype, which in matter is exemplified by expansion and multiplication, wherefore the latter draws all the nearer to Him the more amply and broadly it expands; whereas the contrary happens in spirit, in which God imprinted His footprint inasmuch as He is one and triune.
 
-Indeed, invited by Beatrice to gaze upon the circle that is most closely conjoined to God, and told . . . . . . that its moving is so swift because of the fiery love wherewith it is spurred,
+Indeed, invited by Beatrice to gaze upon the circle that is most closely conjoined to God, and told
+
+> . . . . . . that its moving is so swift\
+> because of the fiery love wherewith it is spurred,
 
 Alighieri replies:
 

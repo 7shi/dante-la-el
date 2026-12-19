@@ -14,15 +14,24 @@ In the eighteenth canto, which begins: *There is a place in Hell said*, or calle
 
 In the second, which begins there:
 
-Mentre io; While I was going, he makes mention of a certain modern Bolognese spirit.
+> Mentre io;\
+> While I was going,
+
+he makes mention of a certain modern Bolognese spirit.
 
 In the third, which begins there:
 
-Io me raggiunsi; I rejoined, the author makes mention of a notable ancient spirit, who also was entangled in this vice.
+> Io me raggiunsi;\
+> I rejoined,
+
+the author makes mention of a notable ancient spirit, who also was entangled in this vice.
 
 In the fourth part, which begins there:
 
-Già eravamo; Already we were where the narrow path, he touches upon another species of fraud, namely flattery. First, therefore, the author wishes to describe the circle of fraud, or fraudulence, which contains within itself ten [valleys], which the author calls Malebolge. This word, Malebolge, is properly a word of the author's own, because never have I found such a word in any place, neither in the poetic authors, nor in the philosophers, nor in the Chronicles, nor in Sacred Scripture. The author depicts this circle of fraud thus, that it contains within itself ten circular great valleys, or circles, called Malebolge, such that the first circle of these ten contains the second; the second, the third; the third, the fourth; the fourth, the fifth; and so on up to ten: and the wider one is always larger; the second smaller than the first; the third smaller than the second; the fourth smaller than the third; the fifth smaller than the fourth; and so of the others. Afterward, when one comes to the tenth, then in the middle of it, that is, of the tenth, there is a deep well, concerning which, and concerning its arrangement, it will be spoken in its own place and time. Finally, from circle to circle, or from valley to valley, or from Malebolge to Malebolge, there is a bridge, by which one goes from one circle to another; and since there are ten circles, thus there must be at least nine bridges for crossing. And to describe such great valleys, or circles, the author sets forth such a figure. Let us imagine a castle on a plain, well rounded and walled; and outside the wall let such a castle have ten moats, which surround the castle. And from the gate of the castle, over the first circle, or valley, let there be one bridge; and so, afterward, let there be another bridge from the first circle to the second; and so from the second to the third; likewise from the third to the fourth: so that from the gate of the castle, proceeding all the way to the last circle, or valley, there is as it were one long bridge, which crosses all those circles, or valleys. Thus here, in this place, the author sets it forth. Then thus to the text.
+> Già eravamo;\
+> Already we were where the narrow path,
+
+he touches upon another species of fraud, namely flattery. First, therefore, the author wishes to describe the circle of fraud, or fraudulence, which contains within itself ten [valleys], which the author calls Malebolge. This word, Malebolge, is properly a word of the author's own, because never have I found such a word in any place, neither in the poetic authors, nor in the philosophers, nor in the Chronicles, nor in Sacred Scripture. The author depicts this circle of fraud thus, that it contains within itself ten circular great valleys, or circles, called Malebolge, such that the first circle of these ten contains the second; the second, the third; the third, the fourth; the fourth, the fifth; and so on up to ten: and the wider one is always larger; the second smaller than the first; the third smaller than the second; the fourth smaller than the third; the fifth smaller than the fourth; and so of the others. Afterward, when one comes to the tenth, then in the middle of it, that is, of the tenth, there is a deep well, concerning which, and concerning its arrangement, it will be spoken in its own place and time. Finally, from circle to circle, or from valley to valley, or from Malebolge to Malebolge, there is a bridge, by which one goes from one circle to another; and since there are ten circles, thus there must be at least nine bridges for crossing. And to describe such great valleys, or circles, the author sets forth such a figure. Let us imagine a castle on a plain, well rounded and walled; and outside the wall let such a castle have ten moats, which surround the castle. And from the gate of the castle, over the first circle, or valley, let there be one bridge; and so, afterward, let there be another bridge from the first circle to the second; and so from the second to the third; likewise from the third to the fourth: so that from the gate of the castle, proceeding all the way to the last circle, or valley, there is as it were one long bridge, which crosses all those circles, or valleys. Thus here, in this place, the author sets it forth. Then thus to the text.
 
 *There is a place in Hell, called Malebolge, all of stone and of an iron color*, that is, of iron, or iron-like, like the circle that turns around it, that is, contains it round about. This place is hollow, capacious with the basins of Malebolge, because they are evil *par excellence*; that is, evil are those who are tormented in these, because greater malefactors ought to have stronger prisons and harsher punishments. Morally it denotes the difficulty of this matter and its hardness.
 

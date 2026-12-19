@@ -14,11 +14,18 @@ In this twenty-fifth canto, which begins: *If ever it should happen*, the author
 
 In the second part, which begins there:
 
-Laughing then Beatrice said; Ridendo allora Beatrice disse, the author shows how the aforesaid spirit of Saint James, at the instance of Beatrice, makes a threefold request to the author. In the third part, which begins there:
+> Laughing then Beatrice said;\
+> Ridendo allora Beatrice disse,
 
-While I was speaking; Mentre ch'io dicea, the aforesaid spirit makes another request to the author. In the fourth part, which begins there:
+the author shows how the aforesaid spirit of Saint James, at the instance of Beatrice, makes a threefold request to the author. In the third part, which begins there:
 
-> Afterward among them; Poscia tra esse,
+> While I was speaking;\
+> Mentre ch'io dicea,
+
+the aforesaid spirit makes another request to the author. In the fourth part, which begins there:
+
+> Afterward among them;\
+> Poscia tra esse,
 
 the author introduces another spirit, who is to examine the author himself concerning the third theological virtue, namely Charity, who is the spirit of Saint John the Evangelist. First, therefore, the author, continuing what has been said with what is to be said, shows how near the end of the preceding canto the author feigned that the spirit of Saint Peter embraced him, praising him for his excellent answer. Now, wishing to treat of Hope, he sets forth beforehand a certain hope that he had, namely of returning to his homeland, from which he had been unjustly excluded; and he says this conditionally, that if ever the case should come about that on account of the compilation of this work he be brought back to his homeland, he will then be crowned, that is, laureated, with the laurel crown in that place where he first received the faith, where he was baptized, namely in Saint John's, where baptism is: which faith rendered him pleasing to God, and led him all the way to divine grace. The text therefore says: If (for not, as became clear from the outcome) it ever happens that the sacred poem (this work is sacred and holy, because it is of sacred, namely theological, matter: Tullius also says that a poet must have a divine intellect; which proceeds from heaven), to which heaven and earth have set their hand (heaven in divine knowledge, earth in natural and secular philosophical knowledge, acquired through human industry: or you may say, heaven and earth, that is, the soul which is heavenly, and the body which is earthly; and into this work the author put his soul and body and all his powers, speculating with his soul, writing with his body, although in this life one labor is not without the other), so that it has made me lean for many years (Dante was lean by nature, and on account of his labors and vigils he became still leaner), should overcome the cruelty that shuts me out (behold that he was unjustly detained abroad as an exile) from the fair sheepfold, namely from Florence, where I slept as a lamb, hostile to the wolves that bring harm to it (that is, where I was a boy and innocent: and because he calls himself a lamb, therefore he calls Florence a sheepfold. *Hostile to the wolves*, that is, to those who keep the city in division. He calls some Florentines wolves, on account of their avarice, which he figured by the she-wolf in the first canto of the *Inferno*), with another voice, that is, with another fleece, I shall return as a poet (because when he departed from Florence he was a young man, and then he had a voice, that is, a bleating, like a lamb and a little boy; but now he will return with another voice, that is, eloquence, and with another fleece, because he will return white-haired in body and in mind, because wise and mature), and over the font of my baptism I shall take the cap (that is, the laurel crown, as poets are crowned: now he states why he has this hope); because through Faith, which makes souls manifest to God (through Faith the faithful please God), I entered there, and afterward Peter, namely the Holy Apostle, on account of it circled my brow; embracing him three times in a circle, as was said at the end of the preceding canto, praising what he had said.
 

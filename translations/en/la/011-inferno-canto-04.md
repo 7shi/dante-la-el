@@ -16,31 +16,36 @@ In the fourth canto, which begins: *It broke the deep sleep in my head*, the aut
 
 In the second, which begins there:
 
-> Quivi segondo ch'io per ascultare; Here, according as I, by listening,
+> Quivi segondo ch'io per ascultare;\
+> Here, according as I, by listening,
 
 is described the punishment of those who are in this circle, in general.
 
 In the third, which begins there:
 
-> Dimmi, maiestro, dimmi, signore; Tell me, master, tell me, lord,
+> Dimmi, maiestro, dimmi, signore;\
+> Tell me, master, tell me, lord,
 
 the author makes a request of Virgil regarding the aforesaid matter.
 
 In the fourth, which begins there:
 
-> No[n] lasciavam l'andar, perch'ei dicesse; We did not cease our going, though he spoke,
+> No[n] lasciavam l'andar, perch'ei dicesse;\
+> We did not cease our going, though he spoke,
 
 he goes to the place and dwelling of the poets.
 
 In the fifth, which begins there:
 
-> Cusi andando in fina a la lumera; Thus going as far as the light,
+> Cusi andando in fina a la lumera;\
+> Thus going as far as the light,
 
 is described the abode of wisdom, into which he entered with the other wise men.
 
 In the sixth and last, which begins there:
 
-> Poi che'nalzai un poco piò; After I raised my eyelids a little higher,
+> Poi che'nalzai un poco piò;\
+> After I raised my eyelids a little higher,
 
 the author places the great philosophers, etc.
 

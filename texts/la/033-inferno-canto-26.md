@@ -36,17 +36,20 @@ In vicesimosexto capitulo, quod incipit: *Gaude Florentia, ex quo es tam magna*,
 
 In secunda, que incipit ibi:
 
-> Io stava sott'al ponte; Ego stabam prope pontem,
+> Io stava sott'al ponte;\
+> Ego stabam prope pontem,
 
 facit mentionem de duobus famosis spiritibus, scilicet Ulixe et Diomede.
 
 In tertia, que incipit ibi:
 
-> O voi, che sete; O vos, qui estis,
+> O voi, che sete;\
+> O vos, qui estis,
 
 iste spiritus astutissimus narrat suam peregrinationem. In quarta, que incipit ibi:
 
-> O Fratri, dissi; O Fratres, dixi,
+> O Fratri, dissi;\
+> O Fratres, dixi,
 
 indicat suam mortem et locum mortis sue et sotiorum suorum.
 
@@ -584,13 +587,17 @@ Tenendoci al simbolo, in questa breve e mesta istoria dell'intrepido navigatore,
 
 E tale veramente è la grande missione, che l'uomo ebbe dalla Provvidenza su questa terra: far della sua vita un'aspirazione continua verso l'ideale sommo, che ne informa ed agita l'intelligenza, per conseguirlo e in esso trovar la luce di cui abbisogna, ed in questa quietare e aver pace. L'antico mondo non disconobbe questa nostra destinazione. Se non che, navigatore senza bussola, e appena con qualche lontano barlume, a cui rivolgersi, in sì vasto oceano, se giunse ad intraveder *la nuova terra* che cercava, non riuscì a mettervi il piede; anzi naufragò, e il mare gli si chiuse sopra. Così Socrate presentiva il vero dell'unità di Dio, e Platone quello dell'immortalità dell'anima; ma queste ed altre simiglianti verità, rotti avanzi di una rivelazione smarrita, non apparvero al loro intelletto che come avvolte di negre ombre in una immensa lontananza. Questo volle forse indicare l'Alighieri nella *montagna bruna ed alta tanto*, immersa nei vapori dell'occidente, che Ulisse e compagni intravvidero, quando da essa
 
-. . . . . un turbo nacque\
-che\
-. . . percosse del legno il primo canto,\
-e\
-Tre volte il fè girar con tutte l'acque,\
-Alla quarta levar la popa in suso,\
-E la prora ire in giù, com'altrui piacque,\
-In fin che 'l mar fu sopra noi richiuso.
+> . . . . . un turbo nacque
+
+che
+
+> . . . percosse del legno il primo canto,
+
+e
+
+> Tre volte il fè girar con tutte l'acque,\
+> Alla quarta levar la popa in suso,\
+> E la prora ire in giù, com'altrui piacque,\
+> In fin che 'l mar fu sopra noi richiuso.
 
 Tornando poi al senso letterale, noi non disconveniamo dai Commentatori, che videro in quella *nuova terra*, o l'Atlantide di Platone, o l'America. E ripetiamo, che chi fin da que'tempi seppe indovinare la solenne legge di gravità della natura, e formularla, può star benissimo che precedesse il Colombo nel tener certa l'esistenza del Novello Mondo, che questi poi discoperse. E oggi ci conferman vieppiù in tale opinione le recentissime indagazioni storiche, che mettono fuor di dubbio averne i Normanni avuto certa conoscenza fin dal secolo decimo.

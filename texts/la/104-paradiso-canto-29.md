@@ -36,19 +36,22 @@ In vicesimonono capitulo, quod incipit: *Quando ambo filii Lathone*, auctor pros
 
 In secunda parte, que incipit ibi:
 
-> Nec deveniretur numerando; Nè se veneria numerando al vinti,
+> Nec deveniretur numerando;\
+> Nè se veneria numerando al vinti,
 
 auctor pertractat ruinam et casum angelorum, et removet aliqua dubia circa naturam angelicam.
 
 In tertia parte, que incipit ibi:
 
-> Vos non itis inferius per unam semitam; Voi non andate giù per un sentiero,
+> Vos non itis inferius per unam semitam;\
+> Voi non andate giù per un sentiero,
 
 auctor inveit contra illos, qui posponunt et pervertunt Scripturam Sanctam.
 
 In quarta parte, que incipit ibi:
 
-> Sed quia sumus transgressi; Ma perchè siam disgressi,
+> Sed quia sumus transgressi;\
+> Ma perchè siam disgressi,
 
 auctor describit, ut potest, numerum angelorum.
 

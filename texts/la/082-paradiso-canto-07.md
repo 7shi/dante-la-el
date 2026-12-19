@@ -36,17 +36,20 @@ In capitulo septimo, scilicet in isto, quod incipit: *Osanna, Sanctus Deus Sabao
 
 In secunda parte, que incipit ibi:
 
-> Secundum meum ineffabile videre; Secondo el mio ineffabile avviso,
+> Secundum meum ineffabile videre;\
+> Secondo el mio ineffabile avviso,
 
 domina Beatrix recitat dubium, quod Dantes habebat in mente, ortum ex dictis in capitulo precedenti.
 
 In tertia parte, que incipit ibi:
 
-> Non deberet ammodo apparere tibi; Non de' oramai parere più forte,
+> Non deberet ammodo apparere tibi;\
+> Non de' oramai parere più forte,
 
 Beatrix adhuc movet dubium et declarat illud auctori. In quarta parte, que incipit ibi:
 
-> Nunc pro adimplendo bene omne tuum desiderium; Or per riempere bene omne tuo desio,
+> Nunc pro adimplendo bene omne tuum desiderium;\
+> Or per riempere bene omne tuo desio,
 
 adhuc Beatrix movet unum dubium, quod merito posset moveri propter predicta.
 
@@ -542,11 +545,23 @@ Ed è bellissimo quanto sublime concetto, questo del Poeta, per cui creazione e 
 
 L'uomo, come vedemmo altrove, era stato da Dio ordinato ad un fine soprannaturale: staccato che si fu da Dio per la colpa, avrebbe potuto più mai conseguirlo? Odasi il Poeta:
 
-> Non potea l'uomo ne'termini suoi Mai soddisfar, per non potere ir giuso Con umiltate, obbediendo poi, Quanto disubbidendo intese ir suso; E questa è la ragion perchè l'uom fue Da poter soddisfar per sè dischiuso.
+> Non potea l'uomo ne'termini suoi\
+> Mai soddisfar, per non potere ir giuso\
+> Con umiltate, obbediendo poi,\
+> Quanto disubbidendo intese ir suso;\
+> E questa è la ragion perchè l'uom fue\
+> Da poter soddisfar per sè dischiuso.
 
-> Dunque a Dio convenia con le vie sue Riparar l'uomo a sua intera vita, Dico con l'una, o ver con ambedue.
+> Dunque a Dio convenia con le vie sue\
+> Riparar l'uomo a sua intera vita,\
+> Dico con l'una, o ver con ambedue.
 
-> Ma perchè l'opra tanto è più gradita Dell'operante, quanto più appresenta Della bontà del cuore ond'è uscita; La divina bontà, che 'l mondo imprenta, Di proceder per tutte le sue vie A rilevarvi suso fu contenta.
+> Ma perchè l'opra tanto è più gradita\
+> Dell'operante, quanto più appresenta\
+> Della bontà del cuore ond'è uscita;\
+> La divina bontà, che 'l mondo imprenta,\
+> Di proceder per tutte le sue vie\
+> A rilevarvi suso fu contenta.
 
 Vale a dire, Iddio dispose che Gesù Cristo suo figliuolo, già, secondo molti teologi (tra i quali il nostro grande Ales, maestro di Tommaso d'Aquino e di Bonaventura da Bagnorea), prototipo della creazione e mezzo di sublimazione, se fosse rimasta nell'uomo l'originaria innocenza, dispose, diciamo, che dopo il peccato e per causa del peccato addivenisse mezzo di redenzione. E in lui e per lui in verità fummo redenti, soddisfatta per la sua morte la giustizia, cancellata la colpa, restituitaci nella grazia la comunicazione divina, che anima e corpo addiverrà piena in cielo.
 

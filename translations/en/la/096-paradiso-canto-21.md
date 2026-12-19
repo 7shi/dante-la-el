@@ -14,19 +14,22 @@
 
 *Now my eyes were turned back to the countenance*. *Già era[n] l'occhi mei refixi al volto*: this is the twenty-first canto of this *Paradiso*, in which, having finished the treatise on the Jovial souls in the preceding canto, the author sets forth and treats of the Saturnian souls, that is, of those who are beatified in the star, or planet, of Saturn. Which is divided into four parts. In the first of which the author describes his and Beatrice's ascent into Saturn, and marvels at the sign that appears, namely, above, a ladder, and the souls placed there. In the second part, which begins there:
 
-> And that which held itself closest to me; E quello che presso me più se ritenne,
+> And that which held itself closest to me;\
+> E quello che presso me più se ritenne,
 
 the author introduces a modern contemplative spirit, to whom he proposes doubts.
 
 In the third part, which begins there:
 
-> I see well, said I, O sacred lamp; Eo veggio bene, diss'io, sacra lucerna,
+> I see well, said I, O sacred lamp;\
+> Eo veggio bene, diss'io, sacra lucerna,
 
 the author raises, or sets forth, a doubt which arises from the solution of the question asked.
 
 In the fourth part, which begins there:
 
-> Between two shores of Italy; Tra dui liti de Italia,
+> Between two shores of Italy;\
+> Tra dui liti de Italia,
 
 this spirit reveals himself and his life, denouncing and rebuking the cardinals of today, etc.
 

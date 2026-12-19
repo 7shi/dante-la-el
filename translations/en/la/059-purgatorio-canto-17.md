@@ -16,19 +16,22 @@ In this seventeenth canto, which begins: *Remember, reader*, the author sets for
 
 In the second part, which begins there:
 
-> As sleep is broken; Come se frangie el sonno.
+> As sleep is broken;\
+> Come se frangie el sonno.
 
 is set forth the apparition of the angel, who purges and washes the author from the vice of wrath.
 
 In the third, which begins there:
 
-> Already they were above us; Già eran sopra noi,
+> Already they were above us;\
+> Già eran sopra noi,
 
 the author subtly investigates whence sloth is born.
 
 In the fourth, which begins there:
 
-> Hence you can apprehend; Quinci comprender poie,
+> Hence you can apprehend;\
+> Quinci comprender poie,
 
 the author concludes that love is the seed from which arise all meritorious acts and also demeritorious ones.
 
@@ -167,7 +170,11 @@ The love that gives itself up too much to it—that is, imparts itself—above u
 
 In this and in the following canto the Poet gives us so profound a discourse upon love, and "a masterpiece" of such great wisdom and of such rare beauties, as not easily to prove, as our Father Lombardi already wrote, "bread for all, but for those alone, and few, who, penetrating beyond the rind, can arrive at the succulent substance of the marrow." He begins:
 
-Neither Creator nor creature ever . . . . . . was without love, either natural or of the mind; and the wise know it (he adds), those, that is, who understand the work of the divine power and wisdom, that is to say, who have a true conception of the universe.
+> Neither Creator nor creature ever\
+> . . . . . . was without love,\
+> either natural or of the mind;
+
+and the wise know it (he adds), those, that is, who understand the work of the divine power and wisdom, that is to say, who have a true conception of the universe.
 
 In truth, whoever looks at the many and so varied revolutions of so many and such diverse creatures that compose it; of the sun, of the moon, of the stars, of all the heaven; with so many vicissitudes that ensue therefrom: of light and of darkness, of years and of seasons, of tempests and of calms, of births, of deaths, and of rebirths: and considers that from so great and so varied a movement, rather than disorder and confusion, there results an accord, a harmony, a hymn that ravishes us outside ourselves; surely cannot fail to understand that an arcane and infinite force curbs them all, binds them, governs them, and holds them subject to itself. This force is love. But if this became crystal clear to all after Christianity had revealed to us the true concept of creation, and of Him who made and governs it, it was an impenetrable mystery to the pagan world, which therefore placed the origin of things in their discord—a discord afterward only in some measure curbed by the power of love that prevailed. Read all the greater and lesser lays that that poetry left behind for us, and in vain will you look for the enchanting harmony which in Christianity results from the accord of science and of faith, of speculation and of poetic inspiration, which give us in the universe an ineffable hymn of love. And he who portrayed this hymn in all its fullness was the immortal Alighieri.
 

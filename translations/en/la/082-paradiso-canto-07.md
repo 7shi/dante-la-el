@@ -14,17 +14,20 @@ In the seventh canto, namely in this one, which begins, *Hosanna, Holy God Sabao
 
 In the second part, which begins there:
 
-> According to my ineffable seeing; Secondo el mio ineffabile avviso,
+> According to my ineffable seeing;\
+> Secondo el mio ineffabile avviso,
 
 the lady Beatrice states the doubt which Dante had in his mind, arising from the things said in the preceding canto.
 
 In the third part, which begins there:
 
-> It ought not henceforth to appear to you; Non de' oramai parere più forte,
+> It ought not henceforth to appear to you;\
+> Non de' oramai parere più forte,
 
 Beatrice further raises a doubt and explains it to the author. In the fourth part, which begins there:
 
-> Now for fulfilling well every desire of yours; Or per riempere bene omne tuo desio,
+> Now for fulfilling well every desire of yours;\
+> Or per riempere bene omne tuo desio,
 
 Beatrice again raises a doubt which might rightly be raised on account of the aforesaid things.
 
@@ -160,11 +163,23 @@ And a most beautiful as well as sublime conception is this of the Poet, whereby 
 
 Man, as we saw elsewhere, had been ordained by God to a supernatural end: once he had separated himself from God through sin, could he ever again attain it? Hear the Poet:
 
-> Man could never, within his own limits, make satisfaction, because he could not go so far down in humility, by afterward obeying, as in disobeying he had intended to go up; and this is the reason why man was shut out from being able to make satisfaction by himself.
+> Man could never, within his own limits,\
+> make satisfaction, because he could not go so far down\
+> in humility, by afterward obeying,\
+> as in disobeying he had intended to go up;\
+> and this is the reason why man was\
+> shut out from being able to make satisfaction by himself.
 
-> Therefore it behooved God, with His own ways, to restore man to his full life—I mean with the one way, or else with both.
+> Therefore it behooved God, with His own ways,\
+> to restore man to his full life—\
+> I mean with the one way, or else with both.
 
-> But because the work of the doer is the more pleasing, the more it shows forth of the goodness of the heart whence it has issued; the divine goodness, which stamps the world, was content to proceed through all its ways to raise you up again.
+> But because the work of the doer is so much the more pleasing\
+> the more it shows forth\
+> of the goodness of the heart whence it has issued;\
+> the divine goodness, which stamps the world,\
+> was content to proceed through all its ways\
+> to raise you up again.
 
 That is to say, God ordained that Jesus Christ His Son—already, according to many theologians (among whom is our great Alexander of Hales, master of Thomas of Aquino and of Bonaventura of Bagnoregio), the prototype of creation and the means of sublimation, had original innocence remained in man—ordained, we say, that after sin and because of sin He should become the means of redemption. And in Him and through Him in truth we were redeemed, justice having been satisfied by His death, guilt blotted out, and divine communion restored to us in grace, which in soul and body shall become full in heaven.
 

@@ -48,15 +48,22 @@ in illis libris habemus quidquid habemus de fide. Bini veniunt, ad denotandum co
 
 In secunda parte, [que] incipit ibi:
 
-Apparuit michi sicut aliquando apparet; E li ci apparve, siccom'egli appare, describitur una domina, quam ibi reperit auctor, que colligebat flores canendo suaviter.
+> Apparuit michi sicut aliquando apparet;\
+> E li ci apparve, siccom'egli appare,
+
+describitur una domina, quam ibi reperit auctor, que colligebat flores canendo suaviter.
 
 In tertia parte movit auctor questionem isti domine de vento et de aqua, que sunt ibi preter naturalem cursum; que incipit ibi:
 
-> Et qui es ante; E tu che dinanze.
+> Et qui es ante;\
+> E tu che dinanze.
 
 In quarta parte, que incipit ibi:
 
-Et avegnat, idest ponamus quod satis; Et avvegna assai, auctor subiungit sensum notabilem ad confirmationem omnium predictorum. Istud capitulum est totum exponendum et intelligendum figuraliter et moraliter.
+> Et avegnat, idest ponamus quod satis;\
+> Et avvegna assai,
+
+auctor subiungit sensum notabilem ad confirmationem omnium predictorum. Istud capitulum est totum exponendum et intelligendum figuraliter et moraliter.
 
 Primo tamen auctor premictit continuationem cum [dictis] dicendorum, et dicit quod iam erat totus avidus effectus et desiderosus videre istum Paradisum, propter verba que dixit Virgilius sibi; et nedum desiderabat circuire hortum illum, sed etiam intra, idest in medium, et ire per omnes partes eius et ripas. Vocat hanc silvam arborum, divinam forestam, quia facta fuit manu Dei. Forestam, idest silvam spissam et densam: vel forestam, quia est locus solitudinis, quia pauci ibi habitant. Moraliter pauci perveniunt ad statum perfecte virtutis, quem figurat iste Paradisus. Dicitur viva, quia nunquam arbores ibi desiccantur nec herbe. Ista silva temperabat novum diem, idest confirmabat. Nec expectavit ibi diu auctor; sed subito dimisit ripam et intravit ambulando per campaniam lente, tamen eundo super solum: et in omni loco erat odor bonus; et erat ibi unus ventus levis, qui feriebat faciem auctoris euntis, qui ventus movebat folia, et omnes rami declinabant versus orientem. Nec tamen ille ventus prohibebat quin aves canerent super ramos arborum et strepitus foliorum erat bonus tenor cantui avium. Tunc ad textum procedatur, sic.
 

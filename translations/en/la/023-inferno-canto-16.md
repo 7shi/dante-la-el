@@ -16,19 +16,22 @@ In the sixteenth canto, which begins: *Already I was in a place where was heard*
 
 In the second, which begins there:
 
-> E se miseria d'esto luoco sollo; And if the wretchedness of this loose place,
+> E se miseria d'esto luoco sollo;\
+> And if the wretchedness of this loose place,
 
 that is, shifting, one of those spirits is brought in to speak and make themselves known.
 
 In the third, which begins there:
 
-> Se longamente l'anima conduca; If for a long time the soul may guide,
+> Se longamente l'anima conduca;\
+> If for a long time the soul may guide,
 
 the author speaks with the aforesaid spirit concerning the change in the manners of the city of Florence.
 
 In the fourth, which begins there:
 
-> E io lo siguiva, e poco; I was following him, and little had we gone,
+> E io lo siguiva, e poco;\
+> I was following him, and little had we gone,
 
 the author begins to treat of a new subject, wishing to show that he had walked far while speaking with Ser Brunetto, and had already drawn near to another circle, where he heard a great sound of water; and he says while walking: Already I was in a place where was heard the sound of water, which fell into another round, that is, circle, like to that confused sound which beehives [*arnie*] make.
 

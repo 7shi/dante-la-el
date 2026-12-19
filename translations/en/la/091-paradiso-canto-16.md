@@ -14,13 +14,22 @@ In this sixteenth canto, which begins: *O little nobility of our blood*, the aut
 
 In the second part, which begins there:
 
-As is quickened at the blowing of the winds; Come s'aviva a lo spirare de'venti, the same spirit narrates to the author the quality of his city, as it was in his time.
+> As is quickened at the blowing of the winds;\
+> Come s'aviva a lo spirare de'venti,
+
+the same spirit narrates to the author the quality of his city, as it was in his time.
 
 In the third part, which begins there:
 
-If you look upon Luni and Urbisaglia; Si tu riguardi Luni et Urbisaglia, that same spirit recounts many families of the city of Florence. In the fourth part, which begins:
+> If you look upon Luni and Urbisaglia;\
+> Si tu riguardi Luni et Urbisaglia,
 
-But well did it befit that stone; Ma conveniasi a quella petra, the said spirit concludes that the divisions and factions of the Florentine city were suited to a certain idol of Mars, which the Florentines worshipped before Christianity.
+that same spirit recounts many families of the city of Florence. In the fourth part, which begins:
+
+> But well did it befit that stone;\
+> Ma conveniasi a quella petra,
+
+the said spirit concludes that the divisions and factions of the Florentine city were suited to a certain idol of Mars, which the Florentines worshipped before Christianity.
 
 Concerning the first part I say that the author introduces Cacciaguida to show the author the genealogy of his ancestors; first, however, after his usual custom, he links what has been said with what is to be said. If it is well weighed, the said spirit showed Dante that his stock had been noble and generous, whence the author boasted of this, nay, vaingloried; and therefore he speaks well and notably, correcting himself and others who boast of nobility of blood. Narrating that such nobility is for the greater part vanity (and he says truly, if I shall see anyone boasting of his nobility or blood), he would scarcely ever dare to rebuke him, because in heaven, where it befalls no one to sin, the author himself boasted of his blood; and therefore it is no wonder if on earth, where there is facility for sinning, nay, a continuance of sins, someone boasts. Nobility of blood is not a virtue, as Aristotle proves in his *Rhetoric*, although it is honorable to have, and to have had, upright, virtuous, and valiant progenitors; and perhaps, broadly speaking, nobility of this kind is one part of happiness; practically at least it is one of the ornaments of happiness.
 

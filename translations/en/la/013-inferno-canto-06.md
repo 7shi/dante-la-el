@@ -16,21 +16,25 @@ In the sixth canto, which begins: *At the return of the mind*, or returning to m
 
 In the second, which begins there:
 
-> Noi passavam; We were passing,
+> Noi passavam;\
+> We were passing,
 
 express mention is made of a certain modern spirit.
 
 In the third, which begins there:
 
-> Ma dimme, se tu sai; But tell me, if you know,
+> Ma dimme, se tu sai;\
+> But tell me, if you know,
 
 Dante himself puts certain questions to the aforesaid spirit. In the fourth, which begins there:
 
-> El duca disse; And the leader said: He wakes no more,
+> El duca disse;\
+> And the leader said: He wakes no more,
 
 something is touched upon concerning the future life and the resurrection. Returning to the first part, it must first be noted that the author joins the end of the preceding canto with the beginning of this one, thus:
 
-> Al tornare de la mente; At the return of the mind, which was closed,
+> Al tornare de la mente;\
+> At the return of the mind, which was closed,
 
 that is, after I recovered my mind, that is, after I resumed mental contemplation.
 
@@ -209,14 +213,20 @@ How gladdening is this word! a sign of the sublime truth that it encloses within
 
 In the third circle of Hell, he meets Ciacco, his fellow citizen; and after having discoursed together on the sad conditions of Florence, having seen that unhappy wretch, with his eyes horribly twisted, fall back to the ground whence he had for an instant raised himself, he has Virgil say to him: Now he will wake no more
 
-On this side of the sound of the angelic trumpet,\
-When the hostile Power shall come;\
-when\
-Each one shall find again his dismal tomb,\
-and\
-Shall take again his flesh and his form,\
-and\
-Shall hear that which resounds eternally.
+> On this side of the sound of the angelic trumpet,\
+> When the hostile Power shall come;
+
+when
+
+> Each one shall find again his dismal tomb,
+
+and
+
+> Shall take again his flesh and his form,
+
+and
+
+> Shall hear that which resounds eternally.
 
 Here is the universal resurrection of bodies, which is the eleventh article of the Apostles' *Creed*, *I believe in the resurrection of the flesh*, so loftily treated in his epistles by Saint Paul: *We shall all indeed rise again, but we shall not all be changed* (I Cor. XV, 51): good and wicked, we shall all rise again, in a moment, in a blink of an eye, *in the twinkling of an eye*; at the sound of the archangelic trumpet, *at the last trumpet*: yet not all alike shall we be changed. The sublimity of the verses with which Alighieri portrays that future event of the universe has struck all who have occupied themselves in a Catholic spirit with his divine poem; and among others the already-praised illustrious Augustinian theologian, Gianlorenzo Berti, having extolled his supreme knowledge in determining the species of the sin of the angels fallen from heaven, continues: "In like manner one might speak of the rising again of bodies, of their distinction from the soul, and of the knowledge of separated spiritual substances—all subjects in which, both as philosopher and as theologian, he has no equal."
 

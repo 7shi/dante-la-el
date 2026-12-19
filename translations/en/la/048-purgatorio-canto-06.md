@@ -16,17 +16,28 @@ In the sixth canto, namely in that which begins: *When the game breaks up*, etc.
 
 In the second, which begins there:
 
-> And I: Good leader; E io: Buon duca, (another reading has:
+> And I: Good leader;\
+> E io: Buon duca,
 
-E io Maestro; And I: Master) the author makes express mention of a soul, almost contemporary with Virgil, whom he introduces in order to make a digression, inveighing against Italy.
+(another reading has:
+
+> E io Maestro;\
+> And I: Master)
+
+the author makes express mention of a soul, almost contemporary with Virgil, whom he introduces in order to make a digression, inveighing against Italy.
 
 In the third part, which begins there:
 
-Ah, enslaved Italy, he inveighs against Italy, crying out against many.
+> Ah, enslaved Italy,
+
+he inveighs against Italy, crying out against many.
 
 In the fourth, which begins there:
 
-My Florence; Fiorenza mea, he inveighs specifically against his own native land, namely Florence.
+> My Florence;\
+> Fiorenza mea,
+
+he inveighs specifically against his own native land, namely Florence.
 
 As to the first part it must be noted that three kinds of games are commonly set down by those who treat of such a subject: of which one is from skill; the second from fortune; the third from both. The first kind is the game of chess, which among the others is less unseemly; the second is the game of dice at *zara* [hazard]; the third is the game of *aleæ* [tables/backgammon]. When in the game of dice there are three dice, the number of pips is called a *volta* [throw]. Now all who get throws, namely numbers of pips between seven and three, are said to have bad throws, because with three dice six or five rarely come up, and more rarely four or three. In the same way it happens to those who get throws between fourteen and eighteen; because with three dice fourteen, fifteen, and sixteen rarely come up, and more rarely seventeen and eighteen. But throws that are between thirteen and seven are called good throws, because they occur more frequently. Now in the game of dice, one wins, another loses. When the game is finished, he who loses remains sad and sorrowing, thinks back over his bad throws, and strives to learn for another time to choose better throws. Him who wins many follow, congratulating him and saying: "It pleased me well," etc. Now, by the comparison of such a game, and of him who won the game, to whom almost all speak and whom almost all congratulate, the author shows how those souls acted who were here with the author himself, saying, as though linking what has been said with what is to be said: When the game of *zara* breaks up, that is, when those playing at hazard with dice separate, he who loses remains sorrowing, repeating the turns, namely of the dice: sadly he learns; with the other, namely him who won, goes all the folk: one goes in front, and another catches hold of him from behind: he does not stop, supply: but goes on, and attends to both that one and this one: he to whom he stretches out his hand no longer presses upon him: and thus he defends himself from the crowd.
 

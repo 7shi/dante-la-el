@@ -16,15 +16,24 @@ In the twenty-third canto, which begins: *Silent, alone, without company*, the a
 
 In the second, which begins:
 
-Laggiù trovammo; There below we found, the author describes the punishment of the hypocrites in general.
+> Laggiù trovammo;\
+> There below we found,
+
+the author describes the punishment of the hypocrites in general.
 
 In the third, which begins there:
 
-Perch'io al duca mio; Wherefore I to my leader, the author describes in particular two modern spirits who sinned enormously in hypocrisy.
+> Perch'io al duca mio;\
+> Wherefore I to my leader,
+
+the author describes in particular two modern spirits who sinned enormously in hypocrisy.
 
 In the fourth, which begins there:
 
-Io comenzai, Frati, i vostri mali; I began, Friars, your evils, there are described certain ancient spirits who were the root and foundation of hypocrisy.
+> Io comenzai, Frati, i vostri mali;\
+> I began, Friars, your evils,
+
+there are described certain ancient spirits who were the root and foundation of hypocrisy.
 
 First, therefore, joining things said to things to be said, wishing to show how he himself and Virgil came from the fifth bolgia to the sixth, he says: Silent, alone, without company; to denote how they were intent upon the new fiction which they were about to make, meditating and speculating, and company hinders speculation; therefore they were silent and alone (noises also hinder); or "alone" [because they], who hitherto had the companionship of ten demons, were now no longer accompanied. We were going one before and the other after, just as Friars Minor go along the way; yet the worthier, namely Virgil, went before at a measured pace.
 

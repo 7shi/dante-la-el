@@ -38,17 +38,20 @@ Troya, que sita fuit in extremitate Europe; aliquas victorias habuerunt reges Si
 
 In secunda parte, que incipit ibi:
 
-> Or nunc ad questionem primam; Or qui alla question prima,
+> Or nunc ad questionem primam;\
+> Or qui alla question prima,
 
 predictus spiritus breviter discurrit et perstringit mirabilia gesta et facta sub signo aquile imperialis.
 
 In tertia parte, que incipit ibi:
 
-> Ammodo potes iudicare; Ormai poi iudicare,
+> Ammodo potes iudicare;\
+> Ormai poi iudicare,
 
 arguit illos qui faciunt contra predictum signum, tam Guelfos quam Gebellinos, et sapienter arguit et loquitur. In quarta parte, que incipit ibi:
 
-> Et intra istam presentem margaritam; E dentro alla presente margherita,
+> Et intra istam presentem margaritam;\
+> E dentro alla presente margherita,
 
 describit iste Iustinianus unam umbram modernam, que est beata in predicta spera Mercurii.
 

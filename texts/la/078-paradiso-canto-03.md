@@ -30,15 +30,24 @@ In isto tertio capitulo, quod incipit: *Ille sol qui prius*, auctor dicit quod B
 
 In secunda, que incipit ibi:
 
-Et ego ad umbram que michi; E io all'ombra che parea, auctor loquitur in speciali cum una anima moderna, nota sibi in vita, que manifestat se sibi auctori.
+> Et ego ad umbram que michi;\
+> E io all'ombra che parea,
+
+auctor loquitur in speciali cum una anima moderna, nota sibi in vita, que manifestat se sibi auctori.
 
 In tertia, que incipit ibi:
 
-Unde ego ad eam; Onde io a lei, auctor movet unum dubium isti spiritui cum quo locutus est, quod nascitur ex conditione istorum spirituum. Et ille spiritus solvit dubium.
+> Unde ego ad eam;\
+> Onde io a lei,
+
+auctor movet unum dubium isti spiritui cum quo locutus est, quod nascitur ex conditione istorum spirituum. Et ille spiritus solvit dubium.
 
 In quarta parte, que incipit ibi:
 
-Or sicut evenit quod unus cibus; Or siccom'elli addivene, illa umbra predicta prosequitur narrationem inceptam, et manifestat unam umbram, excellentissime dotatam virtute honestatis.
+> Or sicut evenit quod unus cibus;\
+> Or siccom'elli addivene,
+
+illa umbra predicta prosequitur narrationem inceptam, et manifestat unam umbram, excellentissime dotatam virtute honestatis.
 
 Primo tamen auctor continuat dicta dicendis, inquiens quod Beatrix, que astrinxerat pectus eius auctoris calefaciendo ipsum in amore, discooperuerat sibi veritatem de dubio prehabito, scilicet causa macule, que est in luna, probando opinionem suam et reprobando contrariam. Et ex quo Dantes erat declaratus de dubio, volebat regratiari Beatrici de bona informatione. Iam elevaverat caput ad regratiandum; sed quia habuit subito unam aliam visionem, detinuit ipsum a gratiarum actione. Hystorialiter, verum fuit quod Beatrix, filia domini Fulchi de Portenariis, novem annorum, traxit Dantem ad sui amorem, ut sepe dictum est: moraliter etiam, quia sacram Theologiam, quam figurat hic per Beatricem, ipse auctor plurimum dilexit et ipsam studuit, didicit et in ea profecit, ut apparet in hoc opere. Et merito auctor hic Beatricem per solem figurat, quia sicut sol est solus lucens, idest habens lucem per se et pro aliis illuminandis, sic sacra Theologia est sola lucens (idest habens lucem et veritatem per se et pro aliis omnibus scientiis, et fugat omnem heresim, ignorantiam et caliginem, et illuminat omnem mundum, idest hominem, qui est mundus microcosmus, idest minor mundus), et lucens inter omnes scientias seculares.
 
@@ -472,11 +481,25 @@ Nota: quare isti spiritus positi sunt in celo basso, idest in luna? Dicatur quod
 
 Accennando a questo tema, primamente è da ricordare la terzina del canto ventottesimo di questa terza parte dell'immortale cantica del nostro Alighieri, dove dice:
 
-Quinci si può veder come si fonda L'esser beato nell'atto che vede, Non in quel ch'ama, che poscia seconda; imperocchè da essa il più dei Commentatori, tra' quali anche grandissimi, inferirono che senza nessun dubbio tenesse egli la sentenza, la quale nell'atto dell'intendere pone il *formale* della beatitudine eterna, in opposizione all'altra che lo pone nell'atto della volontà. Se non che in questo canto egli espressamente ne determina il formale nella volontà, fatta una sola cosa con la divina. Piccarda ne lo ammaestra dicendo:
+> Quinci si può veder come si fonda\
+> L'esser beato nell'atto che vede,\
+> Non in quel ch'ama, che poscia seconda;
 
-> Frate, la nostra volontà quïeta Virtù di carità, che fa volerne Sol quel ch'avemo, e d'altro non ci asseta.
+imperocchè da essa il più dei Commentatori, tra' quali anche grandissimi, inferirono che senza nessun dubbio tenesse egli la sentenza, la quale nell'atto dell'intendere pone il *formale* della beatitudine eterna, in opposizione all'altra che lo pone nell'atto della volontà. Se non che in questo canto egli espressamente ne determina il formale nella volontà, fatta una sola cosa con la divina. Piccarda ne lo ammaestra dicendo:
 
-> Se disiassimo esser più superne, Foran discordi gli nostri disiri Dal voler di Colui, che qui ne cerne; Che vedrai non capere in questi giri, S'essere in caritate è qui necesse, E se la sua natura ben rimiri; Anzi è *formale* ad esto beato esse Tenersi dentro alla divina voglia, Per ch'una fansi nostre voglie stesse.
+> Frate, la nostra volontà quïeta\
+> Virtù di carità, che fa volerne\
+> Sol quel ch'avemo, e d'altro non ci asseta.
+
+> Se disiassimo esser più superne,\
+> Foran discordi gli nostri disiri\
+> Dal voler di Colui, che qui ne cerne;\
+> Che vedrai non capere in questi giri,\
+> S'essere in caritate è qui necesse,\
+> E se la sua natura ben rimiri;\
+> Anzi è *formale* ad esto beato esse\
+> Tenersi dentro alla divina voglia,\
+> Per ch'una fansi nostre voglie stesse.
 
 La prima sentenza è della scuola Tomistica, la seconda della Francescana, guidata dal Sottile Dottore Scoto.
 

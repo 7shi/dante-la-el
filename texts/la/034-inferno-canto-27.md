@@ -38,19 +38,22 @@ In isto capitulo vicesimoseptimo, quod incipit: *Iam flamma se erexerat*, tracta
 
 In secunda parte, que incipit ibi:
 
-> Ego eram infra adhuc; Io era giuso ancora,
+> Ego eram infra adhuc;\
+> Io era giuso ancora,
 
 auctor, ad petitionem dicti spiritus, describit totam provintiam Romandiole.
 
 In tertia, que incipit ibi:
 
-> Postquam ignis aliquantulum; Poichè 'l fuoco,
+> Postquam ignis aliquantulum;\
+> Poichè 'l fuoco,
 
 ille spiritus manifestat condiciones vite sue.
 
 In quarta, que incipit ibi:
 
-> Franciscus venit postmodum; Francesco venne poi per me,
+> Franciscus venit postmodum;\
+> Francesco venne poi per me,
 
 dictus spiritus narrat dampnacionem suam.
 

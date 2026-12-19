@@ -36,17 +36,20 @@ In isto tricesimo capitulo, quod incipit: *Quando septemtrion primi celi*, aucto
 
 *Quando septemtrion primi celi*. *Quando 'l septemtrion del primo celo*: istud est tricesimum capitulum huius Purgatorii, in quo describitur illa nobilis et desiderata Beatrix, scilicet Sacra Theologia, que habet curam et custodiam totius Ecclesie militantis. Quod quidem capitulum dividitur in quatuor partes. In quarum prima ostenditur quomodo iste exercitus accampavit se et se posuit. In secunda parte, que incipit ibi:
 
-> Ego vidi iam in principio diei; Io vidi già nel comenciar del giorno,
+> Ego vidi iam in principio diei;\
+> Io vidi già nel comenciar del giorno,
 
 auctor describit Beatricem, quantum ad habitum et effectum et affectum.
 
 In tertia, que incipit ibi:
 
-> Vidi dominam que prius michi apparuit; Vidi la donna che prima m'appario,
+> Vidi dominam que prius michi apparuit;\
+> Vidi la donna che prima m'appario,
 
 ponitur increpatio Beatricis, quam fecit ipsi Danti. In quarta, que incipit ibi:
 
-> Non solum propter operam rotarum magnarum; Non pur per l'opre de le rote magne,
+> Non solum propter operam rotarum magnarum;\
+> Non pur per l'opre de le rote magne,
 
 ponitur laus quam fecit Beatrix de ipso auctore, propter posse licentius reprehendere ipsum.
 

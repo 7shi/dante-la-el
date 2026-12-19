@@ -14,13 +14,15 @@ In this fifth canto, which begins: *Already I had departed from those shades*, t
 
 *I had already departed from those shades*. *Io era già da quelle ombre partito*: this is the fifth canto of this *Purgatorio*, in which the author treats of the fourth species of negligence and sloth, of those who neglected and delayed repentance until death, being occupied in arms, and who were overtaken by death; whom nevertheless in death it repented of all their sins. And it is divided into four parts. In the first of which the author again touches somewhat upon the condition of those aforementioned [shades], continuing what has been said with what is to be said. In the second part, which begins there:
 
-> And meanwhile across the mountain-side; Et intanto per la costa de traverso,
+> And meanwhile across the mountain-side;\
+> Et intanto per la costa de traverso,
 
 the author treats in general of this fourth species of the negligent, namely those who are confined in this place.
 
 In the third, which begins there:
 
-> And one began; E uno incomenciò,
+> And one began;\
+> E uno incomenciò,
 
 the author treats in particular of certain noble modern spirits.
 

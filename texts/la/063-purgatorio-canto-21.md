@@ -28,15 +28,22 @@ In isto vicesimoprimo capitulo, quod incipit: *Sitis naturalis, que nunquam*, et
 
 In secunda, que incipit ibi:
 
-Sed dic nobis, si tu scis; Ma dime, si tu sai, Virgilius petit ab illo spiritu causam commotionis, sive terremotus predicti et rumoris auditi supra in precedenti capitulo.
+> Sed dic nobis, si tu scis;\
+> Ma dime, si tu sai,
+
+Virgilius petit ab illo spiritu causam commotionis, sive terremotus predicti et rumoris auditi supra in precedenti capitulo.
 
 In tertia, que incipit ibi:
 
-Et sapiens dux: Admodo video rethe; E 'l savio duca: Omai veggio la rethe, Virgilius petit a predicto spiritu, quis ipse fuit in superiori mundo.
+> Et sapiens dux: Admodo video rethe;\
+> E 'l savio duca: Omai veggio la rethe,
+
+Virgilius petit a predicto spiritu, quis ipse fuit in superiori mundo.
 
 In quarta, que incipit ibi:
 
-> Ego tamen subrisi; Io pure subrisi,
+> Ego tamen subrisi;\
+> Io pure subrisi,
 
 auctor manifestat Virgilium illi spiritui predicto. Primo tamen auctor continuat dicta dicendis. Nam in fine precedentis capituli [dixit], quod nunquam habuit voluntatem accensam ad sciendum aliquid, quantum habebat de sciendo quid esset ille terremotus. [Nunc] tangit auctor voluntatem sub nomine sitis naturalis. Summaliter vult dicere auctor, quod tria genabant eum; scilicet dubium predicte rei; secundo, via implicita; tertio, compaxio, qua compaxiebatur animabus, que hic purgantur. Nota, secundum Aristotilem in primo Methaphisice: omnes homines naturaliter scire desiderant. Ille appetitus vocatur hic ab auctore sitis naturalis, que insatiabilis philosophice, nisi apprehendat primum ens et ipsum clare speculetur. Theologice etiam, naturalis appetitus non potest satiari, nisi anima intellectiva humana clare videat Deum, quod non fit nisi mediante gratia divina, de qua dixit Christus mulieri Samaritane, quod daret sibi aquam, que omnino ipsam satiaret. Nota, quod, sicut habetur Ioannis decimo capitulo, semel Christus cum suis discipulis venit ad unam civitatem Samarie, que vocabatur tunc Siccar, nunc vero vocatur Nabulis; et extra civitatem erat unus puteus, supra
 

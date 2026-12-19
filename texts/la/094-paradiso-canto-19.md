@@ -28,15 +28,24 @@ In isto decimonono capitulo, quod incipit: *Apparebat ante me ymago cum alis ape
 
 In secunda, que incipit ibi:
 
-Unde ego prope; Ond'io appresso, auctor proponit isti aquile unam arduam questionem circa iustitiam divinam.
+> Unde ego prope;\
+> Ond'io appresso,
+
+auctor proponit isti aquile unam arduam questionem circa iustitiam divinam.
 
 In tertia parte, que incipit ibi:
 
-Postea incepit ille qui volvit; Poi comenzò colui che volve, predicta aquila solvit questionem sibi ab auctore propositam.
+> Postea incepit ille qui volvit;\
+> Poi comenzò colui che volve,
+
+predicta aquila solvit questionem sibi ab auctore propositam.
 
 In quarta parte, que incipit ibi:
 
-Ipsum reincepit ad istud regnum; Esso ricomenciò a questo regno, istud signum aquile reprehendit reges christianos, qui per oppositum se habent ad iustitiam divinam, et sunt quasi omnes hostes iustitie.
+> Ipsum reincepit ad istud regnum;\
+> Esso ricomenciò a questo regno,
+
+istud signum aquile reprehendit reges christianos, qui per oppositum se habent ad iustitiam divinam, et sunt quasi omnes hostes iustitie.
 
 In prima igitur parte auctor consequitur morem suum, scilicet continuationem dictorum cum dicendis. Dicit quod illa predicta aquila stabat cum alis apertis. Notandum est hic, prout dictum est superius, [quod] iste anime regum et dominorum illustrium, que hic sic convenerunt in isto planeta Iovis sic ad invicem, quod contexerunt unam aquilam. Ymagineris unum laborem mosaycum, quando in uno pavimento ecclesie, vel in muro, de lapillis miniatis et deauratis vel argenteatis, fit una figura hominis vel alicuius animalis, sicut Rome sunt multa talia laboreria, sicut in atrio Sancti Petri de Roma est illa navicula Petri supra portam atrii, et sicut Venetiis in Sancto Marco, et etiam alibi. Ita ymaginatur hic. Ab illis animabus regum contexatur et sit contexata una aquila, que habeat collum, rostrum, alas et cetera membra aquile, et quod illa aquila loquitur auctori ut una avis, sicut unum animal, licet illa aquila sit plures anime. Et illa aquila loquebatur per istos terminos, Ego et Meum, quamvis in respectu intelligeretur Nos et Nostrum: quia ut ille anime contexerunt unam aquilam, illa aquila loquitur ut unum animal, ideo Ego et Meum; sed in quantum sunt ibi mille et plures anime, intelligitur Nos et Nostrum. Iam ergo vult dicere auctor, quod ista aquila stabat cum alis apertis, et fruebatur, et in fruitione omnes anime ibi conserte, idest contexte, fiebant lete. Quelibet illarum animarum, in illa aquila, apparebat unus rubinectus (lapis pretiosus est, pulcherrimi coloris ignei, quasi tendentis ad rubedinem), quando in illo solis radius reverberaret in illum, quia tunc appareret valde pulcher. Nota quod ista duo verba in infinitivo modo, Fruor et Utor, et etiam in omnibus aliis modis et temporibus, ab invicem differunt apud theologos; qui theologi utuntur isto termino Frui solum ad res eternas et immensas, sicut ad deitatem et personas divinas, et nullo
 
