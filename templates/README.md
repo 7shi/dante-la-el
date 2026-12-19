@@ -10,9 +10,9 @@ file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
 [_sidebar.html](_sidebar.html) | sidebar: the four books, always shown; under the current book its files, grouped by the parts of its README (the volumes first for the Temple Classics): the cantos as tiles of their numbers in Arabic numerals (the title of each in the tooltip), the other files by name, and the printed pages of the current file under its name, or under the tiles for a canto
-[index.html](index.html) | landing page (`index.html`): the opening line of the root [README.md](../README.md), the books, its Source section, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions
-[book.html](book.html) | the Temple Classics (`texts/temple/index.html`): the paragraph on them from the Source section of the root README, and their three volumes
-[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): its README without the notes on the files, and its contents
+[index.html](index.html) | landing page (`index.html`): the opening line of the root [README.md](../README.md), the books, and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions
+[book.html](book.html) | the Temple Classics (`texts/temple/index.html`): their part of the Source section of the root README without its list, and their three volumes
+[volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents
 [text.html](text.html) | a section file (`texts/en/007-canto-01.html`), with the pager to the previous and next files of its volume
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
@@ -43,8 +43,10 @@ file|description
   without the paragraphs between them, which describe the Markdown.
 - **Volume pages**: the README's first paragraph (the book) and its
   sections other than "Reading the files" and "Contents" (Serravalle's
-  "The Italian text"); the paragraph on how the files are generated is
-  left out.
+  "The Italian text"), with the source of the book between them; the
+  paragraph on how the files are generated is left out.  A link to the
+  page itself, such as `texts/en/` in the source of Carlyle, is left as
+  text.
 - **Text pages**: the section files `NNN-*.md` as they are; their
   headings come one level down, under the title of the page, and a
   heading that repeats the title (`# Canto I`) is dropped.

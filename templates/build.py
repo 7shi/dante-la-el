@@ -6,7 +6,8 @@ Contents tables list the files, and generates:
 
 - dist/index.html                        landing page
 - dist/texts/BOOK/index.html             a book: its README up to its
-                                         notes on the files, and the
+                                         notes on the files, its source
+                                         from the root README, and the
                                          contents of the volume
 - dist/texts/BOOK/NNN-NAME.html          a section file, with an anchor for
                                          each printed page (#p-23) and each
@@ -221,7 +222,8 @@ def site_target(repo_path: str) -> str | None:
 def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
     """The link on the site for a link in the Markdown.  A file of the
     repository that is not published is linked on GitHub where `github` is
-    set (the landing page), and otherwise not at all (None)."""
+    set (the landing page), and otherwise not at all (None), as is a link
+    to the page itself."""
     if re.match(r"^[a-z]+:", href) or href.startswith("#"):
         return href
     path, _, frag = href.partition("#")
@@ -229,6 +231,8 @@ def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
     if path.endswith("/"):
         repo_path += "/"
     target = site_target(repo_path)
+    if target == out and not frag:
+        return None
     if target is None:
         if not github:
             return None
@@ -533,15 +537,15 @@ def load_volume(key: str, out_dir: str, short: str | None) -> Volume:
     return vol
 
 
-def volume_intro(key: str) -> str:
+def volume_intro(key: str) -> tuple[str, str]:
     """The README of a volume: its first paragraph, the description of the
-    book, and its sections other than the notes on reading the files and
-    the contents."""
+    book, and apart from it its sections other than the notes on reading
+    the files and the contents."""
     readme = (TEXTS_DIR / key / "README.md").read_text()
     head, *sections = re.split(r"\n(?=## )", readme.split("\n", 1)[1])
     first = head.strip().split("\n\n")[0]
     keep = [s for s in sections if not s.startswith(("## Reading the files", "## Contents"))]
-    return "\n\n".join([first, *keep])
+    return first, "\n\n".join(keep)
 
 
 def volume_contents(vol: Volume) -> str:
@@ -567,11 +571,45 @@ def root_section(name: str) -> str:
     return re.search(rf"\n## {name}\n(.*?)\n## ", root, re.S).group(1).strip()
 
 
-def temple_intro() -> str:
-    """The paragraph of the root README on the Temple Classics."""
-    source = root_section("Source")
-    m = re.search(r"\nEnglish \(The Temple Classics[^\n]*\n\n(.*?)\n\n\* ", source, re.S)
-    return m.group(1)
+# The groups of the Source section of the root README, by the start of
+# their heading line: a book, or the Temple Classics, whose list has an
+# item for each volume.
+SOURCE_GROUPS = {
+    "Latin": "la",
+    "Ancient Greek": "grc",
+    "English (Carlyle": "en",
+    "English (The Temple": "temple",
+}
+
+
+def root_sources() -> dict[str, str]:
+    """The Source section of the root README split by book: for each, its
+    heading line and paragraphs (the introduction) and its list.  The list
+    of the Temple Classics is split by volume, keyed by the texts/ directory
+    named in each item."""
+    groups: dict[str, list[list[str]]] = {}
+    current = None
+    for chunk in root_section("Source").split("\n\n"):
+        if chunk.startswith("* "):
+            groups[current][1].append(chunk)
+            continue
+        key = next((k for p, k in SOURCE_GROUPS.items() if chunk.startswith(p)), None)
+        if key:
+            current = key
+            groups[key] = [[chunk], []]
+        else:
+            groups[current][0].append(chunk)
+    out = {}
+    for key, (intro, lists) in groups.items():
+        items = "\n\n".join(lists)
+        if key == "temple":
+            out[key] = "\n\n".join(intro)
+            for item in re.split(r"\n(?=\* )", items):
+                vol = re.search(r"\(texts/([^/]+)/\)", item).group(1)
+                out[vol] = item
+        else:
+            out[key] = "\n\n".join([*intro, items])
+    return out
 
 
 # --- build --------------------------------------------------------------
@@ -617,30 +655,29 @@ def main() -> None:
 
     root = ROOT / "README.md"
     intro = (ROOT / "README.md").read_text().split("\n\n")[1]
-    write(
-        "index.html",
-        "index.html",
-        intro=render(intro, root, "index.html", github=True),
-        sources=render(root_section("Source"), root, "index.html", github=True),
-    )
+    write("index.html", "index.html", intro=render(intro, root, "index.html", github=True))
 
+    sources = root_sources()
     for book in books:
         if not book.single:
             write(
                 book.out,
                 "book.html",
                 book=book,
-                intro=render(temple_intro(), root, book.out),
+                intro=render(sources[book.key], root, book.out, github=True),
                 current_book=book.key,
             )
         for vol in book.volumes:
             src = TEXTS_DIR / vol.key / "README.md"
+            first, rest = volume_intro(vol.key)
             write(
                 vol.out,
                 "volume.html",
                 book=book,
                 volume=vol,
-                intro=render(volume_intro(vol.key), src, vol.out),
+                intro=render(first, src, vol.out),
+                sections=render(rest, src, vol.out),
+                source=render(sources[vol.key], root, vol.out, github=True),
                 contents=render(volume_contents(vol), src, vol.out),
                 current_book=book.key,
                 current_volume=vol.key,
