@@ -219,20 +219,19 @@ def site_target(repo_path: str) -> str | None:
     return None
 
 
-def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
+def rewrite_href(href: str, src: Path, out: str, github: bool, repo: bool = False) -> str | None:
     """The link on the site for a link in the Markdown.  A file of the
     repository that is not published is linked on GitHub where `github` is
-    set (the landing page), and otherwise not at all (None), as is a link
-    to the page itself."""
+    set (the landing page and the sources), and otherwise not at all
+    (None).  Where `repo` is set (the sources, which name the folders of
+    the repository), every file of the repository is linked on GitHub."""
     if re.match(r"^[a-z]+:", href) or href.startswith("#"):
         return href
     path, _, frag = href.partition("#")
     repo_path = os.path.relpath(os.path.normpath(src.parent / path), ROOT)
     if path.endswith("/"):
         repo_path += "/"
-    target = site_target(repo_path)
-    if target == out and not frag:
-        return None
+    target = None if repo else site_target(repo_path)
     if target is None:
         if not github:
             return None
@@ -243,17 +242,18 @@ def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
 
 
 class SiteTreeprocessor(Treeprocessor):
-    def __init__(self, md_instance, src: Path, out: str, github: bool):
+    def __init__(self, md_instance, src: Path, out: str, github: bool, repo: bool):
         super().__init__(md_instance)
         self.src = src
         self.out = out
         self.github = github
+        self.repo = repo
 
     def run(self, root: etree.Element) -> None:
         for a in root.iter("a"):
             href = a.get("href")
             if href:
-                new = rewrite_href(href, self.src, self.out, self.github)
+                new = rewrite_href(href, self.src, self.out, self.github, self.repo)
                 if new is None:
                     a.tag = "span"
                     del a.attrib["href"]
@@ -268,22 +268,23 @@ class SiteTreeprocessor(Treeprocessor):
 
 
 class SiteExtension(Extension):
-    def __init__(self, src: Path, out: str, github: bool):
+    def __init__(self, src: Path, out: str, github: bool, repo: bool):
         super().__init__()
         self.src = src
         self.out = out
         self.github = github
+        self.repo = repo
 
     def extendMarkdown(self, md_instance):
         md_instance.treeprocessors.register(
-            SiteTreeprocessor(md_instance, self.src, self.out, self.github), "site", 0
+            SiteTreeprocessor(md_instance, self.src, self.out, self.github, self.repo), "site", 0
         )
 
 
-def render(text: str, src: Path, out: str, github: bool = False) -> str:
+def render(text: str, src: Path, out: str, github: bool = False, repo: bool = False) -> str:
     return md.markdown(
         text,
-        extensions=["tables", "sane_lists", SiteExtension(src, out, github)],
+        extensions=["tables", "sane_lists", SiteExtension(src, out, github, repo)],
         output_format="html",
     )
 
@@ -664,7 +665,7 @@ def main() -> None:
                 book.out,
                 "book.html",
                 book=book,
-                intro=render(sources[book.key], root, book.out, github=True),
+                intro=render(sources[book.key], root, book.out, github=True, repo=True),
                 current_book=book.key,
             )
         for vol in book.volumes:
@@ -677,7 +678,7 @@ def main() -> None:
                 volume=vol,
                 intro=render(first, src, vol.out),
                 sections=render(rest, src, vol.out),
-                source=render(sources[vol.key], root, vol.out, github=True),
+                source=render(sources[vol.key], root, vol.out, github=True, repo=True),
                 contents=render(volume_contents(vol), src, vol.out),
                 current_book=book.key,
                 current_volume=vol.key,

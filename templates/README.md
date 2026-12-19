@@ -44,9 +44,9 @@ file|description
 - **Volume pages**: the README's first paragraph (the book) and its
   sections other than "Reading the files" and "Contents" (Serravalle's
   "The Italian text"), with the source of the book between them; the
-  paragraph on how the files are generated is left out.  A link to the
-  page itself, such as `texts/en/` in the source of Carlyle, is left as
-  text.
+  paragraph on how the files are generated is left out.  The links of
+  the source, such as `ocr/en/` and `texts/en/`, name folders of the
+  repository and go to GitHub.
 - **Text pages**: the section files `NNN-*.md` as they are; their
   headings come one level down, under the title of the page, and a
   heading that repeats the title (`# Canto I`) is dropped.
