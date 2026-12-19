@@ -102,3 +102,7 @@ uv sync
 Italian
 
 * [La Divina Commedia di Dante: Complete by Dante Alighieri | Project Gutenberg](https://www.gutenberg.org/ebooks/1000)
+
+## License
+
+The books transcribed here are in the public domain. The transcriptions, translations, commentaries and tools of this repository are dedicated to the public domain under [CC0 1.0](LICENSE): they may be used, including copying and changing them, without asking permission.
