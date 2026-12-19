@@ -212,19 +212,17 @@ Scarcely had we departed (says the Poet) from Hugh Capet (who narrated to him hi
 
 > When I felt, like a thing that falls,\
 > the mountain tremble: whereupon a chill seized me,\
-> such as is wont to seize him who goes to death.
-
+> such as is wont to seize him who goes to death.\
 > . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
 > Then began on all sides a cry\
 > such that the master drew toward me,\
-> saying: Fear not, while I guide you.
-
+> saying: Fear not, while I guide you.\
 > *Gloria in Excelsis*, all, *Deo*\
 > they were saying, from what I gathered close by,\
-> whence the cry could be understood.
-
-> We stood motionless and in suspense, like the shepherds who first heard that song, until the trembling ceased, and it was ended.
-
+> whence the cry could be understood.\
+> We stood motionless and in suspense,\
+> like the shepherds who first heard that song,\
+> until the trembling ceased, and it was ended.\
 > Then we resumed our holy way.
 
 Once the purgation of the more grievous sins—which proceed from inward malice of the spirit and have their seat therein—and of the lesser ones, namely the sensual sins, is completed, and the greatest of them, which is avarice, has been blotted out, first a most violent earthquake, and then a canticle of joy over the whole mountain, inform the Poet that a soul, freed henceforth from every pain and made swift as the wind, took flight to heaven.

@@ -198,10 +198,9 @@ Here there are angels, good and evil; a division that came about through the eve
 
 The Poet with his master is at the gates of the city of Dis, where he feels himself terribly threatened with finding every way closed against returning back, should they insist upon entering. Dismayed, he clings close to his guide, and they are surprised by a sudden and headlong flight of wretched souls at the arrival, in imperious bearing, of a messenger from heaven who, having touched the gate of the city with a mysterious little wand, opens it, crying out:
 
-> O outcasts from heaven, despised race, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-> Whence is this arrogance harbored in you?
-
+> O outcasts from heaven, despised race,\
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Whence is this arrogance harbored in you?\
 > Why do you kick against that will\
 > whose end can never be cut off,\
 > and which has many times increased your sorrow?

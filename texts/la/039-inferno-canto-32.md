@@ -58,8 +58,7 @@ tractatur de secunda specie proditorum, qui suam patriam vel Commune prodiderunt
 
 In quarta, que incipit ibi:
 
-> Noi eravam già partiti:
-
+> Noi eravam già partiti:\
 > Iam nos recesseramus ab illo,
 
 fit expressa mentio de duobus spiritibus de secunda specie predicta.

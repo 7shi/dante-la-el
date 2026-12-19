@@ -27,22 +27,22 @@ invidie; et dividitur in quatuor partes. In quarum prima
 describit modum secundi circuli cum circumstantiis suis.
 In secunda, que incipit ibi:
 
-Quantum ab hinc per unum milliare;
-Quanto de qua per un miglio,
+> Quantum ab hinc per unum milliare;
+> Quanto de qua per un miglio,
 
 auctor describit in generali penam et purgationem invi-
 dorum.
 In tertia parte, que incipit ibi:
 
-Sed fige visum per aierem;
-Ma ficca il viso per l'aere,
+> Sed fige visum per aierem;
+> Ma ficca il viso per l'aere,
 
 auctor describit modum, per quem possit vitari vitium
 invidie.
 In quarta, que incipit ibi:
 
-Michi apparebat eundo;
-A me appareva andando,
+> Michi apparebat eundo;
+> A me appareva andando,
 
 auctor facit expressam mentionem de quodam spiritu
 summe invido. Primo tamen auctor continuat dicta di-

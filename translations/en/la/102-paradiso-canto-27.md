@@ -21,16 +21,14 @@ is described the return of all the triumphant souls to heaven and his gaze towar
 
 In the third part, which begins there:
 
-> The enamored mind, which holds court:
-
+> The enamored mind, which holds court:\
 > La mente innamorata, che donnea.
 
 the author describes his ascent together with Beatrice to the ninth and last sphere, which is called the Primum Mobile.
 
 In the fourth part, which begins there:
 
-> O cupidity, that dost harm mortals:
-
+> O cupidity, that dost harm mortals:\
 > O cupidigia, ch'e mortali offendi.
 
 the author cries out against all the living who are entangled in vices.

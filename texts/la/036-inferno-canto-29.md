@@ -43,8 +43,7 @@ tractatur de pena falsorum alchimistarum.
 
 In tertia, que incipit ibi:
 
-> Qual sopra il ventre:
-
+> Qual sopra il ventre:\
 > Quidam supra ventrem,
 
 tractat de pena alchimistarum in duobus spiritibus modernis, magnis alchimistis.

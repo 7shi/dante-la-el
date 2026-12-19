@@ -24,20 +24,20 @@ tarum est, describit. Quod {{d viditur|dividitur}} in quatuor partes
 principales. In quarum prima auctor describit actum et
 habitum angelorum, qui sunt multi aulici huius curie.
 In secunda parte, que incipit ibi:
-O trina lux, que es unica stella;
-O trina luce, che in unica stella,
+> O trina lux, que es unica stella;
+> O trina luce, che in unica stella,
 
 auctor describit orationem suam et felicem contempla-
 tionem.
 In tertia parte, que incipit ibi:
-Forma generalis Paradisi;
-La forma generale del Paradiso,
+> Forma generalis Paradisi;
+> La forma generale del Paradiso,
 
 describitur apparitio unius magni contemplativi viri et
 ascensum Beatricis in suam sedem deputatam sibi.
 In quarta parte, que incipit ibi:
-Et sanctus senex: Ut tu;
-E'l santo sene: Acciò che tu,
+> Et sanctus senex: Ut tu;
+> E'l santo sene: Acciò che tu,
 
 auctor ostendit primo, quomodo, inductione et adiutorio
 huius sancti senis, ipse devenit ad cognitionem totius huius

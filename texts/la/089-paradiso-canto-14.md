@@ -517,8 +517,7 @@ Ed ecco perchè le due scuole, Francescana e Domenicana, non in tutto si accorda
 
 > Come la carne glorïosa e santa\
 > Fia rivestita, la nostra persona\
-> Più grata fia, per esser tutta quanta:
-
+> Più grata fia, per esser tutta quanta:\
 > Perchè s'accrescerà ciò che ne dona\
 > Di gratüito lume il sommo Bene,\
 > Lume ch'a lui veder ne condiziona.

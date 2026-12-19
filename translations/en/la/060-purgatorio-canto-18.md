@@ -16,8 +16,7 @@ In the eighteenth canto, which begins: *He had put an end to his reasoning*, the
 
 In the second, which begins there:
 
-> Your words:
-
+> Your words:\
 > Le tue parole,
 
 a question is raised from the solution of the said petition, or from the reply.

@@ -489,8 +489,7 @@ imperocchè da essa il più dei Commentatori, tra' quali anche grandissimi, infe
 
 > Frate, la nostra volontà quïeta\
 > Virtù di carità, che fa volerne\
-> Sol quel ch'avemo, e d'altro non ci asseta.
-
+> Sol quel ch'avemo, e d'altro non ci asseta.\
 > Se disiassimo esser più superne,\
 > Foran discordi gli nostri disiri\
 > Dal voler di Colui, che qui ne cerne;\

@@ -27,18 +27,18 @@ dividitur in quatuor partes. In quarum prima, ipse auctor
 introducit ipsum tertium spiritum, scilicet Sancti Ioannis,
 qui examinabit ipsum auctorem de Caritate.
 In secunda parte, que incipit ibi:
-Et ego audivi per intellectum humanum;
-E io odii per intelletto humano,
+> Et ego audivi per intellectum humanum;
+> E io odii per intelletto humano,
 predictus Evangelista facit petitionem auctori de Caritate.
 In tertia parte, que incipit ibi:
-Et sicut ad lumen acutum;
-E come al lume acuto,
+> Et sicut ad lumen acutum;
+> E come al lume acuto,
 auctor introducit quartum spiritum, scilicet spiritum Ade,
 primi hominis creati, cui proponit ipse auctor aliquas
 questiones.
 In quarta parte, que incipit ibi:
-O fili mi, non gustatio ligni;
-O figliuol mio, non il gustar del ligno,
+> O fili mi, non gustatio ligni;
+> O figliuol mio, non il gustar del ligno,
 Adam solvit questiones sibi propositas in tertia parte su-
 periori. Caritas figuratur in Ioanne Evangelista; tum quia
 fuit maxime dilectus a Christo, et ipse valde dilexit Chri-

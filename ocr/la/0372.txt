@@ -28,19 +28,19 @@ proximum. Dividitur autem capitulum istud in quatuor
 partes. In quarum prima tractat, in generali, penam ta-
 lium malitiosorum, sive male astutorum.
 In secunda, que incipit ibi:
-Io stava sott’al ponte;
-Ego stabam prope pontem,
+> Io stava sott’al ponte;
+> Ego stabam prope pontem,
 
 facit mentionem de duobus famosis spiritibus, scilicet Ulixe
 et Diomede.
 In tertia, que incipit ibi:
-O voi, che sete;
-O vos, qui estis,
+> O voi, che sete;
+> O vos, qui estis,
 
 iste spiritus astutissimus narrat suam peregrinationem.
 In quarta, que incipit ibi:
-O Fratri, dissi;
-O Fratres, dixi,
+> O Fratri, dissi;
+> O Fratres, dixi,
 
 indicat suam mortem et locum mortis sue et sotiorum
 suorum.

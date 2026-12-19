@@ -161,7 +161,8 @@ ESSAYS = {
     "PERMANENZA DI AFFETTUOSE RELAZIONI FRA NOI E IL PURGATORIO":
         "Permanenza di affettuose relazioni fra noi e il Purgatorio",
     "LA GRAZIA": "La grazia",
-    "L'AVE MARIA DELLA SERA E IL DE PROFUNDIS": "L'Ave Maria della sera e il De Profundis",
+    "L'*AVE MARIA* DELLA SERA E IL *DE PROFUNDIS*":
+        "L'*Ave Maria* della sera e il *De Profundis*",
     "LA MISERICORDIA DIVINA SUPREMO PRINCIPIO DI SALUTE":
         "La misericordia divina supremo principio di salute",
     "CORRISPONDENZA TRA LA COLPA E L'ESPIAZIONE": "Corrispondenza tra la colpa e l'espiazione",
@@ -370,10 +371,10 @@ def read_page(n, errors):
         while lines and not lines[0].strip():
             lines.pop(0)
     title = None
-    if lines and re.fullmatch(r"[A-ZÀ-Ý' .,]+", lines[0].strip()) and len(lines[0]) > 4:
+    if lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", lines[0].strip()) and len(lines[0]) > 4:
         title = lines.pop(0).strip()
         # an essay title printed on two lines (0303, 0324)
-        while lines and re.fullmatch(r"[A-ZÀ-Ý' .,]+", lines[0].strip()) and len(lines[0]) > 4:
+        while lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", lines[0].strip()) and len(lines[0]) > 4:
             title += " " + lines.pop(0).strip()
     return number, title, drop_signature(lines)
 
@@ -427,8 +428,32 @@ RUNOVER = []
 
 
 def bare(l):
-    """A line without its italic marks (`*` not after a digit), for its length and its end."""
-    return re.sub(r"(?<!\d)\*", "", l)
+    """A line without its quotation mark and italic marks (`*` not after a digit), for its
+    length and its end."""
+    return re.sub(r"(?<!\d)\*", "", l.removeprefix(QUOTE))
+
+
+# A line indented in the print as a quotation: the opening words of a part of the commentary
+# (Italian, then Latin), a verse quoted in an essay (ocr/la/PLAN.md, "Quotations").
+QUOTE = "> "
+
+
+def runs(b):
+    """The block split into runs of quoted lines and of other lines: (quoted, lines), the
+    quoted lines without their mark."""
+    out = []
+    for l in b:
+        q = l.startswith(QUOTE)
+        if out and out[-1][0] == q:
+            out[-1][1].append(l.removeprefix(QUOTE))
+        else:
+            out.append((q, [l.removeprefix(QUOTE)]))
+    return out
+
+
+def add_quote(parts, lines):
+    """Quoted lines, printed together, as one block quote, line by line."""
+    parts.append("\\\n".join("> " + esc(l) for l in lines))
 
 
 def column_width(lines):
@@ -474,8 +499,10 @@ def add_prose(parts, bs, n):
     """An essay or a one-column prose page: paragraphs on one line each, verse quoted line by
     line, printed lines joined into paragraphs."""
     width = column_width([l for b in bs for l in b])
-    for b in bs:
-        if width > 120 and any(len(bare(l)) > 80 for l in b):
+    for quoted, b in [r for b in bs for r in runs(b)]:
+        if quoted:
+            add_quote(parts, b)
+        elif width > 120 and any(len(bare(l)) > 80 for l in b):
             # paragraphs on one line each; a paragraph broken at a column change
             # (no sentence end) is joined
             cur = []
@@ -751,7 +778,12 @@ def convert_canto(cantica, c, errors):
             elif GLOSS.match(b[0]) and bi and rest[bi - 1][0].startswith(COLOPHON.get(n, "\0")):
                 parts.append(esc(join_lines(b, f"{n:04d}")))
             else:
-                add_paragraphs(parts, paragraphs(b, width), n, carry if bi == 0 else None)
+                for ri, (quoted, r) in enumerate(runs(b)):
+                    if quoted:
+                        add_quote(parts, r)
+                    else:
+                        add_paragraphs(parts, paragraphs(r, width), n,
+                                       carry if bi == 0 and ri == 0 else None)
         last_line = body[-1] if body else ""
         carry = len(parts) - 1 if body and re.search(WORD + "-$", bare(last_line)) else None
     # tercet numbers: computed by counting, checked against the printed ones

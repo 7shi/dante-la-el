@@ -43,16 +43,14 @@ describitur redditus omnium animarum triumphantium ad celum et suum aspectum ad 
 
 In tertia parte, que incipit ibi:
 
-> Mens philocapta, que dominatur:
-
+> Mens philocapta, que dominatur:\
 > La mente innamorata, che donnea.
 
 auctor describit suum ascensum simul cum Beatrice ad speram nonam et ultimam, que dicitur primum mobile.
 
 In quarta parte, que incipit ibi:
 
-> O cupiditas, que mortales offendis:
-
+> O cupiditas, que mortales offendis:\
 > O cupidigia, ch'e mortali offendi.
 
 auctor exclamat contra omnes viventes in vitiis involutos.

@@ -626,8 +626,7 @@ mostra una tal quale compiacenza nel descrivere il modo con cui i traditori vi s
 > Di spigolar sovente la villana,\
 > Livide, infin là dove appar vergogna,\
 > Eran l'ombre dolenti nella ghiaccia\
-> Mettendo i denti in nota di cicogna.
-
+> Mettendo i denti in nota di cicogna.\
 > Ognuna tenea in giù volta la faccia;\
 > Da bocca il freddo, e dagli occhi 'l cuor tristo,\
 > Tra lor testimonianza si procaccia.

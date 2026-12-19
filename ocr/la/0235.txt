@@ -28,17 +28,17 @@ quod capitulum dividitur in quatuor partes. In quarum
 prima ponit locum et situm violentorum in generali, qui
 violentaverunt Deum in persona sua.
 In secunda, que incipit ibi:
-Io commenzai;
-Ego incepi,
+> Io commenzai;
+> Ego incepi,
 ponitur unus spiritus antiquus, qui semper fuit violentus
 contra Deum, blasphemando ipsum et negando eum.
 In tertia, que ponitur ibi:
-Ora mi vien;
-Or veni post me,
+> Ora mi vien;
+> Or veni post me,
 ponit subtiliter originem omnium fluminum infernalium.
 In quarta, que incipit ibi:
-E io a lui: Se'l presente;
-Et ego illi,
+> E io a lui: Se'l presente;
+> Et ego illi,
 movet duo parva dubia Virgilio, circa premissa.
 Redeundo ad primum, auctor continuat finem capituli
 precedentis cum principio istius, dicens: Ex quo dominus

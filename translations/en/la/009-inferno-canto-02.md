@@ -48,7 +48,9 @@ the time was of the morning, that is, in the morning, around sunrise. It is answ
 
 (1) O Virgil. — (2) Æneas. — (3) mortal.
 
-*O musa*: now he invokes after the manner of poets. Poets are accustomed to invoke one of the Muses, namely Urania, or Calliope, or Erato, or Clio. But this one invokes in a loftier manner, saying: O musa.
+*O musa*: now he invokes after the manner of poets. Poets are accustomed to invoke one of the Muses, namely Urania, or Calliope, or Erato, or Clio. But this one invokes in a loftier manner, saying:
+
+> O musa.
 
 Three things indeed were necessary to the author for the perfection of this work: namely, depth of knowledge, subtlety of intellect, and liveliness of memory. The first he touches upon when he says:
 

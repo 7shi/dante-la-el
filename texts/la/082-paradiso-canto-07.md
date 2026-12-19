@@ -550,12 +550,10 @@ L'uomo, come vedemmo altrove, era stato da Dio ordinato ad un fine soprannatural
 > Con umiltate, obbediendo poi,\
 > Quanto disubbidendo intese ir suso;\
 > E questa è la ragion perchè l'uom fue\
-> Da poter soddisfar per sè dischiuso.
-
+> Da poter soddisfar per sè dischiuso.\
 > Dunque a Dio convenia con le vie sue\
 > Riparar l'uomo a sua intera vita,\
-> Dico con l'una, o ver con ambedue.
-
+> Dico con l'una, o ver con ambedue.\
 > Ma perchè l'opra tanto è più gradita\
 > Dell'operante, quanto più appresenta\
 > Della bontà del cuore ond'è uscita;\

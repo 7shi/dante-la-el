@@ -22,18 +22,18 @@ test dividi in quatuor partes. In quarum prima auctor,
 continuando dicta dicendis, introducit unam animam, que
 pandit se sibi et multa dicit de sua parentela.
 In secunda parte, que incipit ibi:
-Et hoc non cogitat turba presens;
-Et ciò non pensa la turba presente,
+> Et hoc non cogitat turba presens;
+> Et ciò non pensa la turba presente,
 illa anima tractat multa de Provintia, unde ipsa oriunda
 fuit.
 In tertia parte, que incipit ibi:
-Alia letitia que michi erat iam nota;
-L'altra letitia che m'era già nota,
+> Alia letitia que michi erat iam nota;
+> L'altra letitia che m'era già nota,
 auctor tractat de una alia anima, que sibi fuit nota in
 presenti vita.
 In quarta parte, que incipit ibi:
-Sed ad hoc ut omnes tuas voluntates;
-Ma perchè tutte le tue voglie,
+> Sed ad hoc ut omnes tuas voluntates;
+> Ma perchè tutte le tue voglie,
 auctor ponit unam animam antiquam in ista spera Ve-
 neris, de qua Sacra Scriptura facit mentionem.
 Primo igitur auctor continuat dicta dicendis, a primo,

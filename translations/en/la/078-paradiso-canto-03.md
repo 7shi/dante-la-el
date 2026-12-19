@@ -153,8 +153,7 @@ inasmuch as from this tercet the majority of Commentators, among whom are also t
 
 > "Brother, our will is quieted\
 > by the power of charity, which makes us long\
-> only for what we have, and gives us thirst for nothing else.
-
+> only for what we have, and gives us thirst for nothing else.\
 > If we desired to be higher up,\
 > our desires would be discordant\
 > with the will of Him who here assigns our lot;\

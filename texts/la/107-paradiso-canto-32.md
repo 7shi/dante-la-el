@@ -47,8 +47,7 @@ auctor describit gloriam et beatitudinem parvorum innocentium, et pertractat unu
 
 In tertia parte, que incipit ibi:
 
-> Respice ammodo in faciem:
-
+> Respice ammodo in faciem:\
 > Riguarda omai nella faccia,
 
 auctor describit felicitatem et gloriam Beate Virginis Marie, que omnes excedit.

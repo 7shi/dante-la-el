@@ -87,7 +87,7 @@ Per ea que facta sunt, intellecta conspiciuntur, etc.
 Tunc tacuit, scilicet Beatrix.
 *Et ego*: scilicet Virgilius, cepi loqui: captat benevolen-
 tiam, dicens:
-O donna de vertù, per cui,
+> O donna de vertù, per cui,
 
 per quam spes humana excedit omnia, que continentur sub
 circulo lune; idest, excedit scientiam naturalem, perveniens

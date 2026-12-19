@@ -23,9 +23,9 @@ ogni suo pensiero e proposito si feconda, si dilata, si estende
 senza confini, dall'Alighieri venne espresso nella terzina se-
 guente:
 
-L'animo, ch'è creato ad amar presto,
-Ad ogni cosa è mobile che piace,
-Tosto che dal piacere in atto è desto.
+> L'animo, ch'è creato ad amar presto,
+> Ad ogni cosa è mobile che piace,
+> Tosto che dal piacere in atto è desto.
 
 « *Mobile*, commenta con la Somma di San Tommaso il Tom-
 maseo; perchè intendere e volere è moto; » *e moto intelligente*,

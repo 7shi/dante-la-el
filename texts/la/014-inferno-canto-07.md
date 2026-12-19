@@ -22,8 +22,7 @@ Capitulum septimum Inferni, in quo tractatur de pena avarorum et prodigorum.
 
 In secunda, que incipit ibi:
 
-> Ay iustitia di Dio:
-
+> Ay iustitia di Dio:\
 > Ay iustitia Dei,
 
 tractat in generali penam avarorum et prodigorum.

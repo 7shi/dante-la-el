@@ -4,15 +4,15 @@ Compendia maravigliosamente il Poeta in poche terzine di
 questo Canto la storia dell'uomo innocente, la funesta sua
 caduta e l'opera della pietà divina nel salvarlo.
 
-Lo sommo bene, che solo a sè piace,
-Fece l'uom buono, e 'l ben di questo loco
-Diede per arra a lui d'eterna pace.
+> Lo sommo bene, che solo a sè piace,
+> Fece l'uom buono, e 'l ben di questo loco
+> Diede per arra a lui d'eterna pace.
 
 Ma sventuratamente l'uomo
 
-Per sua diffalta qui dimorò poco;
-Per sua diffalta in pianto e in affanno
-Cambiò onesto riso e dolce giuoco.
+> Per sua diffalta qui dimorò poco;
+> Per sua diffalta in pianto e in affanno
+> Cambiò onesto riso e dolce giuoco.
 
 Nol volle tuttavia perduto senza rimedio la pietà divina; e
 mediante la redenzione gli restituiva la possibilità di far ri-
@@ -24,15 +24,15 @@ questo verrà cancellato dalla nostra coscienza interamente. Ed
 il Poeta ha qui trovato una stupenda immagine a significarlo,
 l'acqua cioè di una
 
-. . . . . . . fontana salda e certa,
-Che tanto dal voler di Dio riprende,
-Quant'ella versa da due parti aperta:
+> . . . . . . . fontana salda e certa,
+> Che tanto dal voler di Dio riprende,
+> Quant'ella versa da due parti aperta:
 
 la quale acqua, da una parte
 
-. . . . . . . con virtù discende
-Che toglie altrui memoria del peccato,
-Dall'altra d'ogni ben fatto la rende.
+> . . . . . . . con virtù discende
+> Che toglie altrui memoria del peccato,
+> Dall'altra d'ogni ben fatto la rende.
 
 E richiama il Genesi, dove dice: « Fons ascendebat e terra,
 irrigans universam faciem terrae (Gen. II). »
@@ -83,7 +83,7 @@ tanta orridezza per chi possiede la vita, la sognata felicità dov'è?
 Avvalora il nostro ragionamento la stupenda immagine, che
 il Poeta seppe trovare dell'acqua della
 
-. . . . . . fontana salda e certa,
+> . . . . . . fontana salda e certa,
 
 nella quale, prima di entrare in cielo bisogna perdere ogni
 memoria de'commessi trascorsi, e riacquistar quella d'ogni ben

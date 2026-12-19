@@ -194,10 +194,8 @@ This canto of the Poet, precisely because of such thoughts as it contains, has a
 
 > I turned my gaze and my step no less swiftly\
 > after the sages, who spoke in such wise\
-> that they made the going of no cost to me.
-
-> And behold, weeping and singing were heard:
-
+> that they made the going of no cost to me.\
+> And behold, weeping and singing were heard:\
 > *Labia mea Domine*, in such a way\
 > that it brought forth delight and grief.
 

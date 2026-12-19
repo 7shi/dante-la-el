@@ -35,20 +35,20 @@ Quod ad presens dividitur in quatuor partes. In quarum
 prima auctor describit naturam huius planete Veneris, et
 ponit ascensum suum in illum.
 In secunda parte, que incipit ibi:
-Inde fecit se unum magis;
-Indi fecesi l'un,
+> Inde fecit se unum magis;
+> Indi fecesi l'un,
 
 auctor describit unam animam illustrem, modernam et
 regalem.
 In tertia parte, que incipit ibi:
-Ex quo ego dixi: Ego credo;
-Perch'io dissi: Io credo,
+> Ex quo ego dixi: Ego credo;
+> Perch'io dissi: Io credo,
 
 auctor movet unam questionem predicte anime, quam ipsa
 anima pulchre solvit.
 In quarta parte, que incipit ibi:
-Nunc illud quod tibi erat;
-Or quel che te era,
+> Nunc illud quod tibi erat;
+> Or quel che te era,
 
 illa anima ponit unam generalem conclusionem circa ma-
 teriam questionis declarate.

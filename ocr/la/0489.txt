@@ -15,8 +15,8 @@ talis liber dividitur sua primaria divisione in prohemium
 et tractatum. Prohemium continetur in primo capitulo;
 tractatus incipit in principio secundi capituli:
 
-Già era;
-Iam sol pervenerat.
+> Già era;
+> Iam sol pervenerat.
 
 In prohemio aliqua auctor premictit, invocat, et describit
 tempus; et sic istud primum capitulum primi Purgatorii,
@@ -25,22 +25,22 @@ quatuor partes. In quarum prima parte patefacit quod
 dictum est, aliqua proponit, invocat et tempus describit.
 In secunda parte, que incipit ibi:
 
-Como del loro sguardo;
-Quam cito ab eorum aspectu,
+> Como del loro sguardo;
+> Quam cito ab eorum aspectu,
 
 describit auctor custodem, seu ianitorem, huius passus,
 facientem Virgilio et auctori aliquas petitiones.
 In tertia parte, que incipit ibi:
 
-Marcia piacque tanto;
-Marcia placuit tantum,
+> Marcia piacque tanto;
+> Marcia placuit tantum,
 
 ianitor, sive custos, concedit passum, faciendo sibi aliqua
 precepta.
 In quarta parte, que incipit ibi:
 
-Così sparì, e io su mi levai;
-Sic disparuit, et ego sursum,
+> Così sparì, e io su mi levai;
+> Sic disparuit, et ego sursum,
 
 ostendit quomodo auctor fecit ea, que fuerunt sibi imposita.
 
@@ -67,7 +67,7 @@ resplendet severitas divine iustitie, sicut in Paradiso be-
 nignitas clementie divinalis: ideo aqua Inferni est aliquo
 modo bona; ideo dicitur in tertio capitulo Inferni:
 
-Iustitia movet meum altum Factorem;
+> Iustitia movet meum altum Factorem;
 
 que iustitia terret considerantes ipsam. Secunda aqua est
 melior, in qua fulget iustitia et misericordia. Tertia est

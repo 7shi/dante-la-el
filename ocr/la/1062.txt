@@ -24,17 +24,17 @@ rentine. Quod dividitur in quatuor partes. In quarum prima
 ille spiritus Cacciaguide recitat auctori de sua parentela
 antiqua.
 In secunda parte, que incipit ibi:
-Sicut vivificatur ad spirationem ventorum;
-Come s'aviva a lo spirare de'venti,
+> Sicut vivificatur ad spirationem ventorum;
+> Come s'aviva a lo spirare de'venti,
 idem spiritus narrat auctori qualitatem sue civitatis, que
 erat tempore suo.
 In tertia parte, que incipit ibi:
-Si tu respicis Lunim et Urbisaliam;
-Si tu riguardi Luni et Urbisaglia,
+> Si tu respicis Lunim et Urbisaliam;
+> Si tu riguardi Luni et Urbisaglia,
 ille idem spiritus recitat multas familias civitatis Florentie.
 In quarta parte, que incipit:
-Sed bene conveniebat illi;
-Ma conveniasi a quella petra,
+> Sed bene conveniebat illi;
+> Ma conveniasi a quella petra,
 dictus spiritus concludit quod divisiones et partialitates
 civitatis Florentine, dicebant cuidam ydolo Martis, quod
 Florentini ante Christianismum adorabant.

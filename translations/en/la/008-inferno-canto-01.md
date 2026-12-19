@@ -19,8 +19,7 @@ In the first canto of the *Inferno*, which begins: *In the middle of the journey
 
 EXPOSITION OF THE BOOK. — Approaching the exposition of the book, it must first be known that the book by its primary division is divided into a proem and a treatise. The treatise begins at the start of the third canto of this first book, namely the *Inferno*, which begins in the vernacular:
 
-> Per me si va ne la città dolente;\
-> 
+> Per me si va ne la città dolente;
 
 and literally begins:
 
@@ -36,8 +35,7 @@ at the beginning of the second canto; literally:
 
 Furthermore, the first part, which is the first canto, which begins in the vernacular:
 
-> Nel mezo del camin de nostra vita;\
-> 
+> Nel mezo del camin de nostra vita;
 
 literally:
 
@@ -45,8 +43,7 @@ literally:
 
 is divided into four principal parts. In the first the author sets forth his vision. In the second he shows how, coming to a certain hill which he wished to ascend, three beasts came against him to block his path, or ascent: there, in the vernacular:
 
-> Ed eccho quasi al comenzare;\
-> 
+> Ed eccho quasi al comenzare;
 
 literally:
 
@@ -54,8 +51,7 @@ literally:
 
 In the third part he shows how, while he was in such peril, an unknown figure appeared to him, who lent him aid: there, in the vernacular:
 
-> Mentre che io ruinava in basso loco;\
-> 
+> Mentre che io ruinava in basso loco;
 
 literally:
 
@@ -63,8 +59,7 @@ literally:
 
 In the fourth part it is shown how Virgil counseled him, explaining many things to him: there, in the vernacular:
 
-> A te convene tenere altro viagio;\
-> 
+> A te convene tenere altro viagio;
 
 literally:
 

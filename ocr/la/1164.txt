@@ -36,17 +36,17 @@ tute theologica, scilicet Spe. Et dividitur in quatuor partes.
 Quarum in prima, auctor introducit predictum spiritum
 Sancti Iacobi.
 In secunda parte, que incipit ibi:
-Ridendo tunc Beatrix dixit;
-Ridendo allora Beatrice disse,
+> Ridendo tunc Beatrix dixit;
+> Ridendo allora Beatrice disse,
 auctor ostendit quomodo predictus spiritus Sancti Iacobi,
 ad instantiam Beatricis, facit triplicem petitionem auctori.
 In tertia parte, que incipit ibi:
-Interim quod ego dicebam;
-Mentre ch'io dicea,
+> Interim quod ego dicebam;
+> Mentre ch'io dicea,
 predictus spiritus facit unam aliam petitionem auctori.
 In quarta parte, que incipit ibi:
-Postmodum inter ipsas;
-Poscia tra esse,
+> Postmodum inter ipsas;
+> Poscia tra esse,
 
 auctor introducit unum alium spiritum, qui debet exami-
 nare ipsum auctorem de tertia virtute theologica, scilicet

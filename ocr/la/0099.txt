@@ -34,7 +34,7 @@ homines minus sapientes, quod pexime fuit factum, quod
 sacra Theologia deberetur [inveniri] in mentibus mor-
 talium, involutis in tot fraudibus et fallaciis. Et sic dicit Vir-
 gilius, dum inquit:
-Ma dimene la casion:
+> Ma dimene la casion:
 
 dic michi causam, quare non caves descendere huc, in hunc
 locum, ab amplo loco ad quem redire tam ardens es. Sed

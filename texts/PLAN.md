@@ -241,6 +241,7 @@ Each canto has the Latin *Summarium*, then pages with the verse in two columns a
 
 - **Verse**: the Italian (left column) and Serravalle's Latin (right column) are aligned tercet by tercet with the same tercet number. They are interleaved per tercet: the Italian tercet, then the Latin tercet, each starting with its number in plain digits (`1 Nel mezzo`), as the gloss marks (`(1)`): the print sets both in superscript. This keeps the visible correspondence that two columns give.
 - **Commentary**: the left column, then the right column, one paragraph per line. Paragraph ends are not marked in `ocr/la` (the indent is not transcribed): a line that ends a sentence and falls short of the column width ends a paragraph. The separators between glosses (short rules) are not reproduced: a blank line in `ocr/la` stands for a rule, a gap, or the space after an indented quotation alike.
+- **Quotations**: a line marked `> ` in `ocr/la` (indented in the print as a quotation; `ocr/la/PLAN.md`, "Quotations") is written in a block quote, line by line; the marked lines printed together are one block quote, and the text around them is in paragraphs of its own.
 - **Essay**: kept at the end of the canto file under its printed title (`## La divina commedia`).
 - **Footnotes** occur in the Italian front matter and essays (`(1) …`) and use the `[^{page}-{n}]` labels.
 

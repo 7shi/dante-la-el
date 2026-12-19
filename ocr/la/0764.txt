@@ -23,18 +23,18 @@ in quo punitur peccatum luxurie. Quod capitulum dividitur
 in quatuor partes. In quarum prima ponitur questio, cui
 Virgilius respondet in generali.
 In secunda, que incipit ibi:
-Sanguis perfectus qui unquam non bibitur;
-Sangue perfecto che mai non se beve,
+> Sanguis perfectus qui unquam non bibitur;
+> Sangue perfecto che mai non se beve,
 Statius, precibus Virgilii, volendo solvere dictam questionem
 in speciali, movet se multum a longe et tractat genera-
 tionem partus.
 In tertia parte, que incipit:
-Sed qualiter de animali efficitur infans;
-Ma como d'animal doventa infante,
+> Sed qualiter de animali efficitur infans;
+> Ma como d'animal doventa infante,
 ponitur productio anime rationalis sive humane.
 In quarta parte, que incipit ibi:
-Et iam ventum ad ultimam torturam;
-E già {{venute|venuti}} all'ultima tortura,
+> Et iam ventum ad ultimam torturam;
+> E già {{venute|venuti}} all'ultima tortura,
 transit auctor ad materiam luxurie, que purgatur in se-
 ptimo circulo.
 Circa primam partem, auctor volens proponere unam

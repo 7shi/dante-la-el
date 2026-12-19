@@ -198,10 +198,9 @@
 
 詩人は師とともにディーテの都の門前におり、もし中へ入ろうと強情を張れば、後ろへ引き返すあらゆる道が閉ざされるであろうと恐ろしく脅かされるのを感じている。狼狽して彼は案内者に身を寄せるが、そこへ天からの使者が威厳ある態度で到来したために、不幸な魂たちが突如として慌ただしく逃げ散り、二人は驚愕する。その使者は神秘的な小杖で都の門に触れると、叫びながら門を開くのである。
 
-> O cacciati dal ciel gente dispetta, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-> Ond'esta tracotanza in voi s'alletta?
-
+> O cacciati dal ciel gente dispetta,\
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Ond'esta tracotanza in voi s'alletta?\
 > Perchè ricalcitrate a quella voglia\
 > A cui non puote mai il fin esser mozzo,\
 > E che più volte v'ha cresciuto doglia?

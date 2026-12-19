@@ -23,21 +23,21 @@ premictit ordinem celi.
 
 In secunda parte, que incipit ibi:
 
-Minister maior nature;
-Lo ministro maior de la natura,
+> Minister maior nature;
+> Lo ministro maior de la natura,
 
 auctor describit ascensum suum in speram solis.
 In tertia parte, que incipit ibi:
 
-Et Beatrix incepit: Regratiare;
-Et Beatrice commenzò: Rengratia,
+> Et Beatrix incepit: Regratiare;
+> Et Beatrice commenzò: Rengratia,
 
 auctor edocetur a Beatrice, ut regratietur Deo, qui eum
 conduxerat ad speram solis.
 In quarta parte, que incipit ibi:
 
-Et intra unum sensi;
-Ed entro all'un sentii,
+> Et intra unum sensi;
+> Ed entro all'un sentii,
 
 describitur unus spiritus singularis modernus, magne excel-
 lentie, qui indicat se et suos sotios in illa spera.

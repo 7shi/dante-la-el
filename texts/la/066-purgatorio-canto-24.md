@@ -600,8 +600,7 @@ A cui ella:
 > Non mi ti celerà l'esser più bella,\
 > Ma riconoscerai ch'io son Piccarda,\
 > Che, posta qui con questi altri beati,\
-> Beata son nella spera più tarda.
-
+> Beata son nella spera più tarda.\
 > Li nostri affetti, che solo infiammati\
 > Son nel piacer dello Spirito Santo,\
 > Letizian del suo ordine formati.

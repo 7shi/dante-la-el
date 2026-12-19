@@ -23,8 +23,7 @@ mention is made of a modern spirit, who was supremely proud.
 
 In the third, which begins there:
 
-> Quivi il lasciammo:
-
+> Quivi il lasciammo:\
 > Here we left him,
 
 the signs are set forth by which the city of Hell is shown to him. In the fourth, which begins there:

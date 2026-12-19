@@ -194,10 +194,8 @@
 
 > Io volsi 'l viso e 'l passo non men tosto\
 > Appresso ai savi, che parlavan sie,\
-> Che l'andar mi facean di nullo costo.
-
-> Ed ecco piangere e cantar s'udie:
-
+> Che l'andar mi facean di nullo costo.\
+> Ed ecco piangere e cantar s'udie:\
 > *Labia mea Domine*, per modo\
 > Tal, che diletto e doglia parturie.
 

@@ -161,8 +161,7 @@ And behold why the two schools, Franciscan and Dominican, do not agree in everyt
 
 > When the glorious and holy flesh\
 > shall be put on again, our person\
-> shall be more pleasing, through being all complete:
-
+> shall be more pleasing, through being all complete:\
 > Because there shall be increased what the highest Good gives us\
 > of gratuitous light,\
 > light that conditions us to see Him.

@@ -24,22 +24,22 @@ hoc vitio; et dividitur in quatuor partes. In quarum prima
 facit mentionem de dictis tribus spiritibus.
 In secunda, que incipit ibi:
 
-E se miseria d'esto luoco sollo;
-Et si miseria istius loci solli,
+> E se miseria d'esto luoco sollo;
+> Et si miseria istius loci solli,
 
 idest mobilis, introducitur unus illorum spirituum ad lo-
 quendum et manifestandum se ipsos.
 In tertia, que incipit ibi:
 
-Se longamente l'anima conduca;
-Si longo tempore anima conducat,
+> Se longamente l'anima conduca;
+> Si longo tempore anima conducat,
 
 auctor loquitur cum predicto de mutatione morum civi-
 tatis Florentie.
 In quarta, que incipit ibi:
 
-E io lo siguiva, e poco;
-Ego sequebar illum et modicum iveramus,
+> E io lo siguiva, e poco;
+> Ego sequebar illum et modicum iveramus,
 
 incipit tractare de nova materia auctor, volens ostendere,
 quod multum ambulaverat loquendo cum Ser Brunecto, et

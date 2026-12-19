@@ -25,15 +25,15 @@ Hoc est secundum capitulum Inferni, in quo auctor facit
 quatuor principaliter, et sic capitulum dividitur in qua-
 tuor partes principales. Nam in prima invocat. In secunda
 dubitat, ibi:
-Io comenzai: Poeta che me guide.
+> Io comenzai: Poeta che me guide.
 
 In tertia Virgilius removet dubium, confortans ipsum au-
 ctorem, ibi:
-S’io ò bene la tua parola intesa.
+> S’io ò bene la tua parola intesa.
 
 In quarta parte ponitur bonus effectus procedens ex comfor-
 tamine Virgilii, qui subcucurrit illi et a quo missus est, ibi:
-Doncha che haie; perchè, perchè ristaie?
+> Doncha che haie; perchè, perchè ristaie?
 
 Ad primam partem procedendo, dico quod auctor premictit
 descriptionem temporis, scilicet quando se movit ad de-
@@ -43,7 +43,7 @@ breviter dicit, quod fuit hoc post occasum solis, in principio
 noctis iam obscure.
 Sed hic oritur dubium; nam dixit in capitulo immediate
 precedenti:
-Tempo era del principio del mattino:
+> Tempo era del principio del mattino:
 
 tempus erat matitunale, idest mane, circa ortum solis.
 Respondetur, quod posuit tempus matitunale, quando

@@ -35,8 +35,7 @@ the second species of traitors is treated, who betrayed their own homeland or Co
 
 In the fourth, which begins there:
 
-> Noi eravam già partiti:
-
+> Noi eravam già partiti:\
 > Already we had departed from him,
 
 explicit mention is made of two spirits of the aforesaid second species.

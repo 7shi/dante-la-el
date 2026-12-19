@@ -26,16 +26,16 @@ gatorii, in quo ponitur reditus descripti [exercitus] ad
 celum. Quod dividitur in quatuor partes. In prima auctor
 ponit dispositionem huius exercitus Ecclesie militantis.
 In secunda parte, que incipit ibi:
-Ego sentiebam ab omnibus murmurare Adam;
-Io sentiva mormorare a tutti Adamo,
+> Ego sentiebam ab omnibus murmurare Adam;
+> Io sentiva mormorare a tutti Adamo,
 auctor describit reditum dicti exercitus ad celum.
 In tertia, que incipit ibi:
-Si ego possem retrahere;
-Se io podesse ritrarre,
+> Si ego possem retrahere;
+> Se io podesse ritrarre,
 auctor describit fundationem Ecclesie Dei.
 In quarta parte, que incipit, ibi:
-Hic eris tu pauco tempore;
-Quivi sarai tu poco tempo,
+> Hic eris tu pauco tempore;
+> Quivi sarai tu poco tempo,
 auctor describit sub figura multas persecutiones, quas debet
 pati Ecclesia Dei militans in terra.
 Primo igitur auctor premictit continuationem, quia in

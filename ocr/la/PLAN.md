@@ -189,6 +189,14 @@ its page and gets its row in `misprints.tsv` at once.
   - page-end rules: 0097, 0099, 0107 (right column, after `scilicet,`), 0110 (right,
     after `influentia.`), 0121 (right, after `invicem.`): not written (no blank, no `—`;
     0225's `—` line dropped).
+- **Quotations**: a line indented in the print as a quotation starts with `> `: the
+  opening words of a part of the commentary, the Italian line and the Latin one (0081
+  `> Per me si va ne la città dolente;`), and the verse quoted in an essay, line by line
+  (0717). Words set flush between quoted lines (`quando`, `e`) and a short phrase of the
+  poem inside a sentence are not marked. `convert_la.py` writes the marked lines printed
+  together as one block quote, line by line, and the text after them as a paragraph of
+  its own. Marked from the layout of `texts/la` (2026-12-20), which had been decided in
+  the images.
 - **Gloss line `(1) …`**: in plain digits, under the Italian block or under the Latin block
   (11+ pages have it under the Latin block); `convert_la.py` must accept both.
 - **Curly `’`**: left in `ocr/la`, normalized by `convert_la.py`.

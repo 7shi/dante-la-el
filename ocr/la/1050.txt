@@ -26,17 +26,17 @@ viditur autem istud in quatuor partes. In quarum prima
 auctor ponit, quomodo una anima moderna recepit eum lete
 et gaudiose.
 In secunda parte, que incipit ibi:
-Inde ad videndum et audiendum;
-Inde a vedere e odire,
+> Inde ad videndum et audiendum;
+> Inde a vedere e odire,
 illa anima reddit gratias Deo de adventu auctoris in celum.
 In tertia parte, que incipit ibi:
-O frons mea in qua;
-O fronda mia in che,
+> O frons mea in qua;
+> O fronda mia in che,
 anima illa ostendit auctori cognationem suam et quomodo
 auctor descenderat ab ipsa anima.
 In quarta parte, que incipit:
-In tam quieto et tam pulchro vivere;
-A così riposato e a così bello,
+> In tam quieto et tam pulchro vivere;
+> A così riposato e a così bello,
 eadem anima indicat auctori nomen suum et regionem
 suam in Florentia ubi nascebatur, et quomodo cognatio
 auctoris sumpsit nomen de Aldigheriis.

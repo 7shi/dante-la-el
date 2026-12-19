@@ -25,18 +25,18 @@ quatuor partes. In quarum prima auctor ponit suum mi-
 rabile sompnium.
 
 In secunda, que incipit ibi;
-Non aliter Achilles;
-Non altramente Achille,
+> Non aliter Achilles;
+> Non altramente Achille,
 
 ponitur expositio sompnii.
 In tertia parte, que incipit ibi:
-Lector, tu vides bene;
-Lettor, tu vedi bene,
+> Lector, tu vides bene;
+> Lettor, tu vedi bene,
 
 ponit portam et ianitorem, sive portanarium Purgatorii.
 In quarta parte, que incipit ibi:
-Cinis, sive terra;
-Cinere, o terra,
+> Cinis, sive terra;
+> Cinere, o terra,
 
 ponit auctor quomodo intravit Purgatorium, et quomodo
 fuit introductus a ianitore.

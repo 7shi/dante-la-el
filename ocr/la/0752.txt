@@ -30,19 +30,19 @@ dividitur in quatuor partes. In quarum prima iste Foresis
 nominat ipsi auctori aliquos notabiles viros, qui fuerunt
 gulosi.
 In secunda parte, que incipit ibi:
-Sed sicut facit qui respicit;
-Ma come fa chi guarda,
+> Sed sicut facit qui respicit;
+> Ma come fa chi guarda,
 introducitur unus istorum spirituum in speciali, qui com-
 mendat auctorem de sui eloquentia et nominat aliquos
 alios eloquentes.
 In tertia parte, que incipit ibi:
-Et sicut homo qui propter succussare;
-E come l'uomo che de troctare,
+> Et sicut homo qui propter succussare;
+> E come l'uomo che de troctare,
 auctor invenit unam aliam arborem, que est etiam ad pe-
 nam gulosorum.
 In quarta, que incipit ibi:
-Et quando ante nos;
-E quando innanti a nui,
+> Et quando ante nos;
+> E quando innanti a nui,
 Foresis dicit sibi aliqua futura circa civitatem Florenti-
 nam; ponendo etiam quomodo fuit purgatus ab angelo a
 vitio gule, et fuit abrasum sextum peccatum de fronte sua.

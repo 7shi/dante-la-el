@@ -155,15 +155,13 @@ The doctrine of certain Fathers, which prevailed in the time of Scholasticism, i
 
 > As soon as place circumscribes it there,\
 > the formative virtue radiates around\
-> in such manner and degree as in the living limbs.
-
+> in such manner and degree as in the living limbs.\
 > And as the air, when it is thoroughly rainy,\
 > through another's ray that is reflected in it,\
 > shows itself adorned with diverse colors;\
 > so the neighboring air there puts itself\
 > into that form which is sealed upon it\
-> virtually by the soul that has come to rest:
-
+> virtually by the soul that has come to rest:\
 > And similar thereafter to the little flame\
 > that follows the fire wherever it shifts,\
 > its new form follows the spirit;\

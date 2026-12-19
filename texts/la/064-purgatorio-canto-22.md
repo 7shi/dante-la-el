@@ -37,8 +37,7 @@ Virgilius petit a Statio formam sue conversionis.
 
 In tertia, que incipit ibi:
 
-> Tu igitur qui levasti michi cooperturam:
-
+> Tu igitur qui levasti michi cooperturam:\
 > Tu dunque che leva[sti] tal coperchio,
 
 Statius petit a Virgilio de aliquibus poetis illustribus. In quarta, que incipit ibi:

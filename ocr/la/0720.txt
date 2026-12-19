@@ -27,20 +27,20 @@ prima introducit auctor unam animam illustrem et nobilem
 iam purgatam a vitio prodigalitatis, cui Virgilius recitat
 conditionem suam et Dantis.
 In secunda, que incipit ibi:
-Sed dic nobis, si tu scis;
-Ma dime, si tu sai,
+> Sed dic nobis, si tu scis;
+> Ma dime, si tu sai,
 Virgilius petit ab illo spiritu causam commotionis, sive
 terremotus predicti et rumoris auditi supra in precedenti
 capitulo.
 In tertia, que incipit ibi:
-Et sapiens dux: Admodo video rethe;
-E ’l savio duca: Omai {{viggio|veggio}} la rethe,
+> Et sapiens dux: Admodo video rethe;
+> E ’l savio duca: Omai {{viggio|veggio}} la rethe,
 Virgilius petit a predicto spiritu, quis ipse fuit in superiori
 mundo.
 
 In quarta, que incipit ibi:
-Ego tamen subrisi;
-Io pure subrisi,
+> Ego tamen subrisi;
+> Io pure subrisi,
 
 auctor manifestat Virgilium illi spiritui predicto.
 Primo tamen auctor continuat dicta dicendis. Nam in

@@ -38,8 +38,7 @@ In capitulo decimoctavo, quod incipit: *Posuerat finem sue ratiocinationi*, auct
 
 In secunda, que incipit ibi:
 
-> Tua verba:
-
+> Tua verba:\
 > Le tue parole,
 
 movetur questio ex solutione dicte petitionis, sive responsione.

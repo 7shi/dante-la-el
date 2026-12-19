@@ -511,15 +511,13 @@ La dottrina di alcuni Padri, prevalsa al tempo della Scolastica, è espressa dal
 
 > Tosto che luogo lì la circoscrive,\
 > La virtù formativa raggia intorno\
-> Così e quanto nelle membra vive.
-
+> Così e quanto nelle membra vive.\
 > E come l'aer, quand'è ben piorno,\
 > Per l'altrui raggio che in sè si riflette,\
 > Di diversi color si mostra adorno;\
 > Così l'aer vicin quivi si mette\
 > In quella forma, che in lui suggella\
-> Virtualmente l'alma che ristette:
-
+> Virtualmente l'alma che ristette:\
 > E simigliante poi alla fiammella\
 > Che segue il fuoco là'vunque si muta,\
 > Segue allo spirto sua forma novella\

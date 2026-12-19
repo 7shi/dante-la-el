@@ -52,8 +52,7 @@ describitur eorum recessus ab Inferno.
 
 In quarta, que incipit ibi:
 
-> Prima ch' io de l'abisso me divella:
-
+> Prima ch' io de l'abisso me divella:\
 > Prius quam de abyssu me divellam,
 
 declarantur aliqua dubia circa recessum suum de Inferno. Primo igitur auctor, continuando dicta dicendis, dicit sic: Vexilla regis, idest banderie, sive insignia, prodeunt, idest apparent a longe, idest veniunt versus nos; ergo ante te respice, dixit magister meus, si tu id discernis. Vexilla regis, huius Imperatoris regni dolorosi, erant ale sex Luciferi: ponit enim eum cum sex alis, que videbantur sex vela maris.

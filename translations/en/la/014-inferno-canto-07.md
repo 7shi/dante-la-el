@@ -16,8 +16,7 @@ The seventh canto of the *Inferno*, in which the punishment of the avaricious an
 
 In the second, which begins there:
 
-> Ay iustitia di Dio:
-
+> Ay iustitia di Dio:\
 > Ah, justice of God,
 
 he treats in general of the punishment of the avaricious and the prodigal.

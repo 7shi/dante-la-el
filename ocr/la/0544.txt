@@ -32,20 +32,20 @@ quarum prima auctor, transcurrendo, perstringit aliquid
 de illis violenter mortuis, ostendendo eorum dispositionem
 versus ipsum et ipsius versus eos.
 In secunda, que incipit ibi:
-Et ego: Bone dux;
-E io: Buon duca,
+> Et ego: Bone dux;
+> E io: Buon duca,
 (alia littera habet:
-E io Maestro;
-Et ego Magister)
+> E io Maestro;
+> Et ego Magister)
 auctor facit expressam mentionem de una anima, quasi
 contemporanea Virgilio, quam introducit propter facere
 disgressionem, invehendo contra Ytaliam.
 In tertia parte, que incipit ibi:
-Ay Italia serva,
+> Ay Italia serva,
 invehit contra Ytaliam, exclamando contra multos.
 In quarta, que incipit ibi:
-Florentia mea;
-Fiorenza mea,
+> Florentia mea;
+> Fiorenza mea,
 invehit specialiter contra propriam patriam, scilicet Flo-
 rentiam.
 Quantum ad primam partem notandum, quod tres spe-

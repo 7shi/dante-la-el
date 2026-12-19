@@ -19,8 +19,7 @@
 
 本書の講解。本書の講解に入るにあたり、まず知っておくべきは、本書が第1次の区分によって序論と本論とに分けられるということである。本論は、この第1書、すなわち『地獄篇』の第3歌の冒頭から始まり、イタリア俗語では次のように始まる。
 
-> Per me si va ne la città dolente;\
-> 
+> Per me si va ne la città dolente;
 
 そして直訳の文字通りには次のように始まる。
 
@@ -36,8 +35,7 @@
 
 さらに、第1歌である第1部は、俗語では次のように始まり、
 
-> Nel mezo del camin de nostra vita;\
-> 
+> Nel mezo del camin de nostra vita;
 
 文字通りには次のように始まるが、
 
@@ -45,8 +43,7 @@
 
 これは4つの主要な部分へと分けられる。第1の部分で著者は自らの幻視を提示する。第2の部分では、自分が登りたいと望んだある丘へと辿り着いた際、いかにして3頭の獣が自分の歩みすなわち登攀を妨げるために向かって来たかを示す。それは俗語では次の箇所からである。
 
-> Ed eccho quasi al comenzare;\
-> 
+> Ed eccho quasi al comenzare;
 
 文字通りには次の通りである。
 
@@ -54,8 +51,7 @@
 
 第3の部分では、自分がそのような危険に陥っていた間に、いかにして1人の見知らぬ者が彼に現れ、助けを与えたかを示す。それは俗語では次の箇所からである。
 
-> Mentre che io ruinava in basso loco;\
-> 
+> Mentre che io ruinava in basso loco;
 
 文字通りには次の通りである。
 
@@ -63,8 +59,7 @@
 
 第4の部分では、いかにしてウェルギリウスが彼に助言を与え、多くのことを彼に解き明かしたかが示される。それは俗語では次の箇所からである。
 
-> A te convene tenere altro viagio;\
-> 
+> A te convene tenere altro viagio;
 
 文字通りには次の通りである。
 

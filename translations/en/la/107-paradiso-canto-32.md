@@ -41,8 +41,7 @@ the author describes the glory and beatitude of the innocent little ones, and tr
 
 In the third part, which begins there:
 
-> Look now upon the face:
-
+> Look now upon the face:\
 > Riguarda omai nella faccia,
 
 the author describes the felicity and glory of the Blessed Virgin Mary, which surpasses all.

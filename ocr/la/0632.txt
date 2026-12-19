@@ -25,22 +25,22 @@ fuerunt valde invidi; et dividitur in quatuor partes quan-
 tum ad substantiam. In quarum prima introducit duos spi-
 ritus modernos, loquentes de conditionibus ipsius auctoris.
 In secunda, que incipit:
-Et ego per medium Tuscie;
-Ed io per mezza Tuschana,
+> Et ego per medium Tuscie;
+> Ed io per mezza Tuschana,
 
 auctor facit unam disgressionem, in qua describit vallem
 fluvii Arni a suis habitatoribus.
 In tertia parte, que incipit ibi:
 
-Dictum unius et alterius visio;
-Lo dir dell'una e dell'altra la vista,
+> Dictum unius et alterius visio;
+> Lo dir dell'una e dell'altra la vista,
 
 auctor describit provintiam Romandiole in generali et in
 speciali ab habitatoribus suis.
 In quarta parte, que incipit ibi:
 
-Postquam fuimus facti soli;
-Poi fummo fatti soli,
+> Postquam fuimus facti soli;
+> Poi fummo fatti soli,
 
 auctor, rediens ad principalem materiam invidie, ostendit
 frenum, quo refrenari debet et potest vitium invidie.

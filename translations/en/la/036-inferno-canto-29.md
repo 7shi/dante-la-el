@@ -21,8 +21,7 @@ the punishment of false alchemists is treated.
 
 In the third, which begins there:
 
-> Qual sopra il ventre:
-
+> Qual sopra il ventre:\
 > One upon his belly,
 
 he treats of the punishment of alchemists in the persons of two modern spirits, great alchemists.

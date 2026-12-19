@@ -32,20 +32,20 @@ oritur cum amore. Et dividitur istud capitulum in qua-
 tuor partes. In quarum prima auctor petit a Virgilio de-
 finitionem amoris.
 In secunda, que incipit ibi:
-Tua verba:
-Le tue parole,
+> Tua verba:
+> Le tue parole,
 
 movetur questio ex solutione dicte petitionis, sive respon-
 sione.
 In tertia, que incipit
 
-Luna quasi in media nocte tarda;
-La luna quasi a mezza notte tarda,
+> Luna quasi in media nocte tarda;
+> La luna quasi a mezza notte tarda,
 
 tractatur in generali de pena et purgatione accidiosorum.
 In quarta, que incipit ibi:
-O gentes, in quibus fervor acutus;
-O gente, in cui [fervore] acuto,
+> O gentes, in quibus fervor acutus;
+> O gente, in cui [fervore] acuto,
 
 tractatur de uno spiritu moderno valde accidioso, [et quo-
 modo] docendo potest corrigi vitium accidie. Quantum ad

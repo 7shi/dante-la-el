@@ -539,10 +539,9 @@ Qui sono angioli, buoni e cattivi; divisione avvenuta per il fatto di cui si dis
 
 Il Poeta col suo maestro è alle porte della città di Dite, dove si sente terribilmente minacciato di trovarsi chiusa ogni via a far ritorno indietro, se insistano per l'entrata. Costernato si stringe alla sua guida, e restano sorpresi da una improvvisa e precipitosa fuga di anime sciagurate per l'arrivare in imperioso atteggiamento di un messo del cielo che, toccata con una misteriosa verghetta la porta della città, l'apre gridando:
 
-> O cacciati dal ciel gente dispetta, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-> Ond'esta tracotanza in voi s'alletta?
-
+> O cacciati dal ciel gente dispetta,\
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
+> Ond'esta tracotanza in voi s'alletta?\
 > Perchè ricalcitrate a quella voglia\
 > A cui non puote mai il fin esser mozzo,\
 > E che più volte v'ha cresciuto doglia?

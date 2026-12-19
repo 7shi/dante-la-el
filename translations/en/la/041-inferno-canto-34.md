@@ -30,8 +30,7 @@ their departure from Hell is described.
 
 In the fourth, which begins there:
 
-> Prima ch' io de l'abisso me divella:
-
+> Prima ch' io de l'abisso me divella:\
 > Before I tear myself away from the abyss,
 
 certain doubts are explained concerning his departure from Hell. First, therefore, the author, continuing what has been said with what is to be said, speaks thus: The banners of the king, that is, the standards or ensigns, come forth, that is, appear from afar, that is, come toward us; therefore look before you, said my master, if you discern it. The banners of the king, of this Emperor of the sorrowful kingdom, were the six wings of Lucifer: for he portrays him with six wings, which looked like six sails of the sea.

@@ -15,20 +15,20 @@ Dantes, intraverint civitatem, et cuius auxilio. Et dividitur
 in quatuor partes. In quarum prima describitur delibe-
 ratio et consilium Virgilii in introytu.
 In secunda, que incipit ibi:
-E altro disse; ma non l'ho a mente;
-Et aliud dixit; sed non recordor,
+> E altro disse; ma non l'ho a mente;
+> Et aliud dixit; sed non recordor,
 
 describit monstra infernalia, que apparuerunt in ista turri
 super portam, causa denegandi introytum predictis.
 In tertia vero, que incipit ibi:
-E già veneva;
-Et iam veniebat super turbidas undas,
+> E già veneva;
+> Et iam veniebat super turbidas undas,
 
 describitur ille, qui introduxit eos in civitatem, aperta
 ianua.
 In quarta, que ponitur ibi:
-E io che avea di riguardar disio;
-Et ego qui habebam desiderium videndi,
+> E io che avea di riguardar disio;
+> Et ego qui habebam desiderium videndi,
 
 describitur prima pena illorum, qui sunt in civitate, que
 reperitur ibi in introytu porte, scilicet pena heretico-

@@ -171,12 +171,10 @@ Of these images it pleases us to repeat here the following one, full of such and
 > which opened heaven from its long interdict,\
 > appeared before us so true to life,\
 > graven there in a gentle bearing,\
-> that he seemed not an image that is silent.
-
+> that he seemed not an image that is silent.\
 > One would have sworn that he was saying "Ave";\
 > for there was imaged she\
-> who turned the key to open the lofty love.
-
+> who turned the key to open the lofty love.\
 > And she had in her bearing this speech impressed,\
 > *Ecce Ancilla Dei*, as properly\
 > as a figure is sealed in wax.

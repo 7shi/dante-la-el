@@ -24,15 +24,15 @@ lum dividitur in quatuor partes. In quarum prima descri-
 bit dispositionem Virgilii et recessum a sexta bolgia.
 In secunda dat Virgilius bonum consilium auctori et bona
 verba; que incipit ibi:
-Omai convien che tu [te] spoltre;
-Admodum oportet quod tu te spoltres.
+> Omai convien che tu [te] spoltre;
+> Admodum oportet quod tu te spoltres.
 In tertia, que incipit ibi:
-Nui descendemmo;
-Nos descendimus,
+> Nui descendemmo;
+> Nos descendimus,
 ponitur in generali pena latronum.
 In quarta, que incipit ibi:
-Ed ecco ad un che;
-Et ecce ad unum, qui erat,
+> Ed ecco ad un che;
+> Et ecce ad unum, qui erat,
 describitur in speciali de pena latronum, ponendo unum
 spiritum modernum, scilicet Vannem Fucci de Pistorio.
 In prima parte ponit auctor dispositionem Virgilii per

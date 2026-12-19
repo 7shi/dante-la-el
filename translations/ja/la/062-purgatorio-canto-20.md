@@ -212,19 +212,17 @@
 
 > Quando io sentii, come cosa che cada,\
 > Tremar lo monte: onde mi prese un gelo,\
-> Qual suol prender colui ch'a morte vada.
-
+> Qual suol prender colui ch'a morte vada.\
 > . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\
 > Poi cominciò da tutte parti un grido\
 > Tal, che 'l maestro inver di me si feo,\
-> Dicendo: Non dubbiar, mentr'io ti guido.
-
+> Dicendo: Non dubbiar, mentr'io ti guido.\
 > *Gloria in Excelsis*, tutti, *Deo*\
 > Dicean, per quel ch'io da vicin compresi,\
-> Onde intender lo grido si poteo.
-
-> Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
-
+> Onde intender lo grido si poteo.\
+> Noi ci restammo immobili e sospesi,\
+> Com'i pastor che prima udir quel canto,\
+> Finchè 'l tremar cessò, ed ei compièsi.\
 > Poi ripigliammo nostro cammin santo.
 
 霊の内なる悪意から生じてそのうちに座を占めるより重い罪の浄罪と、より軽い罪すなわち肉欲の罪の浄罪とが完遂され、そのうち最大の罪である貪欲が消し去られると、まず極めて激しい地震が、次いで山全体に響き渡る喜びの賛歌が、もはやあらゆる苦罰から解放されて風のように軽やかになった1つの魂が、天へと飛び立ったことを詩人に知らせるのである。

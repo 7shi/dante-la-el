@@ -6,10 +6,10 @@ fiamma che quivi fortemente ardeva. Molte eran l'ombre in
 essa avvolte, le quali avvedendosi che egli recava un corpo vero
 dal mostrarsi, per l'ombra di lui, la fiamma più rovente, gli
 si fecero da presso
-. . . . . quanto potevan farsi,
+> . . . . . quanto potevan farsi,
 per accertarsene, ma
-. . . . . sempre con riguardo
-Di non uscir dove non fossero arsi.
+> . . . . . sempre con riguardo
+> Di non uscir dove non fossero arsi.
 Questo incendio, che nel concetto del Poeta purga le carnali
 colpe nell'ultimo giro del Purgatorio col medesimo fuoco che
 brucia i riprovati nell'Inferno, o altrimenti con un turbine

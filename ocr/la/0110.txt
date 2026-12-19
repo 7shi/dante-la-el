@@ -60,7 +60,7 @@ multum et loquuntur multum; isti sunt supportandi: aliqui
 multum sciunt et parum loquuntur; isti sunt honorandi,
 laudandi, etc. De numero quarte conditionis fuit Virgilius;
 sic etiam fuit ipse auctor Dantes. Ideo dixit:
-Temendo che ’l mio parlare no gle fosse grave.
+> Temendo che ’l mio parlare no gle fosse grave.
 
 *Et ecce versus nos veniebat*: fingit quod hic sit nauta
 ferens animas, qui semper est in actu.

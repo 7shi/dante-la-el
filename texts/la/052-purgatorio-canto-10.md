@@ -528,12 +528,10 @@ Di queste immagini ci piace ripeter qui la seguente, piena di tanta e così divi
 > Ch'aperse 'l ciel dal suo lungo divieto,\
 > Dinanzi a noi pareva sì verace\
 > Quivi intagliato in un atto soave,\
-> Che non sembiava immagine che tace.
-
+> Che non sembiava immagine che tace.\
 > Giurato si saria ch'e' dicesse Ave;\
 > Perchè quivi era immaginata quella,\
-> Ch'ad aprir l'alto amor volse la chiave.
-
+> Ch'ad aprir l'alto amor volse la chiave.\
 > Ed avea in atto impressa esta favella,\
 > *Ecce Ancilla Dei*, sì propriamente,\
 > Come figura in cera si suggella.

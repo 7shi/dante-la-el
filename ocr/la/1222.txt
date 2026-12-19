@@ -38,19 +38,19 @@ in quo auctor describit celum Empyreum. Et dividitur in
 quatuor partes. In quarum prima describitur ultima et
 suprema et excellens pulchritudo Beatricis.
 In secunda parte, que incipit ibi:
-Talis qualem illam dimicto;
-Cotal la quale io lascio,
+> Talis qualem illam dimicto;
+> Cotal la quale io lascio,
 
 auctor describit celum Empyreum et Paradisum sub pul-
 chra figura.
 In tertia parte, que incipit ibi:
-Non est puer;
-Non è fante,
+> Non est puer;
+> Non è fante,
 
 auctor describit celum Empyreum in propria forma.
 In quarta parte, que incipit ibi:
-Et illa grandi sede;
-E [in] quel gran seggio,
+> Et illa grandi sede;
+> E [in] quel gran seggio,
 
 auctor ponit unam sedem magnam, vacuam, que erat pa-
 rata pro quadam anima illustri.

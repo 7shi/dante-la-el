@@ -31,17 +31,17 @@ in indignationem Ecclesie Romane et eius pastorum. Quod
 capitulum dividitur in quatuor partes. In quarum prima
 auctor continuat dicta dicendis.
 In secunda parte, que incipit ibi:
-Sol qui retro flammescebat;
-Lo sole che di drieto flammeggiava,
+> Sol qui retro flammescebat;
+> Lo sole che di drieto flammeggiava,
 solvit duas questiones tacitas subtiliter.
 In tertia, que incipit ibi:
-Nos devenimus interim;
-Nui devenimmo intanto;
+> Nos devenimus interim;
+> Nui devenimmo intanto;
 tractat auctor in generali de conditione huius secunde
 speciei.
 In quarta, que incipit ibi:
-Et unus de ipsis incepit;
-E un di loro cominciò,
+> Et unus de ipsis incepit;
+> E un di loro cominciò,
 tractat auctor de una anima moderna et nobili, que semper
 fuit rebellis et contumax Ecclesie, sed ultimo se convertit.
 Quantum ad primam partem dicit auctor quod in pre-

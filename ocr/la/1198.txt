@@ -37,19 +37,19 @@ tulum istud in quatuor partes. In quarum prima auctor
 describit principium angelorum istorum in generali et vir-
 tutem ipsorum.
 In secunda parte, que incipit ibi:
-Domina mea que videbat;
-La mia donna che me vedea,
+> Domina mea que videbat;
+> La mia donna che me vedea,
 
 disputatur subtiliter una questio circa motum angelorum.
 In tertia parte, que incipit ibi:
-Et postquam verba sua;
-E poie che le parole sue,
+> Et postquam verba sua;
+> E poie che le parole sue,
 
 auctor specificat in speciali omnes supradictos ordines an-
 gelorum.
 In quarta parte, que incipit ibi:
-Isti ordines sursum;
-Questi ordini de su, .
+> Isti ordines sursum;
+> Questi ordini de su, .
 
 auctor ponit actus ierargicos angelorum.
 

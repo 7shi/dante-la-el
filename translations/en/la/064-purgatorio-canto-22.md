@@ -23,8 +23,7 @@ Virgil asks Statius the manner of his conversion.
 
 In the third, which begins there:
 
-> You therefore who lifted the covering for me:
-
+> You therefore who lifted the covering for me:\
 > Tu dunque che leva[sti] tal coperchio,
 
 Statius asks Virgil about certain illustrious poets. In the fourth, which begins there:

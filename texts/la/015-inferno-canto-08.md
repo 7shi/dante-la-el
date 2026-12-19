@@ -37,8 +37,7 @@ fit mentio de uno spiritu moderno, qui fuit summe superbus.
 
 In tertia, que incipit ibi:
 
-> Quivi il lasciammo:
-
+> Quivi il lasciammo:\
 > Hic eum dimisimus,
 
 ponuntur signa, per que mostratur sibi civitas Inferni. In quarta, que incipit ibi:

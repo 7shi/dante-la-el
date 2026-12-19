@@ -168,12 +168,10 @@ Man, as we saw elsewhere, had been ordained by God to a supernatural end: once h
 > in humility, by afterward obeying,\
 > as in disobeying he had intended to go up;\
 > and this is the reason why man was\
-> shut out from being able to make satisfaction by himself.
-
+> shut out from being able to make satisfaction by himself.\
 > Therefore it behooved God, with His own ways,\
 > to restore man to his full life—\
-> I mean with the one way, or else with both.
-
+> I mean with the one way, or else with both.\
 > But because the work of the doer is so much the more pleasing\
 > the more it shows forth\
 > of the goodness of the heart whence it has issued;\

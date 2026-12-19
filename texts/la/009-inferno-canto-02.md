@@ -108,7 +108,9 @@ tempus erat matitunale, idest mane, circa ortum solis. Respondetur, quod posuit 
 
 (1) o Virgilio. — (2) Enea. — (3) mortale.
 
-*O musa*: modo invocat more poetarum. Poete solent invocare unam Musarum, scilicet Euraniam, vel Calliopem, vel Erato, vel Clio. Sed iste invocat altiori modo, dicendo: > O musa.
+*O musa*: modo invocat more poetarum. Poete solent invocare unam Musarum, scilicet Euraniam, vel Calliopem, vel Erato, vel Clio. Sed iste invocat altiori modo, dicendo:
+
+> O musa.
 
 Tria etenim expediebant auctori ad huius operis perfectionem: scilicet profunditas scientiarum, subtilitas ingenii, vivacitas memorie. Primum tangit, quando dicit:
 

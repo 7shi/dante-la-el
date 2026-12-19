@@ -221,8 +221,7 @@ he shows a certain grim satisfaction in describing the manner in which the trait
 > the peasant woman often dreams of gleaning,\
 > livid, up to where shame appears,\
 > were the sorrowful shades in the ice,\
-> chattering their teeth in the note of a stork.
-
+> chattering their teeth in the note of a stork.\
 > Each held its face turned downward;\
 > by the mouth the cold, and by the eyes the sad heart,\
 > procures testimony among them.

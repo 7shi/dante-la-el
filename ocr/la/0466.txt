@@ -33,20 +33,20 @@ pitulum dividitur in quatuor partes. In quarum prima
 auctor describit formam regis Inferni, scilicet Luciferi.
 In secunda, que incipit ibi:
 
-Quando noi fum[m]o;
-Quando nos fuimus,
+> Quando noi fum[m]o;
+> Quando nos fuimus,
 
 describit universalem dominum huius loci.
 In tertia, que incipit ibi:
 
-Ma la notte resurge;
-Sed nox resurgit et ammodo,
+> Ma la notte resurge;
+> Sed nox resurgit et ammodo,
 
 describitur eorum recessus ab Inferno.
 In quarta, que incipit ibi:
 
-Prima ch' io de l'abisso me divella:
-Prius quam de abyssu me divellam,
+> Prima ch' io de l'abisso me divella:
+> Prius quam de abyssu me divellam,
 
 declarantur aliqua dubia circa recessum suum de Inferno.
 Primo igitur auctor, continuando dicta dicendis, dicit sic:

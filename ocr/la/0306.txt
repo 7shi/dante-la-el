@@ -22,17 +22,17 @@ cesimum capitulum Inferni, in quo auctor tractat de di-
 vinatoribus et auguribus; quod dividitur in quatuor partes.
 In quarum prima ponitur pena divinatorum in generali.
 In secunda, que incipit ibi:
-Drizza la testa;
-Erige caput,
+> Drizza la testa;
+> Erige caput,
 in speciali ponit aliquos divinatores.
 In tertia, que incipit:
-Suso in Italia;
-Sursum in Ytalia,
+> Suso in Italia;
+> Sursum in Ytalia,
 Virgilius facit unam disgressionem, describendo civitatem
 suam Mantuanam.
 In quarta, que incipit ibi:
-E io: Maiestro;
-Et ego: Magister,
+> E io: Maiestro;
+> Et ego: Magister,
 redit ad primam materiam.
 In prima igitur parte, volens describere penam divina-
 torum, primo premictit quoddam dictum; scilicet quod de

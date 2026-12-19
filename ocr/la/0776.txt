@@ -17,16 +17,16 @@ partes. In quarum prima auctor describit duas acies ani-
 marum, que invicem sibi obviant in isto foco, et demon-
 strat ipsarum modum et vicem.
 In secunda, que incipit ibi:
-Ego qui duabus vicibus;
-Io che due volte,
+> Ego qui duabus vicibus;
+> Io che due volte,
 auctor respondet uni petitioni facte sibi ab una illarum.
 In tertia, que incipit ibi:
-Nunc scis nostros actus;
-Or sai i nostri atti,
+> Nunc scis nostros actus;
+> Or sai i nostri atti,
 illa anima prima manifestat se auctori.
 In quarta et ultima, que incipit:
-O frater, dixit ille;
-O frate, disse quello, che mo' te scerno,
+> O frater, dixit ille;
+> O frate, disse quello, che mo' te scerno,
 predicta anima pandit auctori duas alias animas modernas,
 quarum quelibet fuit magni valoris.
 Primo, more solito, auctor continuat [dicta] dicendis, tan-

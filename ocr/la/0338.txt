@@ -23,17 +23,17 @@ quod dividitur in quatuor partes. In quarum prima auctor
 describit suum cogitatum super rixa duorum demonum
 supra tacta.
 In secunda, que incipit:
-Laggiù trovammo;
-Ibi inferius reperimus,
+> Laggiù trovammo;
+> Ibi inferius reperimus,
 auctor describit penam ypocritarum in generali.
 In tertia, que incipit ibi:
-Perch'io al duca mio;
-Ex quo ego duci meo,
+> Perch'io al duca mio;
+> Ex quo ego duci meo,
 auctor describit in speciali duos spiritus modernos, qui enor-
 miter peccarunt in ypocrisi.
 In quarta, que incipit ibi:
-Io comenzai, Frati, i vostri mali;
-Ego incepi, Fratres, vestra mala,
+> Io comenzai, Frati, i vostri mali;
+> Ego incepi, Fratres, vestra mala,
 describuntur aliqui antiqui spiritus, radix et fundamen-
 tum ypocrisis qui fuerunt.
 Primo igitur, continuando dicta dicendis, volens osten-

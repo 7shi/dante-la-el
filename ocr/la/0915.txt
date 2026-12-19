@@ -29,17 +29,17 @@ immediate precedenti. Et dividitur in quatuor partes. In
 quarum prima auctor describit dispositionem suam circa
 illa duo dubia, et proponit ipsa.
 In secunda, que incipit ibi:
-De Seraphim ille qui plus deificatur;
-De' Serafin colui che più s'india,
+> De Seraphim ille qui plus deificatur;
+> De' Serafin colui che più s'india,
 Beatrix solvit secundum dubium, tamquam difficilius et pe-
 riculosius.
 In tertia parte, que incipit:
-Alia dubitatio que te movet;
-L'altra dubitacione che te commove,
+> Alia dubitatio que te movet;
+> L'altra dubitacione che te commove,
 Beatrix solvit primum dubium.
 In quarta parte, que incipit ibi:
-Sed nunc tibi obiicitur;
-Ma or ti s'attraversa,
+> Sed nunc tibi obiicitur;
+> Ma or ti s'attraversa,
 Beatrix removet unam conditionem, que videtur oriri ex
 dictis.
 Auctor igitur volens continuare dicta dicendis, ostendit

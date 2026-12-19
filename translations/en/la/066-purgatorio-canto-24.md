@@ -204,8 +204,7 @@ To whom she:
 > my being fairer will not hide me from you,\
 > but you will recognize that I am Piccarda,\
 > who, placed here with these other blessed ones,\
-> am blessed in the slowest sphere.
-
+> am blessed in the slowest sphere.\
 > Our affections, which are inflamed solely\
 > in the pleasure of the Holy Spirit,\
 > rejoice in being conformed to His order.

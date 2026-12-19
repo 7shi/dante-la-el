@@ -26,8 +26,7 @@ talibus liberari. Demum ducam te per regnum illorum qui dolent in igne, et tamen
 
 EXPOSITIO LIBRI. — Ad expositionem libri accedendo, primo est sciendum, quod liber primaria divisione dividitur in prohemium et tractatum. Tractatus incipit in principio tertii capituli huius primi libri, scilicet Inferni, quod incipit vulgariter:
 
-> Per me si va ne la città dolente;\
-> 
+> Per me si va ne la città dolente;
 
 litteraliter vero incipit:
 
@@ -43,8 +42,7 @@ in principio secundi capituli; litteraliter:
 
 Adhuc prima pars, que est primum capitulum, quod incipit vulgariter:
 
-> Nel mezo del camin de nostra vita;\
-> 
+> Nel mezo del camin de nostra vita;
 
 litteraliter:
 
@@ -52,8 +50,7 @@ litteraliter:
 
 dividitur in quatuor partes principales. In prima ponit auctor suam visionem. In secunda ostendit, quomodo perveniens ad quemdam collem, super quem ascendere volebat, tres bestie contra ipsum venerunt ad impediendum iter suum, seu ascensum: ibi vulgariter:
 
-> Ed eccho quasi al comenzare;\
-> 
+> Ed eccho quasi al comenzare;
 
 litteraliter:
 
@@ -61,8 +58,7 @@ litteraliter:
 
 In tertia parte ostendit quomodo, dum erat in tali periculo, apparuit sibi unus incognitus, qui sibi auxilium prestitit: ibi vulgariter:
 
-> Mentre che io ruinava in basso loco;\
-> 
+> Mentre che io ruinava in basso loco;
 
 litteraliter:
 
@@ -70,8 +66,7 @@ litteraliter:
 
 In quarta parte ostenditur, quomodo Virgilius sibi consuluit, declarando sibi multa: ibi vulgariter:
 
-> A te convene tenere altro viagio;\
-> 
+> A te convene tenere altro viagio;
 
 litteraliter:
 
