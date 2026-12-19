@@ -237,3 +237,7 @@ On 2026-12-10 the quote blocks of all 302 commentaries of `en/` were written as 
 ## The models of ja/en*
 
 The commit messages of `c67274d5` (`en`), `c74ead9d` (`en-oelsner`), `77807867` (`en-purgatorio`), and `4672d578` (`en-paradiso`) say "Translate … with gpt-6.3-astra", but these sets were not translated by `make ja`. Only the trial canto 1 of `en-oelsner` (`a3bcd6bb`) was translated with `gpt-6.3-astra`; the rest of the four sets (`en` 1–34, `en-oelsner` 2–34, `en-purgatorio`, `en-paradiso`) and their prose paragraphs, with the 60 of `grc` canto 1, were translated in Antigravity CLI by subagents on Gemini 4 Hydrogen orchestrated by Gemini 4 Neon, taking that trial canto as their model and following the prompt, the terms, the names, and the checks of `translate_ja.py`. The commits had been pushed, so their messages were left as they are.
+
+## The model of el-grc canto 11, sections 3–5
+
+In `ja/el-grc/inferno/11.md`, section 3/5 was refused by the OpenAI API (`openai.APIError: Invalid prompt: your prompt was flagged as potentially violating our usage policy`), presumably for the cruelty of the punishments of Hell. Sections 3–5 of that canto were therefore translated with `gemini-4-carbon`; every other section of `el-grc` is `gpt-6.3-astra`, the default. In the review, those three sections alone wrote the italics without a space against the Japanese, and were brought into line with the rest.
