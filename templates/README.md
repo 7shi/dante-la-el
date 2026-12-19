@@ -46,7 +46,8 @@ file|description
   "The Italian text"); the paragraph on how the files are generated is
   left out.
 - **Text pages**: the section files `NNN-*.md` as they are; their
-  headings come one level down, under the title of the page.
+  headings come one level down, under the title of the page, and a
+  heading that repeats the title (`# Canto I`) is dropped.
   - `<!-- p. N (NNN) -->` becomes a page mark with the anchor `#p-N`
     (`#p-2`, `#p-xiii`; `[1]` is `#p-1`), listed in the sidebar.  A page
     met again in a band of a spread of the Temple Classics
@@ -67,7 +68,10 @@ file|description
     they are written.
   - Footnotes (`[^2-1]`) keep their place at the foot of their page and
     the printed number (1), linked both ways (`#fn-2-1`, `#fnref-2-1`).
-  - Images (`images/NNN.jpg`) are copied with their volume.
+  - Images (`images/NNN.jpg`) are copied with their volume.  The words
+    printed on a map or diagram, transcribed in the block of lines after
+    it, are left to the image; a caption at the end of that block stays
+    (`FIGURE_CAPTIONS` in build.py gives its lines).
 
 Links to a file published on the site (a README or section file of
 `texts/`) are rewritten to its page.  Links to any other file of the

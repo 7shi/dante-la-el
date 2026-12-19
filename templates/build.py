@@ -96,7 +96,19 @@ LABELS = {
     "la/110-index": "Index",
 }
 
+# The words printed on the maps and diagrams are transcribed in the block
+# after the image; the site leaves them to the image. Some blocks end with the
+# printed caption, which stays: its number of lines, by image.
+FIGURE_CAPTIONS = {
+    "en-oelsner/images/025.jpg": 2,
+    "en-oelsner/images/037.jpg": 2,
+    "en-oelsner/images/133.jpg": 4,
+    "en-oelsner/images/191.jpg": 1,
+    "en-purgatorio/images/071.jpg": 4,
+}
+
 PAGE_RE = re.compile(r"<!-- p\. (\S+) \((\d+)\)(?:, (text|notes))? -->")
+IMAGE_BLOCK_RE = re.compile(r"^(!\[[^\n]*\]\(([^)\n]*)\)\n\n)(.*?)(?=\n\n|\n?\Z)", re.M | re.S)
 SCAN_RE = re.compile(r"^<!-- \(\d+\) -->\n\n?", re.M)
 LABEL_RE = re.compile(r" ?<!-- label: (.*?) -->")
 FN_DEF_RE = re.compile(r"^\[\^([\w-]+)\]: ?(.*)$")
@@ -408,8 +420,29 @@ def place_labels(body: str) -> str:
     return "\n".join(lines)
 
 
+def drop_figure_words(body: str, tf: TextFile) -> str:
+    """Drop the transcribed words of a map or diagram, keeping its caption.
+
+    They are the block of three or more lines after the image; shorter
+    blocks there are captions (the frontispieces)."""
+    def repl(m: re.Match) -> str:
+        lines = m.group(3).split("\n")
+        if len(lines) < 3:
+            return m.group()
+        keep = FIGURE_CAPTIONS.get(f"{tf.volume}/{m.group(2)}", 0)
+        return m.group(1) + "\n".join(lines[len(lines) - keep:] if keep else [])
+    return IMAGE_BLOCK_RE.sub(repl, body)
+
+
+def drop_title(body: str, tf: TextFile) -> str:
+    """Drop the heading of the file that repeats the title of the page."""
+    return re.sub(rf"^# {re.escape(tf.label)}\n\n?", "", body, count=1, flags=re.M)
+
+
 def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str]) -> str:
     body = SCAN_RE.sub("", body)
+    body = drop_title(body, tf)
+    body = drop_figure_words(body, tf)
     body = extract_footnotes(body, tf, stash)
     body = number_verses(body, tf, lang)
     body = FN_REF_RE.sub(lambda m: fn_ref(m.group(1)), body)
