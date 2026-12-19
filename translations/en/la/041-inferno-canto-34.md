@@ -16,21 +16,21 @@ Here ends the *Inferno*, etc.
 
 *The banners of the King of Hell come forth*: this is the thirty-fourth and last canto of this *Inferno*, in which the author treats of the fourth species of treason, namely of those who betrayed their lords, to whom they pledged faith, and from whom they received great benefits; which canto indeed is divided into four parts. In the first of these the author describes the form of the king of Hell, namely Lucifer. In the second, which begins there:
 
-Quando noi fum[m]o; When we were,
+> Quando noi fum[m]o; When we were,
 
 he describes the universal lord of this place.
 
 In the third, which begins there:
 
-Ma la notte resurge; But night rises again and now,
+> Ma la notte resurge; But night rises again and now,
 
 their departure from Hell is described.
 
 In the fourth, which begins there:
 
-Prima ch' io de l'abisso me divella:
+> Prima ch' io de l'abisso me divella:
 
-Before I tear myself away from the abyss,
+> Before I tear myself away from the abyss,
 
 certain doubts are explained concerning his departure from Hell. First, therefore, the author, continuing what has been said with what is to be said, speaks thus: The banners of the king, that is, the standards or ensigns, come forth, that is, appear from afar, that is, come toward us; therefore look before you, said my master, if you discern it. The banners of the king, of this Emperor of the sorrowful kingdom, were the six wings of Lucifer: for he portrays him with six wings, which looked like six sails of the sea.
 
@@ -202,31 +202,31 @@ In those subterranean places the Pelasgians, ancient masters of Greece, practice
 
 They represented this terrible divinity as Shiva, with a necklace of human skulls around his neck and three eyes, with one of which he was to consume the world; voluptuous Astarte, Frisian Cybele, fierce Mithras, infamous Bacchus, terrible Serapis, gloomy Ahriman, brazen Samael, and the bloodthirsty Moloch, Baal, Belial, Anubis, and Typhon: all horrid divinities that under various and diverse physiognomies, according to the transformations introduced into them by time and the genius of peoples, expressed the same principle and were copies of the same type, namely the fearful satanic personality. To it our Poet returns to allude in the eleventh canto of *Purgatorio*, where he makes the paraphrase of the Lord's Prayer, translating as follows its last verse, "And lead us not into temptation, but deliver us from the Evil One,"
 
-Our virtue, which is easily subdued,\
-Put not to the proof with the ancient adversary,\
-But deliver from him who spurs it so.
+> Our virtue, which is easily subdued,\
+> Put not to the proof with the ancient adversary,\
+> But deliver from him who spurs it so.
 
 Such a personality is also proved by this, that in the world there is evil, of which the infinitely good God who created this universe could not have been the author. If there is evil in the world, then there must be a maximum, an extreme of it; and this extreme cannot be conceived except as a personality, a true wicked being, that is, an agent who was capable of good and had been made for good, but who degraded himself by changing into a wicked one, into a monster.
 
 Wondrous, moreover, is the antithesis that the Poet ironically makes of him to the divine Trinity, in order to engrave upon his face the crime committed in wishing to become like the Most High. He gives him three faces of different color, which have something grotesque and repulsive about them:
 
-Oh, how great a marvel it seemed to me\
-When I saw three faces on his head!\
-The one in front, and that was vermilion;\
-Of the other two, which joined with this\
-Right above the middle of each shoulder,\
-And met together at the place of the crest,\
-The right seemed to me between white and yellow;\
-The left to look upon was such as those\
-Who come from yonder where the Nile descends.
+> Oh, how great a marvel it seemed to me\
+> When I saw three faces on his head!\
+> The one in front, and that was vermilion;\
+> Of the other two, which joined with this\
+> Right above the middle of each shoulder,\
+> And met together at the place of the crest,\
+> The right seemed to me between white and yellow;\
+> The left to look upon was such as those\
+> Who come from yonder where the Nile descends.
 
 The antithesis is clear and wondrous. The three faces symbolize the three negations and imperfections that in him correspond to the reality and perfections of the three divine Persons: of the Father, who is power; of the Son, who is wisdom; of the Holy Spirit, who is love; and in the wicked one these are impotence, ignorance, and deadly hatred; and the three colors, black, red, and yellow, are their emblems.
 
 Divine, lastly, are the verses of the twelfth tercet:
 
-If he was once as fair as he is now foul,\
-And against his Maker lifted up his brows,\
-Well must all sorrow proceed from him.
+> If he was once as fair as he is now foul,\
+> And against his Maker lifted up his brows,\
+> Well must all sorrow proceed from him.
 
 <!-- p. 422 (0476) -->
 

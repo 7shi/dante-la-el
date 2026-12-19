@@ -14,17 +14,17 @@ In the seventeenth canto, which begins: *Behold the beast with the sharp tail*, 
 
 *Ecco la fiera con la coda*. *Behold the beast with the sharp tail*: this is the seventeenth canto of this *Inferno*, in which the author wishes to describe fraud through the figure of a fierce animal and to complete the subject of violence, namely to speak of usury; and finally he will enter the circle of fraudulence. This canto is divided into four parts. In the first of these the author describes this beast in general. In the second, which begins there:
 
-E quando a lei venuti semo; And when we came to it,
+> E quando a lei venuti semo; And when we came to it,
 
 the author turns back to treat of another species of violence, of which he had not yet spoken in particular.
 
 In the third, which begins there:
 
-E io temendo; And I, fearing,
+> E io temendo; And I, fearing,
 
 he describes how he mounted upon the beast in order to cross from the circle of the violent into that other deep pit. In the fourth, which is placed there:
 
-E disse: Gerion, movete; And he said: Geryon, move yourself,
+> E disse: Gerion, movete; And he said: Geryon, move yourself,
 
 he describes the transport, namely how Geryon carried them across to the other pit.
 
@@ -169,30 +169,30 @@ Indeed, fraud is such malice as lends itself to every kind of misdeed, not being
 
 Fraud (it is worth repeating) is a wicked art, which enters and can enter into every kind of iniquity; and the promoters of vices struck by the Poet in the preceding cantos, as in the present one, tell us what conception he had of it: we mean the Gianfigliazzi of Florence, the Dal Dente of Padua, the Buiamonti, and all those others whom he recognizes by the color of the pouch that hung from their neck.
 
-After I had set my eyes upon the faces of certain ones,\
-Upon whom the dolorous fire falls,\
-. . . . . . . . . I perceived\
-That from the neck of each there hung a pouch,\
-Which had a certain color, and a certain emblem;\
-And thereon it seems their eye is feasting.\
-And as I come looking among them,\
-In a yellow purse I saw azure,\
-Which had the face and bearing of a lion.\
-Then, the course of my gaze proceeding,\
-I saw another, red as blood,\
-Display a goose whiter than butter.\
-And one who with an azure and pregnant sow\
-Had stamped his white little sack,\
-Said to me: What are you doing in this pit?\
-Now get you gone; and because you are still alive,\
-Know that my neighbor Vitaliano\
-Shall sit here at my left side.\
-With these Florentines I am a Paduan:\
-Many a time they din my ears,\
-Crying: Let the sovereign cavalier come,\
-Who will bring the pouch with three goats.\
-Then he twisted his mouth, and thrust out\
-His tongue, like an ox that licks its nose.
+> After I had set my eyes upon the faces of certain ones,\
+> Upon whom the dolorous fire falls,\
+> . . . . . . . . . I perceived\
+> That from the neck of each there hung a pouch,\
+> Which had a certain color, and a certain emblem;\
+> And thereon it seems their eye is feasting.\
+> And as I come looking among them,\
+> In a yellow purse I saw azure,\
+> Which had the face and bearing of a lion.\
+> Then, the course of my gaze proceeding,\
+> I saw another, red as blood,\
+> Display a goose whiter than butter.\
+> And one who with an azure and pregnant sow\
+> Had stamped his white little sack,\
+> Said to me: What are you doing in this pit?\
+> Now get you gone; and because you are still alive,\
+> Know that my neighbor Vitaliano\
+> Shall sit here at my left side.\
+> With these Florentines I am a Paduan:\
+> Many a time they din my ears,\
+> Crying: Let the sovereign cavalier come,\
+> Who will bring the pouch with three goats.\
+> Then he twisted his mouth, and thrust out\
+> His tongue, like an ox that licks its nose.
 
 In literature, as in science, there is nothing worse than the cabala, which is death to it; nothing remaining but malicious clumsiness, which little by little turns into such a vitiation of the spirit that it at last becomes something horrid: because if the spirit descends from the high regions of the true and the beautiful, for the apprehension and possession of which it was created, it loses itself in the low and intricate labyrinths of matter, amid which very often it plunges into a total denial of itself.
 

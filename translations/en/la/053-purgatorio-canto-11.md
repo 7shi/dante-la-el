@@ -16,19 +16,19 @@ In this eleventh canto, which begins: *O Our Father, who standest in the heavens
 
 In the second, which begins there:
 
-Ah! if justice and mercy; De! se iustitia et pietà,
+> Ah! if justice and mercy; De! se iustitia et pietà,
 
 is set forth a modern spirit, who was proud on account of his noble blood.
 
 In the third, which begins there:
 
-Listening I bent down; Auscultando mi chinai giù,
+> Listening I bent down; Auscultando mi chinai giù,
 
 is set forth another modern spirit, who was proud and vainglorious on account of the excellence of his art.
 
 In the fourth, which begins there:
 
-He who of the way; Colui che del cammino;
+> He who of the way; Colui che del cammino;
 
 is set forth another spirit, very proud and presumptuous by reason of his station and power.
 
@@ -167,45 +167,45 @@ More I say not, and darkly I know that I speak—namely, of the words which I sh
 
 On the occasion when in this canto Oderisi of Gubbio shows the Poet the penalty that in Purgatory is paid for pride—which so often renders us here on earth envious of another's virtue and glory, greedy to possess it exclusively ourselves—by him he causes to be portrayed with such a sense of sadness the vanity and the illusion of whatever most seduces us, that thought pauses before it and we cannot but feel that a profound mystery is enclosed therein.
 
-O vainglory of human powers!\
-How short a time the green endures upon the summit,\
-If it is not overtaken by rude ages!\
-Cimabue thought in painting\
-To hold the field; and now Giotto has the cry,\
-So that the fame of the other is obscured.\
-Thus has one Guido taken from the other\
-The glory of our tongue; and perchance is born\
-He who shall drive both the one and the other from the nest.\
-Worldly renown is naught else than a breath\
-Of wind, which now comes hence and now comes thence,\
-And changes name because it changes quarter.\
-What greater fame shalt thou have, if old thou severest\
-The flesh from thee, than if thou hadst died\
-Before thou hadst left off pap and chink,\
-Ere a thousand years pass? which is a shorter\
-Space to the eternal, than a movement of the eyelids\
-To the circle that slowest in heaven is turned.
+> O vainglory of human powers!\
+> How short a time the green endures upon the summit,\
+> If it is not overtaken by rude ages!\
+> Cimabue thought in painting\
+> To hold the field; and now Giotto has the cry,\
+> So that the fame of the other is obscured.\
+> Thus has one Guido taken from the other\
+> The glory of our tongue; and perchance is born\
+> He who shall drive both the one and the other from the nest.\
+> Worldly renown is naught else than a breath\
+> Of wind, which now comes hence and now comes thence,\
+> And changes name because it changes quarter.\
+> What greater fame shalt thou have, if old thou severest\
+> The flesh from thee, than if thou hadst died\
+> Before thou hadst left off pap and chink,\
+> Ere a thousand years pass? which is a shorter\
+> Space to the eternal, than a movement of the eyelids\
+> To the circle that slowest in heaven is turned.
 
 This is the mystery that holds the human heart here below in sadness and in continual groaning; sadness and groaning felt all the more vividly and profoundly, the vaster and deeper is the imprint that God stamped of Himself upon our spirit. In fact, from the inspired biblical writers to Homer, to Plato, to Virgil, to Seneca, to Augustine, to Alighieri, to Goethe, to Byron, to Leopardi, that sad cry has informed science, literature, poetry, and art; when Christian, shedding ineffable beauties thereon; a torment of cruel despair, when turned pagan again. "The heart of the wise (said Ecclesiastes) is where sadness is, and the heart of fools where mirth is (*Eccles*. VII)." He who perceives not the mysterious and profound feeling of sorrow that informs our life here below is dull of mind and of heart, said Augustine in his *City of God*. And Homer sang:
 
-Even as the leaves,\
-Such is the race of mortals. The wind\
-Of winter scatters them upon the earth, and the budding\
-Forest brings them forth anew in the spring.\
-So man is born, so he dies.\
-(Iliad VI).
+> Even as the leaves,\
+> Such is the race of mortals. The wind\
+> Of winter scatters them upon the earth, and the budding\
+> Forest brings them forth anew in the spring.\
+> So man is born, so he dies.\
+> (Iliad VI).
 
 And Virgil: "There are tears for things, and mortal things touch the mind." Finally an ancient Arabic song says:
 
-In the time when God created all things,\
-The sun He created;\
-And the sun is born, dies, and returns:\
-The moon He created;\
-And the moon is born, and dies, and returns:\
-The stars He created;\
-And the stars are born, and die, and return:\
-Man He created;\
-And man is born, and dies, and returns no more!
+> In the time when God created all things,\
+> The sun He created;\
+> And the sun is born, dies, and returns:\
+> The moon He created;\
+> And the moon is born, and dies, and returns:\
+> The stars He created;\
+> And the stars are born, and die, and return:\
+> Man He created;\
+> And man is born, and dies, and returns no more!
 
 And it is not here alone that the Poet manifests this profound disillusionment with the present life, but in several other places, such as, besides in the following canto, in cantos XV, XVII, and XXII of *Paradiso*. Why and whence comes so great a disconsolateness in human life? The explanation lies in those words of Paul, where he says that from Adam onward every creature groans, "groaneth" (*Rom*. VIII); all groan, none excluded, because by sin was broken the bond that united them all harmoniously among themselves and in the same harmony to their Creator, who, as He had been their beginning, so was to be their end. True it is that that bond was afterward tied anew by Christ, in whom all things had their restoration (*Eph*. I, 10); yet the rent remained and will remain until the last of days.
 

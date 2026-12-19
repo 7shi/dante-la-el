@@ -16,19 +16,19 @@ In this twenty-third canto, which begins: *While my eyes through the leaves*, et
 
 In the second part, which begins there:
 
-Already I was wondering; Già era in admirar,
+> Already I was wondering; Già era in admirar,
 
 the author introduces one spirit in particular deeply involved in the vice of gluttony.
 
 In the third part, which begins there:
 
-Ah! brother, now do so that no longer; De! frate, or fa',
+> Ah! brother, now do so that no longer; De! frate, or fa',
 
 he raises a question to this spirit.
 
 In the fourth, which begins there:
 
-And I: Forese, from that day; E io a lui: Forese, da quel dì,
+> And I: Forese, from that day; E io a lui: Forese, da quel dì,
 
 the author discloses and makes known himself and his guides, namely Virgil and Statius.
 
@@ -174,7 +174,7 @@ Virgil is this one, who speaks thus to me. And I pointed to him with my finger. 
 
 Two things especially have always arrested our attention in this canto: the piety with which Dante lets us know that he wept for his friend Forese when he died, and which he now feels no less keenly toward him; and the dear figure of Nella, so good, so compassionate, and so faithful to the love of her beloved husband even after having lost him, that not only did she never lay aside the loving thought of him, but with continual prayers and fervent sighs she has brought him nearer to heaven. The Poet, having chanced upon his friend, all disfigured by the pains he was suffering, and entreated by him not to abhor him for that disfigurement, all moved answers him:
 
-Your face, which I wept over once when dead, gives me now no lesser grief for weeping.
+> Your face, which I wept over once when dead, gives me now no lesser grief for weeping.
 
 Behold for believers the perpetuity of the affections, which, beginning upon this earth, are not broken by death, nor is their mutual communication arrested thereby; nay, in that momentary separation they are strengthened all the more: in the former through the faith and piety that makes them compassionate toward those already departed; in the latter through that pure love, as Catherine of Genoa calls it, with which they already blaze in Purgatory, swiftly advancing toward the supreme good, where stands the fulfillment of our life, and where therefore one day we shall all rejoin one another in an ineffable embrace, made, in spirit and body, one immense celestial society. Dear doctrine, whereby those who are already on the other side receive the suffrage of our love, and their trial is thereby alleviated and shortened, and which to us who still remain is of immense comfort for the blessings that it draws down upon us and the assurance that it gives us of seeing one another again, all together, in heaven.
 
@@ -184,9 +184,9 @@ And then Nella, so dear and so beloved to God, for having, with her devout praye
 
 This canto of the Poet, precisely because of such thoughts as it contains, has always seemed to us exceedingly beautiful and most moving: and he himself hints that he felt delight in the matter that he treated therein, saying:
 
-I turned my gaze and my step no less swiftly after the sages, who spoke in such wise that they made the going of no cost to me.
+> I turned my gaze and my step no less swiftly after the sages, who spoke in such wise that they made the going of no cost to me.
 
-And behold, weeping and singing were heard:
+> And behold, weeping and singing were heard:
 
 *Labia mea Domine*, in such a way that it brought forth delight and grief.
 

@@ -15,23 +15,23 @@
 
 *To run over better water it raises its sails*. *Per correr miglior acqua alza le vele*: this is the second book of the *Comedy* of Dante, etc., etc., or it is *Purgatorio*; and this book is divided in its primary division into a proem and a treatise. The proem is contained in the first canto; the treatise begins at the start of the second canto:
 
-Già era; Now the sun had reached.
+> Già era; Now the sun had reached.
 
 In the proem the author sets forth certain things beforehand, invokes, and describes the time; and thus this first canto of the [book of] *Purgatorio*, in which the proem is contained, can and ought to be divided into four parts. In the first part of which he sets forth what has been said, proposes certain things, invokes, and describes the time. In the second part, which begins there:
 
-Como del loro sguardo; As soon as from their gaze,
+> Como del loro sguardo; As soon as from their gaze,
 
 the author describes the guardian, or doorkeeper, of this pass, making certain inquiries of Virgil and the author.
 
 In the third part, which begins there:
 
-Marcia piacque tanto; Marcia pleased so much,
+> Marcia piacque tanto; Marcia pleased so much,
 
 the doorkeeper, or guardian, grants passage, laying certain commands upon him.
 
 In the fourth part, which begins there:
 
-Così sparì, e io su mi levai; Thus he vanished, and I upward,
+> Così sparì, e io su mi levai; Thus he vanished, and I upward,
 
 he shows how the author did those things which were enjoined upon him.
 
@@ -39,7 +39,7 @@ First, therefore, the author says: While I ran through the water, that is, the m
 
 It is marvelous what the author says here, that the water of Purgatory is better than the water of Hell, since the comparative always presupposes the positive: it follows, therefore, that the water of Hell is in some way good. It is answered by conceding that the water of Hell is good by reason of divine justice; for in Hell shines forth the severity of divine justice, just as in Paradise shines forth the benignity of divine clemency: therefore the water of Hell is in some manner good; therefore it is said in the third canto of *Inferno*:
 
-Justice moves my high Maker;
+> Justice moves my high Maker;
 
 which justice terrifies those who consider it. The second water is better, in which both justice and mercy shine. The third is best, since in it shines the eternal good, the highest felicity and beatitude.
 
@@ -168,15 +168,15 @@ There he girds me, even as it pleased another, that is, Cato. O marvel! that jus
 
 Just as the abyss imagined by Alighieri is an immense inverted cone within our globe, whose circles, resounding with blasphemies, weeping, and loud wailings, narrow little by little as one descends, until at the center, in the midst of the circumference (the greatest remoteness from God that can be conceived by us), there is found inside a pit, crushed and pressed by the immeasurable forces of the entire universe that converge there, the great Evil One, who was the first cause of every ruin; so an immense conical mountain, which from the sea of the hemisphere opposite to ours rises toweringly toward heaven, and to whose summit one climbs only most painfully along circular ledges that wind around it, ever narrower and more difficult the higher one ascends, is his Purgatory; the place nearest to the supreme good that can be imagined by us, since the Earthly Paradise is there, whence with a brief flight one attains possession of the highest spheres. The correspondence of the poetic conception to dogma is here, as always, marvelous. Darkness, weeping, gnashing of teeth is Hell, as the Gospels of Matthew and Luke repeatedly state; nor could anything else be found among those cast out forever from eternal love; and therefore the Poet reads above the gate by which one enters those stern words:
 
-Through me is the way into the sorrowing city,\
-Through me is the way into the eternal grief,\
-Through me is the way among the lost people.\
-Justice moved my high Maker;\
-Divine Power made me,\
-Supreme Wisdom, and Primal Love.\
-Before me were no things created\
-Save eternal, and I eternal endure:\
-Abandon all hope, you who enter.
+> Through me is the way into the sorrowing city,\
+> Through me is the way into the eternal grief,\
+> Through me is the way among the lost people.\
+> Justice moved my high Maker;\
+> Divine Power made me,\
+> Supreme Wisdom, and Primal Love.\
+> Before me were no things created\
+> Save eternal, and I eternal endure:\
+> Abandon all hope, you who enter.
 
 On the other hand, the dogma of Purgatory implies only a temporary expiation of punishment in the assured possession of divine love, to which the souls that have passed over in grace and are destined for glory must submit: and therefore Dante, no sooner had he come forth with his guide from the infernal air, which had so saddened him both physically and morally, and had put forth his head into the opposite hemisphere, beheld again fair things, which gladdened anew his mind and heart. And first,
 
@@ -192,7 +192,7 @@ in whose splendor the heaven seemed to rejoice. In short, we are in the kingdom 
 
 Yet to this one does not attain save by climbing the entire mountain with infinite toil, and as one ascends, stripping off the whole slough,
 
-Which lets not... God be manifest.
+> Which lets not... God be manifest.
 
 And herein lies the martyrdom. An ineffable martyrdom; to which, however, is joined a joy little short of Paradise, since its principal agent is infinite divine love, which invests the souls called to so great a destiny and refines them so that they become worthy of its immortal embrace. Which was marvelously expressed in her *Treatise on Purgatory* by that miracle of a woman, Catherine of Genoa, after she, “still in the flesh, finding herself placed in the Purgatory of the fiery divine love, which burned her wholly and purified her of whatever was in her to be purified, so that, passing from this life, she might be presented before the sight of her sweet love God; through this, through this loving fire, she understood in her soul how the souls of Purgatory stood, to purge away every rust and stain of sin that in this life they had not yet purged” (*Treat. on Purg.*, ch. I).
 

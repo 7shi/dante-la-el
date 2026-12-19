@@ -28,7 +28,7 @@ In capitulo vicesimoquarto, quod incipit: *In illa parte iunioris anni*, dat Vir
 
 *In illa parte iuvenculi anni*. *E'n quella parte del giovenecto anno*: istud est vicesimumquartum capitulum huius Inferni, in quo auctor tractat de septima specie fraudis, scilicet de latrocinio, sive de furto; quod capitulum dividitur in quatuor partes. In quarum prima describit dispositionem Virgilii et recessum a sexta bolgia. In secunda dat Virgilius bonum consilium auctori et bona verba; que incipit ibi:
 
-Omai convien che tu [te] spoltre; Admodum oportet quod tu te spoltres.
+> Omai convien che tu [te] spoltre; Admodum oportet quod tu te spoltres.
 
 In tertia, que incipit ibi:
 
@@ -548,17 +548,17 @@ Qual'è la gloria, a cui l'uomo può e deve aspirare su questa terra? È l'opera
 
 E però, fingendo l'Alighieri di essersi seduto in cima ad un erto scoglio per la stanchezza del già fatto cammino, si fa dir da Virgilio:
 
-. . . . . . . . seggendo in piuma\
-In fama non si vien, nè sotto coltre:\
-Senza la qual chi sua vita consuma,\
-Cotal vestigio in terra di sè lascia,\
-Qual fumo in aere, od in acqua la schiuma.
+> . . . . . . . . seggendo in piuma\
+> In fama non si vien, nè sotto coltre:\
+> Senza la qual chi sua vita consuma,\
+> Cotal vestigio in terra di sè lascia,\
+> Qual fumo in aere, od in acqua la schiuma.
 
 Ma ad un tempo ci fa sapere altrove, che la vana gloria
 
-. . . . . . . . è color d'erba\
-Che viene e va, e quei la discolora\
-Per cui ell'esce della terra acerba;
+> . . . . . . . . è color d'erba\
+> Che viene e va, e quei la discolora\
+> Per cui ell'esce della terra acerba;
 
 e che\
 Non è il mondan rumore altro che un fiato\
@@ -571,6 +571,6 @@ La storia dei Santi ne è una stupenda prova. Nessuna gloria, neppur su questa t
 
 Questa gloria vera, benchè dal mondo sì poco apprezzata, è di tanto incantesimo, che i dannati stessi, i quali odiano ferocemente la virtù da cui procede, fremono di non possederla, come ultima irradiazione, di un sole, che ad essi tramontò per sempre. Quindi l'onta di Vanni Fucci nell'esser riconosciuto dal Poeta, quale egli era stato, ladro sacrilego; onta che gli coceva più che la morte sofferta:
 
-. . . Più mi duol che tu m'hai colto\
-Nella miseria dove tu mi vedi,\
-Che quando io fui dell'altra vita tolto.
+> . . . Più mi duol che tu m'hai colto\
+> Nella miseria dove tu mi vedi,\
+> Che quando io fui dell'altra vita tolto.

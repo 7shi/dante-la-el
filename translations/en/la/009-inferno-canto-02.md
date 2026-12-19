@@ -16,11 +16,11 @@ The day was declining and the dark air; Lo yorno se ne andava e l'aier bruno.
 
 This is the second canto of the *Inferno*, in which the author principally does four things, and thus the canto is divided into four principal parts. For in the first he invokes. In the second he doubts, there:
 
-Io comenzai: Poeta che me guide.
+> Io comenzai: Poeta che me guide.
 
 In the third, Virgil removes the doubt, comforting the author himself, there:
 
-S'io ò bene la tua parola intesa.
+> S'io ò bene la tua parola intesa.
 
 In the fourth part is set forth the good effect proceeding from the comfort of Virgil, who came to his aid and by whom he was sent, there: Doncha che haie; perchè, perchè ristaie?
 
@@ -28,7 +28,7 @@ Proceeding to the first part, I say that the author sets forth first a descripti
 
 But here arises a doubt; for he said in the canto immediately preceding:
 
-Tempo era del principio del mattino:
+> Tempo era del principio del mattino:
 
 the time was of the morning, that is, in the morning, around sunrise. It is answered that he set the morning time when he had the dream-vision; which time is said to be fitting for having a vision not proceeding from surfeit, etc., as was said in the preceding canto. Here, now, is described the time at which he begins to descend into Hell, namely the beginning of night, wishing to adapt the time to the journey. Because Hell is a place of darkness; therefore he feigns night, which is dark, and a time suited for sinning, because everyone who does evil hates the light (John, ch. 3). The author wishes to say in effect: At such an hour of time, namely when night had already fallen, I began a great labor; and it was a twofold labor, mental and bodily. *Lo yorno*. *The day was declining*: the sun had already set. *L'aier bruno*: namely, it was growing dark. By the air the other elements may be understood, because almost all animals at night withdraw from their labors, that is, take rest.
 
@@ -50,15 +50,15 @@ the time was of the morning, that is, in the morning, around sunrise. It is answ
 
 Three things indeed were necessary to the author for the perfection of this work: namely, depth of knowledge, subtlety of intellect, and liveliness of memory. The first he touches upon when he says:
 
-O musa.
+> O musa.
 
 The second he touches upon when he says:
 
-O alto ingegno.
+> O alto ingegno.
 
 The third he touches upon when he says:
 
-O mente che scrivisti.
+> O mente che scrivisti.
 
 He follows Virgil invoking in the first book of the *Æneid*, speaking thus: *O Muse, recall to me the causes*, etc.
 
@@ -168,7 +168,7 @@ Therefore go with your great eloquence, and with all natural reasons, arguments,
 
 *And I*: namely Virgil, began to speak: he seeks to win goodwill, saying:
 
-O donna de vertù, per cui,
+> O donna de vertù, per cui,
 
 through whom the human species surpasses all things that are contained beneath the circle of the moon; that is, it surpasses natural science, attaining even unto God. The circle of the moon has smaller circles, because among all the planets it is the smallest.
 
@@ -185,7 +185,7 @@ He means to say that every natural science ought to subject itself to supernatur
 
 <!-- verse 30-33 -->
 
-Ma dimene la casion:
+> Ma dimene la casion:
 
 tell me the cause why you do not guard against descending hither, into this place, from the spacious place to which you are so ardent to return. But Theology, answering, says: I do not fear to descend into this place, that is, into the souls and minds of the fraudulent, because your wretchedness does not touch me, nor can it reach me. Yet, since you desire to know so far within me, I will tell you why I do not fear to come.
 
@@ -270,9 +270,9 @@ This consecration that Alighieri made of Rome at the beginning of his Poem with 
 
 Sacred therefore was Rome to Alighieri; and not so much the Rome to which Æneas gave beginning, and whose life unfolded until the fall of the Empire that had its start in him, as pontifical Rome: Rome whereby Christ is a Roman; Rome, the holy place, destined to be the seat of the successors of His first vicar, to whom He entrusted His visible representation upon this earth. And precisely because of this most exalted conception that he had of pontifical Rome and of the Church, he handled the two pontiffs Nicholas III and Boniface VIII, against whom most grievous crimes had been charged, so harshly in the *Inferno*. In the holy place of the Son of God, holy must they be who stand in His stead, invested with His supreme divine power. Not contempt, therefore, but truly pious and fervent zeal for the sanctity of the Church makes him speak so vehemently, desiring that the beloved spouse of Christ might shine forth in all her immortal light. Indeed, having encountered the first in the life beyond, and having summoned him, as the demands of his drama required, like all the others, to the divine judgment, while he scourges his guilt, he solemnly safeguards the reverence due to the supreme power that he represented; and at the sight of Boniface, in Anagni captured, mocked, and given gall to drink like Christ, whose vicar and representative he was, he feels his heart burst with such bitterness that, turning to heaven, he cries:
 
-O my Lord, when shall I be glad\
-To see the vengeance which, hidden,\
-Makes anger sweet in Thy secret counsel?
+> O my Lord, when shall I be glad\
+> To see the vengeance which, hidden,\
+> Makes anger sweet in Thy secret counsel?
 
 Moreover, of him, as vicar of Christ, he willed to immortalize the most memorable deed of the great pardon, proclaimed for the first time to the entire world, by beginning his mysterious journey into the threefold kingdom of eternity on Holy Thursday (April 11) of 1300, after having perhaps been absolved in Rome from his own sins and having received there the apostolic blessing.
 

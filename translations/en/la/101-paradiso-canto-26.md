@@ -156,16 +156,16 @@ The various concepts of the intellect, then, enlivened by love, and repeated to 
 
 And all this, unless we are mistaken, the Poet expresses in the admirable tercet that says:
 
-The Good that makes this court content,\
-Is Alpha and Omega of all the scripture\
-That love reads to me, either lightly or loudly.
+> The Good that makes this court content,\
+> Is Alpha and Omega of all the scripture\
+> That love reads to me, either lightly or loudly.
 
 That is, from God proceeds speech by essence, his divine Word, of which every other word is but an imitation and repetition, expressing variously, more or less, what is infinitely contained in it.
 
 Many questions have been raised and are raised today concerning the genesis and nature of human speech; and although this fact will always remain one of the deepest mysteries that show man the limitation of his understanding, nevertheless the profound studies that aim to penetrate within it as far as possible are not to be deemed a useless effort. Yet the result that has been obtained from them thus far adds nothing to what our Poet expressed of it in this other admirable tercet:
 
-It is a natural work that man speaks;\
-But thus or thus, nature leaves\
-You to do afterwards, according as it pleases you.
+> It is a natural work that man speaks;\
+> But thus or thus, nature leaves\
+> You to do afterwards, according as it pleases you.
 
 This theory shows us in human nature the psychological, physiological, and mechanical causes of speech—causes acutely examined by opposing systems, in which they were wrongly set in opposition one to another. We say wrongly, because they are true, yet by themselves insufficient to explain the fact; and all that they give us to know is the natural impulse that man has to speak, together with the roots, containing the broadest and most comprehensive concepts, which he received from God. For the rest, if man had kept himself innocent, from those broad and comprehensive concepts, which contained all the speech that he would have derived from them in the contemplation of the universe, it would naturally have unfolded in him in a single language corresponding to them; but once that mental order was broken by sin, there followed of necessity the breaking of speech—a phenomenon which, in so great a diversity of tongues in the human species, is not wanting in an admirable wisdom and a divine beauty. Here we recall what was touched upon by us in another canto: namely, that just as after the original sin the primitive revelation gradually grew dim, so human language, which at the beginning was one, became ever more corrupted and fragmented; and thus, as the divine Word of the Catholic Church spreads more and more every day, even scientifically, it may perhaps come to pass that one day it will be recomposed into a certain unity of language that approaches that which was in the divine concept of creation.

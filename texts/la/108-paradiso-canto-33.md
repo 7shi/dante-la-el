@@ -30,19 +30,19 @@ In isto ultimo capitulo, Paradisi scilicet tricesimotertio, et ultimo totius lib
 
 In secunda parte, que incipit ibi:
 
-Oculi Dei delecti et venerati; Gli occhi de Dio diletti et venerati,
+> Oculi Dei delecti et venerati; Gli occhi de Dio diletti et venerati,
 
 auctor ostendit quomodo intercessione Virginis Marie ipse pervenit ad visionem summi boni, scilicet Dei.
 
 In tertia parte, que incipit ibi:
 
-O summa lux, que tantum te elevas; O summa luce, che tanto te lieve,
+> O summa lux, que tantum te elevas; O summa luce, che tanto te lieve,
 
 auctor facit deprecationem ad Deum, ut possit patefacere aliquid huius excellentie.
 
 In quarta parte, que incipit ibi:
 
-In profunda et clara subsistentia; Nella profonda e chiara subsistenzia,
+> In profunda et clara subsistentia; Nella profonda e chiara subsistenzia,
 
 auctor describit humanitatem coniunctam cum deitate et finem imponit operi suo.
 
@@ -591,13 +591,13 @@ Perciò coloro che pregano, hanno abitualmente in sè un raggio di cielo che ne 
 
 La preghiera a Maria, che Dante in questo ultimo canto pone su le labbra di Bernardo, affinchè alle suppliche di questo suo sì gran servo gli ottenga dal proprio Figliuolo, ch'egli, il Poeta, dopo il lungo viaggio fatto dall'infima laguna sino alle più alte cose celesti possa conseguire l'eterna salvezza, ci dice dove, dopo le tante traversie della vita, trovò quel conforto in cui l'anima sua quietasse e si disponesse al gran passaggio che doveva metterlo nella realtà delle cose, da lui idealmente e poeticamente contemplate e descritte. E a quella preghiera avendo veduto gli occhi della Madre divina fissi così nell'oratore, che dimostravano d'averla ella accettata, nulla ebbe più a desiderare.
 
-L'ardor del desiderio in me finii,
+> L'ardor del desiderio in me finii,
 
 egli dice; e fisso il suo sguardo dirittamente in Dio, esclama:
 
-O somma luce, che tanto ti levi\
-Da' concetti mortali, alla mia mente\
-Ripresta un poco di quel che parevi:\
-E fa' la lingua mia tanto possente\
-Ch' una favilla sol della tua gloria\
-Possa lasciare alla futura gente.
+> O somma luce, che tanto ti levi\
+> Da' concetti mortali, alla mia mente\
+> Ripresta un poco di quel che parevi:\
+> E fa' la lingua mia tanto possente\
+> Ch' una favilla sol della tua gloria\
+> Possa lasciare alla futura gente.

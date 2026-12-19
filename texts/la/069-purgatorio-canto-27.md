@@ -28,7 +28,7 @@ In isto vicesimoseptimo capitulo, quod incipit: *Sicut quando primi radii*, auct
 
 In secunda, que incipit ibi:
 
-Postea intra ignem:
+> Postea intra ignem:
 
 Poi dentro lo foco, ponitur transitus suus per illum ignem.
 

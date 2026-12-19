@@ -14,7 +14,7 @@ In this twenty-seventh canto, which begins: *As when the first rays*, the author
 
 In the second, which begins there:
 
-Afterward within the fire:
+> Afterward within the fire:
 
 Poi dentro lo foco, is set forth his passage through that fire.
 

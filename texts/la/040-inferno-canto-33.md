@@ -590,19 +590,19 @@ Questo luogo, assegnato a tale scena dal Poeta, è di mirabilissimo effetto, per
 
 Quindi, veduto che s'ebbe il Poeta . . . . . davante E sotto i piedi *il* lago che per gelo Avea di vetro, e non d'acqua, sembiante, mostra una tal quale compiacenza nel descrivere il modo con cui i traditori vi sono dentro immersi e stretti:
 
-E come a gracidar si sta la rana Col muso fuor dell'acqua, quando sogna Di spigolar sovente la villana, Livide, infin là dove appar vergogna, Eran l'ombre dolenti nella ghiaccia Mettendo i denti in nota di cicogna.
+> E come a gracidar si sta la rana Col muso fuor dell'acqua, quando sogna Di spigolar sovente la villana, Livide, infin là dove appar vergogna, Eran l'ombre dolenti nella ghiaccia Mettendo i denti in nota di cicogna.
 
-Ognuna tenea in giù volta la faccia; Da bocca il freddo, e dagli occhi 'l cuor tristo, Tra lor testimonianza si procaccia.
+> Ognuna tenea in giù volta la faccia; Da bocca il freddo, e dagli occhi 'l cuor tristo, Tra lor testimonianza si procaccia.
 
 La qual compiacenza diresti che in lui s'accrescesse, trovati che n'ebbe due insieme congiunti. Ai quali dimandato chi fossero, Ditemi, voi, che sì stringete i petti, Diss' io: Chi sete? . . . . .
 
 immediatamente li ritrae così al vivo che ci par di averli presenti e di vederli nel crudele loro martirio:
 
-E poi ch'ebber li visi a me eretti, Gli occhi lor, ch'eran pria pur dentro molli, Gocciâr su per le labbra; e 'l gelo strinse Le lagrime tra essi, e riserrolli.
+> E poi ch'ebber li visi a me eretti, Gli occhi lor, ch'eran pria pur dentro molli, Gocciâr su per le labbra; e 'l gelo strinse Le lagrime tra essi, e riserrolli.
 
 Finalmente son qui da ricordare le fiere parole, che il Poeta rispondeva ad un d'essi, il Bocca, di cui giurava rinnovar l'onta, appena avesse fatto sopra terra ritorno:
 
-Omai, diss' io, non vo' che più favelle, Malvagio traditor; ch'alla tua onta Io porterò di te vere novelle.
+> Omai, diss' io, non vo' che più favelle, Malvagio traditor; ch'alla tua onta Io porterò di te vere novelle.
 
 In somma, si sente che egli ha l'animo profondamente indignato contro tali ribaldi. Nè, invero, vi sarà mai, fuori che uomini apostati, i quali abbiano rinnegata l'intera civiltà creata dal Cristianesimo, chi ardisca tentarne la reintegrazione so-
 

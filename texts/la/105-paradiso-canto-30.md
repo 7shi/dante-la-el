@@ -52,19 +52,19 @@ In tricesimo capitulo, quod incipit: *Forsan sex millia milliaria*, etc., auctor
 
 In secunda parte, que incipit ibi:
 
-Talis qualem illam dimicto; Cotal la quale io lascio,
+> Talis qualem illam dimicto; Cotal la quale io lascio,
 
 auctor describit celum Empyreum et Paradisum sub pulchra figura.
 
 In tertia parte, que incipit ibi:
 
-Non est puer; Non è fante,
+> Non est puer; Non è fante,
 
 auctor describit celum Empyreum in propria forma.
 
 In quarta parte, que incipit ibi:
 
-Et illa grandi sede; E [in] quel gran seggio,
+> Et illa grandi sede; E [in] quel gran seggio,
 
 auctor ponit unam sedem magnam, vacuam, que erat parata pro quadam anima illustri.
 
@@ -542,23 +542,23 @@ L'argomento del lume di gloria, stupendamente qui simboleggiato nel lume vivo, d
 
 Che cosa è egli il lume di gloria? Egli risponde:
 
-. . . . . mi circonfulse luce viva,\
-E lasciommi fasciato di tal velo\
-Del suo fulgor, che nulla m'appariva.\
-Sempre l'Amor, che queta questo cielo,\
-Accoglie in sè con sì fatta salute,\
-Per far disposto a sua fiamma il candelo.\
-. . . . . . . . . io compresi\
-Me sormontar di sopra a mia virtute;\
-E di novella vista mi raccesi\
-Tale, che nulla luce è tanto mera,\
-Che gli occhi miei non si fosser difesi.
+> . . . . . mi circonfulse luce viva,\
+> E lasciommi fasciato di tal velo\
+> Del suo fulgor, che nulla m'appariva.\
+> Sempre l'Amor, che queta questo cielo,\
+> Accoglie in sè con sì fatta salute,\
+> Per far disposto a sua fiamma il candelo.\
+> . . . . . . . . . io compresi\
+> Me sormontar di sopra a mia virtute;\
+> E di novella vista mi raccesi\
+> Tale, che nulla luce è tanto mera,\
+> Che gli occhi miei non si fosser difesi.
 
 Il pensiero e l'amore sono atti vitali che non possono non nascere da energia iniziale e concreata dello spirito, o da nuovo vigore soprainfuso. Or poichè la naturale virtù dell'intelletto non può per sè levarsi alla visione soprannaturale in cui esso quieti, chiaro è che deve ricevere un rinvigorimento dall'alto, per entrare nella piena illuminazione dell'amore beatifico. Ma che cosa è egli cotesto rinvigorimento? Qui è dove la mente nostra, direbbe il Poeta, ha corte l'ali, e dove, volendo varcare i limiti che dividono il finito dall'infinito, si smarrisce: chè se pure ne intravediamo in mistero i lontani orizzonti, non ci è possibile il discernerli nè affermarli con chiarezza. Nè deve far maraviglia. Se in molte questioni, pur naturali, dobbiamo confessar l'impotenza nostra ad esaurirle, stupiremo che ciò avvenga dove si toccano le regioni dell'ineffabile, cioè dell'infinito? Nè fermandoci al suo limitare, si diminuisce il nostro intendere, anzi sente qualcosa che lo tira a sè, al di là di sè stesso, e non ne riceve poco conforto; laddove, perfidiando a valicar que' confini, si sente avvolto in una lotta che lo mette in desolazione.
 
 Ciò che nell'argomento della visione beatifica può tenersi per certo, si è che il lume naturale del nostro intelletto, il quale ci fa ora tanto superbire, e che sembra ed è in realtà sì gran cosa (poichè tra le cose della natura s'innalza principe e giudice sopra tutte quante), rimpetto al lume beatifico è nebbia, oscurità, anzi cecità, dice il Poeta con quel suo fraseggiare tutto di rilievo:
 
-E lasciommi fasciato di tal velo\
-Del suo fulgor, che nulla m'appariva.
+> E lasciommi fasciato di tal velo\
+> Del suo fulgor, che nulla m'appariva.
 
 La visione beatifica (egli prosegue) procede dal nostro intelletto, aiutato dalla grazia, allo stesso modo che la candela ben disposta s'accende. E vuol dire che la grazia con la sua luce accende l'anima e la dispone ad ardere; l'atto poi del raggiare che fa l'anima ardendo, viene significato dalla candela accesa. L'accensione o il rinvigorimento discende dall'alto, cioè da Dio, è insomma soprannaturale. Di fatti, il Poeta fasciato del lume di gloria, si sente *sormontare* sopra la virtù propria ed esser fatto divino. Infuso che sia il lume di gloria, il mistero, ossia l'inadequazione tra l'intelletto e le cose, sparisce; e allora, per quanto quella luce sia divinamente mera, non v'è più limite, oltre il quale non possa la mente affissarsi e distendersi. Il che non significa già che i beati siano onniscienti, attributo divino, incomunicabile a creatura: sibbene, che ciascuna cosa partitamente presa può essere senza difficoltà da noi in cielo conosciuta. L'abbracciare l'universalità intera, unita e concorde, è proprio soltanto di Chi sè in sè misura, e d'ogni entità creata e creabile tiene il centro, e ne è supremo principio e fine.

@@ -14,19 +14,19 @@ In this thirteenth canto, which begins: *Let him imagine who desires well to und
 
 In the second part, which begins there:
 
-Since so far beyond our custom; Poich'è tanto di là [da] nostra usancia,
+> Since so far beyond our custom; Poich'è tanto di là [da] nostra usancia,
 
 there is introduced the spirit of Saint Thomas of Aquino again to speak, who shows the author the opinion which the author had concerning that saying, namely: There has not risen a second.
 
 In the third part, which begins there:
 
-Now if I should not proceed further; Or s'io non procedessi avante più,
+> Now if I should not proceed further; Or s'io non procedessi avante più,
 
 Saint Thomas explains his meaning.
 
 In the fourth part, which begins there:
 
-With this distinction take my saying; Con questa distintion prendi il mio dicto.
+> With this distinction take my saying; Con questa distintion prendi il mio dicto.
 
 Saint Thomas gives the author a good counsel.
 
@@ -146,9 +146,9 @@ Let not Dame Bertha or Ser Martin believe, on account of seeing—that is, by se
 
 Among the theses of lofty Theology touched upon in this canto, that of the eternal generation of the Divine Word has always arrested the attention of all Commentators, so marvelously expressed by the Poet in the following tercet:
 
-That which dies not and that which can die\
-Is nothing else than a splendor of that Idea\
-Which our Lord, in loving, brings forth.
+> That which dies not and that which can die\
+> Is nothing else than a splendor of that Idea\
+> Which our Lord, in loving, brings forth.
 
 Accordingly, not without surprise did we read in a recent publication the following: "It is not to be wondered at if certain Commentators, not very deep in Theology, here become confused and graze heresy. You will happen to read that the idea is the Word, whom the Father brings forth in loving. This way of speaking is not exact. Tommaseo... employs a laconism that explains nothing... Poor Dante! into what hands you have fallen. Therefore first of all let us safeguard the faith... To say that the Holy Spirit does not proceed from the Father together with the Son is heresy; as it also is, saying that the Father, in loving—that is, in spirating the Holy Spirit—begets the Son, since thus the Son would proceed from the Father and from the Holy Spirit." And then he continues, expounding in his own way the profound tercet in the sense that "God the Father, Son, and Holy Spirit—that is, the Father begetting the Word and loving—brings forth by creating the finite images of Himself, such as are all creatures"; which, "because they are images of God, can be called splendors of the idea which is the Word." And he finds that "the Divine Word cannot be said to be brought forth [in birth], rather He can and must be said to be begotten; since the term of generation is internal, that is, it is in the begetter"; and hence "bringing forth... cannot be applied to the idea, but to the splendor." Most grave words are these, which we would not wish to cause anyone to doubt the interpretation opposed by that writer—one followed not merely by some "not very deep in Theology," but by all students of the great Poem without distinction, among them our da Serravalle, and absolutely required by grammar and by good sense, and founded upon the principles of the soundest Theology.
 

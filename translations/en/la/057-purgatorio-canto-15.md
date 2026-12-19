@@ -14,19 +14,19 @@ In this fifteenth canto, which begins: *Quanto, from the end of the third hour*,
 
 In the second part, which begins there:
 
-My master and I; Lo mio maiestro e io,
+> My master and I; Lo mio maiestro e io,
 
 the author explains a certain doubt set forth in the preceding canto, and resolves a certain perplexity that arises from the solution of the said doubt.
 
 In the third part, which begins there:
 
-When I wished to say; Quando io voleva dicere,
+> When I wished to say; Quando io voleva dicere,
 
 the author describes a certain vision, through which good teaching can be had for tempering the vice of wrath.
 
 In the fourth part, which begins there:
 
-When my soul; Quando l'anima mia,
+> When my soul; Quando l'anima mia,
 
 the author sets forth the interpretation and the cause of the vision, and the cause of this vision that occurred.
 
@@ -177,28 +177,28 @@ With such an outburst of tempest the Psalmist saw divine wrath vindicate its out
 
 A vice so wicked and baneful, sincerely detested, could not be punished in Purgatory with a penalty more fitting than that very tempest wherewith it already assailed the work of divine omnipotence. And it is the darkness of hell, imagined by the Poet, from whence the souls that pass through it implore that peace and that mercy which here above they had so brutally trampled underfoot. And precisely such invocations he hears upon entering those swirling globes:
 
-I heard voices, and each one seemed\
-To pray for peace and for mercy\
-To the Lamb of God who takes away sins.\
-Only *Agnus Dei* were their beginnings:\
-One word was in all and one measure,\
-So that among them appeared every concord.
+> I heard voices, and each one seemed\
+> To pray for peace and for mercy\
+> To the Lamb of God who takes away sins.\
+> Only *Agnus Dei* were their beginnings:\
+> One word was in all and one measure,\
+> So that among them appeared every concord.
 
 Such were the voices. But the difficult—nay, most difficult—thing was to find a way to set here images opposed to such a vice, whose beauty might reveal to the punished and make them see all the horror contained therein. And the Poet succeeds in this marvelously, advancing ever further in the spiritualization of his concepts, and at the same time always finding most fitting images to embody them. He imagines a vision (a most beautiful vision, were not a profane event wholly out of place between two divine ones): rapt into which, he sees, first, inside a temple
 
-...a lady at the entrance, with the sweet\
-Demeanor of a mother, saying: My son,\
-Why have you done thus toward us?\
-Behold, sorrowing, your father and I\
-Were seeking you;
+> ...a lady at the entrance, with the sweet\
+> Demeanor of a mother, saying: My son,\
+> Why have you done thus toward us?\
+> Behold, sorrowing, your father and I\
+> Were seeking you;
 
 then (and here is where his inspiration was not felicitous) the gentleness of Pisistratus, urged to avenge his outraged daughter; next, the young Levite Stephen, who under a hail of stones prays for those who stone him. And when the vision has ceased, he returns from it to himself so illumined and moved (and herein lies the teaching) that he knows what before he had not well known—that, namely, not in the fire and outburst of wrath, as is thought by most, but in gentleness, in pity, in mercy, in pardon, lies the true triumph of man, his true nobility and greatness.
 
 <!-- p. 602 (0656) -->
 <!-- first paragraph joined to p. [601] (0655) -->
 
-When my soul returned outward\
-To the things that are outside of it true,\
-I recognized my not false errors.
+> When my soul returned outward\
+> To the things that are outside of it true,\
+> I recognized my not false errors.
 
 And so it truly is. Wrath assails human unity, which, if wrath could prevail, would fall annihilated; and its opposite is mercy: a vital act that nourishes unity, that sustains it, that, when it is outraged and wounded, heals it, invigorates it, makes it whole, and that, generous as God from whom it proceeds, hastens everywhere that a sorrow manifests itself in the social body, paying no heed to strangers, or to colors of races, or to enemies, nor even to the erring or the guilty, but welcomes all into its bosom as children of the same Father. A virtue, therefore, which above all others makes man like unto God, who is infinite love and infinite mercy, just as wrath above all else makes him unlike Him; and hence by Christ above all others and in many ways commended, so much so that if we do not make it a habit of life, we shall be eternally excluded therefrom. And well we know whether He gave us an example of it! For not only can there be no justice where wrath prevails, but neither can there be full and perfect justice where mercy is wanting. "Be merciful (Christ has said) as your Father also is merciful. Judge not, and you shall not be judged. Condemn not, and you shall not be condemned. Forgive, and you shall be forgiven. Give, and it shall be given to you: good measure, pressed down and shaken together and running over, shall they give into your bosom. For with the same measure that you measure, it shall be measured to you again." (Luke VI). In these divine words lies the foundation, as well as the completion, of true justice, of commutative justice, made full and perfect by mercy.

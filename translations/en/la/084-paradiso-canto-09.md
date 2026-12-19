@@ -157,24 +157,24 @@ As the Poet ascends from the planet Mercury to that of Venus, he touches first o
 
 And after this, having entered within it, he straightway causes a new and worthy conception of it to arise in us, truly corresponding to the beauty of so great a star, saying that
 
-. . . as within a flame a spark is seen,\
-And as within a voice a voice is discerned,\
-When one holds steady and the other goes and returns;
+> . . . as within a flame a spark is seen,\
+> And as within a voice a voice is discerned,\
+> When one holds steady and the other goes and returns;
 
 so
 
-*He* saw within that light other lamps\
-Moving in a circle, more and less swift,\
-According to the measure... of their eternal visions;
+> *He* saw within that light other lamps\
+> Moving in a circle, more and less swift,\
+> According to the measure... of their eternal visions;
 
 and the motion was given to the star by powers not merely most noble, as was fitting for so alluring a planet, but by one of the dearest and most resplendent angelic orders, namely the Seraphim: moreover, canticles of Paradise accompanied the wheeling of the souls within:
 
-. . . . . . . . . those divine lights\
-. . . . . coming toward us, leaving the circling\
-First begun among the high Seraphim.\
-And within those who appeared foremost\
-Resounded *Hosanna*, so that never afterward\
-Have I been without desire to hear it again.
+> . . . . . . . . . those divine lights\
+> . . . . . coming toward us, leaving the circling\
+> First begun among the high Seraphim.\
+> And within those who appeared foremost\
+> Resounded *Hosanna*, so that never afterward\
+> Have I been without desire to hear it again.
 
 Thus Alighieri, in the light of Christianity, poetically restored to that star its true conception, banishing the pagan one therefrom; and without doubt at that moment he thought of Her, to signify whom—with a charm that enraptures, and that so well corresponds to her sublime and divine virtue and to the mission which she mystically fulfills for the comfort of us voyagers upon the dark sea of this life—the Church, with that wisdom which is her own, took the name from the aforesaid star, singing:
 
@@ -184,19 +184,19 @@ In this way this universe, which in pagan aberrations had become a dark chaos of
 
 And here, uniting the present canto to the preceding one, of which it is the completion, we add something that will perhaps seem strange to someone, yet for us admits of no doubt whatever; namely, that the mention made by the Poet in the penultimate tercet of the present canto—we mean of Nazareth,
 
-There where Gabriel spread his wings,
+> There where Gabriel spread his wings,
 
 although he directs it toward a reproach that has nothing to do with the star of Venus, through a mysterious genesis which often takes place in our thoughts, presented itself to him—without his perchance noticing it—as an antithesis to the murky light in which the first three tercets of his preceding canto are wrapped, where he says:
 
-The world was wont to believe, to its peril,\
-That the fair Cyprian rayed forth\
-Frenzied love, wheeled in the third epicycle:\
-Wherefore not only to her did they render honor\
-Of sacrifices and of votive cries,\
-The ancient peoples in their ancient error;\
-But they honored Dione and Cupid,\
-The former as her mother, the latter as her son,\
-And said that he had sat in Dido's lap.
+> The world was wont to believe, to its peril,\
+> That the fair Cyprian rayed forth\
+> Frenzied love, wheeled in the third epicycle:\
+> Wherefore not only to her did they render honor\
+> Of sacrifices and of votive cries,\
+> The ancient peoples in their ancient error;\
+> But they honored Dione and Cupid,\
+> The former as her mother, the latter as her son,\
+> And said that he had sat in Dido's lap.
 
 Let one read in the Gospel the descent of Gabriel into Nazareth, and the dialogue that took place between him and the Virgin, and one will tell us whether the antithesis is not marvelous. Impossible to find another drama of more ethereal light and of more divine effect!
 

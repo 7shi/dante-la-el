@@ -19,51 +19,51 @@ In the first canto of the *Inferno*, which begins: *In the middle of the journey
 
 EXPOSITION OF THE BOOK. — Approaching the exposition of the book, it must first be known that the book by its primary division is divided into a proem and a treatise. The treatise begins at the start of the third canto of this first book, namely the *Inferno*, which begins in the vernacular:
 
-Per me si va ne la città dolente;
+> Per me si va ne la città dolente;
 
 and literally begins:
 
-Through me one goes into the city of the sorrowing.
+> Through me one goes into the city of the sorrowing.
 
 Furthermore, the first part is divided into two. In the first of these are set forth certain dispositions of the author himself. In the second is placed the invocation. The second part begins there, in the vernacular:
 
-Lo giorno se ne andava
+> Lo giorno se ne andava
 
 at the beginning of the second canto; literally:
 
-The day was already declining.
+> The day was already declining.
 
 Furthermore, the first part, which is the first canto, which begins in the vernacular:
 
-Nel mezo del camin de nostra vita;
+> Nel mezo del camin de nostra vita;
 
 literally:
 
-In the middle of the journey of our life,
+> In the middle of the journey of our life,
 
 is divided into four principal parts. In the first the author sets forth his vision. In the second he shows how, coming to a certain hill which he wished to ascend, three beasts came against him to block his path, or ascent: there, in the vernacular:
 
-Ed eccho quasi al comenzare;
+> Ed eccho quasi al comenzare;
 
 literally:
 
-And behold, almost at the beginning of the ascent.
+> And behold, almost at the beginning of the ascent.
 
 In the third part he shows how, while he was in such peril, an unknown figure appeared to him, who lent him aid: there, in the vernacular:
 
-Mentre che io ruinava in basso loco;
+> Mentre che io ruinava in basso loco;
 
 literally:
 
-While I was thus falling into the lowest place.
+> While I was thus falling into the lowest place.
 
 In the fourth part it is shown how Virgil counseled him, explaining many things to him: there, in the vernacular:
 
-A te convene tenere altro viagio;
+> A te convene tenere altro viagio;
 
 literally:
 
-Another course you must hold.
+> Another course you must hold.
 
 To understand the first part, it must be noted that the author considered three kinds of wayfarers: namely, those who sin and are obstinate in their sins, those who do penance, and those who act virtuously. Concerning these he made three books in this *Comedy*: of the first he made the first book, namely *Inferno*; of the second he made the second book, namely *Purgatorio*; of the third he made the third, namely *Paradiso*.
 

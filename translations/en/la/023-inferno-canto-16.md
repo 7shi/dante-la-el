@@ -16,19 +16,19 @@ In the sixteenth canto, which begins: *Already I was in a place where was heard*
 
 In the second, which begins there:
 
-E se miseria d'esto luoco sollo; And if the wretchedness of this loose place,
+> E se miseria d'esto luoco sollo; And if the wretchedness of this loose place,
 
 that is, shifting, one of those spirits is brought in to speak and make themselves known.
 
 In the third, which begins there:
 
-Se longamente l'anima conduca; If for a long time the soul may guide,
+> Se longamente l'anima conduca; If for a long time the soul may guide,
 
 the author speaks with the aforesaid spirit concerning the change in the manners of the city of Florence.
 
 In the fourth, which begins there:
 
-E io lo siguiva, e poco; I was following him, and little had we gone,
+> E io lo siguiva, e poco; I was following him, and little had we gone,
 
 the author begins to treat of a new subject, wishing to show that he had walked far while speaking with Ser Brunetto, and had already drawn near to another circle, where he heard a great sound of water; and he says while walking: Already I was in a place where was heard the sound of water, which fell into another round, that is, circle, like to that confused sound which beehives [*arnie*] make.
 
@@ -146,15 +146,15 @@ Much has been disputed, yet without reaching a conclusion, concerning the cord w
 
 Here too he meets three men of Florence who were defiled by them; and being asked by one of them whether courtesy and valor still dwelt in their native soil, or whether such virtues had been altogether banished thence, the Poet, wounded by profound grief, cries out, turning toward his beloved homeland:
 
-The new people and the sudden gains\
-Have engendered pride and excess,\
-Florence, in you, so that already you weep for it.
+> The new people and the sudden gains\
+> Have engendered pride and excess,\
+> Florence, in you, so that already you weep for it.
 
 Continuing then to descend with his guide, they hear, down from a craggy precipice, the sounding of a dark water, which grievously offends their hearing. Then the Poet, having loosed the cord with which he was girt, hands it, all knotted and coiled, to his master, who, having cast it into the deep abyss that lies below, produces the wondrous effect of drawing
 
-. . . . through that thick and murky air\
-. . . . swimming upward a figure\
-Marvelous to every steadfast heart;
+> . . . . through that thick and murky air\
+> . . . . swimming upward a figure\
+> Marvelous to every steadfast heart;
 
 and it was, as is found in the following canto, Fraud.
 

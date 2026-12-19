@@ -518,13 +518,13 @@ Chi pigli a considerare la natura del nostro conoscere, troverà che esso è com
 
 Se non che, quella che nel tempo è successione, nell'eterno è un presente infinito senza mutamento di sorta, come successione di suoni che, percepita e conservata nell'udito, fa armonia e melodia per l'unione di quelli in simultaneità. Dante, pertanto, con quella profonda penetrazione d'intelletto che gli fu propria e gli dava un sicuro intuito, spiega la previsione nostra per un volgersi a quel punto, in cui tutti i tempi sono presenti, pigliandone occasione di toccar la tesi, come la previsione divina, infallibile, non offenda punto la libertà delle nostre azioni.
 
-Così vedi le cose contingenti,\
-Anzi che sieno in sè, mirando'l Punto\
-A cui tutti li tempi son presenti.\
-. . . . . . . . . . . . .\
-La contingenza, che fuor del quaderno\
-Della vostra materia non si stende,\
-Tutta è dipinta nel cospetto eterno.
+> Così vedi le cose contingenti,\
+> Anzi che sieno in sè, mirando'l Punto\
+> A cui tutti li tempi son presenti.\
+> . . . . . . . . . . . . .\
+> La contingenza, che fuor del quaderno\
+> Della vostra materia non si stende,\
+> Tutta è dipinta nel cospetto eterno.
 
 In Dio dunque non vi è nè vi può essere il *conobbe, o conoscerà*, ma soltanto il *conosce*; come non vi è nè vi può essere l'*operò*, o l'*opererà*, ma soltanto l'*opera*; e questo ci fa intendere in che proprio consista quella che fu detta previsione divina. Ciò che Dio opera in questo momento (dice un profondissimo filosofo e teologo nostro) per noi presente, egli l'opera nell'eternità e con l'eternità dell'atto suo eterno; ciò che operò nel tempo per noi passato, l'opera coll'eternità e nell'eternità dello atto suo stesso; ciò che opererà nel tempo per noi futuro, l'opera coll'eternità e nell'eternità dell'atto suo medesimo. In somma, l'atto di Dio è eterno, e perciò non ammette nè passato nè avvenire; non ammettendo nè passato nè avvenire, è dunque un sempre presente: giacchè levato dall'atto reale il fu ed il sarà, che lo terminerebbero, non resta che l'atto positivo, infinito, che è; e, perchè è, è presente nella infinità di lui e per la sua infinità: sicchè come l'eternità esclude il tempo e la successione, medesimamente esclude il passato e l'avvenire, e non resta che un sempre è, senza limite e senza termine. Comprendere l'eternità è impossibile a qualunque intelligenza creata; concepirla difficilissimo, chè esige una forza straordinaria di spirito. Dio eterno colla sua eterna sapienza comprende la sua eternità, e nella sua eternità tutte le creature: l'intelligenza umana concependo la realità dell'atto divino, deve escludere da esso il fu ed il sarà, e concentrarsi nel solo è; il quale, riferendosi alla creatura, acquista in essa il fu ed il sarà; e riferendosi a Dio, il fu e il sarà ne rimangono esclusi, e resta il solo presente, la sola eternità. Se l'atto della sapienza divina è eterno ed abbraccia nella sua eternità tutte le creature, tutti i loro atti e mutamenti, tutte le cause e tutti gli effetti, in una parola abbraccia e conosce il tutto; il *prae* nella cognizione divina addiviene ed è improprio; imperocchè in Dio è visione, e lo stato dell'uomo nel suo estremo momento non è che la destinazione di lui, rispondente alla qualità e alla natura dell'estremo momento, che ne chiude il corso della vita. Ma non può darsi il momento estremo senza i momenti antecedenti, nè questi senza il principio; e in ordine di successione e relativamente al conoscimento umano, prima si concepisce il principio, indi i momenti susseguenti, da ultimo il momento estremo. Ora il principio, relativamente ai momenti che lo seguono, è passato, come passati sono i momenti che precedono il fine: perciò nell'uomo la cognizione del fine prima dei momenti antecedenti sarebbe previsione, e così sarebbe la cognizione dei momenti riguardo al principio; ma per l'atto eterno della cognizione divina, tutto è presente, il principio, la serie dei momenti che lo seguono, e il momento ultimo, che mette fine all'esistenza dell'uomo. (D'Acquisto, *Trattati di Teolog. Dommat*., Palermo, 1862).
 

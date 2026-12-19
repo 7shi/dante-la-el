@@ -160,15 +160,15 @@ Beatrice looked upon me, namely as I spoke thus, with eyes full of sparks, that 
 
 The three sculptural tercets on the doubt which our Poet has at the end of this canto, namely
 
-I see well that never is sated\
-Our intellect, if the Truth does not illumine it,\
-Outside of which no truth extends.\
-It rests therein, like a wild beast in its lair,\
-As soon as it has reached it: and reach it it can;\
-Else every desire would be *in vain*.\
-There springs from that, after the manner of a shoot,\
-At the foot of the truth, doubt; and it is nature\
-That thrusts us to the summit from hill to hill;
+> I see well that never is sated\
+> Our intellect, if the Truth does not illumine it,\
+> Outside of which no truth extends.\
+> It rests therein, like a wild beast in its lair,\
+> As soon as it has reached it: and reach it it can;\
+> Else every desire would be *in vain*.\
+> There springs from that, after the manner of a shoot,\
+> At the foot of the truth, doubt; and it is nature\
+> That thrusts us to the summit from hill to hill;
 
 these three tercets, as Tommaseo wrote, are worth two cantos, because they shed such light upon the innermost recesses of the human spirit that a treatise on Logic would not shed more. Human knowledge is so constituted that, while not infinite, it is nevertheless indefinite, because it has its goal in the infinite and is therefore ever perfectible. It is spurred to expand in ever widening circles, like the ripples of a tranquil lake into which a stone falls, by the love of truth, which we know we do not fully possess, so that a margin of doubt remains, like a shadow cast by the very light of the object beheld. Such is the doctrine admirably expressed by our Poet in this canto—a doctrine to which we truly cannot understand how some have wished to give skeptical interpretations, whereas it offers us a stupendous vision of the inner man and cleanly cuts off the head of false doubting. For here certainty and doubt are placed side by side—nay, first the former, and then the latter: which doubt, therefore, is by no means aimed at destroying all certainty; on the contrary, it is a loving doubt, which seeks the absolute truth, from which alone we feel that certainty can derive to us: in short, it is a thirst and love for full and absolute truth, not a scornful and mocking hatred that detests it, especially in those supreme axioms which are the life of intellects, and which the immortal Alighieri sets as the immutable foundation of doubt itself, that is, as a firm fulcrum for the mutable vicissitudes of imperfect human opinions.
 

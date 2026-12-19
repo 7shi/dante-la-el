@@ -30,19 +30,19 @@ In isto decimo capitulo, quod incipit: *Postea fuimus intra*, auctor, ex quo dec
 
 In secunda parte, que incipit ibi:
 
-Nos ascendebamus; Noi salivàm,
+> Nos ascendebamus; Noi salivàm,
 
 declarat de via per quam iverunt, ex quo fuerunt intra Purgatorium.
 
 In tertia, que incipit ibi:
 
-Illuc sursum non erant; Là su non era[n],
+> Illuc sursum non erant; Là su non era[n],
 
 ponit plurima exempla, per que possunt addiscere superbi refrenare suam superbiam.
 
 In quarta ponit auctor penam generalem, qua puniuntur superbi, que incipit ibi:
 
-Dum me delectabar; Mentre io me delectava.
+> Dum me delectabar; Mentre io me delectava.
 
 Quantum ad primam partem, notandum quod, ut in sequentibus apparebit, ab amore procedit omne peccatum et etiam omne meritum. Sed aliquis est malus amor, aliquis bonus. Malus amor est causa multorum malorum. Nam aliquis amor decipitur, quia voluntas semper appetit bonum, vel saltem apparens bonum: decipitur aliquando, quia existimat aliquando rem bonam esse que non est bona, et talis facit apparere viam aliquam esse bonam que non est. Nam amor rerum terrenarum facit hominem credere felicitatem esse in rebus aliquibus, in quibus non est; et sic homo decipitur sepe. Talis amor punitur in Purgatorio intra portam, per quam intraverat iam auctor cum magistro suo.
 
@@ -520,11 +520,11 @@ A mano a mano che il Poeta avanza nella mistica sua ascensione verso le altezze 
 
 Di queste immagini ci piace ripeter qui la seguente, piena di tanta e così divina bellezza, che non sarà mai da altre agguagliata.
 
-L'Angel che venne in terra col decreto Della molt' anni lagrimata pace, Ch'aperse 'l ciel dal suo lungo divieto, Dinanzi a noi pareva sì verace Quivi intagliato in un atto soave, Che non sembiava immagine che tace.
+> L'Angel che venne in terra col decreto Della molt' anni lagrimata pace, Ch'aperse 'l ciel dal suo lungo divieto, Dinanzi a noi pareva sì verace Quivi intagliato in un atto soave, Che non sembiava immagine che tace.
 
-Giurato si saria ch'e' dicesse Ave; Perchè quivi era immaginata quella, Ch'ad aprir l'alto amor volse la chiave.
+> Giurato si saria ch'e' dicesse Ave; Perchè quivi era immaginata quella, Ch'ad aprir l'alto amor volse la chiave.
 
-Ed avea in atto impressa esta favella, *Ecce Ancilla Dei*, sì propriamente, Come figura in cera si suggella.
+> Ed avea in atto impressa esta favella, *Ecce Ancilla Dei*, sì propriamente, Come figura in cera si suggella.
 
 Veramente è pensiero, quanto profondo, altrettanto delicato questo di mostrarci punita la colpa col solo aspetto della bellezza di cui la virtù risplende e del premio che le sta preparato; perocchè ci fa sentire tutta la grandezza e nobiltà dell'anima umana, e tutto l'orrore che la colpa in sè contiene: e ciò fa il Poeta con immagini scolpite nel sasso e ritte sul monte; immagini che sono potente stimolo a desiderare la pienezza della perfezione da esse rappresentata. Nè è meno notevole il porre per prima, quasi più grave, la pena che, in tale considerazione, si ha dagli esempi di umiltà posti in alto: e dipoi l'altra che si ha da quelli simboleggianti la superbia, distesi al suolo: perchè, in verità, deve ferir più al vivo la perdita della virtù e del suo premio, che non la sconvenienza del male e la sua pena. E intramezzano l'una e l'altra osservazioni morali sopra la vanità della gloria terrena.
 
@@ -532,6 +532,6 @@ Finalmente diletta soprammodo la signoria, che in tutto questo processo ha il pe
 
 La Vergine, di grazia e d' umiltà vestita, regale e poverella, alta più che creatura e ancella soggetta del suo Signore: David re, che danza avanti all'arca del Dio vivente, e da chi ignora che cosa sia umiltà, disprezzato; Traiano imperatore, che si piega alle rampogne della vedovella misera, accorata della morte del figliuolo; sono storie piene d'intellettualità sublime, e che specchiano il pensiero divino non meno degnamente dell'arte che nel marmo le ritrae. Queste care immagini commovono così il Poeta che non vorrebbe più separarsene; e veramente vi si sente il divino! Ma gli è mestieri avanzare verso maggiori gradi.
 
-Mentr' io mi dilettava di guardare Le immagini di tante umilitadi, E per lo fabro loro a veder care, Ecco di qua, ma fanno i passi radi, Mormorava il Poeta, molte genti; Queste ne invieranno agli alti gradi.
+> Mentr' io mi dilettava di guardare Le immagini di tante umilitadi, E per lo fabro loro a veder care, Ecco di qua, ma fanno i passi radi, Mormorava il Poeta, molte genti; Queste ne invieranno agli alti gradi.
 
 E però Gli occhi *suoi*, che a mirar erano intenti, Per veder novitati ond'eran vaghi, Volgendosi ver lui, non furon lenti.

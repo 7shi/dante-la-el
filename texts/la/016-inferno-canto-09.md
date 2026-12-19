@@ -20,19 +20,19 @@ In nono capitulo, quod incipit: *Ille color*, auctor ostendit quomodo, in despec
 
 In secunda, que incipit ibi:
 
-E altro disse; ma non l'ho a mente; Et aliud dixit; sed non recordor,
+> E altro disse; ma non l'ho a mente; Et aliud dixit; sed non recordor,
 
 describit monstra infernalia, que apparuerunt in ista turri super portam, causa denegandi introytum predictis.
 
 In tertia vero, que incipit ibi:
 
-E già veneva; Et iam veniebat super turbidas undas,
+> E già veneva; Et iam veniebat super turbidas undas,
 
 describitur ille, qui introduxit eos in civitatem, aperta ianua.
 
 In quarta, que ponitur ibi:
 
-E io che avea di riguardar disio; Et ego qui habebam desiderium videndi,
+> E io che avea di riguardar disio; Et ego qui habebam desiderium videndi,
 
 describitur prima pena illorum, qui sunt in civitate, que reperitur ibi in introytu porte, scilicet pena hereticorum, etc.
 
@@ -536,11 +536,11 @@ Qui sono angioli, buoni e cattivi; divisione avvenuta per il fatto di cui si dis
 
 Il Poeta col suo maestro è alle porte della città di Dite, dove si sente terribilmente minacciato di trovarsi chiusa ogni via a far ritorno indietro, se insistano per l'entrata. Costernato si stringe alla sua guida, e restano sorpresi da una improvvisa e precipitosa fuga di anime sciagurate per l'arrivare in imperioso atteggiamento di un messo del cielo che, toccata con una misteriosa verghetta la porta della città, l'apre gridando:
 
-O cacciati dal ciel gente dispetta, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+> O cacciati dal ciel gente dispetta, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Ond'esta tracotanza in voi s'alletta?
+> Ond'esta tracotanza in voi s'alletta?
 
-Perchè ricalcitrate a quella voglia A cui non puote mai il fin esser mozzo, E che più volte v'ha cresciuto doglia?
+> Perchè ricalcitrate a quella voglia A cui non puote mai il fin esser mozzo, E che più volte v'ha cresciuto doglia?
 
 E i due entrano nella temuta città.
 
@@ -552,7 +552,7 @@ e di profondi studi biblici e teologici nutrita, non poteva a meno di non inchiu
 
 Non occorre poi il dire che la voglia,
 
-A cui non puote mai il fin esser mozzo,
+> A cui non puote mai il fin esser mozzo,
 
 è la suprema volontà divina, creatrice e governatrice dell'universo al conseguimento del fine della sua infinita sapienza. E per questa volontà, appunto, infinita ed eterna, che tanto visibilmente e solennemente si manifestava in Cristo e nella sua redenzione; per virtù di lui, al quale, come redentore, venne conferita ogni potestà in cielo, in terra e negli abissi; si duplicò il potere che, fin da principio, sopra gli spiriti decaduti, macchinatori continui di rovine, ebbero Michele e i suoi compagni. L'azione degli angioli buoni a continua repressione de'malvagi e in salvezza degli eletti, si manifesta sensibilissima nelle epoche de'maggiori combattimenti della Chiesa. Arrivano de'momenti, che anche i più increduli confessano trovarsi la società come in potere di una tenebrosa e terribile forza, che l'agita e la sconvolge: impossibile altrimenti spiegare certi delirii e rovesci, che appunto per la loro orribilità mostrano di non poter procedere altro che da una congiura e macchinazione infernale. Ma d'un tratto quel pauroso scompiglio cessa; e tornano, col sereno, la tranquillità e la pace! Ciò vuol dire che, punite le colpe per opera di quelli stessi che le fanno commettere (e sono gli spiriti d'abisso), gli spiriti del cielo scendono a reprimerli e a riabbassarli più profondamente nel loro dolore. Chi legga i profeti, specie Ezechiello, e l'Apocalisse di San Giovanni, si convincerà di quel che diciamo.
 

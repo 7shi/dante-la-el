@@ -156,24 +156,24 @@ Along the left bank they gave a turn, that is, they turned themselves: but first
 
 The present canto has a special relation to the third of this first part of the *Divine Comedy*, where the Poet showed us the inscription that he saw above the gate of the abyss, once he had entered with Virgil along the deep and savage path, which he was to traverse completely, hearing
 
-. . . . . . the desperate shrieks
+> . . . . . . the desperate shrieks
 
 and seeing
 
-. . . the ancient sorrowing spirits,\
-Of whom each one cries out for the second death.
+> . . . the ancient sorrowing spirits,\
+> Of whom each one cries out for the second death.
 
 The inscription said:
 
-Through me is the way into the sorrowing city:\
-Through me is the way into the eternal grief:\
-Through me is the way among the lost people.\
-Justice moved my high Maker;\
-Divine Power made me,\
-Supreme Wisdom, and Primal Love.\
-Before me were no things created,\
-Save eternal, and eternal I endure:\
-Abandon all hope, ye who enter.
+> Through me is the way into the sorrowing city:\
+> Through me is the way into the eternal grief:\
+> Through me is the way among the lost people.\
+> Justice moved my high Maker;\
+> Divine Power made me,\
+> Supreme Wisdom, and Primal Love.\
+> Before me were no things created,\
+> Save eternal, and eternal I endure:\
+> Abandon all hope, ye who enter.
 
 It is the eternity of Hell, the *everlasting fire*, revealed with such solemn words by Jesus Christ in His Gospel.
 
@@ -183,31 +183,31 @@ The theologian Poet teaches in this canto that in vain would the wretches shut u
 
 While with his guide he is observing that frightful boiling, he is warned of the arrival of a new culprit; and turning round, he sees the grim visage of a black demon,
 
-Come running up along the crag
+> Come running up along the crag
 
 with such fierceness that he shudders at it and exclaims:
 
-Ah! how fierce was he in aspect!\
-And how bitter he seemed to me in gesture,\
-With his wings outspread and light upon his feet!\
-His shoulder, which was sharp and high,\
-A sinner loaded with both haunches,\
-And he held grasped the sinew of his feet.\
-From our bridge, he said: O Malebranche,\
-Behold one of the Elders of Santa Zita;\
-Thrust him under, for I return again\
-To that city, which is well supplied with them:\
-Every man there is a barrator, except Bonturo;\
-There out of "no" for money they make "yea."\
-Down there he hurled him, and along the hard crag\
-Turned back; and never was mastiff loosed\
-With such haste to pursue the thief.\
-He plunged down, and came back up doubled over;\
-But the demons, who had cover of the bridge,\
-Cried out: Here the Holy Face has no place!\
-Here one swims otherwise than in the Serchio!\
-Therefore, if you do not want some of our hooks,\
-Do not rise above the pitch.
+> Ah! how fierce was he in aspect!\
+> And how bitter he seemed to me in gesture,\
+> With his wings outspread and light upon his feet!\
+> His shoulder, which was sharp and high,\
+> A sinner loaded with both haunches,\
+> And he held grasped the sinew of his feet.\
+> From our bridge, he said: O Malebranche,\
+> Behold one of the Elders of Santa Zita;\
+> Thrust him under, for I return again\
+> To that city, which is well supplied with them:\
+> Every man there is a barrator, except Bonturo;\
+> There out of "no" for money they make "yea."\
+> Down there he hurled him, and along the hard crag\
+> Turned back; and never was mastiff loosed\
+> With such haste to pursue the thief.\
+> He plunged down, and came back up doubled over;\
+> But the demons, who had cover of the bridge,\
+> Cried out: Here the Holy Face has no place!\
+> Here one swims otherwise than in the Serchio!\
+> Therefore, if you do not want some of our hooks,\
+> Do not rise above the pitch.
 
 That in these verses there is an allusion to the integrity of Catholic doctrine, with respect to the manner in which the infernal punishments will endure, had already been noted by our Father Lombardi, by Cesari, and by others. And the reason is that the soul, crossing over from this world to the other with a will hostile to God, in that very act by which it passes over, eternalizes itself, and becomes a timeless point, immovable in itself. Hence the impossibility of any reprobation of the evil done, of any humiliation, of any prayer; and therefore the absolute impossibility that God should show it any mercy, which it immovably rejects and detests, and will reject and detest eternally. There remains therefore only that ray of compassion which, as we said in another place, necessarily accompanies His very inexorable justice toward the reprobate. Upon the true concept of eternity, not easy for everyone, depends the solution of quite a number of capital questions, which otherwise remain unintelligible. One of our Italian Saints, Saint Catherine of Genoa, expressed it with an acuteness of mind, and with such precision of philosophy and of theology at once, as to astonish one.
 

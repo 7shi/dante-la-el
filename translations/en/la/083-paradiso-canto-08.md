@@ -18,19 +18,19 @@ and because the heavens exert influence in diverse ways, when they exert influen
 
 In the second part, which begins there:
 
-Thence one made itself more; Indi fecesi l'un,
+> Thence one made itself more; Indi fecesi l'un,
 
 the author describes an illustrious, modern, and royal soul.
 
 In the third part, which begins there:
 
-Wherefore I said: I believe; Perch'io dissi: Io credo,
+> Wherefore I said: I believe; Perch'io dissi: Io credo,
 
 the author raises a question to the aforesaid soul, which that soul beautifully resolves.
 
 In the fourth part, which begins there:
 
-Now that which was to you; Or quel che te era,
+> Now that which was to you; Or quel che te era,
 
 that soul sets forth a general conclusion concerning the matter of the question explained.
 
@@ -177,9 +177,9 @@ Neither is man without society, nor society without man, whether on earth or in 
 
 To this truth our Poet alludes in this canto, asking:
 
-. . . now say, would it be worse\
-For man on earth, were he not a citizen?\
-Yes, I replied; and here I ask no reason.
+> . . . now say, would it be worse\
+> For man on earth, were he not a citizen?\
+> Yes, I replied; and here I ask no reason.
 
 And yet this natural constitution, made by God, of the humanity created by Him, so evident to the intellect of Alighieri, was with the utmost pride denied by those would-be philosophers by whom in the last century was prepared the most frightful of the revolutions that the world has seen, and in which it would have remained engulfed, had not divine Providence, to which all things are subject, arrested it in the hands of him who seized hold of it, and before whose valor in war all Europe bowed in astonishment. According to those proud men, man, born to live as a savage, had against nature been led to live in civil society!
 

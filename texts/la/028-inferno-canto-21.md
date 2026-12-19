@@ -514,24 +514,24 @@ Per aggerem sinistrum voltam dederunt, idest verterunt se: sed prius habebat qui
 
 Il presente canto ha una speciale relazione col terzo di questa prima parte della Divina Commedia, dove il Poeta ci mostrò la scritta che vide su la porta dell'abisso, entrato che fu con Virgilio per lo cammino alto e silvestro, che doveva tutto percorrere, udendo
 
-. . . . . . le disperate stride
+> . . . . . . le disperate stride
 
 e vedendo
 
-. . . gli antichi spiriti dolenti,\
-Che la seconda morte ciascun grida.
+> . . . gli antichi spiriti dolenti,\
+> Che la seconda morte ciascun grida.
 
 La scritta diceva:
 
-Per me si va nella città dolente:\
-Per me si va nell'eterno dolore:\
-Per me si va tra la perduta gente.\
-Giustizia mosse il mio alto Fattore:\
-Fecemi la divina Potestate\
-La somma Sapïenza e 'l primo Amore.\
-Dinanzi a me non fur cose create,\
-Se non eterne, ed io eterno duro:\
-Lasciate ogni speranza, voi che 'ntrate.
+> Per me si va nella città dolente:\
+> Per me si va nell'eterno dolore:\
+> Per me si va tra la perduta gente.\
+> Giustizia mosse il mio alto Fattore:\
+> Fecemi la divina Potestate\
+> La somma Sapïenza e 'l primo Amore.\
+> Dinanzi a me non fur cose create,\
+> Se non eterne, ed io eterno duro:\
+> Lasciate ogni speranza, voi che 'ntrate.
 
 È l'eternità dell'Inferno, l'*ignem aeternum*, con tanto solenni parole rivelato da Gesù Cristo nel suo Vangelo.
 
@@ -541,31 +541,31 @@ Il Poeta teologo insegna in questo canto, che invano la spererebbero (se pur pot
 
 Mentre col suo duca sta osservando quel bollimento spaventoso, viene avvertito dell'arrivo d'un nuovo reo; e voltosi, vede un ceffo di demonio nero,
 
-Correndo su per lo scoglio venire
+> Correndo su per lo scoglio venire
 
 con tanta fierezza, che ne raccapriccia ed esclama:
 
-Ahi! quant'era egli nell'aspetto fiero!\
-E quanto mi parea nell'atto acerbo,\
-Con l'ali aperte e sovr'il piè leggero!\
-L'omero suo, ch'era acuto e superbo,\
-Carcava un peccator con ambe l'anche,\
-Ed ei tenea de' piè ghermito il nerbo.\
-Del nostro ponte, disse: O Malebranche,\
-Ecco un degli Anzian di Santa Zita;\
-Mettetel sotto, ch'io torno per anche\
-A quella terra, che n'è ben fornita:\
-Ogni uom v'è barattier, fuor che Bonturo;\
-Del no per li danar vi si fa ita.\
-Laggiù il buttò, e per lo scoglio duro\
-Si volse; e mai non fu mastino sciolto\
-Con tanta fretta a seguitar lo furo.\
-Quei s'attuffò, e tornò su convolto;\
-Ma i demon, che del ponte avean coverchio,\
-Gridâr: Qui non ha luogo il Santo Volto!\
-Qui si nuota altrimenti che nel Serchio!\
-Però, se tu non vuoi de' nostri graffi,\
-Non far sovra la pegola soverchio.
+> Ahi! quant'era egli nell'aspetto fiero!\
+> E quanto mi parea nell'atto acerbo,\
+> Con l'ali aperte e sovr'il piè leggero!\
+> L'omero suo, ch'era acuto e superbo,\
+> Carcava un peccator con ambe l'anche,\
+> Ed ei tenea de' piè ghermito il nerbo.\
+> Del nostro ponte, disse: O Malebranche,\
+> Ecco un degli Anzian di Santa Zita;\
+> Mettetel sotto, ch'io torno per anche\
+> A quella terra, che n'è ben fornita:\
+> Ogni uom v'è barattier, fuor che Bonturo;\
+> Del no per li danar vi si fa ita.\
+> Laggiù il buttò, e per lo scoglio duro\
+> Si volse; e mai non fu mastino sciolto\
+> Con tanta fretta a seguitar lo furo.\
+> Quei s'attuffò, e tornò su convolto;\
+> Ma i demon, che del ponte avean coverchio,\
+> Gridâr: Qui non ha luogo il Santo Volto!\
+> Qui si nuota altrimenti che nel Serchio!\
+> Però, se tu non vuoi de' nostri graffi,\
+> Non far sovra la pegola soverchio.
 
 Che in questi versi si accenni all'integrezza della dottrina cattolica, rispetto al modo con cui dureranno le pene infernali, era stato già avvertito dal nostro Padre Lombardi, dal Cesari, e da altri. E la ragione è che l'anima, valicando da questo mondo all'altro con volontà ostile a Dio, in quell'atto stesso con cui trapassa, si eterna, e addiventa un punto senza tempo e in sè stesso irremovibile. Impossibilità quindi d'ogni riprovazione del mal fatto, d'ogni umiliazione, d'ogni preghiera; e pertanto assoluta impossibilità, che Dio le usi qualsiasi misericordia, che essa irremovibilmente rifiuta e detesta, e rifiuterà e detesterà eternamente. Resta dunque quel raggio soltanto di pietà, che, come dicemmo in altro luogo, necessariamente s'accompagna alla stessa sua inesorabile giustizia verso i riprovati. Dal vero concetto dell'eternità, non facile a tutti, dipende la soluzione di ben parecchie capitali quistioni,
 

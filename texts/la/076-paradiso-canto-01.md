@@ -34,19 +34,19 @@ Incipit tertia Cantica Dantis de Aldegheriis de Florentia, que dicitur Paradisus
 
 In secunda, que incipit ibi:
 
-Surgit, sive oritur, mortalibus; Sorge ai mortali,
+> Surgit, sive oritur, mortalibus; Sorge ai mortali,
 
 auctor ostendit, quomodo per opera[m] Beatricis fuit paratus et dispositus ad ascendendum in celum.
 
 In tertia parte, que incipit ibi:
 
-Si ego eram solus de me; Se io era solo di me,
+> Si ego eram solus de me; Se io era solo di me,
 
 auctor describit ascensum suum in celum cum sua magna admiratione.
 
 In quarta parte, que incipit ibi:
 
-Si ego fui de primo dubio; Se io fui del primo dubbio,
+> Si ego fui de primo dubio; Se io fui del primo dubbio,
 
 ostenditur quomodo omnia naturaliter tendunt in bonum finem et quomodo verax finis hominis est summa beatitudo eterna.
 
@@ -556,11 +556,11 @@ est naturalis ascensus, datus [a] purgatione et dispositione sua optima, nisi si
 
 Sceso il Poeta fino al centro dell'Inferno, e di laggiù salito a uscire nell'opposto emisferio del nostro globo, quivi prese l'alta montagna del Purgatorio, giunse in cima ad essa, e quivi gustato per poco l'Eden, dove
 
-. . . fu innocente l'umana radice,
+> . . . fu innocente l'umana radice,
 
 finalmente spiccò il volo per giugnere, di sfera in sfera, all'immenso centro, dove Dio a' suoi eletti si rivela in tutta la pienezza di quella gloria, della quale in questo universo dette loro appena un saggio,
 
-In una parte più, e meno altrove.
+> In una parte più, e meno altrove.
 
 Che cosa è ella cotesta gloria? Qui, più che altrove, si manifesta l'altezza, anzi la sublimità, del Cristianesimo ne'concepimenti universali, trascendenti e divini che ci somministra; supremo fra tutti quello del Paradiso, che si origina dal fondo della stessa essenza divina, quello cioè dell'immensa e beata cittadinanza, che quivi comporranno tutti gli spiriti predestinati, eternamente felici.
 
@@ -574,8 +574,8 @@ Questo rompersi de' cancelli dentro de' quali l'anima nostra è ora prigione, sa
 
 Finalmente, prima di chiudere, noteremo una sentenza che si agita con libera disputazione tra'teologi, e che Dante, come in molte altre sentenze capitali, intende nel senso della Scuola Francescana. L'aprirsi della mente umana alla visione beatifica sarà un fatto, per fermo, sostanzialmente divino, perchè, essendo anch'essa la mente, parte dell'universo, non può trascender sè stessa ad abbracciare il tutto. Pure, ammesso ciò, si disputa, se tal visione si opererà secondo la legge, che pare a molti essenziale all'umano pensiero, e che certamente è universale, cioè il ripiegamento del pensiero sopra sè stesso, affermando e quasi appropriandosi la cosa veduta col verbo interiore. Ai Tomisti sa d'impossibile, perchè il verbo umano, parte e finito, non può esprimere il tutto e l'infinito: a'seguaci invece del Serafico Dottore pare altrimenti, appoggiandosi essi sulla forza dell'amore, il quale, pur versandosi tutto nell'oggetto amato, ne vuole il possesso con atto vitale, e quindi l'afferma, con affermazione non interamente propria, ma sua e dell'ineffabile virtù divina. Il Poeta l'accenna nella terzina seguente:
 
-Nel ciel che più della sua luce prende\
-Fu'io, e vidi cose che *ridire*\
-Nè sa nè può qual di lassù discende.
+> Nel ciel che più della sua luce prende\
+> Fu'io, e vidi cose che *ridire*\
+> Nè sa nè può qual di lassù discende.
 
 Nella parola *ridire*, la quale importa *aver detto prima*, sta il concetto accennato della scuola di San Bonaventura.

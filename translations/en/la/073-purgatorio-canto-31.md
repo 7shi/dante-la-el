@@ -16,17 +16,17 @@ In the thirty-first canto, which begins: *And you who are beyond the sacred stre
 
 In the second part, which begins there:
 
-Always to the end that you may bear less shame; Tuttavia perchè men vergogna porte,
+> Always to the end that you may bear less shame; Tuttavia perchè men vergogna porte,
 
 it is argued against Dante, and it is proved that no reason, no cause, ought to have made him err so shamefully. In the third part, which begins there:
 
-And as soon as my face stretched itself forth; Et come la mia faccia se distese,
+> And as soon as my face stretched itself forth; Et come la mia faccia se distese,
 
 he shows how he was washed and offered to the aforesaid ladies and committed to them.
 
 In the fourth, which begins:
 
-Thus singing they began, and afterward; Così cantando cominciar, e poi,
+> Thus singing they began, and afterward; Così cantando cominciar, e poi,
 
 the author shows how he attained to the perfect knowledge of Beatrice.
 
@@ -183,25 +183,25 @@ This great insistence that the Poet places upon the concept of confession shows 
 
 The tercets that express this doctrine are so beautiful that we cannot refrain from repeating them. It is Beatrice who speaks to Dante.
 
-O thou, who art beyond the sacred river,\
-Turning her speech to me by the point,\
-Which even by the edge had seemed sharp to me,\
-She began again, continuing without delay,\
-Say, say, if this is true; to so great an accusation\
-Thy confession must needs be joined.\
-My power was so confounded,\
-That the voice stirred, and was extinguished before\
-It was set free from its organs.\
-A little while she bore with it; then said: What thinkest thou?\
-Answer me; for the sad memories\
-In thee are not yet destroyed by the waters.\
-. . . . . . . . . . . . . . . .\
-The nettle of repentance so stung me there,\
-That of all other things, whichever turned me\
-Most to its love, became most hateful to me.\
-So great *recognition* gnawed my heart,\
-That I fell vanquished; and what I then became,\
-She knows who furnished me the cause.
+> O thou, who art beyond the sacred river,\
+> Turning her speech to me by the point,\
+> Which even by the edge had seemed sharp to me,\
+> She began again, continuing without delay,\
+> Say, say, if this is true; to so great an accusation\
+> Thy confession must needs be joined.\
+> My power was so confounded,\
+> That the voice stirred, and was extinguished before\
+> It was set free from its organs.\
+> A little while she bore with it; then said: What thinkest thou?\
+> Answer me; for the sad memories\
+> In thee are not yet destroyed by the waters.\
+> . . . . . . . . . . . . . . . .\
+> The nettle of repentance so stung me there,\
+> That of all other things, whichever turned me\
+> Most to its love, became most hateful to me.\
+> So great *recognition* gnawed my heart,\
+> That I fell vanquished; and what I then became,\
+> She knows who furnished me the cause.
 
 Then Beatrice plunges him into the sacred river, and afterward delivers him to four of her handmaids, by whom he is led to three others, who initiate him into the vision of the eternal order.
 

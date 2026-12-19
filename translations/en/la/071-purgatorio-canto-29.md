@@ -14,17 +14,17 @@ In the twenty-ninth canto, which begins: *Singing* like *an enamored lady*, the 
 
 In the second part, which begins there:
 
-While I was going among so many first-fruits; Mentre io m'andava tra tante primitie,
+> While I was going among so many first-fruits; Mentre io m'andava tra tante primitie,
 
 are described the wondrous standards that follow those lights.
 
 In the third part, which begins there:
 
-The lady cried out to me; La donna me sgridò,
+> The lady cried out to me; La donna me sgridò,
 
 the army with its princes is described in general. In the fourth part, which begins:
 
-The space within the four of them; Lo spatio dentro a lor quatro,
+> The space within the four of them; Lo spatio dentro a lor quatro,
 
 is described the triumphal chariot and He who draws that aforesaid chariot.
 
@@ -177,9 +177,9 @@ And when the chariot was over against me, a thunderclap was heard, and to those 
 
 Having entered into his earthly Paradise, the Poet lights upon marvels that ravish him out of himself. A flashing of most vivid light, which does not pass away, but remains, and as it endures grows at every instant in splendor. A sweet melody that runs through the luminous air, a melody of Paradise. Then people clad in white, and little flames that color the sky variously and most charmingly; and afterward, before, around, and behind a triumphal chariot, drawn by a Griffin, the whole celestial Paradise; in short, a triumph such that
 
-Not only would Rome with a chariot so fair\
-Have gladdened Africanus, or indeed Augustus,\
-But that of the Sun would be poor beside it.
+> Not only would Rome with a chariot so fair\
+> Have gladdened Africanus, or indeed Augustus,\
+> But that of the Sun would be poor beside it.
 
 Splendid, without doubt, is the conception of this triumphal chariot, in which the Poet summed up the essence of the Church; yet certainly not in the particulars whereby he shadowed it forth, because they are not drawn from reality, and therefore lack the essential condition of the beautiful, which is life. There make up for this, however, in part, the enchantment of the sculptural style and the loftiness of the things that are shadowed forth, and that draw thought to themselves. For if the sublime conception is impoverished by the minute symbolism that poetically portrays it (and the more impoverished, the more sublime is the thing signified), the entire Church—militant, suffering, and triumphant—which files before the Poet in all its divine fullness, is in itself a stupendous vision; and all the more stupendous, if it be considered as a preparation for the descent of Beatrice, divine wisdom, amid clouds of flowers, for whom the Church itself is a throne: because truly in the intellectual light, full of love, which is the radiance of the divine Word, made man and glorified, lies the final end of every thing, the bond that unites matter to spirit, nature to grace, heaven to earth, man to God, time to eternity.
 

@@ -28,19 +28,19 @@ In quartodecimo capitulo, quod incipit: *Quis est iste, qui nostrum montem circu
 
 *Quis est iste qui nostrum montem*. *Chi è costui ch'el nostro monte cerchia*? istud est capitulum decimumquartum huius Purgatorii, in quo auctor prosequitur materiam purgationis invidie, ponendo aliquos spiritus modernos, qui fuerunt valde invidi; et dividitur in quatuor partes quantum ad substantiam. In quarum prima introducit duos spiritus modernos, loquentes de conditionibus ipsius auctoris. In secunda, que incipit:
 
-Et ego per medium Tuscie; Ed io per mezza Tuschana,
+> Et ego per medium Tuscie; Ed io per mezza Tuschana,
 
 auctor facit unam disgressionem, in qua describit vallem fluvii Arni a suis habitatoribus.
 
 In tertia parte, que incipit ibi:
 
-Dictum unius et alterius visio; Lo dir dell'una e dell'altra la vista,
+> Dictum unius et alterius visio; Lo dir dell'una e dell'altra la vista,
 
 auctor describit provintiam Romandiole in generali et in speciali ab habitatoribus suis.
 
 In quarta parte, que incipit ibi:
 
-Postquam fuimus facti soli; Poi fummo fatti soli,
+> Postquam fuimus facti soli; Poi fummo fatti soli,
 
 auctor, rediens ad principalem materiam invidie, ostendit frenum, quo refrenari debet et potest vitium invidie. Primo ergo auctor continuat dicta dicendis, dicens verba, que dicebat dominus Guido de[l] Duca de Bertenorio, scilicet hec: Quis est iste, qui nostrum montem circuit, idest circumeundo perambulat, priusquam mors dederit sibi volum, idest volatum (idest, antequam sit mortuus; quia quando anima recedit a corpore per mortem, vadit tam velociter quo eam divina iustitia destinat, quod dicitur volare), et aperit oculos ad suam vogliam, idest voluntatem, et cooperit: quod non possumus facere nos, qui sumus invidi; nam auctor [de] se dicit quod fuit parum invidus.
 
@@ -564,13 +564,13 @@ Vocat vos celum et circum vos se circuit, monstrando vobis suas pulchritudines e
 
 Chiudono il trattato dell'invidia, datoci in quattro canti dal Poeta, sfoghi d'ira e di amarezza contro le divisioni, che ridussero l'Italia come una nave in gran tempesta; divisioni e gare, per le quali le illustri sue Repubbliche addivennero come covi di porci, di botoli, di lupi, di volpi ed altri simiglianti animali; vano ogni freno, o richiamo, a tornarle a sè stesse. Ma dato sfogo all'anima sua tanto ulcerata, egli, nella carità di patria di cui divampava, addita a' suoi connazionali da dove il mal proceda; e poi con una terzina, degna, scriveva il Tommaseo, di Virgilio e del cielo, fa prova d'innalzare il loro animo dove sta il bene verace, non soggetto a divisioni e ad invidie, pel quale fummo creati, e che, da ciascuno e da tutti un dì posseduto, tutti e ciascuno renderà pienamente felici.
 
-Ma voi prendete l'esca, sì che l'amo\
-Dell'antico Avversario a sè vi tira;\
-E però poco val freno, o richiamo.\
-Chiamavi'l cielo e 'ntorno vi si gira,\
-Mostrandovi le sue bellezze eterne;\
-E l'occhio vostro pure a terra mira:\
-Onde vi batte chi tutto discerne.
+> Ma voi prendete l'esca, sì che l'amo\
+> Dell'antico Avversario a sè vi tira;\
+> E però poco val freno, o richiamo.\
+> Chiamavi'l cielo e 'ntorno vi si gira,\
+> Mostrandovi le sue bellezze eterne;\
+> E l'occhio vostro pure a terra mira:\
+> Onde vi batte chi tutto discerne.
 
 Insomma, dice il Poeta: « Sursum corda »: non è quaggiù dove possiate trovar la felicità, a cui tanto aspirate; non è quaggiù dove siete bersaglio di continue e violente passioni, e dove nessun de' beni creati, nè tutti insieme, possono essere veramente comuni e partecipabili; imperocchè essi mancano della vera universalità, e inoltre debbono essere, spartiti tra molti: il che ne accresce la diminuzione. Solo Iddio, unità infinita, e società perfetta in tre persone; il quale ci creò, perchè ciascuno e tutti interamente lo possedessimo, e che non soltanto non si diminuerà per essere da noi posseduto, anzi quanti più saremo a possederlo, tanto maggiormente si amplierà; Dio solo, è il sommo bene, in cui tutti e ciascuno, uniti in vera società, goderemo eternamente beati.
 
@@ -580,8 +580,8 @@ Ciò, a dir vero, sarebbe stato, benchè non pienamente, anche quaggiù, se l'ar
 
 Tanto, in modo pauroso, avvenne in Italia al tempo di Dante, quando quelle sì fiorenti e felici Repubbliche si tramutarono come in covi di belve feroci. Egli allora non vide altro rimedio che il richiamar le menti al cielo, piangendo che l'umanità per le ombre di quaggiù dimenticasse quell'unità suprema, che è l'archetipo, l'espressione e l'origine intellettuale e reale d'ogni bene, la sola che potrà far pago il nostro cuore: il quale vuole insieme possesso e libertà, comunanza e particolarità, singolarità ed universalità, pluralità ed unità; il che in modo perfetto sarà unicamente in Dio, tutto di ciascuno, e tutto di tutti, interamente posseduto, e tutto da tutte e da ciascuna delle cose di quaggiù bensì significato, ma solo come da simboli, da vestigi, da ombre appena della sua realtà infinita. Chi vi badi, era questa l'unica considerazione, che poteva richiamar l'Italia a sè stessa, cioè a quell'ordinamento di virtù, da essa perduto, che solo può dare alle nazioni grandezza e potenza vera, per cui, ciascuna e tutte, conseguano il fine lor prefisso dal Creatore. Deh! cessate, e porgete ascolto al cielo, che
 
-. . . . intorno vi si gira\
-Mostrandovi le sue bellezze eterne.
+> . . . . intorno vi si gira\
+> Mostrandovi le sue bellezze eterne.
 
 Or non sentite che vi percuote, perchè l'avete posto in dimenticanza? Oh! se l'Italia anch'oggi porgesse ascolto all'amoroso grido del suo Poeta immortale!
 

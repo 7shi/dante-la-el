@@ -36,21 +36,21 @@ In isto capitulo vicesimonono, quod incipit: *Multa gens et diverse plage*, auct
 
 In secunda, que incipit ibi:
 
-Cosi parlammo insino; Sic loquuti fuimus usque ad locum primum,
+> Cosi parlammo insino; Sic loquuti fuimus usque ad locum primum,
 
 tractatur de pena falsorum alchimistarum.
 
 In tertia, que incipit ibi:
 
-Qual sopra il ventre:
+> Qual sopra il ventre:
 
-Quidam supra ventrem,
+> Quidam supra ventrem,
 
 tractat de pena alchimistarum in duobus spiritibus modernis, magnis alchimistis.
 
 In quarta, que incipit ibi:
 
-Ed io disse al Poeta; Et ego dixi Poete,
+> Ed io disse al Poeta; Et ego dixi Poete,
 
 auctor facit unam exclamationem et irrisionem gentis senensis.
 
@@ -506,42 +506,42 @@ In questa decima bolgia trova puniti l'Alighieri i falsificatori d'ogni genere, 
 
 Arrivato il Poeta ad essi, gl'interroga come segue:
 
-Se la vostra memoria non s'imbòli\
-Nel primo mondo dalle umane menti,\
-Ma s'ella viva sotto molti soli;\
-Diteci chi vo'siete e di che genti;\
-La vostra sconcia e fastidiosa pena\
-Di palesarvi a me non vi spaventi.
+> Se la vostra memoria non s'imbòli\
+> Nel primo mondo dalle umane menti,\
+> Ma s'ella viva sotto molti soli;\
+> Diteci chi vo'siete e di che genti;\
+> La vostra sconcia e fastidiosa pena\
+> Di palesarvi a me non vi spaventi.
 
 Gli risponde Griffolino:
 
-Io fui d'Arezzo. . . . . . . . . .\
-. . . . . . . nell'ultima bolgia delle diece\
-Me, per alchimia che nel mondo usai,\
-Dannò Minós, a cui fallir non lece.
+> Io fui d'Arezzo. . . . . . . . . .\
+> . . . . . . . nell'ultima bolgia delle diece\
+> Me, per alchimia che nel mondo usai,\
+> Dannò Minós, a cui fallir non lece.
 
 E Capocchio:
 
-. . . . . . . aguzza ver me l'occhio\
-Sì che la faccia mia ben ti risponda:\
-Sì vedrai ch'io son l'ombra di Capocchio,\
-Che falsai li metalli per l'alchimia:\
-E ten dee ricordar, se ben t'adocchio,\
-Com'i'fui di natura buona scimia.
+> . . . . . . . aguzza ver me l'occhio\
+> Sì che la faccia mia ben ti risponda:\
+> Sì vedrai ch'io son l'ombra di Capocchio,\
+> Che falsai li metalli per l'alchimia:\
+> E ten dee ricordar, se ben t'adocchio,\
+> Com'i'fui di natura buona scimia.
 
 Perchè questa punizione agli alchimisti? Chè, insomma, l'alchimia fu l'occasione, per cui l'umano ingegno si addentrò ne' secreti delle varie composizioni de'corpi, arrivando a poco a poco a maravigliose scoperte, le quali da ultimo, col Lavoisier, ci dettero la nobilissima scienza della chimica odierna; scienza senza dubbio destinata a produrre sorprendenti trasformazioni, per le quali l'uomo acquisterà, secondo che Dio, creandolo a sua immagine e somiglianza, gl'ingiungeva, la piena dominazione e signoria della terra e della natura universa.
 
 E rispondiamo che l'Alighieri non condannò già l'alchimia come osservazione della natura, sì soltanto gli alchimisti falsarii, scimmie della potenza e sapienza di Dio, i quali si proponevano intenti d'impossibile attuazione. Il che era stato già notato dall'Anonimo, il quale recava un testo della Somma di San Tommaso, avvalorato dall'autorità di Sant'Agostino, e dimostrava che l'umano ingegno, per istinto, e meglio per tradizione di fatti sparsi, ad ardite induzioni collegati, potè presentire e presentì quel che la scienza e l'arte arriverebbero a trovare: nè già adulterando alcuni corpi per far credere di averne creati altri; ma veramente penetrando nell'opera divina fin dove Dio stabilì che l'uomo possa arrivare, affinchè cresca ogni dì più nell'ammirazione di lui e nel suo amore. L'alchimia, condannata dall'Alighieri, venne da lui maravigliosamente espressa con le parole messe in bocca a Capocchio:
 
-Sì vedrai ch'io son l'ombra di Capocchio,\
-Che falsai li metalli per alchimia:\
-E ten dee ricordar, se ben t'adocchio,\
-Com'i'fui di natura buona scimia.
+> Sì vedrai ch'io son l'ombra di Capocchio,\
+> Che falsai li metalli per alchimia:\
+> E ten dee ricordar, se ben t'adocchio,\
+> Com'i'fui di natura buona scimia.
 
 Di fatti l'alchimia, oltre di avere avuto a principal movente la sfrenata cupidigia dell'oro, vantavasi di poter fare quello che alla sola potenza creatrice è possibile, e, ad ingannare gli incauti, s'avvolgeva in ogni genere di superstizioni, non abborrendo dall'invocazione de'demoni. L'immortal Poeta non poteva ignorare la dottrina delle scuole di que'dì, e in particolare i maravigliosi scritti, che allora appunto (1286, 1287, 1290) aveva pubblicato su questo, come su molti altri rilevantissimi argomenti, il celebre Filosofo, Teologo e Beato Martire di Cristo, Raimondo Lullo, dell'Ordine de'Minori, messo ultimamente da un Teologo del Belgio, nientemeno che fra'semieretici! Le cui conclusioni su l'alchimia si riassumono ne'paragrafi seguenti: « Utrum alchimia sit in re, vel in ratione tantum? » E risponde: « Quod nullus artifex potest aliud animal transferre in aliud, vel aliam plantam in aliam: similiter nec alchymista potest transmutare aliam speciem metalli in aliam... et ideo patet, quod alchymia non sit in veritate rei... Secus autem est in operatione alchimystae, conantis argentum transubstantiare in aurum; quia in specie argenti numquam in habitu et potentia fuit species auri (*Quest. vegetat. et elementat*. q. CLXVI). » E altrove: « Utrum ars possit meliorare operationes naturae, vel facere aliquod melius quam natura? » E la risposta è: « Ars proprie non potest meliorare operationem naturae, neque facere aliquid melius quam natura (*Liber super quaestiones magistri Thomae Attrebatensis*, q. XXVIII). » E, per non essere infiniti, nel suo *Libro felix, o Maravillas del orbe*, scriveva: « En la transmutacion de un metal en otro, conviene haber transmutacion substancial y accidental: esto es que la forma y la materia se transmuden en todos sus accidentes; y tal operacion no se puede hacer artificialmente, pues la naturaleza ha menester todo su poder. »
 
 L'Alighieri trovò coteste scimmie dell'opera divina, in un continuo e straziante tremolio di tutta la persona:
 
-E tremando ciascuno a me si volse.
+> E tremando ciascuno a me si volse.
 
 Adattatissima pena, che appunto fa lor sentire tutta la cruda violenza dell'esser quivi eternamente sottratti a quelle leggi di natura, dalle quali con le loro arti volevano sottrarsi quassù, come se potessero stare a fronte dell'Onnipotente.

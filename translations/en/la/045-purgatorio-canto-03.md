@@ -162,21 +162,21 @@ A solemn lesson the Poet gives here to anyone who, unwilling to recognize the li
 
 Feigning that he wishes to learn from his guide how the airy bodies with which the spirits there were clothed cast no shadow, and at the same time suffered torments, both heats and frosts, he receives this reply:
 
-... if before me nothing casts a shadow,\
-Marvel not, more than at the heavens,\
-Of which the one obstructs no ray from the other.\
-To suffer torments, both heats and frosts,\
-The Power disposes bodies such as these,\
-Which wills not that how It works be unveiled to us.\
-Mad is he who hopes that our reason\
-Can traverse the infinite way\
-Held by one Substance in three Persons.\
-Rest content, O human race, with the *quia*:\
-For, had you been able to see all,\
-There had been no need for Mary to give birth;\
-And you have seen desiring without fruit\
-Such men, whose desire would have been quieted,\
-Which eternally is given them for mourning.
+> ... if before me nothing casts a shadow,\
+> Marvel not, more than at the heavens,\
+> Of which the one obstructs no ray from the other.\
+> To suffer torments, both heats and frosts,\
+> The Power disposes bodies such as these,\
+> Which wills not that how It works be unveiled to us.\
+> Mad is he who hopes that our reason\
+> Can traverse the infinite way\
+> Held by one Substance in three Persons.\
+> Rest content, O human race, with the *quia*:\
+> For, had you been able to see all,\
+> There had been no need for Mary to give birth;\
+> And you have seen desiring without fruit\
+> Such men, whose desire would have been quieted,\
+> Which eternally is given them for mourning.
 
 “A stupendous lesson on a point (says a recent Commentator) that drives so many into heretical depravity through the intemperance of wanting to know too much!” (Lubin, *Comedy*, etc., *Expounded and Commented*, Part II, ch. XIX). Today we have grown extraordinarily proud within ourselves over the broad advances made, especially in the natural sciences! And yet, to what do those advances amount, that we should lift ourselves up in so great pride against Him who created the possibility of them and gave us the power to attain them? “When in the evening, for instance (I quote the words of a vast and profound Catholic intellect), we gaze upon this sparkling azure vault of heaven, the heart grows serene, becomes more nimble, feels new loves, and feels more accompanied; yet the intellect remains bewildered and does not understand the why of those splendors, and of those movements, and of those assemblies which they hold among themselves, and of those signals which they seem to send to one another, or to us who do not understand them. And if the intellect has some knowledge of astronomy, and awakens and begins to ponder the enormous greatness of those heaps of burning matter that appear to us as a point, and the enormous distance of the ones from the others, and their tireless flight, and the force that overtakes them at every moment at whatever distance and compels them to return to their path; that first wonder ends, and another begins, which is still a sign of ignorance, and we ask ourselves: Why so many masses of so much matter? why so many conflagrations? why so many courses? why so many intervals? to what end? whom do they serve? If by means of calculation we learn to count how many steps precisely the stars have taken thus far, and how many they will take in the future, and in how many minutes of time, and in what direction; and if also by means of spectral light we learn to weigh in what proportion hydrogen is found in each of them mixed with iron or with gold or flint or some other body; yet we do not know their moral destination and the relation they have with creatures capable of good and evil; admirable without a doubt is our science, yet halved, external, disconnected, insufficient.” (Fornari, *Life of Jesus Christ*, vol. II).
 

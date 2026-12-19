@@ -162,91 +162,91 @@ Truly great souls reveal themselves not only in conceiving great things and in p
 
 In such souls the idea of God reigns supremely, and therefore great are always their conceptions, and like the wave of a river that passes and vanishes away is whatever happens here below; of which not even the relative value appears, unless it be considered in connection with the supreme end of creation, which can be none other than the full triumph in it of the glory of Him who made it. One of such souls was Alighieri: and thus he, in this his immortal Canticle, describes the universe come to its term, that is, to the transformation in which it must be made eternal. Hence the nothingness that he sees and feels in all that forms the present life; and the raptures, the ecstasies, the light, the laughter, the exultations, the true life, that transhumanize him in heaven. Let us hear his word.
 
-All things of yours have their death\
-Even as you; but it is hidden in some,\
-That endure long, and lives are short.\
-. . . . . . . . . . . . . .\
-O petty nobility of blood of ours,\
-If you make people glory in you\
-Here below, where our affection languishes,\
-A wondrous thing, etc.\
-. . . . . . . . . . . . . . .\
-Well are you a mantle that quickly shrinks,\
-So that, if one does not add to it from day to day,\
-Time goes round about with the shears.\
-. . . . . . . . . . . . . . .\
-O proud Christians, wretched, weary,\
-Who, infirm in the sight of the mind,\
-Put your trust in backward steps;\
-Do you not perceive that we are worms,\
-Born to form the angelic butterfly,\
-That flies to justice without screens?\
-Wherefore does your mind float aloft?\
-You are as insects in defect,\
-Even as a worm in which formation fails,\
-. . . . . . . . . . . . . . .\
-O human race, born to fly upward,\
-Why at a little wind do you thus fall?\
-. . . . . . . . . . . . .\
-O senseless care of mortals,\
-How defective are those syllogisms\
-That make you beat your wings downward!\
-One after laws, and one after aphorisms\
-Went his way, and one following the priesthood,\
-And one to reign by force or by sophisms;\
-And one in robbery, and one in civil business,\
-One, wrapped in the delight of the flesh,\
-Toiled, and one gave himself to idleness.
+> All things of yours have their death\
+> Even as you; but it is hidden in some,\
+> That endure long, and lives are short.\
+> . . . . . . . . . . . . . .\
+> O petty nobility of blood of ours,\
+> If you make people glory in you\
+> Here below, where our affection languishes,\
+> A wondrous thing, etc.\
+> . . . . . . . . . . . . . . .\
+> Well are you a mantle that quickly shrinks,\
+> So that, if one does not add to it from day to day,\
+> Time goes round about with the shears.\
+> . . . . . . . . . . . . . . .\
+> O proud Christians, wretched, weary,\
+> Who, infirm in the sight of the mind,\
+> Put your trust in backward steps;\
+> Do you not perceive that we are worms,\
+> Born to form the angelic butterfly,\
+> That flies to justice without screens?\
+> Wherefore does your mind float aloft?\
+> You are as insects in defect,\
+> Even as a worm in which formation fails,\
+> . . . . . . . . . . . . . . .\
+> O human race, born to fly upward,\
+> Why at a little wind do you thus fall?\
+> . . . . . . . . . . . . .\
+> O senseless care of mortals,\
+> How defective are those syllogisms\
+> That make you beat your wings downward!\
+> One after laws, and one after aphorisms\
+> Went his way, and one following the priesthood,\
+> And one to reign by force or by sophisms;\
+> And one in robbery, and one in civil business,\
+> One, wrapped in the delight of the flesh,\
+> Toiled, and one gave himself to idleness.
 
 But thus far, at bottom, he would not differ from Goethe's Faust; and stopping here, he would show a thoroughly corrupted intellect, unless we wish to say that the whole power of intelligence is enclosed in a vivid and disordered imagination, to which violent contrasts, dissolutions, and nothingness are a satisfaction. The intellect is a lofty, serene, divine vigor, which ranges above the stormy surging of this low tide, and directs its point where all that is real shall have fulfillment and peace. And up there the Poet fixes himself and feels blessed thereby.
 
 Let us choose among all the following passage. He is in the Sun, where, having heard from Thomas Aquinas many fair and important things, he brings it about that at Beatrice's invitation another of those blessed spirits enlightens him concerning the transhumanization that awaits us in heaven.
 
-This man has need (and does not tell you\
-Either with his voice, or yet in thought)\
-To go to the root of another truth.\
-Tell him whether the light wherewith your substance\
-Is enflowered will remain with you\
-Eternally, even as it is now:\
-And if it remains, tell how, after\
-You shall be made visible again,\
-It will be possible that it hurt not your sight.\
-As, urged and drawn by greater gladness,\
-At times those who go in a wheel\
-Raise their voice and gladden their gestures;\
-So at the prompt and devout prayer,\
-The holy circles showed new joy\
-In their wheeling and in the wondrous note.\
-Whoso laments because here one dies\
-To live up there, has not seen there\
-The refreshment of the eternal rain.\
-. . . . . . . . . . . . .\
-And I heard, within the most divine light\
-Of the lesser circle, a modest voice,\
-(Perhaps such as was the Angel's to Mary)\
-Answer: As long as the feast\
-Of Paradise shall be, so long our love\
-Will radiate around itself such a vesture.\
-Its brightness follows the ardor,\
-The ardor the vision: and that is as great\
-As it has of grace above its own worth.\
-When the glorious and holy flesh\
-Shall be put on again, our person\
-Will be more pleasing, for being all complete:\
-Wherefore what the Supreme Good gives us\
-Of gratuitous light will be increased,\
-Light that conditions us to see Him:\
-Whence the vision must needs increase,\
-Increase the ardor that is kindled from it,\
-Increase the ray that comes from it.\
-But even as a coal that gives forth flame,\
-And by its living whiteness surpasses it,\
-So that its own appearance is defended;\
-So this effulgence, which already circles us,\
-Will be surpassed in appearance by the flesh\
-Which all day long the earth covers over.\
-Nor will so great a light be able to weary us;\
-For the organs of the body will be strong\
-For everything that can delight us.
+> This man has need (and does not tell you\
+> Either with his voice, or yet in thought)\
+> To go to the root of another truth.\
+> Tell him whether the light wherewith your substance\
+> Is enflowered will remain with you\
+> Eternally, even as it is now:\
+> And if it remains, tell how, after\
+> You shall be made visible again,\
+> It will be possible that it hurt not your sight.\
+> As, urged and drawn by greater gladness,\
+> At times those who go in a wheel\
+> Raise their voice and gladden their gestures;\
+> So at the prompt and devout prayer,\
+> The holy circles showed new joy\
+> In their wheeling and in the wondrous note.\
+> Whoso laments because here one dies\
+> To live up there, has not seen there\
+> The refreshment of the eternal rain.\
+> . . . . . . . . . . . . .\
+> And I heard, within the most divine light\
+> Of the lesser circle, a modest voice,\
+> (Perhaps such as was the Angel's to Mary)\
+> Answer: As long as the feast\
+> Of Paradise shall be, so long our love\
+> Will radiate around itself such a vesture.\
+> Its brightness follows the ardor,\
+> The ardor the vision: and that is as great\
+> As it has of grace above its own worth.\
+> When the glorious and holy flesh\
+> Shall be put on again, our person\
+> Will be more pleasing, for being all complete:\
+> Wherefore what the Supreme Good gives us\
+> Of gratuitous light will be increased,\
+> Light that conditions us to see Him:\
+> Whence the vision must needs increase,\
+> Increase the ardor that is kindled from it,\
+> Increase the ray that comes from it.\
+> But even as a coal that gives forth flame,\
+> And by its living whiteness surpasses it,\
+> So that its own appearance is defended;\
+> So this effulgence, which already circles us,\
+> Will be surpassed in appearance by the flesh\
+> Which all day long the earth covers over.\
+> Nor will so great a light be able to weary us;\
+> For the organs of the body will be strong\
+> For everything that can delight us.
 
 The conclusion is that truly great souls are first and above all religious, and that in the light of revealed truths they find the fulfillment of their intelligence: and on the contrary, aversion to God and to whatever concerns His Religion is a sign of narrow and petty souls. And this corresponds to what Bacon of Verulam had already said; namely, that while great and strong studies lead to faith, narrow and slight ones draw away from it.

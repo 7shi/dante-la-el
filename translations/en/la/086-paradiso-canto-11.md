@@ -150,27 +150,27 @@ At first we see it shine forth with all its purest and transcendental light to t
 
 But this new society was not pure spirit, rather spirit and body, though regenerated in Christ; and therefore in Him, after the breath of life that it had received from Him, it was also bound to find everything necessary to advance little by little to its full perfection. And behold then Saint Benedict, by whom the monk was substituted for the hermit—that is, the man who lives not solely for himself, but also for the society of which he is a part and who cooperates in its destinies according to the ordinance of the Creator. And his institution was perennial, because it corresponded to a state of the new Christian society which would endure until the end. The great Archimandrite alludes to his work to the Poet with the following verses from the twenty-second canto:
 
-That mount, upon whose slope Casino lies,\
-Was frequented of old upon its summit\
-By the folk deceived and ill-disposed.\
-And I am he who first bore up thither\
-The name of Him who brought to earth\
-The truth that lifts us up so high;\
-And so great grace shone down upon me\
-That I drew back the surrounding towns\
-From the impious worship that seduced the world.\
-These other fires were all contemplative\
-Men, kindled with that warmth\
-Which brings forth the holy flowers and fruits.\
-Here is Maccarius, here is Romoaldus;\
-Here are my Friars, who within the cloisters\
-Stayed their feet, and kept their heart steadfast.
+> That mount, upon whose slope Casino lies,\
+> Was frequented of old upon its summit\
+> By the folk deceived and ill-disposed.\
+> And I am he who first bore up thither\
+> The name of Him who brought to earth\
+> The truth that lifts us up so high;\
+> And so great grace shone down upon me\
+> That I drew back the surrounding towns\
+> From the impious worship that seduced the world.\
+> These other fires were all contemplative\
+> Men, kindled with that warmth\
+> Which brings forth the holy flowers and fruits.\
+> Here is Maccarius, here is Romoaldus;\
+> Here are my Friars, who within the cloisters\
+> Stayed their feet, and kept their heart steadfast.
 
 But that was not enough. The new Christian society having been thus constituted, it had to establish itself so firmly in its new order, perfecting itself better every day, that it would never again fail. And then were born the Friaries, in the concept of spiritual fraternity, through which those words of Christ might be verified: "One is your Father who is in heaven, and you all here below are so many brothers, who must strive to become perfect even as He is perfect." (Matt. 5.) And this was obtained through the two great Orders of Francis and of Dominic. Living faith, active and powerful love, detachment—not from men, who are our brothers, but from all that here below is illusion, from all that is transitory and purely earthly—and ordered discipline of the whole society to attain its twofold end, earthly and heavenly, the latter the fulfillment of the former: this was the sublime concept that inspired the twofold creation—twofold, yet so one in two that the one cannot be separated from the other, just as the two chief and substantial faculties of the human spirit to which they correspond, namely intellect and will, can never be separated. And therefore
 
-. . . . . . . . . . . . . . . . . of both\
-One speaks in praising either, whichever a man takes,\
-Because to one end were their works.
+> . . . . . . . . . . . . . . . . . of both\
+> One speaks in praising either, whichever a man takes,\
+> Because to one end were their works.
 
 One might say: well then, after those, were there no other manifestations of the divine ideality of Christ in Christian society, nor will there be any hereafter? And we answer that there were, and there will be yet others. There were such; as the conceptions and corresponding institutions for the redemption of slaves, for the care of the sick, for the instruction of children and youths; we mean the institutions of the Brothers of Mercy, of the sons of Saint Ignatius, of Saint Joseph Calasanz, of Saint John of God, of Saint Jerome Emiliani, of Saint Philip Neri, down to Cottolengo and Father Ludovico da Casoria: yet whoever considers them will see that they were only partial outpourings of the divine power already manifested in those of Benedict, of Dominic, and of Francis; no longer Orders properly so called, but only Congregations to discipline the secular clergy in the active and holy life that is required for its ministry. Nor can that supreme and infinite ideality fail for the future.
 

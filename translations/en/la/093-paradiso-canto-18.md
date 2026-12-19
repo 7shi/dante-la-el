@@ -147,9 +147,9 @@ Well may you say (behold an excuse which is the greatest accusation): I have my 
 
 Christian poetry has turned upside down, or, let us say better, set upright, things and ideas; for, instead of using sensible images to shadow forth spiritual ones, with a bold, yet happy, flight, not rarely it takes the spiritual order as the type and exemplar, as it truly is, of the world of the senses. In short, rather than passing from the sign to the thing signified, it passes from the latter to the former. Most singular is, for example, Dante's explaining the image of the greater or lesser rising of the blessed sparks in the heaven of Mars by the vigor of virtue that ascends on high along an indefinite path; and it is a rare beauty, wrote Tommaseo, and an altogether Christian simile, which is worth ten of Homer's.
 
-And as, through feeling greater delight,\
-In doing well, a man from day to day\
-Perceives that his own virtue is advancing.
+> And as, through feeling greater delight,\
+> In doing well, a man from day to day\
+> Perceives that his own virtue is advancing.
 
 Nor could any other, in truth, except Christianity bring to light the hidden treasures of the human spirit, made so powerful that it can (a most wonderful thing) not only discern through the veil of appearances the intelligible reality that is enclosed within them, but employs that very intelligible reality, shining with its own light, for the explanation and understanding of sensible facts, which without it are nothing. The effect of this marvelous revolution has been felt and is felt today more vividly than ever in confidence in the future, and in hope, the divine wing of the soul, which could never again be made to droop in the human race, and which was altogether lacking to Paganism.
 

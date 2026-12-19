@@ -560,20 +560,20 @@ In questo il Poeta, più forse che in tutti gli altri suoi mirabilissimi concepi
 
 Difatti, quando Giuda, cessata la foga della passione che lo dominava, si vide dinanzi il tradimento commesso, più non resse a mirar sè medesimo, e disperato s'appiccava. Ma lasciamo Giuda, di cui ci accaderà parlare dove dalla giustizia divina è confinato, e fermiamoci a Caifasso, che qui il Poeta ricorda. Giace egli, secondo che dall'Alighieri è ritratto, crocifisso in terra con tre pali, ed
 
-. . . . è mestier che senta\
-Qualunque passa come pesa pria,
+> . . . . è mestier che senta\
+> Qualunque passa come pesa pria,
 
 cioè qualunque ipocrita, o meglio, il peso di tutta l'ipocrisia che è, che fu, che sarà, finchè duri la presente vita. Sconta così le ipocrite parole, contro e sopra l'intendimento suo fatte profetiche,
 
-. . . . . . . che convenia\
-Porre un uom per lo popolo a' martiri.
+> . . . . . . . che convenia\
+> Porre un uom per lo popolo a' martiri.
 
 Egli voleva dire che con la morte di Cristo l'ebrea nazione riacquisterebbe l'antica grandezza, e invece n'ebbe la distruzione di Gerusalemme, la perdita della nazionalità, schiavitù e disperdimento su tutte le parti del globo; ma ben da quella morte ricevettero redenzione e vita tutte le rimanenti nazioni.
 
 Ci par notevole quel che il Poeta avverte, che cioè, alla vista di lui, Caifasso
 
-. . . . . tutto si distorse,\
-Soffiando nella barba co' sospiri;
+> . . . . . tutto si distorse,\
+> Soffiando nella barba co' sospiri;
 
 forse per esserglisi risvegliata, a quella vista, più viva che mai la memoria del commesso delitto.
 

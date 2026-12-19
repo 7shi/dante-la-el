@@ -526,15 +526,15 @@ Beatrix me, scilicet sic dicentem, respexit cum oculis plenis favillis, idest sc
 
 Le tre terzine scultorie sul dubbio che ha il nostro Poeta alla fine di questo canto, cioè
 
-Io veggio ben che giammai non si sazia\
-Nostro intelletto, se'l Ver non lo illustra,\
-Di fuor dal qual nessun vero spazia.\
-Posasi in esso, come fera in lustra,\
-Tosto che giunto l'ha: e giunger puollo;\
-Se non, ciascun disio sarebbe *frustra*.\
-Nasce per quello, a guisa di rampollo,\
-Appiè del vero il dubbio; ed è natura,\
-Che al sommo pinge noi di collo in collo;
+> Io veggio ben che giammai non si sazia\
+> Nostro intelletto, se'l Ver non lo illustra,\
+> Di fuor dal qual nessun vero spazia.\
+> Posasi in esso, come fera in lustra,\
+> Tosto che giunto l'ha: e giunger puollo;\
+> Se non, ciascun disio sarebbe *frustra*.\
+> Nasce per quello, a guisa di rampollo,\
+> Appiè del vero il dubbio; ed è natura,\
+> Che al sommo pinge noi di collo in collo;
 
 queste tre terzine, come scriveva il Tommaseo, valgono per due canti, perchè mandano tal luce sugli intimi penetrali dello spirito umano, che più non farebbe un trattato di Logica. La cognizione umana è così fatta che, non essendo infinita, è tuttavia indefinita, perchè nell'infinito ha il suo termine ed è quindi perfettibile sempre. A dilatarsi in cerchii sempre maggiori, come onde di lago tranquillo in cui cada un sasso, le è incitamento l'amore della verità, che conosciamo di non possedere pienamente, per cui resta un margine dubitabile, quasi ombra, proiettata dalla luce stessa dell'obietto veduto. Tale è la teorica, mirabilmente espressa dal nostro Poeta in questo canto; teorica, cui non sappiam davvero come alcuni abbian voluto dare scettiche interpretazioni, mentre ci porge una stupenda visione dell'uomo interiore, e recide di netto al falso dubitare il capo. Imperocchè, qui si pongono a lato il certo ed il dubbio, anzi prima quello, e poi questo: il quale dubbio pertanto non è già che miri a distruggere ogni certezza; al contrario è dubbio amoroso, che cerca l'assoluta verità, da cui soltanto sentiamo che la certezza può a noi derivare: in somma, è sete ed amor della verità piena ed assoluta, non odio sprezzatore e beffardo che la detesta, massime in quelli assiomi supremi, che sono la vita degli intelletti, e che l'immortale Alighieri pone a fondamento immutabile del dubbio stesso, cioè fulcro fermo alle mutabili vicissitudini degli imperfetti opinamenti umani.
 

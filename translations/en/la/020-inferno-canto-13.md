@@ -14,17 +14,17 @@ In this thirteenth canto, which begins: *Not yet had Nessus returned*, the autho
 
 *Non era anchora di là Nesso arrivato*. *Not yet, in crossing, had Nessus reached the bank*: this is the thirteenth canto of this *Inferno*, in which the author treats of the punishment of the violent who inflict violence upon themselves—upon their own person, namely by slaying themselves, and upon their own goods, that is, by dissipating and squandering their goods; and it is divided into four parts. In the first of these is set forth in general the punishment of the said violent ones. In the second mention is made of a modern spirit, and his damnation is shown; which second part begins there:
 
-El buono maestro; And the good master: Before.
+> El buono maestro; And the good master: Before.
 
 In the third part, which begins there:
 
-Uno poco attese; He waited a little while,
+> Uno poco attese; He waited a little while,
 
 certain questions are put to the said spirit.
 
 In the fourth part he treats of the violent who did violence to their own goods by squandering them; which begins there:
 
-Noi eravamo anchora; We were still attentive to the trunk.
+> Noi eravamo anchora; We were still attentive to the trunk.
 
 In the first part the author wishes to say, continuing what is to be told with the end of the preceding canto, that Nessus, who had conducted them back toward his companions, had not yet reached the bank, etc. And he speaks thus: Not yet had Nessus arrived toward the bank, that is, reaching the bank, when we set out—that is, betook ourselves, that is, entered—through a wood that was marked by no path, that is, in which wood there was no sign of any path or way. Not green fronds, that is, not green leaves, but of *fuschi* color, that is, black. Not *schietti* boughs, that is, sleek, but gnarled and tangled. There were no fruits, but *stecchi*, that is, misshapen branches, with *tossico*, that is, poison. In this tercet the punishment is touched upon in general.
 

@@ -20,17 +20,17 @@ In vicesimonono capitulo, quod incipit: *Cantando* sic[ut] *domina philocapta*, 
 
 In secunda parte, que incipit ibi:
 
-Dum ego ibam inter tot primitias; Mentre io m'andava tra tante primitie,
+> Dum ego ibam inter tot primitias; Mentre io m'andava tra tante primitie,
 
 describuntur mirabilia insignia, que sequuntur illa luminaria.
 
 In tertia parte, que incipit ibi:
 
-Domina michi clamavit; La donna me sgridò,
+> Domina michi clamavit; La donna me sgridò,
 
 describuntur in generali exercitus cum suis principibus. In quarta parte, que incipit:
 
-Spatium intra eorum quatuor; Lo spatio dentro a lor quatro,
+> Spatium intra eorum quatuor; Lo spatio dentro a lor quatro,
 
 describitur currus triumphalis et ille qui ducit illum currum predictum.
 
@@ -574,9 +574,9 @@ Et quando currus fuit e contra me, unum tonitruum fuit auditum, et ille gentes d
 
 Entrato il Poeta nel suo terrestre Paradiso, s'avviene in maraviglie che lo rapiscono fuor di sè stesso. Un balenar di luce vivissima, che già non si dilegua, ma resta, e durando cresce ad ogni istante di splendore. Una melodia dolce che corre per l'aere luminoso, melodia di Paradiso. Poi genti biancovestite, e fiammelle che colorano variamente e vaghissimamente il cielo; e poscia, avanti, intorno e dietro ad un carro trionfale, tirato da un Grifone, tutto il celeste Paradiso; insomma un trionfo che
 
-Non che Roma di carro così bello\
-Rallegrasse Affricano, o vero Augusto,\
-Ma quel del Sol saria pover con ello.
+> Non che Roma di carro così bello\
+> Rallegrasse Affricano, o vero Augusto,\
+> Ma quel del Sol saria pover con ello.
 
 Splendido, senza dubbio, è il concetto di questo carro trionfale, in cui il Poeta assommò l'essenza della Chiesa; ma non certo nelle particolarità, onde l'ebbe adombrato, perchè non cavate dalla realtà, e però mancanti della condizione essenziale del bello, che è la vita. Suppliscono però, in parte, l'incanto dello stile scultorio, l'altezza delle cose che si adombrano, e che attraggono a sè il pensiero. Imperocchè se il sublime concetto è immiserito dal minuto simbolismo, che poeticamente lo ritrae (e tanto più immiserito, quanto più sublime è la cosa significata), la Chiesa intera, militante, purgante e trionfante, che sfila dinanzi al Poeta in tutta la sua pienezza divina, è in sè una visione stupenda; e tanto più stupenda, se si consideri come preparazione alla discesa di Beatrice, sapienza divina, tra nubi di fiori, a cui è trono la Chiesa stessa: perchè veramente nella luce intellettuale, piena d'amore, che è l'irraggiamento del Verbo divino, fatto uomo e glorificato, sta la finalità d'ogni cosa, il legame che unisce la materia allo spirito, la natura alla grazia, il cielo alla terra, l'uomo a Dio, il tempo all'eternità.
 

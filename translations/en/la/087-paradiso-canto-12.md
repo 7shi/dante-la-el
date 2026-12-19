@@ -162,9 +162,9 @@ To envy so great a paladin (here "to envy" is taken in a good sense), that is, t
 
 The preceding canto, consecrated to Saint Francis and his Order, whose praises are placed in the mouth of Saint Thomas of Aquino, with stern words at the end against the degenerate ways of some of his own Institute, is followed by the present one, consecrated to Saint Dominic and his Order, both of whom are celebrated by Saint Bonaventura, who at the end deplores, in his turn, the *gold is become dim* of his own brethren. And as in the former love was commended, so in this one science is commended: inasmuch as, if
 
-The one was wholly seraphic in ardor,\
-The other for wisdom upon earth was\
-A splendor of cherubic light.
+> The one was wholly seraphic in ardor,\
+> The other for wisdom upon earth was\
+> A splendor of cherubic light.
 
 But this difference must be understood with discernment. Not, that is, that the illustrious family of Saint Dominic lacks warmth of affection, without which holiness cannot be had, which has its substance in love; or that that of Francis is lacking in wisdom, which likewise draws nourishment from the heart: but rather that in the one, though joined to affection, thought holds predominance; in the other, not separated from the mind, love holds sway: the one, in sum, has science warmed by love, and therefore not dry and vain, but living and efficacious; the other has a heart illumined by wisdom, and therefore neither blind nor superstitious, but in the integrity of its principles circumspectly bold. He gives proof of a very poor philosophy, and of a false and narrow mode of proceeding, who seeks to divide what in nature is undivided, presuming to be able to do with the spirit what anatomists do with the human body, cut up into its individual parts upon the marble table, which parts after dissection, as before, do not indeed form a human body, but are only parts of it. True it is that the spirit too is metaphysically composite, because created; yet at the same time it is substantially simple: in whose wondrous harmony, among the so many and so varied acts that issue from it, in vain should we seek a single one to which all the others are not joined with a most intimate bond. What we call an act of will is an act, in short, in which willing *sporge* [stands forth], Dante would say, or sets itself in the first place, as a prince, yet followed and seconded in due order by the remaining faculties. And so it is with the intellect.
 

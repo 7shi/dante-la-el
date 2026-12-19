@@ -36,17 +36,17 @@ In sextodecimo capitulo, quod incipit: *Buium, sive tenebra, sive obscuritas, In
 
 *Obscuritas Inferni*. *Oscuro d'Inferno*: istud est sextumdecimum capitulum huius Purgatorii, in quo tractatur de pena, per quam purgantur irosi et iracundi, sive in quo purgatur vitium ire; et dividitur in quatuor partes. In quarum prima tractatur in generali de purgatione ire. In secunda, que incipit ibi:
 
-Or tu qui es, qui nostrum fumum findis; Or tu chi sei, che'l nostro fumo fendi,
+> Or tu qui es, qui nostrum fumum findis; Or tu chi sei, che'l nostro fumo fendi,
 
 introducit auctor unum spiritum modernum singularem, qui fuit maxime promptus ad iram.
 
 In tertia movet unam pulchram questionem predicto spiritui, qui nobiliter eam solvit; que tertia pars incipit ibi:
 
-Ego ad illum per fidem; E io a lui per fide,
+> Ego ad illum per fidem; E io a lui per fide,
 
 In quarta parte, que incipit ibi:
 
-Super patriam quam; In sul paese ch'Adice riga,
+> Super patriam quam; In sul paese ch'Adice riga,
 
 spiritus predictus recitat mutationem morum, auctori, lombardorum modernorum.
 
@@ -544,22 +544,22 @@ Vide alborem, radiantem splendorem scilicet, qui per flumen radiat, iam albefier
 
 Gli estremi si toccano. Pertanto l'incomposto e tumultuoso sfrenarsi dell'ira, mentre pare uso di libertà, non è invece che abuso, il quale ci trae a servitù, e servitù tanto più difficile a rompere, in quanto che dentro di noi sta il tiranno che ci opprime. Da questo brutto vizio piglia occasione il Poeta di mostrarci in che veramente consista la libertà, e quale ne sia il principio generatore, da cui riceve continuamente vita. Procedendo egli tra i vorticosi globi del fumo, che ingombrano il girone, all'udire le sue parole, uno degli spiriti quivi confinati gli chiede:
 
-Or tu chi se' che il nostro fumo fendi,\
-E di noi parli pur, come se tue\
-Partissi ancor lo tempo per calendi?\
-E il Poeta pietosamente gli risponde:\
-. . . . . o creatura, che ti mondi\
-Per tornar bella a colui che ti fece.\
-Maraviglia udirai se mi secondi.
+> Or tu chi se' che il nostro fumo fendi,\
+> E di noi parli pur, come se tue\
+> Partissi ancor lo tempo per calendi?\
+> E il Poeta pietosamente gli risponde:\
+> . . . . . o creatura, che ti mondi\
+> Per tornar bella a colui che ti fece.\
+> Maraviglia udirai se mi secondi.
 
 E gli palesa la propria condizione, e perchè faccia quel cammino. Quegli allora si manifesta per Marco Veneziano, uomo già assai pratico del mondo; e siccome appunto delle condizioni del mondo voleva il Poeta essere ammaestrato, lo prega a spiegargli come mai questo fosse innondato di tanta malizia e che gliene additi la ragione, da poterla mostrare anche altrui, essendovi chi voleva ripeterla da una fatale influenza d'astri, e chi dall'abuso del libero arbitrio la derivava.
 
-Lo mondo è ben così tutto diserto\
-D'ogni virtute . . . . . . . . .\
-E di malizia gravido e coverto:\
-Ma prego che m'additi la cagione\
-Sì ch'io la vegga, e ch'io la mostri altrui;\
-Chè nel ciel uno, ed un quaggiù, la pone.
+> Lo mondo è ben così tutto diserto\
+> D'ogni virtute . . . . . . . . .\
+> E di malizia gravido e coverto:\
+> Ma prego che m'additi la cagione\
+> Sì ch'io la vegga, e ch'io la mostri altrui;\
+> Chè nel ciel uno, ed un quaggiù, la pone.
 
 Ammirò già la sublime dottrina, che questi, rispondendo, espone, in conformità delle teorie Agostiniane, l'illustre teologo Gian Lorenzo Berti. Il Poeta ci mena negl'intimi penetrali del nostro spirito, dove soltanto se ne può veder la genesi e il modo di sussistenza. Chi crea in noi questo mirabil potere, il quale ci fa poco men che divini? Colui, che ha una volontà infinita liberissima, e che facendone noi partecipi, ci condiziona a voler liberissimamente tutto quello che egli vuole; nè fuor di lui è cosa, che potesse mai esser voluta. E vuol dire che, dunque, quanto più la liberissima volontà sua influisca sopra la nostra, tanto più noi saremo liberi; e al contrario tanto più si diminuirà la nostra libertà, quanto più dalla sua la volontà nostra si sottragga. È questo, a parer nostro, un concetto così chiaro, che fa maraviglia come alcuni possano spacciare che, ove il concorso della volontà divina con la nostra passasse certi limiti, il nostro libero operare ne resterebbe offeso ed annientato. Ma se liberissima per essenza è la volontà divina, nè potrebbe non esserlo; o noi non vediam nulla, o Dio creando un'altra volontà, che sia sua immagine e somiglianza, non può non parteciparle ciò che essa stessa è per essenza, ed essendo per essenza libera infinitamente, quanto più influirà nella nostra, tanto più noi acquisteremo forza e potenza a liberamente operare.
 
@@ -567,12 +567,12 @@ Ammirò già la sublime dottrina, che questi, rispondendo, espone, in conformit�
 
 Il Poeta espresse questo mirabilissimo fatto nelle due terzine seguenti, che, a nostro credere, hanno una profondità filosofica poco avvertita.
 
-Esce di mano a lui, che la vagheggia\
-Prima che sia, a guisa di fanciulla\
-Che piangendo e ridendo pargoleggia,\
-L'anima semplicetta che sa nulla,\
-Salvo che, mossa da lieto Fattore,\
-Volentier torna a ciò che la trastulla.
+> Esce di mano a lui, che la vagheggia\
+> Prima che sia, a guisa di fanciulla\
+> Che piangendo e ridendo pargoleggia,\
+> L'anima semplicetta che sa nulla,\
+> Salvo che, mossa da lieto Fattore,\
+> Volentier torna a ciò che la trastulla.
 
 E vuol dire che Dio, creata appena l'anima e mossala alla vita, la tira immediatamente così a sè, che ella all'istante e con tutta la sua energia si volge a lui, il quale è lume da cui viene accesa, ed è virtù infinita che la creò attiva, perchè a lui faccia ritorno e lo consegua. Nè altra legge v'è per lei, o vi potrebbe essere, fuori di questa volontà che la crea e la governa: alla quale, se ella si sottragga, allora cade in servitù, nella servitù de'miserabili beni che la seducono, e delle basse passioni che la sopraffanno; i quali beni e le quali passioni le tolgono la libertà dell'operare e la trascinano fuori del suo fine. Quindi il giogo del peccato, giogo insopportabile, mentre seducendoci pare che debba menarci a libertà senza confini; e per contrario il godere nell'operare in corrispondenza della volontà divina, perchè questo è l'unico campo, in cui, secondo la propria natura, possa esercitare infinitamente il suo libero volere.
 

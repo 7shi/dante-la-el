@@ -16,17 +16,17 @@ Troy, which was situated at the extremity of Europe; some victories were won by 
 
 In the second part, which begins there:
 
-Now to the first question; Or qui alla question prima,
+> Now to the first question; Or qui alla question prima,
 
 the aforesaid spirit briefly runs through and touches upon the wondrous deeds and achievements wrought under the standard of the imperial eagle.
 
 In the third part, which begins there:
 
-Henceforth you can judge; Ormai poi iudicare,
+> Henceforth you can judge; Ormai poi iudicare,
 
 he reproves those who act against the aforesaid standard, both Guelfs and Ghibellines, and he argues and speaks wisely. In the fourth part, which begins there:
 
-And within this present pearl; E dentro alla presente margherita,
+> And within this present pearl; E dentro alla presente margherita,
 
 this Justinian describes a modern shade, who is blessed in the aforesaid sphere of Mercury.
 
@@ -169,9 +169,9 @@ Raymond Berengar had four daughters, and each of them a queen; and Romeo, a humb
 
 This canto contains the highest praise of Justinian, as one who, upon attaining the empire, labored in reducing the immense Roman laws to a form—as far as was then possible—brief and rational, for the protection and advancement of Christian society. Having found him in the heaven of Mercury, the Poet recognizes him by the disclosure that he makes of himself to him, saying:
 
-Cæsar I was, and am Justinian,\
-Who, by the will of the Primal Love which I feel,\
-From out the laws drew the excessive and the vain.
+> Cæsar I was, and am Justinian,\
+> Who, by the will of the Primal Love which I feel,\
+> From out the laws drew the excessive and the vain.
 
 Laws are the social expression of right; the distinctive character of the Roman people, ordained by God for the preparation of the kingdom of truth and justice, which His Son was to come to establish upon the earth; and right, in its most general conception, may be defined as the duty and the right which man has to hold himself in the posture in which he was placed by God in creating him; that is, united to his Creator by subjection, and to the other, lower creatures by dominion: a duty and right which, outwardly expressed in speech, becomes law, in whose bond society subsists and advances toward its end. Law, therefore, is justice outwardly expressed through speech, and society is a multitude of peoples bound together by law, subject to God, equal among themselves, and superior to the other creatures.
 
@@ -179,19 +179,19 @@ But this justice, spoken inwardly through natural revelation in our conscience, 
 
 Needless to say, it is through revelation alone that we know right in its integrity, that the Church alone is its guardian and supreme interpreter, and that outside her doctrines it remains destroyed or injured. Therefore the Poet has Justinian say:
 
-As soon as with the Church I moved my feet,\
-It pleased God, by grace, to inspire in me\
-The lofty work, and wholly unto it I gave myself.
+> As soon as with the Church I moved my feet,\
+> It pleased God, by grace, to inspire in me\
+> The lofty work, and wholly unto it I gave myself.
 
 True it is that the Poet recognized right, with respect to the social sphere, as given immediately by God to his cherished Empire, yet not without some dependence upon the Church; and in this he erred: but alas, what he places in the mouth of Justinian himself to strike at the Ghibelline and Guelf factions always comes true, whenever men seek to set God aside in dictating and promulgating the laws by which society is to be governed; namely:
 
-Let the Ghibellines ply, let them ply their art\
-Beneath another standard; for ever ill follows that one\
-Whoever parts justice and it;
+> Let the Ghibellines ply, let them ply their art\
+> Beneath another standard; for ever ill follows that one\
+> Whoever parts justice and it;
 
 nor will the Guelfs fare any better (he continues), because God in the end, even here below, balances the accounts of His violated justice, which is one and divine; and on account of such pride indeed
 
-Many times ere now have the children wept\
-For the faults of the father.
+> Many times ere now have the children wept\
+> For the faults of the father.
 
 But what shall we say of Justinian? There was one who defined him as "a vainglorious pretender to greatness, to power, to religion, yet neither powerful in reality, nor religious, nor valiant. A maker of hasty laws, preserving the past, not inspiring the new civilization, nor natural equality, nor evangelical equity: who against the barbarians waged barbarous wars in Italy, devastated, drained of men and of gold, enslaved to more barbarous conquerors, corrupted in her already corrupted morals, and who prepared the most barbarous conquest among the barbarous, the kingdom of the Lombards." In truth this is excessive; for we may well ask whether, with respect to the laws, more could have been done in those days! And finally, shall we not weigh the fact that his legislation has been, almost down to the present day, the sole guide and guardian of all the civilized nations of Europe?

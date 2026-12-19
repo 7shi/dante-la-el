@@ -15,17 +15,17 @@ In this ninth canto, which is very noteworthy, which begins: *The concubine of a
 
 *La concubina de Titone antiquo*. *The concubine of ancient Tithonus*: this is the ninth canto of this *Purgatorio*, in which the author—since in the eight preceding cantos he treated of Antepurgatory, in which the negligent who delayed repenting of their sins until death are confined, setting forth five species of negligence—begins to treat of true Purgatory; and this canto is divided into four parts. In the first of which the author sets forth his wondrous dream.
 
-In the second, which begins there: Not otherwise did Achilles; Non altramente Achille,
+> In the second, which begins there: Not otherwise did Achilles; Non altramente Achille,
 
 is set forth the exposition of the dream.
 
 In the third part, which begins there:
 
-Reader, you see well; Lettor, tu vedi bene,
+> Reader, you see well; Lettor, tu vedi bene,
 
 he sets forth the gate and the doorkeeper, or porter, of Purgatory. In the fourth part, which begins there:
 
-Ash, or earth; Cinere, o terra,
+> Ash, or earth; Cinere, o terra,
 
 the author sets forth how he entered Purgatory, and how he was brought in by the doorkeeper.
 
@@ -167,13 +167,13 @@ Such an image precisely, that is, neither more nor less, whatever I heard render
 
 To Alighieri the operation of divine mercy, symbolized in Lucy, who lifts him while he sleeps up to the gate of purgation, is imaginatively represented in a heavenly eagle with feathers of gold, which, swooping down upon him like a thunderbolt, snatches him aloft to the region of fire, where the vehemence of the burning rouses and awakens him.
 
-In a dream I seemed to see poised\
-An eagle in the sky with feathers of gold,\
-With wings outspread and intent on swooping down...\
-• • • • • • • • •\
-Then it seemed to me that, having wheeled a little more,\
-Terrible as lightning it descended,\
-And snatched me upward even to the fire.
+> In a dream I seemed to see poised\
+> An eagle in the sky with feathers of gold,\
+> With wings outspread and intent on swooping down...\
+> • • • • • • • • •\
+> Then it seemed to me that, having wheeled a little more,\
+> Terrible as lightning it descended,\
+> And snatched me upward even to the fire.
 
 Set down there, he sees the aforesaid gate, guarded by a silent angel, armed with a flashing sword; and wishing to enter, he must first upon his knees confess his sins. Then the gate opens, sounding loudly upon its rusty hinges: which makes us reflect upon the grave difficulties that man, swept away in the delights of the senses, must overcome in order to raise himself to the pure sweetnesses of the spirit. Tommaseo noted, and censured, in this canto the abundance of mythological images employed by the Poet, although as he advances in his subject they grow sparser, and toward the end the poetry draws fullness of light and warmth solely from the ideal sublimities of the Christian faith, abstracting from every pagan reminiscence, in which the idea, alas, is more hidden and disfigured than clothed by the symbol. But the illustrious commentator, though so acute and sagacious, perhaps missed the Poet's intention, which was to make us vividly feel the contrast between sensual paganism and the heights of Christian faith, hope, and charity, which repair the degradation into which man was dragged by sin.
 

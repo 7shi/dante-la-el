@@ -16,7 +16,7 @@ In the sixth canto, namely in that which begins: *When the game breaks up*, etc.
 
 In the second, which begins there:
 
-And I: Good leader; E io: Buon duca, (another reading has:
+> And I: Good leader; E io: Buon duca, (another reading has:
 
 E io Maestro; And I: Master) the author makes express mention of a soul, almost contemporary with Virgil, whom he introduces in order to make a digression, inveighing against Italy.
 
@@ -158,21 +158,21 @@ In this canto, as in the preceding one, there are souls who are deeply moved at 
 
 Among the others, after Buonconte, a second one, at the end of the preceding canto, says to him:
 
-Ah! when you shall have returned to the world,\
-. . . . . . . . . . . . . . . .\
-Remember me, who am La Pia.\
-Siena made me; Maremma unmade me:\
-He knows it who beforehand, wedding me,\
-Had ringed me with his gem.
+> Ah! when you shall have returned to the world,\
+> . . . . . . . . . . . . . . . .\
+> Remember me, who am La Pia.\
+> Siena made me; Maremma unmade me:\
+> He knows it who beforehand, wedding me,\
+> Had ringed me with his gem.
 
 How can there be so great a power and so great a warmth of affection in souls stripped of all earthly sensibility? The reason lies precisely in their separation from the body; through which, their intellectual relations with the present life having diminished and remained as it were suspended, those of the heart increased in intensity—that is, those of love, of which the heart that we bear in our breast is naught but an instrument to manifest it sensibly: and love is a power that seeks union, wherein lie its nourishment and its life. Wherefore, Purgatory being the isolation of the spirit in all the light and strength of its individual existence, of necessity there must arise therefrom an impetus of desire that knows no bounds. And if in the end it shall find rest in the possession of God in heaven, this will not prevent something of it from remaining in a divine manner, so long as the kingdom of Christ is not yet fulfilled up yonder. This is clearly alluded to in the Apocalypse, in the Psalms, and elsewhere.
 
 Therefore a great truth is enclosed in the repeated and ardent entreaties which the Poet has the souls encountered here address to him: these entreaties tell us that through death the affectionate relationships which already bound us to them are not broken; nay, in the life beyond they are more alive than ever; and when those poor souls ask us to pray and to cause others to pray,
 
-So that their becoming holy may be hastened,
+> So that their becoming holy may be hastened,
 
 they show us the mysterious communion that we can have with them, receiving from them a return all the more true, living, and affectionate, the more their love in God is enkindled and at every instant more purified. One would have to have no heart not to feel the truth, the beauty, the enchantment of this harmony, which makes of the present world one single thing with that beyond. Those souls, who can no longer avail themselves, because they have gone forth out of time, wherein alone it is given to us freely to act, and who therefore hope and ask that the affection which already united us to them may endure; our virtue, which, because we are still upon the way and in the freedom of our acts, becomes expiatory of the penalty due to them, bearing for us the merit of eternal life; this permanence of bonds, which were formed on earth to endure eternally in heaven, the kingdom of God expanding here through them in the same faith, in the same hopes, in the same aspirations, and being fulfilled up yonder; this is such a harmony of our faith with the nature of our heart, that, even if we had no other proofs of what we believe, this would suffice us. Oh no, our hope, we shall say with the Poet himself, does not fail,
 
-If one looks well with a sound mind.
+> If one looks well with a sound mind.
 
 And to anyone who might ask us how we can admit so great a power of feeling and of affections in spirits separated from the body, we would ask him in our turn who could show us the germ of them in matter! Or is not the sentiment of love, which at times snatches us as it were out of ourselves, and the more powerfully the more elevated and pure it is, perhaps a kind of spiritualization even from this life? Which sentiment, in God, whose handiwork we are, must be, in correspondence with His infinite and most perfect nature, infinite, most perfect, ineffably divine. And by Him through creation it was imparted to us. What! would He who gave us our heart not have a heart? How! already did the Prophet say: "He that planted the ear, shall He not hear? or He that formed the eye, does He not consider?" And he concluded: "Blessed is the man whom You shall instruct, O Lord, and shall teach him out of Your law, that You may give him rest from the evil days." (Ps. 93).

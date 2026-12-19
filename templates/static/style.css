@@ -249,6 +249,11 @@ h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
 .page-mark a:hover, .page-mark:target a { color: var(--accent); }
 .transcription > .page-mark:first-child { margin-top: 0; }
 
+/* A quotation set indented in the print (Serravalle's commentary). */
+.transcription blockquote { margin: 0 0 0.9rem 2rem; font-size: 0.95rem; }
+.transcription blockquote p { margin: 0 0 0.5rem; }
+.transcription blockquote p:last-child { margin-bottom: 0; }
+
 /* Verse: the line breaks of the print, its numbers in the margin. */
 .transcription p.verse { padding-right: 3rem; }
 .vnum {

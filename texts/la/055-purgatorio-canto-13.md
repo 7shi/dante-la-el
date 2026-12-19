@@ -34,19 +34,19 @@ In tertiodecimo capitulo, quod incipit: *Nos eramus in summitate scalarum*, auct
 
 *Nos eramus in summitate scalarum*. *Noi eravamo al summo della scala*: istud est decimumtertium capitulum huius Purgatorii, in quo auctor tractat de purgatione vitii invidie; et dividitur in quatuor partes. In quarum prima describit modum secundi circuli cum circumstantiis suis. In secunda, que incipit ibi:
 
-Quantum ab hinc per unum milliare; Quanto de qua per un miglio,
+> Quantum ab hinc per unum milliare; Quanto de qua per un miglio,
 
 auctor describit in generali penam et purgationem invidorum.
 
 In tertia parte, que incipit ibi:
 
-Sed fige visum per aierem; Ma ficca il viso per l'aere,
+> Sed fige visum per aierem; Ma ficca il viso per l'aere,
 
 auctor describit modum, per quem possit vitari vitium invidie.
 
 In quarta, que incipit ibi:
 
-Michi apparebat eundo; A me appareva andando,
+> Michi apparebat eundo; A me appareva andando,
 
 auctor facit expressam mentionem de quodam spiritu summe invido. Primo tamen auctor continuat dicta dicendis. Quoniam in fine capituli precedentis auctor dixit quod ad introytum huius circuli erat una scala ut ascensus esset facilior, ideo dicit: Nos eramus in summitate scalarum, ubi secundario religatur, ubi cingitur (idest ubi est secundus circulus) mons, quem ascendendo alios dismalat, idest a malo exonerat, sive purgat. Vult dicere auctor: Iam perveneramus ad introytum huius vie, per quam incipitur iri sursum, per secundum circulum; nam ligata est secunda cornix cum prima. Talis mons purgat hominem, qui peccavit in vitio invidie, et hoc fit ascendendo, quia per Purgatorium semper ascenditur, sicut per Infernum semper descenditur.
 
@@ -556,17 +556,17 @@ Non ci accadde mai di ripensare la commovente preghiera, che il Poeta finge di u
 
 le quali nel secondo balzo del Purgatorio scontano la colpa dell'invidia, che non ne ricevessimo profonda commozione. La preghiera è questa:
 
-E poi che fummo un poco più avanti, Udi' gridar: Maria, ora per noi; Gridar: Michele, e Pietro, e tutti i Santi.
+> E poi che fummo un poco più avanti, Udi' gridar: Maria, ora per noi; Gridar: Michele, e Pietro, e tutti i Santi.
 
 Questa preghiera delle meschine, dapprima a Maria, vera madre di Dio, potentissima per intercessione appresso il suo Figliuolo; poi a Michele, capo di tutte le celesti milizie e nostro special difensore contro Satana, finchè restiam quaggiù in prova, e specialmente nell'ora estrema della nostra vita; quindi a Pietro, a cui Cristo affidava la suprema potestà della sua Chiesa per la dispensazione de' meriti infiniti, co' quali ci redense; e finalmente a tutti i Santi, perchè anch' essi ne avvalorino il pronto e pieno effetto; questa preghiera, diciamo, delle meschine, di vil cilicio coperte, reggentisi l'una coll'altra, come i ciechi che stanno uniti a chieder carità ne' perdoni; cieche per un fil di ferro che lor fora il ciglio, perchè raggio di luce celeste non penetri a rallegrarle: ci mostra, nell'intendimento del Poeta, l'ineffabile profondità del dolore che le strazia; massimamente « per l'opposizione (dice Caterina da Genova) che si trovano di avere contro la volontà di Dio, il quale veggono chiaramente acceso di uno estremo e puro amore verso di loro...; amore, *che* con quell'unitivo *suo* sguardo tira sì forte di continuo, come se altro che questo non avesse a fare. Perciò esse, questo veggendo, se trovassero un altro Purgatorio sopra quello, per potersi levar più presto tanto impedimento, ben tosto vi si gitterebber dentro per l'impeto di quell'amor conforme tra Dio e loro. » (*Tratt. del Purg*. cap. IX.) Esprimono, insomma, la terribile forza del desiderio che le tira, e la corrispondente pena che ne sentono, invocando, benchè in quanto a sè senza frutto, tutta l'intercessione, che per mezzo nostro, i quali siamo ancora nella terrena prova, può recar loro sollievo. Ed è pena tanto più ineffabile (continua la Santa) in quanto che esse veggono la divina essenza esser di tanta purità e nettezza, che rimanendo in esse tanta imperfezione quanta sarebbe una minima busca, si getterebbero più presto in mille inferni, che trovarsi in presenza della divina maestà con quella macchia (Ibid. cap. VIII). E però il Poeta mette lor sulle labbra le Litanie dei Santi; solenne preghiera, instituita dalla Chiesa a implorar la pietà divina nelle maggiori tribolazioni della società cristiana.
 
 E qui cade a proposito ricordare le due terzine del canto precedente, dove il Poeta, salito da un girone all'altro, dice:
 
-Noi, volgend' ivi le nostre persone,\
-*Beati pauperes spiritu*, voci\
-Cantaron sì che nol diria sermone.\
-Ahi! quanto son diverse quelle foci\
-Dalle infernali! chè quivi per canti\
-S'entra, e laggiù per lamenti feroci.
+> Noi, volgend' ivi le nostre persone,\
+> *Beati pauperes spiritu*, voci\
+> Cantaron sì che nol diria sermone.\
+> Ahi! quanto son diverse quelle foci\
+> Dalle infernali! chè quivi per canti\
+> S'entra, e laggiù per lamenti feroci.
 
 Laggiù son lamenti feroci, perchè ogni amore ne è eternamente bandito: qui son canti, cantici di angioli, e canti e preghiere di anime elette, benchè in pena, perchè vi regna l'amore; e dove regna amore quivi è preghiera, come dov' è preghiera quivi regna amore: il che è noto a chiunque in sua vita abbia pregato davvero, fosse pur per una volta sola. Amore dunque e preghiera, benchè con pena, è il mistero del Purgatorio; e amore e preghiera, ma bandita ogni pena, sarà il Paradiso. Che cosa sia poi egli questo amore, lo sentono bensì le anime che lo posseggono, ma dirlo riescirebbe loro impossibile. « O cuor mio, che dirai di questo amore, che senti? » chiedeva a sè stessa Caterina. E rispondeva: « Io dico, le mie parole esser giubili interiori: ma non hanno vocaboli appropriati. Non per segni esteriori, nè per martirii, benchè per amor di Dio patiti, si potrebbe comprendere questo amore: quegli solo il quale sente, comprendere ne può alquanto. Tutto quello che si può dir dell'amore, si è niente; perchè quanto più innanzi vai, manco ne sai: ma il cuore resta pieno e contento: altro esso non cerca, nè altro vorrebbe trovare se non quello ch'ei sente. Tutte le sue parole sono intime, saporose, dilettevoli, e tanto sottili, segrete e unitive con quello il quale le inspira, che solo il cuor le comprende nel suo segreto, per essere con Dio unito: ma Dio solo è quegli che le intende. Il cuore sente e non intende; e così l'opera resta in Dio, e l'utilità nell'uomo: ma quell'intima, amorosa forma, che Dio tiene nel cuor dell'uomo, resta secreta tra loro, cioè tra Dio e il cuore. » (*Dialogo spirituale tra l'anima e il corpo*, etc. part. III, cap. XIII). Questo ineffabile mistero di amore, di preghiera, di dolore, che s'inizia in noi per la grazia in questa vita, che si svolgerà senza più pericoli fra i gemiti e i cantici del Purgatorio, e che avrà il suo compimento in cielo, è accennato nella soprariferita terzina XVII di questo canto del Purgatorio.

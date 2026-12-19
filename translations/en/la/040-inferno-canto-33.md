@@ -185,19 +185,19 @@ This place, assigned to such a scene by the Poet, is of most wondrous effect, be
 
 Hence, once the Poet had seen . . . . . before him and beneath his feet *the* lake which through frost had the semblance of glass, and not of water, he shows a certain grim satisfaction in describing the manner in which the traitors are immersed and gripped therein:
 
-And as the frog stands croaking with its muzzle out of the water, when the peasant woman often dreams of gleaning, livid, up to where shame appears, were the sorrowful shades in the ice, chattering their teeth in the note of a stork.
+> And as the frog stands croaking with its muzzle out of the water, when the peasant woman often dreams of gleaning, livid, up to where shame appears, were the sorrowful shades in the ice, chattering their teeth in the note of a stork.
 
-Each held its face turned downward; by the mouth the cold, and by the eyes the sad heart, procures testimony among them.
+> Each held its face turned downward; by the mouth the cold, and by the eyes the sad heart, procures testimony among them.
 
 Which satisfaction you would say increased in him, once he had found two joined together. Of whom having asked who they were—Tell me, you who so press your breasts together, said I: Who are you? . . . . .
 
 straightway he portrays them so vividly to the life that it seems to us we have them before us and behold them in their cruel torment:
 
-And after they had lifted their faces toward me, their eyes, which before were moist only within, dripped down over their lips; and the frost bound the tears between them, and locked them shut again.
+> And after they had lifted their faces toward me, their eyes, which before were moist only within, dripped down over their lips; and the frost bound the tears between them, and locked them shut again.
 
 Finally, here must be recalled the fierce words which the Poet answered to one of them, Bocca, whose shame he swore to renew as soon as he had made his return upon earth:
 
-Now, said I, I will not have you speak any more, wicked traitor; for to your shame I will carry true tidings of you.
+> Now, said I, I will not have you speak any more, wicked traitor; for to your shame I will carry true tidings of you.
 
 In short, one feels that his soul is deeply indignant against such villains. Nor, indeed, will there ever be—except apostate men who have renounced the entire civilization created by Christianity—anyone who dares to attempt their social rehabilitation; as a few years ago a novelist dared to do for the most infamous of them, in writing a book purporting to be a history of Christ—we mean Ernest Renan.
 

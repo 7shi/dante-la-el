@@ -16,13 +16,13 @@ this is the fourth canto of this *Purgatorio*, which is divided into four parts.
 
 And I had not perceived; Et io non m'era accorto, he treats of the way and of the place through which they had to pass. In the third part, which begins there:
 
-First I directed my eyes:
+> First I directed my eyes:
 
 Gli occhi prima drizzai, he describes the disposition of the heaven, how it was in this lower hemisphere astrologically.
 
 In the fourth part, which begins there:
 
-But if it pleases you, I would gladly know:
+> But if it pleases you, I would gladly know:
 
 Ma se te piace, volentier saperei, the author treats of a modern soul.
 
@@ -162,18 +162,18 @@ And already the poet was ascending before me, saying: Come now, see that I touch
 
 More than splendor of style and mastery of verse, Tommaseo admires in this canto the difficulties attempted—and, in his judgment, overcome—by the Poet in expressing difficult things well and poetically; among others, that set forth here incidentally, yet which serves as an authoritative text for the entire Poem, namely, the substantial unity of the human soul. In truth, the first four tercets contain as much light upon this theme as a long treatise written expressly for the purpose would give.
 
-When, through delights or else through griefs\
-Which some one of our faculties receives,\
-The soul gathers itself wholly unto that,\
-It seems to heed no other power:\
-And this is against that error, which believes\
-That one soul above another is kindled within us.\
-And therefore, when a thing is heard or seen\
-Which keeps the soul strongly turned to itself,\
-Time passes away, and man perceives it not:\
-For one power is that which listens,\
-And another is that which holds the undivided soul;\
-The latter is as it were bound, and the former is loosed.
+> When, through delights or else through griefs\
+> Which some one of our faculties receives,\
+> The soul gathers itself wholly unto that,\
+> It seems to heed no other power:\
+> And this is against that error, which believes\
+> That one soul above another is kindled within us.\
+> And therefore, when a thing is heard or seen\
+> Which keeps the soul strongly turned to itself,\
+> Time passes away, and man perceives it not:\
+> For one power is that which listens,\
+> And another is that which holds the undivided soul;\
+> The latter is as it were bound, and the former is loosed.
 
 A vulgar error, and narrowness of intellect, it is to confound that which in itself is distinct, or to separate that which is distinct; in the one case and in the other destroying that harmony without which every possibility of science, of beauty, of rationality, of thought vanishes. And we say that it is a vulgar error, not indeed in the sense that it is common—since natural consciousness, the first and native fount of truth, recoils from it in each of us—but in the sense of superficial knowledge, which does not penetrate to the inmost core of things. There are, without doubt, in man varied and opposite powers, such as intellect, sense, and life; but if you take it upon yourselves to assign to each of them a different subject, without reducing them to the single substantial principle in which they are all contained virtually (virtually, that is, germinally and actively, and by natural outcome of its nature, not by any transmutation that takes place therein; since the principle is not anterior in time to those powers), what have you made of man? No, it is only in Scholastic doctrine—albeit variously explained according to the various schools—that man remains the compendium and summit of creation, and the human soul, as Pythagoras said, an inmost and radical harmony of all the forces of the universe, which in her are unified without being confounded, and are distinguished without being divided, almost as in the judging mind opposite things are received simultaneously, and as God (we speak analogously) is the term of infinite relations, namely of the threefold relation which He has within Himself, while He is infinite unity.
 

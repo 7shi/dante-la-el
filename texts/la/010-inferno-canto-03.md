@@ -22,39 +22,39 @@ Per me se va ne la città dolente; Per me itur in civitatem dolentium.
 
 Hic, completo prohemio in duobus capitulis precedentibus, incipit liber, sive tractatus, qui primaria divisione dividitur in tres partes principales. Quarum in prima tractatur de vitiis et sceleribus obstinatorum in peccatis, que dicitur Infernus. In secunda tractatur de peccatoribus penitentibus nondum bene mundatis, que dicitur Purgatorium, que incipit ibi, in principio Purgatorii:
 
-Per correre meglior acqua; Propter currere meliorem aquam.
+> Per correre meglior acqua; Propter currere meliorem aquam.
 
 In tertia tractatur de virtutibus et virtuosis et eorum premiis. Hec vocatur Paradisus, que incipit ibi in principio primi capituli Paradisi, scilicet:
 
-La gloria de coluio che tucto move; Gloria illius qui totum movet.
+> La gloria de coluio che tucto move; Gloria illius qui totum movet.
 
 Adhuc prima pars dividitur in tres partes principales: in quarum prima tractatur de peccatoribus obstinatis in peccatis non nimis turpibus; que pars vocatur Anteinfernus. In secunda tractatur de peccatoribus obstinatis in peccatis turpibus; que pars incipit ibi, in principio noni capituli:
 
-Quel color che viltà fuori me depenxe; Ille color qui vilitatem foris, etc.
+> Quel color che viltà fuori me depenxe; Ille color qui vilitatem foris, etc.
 
 In tertia tractatur de peximis peccatoribus obstinatis, nimium turpiter peccantibus; que vocatur baratrum, sive profundum, sive puteus abyssi; et incipit ibi, in principio trigesimi capituli:
 
-Una medesma lengua, Unamet lingua.
+> Una medesma lengua, Unamet lingua.
 
 Adhuc prima dividitur in duas partes; quarum in prima parte tractatur de pena quorumdam cruciatorum extra omnem circulum Inferni; in secunda ingreditur primum circulum Anteinferni. Secunda pars incipit ibi, in principio quarti capituli:
 
-Ruppemi l'alto sompno; Rupit michi altum sompnum.
+> Ruppemi l'alto sompno; Rupit michi altum sompnum.
 
 Adhuc prima pars dividitur in quinque partes; quarum in prima describit ingressum in Infernum, et a quo fuit factus Infernus, et quare et quando. In secunda parte, que incipit ibi:
 
-E poie che la sua mano a la mia pose; Postquam manum suam,
+> E poie che la sua mano a la mia pose; Postquam manum suam,
 
 describit penam unius secte peccatorum miserorum in generali. In tertia parte, que incipit ibi:
 
-Mentre che io reguardava; Dum ego respicerem,
+> Mentre che io reguardava; Dum ego respicerem,
 
 fecit mentionem specialem de uno spiritu, qui erat inter istos; et facit, sive ponit, penam particularem. In quarta, que incipit ibi:
 
-Poie che a reguardare ultra me diedi; Postquam ultra prospexi,
+> Poie che a reguardare ultra me diedi; Postquam ultra prospexi,
 
 ponit passum, per quem transire oportet omnes qui vadunt ad Infernum. In quinta, que incipit ibi:
 
-Figliolo mio, disse il maiestro; Fili mi, dixit magister,
+> Figliolo mio, disse il maiestro; Fili mi, dixit magister,
 
 declarat quedam dubia. Pro intelligentia prime partis notandum
 
@@ -408,7 +408,7 @@ concupiscentia quae ducit ad Inferos. Avernus autem etiam dicitur ab *A*, quod e
 
 Ex quo Virgilius dixit Danti, quod petitio sua adimpleretur, quando essent super ripam tristem Acharontis, nec dedit aliud responsum; tunc cum oculis verecundis et inclinatis, timens Dantes, ne suum loqui esset molestum ipsi Virgilio, usque ad flumen a loquutione se retraxit. Sed quare fingit auctor, quod propter verba Virgilii se retraxerit a loquutione, et quare Virgilius incatenavit ad sic tacendum? Notandum est, quod in principio oportebat ire valde caute et attente cum intellectu, pro meditare; quasi dicens: oportet fatigare intellectum primo; demum veniemus ad effectum. Et hic est notandum, quod in mundo sunt persone quadruplicis conditionis. Ad propositum hic tangendum: quidam parum sciunt et parum loquuntur; isti sunt docendi leto corde: aliqui sciunt modicum et multum loquuntur; isti sunt expellendi et spernendi: aliqui sciunt multum et loquuntur multum; isti sunt supportandi: aliqui multum sciunt et parum loquuntur; isti sunt honorandi, laudandi, etc. De numero quarte conditionis fuit Virgilius; sic etiam fuit ipse auctor Dantes. Ideo dixit:
 
-Temendo che 'l mio parlare no gle fosse grave.
+> Temendo che 'l mio parlare no gle fosse grave.
 
 *Et ecce versus nos veniebat*: fingit quod hic sit nauta ferens animas, qui semper est in actu.
 
@@ -610,12 +610,12 @@ quod volebam mori et non vivere in tali pena, quia melius michi mori semel, quam
 
 Arrivato l'Alighieri alla porta dell'Inferno, vi trova scritte sopra queste parole di colore oscuro:
 
-Per me si va nella città dolente,\
-Per me si va nell'eterno dolore,\
-Per me si va fra la perduta gente.\
-Giustizia mosse il mio alto Fattore,\
-Fecemi la divina Potestate,\
-La somma Sapienza e il primo Amore.
+> Per me si va nella città dolente,\
+> Per me si va nell'eterno dolore,\
+> Per me si va fra la perduta gente.\
+> Giustizia mosse il mio alto Fattore,\
+> Fecemi la divina Potestate,\
+> La somma Sapienza e il primo Amore.
 
 Quell'insigne teologo, onore così grande dell'Ordine Agostiniano e della Toscana, che fu Gianlorenzo Berti, in un breve, ma succosissimo, lavoro da lui pubblicato: *Della dottrina teologica, contenuta nella Divina Commedia di Dante Alighieri*, scriveva su questi versi quanto segue: « Vedo benissimo nella descrizione dell'Inferno, fabbricato dalla Giustizia, e unitamente dalle tre divine persone, l'esistente ab eterno nella mente di Dio prescienza del peccato e la riprovazione de' malvagi, la cui preveduta colpa l'antecedente decreto della creazione nè poteva nè doveva annullare. Vedo distinguersi l'accennate tre persone co' più convenevoli e più espressivi caratteri, usurpati da' Santi Padri, di *Potestate*, di *Sapienza*, di *Amore*; dimostrarsi in esse una sola operazione, in producendo le create cose, indivisibile ed inseparabile; ed una tale identità tra gli attributi e tra l'essenza di Dio, che meglio di dire *Onnipotenza* del *Padre, Sapienza* del *Figlio*, ed *Amore* dello *Spirito Santo*, diremo, col nostro inarrivabile Poeta, e col Padre Sant'Agostino nel quindicesimo libro *De Trinitate*, Iddio infinita *Potestà*, somma *Sapienza, Amor* primo. » E segue dipoi per parecchi altri particolari, facendo notare come Dante fosse profondissimo conoscitore delle divine Scritture, de' Santi Padri e Teologi, e però perfettissimo lavoro teologico il suo Poema. Quello che ferma noi qui, come già altri, è la parte che, nella formazione dell'Inferno e nello strazio senza fine degli spiriti che vi cadono, ebbe il *primo Amore*. Se l'Inferno fosse stato formato dall'infinita Potestà soltanto e dalla somma Sapienza, scriveva il Lacordaire, non mi spaventerebbe; mi atterrisce l'avervi cooperato il primo Amore! E per verità, da qui procede che debba lasciar ogni speranza chi sventuratamente ne entri la porta.
 

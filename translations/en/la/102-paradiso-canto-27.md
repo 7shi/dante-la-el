@@ -14,23 +14,23 @@ In this twenty-seventh canto, which begins: *To the Father, to the Son, and to t
 
 In the second part, which begins there:
 
-Just as from frozen vapors; Siccome de vapor gelato,
+> Just as from frozen vapors; Siccome de vapor gelato,
 
 is described the return of all the triumphant souls to heaven and his gaze toward the earth.
 
 In the third part, which begins there:
 
-The enamored mind, which holds court:
+> The enamored mind, which holds court:
 
-La mente innamorata, che donnea.
+> La mente innamorata, che donnea.
 
 the author describes his ascent together with Beatrice to the ninth and last sphere, which is called the Primum Mobile.
 
 In the fourth part, which begins there:
 
-O cupidity, that dost harm mortals:
+> O cupidity, that dost harm mortals:
 
-O cupidigia, ch'e mortali offendi.
+> O cupidigia, ch'e mortali offendi.
 
 the author cries out against all the living who are entangled in vices.
 
@@ -170,23 +170,23 @@ Now the author prophesies here and makes a prophecy like those which he made in 
 
 # Song in Heaven and Music
 
-To the Father, to the Son, to the Holy Spirit\
-All Paradise began glory,\
-So that the sweet song intoxicated me.\
-What I beheld seemed to me a smile\
-Of the universe; wherefore my intoxication\
-Entered through hearing and through sight.\
-O joy! O ineffable gladness!\
-O whole life of love and of peace!\
-O secure wealth without longing!
+> To the Father, to the Son, to the Holy Spirit\
+> All Paradise began glory,\
+> So that the sweet song intoxicated me.\
+> What I beheld seemed to me a smile\
+> Of the universe; wherefore my intoxication\
+> Entered through hearing and through sight.\
+> O joy! O ineffable gladness!\
+> O whole life of love and of peace!\
+> O secure wealth without longing!
 
 It never happens to us to read, or recall, these three tercets of Alighieri without something ineffable taking place in our mind, wherein we feel so vividly and truly what Paradise will be through faith that doubting it would prove impossible for us: yet to define its concept in any way whatsoever and to express it in words, we feel ourselves powerless. The reason is that through those three tercets there shines an infinite synthesis, the synthesis of the infinite divine life. The same effect is produced in us by all those Scriptural passages, especially of the Psalms, of Isaiah, and of the Apocalypse, where by images allusion is made to the song with which in heaven the glory of God is celebrated, which very glory forms Paradise. In God is the origin of song and in Him is its end, as of all other things: hence the necessity that the composer of musical harmonies, whatever be the theme from which he draws his inspiration, should rise above his very theme and above himself, if he wishes to attain a harmonic concept that draws and binds the spirit to itself; yet at the same time, however high he may rise, he must so handle his concept as to make emerge from it at last a feeling of sweet melody, wherein lies that which enchants and ravishes the soul and intoxicates it as with love. Except that here precisely where he arrives at his triumph, here precisely, we say, he perceives that he has barely drawn a single note from the ocean of infinite melody that comprehends them all: indeed, to that momentary amorous swoon which with his composition he knew how to awaken in whoever heard it, there succeeds a void, and we would almost say a melancholy, whereby the soul, just now almost blessed, falls as it were into desolation.
 
 From this it becomes easy to understand what music is here below. Music is a harmonic concept in a simultaneous multiplicity of sounds, which tends toward, yet without being able to embrace, the infinite harmony in which it is comprehended and from which it derives; and it is at the same time a melodic concept, which likewise descends from the infinite, that is, from the circling eternal melody that makes Paradise. To the infinite clearly points the gradual rising that the composer makes in his concept toward the supreme unity in which his composition ought to expand infinitely, taking there its fulfillment; yet arriving there is impossible for him. Now then, this which here below, in music just as in the sciences and in all the fine arts, is striving—a striving more or less vigorous and powerful, yet always a striving, which cannot attain the summit that gives fullness and the infinite—in the Blessed in heaven is an end fully achieved, full perfection; hence an infinite harmony, an infinite melody, which form a single thing, which by us cannot be expressed in any way other than that of the Poet. And even the Holy Books know not how to call it anything other than an intoxication of the spirit, "They were inebriated from the abundance of Thy house (Ps. 35);" and all that we can say is,
 
-O joy! O ineffable gladness!\
-O whole life of love and of peace!\
-O secure wealth without longing!
+> O joy! O ineffable gladness!\
+> O whole life of love and of peace!\
+> O secure wealth without longing!
 
 In short, this too is one of those concepts of which Christ said to Nicodemus: "If, telling you earthly things, you do not believe, how will you believe when I tell you heavenly things?" (John 3).
 

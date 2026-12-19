@@ -492,23 +492,23 @@ Et ex hinc sint nostre *viste*, idest visiones, *satie*, idest simus saturi et b
 
 I rei, che il Poeta incontra colpiti dalla terribile giustizia di Dio nell'ottavo cerchio detto di Malebolge,
 
-Tutto di pietra e di color ferrigno,\
-Come la cerchia che intorno il volge,
+> Tutto di pietra e di color ferrigno,\
+> Come la cerchia che intorno il volge,
 
 dove col suo maestro era stato scosso dalla schiena di Gerione, confermano quel che dicemmo alla fine del precedente canto; che, cioè, la paurosa fiera, di cui qui si tratta, non è che la Frode in generale in quanto si presta ad ogni maniera di colpe, chiunque le commetta. E v'insistiamo; perchè anche di recente si è voluto farne una speciale creazione del Poeta, la quale contrassegnasse esclusivamente il distintivo carattere delle persone di Chiesa, e sopratutto del supremo capo che ne sta al governo. Posato il Poeta nel suddetto cerchio, e col suo duca avviatosi alla sinistra, veggono nuovi tormenti e nuovi tormentati, dei quali la prima delle dieci bolgie di quel cerchio era piena; e parte lor venivano incontro, parte camminavano nella stessa loro direzione, ma con passi maggiori; così appunto,
 
-Come i Roman, per l'esercito molto,\
-L'anno del Giubileo, su per lo ponte\
-Hanno a passar la gente modo tolto,\
-Che dall'un lato tutti hanno la fronte\
-Verso il Castello, e vanno a Santo Pietro,\
-Dall'altra sponda vanno verso il monte.
+> Come i Roman, per l'esercito molto,\
+> L'anno del Giubileo, su per lo ponte\
+> Hanno a passar la gente modo tolto,\
+> Che dall'un lato tutti hanno la fronte\
+> Verso il Castello, e vanno a Santo Pietro,\
+> Dall'altra sponda vanno verso il monte.
 
 Chi eran costoro? E per quale reità così puniti? Erano i seduttori di donne, nè il Poeta nomina alcuna persona di Chiesa. E primo, tra gli altri, l'Alighieri vede Venedico Caccianimici da Bologna, reo dell'infamia, che il Serravalle, come la storia, spiega abbastanza. Il secondo è un nobile di Lucca, Alessio Interminelli che grida,
 
-. . . . . battendosi la zucca:\
-Quaggiù m'hanno sommerso le lusinghe,\
-Ond'io non ebbi mai la lingua stucca.
+> . . . . . battendosi la zucca:\
+> Quaggiù m'hanno sommerso le lusinghe,\
+> Ond'io non ebbi mai la lingua stucca.
 
 E seguono altri di risma simigliante.
 

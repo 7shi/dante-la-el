@@ -530,8 +530,8 @@ Et sicut bonus cantor, bonus citharista, facit sequi motum corde, idest in illa 
 
 Il domma della necessità della fede per conseguir salute, cioè per toccare il fine ultimo sovrannaturale, a cui siam destinati, ha ben sovente posto e pone tuttavia in gravi angustie le coscienze umane, che per difetto di ammaestramento religioso non ne hanno vero concetto. Eppure esso risplende di tanta evidenza e ragionevolezza, che tutti i più grandi intelletti lo hanno accettato, nonostante che non giungessero a vederne la piena concordanza con quello di un Dio giusto infinitamente. E questo è quello, al dire del nostro Poeta,
 
-. . . . . . . . . . . . . che 'l mondo\
-Veder non può della divina grazia,
+> . . . . . . . . . . . . . che 'l mondo\
+> Veder non può della divina grazia,
 
 e di cui nè anche in cielo la nostra vista potrà raggiungere il fondo, come già aveva scritto Agostino: « Attingere aliquantulum mente Deum, magna beatitudo est; comprehendere autem, omnino impossibile. » (*Serm*. XXXVII De verb. Dom.).
 
@@ -543,8 +543,8 @@ Ma d'altra parte: coloro dunque che fossero impotenti a ricevere la fede, o per 
 
 Nè a intender ciò v'è, o vi potrebbe essere, forza di ragionamento, quanto la fede stessa umilmente e sinceramente ricevuta. Questa è quella misteriosa forza che l'Alighieri dice d'aver ricevuta:
 
-Così da quella immagine divina,\
-Per farmi chiara la mia corta vista\
-Data mi fu soave medicina.
+> Così da quella immagine divina,\
+> Per farmi chiara la mia corta vista\
+> Data mi fu soave medicina.
 
 E chi possiede il prezioso dono, intende quel che diciamo. Crediamo di poter anche aggiungere, che se si riferissero i soli fatti di storia contemporanea, pe' quali apparisce, che non è punto raro il miracoloso ricevimento della fede da chi n'era al tutto lontano e quando meno se lo sarebbe aspettato, si vedrebbe che non errarono, nè esagerarono, i Padri, nell'affermare, che se a qualcuno mancasse ogni altro mezzo per conseguirla, Dio gl'invierebbe un Angelo dal cielo.

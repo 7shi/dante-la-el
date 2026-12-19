@@ -16,17 +16,17 @@ In the twenty-second canto, which begins: *Oppressed with amazement, to my guide
 
 In the second part, which begins there:
 
-And I to him: The affection which you show; Ed io a lui: L'affecto che dimostri,
+> And I to him: The affection which you show; Ed io a lui: L'affecto che dimostri,
 
 the author raises a doubt to that spirit, who answers him. In the third part, which begins there:
 
-Sweet lady then behind me pushed me; La dolce donna di retro allor me pinse,
+> Sweet lady then behind me pushed me; La dolce donna di retro allor me pinse,
 
 the author sets forth his ascent into the eighth sphere, that is, into the firmament, or starry heaven.
 
 In the fourth part, which begins there:
 
-You are so near; Tu se' sì presso,
+> You are so near; Tu se' sì presso,
 
 the author himself at the command of Beatrice turned his eyes back toward the earth, and beheld the earth and all the elements, and all the seven spheres through which he had ascended.
 
@@ -164,4 +164,4 @@ But this comprehensive integrity of the good in the Saints does not in any way h
 
 the monastery succeeded in putting it into practice in all social orders. And it seems to us singular and noteworthy that the Poet, anticipating the times, has himself called by the Saint with the appellation of Brother. The great religious and social mission of Benedict was this: that aiming to bear among men "The name of Him who brought to earth The truth that so uplifts us," he cleared the forests and brought the lands under cultivation, and opened schools, from which came forth a marvelous light of wisdom; and thus, without proclaiming himself a redeemer of the common folk, an emancipator of slaves, nor stirring up tumultuous passions with fanciful idealities to which nothing corresponds, he wrought, so far as was permitted in his time, a true redemption and emancipation, calling and inviting and by his example effectively drawing people to labor, the sole means of redemption that is practical, just, effective, and glorious. And if to Dante, at the distance of not many centuries, the figure of the great Archimandrite appeared as the source of all that good which the Poet saw in the society, certainly not the happiest, of his days, yet, in comparison with that which the Saint had found, so much more powerful, ample, and civilly perfected: to us who, going back in thought through so many past centuries, can gather into synthetic unity the wondrous sprouting of so many fruits of art, of science, of civilization, sanctified by Christ, and made fruitful by monastic labor up to the present most marvelous outpouring in social and Christian beneficence of every kind; to us, I say, the image of the Saint must shine forth even more luminous through the halo of so much perfection, so that to him is most fittingly appropriated the name of Margarita, the greatest and most resplendent among all those whom the Poet saw set like gems in the heaven of Saturn, and he must be regarded as one among the most stupendous apparitions of the mystical heaven of the Church, beneath which civil society completes its laborious course in order to attain, after the earthly, its immortal end.
 
-"I stood as one who within himself represses the point of his desire, and dares not ask, so much he fears exceeding; and the greatest and the most resplendent of those pearls came forward, to make my wish content concerning itself."
+> "I stood as one who within himself represses the point of his desire, and dares not ask, so much he fears exceeding; and the greatest and the most resplendent of those pearls came forward, to make my wish content concerning itself."

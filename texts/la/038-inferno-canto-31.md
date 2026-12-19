@@ -30,19 +30,19 @@ In isto tricesimoprimo capitulo, quod incipit: *Vnamet lingua me momordit*, etc.
 
 In secunda, que incipit ibi:
 
-E io scorgeva già; Ego discernebam iam.
+> E io scorgeva già; Ego discernebam iam.
 
 tractatur in speciali de uno gigante famoso in Sacra Scriptura, scilicet de Nembroth.
 
 In tertia, que incipit ibi:
 
-Facemmo adoncha; Fecimus igitur longius iter,
+> Facemmo adoncha; Fecimus igitur longius iter,
 
 fit mentio de uno alio Gigante, de quo poete loquuntur, scilicet Fialte.
 
 In quarta, que incipit ibi:
 
-Noi procedemmo più avante; Nos processimus ulterius tunc,
+> Noi procedemmo più avante; Nos processimus ulterius tunc,
 
 tractatur de uno alio Gigante, distincto ab aliis, de quo fit mentio penes hystoricos et etiam apud poetas, qui posuit manibus suis Virgilium et auctorem in circulum puthei abyssi.
 
@@ -544,10 +544,10 @@ In questo trigesimoprimo canto sono accennati dal Poeta e insieme congiunti due 
 
 Arrivando egli con la sua guida al nono ed ultimo cerchio del suo Inferno, gli par di vedere lontano, lontano, in una campagna, delle alte torri; e presane maraviglia, domanda a Virgilio che terra sia quella: Virgilio gli fa avvertire che non eran già torri quelle che vedeva, ma Giganti, i quali si levavano per metà dal pozzo in cui stavano chiusi. Lo stupore del Poeta s'accrebbe maggiormente, come arrivato vicino a que'mostri, e affissato il primo che gli si presentò davanti,
 
-. . . . . . gli parve\
-La faccia sua . . . . . lunga e grossa\
-Come la pina di San Pietro a Roma,\
-E a sua proporzione eran l'altre ossa.
+> . . . . . . gli parve\
+> La faccia sua . . . . . lunga e grossa\
+> Come la pina di San Pietro a Roma,\
+> E a sua proporzione eran l'altre ossa.
 
 Poi, con sorpresa non minore, ne comincia a sentire lo strano linguaggio:
 
@@ -555,8 +555,8 @@ Poi, con sorpresa non minore, ne comincia a sentire lo strano linguaggio:
 
 parole, forse, tratte da più lingue d'Oriente, dove avvenne la confusione, di cui colpiva Iddio i costruttori della torre Babelica, e cominciò la formazione delle lingue nuove. E Virgilio gli addita allora colui, che forse aveva proposto agli altri il superbo pensiero, benchè di questo la Scrittura non faccia parola:
 
-Questi è Nembrotto, per lo cui mal coto\
-Pure un linguaggio nel mondo non s'usa.
+> Questi è Nembrotto, per lo cui mal coto\
+> Pure un linguaggio nel mondo non s'usa.
 
 L'accoppiamento, che pone qui il Poeta, di questi due fatti biblici, è di profondissima significazione: dandoci da una parte un'idea di quel che dovette essere l'umano arbitrio nell'uomo innocente; una potenza veramente gigante, con cui senza difficoltà e fatiche di sorta avrebbe dominato tutto l'universo, così come Dio gliene aveva imposto il comando; e dall'altra mostrandoci la terribile lacerazione, fatta dalla colpa all'opera divina, per cui si scompaginava nell'uomo l'unità del pensiero e del volere, e a poco a poco l'unità della lingua, dell'azione, della scienza e della vita; non restandogliene che come un mesto ricordo, ed una speranza, poichè Dio glie n'ebbe promessa la riparazione.
 

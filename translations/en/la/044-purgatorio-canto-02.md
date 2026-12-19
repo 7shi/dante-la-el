@@ -16,19 +16,19 @@ In this second canto the first kind of delay is treated, namely that which comes
 
 In the second part, which begins there:
 
-The crowd that remained there wild; La turba che rimase [li] selvaggia,
+> The crowd that remained there wild; La turba che rimase [li] selvaggia,
 
 a crowd of souls carried by the angel and their condition are described.
 
 In the third part, which begins there:
 
-I saw one of them; Eo vidi una di loro,
+> I saw one of them; Eo vidi una di loro,
 
 special mention is made of one of them, which was a modern soul.
 
 In the fourth, which begins there:
 
-And I: If a new law; E io: Se nova legge,
+> And I: If a new law; E io: Se nova legge,
 
 the author invites that soul to sing.
 
@@ -156,6 +156,6 @@ Nor could the Poet, speaking to those who are still on the way, have used a diff
 
 “The souls that are in Purgatory (according as it seems to me I understand) can have no other choice than to be in that place: and this is by the ordinance of God, who has done this justly. Nor can they turn back anymore toward themselves, nor say: I have committed such sins, for which I deserve to stay here. Nor can they say: I would I had not committed them, because I would now go into Paradise. Nor say: This one comes out of here sooner than I; or: I shall come out sooner than that one. They can have no memory of their own, nor likewise of others, whether for good or for evil, that causes in them greater affliction than their ordinary measure. But they have so great a contentment in being in the ordinance of God, and that He should work all that pleases Him, and how it pleases Him, that concerning themselves they cannot think with any greater pain to themselves. And they see only the working of the divine goodness, which has so great mercy toward man in order to lead him to itself, that of pain or of good that might befall them as their own, nothing can be seen by them; and if they could see it, they would not be in pure charity. Neither can they see that they are in those pains for their sins, and they cannot hold that sight in their mind, which cannot exist in the said place, because there one can no longer actually sin. The cause of the Purgatory that they have in themselves, they see once only in passing from this life, and afterward they nevermore see it; because otherwise there would be self-regard. Those souls being therefore in charity, and no longer able to swerve from it by any actual defect, they can no longer will or desire anything save the pure will of pure charity; and being in that purgatorial fire, they are in the divine ordinance, which is pure charity: and they can no longer swerve from it in anything; because they are deprived as much of actually sinning as they are of actually swerving (*Treat. on Purg.*, ch. I).” Therefore it is most true that in the yonder world we shall recognize one another, as Casella recognized Dante, and Dante recognized him, and that, just as we already loved one another in the mortal body, there likewise we shall love one another; yet so enraptured and absorbed in God even from Purgatory, and in heaven afterward made one thing with Him, that in the vision of Him will be our every other vision, and His infinite love will be our every other love, which set out from the love of Him and in that same love of Him shall have its fulfillment. The pausing, which the Poet feigns, of the spirits who were with Casella, so captivated by the song, wherewith he inclined to gratify his friend,
 
-As if nothing else touched the mind of any,
+> As if nothing else touched the mind of any,
 
 shows us the ease with which, so long as we remain among the finite and sensible appearances of this life, not even the most spiritual succeed in freeing themselves altogether from the seduction of created images, shadows of eternal beauty: “Seven times a day the just man falls”; and hence the cries of Paul, though so valiant a fighter that he merited to be caught up to a foretaste of the life beyond in the third heaven: “Wretched man that I am! who shall deliver me from this body of death (*Rom*. VII)?” And a body of death our body here below truly is, after sin broke the harmony in which man had been ordained by God to endure into eternity in body and spirit, without their being separated: yet in Purgatory we shall no longer have the body, and at the resurrection through the power of Christ we shall take it up again, as Paul says, from corruptible made incorruptible, and from mortal raised to immortality. A theme so splendidly unfolded by him in the fifteenth chapter of his First Epistle to the Corinthians, that, on reading it, you seem to feel most vividly within yourself the seed of that miraculous transformation.

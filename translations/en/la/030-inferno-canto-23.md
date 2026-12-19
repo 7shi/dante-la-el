@@ -180,20 +180,20 @@ In this the Poet, more perhaps than in all his other most admirable conceptions,
 
 Indeed, when Judas, once the frenzy of the passion that mastered him had ceased, saw before himself the betrayal he had committed, he could no longer bear to look upon himself, and in despair hanged himself. But let us leave Judas, of whom we shall have occasion to speak where he is confined by divine justice, and let us pause at Caiaphas, whom the Poet recalls here. He lies, according as he is portrayed by Alighieri, crucified on the ground with three stakes, and
 
-. . . . he must feel\
-Whoever passes, how he weighs first,
+> . . . . he must feel\
+> Whoever passes, how he weighs first,
 
 that is, every hypocrite, or rather, the weight of all the hypocrisy that is, that was, that shall be, so long as the present life endures. Thus he pays the penalty for those hypocritical words, made prophetic against and beyond his own intent,
 
-. . . . . . . that it was fitting\
-To put one man to torments for the people.
+> . . . . . . . that it was fitting\
+> To put one man to torments for the people.
 
 He meant that with the death of Christ the Hebrew nation would regain its ancient greatness, and instead it got from it the destruction of Jerusalem, the loss of nationality, slavery, and dispersion over all parts of the globe; whereas from that death all the remaining nations indeed received redemption and life.
 
 It seems to us noteworthy what the Poet observes, namely that, at the sight of him, Caiaphas
 
-. . . . . writhed all over,\
-Blowing into his beard with sighs;
+> . . . . . writhed all over,\
+> Blowing into his beard with sighs;
 
 perhaps because, at that sight, the memory of the crime committed had awakened in him more vividly than ever.
 

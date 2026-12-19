@@ -38,17 +38,17 @@ In septimo capitulo, scilicet in isto, quod incipit: *Postquam caripendia*, etc.
 
 In secunda, que incipit ibi:
 
-O gloria Latinorum; O gloria di Latini,
+> O gloria Latinorum; O gloria di Latini,
 
 auctor ponit commendationem Sordelli, factam de eloquentia Virgilii.
 
 In tertia, que incipit ibi:
 
-Sed si tu scis; Ma si tu sai,
+> Sed si tu scis; Ma si tu sai,
 
 auctor describit in generali locum, ubi monstrantur isti valentes principes et domini, qui sunt hic predicta de causa. In quarta, que incipit ibi:
 
-Priusquam solis paucum; Prima che il poco sole,
+> Priusquam solis paucum; Prima che il poco sole,
 
 auctor ponit et nominat in speciali aliquos istorum.
 

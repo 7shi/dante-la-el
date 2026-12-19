@@ -14,19 +14,19 @@ In the thirtieth canto, which begins: *Perhaps six thousand miles*, etc., the au
 
 In the second part, which begins there:
 
-Such as I leave her; Cotal la quale io lascio,
+> Such as I leave her; Cotal la quale io lascio,
 
 the author describes the Empyrean heaven and Paradise under a fair figure.
 
 In the third part, which begins there:
 
-There is no child; Non è fante,
+> There is no child; Non è fante,
 
 the author describes the Empyrean heaven in its proper form.
 
 In the fourth part, which begins there:
 
-And in that great seat; E [in] quel gran seggio,
+> And in that great seat; E [in] quel gran seggio,
 
 the author places a great, empty seat, which was prepared for a certain illustrious soul.
 
@@ -161,23 +161,23 @@ The theme of the light of glory, marvelously symbolized here in the living light
 
 What is the light of glory? He answers:
 
-. . . . . a living light shone round about me,\
-And left me swathed in such a veil\
-Of its effulgence, that nothing appeared to me.\
-Ever the Love that quiets this heaven\
-Welcomes into itself with such a salutation,\
-To make the candle ready for its flame.\
-. . . . . . . . . I perceived\
-Myself to rise above my own power;\
-And with new sight I was rekindled,\
-Such that no light is so pure\
-That my eyes could not have withstood it.
+> . . . . . a living light shone round about me,\
+> And left me swathed in such a veil\
+> Of its effulgence, that nothing appeared to me.\
+> Ever the Love that quiets this heaven\
+> Welcomes into itself with such a salutation,\
+> To make the candle ready for its flame.\
+> . . . . . . . . . I perceived\
+> Myself to rise above my own power;\
+> And with new sight I was rekindled,\
+> Such that no light is so pure\
+> That my eyes could not have withstood it.
 
 Thought and love are vital acts that cannot but spring from an initial and concreated energy of the spirit, or from a new superinfused vigor. Now since the natural power of the intellect cannot of itself rise to the supernatural vision in which it finds rest, it is clear that it must receive a strengthening from on high, in order to enter into the full illumination of beatific love. But what is this strengthening? Here is where our mind, as the Poet would say, has short wings, and where, wishing to cross the limits that divide the finite from the infinite, it loses its way: for even if we catch a glimpse in mystery of its distant horizons, it is not possible for us to discern them or affirm them with clarity. Nor should this cause wonder. If in many questions, even natural ones, we must confess our powerlessness to exhaust them, shall we be amazed that this happens where the regions of the ineffable, that is, of the infinite, are touched? Nor by stopping at its threshold is our understanding diminished; rather, it feels something that draws it to itself, beyond itself, and receives no small comfort therefrom; whereas, obstinately persisting in crossing those bounds, it finds itself entangled in a struggle that plunges it into desolation.
 
 What can be held for certain in the matter of the beatific vision is that the natural light of our intellect, which now makes us so proud, and which seems and in reality is so great a thing (since among the things of nature it rises as prince and judge above all others), compared with the beatific light is mist, darkness, nay blindness, as the Poet says with that phrasing of his all in relief:
 
-And left me swathed in such a veil\
-Of its effulgence, that nothing appeared to me.
+> And left me swathed in such a veil\
+> Of its effulgence, that nothing appeared to me.
 
 The beatific vision (he continues) proceeds from our intellect, aided by grace, in the same way that a well-prepared candle takes fire. And he means that grace with its light kindles the soul and disposes it to burn; while the act of shining forth which the soul performs in burning is signified by the lighted candle. The kindling or strengthening descends from on high, that is, from God; in short, it is supernatural. Indeed, the Poet, swathed in the light of glory, feels himself *rise above* his own power and be made divine. Once the light of glory is infused, the mystery—that is, the inadequacy between the intellect and things—vanishes; and then, however divinely pure that light may be, there is no longer a limit beyond which the mind cannot gaze fixedly and extend itself. Which does not mean that the blessed are omniscient, a divine attribute incommunicable to a creature: rather, that each thing taken singly can be known by us in heaven without difficulty. To embrace the entire universality, united and harmonious, belongs solely to Him who measures Himself in Himself, and holds the center of every created and creatable entity, and is its supreme beginning and end.

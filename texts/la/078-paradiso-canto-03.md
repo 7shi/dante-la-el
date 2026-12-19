@@ -474,9 +474,9 @@ Accennando a questo tema, primamente è da ricordare la terzina del canto ventot
 
 Quinci si può veder come si fonda L'esser beato nell'atto che vede, Non in quel ch'ama, che poscia seconda; imperocchè da essa il più dei Commentatori, tra' quali anche grandissimi, inferirono che senza nessun dubbio tenesse egli la sentenza, la quale nell'atto dell'intendere pone il *formale* della beatitudine eterna, in opposizione all'altra che lo pone nell'atto della volontà. Se non che in questo canto egli espressamente ne determina il formale nella volontà, fatta una sola cosa con la divina. Piccarda ne lo ammaestra dicendo:
 
-Frate, la nostra volontà quïeta Virtù di carità, che fa volerne Sol quel ch'avemo, e d'altro non ci asseta.
+> Frate, la nostra volontà quïeta Virtù di carità, che fa volerne Sol quel ch'avemo, e d'altro non ci asseta.
 
-Se disiassimo esser più superne, Foran discordi gli nostri disiri Dal voler di Colui, che qui ne cerne; Che vedrai non capere in questi giri, S'essere in caritate è qui necesse, E se la sua natura ben rimiri; Anzi è *formale* ad esto beato esse Tenersi dentro alla divina voglia, Per ch'una fansi nostre voglie stesse.
+> Se disiassimo esser più superne, Foran discordi gli nostri disiri Dal voler di Colui, che qui ne cerne; Che vedrai non capere in questi giri, S'essere in caritate è qui necesse, E se la sua natura ben rimiri; Anzi è *formale* ad esto beato esse Tenersi dentro alla divina voglia, Per ch'una fansi nostre voglie stesse.
 
 La prima sentenza è della scuola Tomistica, la seconda della Francescana, guidata dal Sottile Dottore Scoto.
 

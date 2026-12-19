@@ -27,19 +27,19 @@ Here begins the third Cantica of Dante Alighieri of Florence, which is called *P
 
 In the second, which begins there:
 
-It rises, or comes forth, for mortals; Sorge ai mortali,
+> It rises, or comes forth, for mortals; Sorge ai mortali,
 
 the author shows how by the work of Beatrice he was prepared and disposed to ascend into heaven.
 
 In the third part, which begins there:
 
-If I was only of myself; Se io era solo di me,
+> If I was only of myself; Se io era solo di me,
 
 the author describes his ascent into heaven with his great wonder.
 
 In the fourth part, which begins there:
 
-If I was of the first doubt; Se io fui del primo dubbio,
+> If I was of the first doubt; Se io fui del primo dubbio,
 
 it is shown how all things naturally tend toward a good end and how the true end of man is the supreme eternal beatitude.
 
@@ -194,11 +194,11 @@ Now the author concludes, with Beatrice speaking, that he ought no longer to mar
 
 The Poet, having descended to the very center of Hell, and having ascended from down there to come forth in the opposite hemisphere of our globe, there took up the lofty mountain of Purgatory, reached its summit, and there having tasted for a little while of Eden, where
 
-. . . the human root was innocent,
+> . . . the human root was innocent,
 
 finally took flight to reach, from sphere to sphere, the immense center, where God reveals Himself to His elect in all the fullness of that glory of which in this universe He gave them scarcely a foretaste,
 
-In one part more, and less elsewhere.
+> In one part more, and less elsewhere.
 
 What is that glory? Here, more than elsewhere, is manifested the loftiness, nay, the sublimity, of Christianity in the universal, transcendent, and divine conceptions that it furnishes to us; supreme among them all being that of Paradise, which originates from the very depth of the divine essence itself—that, namely, of the immense and blessed citizenry which all predestined spirits, eternally happy, will there compose.
 
@@ -212,8 +212,8 @@ This breaking of the bars within which our soul is now imprisoned will be the pa
 
 Finally, before closing, we shall note a doctrine that is debated with free disputation among theologians, and which Dante, as in many other capital questions, understands in the sense of the Franciscan School. The opening of the human mind to the beatific vision will assuredly be a substantially divine event, because the mind too, being a part of the universe, cannot transcend itself to embrace the whole. Yet, this being granted, it is disputed whether such a vision will take place according to the law which seems to many essential to human thought, and which is certainly universal—namely, the folding back of thought upon itself, affirming and as it were appropriating the thing seen by means of the interior word. To the Thomists this savors of the impossible, because the human word, being a part and finite, cannot express the whole and the infinite: to the followers of the Seraphic Doctor, on the contrary, it seems otherwise, as they rely upon the power of love, which, even while pouring itself wholly into the beloved object, wills the possession of it by a vital act, and therefore affirms it—with an affirmation not wholly its own, but both its own and that of the ineffable divine power. The Poet hints at it in the following tercet:
 
-In the heaven that receives most of His light\
-I was, and I saw things which *to retell*\
-He who descends from up there neither knows nor can.
+> In the heaven that receives most of His light\
+> I was, and I saw things which *to retell*\
+> He who descends from up there neither knows nor can.
 
 In the word *retell* (*ridire*), which implies *having said before*, lies the indicated concept of the school of Saint Bonaventura.

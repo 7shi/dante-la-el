@@ -52,7 +52,7 @@ Apparuit michi sicut aliquando apparet; E li ci apparve, siccom'egli appare, des
 
 In tertia parte movit auctor questionem isti domine de vento et de aqua, que sunt ibi preter naturalem cursum; que incipit ibi:
 
-Et qui es ante; E tu che dinanze.
+> Et qui es ante; E tu che dinanze.
 
 In quarta parte, que incipit ibi:
 
@@ -564,27 +564,27 @@ Ego me converti retro tunc totum ad meos poetas, et vidi quod cum risu audierunt
 
 Compendia maravigliosamente il Poeta in poche terzine di questo Canto la storia dell'uomo innocente, la funesta sua caduta e l'opera della pietà divina nel salvarlo.
 
-Lo sommo bene, che solo a sè piace,\
-Fece l'uom buono, e 'l ben di questo loco\
-Diede per arra a lui d'eterna pace.
+> Lo sommo bene, che solo a sè piace,\
+> Fece l'uom buono, e 'l ben di questo loco\
+> Diede per arra a lui d'eterna pace.
 
 Ma sventuratamente l'uomo
 
-Per sua diffalta qui dimorò poco;\
-Per sua diffalta in pianto e in affanno\
-Cambiò onesto riso e dolce giuoco.
+> Per sua diffalta qui dimorò poco;\
+> Per sua diffalta in pianto e in affanno\
+> Cambiò onesto riso e dolce giuoco.
 
 Nol volle tuttavia perduto senza rimedio la pietà divina; e mediante la redenzione gli restituiva la possibilità di far ritorno al luogo, da cui era stato escluso. Ma pur pentito ed espiato il suo fallo, come potrebbe riacquistare in quel luogo, arra di eterna pace, la primitiva sua felicità, col perenne ricordo del misfatto commesso? Sappiamo dai Libri Santi, che questo verrà cancellato dalla nostra coscienza interamente. Ed il Poeta ha qui trovato una stupenda immagine a significarlo, l'acqua cioè di una
 
-. . . . . . . fontana salda e certa,\
-Che tanto dal voler di Dio riprende,\
-Quant'ella versa da due parti aperta:
+> . . . . . . . fontana salda e certa,\
+> Che tanto dal voler di Dio riprende,\
+> Quant'ella versa da due parti aperta:
 
 la quale acqua, da una parte
 
-. . . . . . . con virtù discende\
-Che toglie altrui memoria del peccato,\
-Dall'altra d'ogni ben fatto la rende.
+> . . . . . . . con virtù discende\
+> Che toglie altrui memoria del peccato,\
+> Dall'altra d'ogni ben fatto la rende.
 
 E richiama il Genesi, dove dice: « Fons ascendebat e terra, irrigans universam faciem terrae (Gen. II). » Quest'acqua, limpida e pura d'integra creazione, noi crediamo che fu nel concetto del Poeta, com'è in sè, bel simbolo del soprannaturale tramutamento, che nella finale palingenesia si effettuerà di tutto il creato, quando tutte le sparse sue bellezze si raccoglieranno in una nuova, e a noi ancora viatori su questa terra inescogitabile, armonia, di cui fu un saggio quella del terrestre Paradiso. E di questa, alterata quasi subito dalla colpa, s'incontra, non che altro, memoria in tutte le mitologie pagane; argomento certo che essa esistè di fatto; la quale non essendo, nè potendo essere, perfetta per la finità e finalità della stessa creazione, doveva avere il suo compimento in un'altra infinita e duratura eternamente.
 
@@ -592,6 +592,6 @@ Adunque in un fine soprannaturale sta la piena felicità per cui siamo stati cre
 
 Nè l'uomo vi può rinunziare. Lo vediamo nella stessa irrequieta smania del nostro secolo, intestatosi a volerla raggiungere su questa terra, immaginando non sappiamo quale assetto di nazioni, in cui il dolore abbia fine: prove già fatte ripetutamente e sempre fallite, e che similmente falliranno oggi e in avvenire; imperocchè soltanto una virtù infinita può esserne il principio come il compimento; la virtù che Dio aveva data all'uomo nel terrestre Paradiso. Egli per sua diffalta se ne spogliò, e da quel dì furono cadute; cadute e dolori ineffabili, a'quali non si ripara che con la medesima virtù, riportataci da Cristo, ma rimanendo l'espiazione. Migliori pure l'uomo le sue sorti di quaggiù con quanto d'intelletto e di forza sente in sè stesso; con questo egli corrisponde ad uno de'fini che Dio ebbe nel crearlo; ma pretendere di arrivare alla piena felicità fuori di un aiuto soprannaturale che lo congiunga ad un'altra vita, è tal delirio che appena può concepirsi. Che dunque! La morte, a cui siamo inesorabilmente condannati, non basta a farcene convinti? o crederem noi che un disperato eroismo nell'incontrarla possa levarcene il dolore? e ammesso pure che alla morte succedesse l'annientamento, oltre che non v'è un'altra idea di tanta orridezza per chi possiede la vita, la sognata felicità dov'è? Avvalora il nostro ragionamento la stupenda immagine, che il Poeta seppe trovare dell'acqua della
 
-. . . . . . fontana salda e certa,
+> . . . . . . fontana salda e certa,
 
 nella quale, prima di entrare in cielo bisogna perdere ogni memoria de'commessi trascorsi, e riacquistar quella d'ogni ben fatto. Imperocchè, come la forza del male commesso è il peggior tormento da cui venga straziato l'umano spirito (si ricordi l'Innominato del Manzoni, che gridava: « Ho l'Inferno nel cuore! »); così la visione del bene, fatto senza mischianza di male, è l'unico vero compiacimento che l'uomo gusta anche su questa terra. Visione, che non potendo essere fuori della verità, perchè fuori di essa non è concepibile alcun bene, ce ne richiama un'altra, la quale somministrerebbe argomento a profonde meditazioni: vale a dire quello che quaggiù a noi, corti di mente, par male, farsi negli ordini della Provvidenza divina elemento di bene; diciamo in quanto ha di vero, di positivo e di reale. Onde sta scritto, che Dio cava la luce dalle tenebre, e che dal disordine trae un ordine più alto e perfetto, in cui il violato si ristori e acquisti nobiltà maggiore. E basta il fatto della prima colpa, la quale ebbe a riparo l'opera divina dell'Incarnazione, in cui l'umanità veniva elevata alla maggiore partecipazione della divinità a cui potesse mai pervenire, se non altro affrettandola, quando pure fosse stata il fine primario che Dio ebbe nel trar dal nulla questo universo.

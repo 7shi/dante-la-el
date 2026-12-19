@@ -148,8 +148,8 @@ And just as a good singer, a good lutenist, makes the movement of the string fol
 
 The dogma of the necessity of faith in order to obtain salvation, that is, to attain the ultimate supernatural end to which we are destined, has very often placed and still places in grave distress human consciences, which through lack of religious instruction have no true conception of it. And yet it shines with so much evidence and reasonableness that all the greatest intellects have accepted it, notwithstanding that they did not succeed in seeing its full harmony with that of an infinitely just God. And this is that which, in the words of our Poet,
 
-. . . . . . . . . . . . . that the world\
-Cannot see of divine grace,
+> . . . . . . . . . . . . . that the world\
+> Cannot see of divine grace,
 
 and whose depths not even in heaven will our sight be able to reach, as Augustine had already written: “To touch God in some small measure with the mind is great blessedness; to comprehend Him, however, is altogether impossible.” (*Serm*. XXXVII, On the Words of the Lord).
 
@@ -161,8 +161,8 @@ But on the other hand: those, then, who should be unable to receive the faith, e
 
 Nor to understand this is there, or could there be, any force of reasoning so great as faith itself humbly and sincerely received. This is that mysterious strength which Alighieri says he received:
 
-Thus from that divine image,\
-To make clear my short sight\
-Was given to me sweet medicine.
+> Thus from that divine image,\
+> To make clear my short sight\
+> Was given to me sweet medicine.
 
 And whoever possesses the precious gift understands what we say. We believe we may also add that if one were to recount only the facts of contemporary history, through which it appears that the miraculous reception of the faith by someone who was altogether far from it and when he would least have expected it is by no means rare, one would see that the Fathers neither erred nor exaggerated in affirming that if anyone lacked every other means of attaining it, God would send him an Angel from heaven.

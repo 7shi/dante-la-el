@@ -36,17 +36,17 @@ In vicesimosexto capitulo, quod incipit: *Gaude Florentia, ex quo es tam magna*,
 
 In secunda, que incipit ibi:
 
-Io stava sott'al ponte; Ego stabam prope pontem,
+> Io stava sott'al ponte; Ego stabam prope pontem,
 
 facit mentionem de duobus famosis spiritibus, scilicet Ulixe et Diomede.
 
 In tertia, que incipit ibi:
 
-O voi, che sete; O vos, qui estis,
+> O voi, che sete; O vos, qui estis,
 
 iste spiritus astutissimus narrat suam peregrinationem. In quarta, que incipit ibi:
 
-O Fratri, dissi; O Fratres, dixi,
+> O Fratri, dissi; O Fratres, dixi,
 
 indicat suam mortem et locum mortis sue et sotiorum suorum.
 
@@ -546,41 +546,41 @@ Nota quod multe sunt opiniones de morte Ulixis. Aliqui dicunt, quod filius domin
 
 Dante, in questo canto, accenna egli, o no, nel suo pensiero, al mondo degli antipodi, scoperto poi con tanta gloria nostra dal Colombo? Noi crediamo che sì. Imperocchè, se ci sorprendono, e hanno in sè del misterioso, que' versi di Seneca:
 
-. . . . . venient annis\
-Saecula seris, quibus Oceanus\
-Vincula rerum laxet, et ingens\
-Pateat tellus, Tiphisque novos\
-Detegat orbes, nec sit terris\
-Ultima Thule;
+> . . . . . venient annis\
+> Saecula seris, quibus Oceanus\
+> Vincula rerum laxet, et ingens\
+> Pateat tellus, Tiphisque novos\
+> Detegat orbes, nec sit terris\
+> Ultima Thule;
 
 il racconto, che qui fa Ulisse della navigazione intrapresa co' suoi compagni, « per divenir del mondo esperto », ci par tale, da non potersi dubitare che il Poeta tenesse per indubitata quella esistenza e ne presentisse il non lontano discoprimento. E non importa che nel Convito, secondo la comune scienza di que'dì scrivesse, per lui esser provato, « questo mondo (cioè la terra) stare in sè stabile e fisso in sempiterno »; e « assai bastare alla gente, alla quale parlava, per la grande autorità di Aristotile, sapere che questa terra è fissa, e non gira, e che essa col mare è centro al cielo (*Convito*, tratt. 11, cap. V). » La venerazione, che si aveva allora al Filosofo Stagirita, non gli consentì, nella prosa, dire altrimenti.
 
 Ci confermiamo nella nostra opinione, dall'aver egli conosciuta la legge universale di gravità, che poi acquistò tanta gloria al Newton, e dall'averla così mirabilmente espressa nel
 
-. . . . . . . . . . . . . . punto,\
-Al qual si traggon d'ogni parte i pesi:
+> . . . . . . . . . . . . . . punto,\
+> Al qual si traggon d'ogni parte i pesi:
 
 idea, che necessariamente dovette dargli la certezza scientifica della forma sferica del nostro globo, e quindi la facile credenza degli antipodi. E però, arrivato col suo maestro al centro infernale, potè tanto sicuramente trarsene fuora dalla parte opposta a quella per cui v'eran discesi, e quivi usciti sulle spiagge della ridente marina, fissare di nuovo il
 
-. . . bel pianeta, che ad amar conforta;
+> . . . bel pianeta, che ad amar conforta;
 
 e volti a destra, vagheggiare all'altro polo le quattro stelle,
 
-Non viste mai fuor che alla prima gente.
+> Non viste mai fuor che alla prima gente.
 
 Fin dal 1853 noi pubblicavamo, su questo maraviglioso racconto, le linee seguenti, in un lavoro che traducemmo dal francese (*L'arte in Italia, Dante Alighieri e la Divina Commedia, opera storico-critico-estetica del barone* DROUILHET DE SIGALAS, *volgarizzata, illustrata*, etc. tom. II; Genova, 1853): e confessiamo che il qui ripeterle ci torna di una tal quale compiacenza. In questo ammirabile racconto, messo in bocca di Ulisse, racconto così antico nella sostanza, come nuovo nella forma, e semplice come un canto di Omero, senza dubbio è qualcosa di misterioso, cioè una tal quale rivelazione vaga ed in confuso di un mondo lontano e insino allora sconosciuto. Qual'è mai questa terra perduta, che si nasconde là sotto, dove il sole discende, nelle onde dell'Oceano? E che cos'è quella montagna, che apparisce con le creste levate sopra le onde del mare? Insomma, che cos'è quel mondo nuovo, dimenticato nell'estremo occidente, a cui Ulisse e Diomede si avvisano di arrivare, ma invece, sopraffatti da un subbollimento d'onde, miseramente periscono?
 
 Tenendoci al simbolo, in questa breve e mesta istoria dell'intrepido navigatore, che precede il Colombo nel solcare mari ancora vergini, e nella sublime poesia che l'informa, tu senti il desiderio dell'incognito e dell'infinito, che travaglia senza posa tutte le anime grandi su questa terra; l'immenso desiderio, cioè, di conoscere, che mai in noi non quieta e che nulla può quaggiù soddisfare. Esso trasparisce dalle seguenti parole, profondamente filosofiche, di Ulisse:
 
-O frati,... che per cento milia\
-Perigli siete giunti all'occidente,\
-A questa tanto piccola vigilia\
-De' vostri sensi, ch'è del rimanente,\
-Non vogliate negar l'esperïenza,\
-Di retro al sol, del mondo senza gente.\
-Considerate la vostra semenza:\
-Fatti non foste a viver come bruti,\
-Ma per seguire virtute e conoscenza.
+> O frati,... che per cento milia\
+> Perigli siete giunti all'occidente,\
+> A questa tanto piccola vigilia\
+> De' vostri sensi, ch'è del rimanente,\
+> Non vogliate negar l'esperïenza,\
+> Di retro al sol, del mondo senza gente.\
+> Considerate la vostra semenza:\
+> Fatti non foste a viver come bruti,\
+> Ma per seguire virtute e conoscenza.
 
 E tale veramente è la grande missione, che l'uomo ebbe dalla Provvidenza su questa terra: far della sua vita un'aspirazione continua verso l'ideale sommo, che ne informa ed agita l'intelligenza, per conseguirlo e in esso trovar la luce di cui abbisogna, ed in questa quietare e aver pace. L'antico mondo non disconobbe questa nostra destinazione. Se non che, navigatore senza bussola, e appena con qualche lontano barlume, a cui rivolgersi, in sì vasto oceano, se giunse ad intraveder *la nuova terra* che cercava, non riuscì a mettervi il piede; anzi naufragò, e il mare gli si chiuse sopra. Così Socrate presentiva il vero dell'unità di Dio, e Platone quello dell'immortalità dell'anima; ma queste ed altre simiglianti verità, rotti avanzi di una rivelazione smarrita, non apparvero al loro intelletto che come avvolte di negre ombre in una immensa lontananza. Questo volle forse indicare l'Alighieri nella *montagna bruna ed alta tanto*, immersa nei vapori dell'occidente, che Ulisse e compagni intravvidero, quando da essa
 

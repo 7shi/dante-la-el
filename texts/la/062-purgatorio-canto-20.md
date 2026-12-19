@@ -36,7 +36,7 @@ Quidquid dicebam de illa unica sponsa Spiritus Sancti; Ch'io che diceva de quell
 
 In quarta parte, que incipit ibi:
 
-Nos iam recesseramus ab ipso; Nui eravam partiti già de esso.
+> Nos iam recesseramus ab ipso; Nui eravam partiti già de esso.
 
 describitur unum mirabile accidens, quod evenit ibi, et apparuit, sive emersit, in isto circulo avaritie.
 
@@ -590,15 +590,15 @@ ante. Terremotus ille et cantus ille fuerunt causa quod auctor habebat maximum d
 
 Ci eravam partiti appena (dice il Poeta) da Ugo Capeto (che gli narrò la propria progenie e i gravi mali fatti da essa patire all' Italia),
 
-Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
+> Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
 
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
 
 *Gloria in Excelsis*, tutti, *Deo* Dicean, per quel ch'io da vicin compresi, Onde intender lo grido si poteo.
 
-Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
+> Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
 
-Poi ripigliammo nostro cammin santo.
+> Poi ripigliammo nostro cammin santo.
 
 Compita la purgazione de' peccati più gravi, che da interna malizia dello spirito procedono ed in esso han sede, e dei minori, cioè de'sensuali, cancellato il massimo, che è l'avarizia, da prima un tremoto violentissimo, e poi un cantico di gioia su tutta la montagna, avvertono il Poeta, che un'anima, libera omai d'ogni pena e fatta agile come vento, spiccò il volo al cielo.
 

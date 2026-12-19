@@ -48,19 +48,19 @@ et quia celi diversimode influunt, dum influunt ad bonum, utile esset quod homin
 
 In secunda parte, que incipit ibi:
 
-Inde fecit se unum magis; Indi fecesi l'un,
+> Inde fecit se unum magis; Indi fecesi l'un,
 
 auctor describit unam animam illustrem, modernam et regalem.
 
 In tertia parte, que incipit ibi:
 
-Ex quo ego dixi: Ego credo; Perch'io dissi: Io credo,
+> Ex quo ego dixi: Ego credo; Perch'io dissi: Io credo,
 
 auctor movet unam questionem predicte anime, quam ipsa anima pulchre solvit.
 
 In quarta parte, que incipit ibi:
 
-Nunc illud quod tibi erat; Or quel che te era,
+> Nunc illud quod tibi erat; Or quel che te era,
 
 illa anima ponit unam generalem conclusionem circa materiam questionis declarate.
 
@@ -558,9 +558,9 @@ Nè l'uomo è senza la società, nè la società senza l'uomo, sia in terra, sia
 
 A tal vero accenna in questo canto il nostro Poeta, chiedendo:
 
-. . . or di', sarebbe peggio\
-Per l'uomo in terra, se non fosse cive?\
-Sì, rispos' io; e qui ragion non chieggio.
+> . . . or di', sarebbe peggio\
+> Per l'uomo in terra, se non fosse cive?\
+> Sì, rispos' io; e qui ragion non chieggio.
 
 Eppure questa naturale costituzione, fatta da Dio, dell'umanità da lui creata, tanto evidente all' intelletto dell'Alighieri, venne con altissima superbia negata da que' pretesi filosofi, da'quali nello scorso secolo fu preparata la più spaventosa delle rivoluzioni che abbia veduto il mondo, ed in cui sarebbe rimasto inabissato, se la Provvidenza divina, a cui tutto è soggetto, non l'avesse fermata nelle mani di colui che se ne impadroniva, e il cui valore di guerra gli piegava davanti attonita tutta l'Europa. Per que'superbi, l'uomo, nato a vivere selvaggio, contro natura era stato condotto a vivere in civile società!
 

@@ -16,19 +16,19 @@ In this seventeenth canto, which begins: *Remember, reader*, the author sets for
 
 In the second part, which begins there:
 
-As sleep is broken; Come se frangie el sonno.
+> As sleep is broken; Come se frangie el sonno.
 
 is set forth the apparition of the angel, who purges and washes the author from the vice of wrath.
 
 In the third, which begins there:
 
-Already they were above us; Già eran sopra noi,
+> Already they were above us; Già eran sopra noi,
 
 the author subtly investigates whence sloth is born.
 
 In the fourth, which begins there:
 
-Hence you can apprehend; Quinci comprender poie,
+> Hence you can apprehend; Quinci comprender poie,
 
 the author concludes that love is the seed from which arise all meritorious acts and also demeritorious ones.
 

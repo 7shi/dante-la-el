@@ -22,19 +22,19 @@ In isto secundo capitulo tractatur de prima specie retardationis, scilicet que f
 
 In secunda parte, que incipit ibi:
 
-Turba que remansit ibi silvestris; La turba che rimase [li] selvaggia,
+> Turba que remansit ibi silvestris; La turba che rimase [li] selvaggia,
 
 describitur una turba animarum ab angelo portatarum et earum conditio.
 
 In tertia parte, que incipit ibi:
 
-Ego vidi unam illarum; Eo vidi una di loro,
+> Ego vidi unam illarum; Eo vidi una di loro,
 
 fit singularis mentio de una illarum, que erat anima moderna.
 
 In quarta, que incipit ibi:
 
-Et ego: Si nova lex; E io: Se nova legge,
+> Et ego: Si nova lex; E io: Se nova legge,
 
 invitat auctor illam animam ad cantandum.
 
@@ -498,6 +498,6 @@ Nè il Poeta, parlando a chi si trova ancora in via, poteva usare diverso lingua
 
 « Le anime che sono nel Purgatorio (secondo che mi par comprendere), non possono avere altra elezione che di essere in esso luogo: e questo è per l'ordinazione di Dio, il quale ha fatto questo giustamente. Nè si possono più voltare verso sè stesse, nè dire: Io ho fatto tali peccati, per i quali merito di star qui. Nè possono dire: Io non li vorrei aver fatti, perchè me n'anderei ora in Paradiso. Nè dire: Questi n'esce più presto di me; ovvero: Io n'uscirò più presto di quello. Non possono avere alcuna memoria propria, nè d'altri parimente, in bene, o in male, che in lor faccia maggior afflizione del suo ordinario. Ma hanno un tanto contento di essere nell'ordinazione di Dio, e ch'egli adoperi tutto quello che gli piace, e come gli piace, che di loro medesime non possono pensare con maggiore loro pena. E solamente veggono l'operazione della divina bontà, la quale ha tanta misericordia nell'uomo per condurlo a sè, che di pena o di bene che possa accadere in proprietà, non si può niente da esse vedere; e se 'l potessero vedere, non sariano in carità pura. Non possono vedere altresì che sieno in quelle pene per i loro peccati, e non possono tener quella vista nella mente, la quale non può essere in detto luogo, perchè non vi si può attualmente più peccare. La causa del Purgatorio che hanno in loro, la veggono una volta sola nel passare di questa vita, e poi mai più non la veggono; perchè altrimenti vi sarebbe proprietà. Essendo perciò quelle anime in carità, e da quella non potendo più deviare con attual difetto, non possono più volere nè desiderare se non il puro volere della pura carità; ed essendo in quel fuoco purgatorio, sono nell'ordinazione divina, la quale è carità pura: e non possono più in alcuna cosa da quella deviare; perchè sono private così di attualmente peccare, come il sono di attualmente deviare (*Tratt. del Purg*. cap. I). » Pertanto è verissimo che di là noi ci riconosceremo, come il Casella riconobbe Dante, e Dante riconobbe lui, e che, siccome già ci amammo nel mortal corpo, di là egualmente ci ameremo; ma così rapiti e assorti in Dio fin dal Purgatorio, in cielo poi fatti con lui una cosa sola, che nella visione di lui sarà ogni altra vision nostra, e l'infinito suo amore ogni altro nostro amore, il quale dall'amor di lui si partì e nello stesso amor di lui avrà il suo compimento. L'arrestarsi, che finge il Poeta, degli spiriti ch'erano col Casella, così sorpresi al canto, onde si piegò a contentar l'amico,
 
-Come a nessun toccasse altro la mente,
+> Come a nessun toccasse altro la mente,
 
 ci mostra la facilità, con cui, finchè restiamo tra le finite e sensibili parvenze di questa vita, nè anche i più spirituali riescano a liberarsi del tutto dalla seduzione delle immagini create, ombre della bellezza eterna: « Septies in die cadit iustus»; e però le grida di Paolo, benchè sì valoroso combattitore che meritò esser rapito ad un saggio della vita di là nel terzo cielo: « Me infelice! chi mi libererà da questo corpo di morte (*Ad Rom*. VII)? » E corpo di morte è veramente il corpo nostro quaggiù, dopo che la colpa ebbe rotta l'armonia, in cui l'uomo era stato ordinato da Dio ad infuturarsi corpo e spirito, senza che si separassero: ma nel Purgatorio il corpo non l'avremo più, e nel risorgimento per la virtù di Cristo lo ripiglieremo, come dice Paolo, da corruttibile fatto incorrotto, e da mortale levato alla immortalità. Argomento così splendidamente da lui svolto nel decimoquinto capitolo della prima sua Lettera a'Corinti, che, leggendolo, ti par di sentire vivissimo in te il germe di quella miracolosa trasformazione.

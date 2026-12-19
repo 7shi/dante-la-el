@@ -16,19 +16,19 @@ In this tenth canto, which begins: *Afterward we were within*, the author, havin
 
 In the second part, which begins there:
 
-We were ascending; Noi salivàm,
+> We were ascending; Noi salivàm,
 
 he explains concerning the way along which they went after they were within Purgatory.
 
 In the third, which begins there:
 
-Up yonder were not; Là su non era[n],
+> Up yonder were not; Là su non era[n],
 
 he sets forth very many examples, through which the proud can learn to curb their pride.
 
 In the fourth the author sets forth the general punishment by which the proud are punished, which begins there:
 
-While I was delighting myself; Mentre io me delectava.
+> While I was delighting myself; Mentre io me delectava.
 
 As for the first part, it must be noted that, as will appear in what follows, from love proceeds every sin and also every merit. But one love is evil, another good. Evil love is the cause of many evils. For some love is deceived, because the will always desires the good, or at least an apparent good: it is deceived sometimes, because it sometimes deems a thing to be good which is not good, and such love makes some way appear to be good which is not. For the love of earthly things makes a man believe happiness to be in certain things in which it is not; and thus man is often deceived. Such love is punished in Purgatory within the gate, through which the author had already entered with his master.
 
@@ -163,11 +163,11 @@ Step by step as the Poet advances in his mystical ascent toward the heights of t
 
 Of these images it pleases us to repeat here the following one, full of such and so divine a beauty that it will never be equaled by others.
 
-The Angel who came to earth with the decree of the peace wept for through many years, which opened heaven from its long interdict, appeared before us so true to life, graven there in a gentle bearing, that he seemed not an image that is silent.
+> The Angel who came to earth with the decree of the peace wept for through many years, which opened heaven from its long interdict, appeared before us so true to life, graven there in a gentle bearing, that he seemed not an image that is silent.
 
-One would have sworn that he was saying "Ave"; for there was imaged she who turned the key to open the lofty love.
+> One would have sworn that he was saying "Ave"; for there was imaged she who turned the key to open the lofty love.
 
-And she had in her bearing this speech impressed, *Ecce Ancilla Dei*, as properly as a figure is sealed in wax.
+> And she had in her bearing this speech impressed, *Ecce Ancilla Dei*, as properly as a figure is sealed in wax.
 
 Truly this thought is as profound as it is delicate—this of showing us the fault punished by the mere sight of the beauty wherewith virtue shines and of the reward that stands prepared for it; for it makes us feel all the greatness and nobility of the human soul, and all the horror that the fault contains within itself: and this the Poet does with images carved in the stone and set upright upon the mountain; images that are a powerful spur to desire the fullness of the perfection represented by them. Nor is it less noteworthy to place first, as though graver, the pain that, in such contemplation, comes from the examples of humility set on high: and afterward the other that comes from those symbolizing pride, stretched upon the ground: because, in truth, the loss of virtue and of its reward ought to wound more to the quick than the unseemliness of evil and its punishment. And between the one and the other are interspersed moral observations upon the vanity of earthly glory.
 
@@ -175,6 +175,6 @@ Finally, beyond measure delightful is the sovereignty which thought holds throug
 
 The Virgin, clothed with grace and humility, royal and poor, higher than any creature and submissive handmaid of her Lord; King David, dancing before the ark of the living God, and despised by one who knows not what humility is; the Emperor Trajan, bending to the reproaches of the wretched little widow, heartbroken over the death of her son: these are stories full of sublime intellectuality, and which mirror the divine thought no less worthily than the art that portrays them in marble. These dear images so move the Poet that he would fain nevermore part from them; and truly the divine is felt therein! Yet it behooves him to advance toward higher steps.
 
-While I was delighting to gaze upon the images of so many humilities, and precious to see for their Craftsman's sake, "Lo here—yet they make their steps few," murmured the Poet, "much people; these will direct us to the high steps."
+> While I was delighting to gaze upon the images of so many humilities, and precious to see for their Craftsman's sake, "Lo here—yet they make their steps few," murmured the Poet, "much people; these will direct us to the high steps."
 
 And therefore *his* eyes, which were intent on gazing, to see new things whereof they were eager, Turning toward him, were not slow.

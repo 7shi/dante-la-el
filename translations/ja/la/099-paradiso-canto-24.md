@@ -143,7 +143,7 @@
 
 我らが詩人の次の詩行を読んでみよう。
 
-. . . . . . . . . . . . . . . . Credo in uno Dio Solo ed eterno, che tutto il ciel muove, Non moto, con amore e con desio; Ed a tal creder non ho io pur prove Fisiche e metafisiche, ma dalmi Anche la verità che quinci piove Per Moisè, per Profeti e per li Salmi Per l'Evangelio, e per voi che scriveste Perchè l'ardente Spirto vi fece almi.
+> . . . . . . . . . . . . . . . . Credo in uno Dio Solo ed eterno, che tutto il ciel muove, Non moto, con amore e con desio; Ed a tal creder non ho io pur prove Fisiche e metafisiche, ma dalmi Anche la verità che quinci piove Per Moisè, per Profeti e per li Salmi Per l'Evangelio, e per voi che scriveste Perchè l'ardente Spirto vi fece almi.
 
 これらの詩行のうちに、後にペテロによって詩人に対して厳粛に承認された我々の見解を見ない者がいるだろうか。ペテロはそれを大いに喜び、3度も彼を胸に抱きしめたのである。そしてそれは熾天使的博士聖ボナヴェントゥラとその学派の見解である。彼は、信仰が知性の働きでありかつ意志の働きであること、すなわち後には分かれるが初めにおいては根源的な一性のうちに結び合っている働きであることを示した後に（『命題集』第3巻第23区分第2項第2部）、神への信仰は自然学的および形而上学的な論証によって神について得られる学知を決して排除するものではないと、「経験によって明らかであるように」と教えている（同書、第24区分、第2項、第3部）。そして彼はその極めて深遠な理由として次のように述べている。すなわち、共通の合意によって、理性的認識の光が伴わない信仰の働きは不可能である（というのも信仰は理性の服従であり、それゆえ理性にかなったものでなければならないからである）としても、現在の状態においては、必然的に同意を獲得するほどに完全な明証をもって霊に閃き輝く真理は1つもないということもまた、同様に真実である、と。実際、キケロがすでにその時代から断言していたように、また我々が日々の経験によって教えられているように、かつて否定されなかった真理など1つもないのである。
 

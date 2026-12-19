@@ -490,19 +490,19 @@ Ibi triumphat sub alto Filio Dei, idest sub Christo et Maria, de sua victoria, e
 
 Se divinamente bella e commoventissima è la preghiera, che il Poeta nella chiusura di quest'ultima sua Cantica mette su le labbra di San Bernardo in lode di Maria,
 
-Umile ed alta più che creatura,\
-Termine fisso d'eterno consiglio,
+> Umile ed alta più che creatura,\
+> Termine fisso d'eterno consiglio,
 
 perchè ella, alle preghiere di lui, gli ottenga da Dio, a cui è madre, il trar profitto a salute della triplice visione avuta, e con ciò ci fa conoscere di quale vivo e profondo affetto l'amasse, come figlio tenerissimo la propria genitrice; questo medesimo suo vivo e profondo affetto non si appalesa meno nell'arte mirabile, con cui in questo canto ventesimoterzo celebra l'ufficio pietoso, che ella ha, d'impetrar perdono e grazia ai raminghi figliuoli d'Eva, esuli in questa valle di dolore. Egli trova immagini così belle, così proprie, così nuove e divine, che ti par trovarti in una primavera celeste, e nascere a vita non peranco conosciuta. Idee e stile s'informano d'una semplicità che tocca il sublime; e leggendo ti senti trasportato in una luce così pura e trascendente, che l'anima se ne imparadisa. La quale luce esce da una Rosa, tutta attorniata di angelici cori, i quali adorano il Verbo divino in lei fattosi carne, ed è luce che empie di sè tutta l'eternale magione. Nessun commento potrebbe mai agguagliare i versi del Poeta, informati alla sublimità dond'ebbe l'inspirazione; e dalla terzina ventisettesima,
 
-Come a raggio di sol che puro mei,
+> Come a raggio di sol che puro mei,
 
 alla quarantesimasesta,
 
-Quivi trionfa sotto l'alto Filio\
-Di Dio e di Maria, di sua vittoria,\
-E con l'antico e col nuovo concilio,\
-Colui che tien le chiavi di tal gloria,
+> Quivi trionfa sotto l'alto Filio\
+> Di Dio e di Maria, di sua vittoria,\
+> E con l'antico e col nuovo concilio,\
+> Colui che tien le chiavi di tal gloria,
 
 è poesia di bellezza inarrivabile.
 
@@ -510,34 +510,34 @@ Donde mai tanta potenza d'ispirazione nel Poeta all'aspetto di una figliuola d'E
 
 Nè egli senza di un tal concetto, ossia senza l'illustrazione di una fede vivissima a cui corrispondesse l'affetto del cuore, avrebbe mai scritto, nè potuto scrivere, versi di tanta bellezza. Imperocchè solo nella luce di una tal fede potevano nascere idee ed immagini simiglianti; idee ed immagini, che concetti puramente umani non arriveranno mai ad imitare; nè altro che dalla potenza di tal fede operante sul cuore, poteva erompere l'onda poetica purissima e la parola che vi corrispondessero. Accenna egli chiaramente a questa sua fede, dove dice che il nome di Maria, da lui invocato mattina e sera, fu quello che lo concentrò tutto in sè stesso volgendolo a Cristo:
 
-Il nome del bel fior, ch'io sempre invoco\
-E mane e sera, tutto mi restrinse\
-L'animo ad avvisar lo maggior fuoco.
+> Il nome del bel fior, ch'io sempre invoco\
+> E mane e sera, tutto mi restrinse\
+> L'animo ad avvisar lo maggior fuoco.
 
 Manifesta poi la commozione del suo cuore, nell'ineffabile diletto che mostra di provare al correre della circolata onda armonica, in cui tutti gli spiriti celesti
 
-Facean sonar lo nome di Maria;
+> Facean sonar lo nome di Maria;
 
 e nel dipingerci con tanto e sì caro sentimento l'atto, con cui gli spiriti, fra i quali s'incontrava, alzarono gli sguardi verso la Madre divina, come la videro spingersi più in alto verso del suo Figliuolo: in quell'atto esprime il Poeta la dolce pena che di quell'allontanamento sentiva il suo cuore.
 
-E come fantolin, che in vèr la mamma\
-Tende le braccia poi che'l latte prese,\
-Per l'animo che'nfin di fuor s'infiamma;\
-Ciascun di quei candori in su si stese\
-Con la sua cima sì, che l'alto affetto\
-Ch'egli aveano a Maria mi fu palese.
+> E come fantolin, che in vèr la mamma\
+> Tende le braccia poi che'l latte prese,\
+> Per l'animo che'nfin di fuor s'infiamma;\
+> Ciascun di quei candori in su si stese\
+> Con la sua cima sì, che l'alto affetto\
+> Ch'egli aveano a Maria mi fu palese.
 
 Allora essi cantano *Regina coeli*, quasi a compenso di quella lontananza, ed egli non se ne sente minor conforto.
 
-Indi rimaser lì nel mio cospetto,\
-*Regina coeli* cantando sì dolce,\
-Che mai da me non si partì'l diletto.
+> Indi rimaser lì nel mio cospetto,\
+> *Regina coeli* cantando sì dolce,\
+> Che mai da me non si partì'l diletto.
 
 Da ultimo non è meno piena di fede e di pietà la conclusione:
 
-Oh quanta è l'ubertà che si soffolce\
-In quell'arche ricchissime, che fòro\
-A seminar quaggiù buone bobolce.\
-Quivi si vive e gode del tesoro\
-Che s'acquistò piangendo nell'esilio\
-Di Babilon, ove si lasciò l'oro.
+> Oh quanta è l'ubertà che si soffolce\
+> In quell'arche ricchissime, che fòro\
+> A seminar quaggiù buone bobolce.\
+> Quivi si vive e gode del tesoro\
+> Che s'acquistò piangendo nell'esilio\
+> Di Babilon, ove si lasciò l'oro.

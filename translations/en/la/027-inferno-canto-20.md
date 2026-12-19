@@ -14,7 +14,7 @@ In the twentieth canto, which begins: *Of a new punishment I must make verses*, 
 
 *Of a new punishment I must make verses*: this is the twentieth canto of *Inferno*, in which the author treats of diviners and augurs; which is divided into four parts. In the first of which is set forth the punishment of the diviners in general. In the second, which begins there:
 
-Drizza la testa; Lift up your head, he sets forth certain diviners in particular.
+> Drizza la testa; Lift up your head, he sets forth certain diviners in particular.
 
 In the third, which begins:
 
@@ -149,11 +149,11 @@ We have known persons who, upon hearing facts of which, even humanly speaking, o
 
 These maladies of our spiritual part are far graver and more painful than those of the body, and frightful is the ruin of morality and of knowledge that derives therefrom. And therefore Alighieri, apart from the disfigurement of the person through the twisted face which the wretches smitten in this circle have, sets down for them no other bodily torment; rather an inward grief, keen and continual, which forces them to weep without ceasing, moving slowly, without seeing where they turn their steps. And it is a marvelously expressive symbol of the state of their perverted souls. Singular also is it that here alone, and never elsewhere (as Tasso acutely notes in his *Observations on Dante*), pity for so great a disfigurement of the divine image is taxed by Virgil as culpable, as though it were a bringing of human passions to the judgment of God. And it signifies that such a sin, having no other incentive than a greedy and unrighteous will, is less than any other worthy of commiseration.
 
-. . . . . I wept, leaning against one of the crags\
-Of the hard ridge; so that my escort\
-Said to me: Are you too one of the other fools?\
-Here pity lives when it is wholly dead:\
-Who is more wicked than he\
-Who brings passion to the judgment of God?
+> . . . . . I wept, leaning against one of the crags\
+> Of the hard ridge; so that my escort\
+> Said to me: Are you too one of the other fools?\
+> Here pity lives when it is wholly dead:\
+> Who is more wicked than he\
+> Who brings passion to the judgment of God?
 
 Nor for such aberrations is there any other remedy than faith, the true rational homage to God, since with its infinite light it precisely fulfills the boundedness of our reason; bounded yes, certainly, and finite, yet which, united by its very creation to the Infinite whose work it is, cannot fail to sigh for its possession: which shall be in heaven!

@@ -16,19 +16,19 @@ The eighth canto, in which he continues the subject of the punishments of which 
 
 In the second, which begins there:
 
-Mentre noi correvam; While we were running,
+> Mentre noi correvam; While we were running,
 
 mention is made of a modern spirit, who was supremely proud.
 
 In the third, which begins there:
 
-Quivi il lasciammo:
+> Quivi il lasciammo:
 
-Here we left him,
+> Here we left him,
 
 the signs are set forth by which the city of Hell is shown to him. In the fourth, which begins there:
 
-Io vidi più di mille; I saw more than a thousand,
+> Io vidi più di mille; I saw more than a thousand,
 
 is described the great resistance made to the author himself and to his leader, lest they enter the city. First it must be noted, before coming down to the literal text, that this canto, although it is of low, that is, base material, is nevertheless artfully wrought.
 
@@ -168,8 +168,8 @@ And already on this side of it, namely the gate, there descends (*erta* [the ste
 
 Although Dante's journey through the three realms of eternity is not wholly out of keeping with the laws of poetic verisimilitude, yet he himself lets us know that it is not natural, but that to accomplish it he needed a most special aid from God, whose power has no bounds. The second canto of the *Inferno* stands as proof of this. And precisely because a journey of the spirit into the life beyond is a fact which, according to true theology, surpasses natural powers, it therefore comes about that Dante often alludes to the marvel which the spirits whom he encountered show upon seeing him—and likewise the demons themselves, often exclaiming, as here:
 
-Who is this who without death\
-Goes through the kingdom of the dead folk?
+> Who is this who without death\
+> Goes through the kingdom of the dead folk?
 
 Here, then, is offered to our consideration the wondrous manner in which Dante, as a profound theologian and a most able philosopher, undertakes to describe with imaginative colors—that is, with natural powers—that which in reality would have been possible only through supernatural powers. And truly the outcome inspires astonishment; so that both his contemporaries and posterity never cease to admire him, encountering a poetic vision almost bordering on reality. Let one read, in the "Life and Visions of Blessed Francesca Romana," recently published from a manuscript in the Vatican Archives by Mariano Armellini, the "Treatise on how Blessed Francesca was led in spirit by the angel Raphael to see the pains that souls suffer in Hell; and the Treatise on how she was led in holy vision to see the place of Purgatory": and let one compare them with Dante's poem. From the points of marvelous imaginative correspondence found therein, the reader will be able to judge how much Alighieri, illumined by faith, with his most powerful intellect caught sight of that truth, such as God often loves to show here below to some of His elect. To us those visions of the Saint seemed such as to arrest the thought of anyone who reflects philosophically.
 

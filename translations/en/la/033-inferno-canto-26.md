@@ -14,17 +14,17 @@ In the twenty-sixth canto, which begins: *Rejoice, Florence, since you are so gr
 
 In the second, which begins there:
 
-Io stava sott'al ponte; I stood near the bridge,
+> Io stava sott'al ponte; I stood near the bridge,
 
 he makes mention of two famous spirits, namely Ulysses and Diomed.
 
 In the third, which begins there:
 
-O voi, che sete; O you, who are,
+> O voi, che sete; O you, who are,
 
 that most astute spirit narrates his wandering. In the fourth, which begins there:
 
-O Fratri, dissi; O Brothers, I said,
+> O Fratri, dissi; O Brothers, I said,
 
 he indicates his death and the place of his death and that of his companions.
 
@@ -181,41 +181,41 @@ Note that there are many opinions concerning the death of Ulysses. Some say that
 
 Does Dante, in this canto, allude or not, in his thought, to the world of the antipodes, discovered afterward with such glory of ours by Columbus? We believe that he does. For, if those verses of Seneca surprise us, and have something of the mysterious in them:
 
-. . . . . there shall come in late\
-Years the ages in which Ocean\
-Shall loosen the bonds of things, and a mighty\
-Earth lie open, and Tiphys new\
-Worlds reveal, nor be to the lands\
-Thule the farthest;
+> . . . . . there shall come in late\
+> Years the ages in which Ocean\
+> Shall loosen the bonds of things, and a mighty\
+> Earth lie open, and Tiphys new\
+> Worlds reveal, nor be to the lands\
+> Thule the farthest;
 
 the account which Ulysses here gives of the navigation undertaken with his companions, "to become experienced of the world," seems to us such that one cannot doubt that the Poet held that existence as indubitable and had a presentiment of its not distant discovery. And it matters not that in the *Convito*, according to the common science of those days, he wrote that for him it was proved "that this world (that is, the earth) stands in itself stable and fixed forever"; and "that it suffices well enough for the people to whom he spoke, on the great authority of Aristotle, to know that this earth is fixed, and does not turn, and that it with the sea is the center to the heaven (*Convito*, treatise II, chap. V)." The veneration that was then had for the Stagirite Philosopher did not permit him, in prose, to say otherwise.
 
 We are confirmed in our opinion by his having known the universal law of gravity, which afterward won such glory for Newton, and by his having so admirably expressed it in the
 
-. . . . . . . . . . . . . . point,\
-Toward which from every part all weights are drawn:
+> . . . . . . . . . . . . . . point,\
+> Toward which from every part all weights are drawn:
 
 an idea which necessarily must have given him the scientific certainty of the spherical form of our globe, and hence the ready belief in the antipodes. And therefore, having arrived with his master at the infernal center, he could so confidently draw himself out from it on the side opposite to that by which they had descended thither, and there, having come forth upon the shores of the smiling sea, gaze anew upon the
 
-. . . fair planet, that encourages to love;
+> . . . fair planet, that encourages to love;
 
 and turned to the right, contemplate at the other pole the four stars,
 
-Never seen save by the first people.
+> Never seen save by the first people.
 
 As far back as 1853 we published, concerning this marvelous tale, the following lines, in a work that we translated from the French (*L'arte in Italia, Dante Alighieri e la Divina Commedia*, *historical-critical-aesthetic work by Baron* DROUILHET DE SIGALAS, *translated into Italian, illustrated*, etc., vol. II; Genoa, 1853): and we confess that repeating them here affords us a certain satisfaction. In this admirable narrative, placed in the mouth of Ulysses—a narrative as ancient in substance as it is new in form, and simple as a canto of Homer—there is without doubt something mysterious, that is, a certain vague and indistinct revelation of a distant and hitherto unknown world. What, then, is this lost land, which hides down below there, where the sun goes down, in the waves of the Ocean? And what is that mountain, which appears with its crests raised above the waves of the sea? In short, what is that new world, forgotten in the farthest west, which Ulysses and Diomed resolve to reach, but instead, overwhelmed by a surging of waves, miserably perish?
 
 Keeping to the symbol, in this brief and mournful story of the intrepid navigator, who precedes Columbus in plowing seas still virgin, and in the sublime poetry that informs it, you feel the longing for the unknown and for the infinite, which ceaselessly troubles all great souls upon this earth—the immense desire, that is, to know, which never rests within us and which nothing here below can satisfy. It shines forth from the following deeply philosophical words of Ulysses:
 
-O brothers,... who through a hundred thousand\
-Perils have reached the west,\
-To this so brief vigil\
-Of your senses, which is of the remainder,\
-Be not willing to deny the experience,\
-Behind the sun, of the world without people.\
-Consider your seed:\
-You were not made to live like brutes,\
-But to pursue virtue and knowledge.
+> O brothers,... who through a hundred thousand\
+> Perils have reached the west,\
+> To this so brief vigil\
+> Of your senses, which is of the remainder,\
+> Be not willing to deny the experience,\
+> Behind the sun, of the world without people.\
+> Consider your seed:\
+> You were not made to live like brutes,\
+> But to pursue virtue and knowledge.
 
 And such truly is the great mission that man received from Providence upon this earth: to make of his life a continual aspiration toward the supreme ideal, which informs and stirs his intelligence, in order to attain it and in it find the light of which he has need, and in this light to rest and have peace. The ancient world did not fail to recognize this destination of ours. Yet, a navigator without a compass, and with scarcely some distant glimmer to turn toward in so vast an ocean, if it came to catch a glimpse of *the new land* it was seeking, it did not succeed in setting foot upon it; nay, it suffered shipwreck, and the sea closed over it. Thus Socrates had a presentiment of the truth of the unity of God, and Plato of that of the immortality of the soul; but these and other like truths, broken remnants of a lost revelation, appeared to their intellect only as wrapped in dark shadows in an immense distance. This perhaps Alighieri wished to indicate in the *dark mountain and so high*, immersed in the vapors of the west, which Ulysses and his companions glimpsed, when from it
 

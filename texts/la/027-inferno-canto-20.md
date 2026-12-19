@@ -28,7 +28,7 @@ In vicesimo capitulo, quod incipit: *De nova pena me oportet facere versus*, etc
 
 *De nova pena me oportet facere versus*: istud est vicesimum capitulum Inferni, in quo auctor tractat de divinatoribus et auguribus; quod dividitur in quatuor partes. In quarum prima ponitur pena divinatorum in generali. In secunda, que incipit ibi:
 
-Drizza la testa; Erige caput, in speciali ponit aliquos divinatores.
+> Drizza la testa; Erige caput, in speciali ponit aliquos divinatores.
 
 In tertia, que incipit:
 
@@ -482,11 +482,11 @@ Abbiamo conosciuto persone, che all'udir fatti dei quali, anche umanamente parla
 
 Queste malattie della nostra parte spirituale, sono assai più gravi e dolorose che non quelle del corpo, e spaventevole è la rovina della moralità e della scienza che ne deriva. E però l'Alighieri, all'infuora dello sfiguramento della persona, per il volto stravolto, che hanno gli sciagurati percossi in questo girone, non pone per essi altra pena del corpo; bensì un duolo interno, vivo e continuo, che gli sforza a lacrimare senza interruzione, movendosi lenti, senza vedere dove volgano il passo. Ed è simbolo mirabilmente espressivo dello stato dell'animo loro stravolto. Singolare è altresì che qui soltanto, e non mai altrove (nota acutamente il Tasso, nelle sue Osservazioni a Dante) vien da Virgilio tacciata di colpevole la pietà per tanto sfiguramento dell'immagine divina, come se fosse un recare passioni umane al giudizio di Dio. E significa che tal colpa non avendo altro incentivo che la volontà cupida e men retta, è meno di ogni altra degna di commiserazione.
 
-. . . . . io piangea, poggiato ad un de' rocchi\
-Del duro scoglio; sì che la mia scorta\
-Mi disse: Ancor se' tu degli altri sciocchi?\
-Qui vive la pietà quand'è ben morta:\
-Chi è più scellerato di colui\
-Che al giudicio di Dio passïon porta?
+> . . . . . io piangea, poggiato ad un de' rocchi\
+> Del duro scoglio; sì che la mia scorta\
+> Mi disse: Ancor se' tu degli altri sciocchi?\
+> Qui vive la pietà quand'è ben morta:\
+> Chi è più scellerato di colui\
+> Che al giudicio di Dio passïon porta?
 
 Nè a tali aberrazioni v'è altro rimedio che la fede, vero omaggio razionale a Dio, da che essa compie appunto con la sua luce infinita la limitatezza della ragione nostra; limitata sì certo e finita, ma che, unita per la stessa sua creazione all'Infinito di cui è opera, non può non sospirarne il possedimento: il che sarà nel cielo!

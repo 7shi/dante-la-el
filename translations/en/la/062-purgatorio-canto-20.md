@@ -22,7 +22,7 @@ Whatever I said of that sole spouse of the Holy Spirit; Ch'io che diceva de quel
 
 In the fourth part, which begins there:
 
-We had already departed from him; Nui eravam partiti già de esso.
+> We had already departed from him; Nui eravam partiti già de esso.
 
 there is described a marvelous occurrence, which came to pass there, and appeared, or emerged, in this circle of avarice.
 
@@ -203,15 +203,15 @@ Afterward we resumed our holy journey, looking back at the shades who lay upon t
 
 Scarcely had we departed (says the Poet) from Hugh Capet (who narrated to him his own lineage and the grievous ills that it caused Italy to suffer),
 
-When I felt, like a thing that falls, the mountain tremble: whereupon a chill seized me, such as is wont to seize him who goes to death.
+> When I felt, like a thing that falls, the mountain tremble: whereupon a chill seized me, such as is wont to seize him who goes to death.
 
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Then began on all sides a cry such that the master drew toward me, saying: Fear not, while I guide you.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Then began on all sides a cry such that the master drew toward me, saying: Fear not, while I guide you.
 
 *Gloria in Excelsis*, all, *Deo* they were saying, from what I gathered close by, whence the cry could be understood.
 
-We stood motionless and in suspense, like the shepherds who first heard that song, until the trembling ceased, and it was ended.
+> We stood motionless and in suspense, like the shepherds who first heard that song, until the trembling ceased, and it was ended.
 
-Then we resumed our holy way.
+> Then we resumed our holy way.
 
 Once the purgation of the more grievous sins—which proceed from inward malice of the spirit and have their seat therein—and of the lesser ones, namely the sensual sins, is completed, and the greatest of them, which is avarice, has been blotted out, first a most violent earthquake, and then a canticle of joy over the whole mountain, inform the Poet that a soul, freed henceforth from every pain and made swift as the wind, took flight to heaven.
 

@@ -34,21 +34,21 @@ Here a certain doubt is raised, as follows. Those children who died before the u
 
 In the second part, which begins there:
 
-And know that from the lower tier downward; E sappi che del grado in giù,
+> And know that from the lower tier downward; E sappi che del grado in giù,
 
 the author describes the glory and beatitude of the innocent little ones, and treats thoroughly a subtle doubt concerning that matter.
 
 In the third part, which begins there:
 
-Look now upon the face:
+> Look now upon the face:
 
-Riguarda omai nella faccia,
+> Riguarda omai nella faccia,
 
 the author describes the felicity and glory of the Blessed Virgin Mary, which surpasses all.
 
 In the fourth part, which begins there:
 
-But come now; Ma vieni omai,
+> But come now; Ma vieni omai,
 
 the author describes certain illustrious spirits both of the Old and of the New Testament.
 
@@ -205,12 +205,12 @@ To the order of morality, merit is essential, just as to the principle of though
 
 The idea of merit stands between two others, which it joins in a bond of justice and love, namely innocence and reward; and merit is like the flower that blossoms from innocence and gives the fruit of eternal life. Here on earth, where the order of dignity unfolds in an order of succession, the three states—of innocence, of merit, and of reward—unfold one after another, intertwining and interpenetrating with a continual alternation of increases and decreases, according as the creature more or less seconds the work of divine grace; but in heaven, where everything has reached its term of ideal perfection, innocence, merit, and reward are immanent, like three sides of a pyramid that meet at the apex and mutually complete one another. Not there, therefore, do the blessed merit any further; rather, rich in the degree of merit acquired or received and consummated therein, they have all the felicity to which they aspired: a felicity in each of them and in all so full and abundant that every requirement of nature is infinitely surpassed by it.
 
-The King, through whom this kingdom rests\
-In so great love and in so great delight\
-That no will is bold to ask for more,\
-Creating all minds in His joyful sight,\
-Endows them with grace at His pleasure\
-Diversely; and here let the fact suffice.
+> The King, through whom this kingdom rests\
+> In so great love and in so great delight\
+> That no will is bold to ask for more,\
+> Creating all minds in His joyful sight,\
+> Endows them with grace at His pleasure\
+> Diversely; and here let the fact suffice.
 
 This preeminent height of the reward, which is God Himself, shows us that the three aforesaid endowments are a divine gift, because no creature, simply because it is a creature—that is, finite—could acquire a proportionate perfection. And therefore a divine gift is supernatural innocence, whereby the soul becomes a participation in the divine innocence, and for that very reason feels that it merits to be rewarded for it; divine is the merit acquired by it through its own acts, because it feels and sees that it received from God the impulse, the inspiration, and the strength for it; a divine gift is the reward, because it is God Himself who under every aspect freely gives Himself to it.
 

@@ -16,21 +16,21 @@ In the sixth canto, which begins: *At the return of the mind*, or returning to m
 
 In the second, which begins there:
 
-Noi passavam; We were passing,
+> Noi passavam; We were passing,
 
 express mention is made of a certain modern spirit.
 
 In the third, which begins there:
 
-Ma dimme, se tu sai; But tell me, if you know,
+> Ma dimme, se tu sai; But tell me, if you know,
 
 Dante himself puts certain questions to the aforesaid spirit. In the fourth, which begins there:
 
-El duca disse; And the leader said: He wakes no more,
+> El duca disse; And the leader said: He wakes no more,
 
 something is touched upon concerning the future life and the resurrection. Returning to the first part, it must first be noted that the author joins the end of the preceding canto with the beginning of this one, thus:
 
-Al tornare de la mente; At the return of the mind, which was closed,
+> Al tornare de la mente; At the return of the mind, which was closed,
 
 that is, after I recovered my mind, that is, after I resumed mental contemplation.
 

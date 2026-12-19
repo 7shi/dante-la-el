@@ -38,19 +38,19 @@ In isto capitulo vicesimoseptimo, quod incipit: *Iam flamma se erexerat*, tracta
 
 In secunda parte, que incipit ibi:
 
-Ego eram infra adhuc; Io era giuso ancora,
+> Ego eram infra adhuc; Io era giuso ancora,
 
 auctor, ad petitionem dicti spiritus, describit totam provintiam Romandiole.
 
 In tertia, que incipit ibi:
 
-Postquam ignis aliquantulum; Poichè 'l fuoco,
+> Postquam ignis aliquantulum; Poichè 'l fuoco,
 
 ille spiritus manifestat condiciones vite sue.
 
 In quarta, que incipit ibi:
 
-Franciscus venit postmodum; Francesco venne poi per me,
+> Franciscus venit postmodum; Francesco venne poi per me,
 
 dictus spiritus narrat dampnacionem suam.
 
@@ -534,15 +534,15 @@ A mostrarci questo strazio, l'Alighieri sceglieva fra tutti (e desta maraviglia)
 
 A quanto ne dice in questo canto il Poeta, la sua conversione non sarebbe stata sì forte, che non ricadesse; e, che peggio è, con sì mala coscienza, che a ragione, nella finzione qui fatta, non riuscisse al Patriarca Serafico, di cui era addivenuto figliuolo, trarlo dalle branche de' neri Cherubini, i quali, morto, ne vollero l'anima lor preda. L'Alighieri pertanto finge di trovarlo nel suo Inferno, terribilmente fisso in quelle trame e fazioni ch'eran state il più di sua vita. E Guido, sorpreso di quella inaspettata apparizione, immediatamente gli chiede che cosa fosse della Romagna, che aveva già tanto insanguinata.
 
-Se tu pur mo in questo mondo cieco\
-Caduto se'di quella dolce terra\
-Latina, onde mia colpa tutta reco;\
-Dimmi, se i Romagnoli han pace o guerra?
+> Se tu pur mo in questo mondo cieco\
+> Caduto se'di quella dolce terra\
+> Latina, onde mia colpa tutta reco;\
+> Dimmi, se i Romagnoli han pace o guerra?
 
 E per la singolarissima eccezione del viaggio, consentito dall'alto al Poeta in quelle sotterranee bolge, ne ha risposta; ma tale, che gli ribadisce e gli rende, se fosse possibile, più profondo il martirio.
 
-Romagna tua non è e non fu mai\
-Senza guerra ne'cuor de'suoi tiranni.
+> Romagna tua non è e non fu mai\
+> Senza guerra ne'cuor de'suoi tiranni.
 
 L'arte (ed è quella che qui ammiriamo), con cui il Poeta, conservando intero il concetto rivelato delle pene infernali, ne varia infinitamente il modo secondo la natura della passione che vien punita, è somma. Già vedemmo gl'Indovini, che per aver superbamente voluto conoscere in questa vita il futuro, stanno laggiù sospesi come sopra il nulla, guardando un futuro che per essi non diverrà mai presente: qui vediamo gli uomini, che per cupidigia di comando si rendettero orditori di trame e flagelli di guerra a città e nazioni, spaventosamente chiusi e terribilmente fissi nella visione de' già orditi inganni e delle sparse desolazioni: ogni altra luce muta eternamente! Pensiero che, a meditarvi, atterrisce.
 

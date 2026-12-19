@@ -28,19 +28,19 @@ In isto vicesimoctavo capitulo, quod incipit: *Quis posset unquam*, etc., auctor
 
 In secunda, que incipit ibi:
 
-Dum vegghia per mezzul; Iam vegia si dolium propter mezulium,
+> Dum vegghia per mezzul; Iam vegia si dolium propter mezulium,
 
 tractatur in speciali de uno spiritu peximo et scysmatico, scilicet Machometo.
 
 In tertia, que incipit ibi:
 
-Un altro, che forato avea la gola; Unus alter, qui perforatam,
+> Un altro, che forato avea la gola; Unus alter, qui perforatam,
 
 tractatur de quodam scysmatico moderno, scilicet de Petro de Medicina.
 
 In quarta, que incipit ibi:
 
-Eo a lui: Dimonstrami; Et ego ad eum: Demonstra michi,
+> Eo a lui: Dimonstrami; Et ego ad eum: Demonstra michi,
 
 tractatur de uno spiritu moderno, scilicet de spiritu Beltrandi de Bornio, etc., qui posuit discordiam inter patrem et filium.
 
@@ -538,12 +538,12 @@ Ego feci patrem et filium in se rebelles invicem contra se ipsos. Achitofel non 
 
 # L'unità del cattolicismo e la punizione delle scissure che lacerarono la Chiesa
 
-Chi porria mai, pur con parole sciolte,\
-Dicer del sangue e delle piaghe appieno\
-Ch' i' or vidi, per narrar più volte?\
-Ogni lingua per certo verria meno,\
-Per lo nostro sermone e per la mente,\
-Ch'hanno a tanto comprender poco seno.
+> Chi porria mai, pur con parole sciolte,\
+> Dicer del sangue e delle piaghe appieno\
+> Ch' i' or vidi, per narrar più volte?\
+> Ogni lingua per certo verria meno,\
+> Per lo nostro sermone e per la mente,\
+> Ch'hanno a tanto comprender poco seno.
 
 Questo principio fa tosto e chiaramente conoscere la straordinaria gravità dell'argomento, qui tolto a trattare. E di fatti, assorto il Poeta nel grande concetto dell'unità somma, da cui per creazione deriva ogni luce, ogni vero, ed in essi ogni idealità e germe di vita, e che non può come che sia offendersi, senza che creazione, ristorazione, finalità degli esseri, ogni scienza, ogni speranza, ogni perfezionamento, addiventino nomi voti di senso, ci dà in questo canto tale descrizione dello strazio di coloro, che con le eresie e gli scismi vi attentarono, che questa sola basta a mostrarcelo uno de' più trascendenti e profondi intelletti che siano quaggiù comparsi ed il Poeta sommo del Cattolicismo.
 

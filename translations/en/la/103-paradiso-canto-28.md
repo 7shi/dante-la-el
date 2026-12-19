@@ -14,17 +14,17 @@ In this twenty-eighth canto, which begins: *After against the present life*, the
 
 In the second part, which begins there:
 
-My lady who saw me; La mia donna che me vedea,
+> My lady who saw me; La mia donna che me vedea,
 
 a question concerning the motion of the angels is subtly disputed. In the third part, which begins there:
 
-And after her words; E poie che le parole sue,
+> And after her words; E poie che le parole sue,
 
 the author specifies in particular all the aforesaid orders of angels.
 
 In the fourth part, which begins there:
 
-These orders above; Questi ordini de su.
+> These orders above; Questi ordini de su.
 
 the author sets forth the hierarchical acts of the angels.
 
@@ -165,12 +165,12 @@ Indeed, invited by Beatrice to gaze upon the circle that is most closely conjoin
 
 Alighieri replies:
 
-. . . . . . If the world were set\
-After the order that I see in those wheels,\
-That which is set before me would have satisfied me.\
-But in the sensible world one may\
-See the revolutions all the more divine\
-The further they are removed from the center.
+> . . . . . . If the world were set\
+> After the order that I see in those wheels,\
+> That which is set before me would have satisfied me.\
+> But in the sensible world one may\
+> See the revolutions all the more divine\
+> The further they are removed from the center.
 
 We have here two opposite facts: namely, a motion that grows all the swifter the nearer it is to the center, and a motion that grows all the swifter the further it departs from the center; both proceeding from the same principle and having the same reason. But whereas in spirit motion is rest (which seems contradictory), in matter rest is lacking, because its nature is opposed to it. Now how can motion and rest be verified simultaneously in spirits?
 
@@ -180,12 +180,12 @@ Let us see now what rest is, of which motion seems the opposite. Rest is by no m
 
 Let it be helpful here to set side by side the verses of the Poet that refer to the moving of spirits with the others cited above, which express the moving of matter in a diametrically opposite ratio:
 
-So did the eighth and ninth; and each one\
-Moved more slowly, according as it was\
-Further distant in number from the one.
+> So did the eighth and ninth; and each one\
+> Moved more slowly, according as it was\
+> Further distant in number from the one.
 
-. . . . . . . . . . . . . . .
+> . . . . . . . . . . . . . . .
 
-So swiftly do they follow their bonds,\
-To resemble the point as much as they can,\
-And they can as much as they are exalted in seeing.
+> So swiftly do they follow their bonds,\
+> To resemble the point as much as they can,\
+> And they can as much as they are exalted in seeing.

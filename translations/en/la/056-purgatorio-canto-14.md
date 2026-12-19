@@ -14,19 +14,19 @@ In the fourteenth canto, which begins: *Who is this who goes round our mountain*
 
 *Who is this who goes round our mountain*. *Chi è costui ch'el nostro monte cerchia*? This is the fourteenth canto of this *Purgatorio*, in which the author pursues the matter of the purgation of envy, setting forth some modern spirits who were exceedingly envious; and it is divided into four parts as to substance. In the first of these he introduces two modern spirits, speaking of the conditions of the author himself. In the second, which begins:
 
-And I through the midst of Tuscany; Ed io per mezza Tuschana,
+> And I through the midst of Tuscany; Ed io per mezza Tuschana,
 
 the author makes a digression, in which he describes the valley of the river Arno from its inhabitants.
 
 In the third part, which begins there:
 
-The speech of the one and the sight of the other; Lo dir dell'una e dell'altra la vista,
+> The speech of the one and the sight of the other; Lo dir dell'una e dell'altra la vista,
 
 the author describes the province of Romagna in general and in particular from its inhabitants.
 
 In the fourth part, which begins there:
 
-After we had been made alone; Poi fummo fatti soli,
+> After we had been made alone; Poi fummo fatti soli,
 
 the author, returning to the principal matter of envy, shows the bridle by which the vice of envy ought to be and can be curbed. First therefore the author joins what has been said to what is to be said, relating the words which Lord Guido del Duca of Brettinoro was speaking, namely these: Who is this, who goes round our mountain—that is, walks around it in a circle—before death has given him *volum*, that is, flight (that is, before he is dead; because when the soul departs from the body through death, it goes so swiftly whither divine justice destines it that it is said to fly), and opens his eyes at his *vogliam*, that is, his will, and covers them: which we cannot do, who are envious; for the author says of himself that he was little envious.
 
@@ -179,13 +179,13 @@ Heaven calls you and circles round about you, showing you its eternal beauties; 
 
 Outbursts of wrath and bitterness against the divisions that reduced Italy to the likeness of a ship in a great tempest close the treatise on envy given to us in four cantos by the Poet; divisions and rivalries, through which her illustrious Republics became as dens of hogs, of curs, of wolves, of foxes, and of other like beasts; every bridle or lure proving vain to bring them back to themselves. Yet, having given vent to his deeply ulcerated soul, he, in the love of country with which he burned, points out to his countrymen whence the evil proceeds; and then with a tercet—worthy, Tommaseo wrote, of Virgil and of heaven—he strives to lift their minds to where the true good abides, not subject to divisions and to envies, for which we were created, and which, one day possessed by each and by all, will make all and each fully happy.
 
-But you take the bait, so that the hook\
-Of the ancient Adversary draws you to himself;\
-And therefore little avails bridle or lure.\
-Heaven calls you and circles round about you,\
-Displaying to you its eternal beauties;\
-And yet your eye gazes only at the earth:\
-Wherefore He who discerns all things strikes you.
+> But you take the bait, so that the hook\
+> Of the ancient Adversary draws you to himself;\
+> And therefore little avails bridle or lure.\
+> Heaven calls you and circles round about you,\
+> Displaying to you its eternal beauties;\
+> And yet your eye gazes only at the earth:\
+> Wherefore He who discerns all things strikes you.
 
 In short, the Poet says: "Lift up your hearts" [*Sursum corda*]: it is not here below that you can find the happiness to which you so greatly aspire; it is not here below where you are the target of continual and violent passions, and where none of created goods, nor all of them together, can be truly common and shareable; since they lack true universality, and moreover must be divided among many, which increases their diminution. God alone—infinite unity, and perfect society in three persons; who created us so that each and all might possess Him wholly, and who not only will not be diminished by being possessed by us, nay, the more of us there shall be to possess Him, the more abundantly will He be enlarged—God alone is the supreme good, in whom all and each, united in true society, shall rejoice eternally blessed.
 
@@ -195,8 +195,8 @@ This, to tell the truth, would have been the case—though not fully—even here
 
 So much, in a fearful manner, came to pass in Italy in the time of Dante, when those so flourishing and happy Republics were transformed as it were into dens of fierce beasts. He then saw no other remedy than to call minds back to heaven, weeping that mankind, for the shadows here below, forgot that supreme unity which is the archetype, the expression, and the intellectual and real origin of every good, the only thing that can satisfy our heart: which desires at once possession and freedom, community and particularity, singularity and universality, plurality and unity; which in a perfect manner will be solely in God, wholly belonging to each and wholly belonging to all, entirely possessed, and signified indeed wholly by all and each of the things here below, yet only as by symbols, by vestiges, by mere shadows of His infinite reality. For anyone who gives heed to it, this was the sole consideration that could recall Italy to herself—that is, to that ordering of virtue lost by her, which alone can give to nations true greatness and power, whereby each and all may attain the end appointed for them by the Creator. Ah, cease, and give ear to heaven, which
 
-. . . . circles round about you\
-Displaying to you its eternal beauties.
+> . . . . circles round about you\
+> Displaying to you its eternal beauties.
 
 Now do you not feel that it strikes you, because you have consigned it to oblivion? Oh, if Italy even today would give ear to the loving cry of her immortal Poet!
 

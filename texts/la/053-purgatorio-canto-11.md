@@ -30,19 +30,19 @@ In isto undecimo capitulo, quod incipit: *O Pater noster, qui in celis stas*, pr
 
 In secunda, que incipit ibi:
 
-De! si iustitia et pietas; De! se iustitia et pietà,
+> De! si iustitia et pietas; De! se iustitia et pietà,
 
 ponitur unus spiritus modernus, qui fuit superbus propter suum sanguinem generosum.
 
 In tertia, que incipit ibi:
 
-Auscultando inclinavi; Auscultando mi chinai giù,
+> Auscultando inclinavi; Auscultando mi chinai giù,
 
 ponitur alter spiritus modernus, qui fuit superbus et vanagloriosus propter excellentiam sue artis.
 
 In quarta, que incipit ibi:
 
-Ille qui de itinere; Colui che del cammino;
+> Ille qui de itinere; Colui che del cammino;
 
 ponitur alius spiritus, valde superbus et presumptuosus ratione sui status et potentie.
 
@@ -530,45 +530,45 @@ Plus non dico et obscure scio quod loquor, scilicet de verbis, que dicam tibi: s
 
 All'occorrenza che in questo canto Oderisi da Gubbio mostra al Poeta il fio che nel Purgatorio pagasi della superbia, la quale così sovente ci rende quassù invidiosi dell'altrui virtù e gloria, avidi di possederla esclusivamente noi, dal medesimo si fa ritrarre con tal senso di mestizia la vanità e l'illusione di quanto maggiormente ci seduce, che il pensiero vi si arresta e non possiamo non sentire che un profondo mistero vi s'inchiude.
 
-O vanagloria dell'umane posse!\
-Com'poco verde in su la cima dura,\
-Se non è giunta dall'etati grosse!\
-Credette Cimabue nella pintura\
-Tener lo campo; ed ora ha Giotto il grido,\
-Sì che la fama di colui oscura.\
-Così ha tolto l'uno all'altro Guido\
-La gloria della lingua; e forse è nato\
-Chi l'uno e l'altro caccerà di nido.\
-Non è 'l mondan romore altro ch'un fiato\
-Di vento, ch'or vien quinci ed or vien quindi,\
-E muta nome perchè muta lato.\
-Che fama avrai tu più, se vecchia scindi\
-Da te la carne, che se fossi morto\
-Innanzi che lasciassi il papo e'l dindi,\
-Pria che passin mill'anni? ch'è più corto\
-Spazio all'eterno, ch'un muover di ciglia\
-Al cerchio che più tardi in cielo è torto.
+> O vanagloria dell'umane posse!\
+> Com'poco verde in su la cima dura,\
+> Se non è giunta dall'etati grosse!\
+> Credette Cimabue nella pintura\
+> Tener lo campo; ed ora ha Giotto il grido,\
+> Sì che la fama di colui oscura.\
+> Così ha tolto l'uno all'altro Guido\
+> La gloria della lingua; e forse è nato\
+> Chi l'uno e l'altro caccerà di nido.\
+> Non è 'l mondan romore altro ch'un fiato\
+> Di vento, ch'or vien quinci ed or vien quindi,\
+> E muta nome perchè muta lato.\
+> Che fama avrai tu più, se vecchia scindi\
+> Da te la carne, che se fossi morto\
+> Innanzi che lasciassi il papo e'l dindi,\
+> Pria che passin mill'anni? ch'è più corto\
+> Spazio all'eterno, ch'un muover di ciglia\
+> Al cerchio che più tardi in cielo è torto.
 
 È questo il mistero che tiene quaggiù in mestizia e in continuo gemito l'uman cuore; mestizia e gemito tanto più vivamente e profondamente sentiti, quanto più vasta e profonda è l'orma che Dio impresse di sè nel nostro spirito. Di fatti, dagli inspirati scrittori biblici ad Omero, a Platone, a Virgilio, a Seneca, ad Agostino, all'Alighieri, al Goethe, al Byron, al Leopardi, quel mesto grido informò la scienza, la letteratura, la poesia e l'arte; se cristiano, spargendovi ineffabili bellezze; strazio di crudele disperazione, se ritornato pagano. « Il cuore de'saggi (disse l' Ecclesiaste) sta dov'è tristezza, ed il cuore degli stolti dov'è allegria (*Eccles*. VII). » Chi non avverte il misterioso e profondo sentimento di dolore che informa quaggiù la nostra vita, egli è stupido di mente e di cuore, diceva nella sua *Città di Dio* Agostino. E Omero cantava:
 
-Quale delle foglie\
-Tale è la stirpe degli umani. Il vento\
-Brumal le sparge a terra, e le ricrea\
-La germogliante selva a primavera.\
-Così l'uom nasce, così muore.\
-(Iliad. VI).
+> Quale delle foglie\
+> Tale è la stirpe degli umani. Il vento\
+> Brumal le sparge a terra, e le ricrea\
+> La germogliante selva a primavera.\
+> Così l'uom nasce, così muore.\
+> (Iliad. VI).
 
 E Virgilio: « Sunt lacrymae rerum, et mentem mortalia tangunt. » Finalmente un'antica canzone araba dice:
 
-Nel tempo che Iddio creò le cose,\
-Il sole creò;\
-E il sole nasce, muore e ritorna:\
-La luna creò;\
-E la luna nasce, e muore e ritorna:\
-Le stelle creò;\
-E le stelle nascono, e muoiono e ritornano:\
-L'uomo creò;\
-E l'uomo nasce, e muore, e non ritorna più!
+> Nel tempo che Iddio creò le cose,\
+> Il sole creò;\
+> E il sole nasce, muore e ritorna:\
+> La luna creò;\
+> E la luna nasce, e muore e ritorna:\
+> Le stelle creò;\
+> E le stelle nascono, e muoiono e ritornano:\
+> L'uomo creò;\
+> E l'uomo nasce, e muore, e non ritorna più!
 
 E non è qui solamente, dove manifesta il Poeta questo profondo disinganno della presente vita: ma in parecchi altri luoghi, come, oltre che nel canto seguente, nei canti XV, XVII e XXII del Paradiso. Perchè e da dove tanto sconforto dell'umana vita? La spiegazione sta in quelle parole di Paolo, dove dice, che da Adamo in poi ogni creatura geme, « ingemiscit » (*ad Rom*. VIII); tutte gemono, nessuna esclusa, perchè dalla colpa fu rotto il nesso, che le univa tutte armonicamente tra sè e nella stessa armonia al loro Creatore, il quale, come n'era stato il principio, così doveva esserne il fine. Vero è che quel nesso fu riannodato poi da Cristo, in cui tutte ebbero ristoramento (*ad Ephes*. I, 10); ma la lacerazione rimase e resterà fino all'ultimo dei giorni.
 

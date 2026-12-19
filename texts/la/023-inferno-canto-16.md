@@ -30,19 +30,19 @@ In sextodecimo capitulo, quod incipit: *Iam eram in loco, ubi audiebatur*, aucto
 
 In secunda, que incipit ibi:
 
-E se miseria d'esto luoco sollo; Et si miseria istius loci solli,
+> E se miseria d'esto luoco sollo; Et si miseria istius loci solli,
 
 idest mobilis, introducitur unus illorum spirituum ad loquendum et manifestandum se ipsos.
 
 In tertia, que incipit ibi:
 
-Se longamente l'anima conduca; Si longo tempore anima conducat,
+> Se longamente l'anima conduca; Si longo tempore anima conducat,
 
 auctor loquitur cum predicto de mutatione morum civitatis Florentie.
 
 In quarta, que incipit ibi:
 
-E io lo siguiva, e poco; Ego sequebar illum et modicum iveramus,
+> E io lo siguiva, e poco; Ego sequebar illum et modicum iveramus,
 
 incipit tractare de nova materia auctor, volens ostendere, quod multum ambulaverat loquendo cum Ser Brunecto, et iam appropinquaverat ad alium circulum, ubi audivit unum magnum sonum aque; et dicit ambulando: Iam eram in loco, ubi audiebatur sonus aque, que cadebat in alium girum, idest circulum, similis illi, quem arnie faciunt confusum.
 
@@ -496,15 +496,15 @@ Molto si è disputato, ma senza conchiudere, sulla corda di cui l'immortale Poet
 
 Anche qui s'avviene in tre di Firenze, che ne furono imbrattati; e interrogato da un d'essi, se cortesia e valore dimorassero ancora nel natio lor suolo, o se del tutto tali virtù ne fossero state bandite, il Poeta, ferito di profondo dolore, grida volto alla sua patria diletta:
 
-La gente nuova e i subiti guadagni\
-Orgoglio e dismisura han generata,\
-Fiorenza, in te sì che già tu ten piagni.
+> La gente nuova e i subiti guadagni\
+> Orgoglio e dismisura han generata,\
+> Fiorenza, in te sì che già tu ten piagni.
 
 Continuando poi a discendere col suo duca, sentono, giù d'una rupe discoscesa, il suonar d'un'acqua nera, che gravemente offende loro l'udito. Allora il Poeta, sciolta la corda di cui era cinto, la porge, tutta aggroppata e ravvolta, al suo maestro, il quale, gittatala nell'alto burrato, che sta di sotto, produce il mirabile effetto di trarre
 
-. . . . per quell'aere grosso e scuro\
-. . . . nuotando una figura in suso\
-Maravigliosa ad ogni cuor sicuro;
+> . . . . per quell'aere grosso e scuro\
+> . . . . nuotando una figura in suso\
+> Maravigliosa ad ogni cuor sicuro;
 
 ed era, come si ha nel canto seguente, la Frode.
 

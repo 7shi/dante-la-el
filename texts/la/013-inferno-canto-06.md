@@ -38,21 +38,21 @@ In sexto capitulo, quod incipit: *Ad regressum mentis*, vel rediens ad mentem, e
 
 In secunda que incipit ibi:
 
-Noi passavam; Nos transiebamus,
+> Noi passavam; Nos transiebamus,
 
 fit expressa mentio unius spiritus moderni.
 
 In tertia que incipit ibi:
 
-Ma dimme, se tu sai; Sed dic michi, si tu scis,
+> Ma dimme, se tu sai; Sed dic michi, si tu scis,
 
 movet ipse Dantes aliquas questiones predicto spiritui. In quarta que incipit ibi:
 
-El duca disse; Et dux dixit: Plus non excitatur,
+> El duca disse; Et dux dixit: Plus non excitatur,
 
 tangitur aliquid de vita futura et de resurrectione. Redeundo ad primam partem, notandum est primitus, quod auctor continuat finem capituli precedentis cum principio istius, sic:
 
-Al tornare de la mente; Ad reditum mentis, que clausa fuit,
+> Al tornare de la mente; Ad reditum mentis, que clausa fuit,
 
 idest, postquam recuperavi mentem, idest, postquam reasumpsi speculationem mentalem.
 

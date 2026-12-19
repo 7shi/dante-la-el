@@ -16,17 +16,17 @@ In the twelfth canto, which begins: *The place through which to descend*, etc., 
 
 In the second, which is placed there:
 
-Ma ficca [gli occhi] a valle; But fix your eyes below,
+> Ma ficca [gli occhi] a valle; But fix your eyes below,
 
 is set forth in general the punishment of these violent ones.
 
 In the third, which begins there:
 
-Noi ci appressammo; We drew near,
+> Noi ci appressammo; We drew near,
 
 the author narrates how he was received by those who were there. In the fourth, which is placed there:
 
-Ora ci movemmo co' la scorta fida; Now we moved on, etc.,
+> Ora ci movemmo co' la scorta fida; Now we moved on, etc.,
 
 he sets forth some famous violent ones. First the author describes the pass through which they had to descend into this circle of the violent. And if the preceding canto was difficult, this one is more so.
 
@@ -198,21 +198,21 @@ But the profound intellect of Alighieri, nourished upon that marvelous theologic
 
 Dante, therefore, far from fearing to demean himself by believing in those prodigies that came to pass at the death of Christ, glories in believing in them, and consecrates them in this canto, while he descends by a craggy path into the seventh circle of Hell.
 
-Thus we took our way down over the discharge\
-Of those stones, which often shifted\
-Beneath my feet because of the unwonted burden.\
-I went on musing, and he said: You are thinking\
-Perhaps of this ruin, which is guarded\
-By that bestial wrath which I just now quenched.\
-Now I would have you know that the other time\
-That I descended down here into lower Hell,\
-This rock had not yet fallen.\
-But certainly, a little before, if I discern rightly,\
-He came who the great prey\
-Took from Dis out of the upmost circle,\
-On every side the deep loathsome valley\
-Trembled so, that I thought the universe\
-Felt love, whereby there are some who believe\
-The world has many times been turned into chaos.
+> Thus we took our way down over the discharge\
+> Of those stones, which often shifted\
+> Beneath my feet because of the unwonted burden.\
+> I went on musing, and he said: You are thinking\
+> Perhaps of this ruin, which is guarded\
+> By that bestial wrath which I just now quenched.\
+> Now I would have you know that the other time\
+> That I descended down here into lower Hell,\
+> This rock had not yet fallen.\
+> But certainly, a little before, if I discern rightly,\
+> He came who the great prey\
+> Took from Dis out of the upmost circle,\
+> On every side the deep loathsome valley\
+> Trembled so, that I thought the universe\
+> Felt love, whereby there are some who believe\
+> The world has many times been turned into chaos.
 
 Nor was such momentary arrest of the harmony of creation solely in its material and visible part; it had a correspondence in its innermost part, which are the spirits: in short, as Jesus breathed His last, universal life halted for an instant. Nor, in truth, could one otherwise understand how the Centurion and his soldiers, as soon as Jesus had expired upon the cross, came down from the mountain terrified, beating their breasts and saying: Truly this was the just man; he was the Son of God; they who must have seen who knows how many violent deaths and how many forms of death, and who knows how many other times nature in turmoil. They therefore felt in the depths of their souls a mysterious shock; they felt the momentary interruption of the spiritual, as of the material, motion of the universe. And therewith it is anything but a fable what is told of Dionysius the Areopagite—that, namely, on seeing the eclipse of the sun that took place at the instant when the Son of God and of Mary expired, he cried out: *Either the author of nature suffers, or the fabric of the universe is being dissolved*. It was the necessary sentiment of a soul that, to the profound philosophy by which it had been inspired, united a lively feeling of the Divinity and of His relations with the universe. And this faith and this wisdom, whatever may be done and whatever may be said, will endure so long as humanity remains a wayfarer upon this earth.

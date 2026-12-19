@@ -14,7 +14,7 @@ In the twenty-fourth canto, which begins: *In that part of the younger year*, Vi
 
 *In that part of the youthful year*. *E'n quella parte del giovenecto anno*: this is the twenty-fourth canto of this *Inferno*, in which the author treats of the seventh species of fraud, namely of robbery, or theft; which canto is divided into four parts. In the first of which he describes the disposition of Virgil and their departure from the sixth bolgia. In the second, Virgil gives good counsel and good words to the author; which begins there:
 
-Omai convien che tu [te] spoltre; Now it is altogether fitting that you shake off sloth [te spoltres].
+> Omai convien che tu [te] spoltre; Now it is altogether fitting that you shake off sloth [te spoltres].
 
 In the third, which begins there:
 
@@ -159,17 +159,17 @@ What is the glory to which man can and ought to aspire upon this earth? It is to
 
 And therefore Alighieri, feigning that he had sat down upon the top of a steep crag from weariness of the journey already made, has Virgil say to him:
 
-. . . . . . . . sitting on down\
-One comes not into fame, nor under coverlet:\
-Without which he who consumes his life,\
-Leaves such a trace of himself on earth\
-As smoke in air, or foam upon the water.
+> . . . . . . . . sitting on down\
+> One comes not into fame, nor under coverlet:\
+> Without which he who consumes his life,\
+> Leaves such a trace of himself on earth\
+> As smoke in air, or foam upon the water.
 
 But at the same time he lets us know elsewhere that vainglory
 
-. . . . . . . . is like the hue of grass\
-That comes and goes, and He discolors it\
-Through whom it springs green from the earth;
+> . . . . . . . . is like the hue of grass\
+> That comes and goes, and He discolors it\
+> Through whom it springs green from the earth;
 
 and that\
 Worldly renown is nothing other than a breath\
@@ -182,6 +182,6 @@ The history of the Saints is a wondrous proof of this. No glory, not even upon t
 
 This true glory, though so little prized by the world, has such enchantment that the damned themselves, who fiercely hate the virtue whence it proceeds, chafe at not possessing it, as the last radiance of a sun that has set for them forever. Hence the shame of Vanni Fucci at being recognized by the Poet for what he had been, a sacrilegious thief—a shame that stung him more than the death he had suffered:
 
-. . . It grieves me more that you have caught me\
-In the misery wherein you see me,\
-Than when I was taken from the other life.
+> . . . It grieves me more that you have caught me\
+> In the misery wherein you see me,\
+> Than when I was taken from the other life.

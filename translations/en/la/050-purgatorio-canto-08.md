@@ -16,7 +16,7 @@ In this eighth canto, which begins: *It was already the hour*, the author pursue
 
 In the second, which begins there:
 
-And Sordello too; E Sordello anchor,
+> And Sordello too; E Sordello anchor,
 
 the author describes one modern soul in particular, and of their number, with whom he speaks familiarly. In the third he describes the appearing of a serpent, which was coming to tempt the souls.
 
@@ -157,12 +157,12 @@ THE *AVE MARIA* OF THE EVENING AND THE *DE PROFUNDIS*
 
 Who is there who, reading—were it even for the thousandth time—the first two tercets of this canto:
 
-It was already the hour that turns back the longing\
-Of seafarers, and melts the heart,\
-On the day they have said farewell to their sweet friends;\
-And that pierces the new pilgrim with love,\
-If he hears from afar a bell\
-That seems to weep for the day that is dying;
+> It was already the hour that turns back the longing\
+> Of seafarers, and melts the heart,\
+> On the day they have said farewell to their sweet friends;\
+> And that pierces the new pilgrim with love,\
+> If he hears from afar a bell\
+> That seems to weep for the day that is dying;
 
 who is there, we say, who upon rereading these verses has not gently wept, and has not hastened in thought to the divine Mother, whom at such an hour we learned from our own mothers to hail as star of love, whose ray would guide us along the difficult paths of this life? Assuredly, the Poet did not portray that hour so divinely, except because in Christian sentiment it has something divine! We say in Christian sentiment: because from the gathering inward that nature makes at the setting of the sun, and from its stripping itself of variety at the oncoming of darkness, the image of its immensity grows so vast that our spirit, more than aught else, remains oppressed thereby; and therefore gloomy was night ever in the pagan conception. Instead, for us that sound of the bell, which weeps for the day that is dying here below, is a voice from on high, which calls us and transports us into an eternal day that shall never set, and where the spirit, ranging freely, shall swim in a sea of beauties and joys, which the heart feels, but human tongue shall never know how to tell. It is clear that Alighieri could not in his Canticle forget such an hour, he who together with that of the dawn held it so dear, invoking the name of the fair flower that sheds light and fragrance of Paradise.
 
@@ -170,39 +170,39 @@ But in Christian custom, ever so poetic to him who has faith, upon that sound of
 
 There is a profound silence; and one of those souls, having made a sign to him with its hand to halt, and having fixed its eyes toward the east, begins to sing; and it is a song so moving that he remains thereby as though beside himself. It is the hour when we pray for our dear departed, and they pray for us, since they can no longer avail themselves.
 
-When I began to make vain\
-My hearing, and to gaze upon one of the souls,\
-Uprisen, who with her hand asked to be heard.\
-She joined and raised both her palms,\
-Fixing her eyes toward the east,\
-As though she said to God: For naught else do I care.\
-*Te lucis ante*, so devoutly\
-Came forth from her mouth, and with such sweet notes,\
-That it made me pass out of my own mind.\
-And the others then, sweetly and devoutly,\
-Followed her through all the entire hymn,\
-Having their eyes upon the supernal wheels.
+> When I began to make vain\
+> My hearing, and to gaze upon one of the souls,\
+> Uprisen, who with her hand asked to be heard.\
+> She joined and raised both her palms,\
+> Fixing her eyes toward the east,\
+> As though she said to God: For naught else do I care.\
+> *Te lucis ante*, so devoutly\
+> Came forth from her mouth, and with such sweet notes,\
+> That it made me pass out of my own mind.\
+> And the others then, sweetly and devoutly,\
+> Followed her through all the entire hymn,\
+> Having their eyes upon the supernal wheels.
 
 And then he adds:
 
-Sharpen well here, reader, your eyes to the truth;\
-For the veil is now indeed so thin,\
-Assuredly, that passing through within is easy.
+> Sharpen well here, reader, your eyes to the truth;\
+> For the veil is now indeed so thin,\
+> Assuredly, that passing through within is easy.
 
 Well known is the varied interpretation that has been given of this tercet. Yet its understanding becomes most easy and natural if one notes that the hymn which those souls sing *entire* cannot be at all for themselves; and that the hour in which they sing it is the hour when all Christendom prays in suffrage for them. This interpretation is that of our Father Lombardi, adopted by Tommaseo, and it seems to us the truest. We give here the words of both the one and the other.
 
 "Differently from everyone..., it seems to me (says Lombardi) that the present admonition of the Poet to the reader ought to have regard to what was already said, that those souls sang the hymn 'Te lucis ante terminum' wholly entire, that is, also the second stanza, which is:
 
-Far let dreams depart\
-And the phantoms of the nights;\
-And restrain our enemy,\
-Lest our bodies be defiled;
+> Far let dreams depart\
+> And the phantoms of the nights;\
+> And restrain our enemy,\
+> Lest our bodies be defiled;
 
 and it ought to mean that, those shades being incorporeal, they did not make such a prayer for their own benefit, but for the benefit of us mortals in the world; as he afterward expressly has those others declare who recite the *Pater noster*, causing them after that prayer (Canto XI) to add:
 
-This last petition, dear Lord,\
-Is not made for us, since there is no need,\
-But for those who remained behind us.
+> This last petition, dear Lord,\
+> Is not made for us, since there is no need,\
+> But for those who remained behind us.
 
 "Just as, however, when looking through a very thin veil, the sight easily passes through to other objects without seeing that veil itself, so here the Poet fears lest the eyes of our mind lightly pass on to regard those souls as praying for their own need, without perceiving the veil of our needs, with which in the act of such prayer they clothe themselves."
 

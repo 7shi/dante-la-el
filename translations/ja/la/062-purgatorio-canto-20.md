@@ -22,7 +22,7 @@
 
 第4の部分では、それは次の箇所から始まるが、
 
-「我々はすでに彼から立ち去っていた」、Nui eravam partiti già de esso。
+> 「我々はすでに彼から立ち去っていた」、Nui eravam partiti già de esso。
 
 そこで起こり、そしてこの貪欲の圏において現れ、すなわち生じた1つの驚くべき出来事が描かれる。
 
@@ -203,15 +203,15 @@
 
 私たちは（詩人は言う）、ユーグ・カペー（彼は詩人に自らの家系と、それによってイタリアが被らされた重大な災厄とを語った）のもとを離れたばかりであったが、
 
-Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
+> Quando io sentii, come cosa che cada, Tremar lo monte: onde mi prese un gelo, Qual suol prender colui ch'a morte vada.
 
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Poi cominciò da tutte parti un grido Tal, che 'l maestro inver di me si feo, Dicendo: Non dubbiar, mentr'io ti guido.
 
 *Gloria in Excelsis*, tutti, *Deo* Dicean, per quel ch'io da vicin compresi, Onde intender lo grido si poteo.
 
-Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
+> Noi ci restammo immobili e sospesi, Com'i pastor che prima udir quel canto, Finchè 'l tremar cessò, ed ei compièsi.
 
-Poi ripigliammo nostro cammin santo.
+> Poi ripigliammo nostro cammin santo.
 
 霊の内なる悪意から生じてそのうちに座を占めるより重い罪の浄罪と、より軽い罪すなわち肉欲の罪の浄罪とが完遂され、そのうち最大の罪である貪欲が消し去られると、まず極めて激しい地震が、次いで山全体に響き渡る喜びの賛歌が、もはやあらゆる苦罰から解放されて風のように軽やかになった1つの魂が、天へと飛び立ったことを詩人に知らせるのである。
 

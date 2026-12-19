@@ -156,31 +156,31 @@ There, namely among the Saracens, was I by that foul people, namely of the Sarac
 
 "This canto and the following one," wrote Tommaseo, "are at once a domestic genealogy and a civic epic. The man and the citizen, the family and the age, are painted therein." And note the fair harmony which, through the nature of the subject, simplicity of style here makes with the wonted severity of the Poet, deeply moved at the memory of the fair times of his not yet corrupted Florence. Nor can anyone who reads this canto fail to perceive the special importance that the Poet discerned in woman both in domestic life and in civic life. In several tercets he alludes to it clearly.
 
-Florence, within the ancient circling,\
-Wherefrom she still receives both tierce and nones,\
-Abode in peace, sober and chaste.\
-She had no little chain, no crown,\
-No decked-out dames, no girdle\
-That were more to be looked at than the wearer.\
-Not yet, at birth, did the daughter strike fear\
-Into the father; for the time and the dowry\
-Fled not, on this side and on that, the measure.\
-. . . . . . . . . . . . .\
-Bellincion Berti have I seen go girt\
-With leather and with bone, and his dame come\
-From the mirror without a painted face.\
-And I saw him of the Nerli and him of the Vecchio\
-Content with the uncovered skin,\
-And their dames at the spindle and the flax.\
-O fortunate ones! and each one was certain\
-Of her burial-place; and none as yet\
-Was, because of France, deserted in her bed.\
-The one kept watch in minding of the cradle,\
-And soothing used the speech\
-That first delights fathers and mothers:\
-The other, drawing the locks from the distaff,\
-Told tales with her household\
-Of the Trojans, and of Fiesole, and of Rome.
+> Florence, within the ancient circling,\
+> Wherefrom she still receives both tierce and nones,\
+> Abode in peace, sober and chaste.\
+> She had no little chain, no crown,\
+> No decked-out dames, no girdle\
+> That were more to be looked at than the wearer.\
+> Not yet, at birth, did the daughter strike fear\
+> Into the father; for the time and the dowry\
+> Fled not, on this side and on that, the measure.\
+> . . . . . . . . . . . . .\
+> Bellincion Berti have I seen go girt\
+> With leather and with bone, and his dame come\
+> From the mirror without a painted face.\
+> And I saw him of the Nerli and him of the Vecchio\
+> Content with the uncovered skin,\
+> And their dames at the spindle and the flax.\
+> O fortunate ones! and each one was certain\
+> Of her burial-place; and none as yet\
+> Was, because of France, deserted in her bed.\
+> The one kept watch in minding of the cradle,\
+> And soothing used the speech\
+> That first delights fathers and mothers:\
+> The other, drawing the locks from the distaff,\
+> Told tales with her household\
+> Of the Trojans, and of Fiesole, and of Rome.
 
 This virtue of the Florentine woman of old, so lovingly contemplated by the Poet, and which was and is the true virtue of woman remade by Christianity—this, and no other, ought to be hers today as well and always, even taking into account the progressive perfecting of civil society; and this all those who can in any way contribute thereto ought to promote, with sincere love of country, rather than foolishly turning this most noble and so important creature aside from it with baneful utopias, in opposition to the divine ordering. And in what this part is summed up which in human history was assigned by God to woman, we do not believe can be better delineated than in the manner in which our esteemed friend Professor Isidoro Del Lungo did in a brief yet most pithy publication of his, in the following passages, which we take honor in quoting.
 

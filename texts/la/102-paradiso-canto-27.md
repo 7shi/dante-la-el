@@ -36,23 +36,23 @@ In isto vicesimoseptimo capitulo quod incipit: *Patri, Filio et Spiritui Sancto*
 
 In secunda parte, que incipit ibi:
 
-Sicut de vaporibus gelatis; Siccome de vapor gelato,
+> Sicut de vaporibus gelatis; Siccome de vapor gelato,
 
 describitur redditus omnium animarum triumphantium ad celum et suum aspectum ad terram.
 
 In tertia parte, que incipit ibi:
 
-Mens philocapta, que dominatur:
+> Mens philocapta, que dominatur:
 
-La mente innamorata, che donnea.
+> La mente innamorata, che donnea.
 
 auctor describit suum ascensum simul cum Beatrice ad speram nonam et ultimam, que dicitur primum mobile.
 
 In quarta parte, que incipit ibi:
 
-O cupiditas, que mortales offendis:
+> O cupiditas, que mortales offendis:
 
-O cupidigia, ch'e mortali offendi.
+> O cupidigia, ch'e mortali offendi.
 
 auctor exclamat contra omnes viventes in vitiis involutos.
 
@@ -554,23 +554,23 @@ Deus providebit sic Ecclesie sue, quod ubi nunc pexime regitur et est tota nigra
 
 # Il canto nel cielo e la musica
 
-Al Padre, al Figlio, allo Spirito Santo\
-Cominciò gloria tutto il Paradiso\
-Sì che m'inebrïava il dolce canto.\
-Ciò ch'io vedeva mi sembrava un riso\
-Dell'universo; per che mia ebbrezza\
-Entrava per l'udire e per lo viso.\
-O gioia! o ineffabile allegrezza!\
-O vita intera d'amore e di pace!\
-O senza brama sicura ricchezza!
+> Al Padre, al Figlio, allo Spirito Santo\
+> Cominciò gloria tutto il Paradiso\
+> Sì che m'inebrïava il dolce canto.\
+> Ciò ch'io vedeva mi sembrava un riso\
+> Dell'universo; per che mia ebbrezza\
+> Entrava per l'udire e per lo viso.\
+> O gioia! o ineffabile allegrezza!\
+> O vita intera d'amore e di pace!\
+> O senza brama sicura ricchezza!
 
 Non ci avviene mai di leggere, o ricordare, queste tre terzine dell'Alighieri, che nella nostra mente non succeda qualche cosa d'ineffabile, in cui sentiamo così vivo e vero quello che per fede sarà il Paradiso, che il dubitarne ci riescirebbe impossibile: ma a determinarne come che sia il concetto e ad esprimerlo con parole, ci sentiamo impotenti. La ragione è che da quelle tre terzine traluce una sintesi infinita, la sintesi della infinita vita divina. Lo stesso effetto producono in noi tutti que'luoghi scritturali, specialmente dei Salmi, d'Isaia, dell'Apocalisse, dove per immagini si accenna al canto, con cui in cielo è celebrata la gloria di Dio, la quale appunto forma il Paradiso. In Dio è la genesi del canto e in lui ne è il termine, come di tutte le altre cose: quindi la necessità che il compositore di musicali concenti, qualunque sia il tema da cui toglie l'inspirazione, si levi sopra lo stesso suo tema e sopra sè medesimo, se vuol riuscire ad un concetto armonico, che tiri e leghi a sè lo spirito; ma ad un tempo, per quanto egli s'inalzi, bisogna che maneggi così il suo concetto da farne in ultimo risultare un sentimento di dolce melodia, in cui sta ciò che incanta e rapisce l'anima e la inebria come di amore. Se non che, qui appunto dove egli arriva al suo trionfo, qui appunto, diciamo, s'accorge di aver a mala pena attinta una nota nell'oceano della melodia infinita, che tutte le comprende: di fatti, a quel momentaneo deliquio amoroso che con la sua composizione seppe destare in chi l'ebbe udita, succede un vuoto, e direm quasi una malinconia, per cui l'anima testè quasi beata, cade come in desolazione.
 
 Da ciò torna facile intendere che cosa sia la musica quaggiù. La musica è un concetto armonico in simultanea moltiplicità di suoni, che tende, ma senza poterla abbracciare, all'armonia infinita, in cui esso sta compreso e da cui deriva; ed è nello stesso tempo un concetto melodico, che scende parimente dall'infinito, cioè dalla circolata melodia eterna, che fa il Paradiso. All'infinito accenna chiaramente l'innalzarsi che fa a mano a mano nel suo concetto il compositore verso l'unità somma in cui la sua composizione dovrebbe allargarsi infinitamente, pigliandovi il suo compimento; ma l'arrivarvi gli è impossibile. Ora dunque, questo che quaggiù, così nella musica, come nelle scienze e in tutte le arti belle, è conato; conato più o meno vigoroso e potente, ma sempre conato, che non può arrivare al sommo che dà il pieno e l'infinito; ne'Beati in cielo è fine pienamente conseguito, piena perfezione; quindi un'armonia infinita, un'infinita melodia, che formano una cosa sola, la quale da noi non può esprimersi in modo diverso da quello del Poeta. Ed anche i Libri santi non sanno chiamarlo altro che inebriamento dello spirito, «Inebriabantur ab uberibus domus tuae (Psal. XXXV);» e noi tutto quello che possiam dire è,
 
-O gioia! o ineffabile allegrezza!\
-O vita intera d'amore e di pace!\
-O senza brama sicura ricchezza!
+> O gioia! o ineffabile allegrezza!\
+> O vita intera d'amore e di pace!\
+> O senza brama sicura ricchezza!
 
 In somma, anche questo è uno di que'concetti, de'quali diceva Cristo a Nicodemo: «Se dicendovi io cose terrene, non credete, come crederete, dicendovi le celesti?» (IOAN. III).
 

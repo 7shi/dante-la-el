@@ -16,17 +16,17 @@ In this second canto, which begins: *O you who are in a little boat*, the author
 
 In the second, which begins there:
 
-The concreated and perpetual thirst; La concreata et perpetua sete,
+> The concreated and perpetual thirst; La concreata et perpetua sete,
 
 the author shows how he entered the sphere of the moon, and describes it, namely the moon.
 
 In the third, which begins there:
 
-But tell me, what are those dark signs; Ma ditemi, che son li segni scuri,
+> But tell me, what are those dark signs; Ma ditemi, che son li segni scuri,
 
 the author raises a question concerning that little cloud, or spot, which is in the moon, and argues against the common opinion. In the fourth part, which begins there:
 
-Now as from the blows; Or come ai colpi,
+> Now as from the blows; Or come ai colpi,
 
 the author sets forth the cause of this spot, etc.
 
@@ -169,35 +169,35 @@ From it comes, that is, proceeds, that which from light to light appears differe
 
 In this canto the Poet touches upon the marvelous unity of the universe. He begins with the empyrean heaven, where in the contemplation of God the blessed enjoy eternal peace, and in which stands
 
-. . . a body, in whose virtue\
-The being of all that is contained within it lies;
+> . . . a body, in whose virtue\
+> The being of all that is contained within it lies;
 
 that is, in which lies the seed of the entire visible creation. Then little by little he descends through the other lower heavens, all dependent upon that first one and wonderfully interconnected among themselves, and points out the partial ends and products to which they were ordained, together with the blessed movers whom God set over their governance, and from whose action the motion and virtue of those heavens take their beginning, and by whom they remain thus imprinted,
 
-As from the smith the art of the hammer.
+> As from the smith the art of the hammer.
 
 Yet up to this point this is nothing more than the common idea of the universe. Our Poet, however, does not stop there; rather, penetrating to the very essence of the concept of creation, he completes it by adding:
 
-And the heaven which so many lights make fair,\
-From the profound mind that revolves it\
-Takes the image, and makes itself the seal thereof.
+> And the heaven which so many lights make fair,\
+> From the profound mind that revolves it\
+> Takes the image, and makes itself the seal thereof.
 
 This heaven is the Primum Mobile, upon which all the others depend.
 
 But to whom does he allude by that *profound mind*? Perhaps to the angelic Intelligence by which the said heaven is moved and governed? So held the generality of commentators; we, on the contrary, together with our Father Lombardi, preceded by Landino and Vellutello (whatever Parenti may later have written to the contrary), hold that he alluded to the infinite divine mind. Without doubt, "in this passage Dante," he wrote, "had in view those verses of Severinus Boethius, which contain the most sublime Platonic philosophy:
 
-'You, the middle soul of threefold nature, moving all things,\
-Binding together, distribute through harmonious members;\
-Which, when divided it has gathered motion into two spheres,\
-Moves on to return into itself, and the profound mind\
-Circles around, and turns the heaven in a like image.'
+> 'You, the middle soul of threefold nature, moving all things,\
+> Binding together, distribute through harmonious members;\
+> Which, when divided it has gathered motion into two spheres,\
+> Moves on to return into itself, and the profound mind\
+> Circles around, and turns the heaven in a like image.'
 
 Dante says: the motion and the virtue of each heaven proceeds from its moving, or angelic, intelligence, just as the smith's art proceeds from the smith. But the whole complex of the heavens and the stars, that is, the universe, takes its image from the profound mind that moves it in its course, and is imprinted by it. This profound mind, according to the Platonists, is the soul of the world. And he says *profound*, because it has, so to speak, its roots in the bosom of the divinity. The soul of the world distributes itself through its members, or through its organs, which are the heavens—*per consona membra resolvis* ("through harmonious members You distribute")—just as our soul distributes itself through the bodily members conformed to diverse powers. And thus, multiplying itself through the stars, that is, reflecting and diffusing itself through the celestial bodies, it *turns itself upon its unity*: *In semet reditura meat* ("it goes on to return into itself"). But with a sounder exposition it may be said that Dante, who also supposes in the *Convivio* that the angelic substances, or Intelligences, move each heaven, intends further that a supreme moving intelligence, which is God, orders and directs the general movement of the universe, and calls *profound mind* this sovereign intelligence, of which the angelic Intelligences that move the celestial bodies are the ministers." In truth, that phrase "profound mind"—*mentemque profundam* ("and the profound mind")—we are not at all accustomed to refer to the angelic spirits; the sound it gives and the meaning we attach to it lead us to the eternal and infinite creative mind. Nor does it avail to say that Dante wished by that word to signify the internal and hidden unity of the angelic intelligence that presides over the aforementioned heaven, although its *image* is portrayed and its *goodness* multiplied in as many stars as he enumerates; because this could equally be affirmed of all the remaining Intelligences that preside over the lower heavens, not excluding the Earth. Nor are we moved any the more by the observation that the qualification *profound* is substantially different from *divine*. Most true; yet it is equally certain that in customary speech we very often find *divine* attributed by participation to the angelic spirits, and never *profound*, although we readily give that qualification to the human intellect, to denote the power it must possess in order to reach the depths of difficult truths that remain obscure to it; whereas to the angels all is light, and a most clear and infinite light, in which, to understand what it reveals to them, no effort of any sort is required. And all the more do we believe that this was Dante's conception, inasmuch as, being a most lofty intellect, amply nourished on the doctrines of Aquinas and of the Seraphic Doctor, he could not stop at that superficial and incomplete idea of the universe. The words *universe, world, nature* give us the idea of a single and unique thing; nor is it possible for us to think of it otherwise—an idea that cannot come save from this universe being an image of the substantial, single, infinite, and exemplary organic idea that God has of it from eternity. And that the universe, insofar as its finiteness permits, corresponds thereto, the laws by which it is governed, and which are gradually being discovered, convince us every day the more. It is undoubted that our senses, with which we apprehend nature, present to us nothing other than a multitude of things and never a single and unique thing; and nevertheless it is likewise a fact that, when we use the word *universe, world, nature*, the concept that corresponds to it in our mind is always a concept of a unique and individual thing. How then this outward expression of the single and infinite divine idea in creation is effected and unfolded, and how creation corresponds to it in perfection and represents it, the Poet most fittingly warns us that we shall not fully understand, save
 
 <!-- p. 848 (0902) -->
 <!-- first paragraph joined to p. [847] (0901) -->
 
-… in that essence, wherein it is seen\
-How our nature and God united themselves.
+> … in that essence, wherein it is seen\
+> How our nature and God united themselves.
 
 Touching upon this subject in two other works of ours (the *Breviloquium di Frate Gherardo da Prato* [*Breviloquium of Friar Gherardo da Prato*], Prato, 1882; and *Della vera filosofia e delle dottrine del Serafico Dottore San Bonaventura* [*On True Philosophy and the Doctrines of the Seraphic Doctor Saint Bonaventure*], Genoa, 1874), we pointed out the importance of the Franciscan School for what it brought that was new in this part of theology, especially by drawing forth from creation that profound spiritual meaning which several of the Fathers had glimpsed. And we mean to say that creation is not only a manifestation of the infinite power, wisdom, and goodness of God, a marvelous mirror of His infinite and uncreated perfections, but is as it were a reflected and living image of His life; it is, so to speak, His book, in which from every word pour forth torrents of light that, enveloping and spiritualizing you, transform you and carry you into the ineffable and infinite divine life, where in the mystery of the Unity and the Trinity you understand that of creation, which has its possibility therein and is a marvelous imitation thereof. This singular merit of the Franciscan School comes from its having love as the foundation of all its speculations. The universe, even when superficially contemplated, assuredly declares the glories of God; yet in the aforesaid spiritual understanding it becomes a marvelous poem, which enraptures us and deifies us even here upon this earth.

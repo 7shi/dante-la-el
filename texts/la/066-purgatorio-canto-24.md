@@ -570,17 +570,17 @@ Modo per comparationem pulchram ponit quomodo angelus abrasit sextum peccatum. Z
 
 Una speciale simpatia mostra il Poeta verso una vergine, che introduce in questo canto, Piccarda figliuola di Simone de' Donati di Firenze; e non solo qui, ma dipoi nel canto terzo del Paradiso: qui chiedendo all'amico suo Forese, se ci sappia dargliene novella Ma dimmi, se tu sai, dov'è Piccarda; nel terzo del Paradiso figurando d'incontrarla dove mostrano il loro grado di gloria gli spiriti, che per qualsiasi motivo non adempirono o non poterono adempiere i voti a Dio giurati. Egli s'accorge di lei dalla vaghezza, che mostra di parlargli e n'è così tocco che subito, Quasi com'uom cui troppa voglia smaga, le dice:
 
-O ben creato spirito, che a'rai Di vita eterna la dolcezza senti, Che non gustata non s'intende mai, Grazioso mi fia, se mi contenti Del nome tuo e della vostra sorte.
+> O ben creato spirito, che a'rai Di vita eterna la dolcezza senti, Che non gustata non s'intende mai, Grazioso mi fia, se mi contenti Del nome tuo e della vostra sorte.
 
 A cui ella:
 
-Io fui nel mondo vergine sorella; E se la mente tua ben mi riguarda Non mi ti celerà l'esser più bella, Ma riconoscerai ch'io son Piccarda, Che, posta qui con questi altri beati, Beata son nella spera più tarda.
+> Io fui nel mondo vergine sorella; E se la mente tua ben mi riguarda Non mi ti celerà l'esser più bella, Ma riconoscerai ch'io son Piccarda, Che, posta qui con questi altri beati, Beata son nella spera più tarda.
 
-Li nostri affetti, che solo infiammati Son nel piacer dello Spirito Santo, Letizian del suo ordine formati.
+> Li nostri affetti, che solo infiammati Son nel piacer dello Spirito Santo, Letizian del suo ordine formati.
 
 Il Poeta n'è rapito, e risponde:
 
-. . . . . ne' mirabili aspetti Vostri risplende non so che divino Che vi trasmuta da' primi concetti.
+> . . . . . ne' mirabili aspetti Vostri risplende non so che divino Che vi trasmuta da' primi concetti.
 
 La simpatia ch'egli sente per questa creatura, oltre che dal doppio affettuoso ricordo che ne fa qui nel Purgatorio e poi nel Paradiso, si manifesta da ogni parola de'bellissimi versi, che in ambedue i canti le consacra, ne' quali tu senti qualcosa di celestiale. Pertanto ogni volta che li leggemmo, domandammo a noi stessi, donde ciò potesse derivare, e sempre ci parve vederne la ragione nell'affocatissimo ed eroico amore, che ella ebbe per la castità, a conservar la quale, da violenta forza strappata al chiostro, dove l'aveva consacrata al suo sposo celeste, eroicamente chiedeva e ottenne di non perderla, raggiunta da subita morte. « Picarda, pulcherrima, pudicissima, sponte et quum iam esset adulta, ex certa scientia devoverat suam Christo virginitatem, in monasterio Sanctae Clarae de Florentia. Sed frater eius, dominus Cursius de Donatis, miles famosissimus, cum suis ipsam violenter traxit de loco, quum despondisset eam viro seculari, scilicet cuidam Roselino de nobilibus de la Tosa. Picarda, perseverans in suo sancto proposito, devotissime supplicavit Deo, ut incurreret mortem, vel infirmitatem, per quam posset servare inviolatam suam virginitatem. Et continuo gravis morbus (la lebbra) invasit carnem eius; quo illa moriens, transivit ad meliorem sponsum. » Questo eroismo di lei per l'amore alla castità, che è quanto di più etereo e divino si possa in umana creatura pensare, e che ricorda i più belli e commoventi episodi specialmente dei primi tre secoli della Chiesa; questo eroismo talmente rapì verso di lei l'anima grande e sopraeccellentemente cristiana dell'Alighieri, che se ne mostra innamorato. Nè altrimenti tanto suo entusiasmo si saprebbe spiegare. E dunque il farlo avvertire ci pare oggi più che mai a proposito, oggi che poesia e scienza non sanno più ispirarsi che nella materia e nelle forme per le quali si manifesta, chiuso l'intelletto ed il cuore al *divinum*, di cui sono concetti, e che creandoli dà ad essi la vita.
 

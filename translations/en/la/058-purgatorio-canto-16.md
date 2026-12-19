@@ -14,17 +14,17 @@ In the sixteenth canto, which begins: *Buium, or darkness, or obscurity, of Hell
 
 *Obscurity of Hell*. *Oscuro d'Inferno*: this is the sixteenth canto of this *Purgatorio*, in which is treated the punishment through which the angry and wrathful are purged, or in which the vice of wrath is purged; and it is divided into four parts. In the first of these the purgation of wrath is treated in general. In the second, which begins there:
 
-Now you who are, who cleave our smoke; Or tu chi sei, che'l nostro fumo fendi,
+> Now you who are, who cleave our smoke; Or tu chi sei, che'l nostro fumo fendi,
 
 the author introduces a singular modern spirit, who was most especially prompt to wrath.
 
 In the third he proposes a fair question to the aforesaid spirit, who nobly solves it; which third part begins there:
 
-I to him by faith; E io a lui per fide,
+> I to him by faith; E io a lui per fide,
 
 In the fourth part, which begins there:
 
-Upon the country which; In sul paese ch'Adice riga,
+> Upon the country which; In sul paese ch'Adice riga,
 
 the aforesaid spirit recounts to the author the change in the morals of the modern Lombards.
 
@@ -175,22 +175,22 @@ See the brightness—namely, the radiant splendor—which shines through the riv
 
 Extremes meet. Therefore the disordered and tumultuous unbridling of wrath, while it appears to be the use of freedom, is on the contrary nothing but abuse, which drags us into servitude—and a servitude all the harder to break, inasmuch as within us abides the tyrant that oppresses us. From this ugly vice the Poet takes occasion to show us wherein freedom truly consists, and what is its generating principle, from which it continually receives life. Proceeding amidst the swirling billows of smoke that encumber the circle, upon hearing his words, one of the spirits confined there asks him:
 
-Now who are you who cleave our smoke,\
-And speak of us even as though you\
-Still divided time by calends?\
-And the Poet compassionately answers him:\
-. . . . . O creature, who cleanse yourself\
-To return fair to Him who made you,\
-A marvel shall you hear if you follow me.
+> Now who are you who cleave our smoke,\
+> And speak of us even as though you\
+> Still divided time by calends?\
+> And the Poet compassionately answers him:\
+> . . . . . O creature, who cleanse yourself\
+> To return fair to Him who made you,\
+> A marvel shall you hear if you follow me.
 
 And he reveals to him his own condition, and why he makes that journey. That spirit then declares himself to be Mark the Venetian, a man already well versed in the world; and since it was precisely concerning the conditions of the world that the Poet wished to be instructed, he begs him to explain to him how it could ever be flooded with so much wickedness, and to point out to him the reason for it, so that he might be able to show it to others as well—there being some who would trace it to a fatal influence of the stars, and others who derived it from the abuse of free will.
 
-The world is indeed thus wholly deserted\
-Of every virtue . . . . . . . . .\
-And heavy and covered with wickedness:\
-But I pray that you point out to me the cause,\
-So that I may see it, and that I may show it to others;\
-For one places it in heaven, and another here below.
+> The world is indeed thus wholly deserted\
+> Of every virtue . . . . . . . . .\
+> And heavy and covered with wickedness:\
+> But I pray that you point out to me the cause,\
+> So that I may see it, and that I may show it to others;\
+> For one places it in heaven, and another here below.
 
 The illustrious theologian Gian Lorenzo Berti already admired the sublime doctrine which this spirit, in answering, sets forth in conformity with Augustinian theories. The Poet leads us into the innermost recesses of our spirit, where alone its genesis and mode of subsistence can be seen. Who creates in us this marvelous power, which makes us little less than divine? He who has an infinite, most free will, and who, making us partakers of it, disposes us to will most freely all that He wills; nor outside of Him is there anything that could ever be willed. And it means, therefore, that the more His most free will acts upon ours, the freer we shall be; and on the contrary, the more our freedom will be diminished, the more our will withdraws from His. This is, in our judgment, a concept so clear that it is marvelous how some can give out that, if the concurrence of the divine will with ours passed certain limits, our free action would remain injured and annihilated thereby. Yet if the divine will is most free by essence—nor could it fail to be so—either we see nothing at all, or God, in creating another will that may be His image and likeness, cannot but impart to it that which it itself is by essence; and since it is infinitely free by essence, the more it acts upon ours, the more strength and power we shall acquire to act freely.
 
@@ -198,12 +198,12 @@ This is the theory which Alighieri sets forth with most profound metaphysics, an
 
 The Poet expressed this most marvelous fact in the two following tercets, which, in our belief, have a philosophical profundity little heeded.
 
-From the hand of Him who fondly gazes on her\
-Before she is, after the manner of a little child\
-Who, weeping and laughing, sports childishly,\
-Issues the simple little soul that knows nothing,\
-Save that, moved by a joyous Maker,\
-Willingly she turns to that which delights her.
+> From the hand of Him who fondly gazes on her\
+> Before she is, after the manner of a little child\
+> Who, weeping and laughing, sports childishly,\
+> Issues the simple little soul that knows nothing,\
+> Save that, moved by a joyous Maker,\
+> Willingly she turns to that which delights her.
 
 And it means that God, as soon as He has created the soul and moved it to life, immediately draws it so powerfully to Himself that at once and with all its energy it turns to Him, who is the light by which it is kindled, and is the infinite power that created it active so that it might return to Him and attain Him. Nor is there any other law for it, or could there be, outside this will that creates and governs it: from which if it withdraws itself, then it falls into servitude—into the servitude of the wretched goods that seduce it, and of the base passions that overwhelm it; which goods and which passions take from it the freedom of acting and drag it away from its end. Hence the yoke of sin, an unbearable yoke, even while in seducing us it seems as though it must lead us to boundless freedom; and, on the contrary, the joy in acting in correspondence with the divine will, because this is the sole field in which, according to its own nature, it can infinitely exercise its free will.
 

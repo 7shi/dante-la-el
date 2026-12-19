@@ -16,19 +16,19 @@ In this twenty-second canto, which begins: *Already was the angel*, the author c
 
 In the second, which begins there:
 
-Now when you sang of cruel arms; Or quando tu cantasti le crude armi,
+> Now when you sang of cruel arms; Or quando tu cantasti le crude armi,
 
 Virgil asks Statius the manner of his conversion.
 
 In the third, which begins there:
 
-You therefore who lifted the covering for me:
+> You therefore who lifted the covering for me:
 
-Tu dunque che leva[sti] tal coperchio,
+> Tu dunque che leva[sti] tal coperchio,
 
 Statius asks Virgil about certain illustrious poets. In the fourth, which begins there:
 
-Both those poets were now silent; Taceansi amendui già li poeti.
+> Both those poets were now silent; Taceansi amendui già li poeti.
 
 the purgation and punishment of the sin of gluttony, or of the gluttonous, is touched upon. First, however, the author connects what has been said with what is to be said. Already the angel had remained behind us, the angel who had turned us to the sixth round, that is, circle, and already from my brow he had erased one stroke, one P, or mark of those which the angel had carved with the point of his sword; and those who have their desire set on justice had said: Blessed, in their voices, consitio [I thirst together], without anything else, that is, saying nothing else, they completed this.
 
@@ -170,12 +170,12 @@ Honey or locusts were the dishes and nourished the Baptist, namely Saint John, i
 
 As the Poet passes from the fifth circle to the sixth of his Purgatory, he has the avaricious and the prodigal, who had already purified themselves of their guilt—or rather the Angels on their behalf—remind him of the virtue of justice, in the possession of which, according to the saying of Christ, lies true peace of heart.
 
-Already was the angel left behind us,\
-The angel who had turned us to the sixth circle,\
-Having erased one stroke from my brow;\
-And those who have their desire set on justice\
-Had said to us *Beati* in their voices\
-With *sitio*, and without more they ended this.
+> Already was the angel left behind us,\
+> The angel who had turned us to the sixth circle,\
+> Having erased one stroke from my brow;\
+> And those who have their desire set on justice\
+> Had said to us *Beati* in their voices\
+> With *sitio*, and without more they ended this.
 
 Certainly, he could not forget in his immortal Canticle this chiefest among the virtues, which is the foundation of society and of religion. And as it seems to us, he reserved it for this place, because the vices of avarice and prodigality are those which make us outrage it most.
 

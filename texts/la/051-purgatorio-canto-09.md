@@ -30,17 +30,17 @@ non recte volve[re]tur, porta non aperiretur. Has, scilicet claves, a Petro tene
 
 *La concubina de Titone antiquo*. *Concubina Titonis antiqui*: hoc est nonum capitulum huius Purgatorii, in quo auctor, ex quo in octo capitulis precedentibus tractavit de Antipurgatorio, in quo sunt religati negligentes, qui tardaverunt penitere suorum peccatorum usque ad mortem, ponendo quinque species negligentie, incipit tractare de Purgatorio vero: et dividitur istud capitulum in quatuor partes. In quarum prima auctor ponit suum mirabile sompnium.
 
-In secunda, que incipit ibi; Non aliter Achilles; Non altramente Achille,
+> In secunda, que incipit ibi; Non aliter Achilles; Non altramente Achille,
 
 ponitur expositio sompnii.
 
 In tertia parte, que incipit ibi:
 
-Lector, tu vides bene; Lettor, tu vedi bene,
+> Lector, tu vides bene; Lettor, tu vedi bene,
 
 ponit portam et ianitorem, sive portanarium Purgatorii. In quarta parte, que incipit ibi:
 
-Cinis, sive terra; Cinere, o terra,
+> Cinis, sive terra; Cinere, o terra,
 
 ponit auctor quomodo intravit Purgatorium, et quomodo fuit introductus a ianitore.
 
@@ -540,13 +540,13 @@ Talem ymaginem punctualiter, idest nec plus nec minus, michi reddebat quidquid a
 
 All'Alighieri il fatto della misericordia divina, simboleggiata in Lucia, che lui dormente solleva presso la porta della purgazione, è immaginosamente rappresentato in un'aquila celeste con penne d'oro, la quale piombandogli sopra come folgore, lo rapisce in alto alla regione del fuoco, dove la veemenza dell'ardore lo riscuote e lo sveglia.
 
-In sogno mi parea veder sospesa\
-Un'aquila nel ciel con penne d'oro,\
-Con l'ale aperte ed a calare intesa...\
-• • • • • • • • •\
-Poi mi parea che più rotata un poco,\
-Terribil come folgor discendesse,\
-E me rapisse suso infino al foco.
+> In sogno mi parea veder sospesa\
+> Un'aquila nel ciel con penne d'oro,\
+> Con l'ale aperte ed a calare intesa...\
+> • • • • • • • • •\
+> Poi mi parea che più rotata un poco,\
+> Terribil come folgor discendesse,\
+> E me rapisse suso infino al foco.
 
 Quivi posato, vede la porta suddetta, guardata da un angelo silenzioso, armato di folgorante spada; e volendo entrare, deve prima in ginocchio confessar le sue colpe. Allora la porta si apre, forte sonando sopra i rugginosi suoi cardini: il che ci fa pensare le gravi difficoltà, che deve vincere l'uomo travolto nei diletti del senso, per levarsi alle pure dolcezze dello spirito. Notò il Tommasèo, e riprovò, in questo canto l'abbondanza d'immagini mitologiche, adoperate dal Poeta, quantunque a mano a mano che s'avanza nell'argomento, diradino, e sulla fine la poesia pigli pienezza di luce e di calore dalle sole sublimità ideali della fede cristiana, astraendo da ogni reminiscenza gentilesca, in cui l'idea, pur troppo, dal simbolo, più che rivestita, è nascosta e sfigurata. Ma l'illustre commentatore, benchè sì acuto e sagace, non colse forse nell'intendimento del Poeta, che fu di farci vivamente sentire il contrapposto tra il sensuale gentilesimo e l'altezze della fede, della speranza e della carità cristiane, riparatrici dell'abbassamento, in cui l'uomo dalla colpa veniva travolto.
 

@@ -559,21 +559,21 @@ Presso ad entrare nel Paradiso, il Poeta dato un rapido sguardo ai mali che terr
 
 Ecco la sua predizione.
 
-Non sarà tutto tempo sanza reda\
-L'aguglia che lasciò le penne al carro,\
-Perchè divenne mostro, e poscia preda;\
-Ch'io veggio certamente, e però 'l narro,\
-A darne tempo già stelle propinque,\
-Sicuro d'ogn'intoppo e d'ogni sbarro,\
-Nel quale un cinquecento diece e cinque\
-Messo di Dio anciderà la fuia,\
-E quel gigante che con lei delinque.\
-E forse la mia narrazion buia,\
-Qual Temi e Sfinge, men ti persuade,\
-Perchè a lor modo lo'ntelletto attuia;\
-Ma tosto fien li fatti le Naiade,\
-Che solveranno questo enigma forte,\
-Sanza danno di pecore e di biade.
+> Non sarà tutto tempo sanza reda\
+> L'aguglia che lasciò le penne al carro,\
+> Perchè divenne mostro, e poscia preda;\
+> Ch'io veggio certamente, e però 'l narro,\
+> A darne tempo già stelle propinque,\
+> Sicuro d'ogn'intoppo e d'ogni sbarro,\
+> Nel quale un cinquecento diece e cinque\
+> Messo di Dio anciderà la fuia,\
+> E quel gigante che con lei delinque.\
+> E forse la mia narrazion buia,\
+> Qual Temi e Sfinge, men ti persuade,\
+> Perchè a lor modo lo'ntelletto attuia;\
+> Ma tosto fien li fatti le Naiade,\
+> Che solveranno questo enigma forte,\
+> Sanza danno di pecore e di biade.
 
 Ma se la coscienza ed il ragionamento ci assicurano di ciò, e questo ci conforta ne' turbinosi sconvolgimenti che talvolta paiono minacciare l'ultima catastrofe sociale, è stoltezza e temerità, da cui i grandi intelletti sanno sempre guardarsi, il foggiare, con anticipazioni utopistiche, il come ed il quando il nuovo assetto verrà, di cui sono laboriosa e dolorosa preparazione le suddette convulsioni sociali. Questo è secreto che Dio riserva a sè, e talmente fuori delle umane previsioni, che sempre la risultante riesce nuova ed inaspettata anche a' più intelligenti, i quali, volere o no, sono costretti a confessare, che una mano sovrana e onnipotente guida e porta tutti gli umani avvenimenti ai fini della sua sapienza infinita. E chi sa leggere nella storia non può non confessarlo.
 

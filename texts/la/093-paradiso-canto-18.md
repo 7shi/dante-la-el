@@ -494,9 +494,9 @@ Bene potes dicere (ecce unam excusationem que est maxima accusatio): Ego habeo f
 
 La poesia cristiana ha capovolto, o, diciam meglio, raddrizzato, le cose e le idee; imperocchè, invece di usare le immagini sensibili ad adombrare le spirituali, con ardito, ma felice, volo, non di raro piglia l'ordine spirituale a tipo ed esemplare, com'è veramente, del mondo de' sensi. Insomma, anzichè passare dal segno al significato, da questo passa a quello. Singolarissimo è, per esempio, lo spiegare che fa Dante l'immagine del più o meno salire delle faville beate nel cielo di Marte, col vigore della virtù che per via indefinita ascende in alto; ed è pellegrina bellezza, scriveva il Tommaseo, e similitudine al tutto cristiana, che vale per dieci di Omero.
 
-E come, per sentir più dilettanza,\
-Bene operando, l'uom di giorno in giorno\
-S'accorge che la sua virtute avanza.
+> E come, per sentir più dilettanza,\
+> Bene operando, l'uom di giorno in giorno\
+> S'accorge che la sua virtute avanza.
 
 Nè altri, in verità, fuor che il Cristianesimo poteva mettere a luce i tesori reconditi dell'umano spirito, fatto così potente che può (mirabilissima cosa) non soltanto scorgere attraverso il velo delle parvenze l'intelligibile che vi s'inchiude, ma lo stesso intelligibile splendente di luce sua propria adopera a spiegazione e ad intendimento de' fatti sensibili, che senza di quello son nulla. L'effetto di questo maraviglioso rivolgimento si è sentito e si sente oggi più vivamente che mai nella fiducia dell'avvenire, e nella speranza, ala divina dell'anima, non potuta più mai far calare al genere umano, la quale mancò affatto al Paganesimo.
 

@@ -30,19 +30,19 @@ Octavum capitulum, in quo sequitur materiam penarum, de quibus tetigit in fine p
 
 In secunda, que incipit ibi:
 
-Mentre noi correvam; Dum nos currebamus,
+> Mentre noi correvam; Dum nos currebamus,
 
 fit mentio de uno spiritu moderno, qui fuit summe superbus.
 
 In tertia, que incipit ibi:
 
-Quivi il lasciammo:
+> Quivi il lasciammo:
 
-Hic eum dimisimus,
+> Hic eum dimisimus,
 
 ponuntur signa, per que mostratur sibi civitas Inferni. In quarta, que incipit ibi:
 
-Io vidi più di mille; Ego vidi plus quam mille,
+> Io vidi più di mille; Ego vidi plus quam mille,
 
 describitur magna resistentia facta sibi auctori et duci suo, ne intrarent civitatem. Primo notandum est, antequam descendatur ad litteram, quod istud capitulum, licet sit de materia bassa, idest vili, est tamen artificiosum.
 
@@ -504,8 +504,8 @@ Et iam citra eam, scilicet portam, descendit: (*erta*, sive pendices, sive clivu
 
 Benchè il viaggio di Dante nei tre regni dell'eternità non sia al tutto disforme dalle leggi del verosimile poetico, pur ci fa sapere egli stesso che non è naturale, ma che a compierlo ebbe bisogno di un aiuto specialissimo di Dio, la cui potenza non ha confini. Il secondo canto dell'Inferno ne sta a prova. E appunto perchè un viaggio dello spirito nella vita di là, è un fatto che, secondo la vera teologia, oltrepassa le forze naturali: quindi avviene che Dante accenni spesso alla maraviglia che mostrano gli spiriti, ne'quali s'incontrava, al vederlo: e così gli stessi demoni, sovente esclamando, come qui:
 
-Chi è costui che senza morte\
-Va per lo regno della morta gente?
+> Chi è costui che senza morte\
+> Va per lo regno della morta gente?
 
 Qui dunque ci si offre a considerare il modo mirabile con cui Dante, da profondo teologo e da filosofo valentissimo, piglia a descrivere con immaginosi colori, cioè con forze naturali, quel che in realtà soltanto con forze soprannaturali sarebbe stato possibile. E veramente la riuscita mette stupore; talchè e i contemporanei ed i posteri non rifiniscono di ammirarlo, incontrando una poetica visione quasi prossima alla realtà. Si leggano, nella « Vita e visioni della Beata Francesca Romana », ultimamente, sopra un manoscritto dell'Archivio vaticano, pubblicate da Mariano Armellini, il « Tractato come la Beata Francesca fu menata in spirito da l'angelo Raffaello ad vedere le pene che pateno le anime nello Inferno; e il Tractato come fu menata in santa visione ad vedere lo luoco del Purgatorio »: e si raffrontino col poema di Dante. Dai punti di maravigliosa corrispondenza fantastica che vi si trovano, il lettore potrà giudicare quanto l'Alighieri, illuminato dalla fede, col potentissimo suo ingegno intravvedesse della verità, quale spesso Iddio ama mostrarla quaggiù ad alcuni de'suoi eletti. A noi quelle visioni della Santa parvero tali da fermare il pensiero di chi filosoficamente rifletta.
 

@@ -38,19 +38,19 @@ In capitulo decimoctavo, quod incipit: *Posuerat finem sue ratiocinationi*, auct
 
 In secunda, que incipit ibi:
 
-Tua verba:
+> Tua verba:
 
-Le tue parole,
+> Le tue parole,
 
 movetur questio ex solutione dicte petitionis, sive responsione.
 
 In tertia, que incipit
 
-Luna quasi in media nocte tarda; La luna quasi a mezza notte tarda,
+> Luna quasi in media nocte tarda; La luna quasi a mezza notte tarda,
 
 tractatur in generali de pena et purgatione accidiosorum. In quarta, que incipit ibi:
 
-O gentes, in quibus fervor acutus; O gente, in cui [fervore] acuto,
+> O gentes, in quibus fervor acutus; O gente, in cui [fervore] acuto,
 
 tractatur de uno spiritu moderno valde accidioso, [et quomodo] docendo potest corrigi vitium accidie. Quantum ad primum, continuando dicta dicendis, auctor vult scire a Virgilio quid sit amor. Nam talis petitio erat necessaria: quia dixerat quod omnia peccata, etiam virtutes, habebant ortum ab amore: nunc posset dici, Nescio quid est amor: ideo, ut ne quid relinquatur incognitum, vult scire quid sit iste amor, a quo sunt omnia vitia et omnes virtutes. Dicit ergo textus: Posuerat finem suo ratiocinio, idest finierat loqui, nec plura loquebatur, altus doctor, scilicet Virgilius excellens (quia dixerat quomodo omne vitium nascebatur ab amore, et sic omnis virtus moralis). et attentus respiciebat in meam faciem, si videbar contentus, idest si plene michi erat satisfactum de dictis suis, idest si ad plenum intellexeram: et ego, quem nova sitis, idest desiderium, adhuc frangebat, idest urgebat, extra tacebam, et intra me dicebam: Forsan nimium interrogare, quod ego facio, ipsum gravat; idest, novum desiderium sciendi fatigat. Intra auctor forsan disputabat cum ratione, si sibi videbatur, satis bene Virgilium tractasse materiam amoris, et dicebat intra se: Non certe, quia oporteret me scire quid est amor, quod nondum declaratum est. Sed hoc non petebam cum lingua, timens ne nimia petitio mea ipsum gravaret. Per hoc datur doctrina, ne quis nimium gravet doctorem, quando ipse non est dispositus ad respondendum.
 
@@ -534,9 +534,9 @@ Postea quando fuerunt a nobis tantum divise ille umbre, quod videri non poterant
 
 Compie in questo canto il Poeta la trattazione che dell'amore cominciò nel precedente; trattazione che sempre ci sorprese per la profondissima dottrina metafisica che inchiude. I più di noi, nominando l'umano spirito, l'unico concetto che ne abbiamo è quello di un'attività intelligente e libera, creata ad apprendere e operare; e la comune di coloro che si chiamano filosofi, si restringe a spiegare come da queste due sue principali potenze le altre secondarie derivino, e il modo che seguono nell'operare. Ma se l'umano spirito è unità, unità per partecipazione e somiglianza dell'unità somma ed infinita, di cui è fattura per creazione, v'ha da essere una primissima radicalità, in cui e per cui se ne inizii la vita, la quale di poi per le varie sue potenze si svolge e manifesta. Questa radicalità per noi, come per il Poeta, è il cuore, o che è lo stesso, l'amore; e l'amore nella creatura è intelligente, conscio a sè di sè stesso, donde la voce, sì propria, di coscienza, a significare il possesso che l'umano spirito nell'unirsi al corpo piglia di sè e si fa a sè di sè stesso consciente. Il qual principio, da cui nasce ogni sua intelligenza ed energia ad operare, ed in cui ogni suo pensiero e proposito si feconda, si dilata, si estende senza confini, dall'Alighieri venne espresso nella terzina seguente:
 
-L'animo, ch'è creato ad amar presto,\
-Ad ogni cosa è mobile che piace,\
-Tosto che dal piacere in atto è desto.
+> L'animo, ch'è creato ad amar presto,\
+> Ad ogni cosa è mobile che piace,\
+> Tosto che dal piacere in atto è desto.
 
 « *Mobile*, commenta con la Somma di San Tommaso il Tommaseo; perchè intendere e volere è moto; » *e moto intelligente*, aggiungiam noi. Il quale amore dal Serafico Dottor San Bonaventura, le cui opere furono molto familiari al Poeta, venne chiamato con frase nuova e potente, respiro dello spirito.
 

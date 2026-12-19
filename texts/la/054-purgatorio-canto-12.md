@@ -38,7 +38,7 @@ In isto duodecimo capitulo, quod incipit: *De pari, sive pariter, sicut boves*, 
 
 In secunda, que incipit:
 
-Vidi illum qui fuit nobilis creatus:
+> Vidi illum qui fuit nobilis creatus:
 
 Vidi colui che fu nobile creato, inducit sub brevitate multa exempla, ostendendo mirabiles effectus secutos ex superbia et vanagloria, et ille est optimus modus refrenandi huius vitium.
 
@@ -518,12 +518,12 @@ Agli esempi di umiltà posti in alto, e alle considerazioni morali sopra la purg
 
 Il Poeta
 
-• • • s'era mosso, e seguia volentieri\
-Del *suo* maestro i passi; e amendue\
-Già mostravan com'erano leggeri,\
-*Quando ei gli* disse: Volgi gli occhi in giue,\
-Buon ti sarà, per alleggiar la via,\
-Veder lo letto delle piante tue.
+> • • • s'era mosso, e seguia volentieri\
+> Del *suo* maestro i passi; e amendue\
+> Già mostravan com'erano leggeri,\
+> *Quando ei gli* disse: Volgi gli occhi in giue,\
+> Buon ti sarà, per alleggiar la via,\
+> Veder lo letto delle piante tue.
 
 Egli guardò, e
 

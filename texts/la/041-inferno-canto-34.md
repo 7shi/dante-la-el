@@ -38,21 +38,21 @@ Explicit Infernus, etc.
 
 *Vexilla regis prodeunt Inferni*: istud est tricesimumquartum et ultimum capitulum huius Inferni, in quo auctor tractat de quarta specie proditionis, scilicet illorum qui prodiderunt dominos suos, quibus promiserunt fidem, et a quibus receperunt beneficia magna; quod quidem capitulum dividitur in quatuor partes. In quarum prima auctor describit formam regis Inferni, scilicet Luciferi. In secunda, que incipit ibi:
 
-Quando noi fum[m]o; Quando nos fuimus,
+> Quando noi fum[m]o; Quando nos fuimus,
 
 describit universalem dominum huius loci.
 
 In tertia, que incipit ibi:
 
-Ma la notte resurge; Sed nox resurgit et ammodo,
+> Ma la notte resurge; Sed nox resurgit et ammodo,
 
 describitur eorum recessus ab Inferno.
 
 In quarta, que incipit ibi:
 
-Prima ch' io de l'abisso me divella:
+> Prima ch' io de l'abisso me divella:
 
-Prius quam de abyssu me divellam,
+> Prius quam de abyssu me divellam,
 
 declarantur aliqua dubia circa recessum suum de Inferno. Primo igitur auctor, continuando dicta dicendis, dicit sic: Vexilla regis, idest banderie, sive insignia, prodeunt, idest apparent a longe, idest veniunt versus nos; ergo ante te respice, dixit magister meus, si tu id discernis. Vexilla regis, huius Imperatoris regni dolorosi, erant ale sex Luciferi: ponit enim eum cum sex alis, que videbantur sex vela maris.
 
@@ -558,31 +558,31 @@ In que'sotterranei praticavano le loro adorazioni i Pelasgî, antichi maestri de
 
 Figuravano questa terribile divinità: il Siva, con una collana di umani cranii al collo, e tre occhi, con uno dei quali doveva consumare il mondo; la voluttuosa Astarte, la Cibele Frisia, il feroce Mitra, l'infame Bacco, il terribile Serapide, il tetro Ahriman, lo sfacciato Samael, e i sanguinari Moloc, Baal, Belial, Anubio, Tifone: tutte orride divinità, che sotto varie e diverse fisonomie, secondo le trasformazioni indottevi dal tempo e dal genio de'popoli, esprimevano il medesimo principio, ed erano copia dello stesso tipo, cioè della paurosa personalità satanica. Ad essa torna ad accennare il nostro Poeta nel canto XI del *Purgatorio*, dove fa la parafrasi dell'orazione domenicale, traducendone come segue l'ultimo versetto, « Et ne nos inducas in tentationem, sed libera nos a Malo »,
 
-Nostra virtù, che di leggier s'adona,\
-Non spermentar con l'antico avversaro,\
-Ma libera da Lui, che sì la sprona.
+> Nostra virtù, che di leggier s'adona,\
+> Non spermentar con l'antico avversaro,\
+> Ma libera da Lui, che sì la sprona.
 
 Tale personalità si prova anche da questo, che nel mondo vi è il male, di cui non potè essere autore Dio infinitamente buono, che creava questo universo. Se nel mondo vi è il male, dunque vi dev'essere un massimo, un estremo di esso; e questo estremo non può concepirsi che come una personalità, un vero malvagio, cioè un agente che fu capace del bene, ed era stato fatto per il bene, ma che si degradava tramutandosi in un malvagio, in un mostro.
 
 Stupenda è poi la contrapposizione, che ne fa ironicamente il Poeta alla Trinità divina, per incidergli nel viso il delitto commesso col voler addiventare simile all'Altissimo. Gli dà tre facce di color diverso, che hanno qualcosa di grottesco e di ributtante:
 
-O quanto parve a me gran maraviglia\
-Quando vidi tre facce alla sua testa!\
-L'una dinanzi, e quella era vermiglia:\
-Dell'altre due, che s'aggiungean a questa\
-Sovresso 'l mezzo di ciascuna spalla,\
-E si giungeano al luogo della cresta,\
-La destra mi parea tra bianca e gialla;\
-La sinistra a vedere era tal, quali\
-Vengon di là onde 'l Nilo s'avvalla.
+> O quanto parve a me gran maraviglia\
+> Quando vidi tre facce alla sua testa!\
+> L'una dinanzi, e quella era vermiglia:\
+> Dell'altre due, che s'aggiungean a questa\
+> Sovresso 'l mezzo di ciascuna spalla,\
+> E si giungeano al luogo della cresta,\
+> La destra mi parea tra bianca e gialla;\
+> La sinistra a vedere era tal, quali\
+> Vengon di là onde 'l Nilo s'avvalla.
 
 La contrapposizione è chiara e stupenda. Le tre facce simboleggiano le tre negazioni e imperfezioni, che in esso corrispondono alla realtà e alle perfezioni delle tre Persone divine: del Padre, che è potenza; del Figliuolo, che è sapienza; dello Spirito Santo, che è amore: e sono nel malvagio impotenza, ignoranza, odio di morte; e i tre colori, negro, rosso e giallo, ne sono gli emblemi.
 
 Divini da ultimo sono i versi della dodicesima terzina:
 
-S'ei fu sì bel, com'egli è ora brutto,\
-E contra 'l suo Fattore alzò le ciglia,\
-Ben dee da lui procedere ogni lutto.
+> S'ei fu sì bel, com'egli è ora brutto,\
+> E contra 'l suo Fattore alzò le ciglia,\
+> Ben dee da lui procedere ogni lutto.
 
 <!-- p. 422 (0476) -->
 

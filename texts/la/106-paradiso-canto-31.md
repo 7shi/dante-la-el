@@ -28,19 +28,19 @@ In isto tricesimoprimo capitulo, quod incipit: *In forma igitur candide rose*, a
 
 *In forma igitur candide rose*. *In forma adonche de candida rosa*: istud est tricesimumprimum capitulum huius Paradisi, in quo auctor predictam formam curie celestis et celi Empyrei, quod sedes Dei et animarum beatarum est, describit. Quod dividitur in quatuor partes principales. In quarum prima auctor describit actum et habitum angelorum, qui sunt multi aulici huius curie. In secunda parte, que incipit ibi:
 
-O trina lux, que es unica stella; O trina luce, che in unica stella,
+> O trina lux, que es unica stella; O trina luce, che in unica stella,
 
 auctor describit orationem suam et felicem contemplationem.
 
 In tertia parte, que incipit ibi:
 
-Forma generalis Paradisi; La forma generale del Paradiso,
+> Forma generalis Paradisi; La forma generale del Paradiso,
 
 describitur apparitio unius magni contemplativi viri et ascensum Beatricis in suam sedem deputatam sibi.
 
 In quarta parte, que incipit ibi:
 
-Et sanctus senex: Ut tu; E'l santo sene: Acciò che tu,
+> Et sanctus senex: Ut tu; E'l santo sene: Acciò che tu,
 
 auctor ostendit primo, quomodo, inductione et adiutorio huius sancti senis, ipse devenit ad cognitionem totius huius curie celestis et maxime domine Regine huius regni.
 
@@ -522,19 +522,19 @@ Le immagini del Poeta, a mano a mano che sale in alto, si affinano e spiritualiz
 
 L'ideale dantesco è cattolico, quindi indefinito nel suo ascendere, perchè mira all'infinito; e a mano a mano che sale per gli interminati spazi celesti, accenna allo scioglimento dello spirito da' confini dello spazio che ora lo chiudono e ne inceppano l'azione.
 
-Da quella regïon, che più su tuona,\
-Occhio mortale alcun tanto non dista,\
-Qualunque in mare più giù s'abbandona,\
-Quanto da Beatrice la mia vista:\
-Ma nulla mi facea; chè sua effige\
-Non discendeva a me per mezzo mista.
+> Da quella regïon, che più su tuona,\
+> Occhio mortale alcun tanto non dista,\
+> Qualunque in mare più giù s'abbandona,\
+> Quanto da Beatrice la mia vista:\
+> Ma nulla mi facea; chè sua effige\
+> Non discendeva a me per mezzo mista.
 
 Le distanze de' cieli, incommensurabili a noi, i quali, troppo grandi da fermarci al finito e troppo piccoli da raggiungere l'infinito, vaghiamo nell'indeterminato degli universali filosofici, delle computazioni delle vastità e delle stesse quantità evanescenti, in sé stesse determinate, perchè sotto l'azione di una legge eterna; quelle distanze non impacciano più il vedere del Poeta (*nulla mi facea*), perchè più non opera per mezzo misto. E vuol dire che la distanza spaziale, in quanto accenna alla moltiplicità e vastità del creato, è fenomeno e nulla più, rispetto alla necessità dell'operazione mediata che sembra a noi risultarne: lassù dove ora si trova, l'occhio, e con esso gli altri suoi sensi tutti (perchè il più alto contiene tutti gli inferiori), trasvola, o meglio, riceve immediate e pure le immagini delle cose, anche se siano lontanissime, e pertanto le ha o può averle tutte di un modo presenti. Finchè l'uomo è in istato di via, le leggi dello spazio e del tempo lo stringono, come un fantolino tra le fasce, e ne impacciano i moti, rendendoli lenti e faticosi. Nè queste leggi si hanno a dire tiranniche; basta osservare che per esse si ha il soggetto di quella parte di scienze naturali, che più si avvicina al grado di scienza perfetta, vale a dire la meccanica: sono dunque provvidenziali, in quanto che sì piccoli di mente e di cuore come siamo, se quelle non fossero, abuseremmo facilmente della potenza ricevuta, e metteremmo a soqquadro l'universo. E con profonda ragione l'Alighieri, usando dell'ipotesi aristotelica delle intelligenze motrici delle sfere, ne assegna l'ufficio agli angeli confermati in grazia dopo che ebbero felicemente superata la prova, mettendo il Superbo che voleva padroneggiarli, stretto da tutti i pesi del mondo che gli servono di catene. Insomma, è bene che sia ora a noi limitato l'uso delle forze create, affinchè resti salva la sostanziale armonia dell'intero, secondo che Dio l'ebbe ordinato.
 
 Ma l'intelletto nostro intravede e sente la possibilità di potersi francare da cosiffatte leggi, e vi aspira: ed invero, a mano a mano che egli avanza in perfezione, vediamo ampliarsene il potere. I Santi poi li vediamo valicarle operando miracoli, più e meno secondo l'abbondanza de' doni soprannaturali ricevuti. Il qual loro potere, se non sempre si manifesta esteriormente in prodigi sensibili, tutti però lo posseggono dentro, e ne procedono gli atti soprannaturali di virtù eroica da essi praticata; atti di tanto più superiori ai miracoli esterni, di quanto più l'ordine spirituale al materiale soprasta. E questo travalicare le leggi naturali della materia e dell'inerzia spirituale, è un vero francarsi a libertà, la quale non ha già per norma il libito od il piacere, come vorrebbero i licenziosi, ma il bene ed il vero. « Veritas liberabit vos » (Ioan. VIII, 131), ha detto chi davvero ne conosceva l'origine e l'essenza. E però una liberazione è al Poeta l'ascendere al cielo; è, diciamo, la liberazione dalle leggi di necessità naturale, che oggi vorrebbero predicarsi come assolute, non superabili da qualsiasi forza.
 
-Tu m'hai, di servo, tratto a libertate\
-Per tutte quelle vie, per tutti i modi\
-Che di ciò fare avean la potestate.
+> Tu m'hai, di servo, tratto a libertate\
+> Per tutte quelle vie, per tutti i modi\
+> Che di ciò fare avean la potestate.
 
 Termine adunque alla perfettibilità umana è, secondo il Cristianesimo, la libertà; quella libertà, di cui a' pagani, pur esaltandola, mancò sempre l'intero concetto, dacchè non fosse mai presa da essi in tutta la sua universalità, anzi la ristringessero alla politica, negandola agli schiavi, alla donna, a' figli, agli stranieri, ai nemici; e, dunque, alla più parte del genere umano. Tanto scarsamente ne balenava alle menti pagane il puro splendore, che poi rifulse chiarissimo per la parola di Cristo! Ed oggi in tanto entusiasmo e in tanto vociare di libertà, pur troppo se ne oscura di nuovo l'idea: e l'impero cieco e tenebroso della necessità trova, tra gli esageratori di libertà, apostoli fervorosi. Ma le immortali dottrine di Gesù Cristo, veramente libere e liberatrici, non possono non prevalere: imperocchè esse sole trovano nelle anime nostre, naturalmente cristiane, echi di mirabili armonie, e si mostrano divinamente efficaci, e però non possono mancare nell'effettuamento di quel regno di libertà, regno di Dio, che al Poeta piacque di porre nelle altezze eccelse sopra le sfere celesti, ma che vide altresì essere intimissimo a noi, secondo quella parola divina: « Regnum Dei intra vos est (Luc. XVII, 21) », e la società poterne godere, se le piaccia, anche su questa terra.

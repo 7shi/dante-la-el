@@ -44,21 +44,21 @@ beati sunt in maximo calore Spiritus Sancti, ita isti in maximo frigore livoroso
 
 In secunda, que incipit ibi:
 
-Postquam ego aliquantulum circum vidi; Quando io ebbe,
+> Postquam ego aliquantulum circum vidi; Quando io ebbe,
 
 tractatur in speciali de prima specie proditorum, et nominat aliquos proditores contra suum sanguinem.
 
 In tertia, que incipit ibi:
 
-Postea vidi ego mille; Poscia vid'io mille visi,
+> Postea vidi ego mille; Poscia vid'io mille visi,
 
 tractatur de secunda specie proditorum, qui suam patriam vel Commune prodiderunt.
 
 In quarta, que incipit ibi:
 
-Noi eravam già partiti:
+> Noi eravam già partiti:
 
-Iam nos recesseramus ab illo,
+> Iam nos recesseramus ab illo,
 
 fit expressa mentio de duobus spiritibus de secunda specie predicta.
 
@@ -530,32 +530,32 @@ O tu qui monstras, per tam bestiale signum, odium super illum quem tu comedis, d
 
 Severissimo sempre l'Alighieri sì ne'concetti e sì ne'modi di esprimerli ove si tratti del domma, non può non far maraviglia, che arrivato al fondo del suo Inferno, trovi quivi, invece di una fornace di ardentissimo fuoco,
 
-. . . . . . . . . . . . . . . un lago che, per gelo Avea di vetro, e non d'acqua sembiante,
+> . . . . . . . . . . . . . . . un lago che, per gelo Avea di vetro, e non d'acqua sembiante,
 
 in cui,
 
-. . . come a gracidar si sta la rana\
-Col muso fuor dell'acqua, quando sogna\
-Di spigolar sovente la villana,\
-Livide, infin là dove appar vergogna\
-Eran l'ombre dolenti, . . .\
-Mettendo i denti in nota di cicogna.
+> . . . come a gracidar si sta la rana\
+> Col muso fuor dell'acqua, quando sogna\
+> Di spigolar sovente la villana,\
+> Livide, infin là dove appar vergogna\
+> Eran l'ombre dolenti, . . .\
+> Mettendo i denti in nota di cicogna.
 
 Che altro ci mostra in quel profondo la rivelazione, eccetto che un fuoco avvampante e divoratore? Bastano le solenni parole di Cristo: « Se la tua mano ti è d'inciampo, e tu tagliala: perchè meglio è che tu entri monco alla vita con una mano sola, che andare con tutte due al tormento nel fuoco inestinguibile, dove il verme loro non finisce ed il fuoco non si spegne. » E lo ripete del piede, dell'occhio, in somma, di quanto l'uomo ha di più caro, sempre conchiudendo che quel fuoco resterà eternamente acceso (MATTH. XVIII). Come mai, domandammo più di una volta a noi medesimi, fu qui il Poeta così ardito da sostituirvi l'opposto, cioè tal ghiaccia, che
 
-Non fece al corso suo sì grosso velo\
-Di verno la Danoia in Ostericch\
-Nè 'l Tanai là sotto il freddo cielo,\
-Com'era quivi: chè se Tambernicch,\
-Vi fosse su caduto, o Pietrapiana,\
-Non avria, pur dall'orlo, fatto chricch?
+> Non fece al corso suo sì grosso velo\
+> Di verno la Danoia in Ostericch\
+> Nè 'l Tanai là sotto il freddo cielo,\
+> Com'era quivi: chè se Tambernicch,\
+> Vi fosse su caduto, o Pietrapiana,\
+> Non avria, pur dall'orlo, fatto chricch?
 
 Non si dileguò mai questo intoppo dalla nostra mente, se non quando per gli ultimi maravigliosi risultati delle scienze naturali vedemmo essere le medesime arrivate a conseguir per arte quel che in natura non erasi avverato mai, cioè tale intensità di freddo e congelamento di corpi, da riceverne il nostro organismo scottature non punto dissomiglianti, anzi più violente di quelle del fuoco. Pensammo allora se il Poeta con la potenza, che direm quasi prodigiosa, del suo ingegno non avesse presentito tale scoperta; la quale per un'altra parte viene mirabilmente a confermare quello che, rispetto a'dannati, accennano le Scritture e con esse presso che tutti i Padri e maestri in scienze sacre, che, cioè, in fondo al baratro infernale dai miseri si soffrono tutti uniti insieme i più disparati tormenti. Affermazioni, dalle quali, in qualche non antico scritto, si volle cavare il ridicolo a dileggio della rivelazione divina e della Chiesa. Inutile poi il dire con quanta proprietà egli punisse di tal modo i traditori; ai quali, com'essi hanno l'animo affatto vuoto d'ogni gratitudine ed affetto, nulla meglio si conveniva che un intenso ghiaccio, così bene corrispondente all'animo loro perverso: risultandone inoltre un maraviglioso contrapposto tra la beatitudine che godono gli eletti in cielo e lo strazio di quegli sciagurati nel fondo dell'abisso: quella risultante da un punto di luce e di calore infiniti, da cui sono lassù gli spiriti penetrati ed accesi; questo da un pauroso abisso di tenebre e dai ghiacci di morte, che fanno, ai miseri, *i visi, per freddo, cagnazzi*.
 
 E poichè è proprio della luce e del calore lo spandersi e il distendersi, comunicandosi a quanti altri esseri incontrino, perciò in questi due portentosi agenti si compone l'armonia dell'universo, la quale, quaggiù appena iniziata, avrà il suo compimento nella finale tramutazione che per essi si verificherà di quello. Al contrario, essendo proprio delle tenebre e del freddo il restringersi e rinchiudersi, sdegnando, se possiamo usar questa frase, ogni relazione fuor che con sè stessi, però il Poeta trova i rei, puniti in quel pozzo, col viso fitto in giù, fieramente sdegnosi di esser da chicchessia tocchi e conosciuti; tanto che, afferratone uno per la cuticagna a farlo nominare, questi gli risponde in suon di rabbia:
 
-. . . Perchè tu mi dischiomi\
-Non ti dirò chi i'sia, nè mostrerolti.\
-Se mille volte in sul capo mi tomi.
+> . . . Perchè tu mi dischiomi\
+> Non ti dirò chi i'sia, nè mostrerolti.\
+> Se mille volte in sul capo mi tomi.
 
 La penetrazione dell'intelletto, la profondità della dottrina, e il più difficile magistero dell'arte, qui toccano il sommo. E si accenna inoltre alle teorie della mistica, secondo la quale i rei de'più gravi delitti si tramutano come in tanti demoni. Bellissimo concetto, ripetiamo, perchè, notava acutamente il Tommaseo, tosto che l'*anima trade*, cioè l'anima del traditore pensa e delibera il tradimento, essa precipita nell'Inferno; mostrandoci la giustizia di Dio scrutatrice de'cuori, così aborrente da tal delitto, che lo colpisce formatone appena il pensiero. L'anima pensa e delibera il tradimento, e il demonio lo compie: quasi delitto, a cui la natura umana, così finita nel bene come nel male, è da sè impotente: tanta ne è la spaventevole enormità!

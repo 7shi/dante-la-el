@@ -44,19 +44,19 @@
 
 *Iam erant oculi mei reflexi ad vultum*. *Già era[n] l'occhi mei refixi al volto*: istud est vicesimumprimum capitulum huius Paradisi, in quo, finito tractatu animarum Iovialium in capitulo precedenti, ponit auctor et tractat de animabus saturnalibus, idest de illis que sunt beatificate in stella, sive planeta, Saturni. Quod dividitur in quatuor partes. In quarum prima auctor describit ascensum suum et Beatricis in Saturnum, et demirat[ur] signum quod apparet, scilicet, supra, unam scalam, et animas ibi repositas. In secunda parte, que incipit ibi:
 
-Et illud quod propinquius me se retinuit; E quello che presso me più se ritenne,
+> Et illud quod propinquius me se retinuit; E quello che presso me più se ritenne,
 
 auctor inducit unum spiritum modernum contemplativum, cui movet dubia.
 
 In tertia parte, que incipit ibi:
 
-Ego video bene, dixi ego, sacra lucerna; Eo veggio bene, diss'io, sacra lucerna,
+> Ego video bene, dixi ego, sacra lucerna; Eo veggio bene, diss'io, sacra lucerna,
 
 auctor movet, seu ponit, unum dubium, quod oritur ex solutione facte questionis.
 
 In quarta parte, que incipit ibi:
 
-Inter duo lictora Italie; Tra dui liti de Italia,
+> Inter duo lictora Italie; Tra dui liti de Italia,
 
 iste spiritus manifestat se et vitam suam, defamando et reprehendendo cardinales hodiernos, etc.
 
@@ -518,35 +518,35 @@ Circa istam, scilicet animam Petri Damiani, venerunt et quieverunt, idest firmav
 
 Un luogo d'ogni luce muto, dove suonano cupi ululati d'ira e di disperato dolore il quale non avrà più fine, è l'Inferno come lo descrive l'Alighieri: e corrisponde a quella « terram tenebrosam et opertam mortis caligine, terram miseriae et tenebrarum, ubi umbra mortis, et nullus ordo, sed sempiternus horror, inhabitat, » dal cui pensiero sentiva Giobbe atterrirsi (IOB. X). Luce ed amore rischiarano e confortano il suo Purgatorio: ma una luce e un amore che, se danno la rassegnazione e la speranza, non quietano punto lo spirito; anzi così avvivano in esso, come scriveva Santa Caterina da Genova, tal desiderio della luce e dell'amore, in cui consiste la vita eterna di Dio, che dove gli venisse un dubbio di non potervi giungere, in quel punto stesso avrebbe l'inferno compito (*Trat. del Purg*. cap. VI). Luce purissima ed infinita, il cui concetto trascende ogni immaginazione, e un torrente di amore ineffabile e senza confini, che assommerà infinitamente tutti gli amori e farà vivere lo spirito della stessa vita di Dio, è il Paradiso. Abbondanti sono le descrizioni che l'Alighieri in questa parte del suo Poema ci dà del riso, nel senso di gaudio che farà l'anima beata; e notevolissimi per sopraffina osservazione psicologica sono gli effetti e le cause insieme, che nota, di tal gaudio: cioè il concentrarsi dell'anima dentro di sè, e l'espandersi fuori per la piena della vita che l'inonda. Già aveva detto nel *Convito*, il riso essere corruscazione dell'anima, che si diletta e con la dilettazione crea un lume apparente di fuori del gaudio interiore; e con altre parole, essere il riso luce interiore di sapienza, che per alcun velamento si manifesta. Anche quaggiù, a dir vero, raggia talvolta nell'anima un lampo di questo riso: ma oltre che raramente, e solo per qualche istante, qui non è nè può mai essere disgiunto da dolore, e tanto più vivo e forte quanto più l'anima è pura e condizionata alla gioia divina: e però troviamo bensì che Cristo ripetutamente pianse, ma che ridesse non mai, quantunque come Dio fosse eternamente in sè beato. Questo riso dunque ci è riservato in cielo. Ed il Poeta ce lo mostra nello sfavillare che fanno quivi i Beati: cioè uno sfavillare interiormente a sè stessi per raccoglimento, in cui appunto si sentono beati; e tanto più per intensità beati, quanto lo sfavillare è intensivamente maggiore: sfavillare che si diffonde anche fuori, senza che ne trabocchi e se ne perda pure una stilla. E però canta il Poeta:
 
-Vita beata, che ti stai nascosta\
-Dentro alla tua letizia, fammi nota\
-La cagion che sì presso mi t'accosta;
+> Vita beata, che ti stai nascosta\
+> Dentro alla tua letizia, fammi nota\
+> La cagion che sì presso mi t'accosta;
 
 imperocchè lo starsi di quell'anima così nascosta in sè stessa, non ne impediva il fiammeggiare, che manifestava il suo essere beato. E già un'altra così raggiante aveva veduta, alla fine del canto V; la quale poi, per nuova gioia più intima che sentì in sè stessa, gli si rese invisibile, così come talvolta il sole per troppa luce ci si nasconde.
 
-O bene nato, a cui veder li troni\
-Del trionfo eternal concede grazia,\
-Prima che la milizia s'abbandoni,\
-Del lume che per tutto il ciel si spazia,\
-Noi semo accesi: e però, se disii\
-Di noi chiarirti, a tuo piacer ti sazia.\
-Così da un di quegli spirti pii\
-Detto mi fu; e da Beatrice: Di', di'\
-Sicuramente, e credi come a Dii.\
-Io veggio ben sì come tu t'annidi\
-Nel proprio lume, e che degli occhi il traggi,\
-Per ch'ei corruscan sì come tu ridi;\
-Ma non so chi tu se', nè perchè aggi,\
-Anima degna, il grado della spera\
-Che si vela a' mortai con gli altrui raggi.\
-Questo diss' io diritto alla lumiera\
-Che pria m'avea parlato; ond'ella fessi\
-Lucente più assai di quel ch'ell'era.\
-Sì come'l sol che si cela egli stessi\
-Per troppa luce, quando 'l caldo ha rose\
-Le temperanze de' vapori spessi;\
-Per più letizia sì mi si nascose\
-Dentro al suo raggio la figura santa,\
-E così chiusa chiusa mi rispose.
+> O bene nato, a cui veder li troni\
+> Del trionfo eternal concede grazia,\
+> Prima che la milizia s'abbandoni,\
+> Del lume che per tutto il ciel si spazia,\
+> Noi semo accesi: e però, se disii\
+> Di noi chiarirti, a tuo piacer ti sazia.\
+> Così da un di quegli spirti pii\
+> Detto mi fu; e da Beatrice: Di', di'\
+> Sicuramente, e credi come a Dii.\
+> Io veggio ben sì come tu t'annidi\
+> Nel proprio lume, e che degli occhi il traggi,\
+> Per ch'ei corruscan sì come tu ridi;\
+> Ma non so chi tu se', nè perchè aggi,\
+> Anima degna, il grado della spera\
+> Che si vela a' mortai con gli altrui raggi.\
+> Questo diss' io diritto alla lumiera\
+> Che pria m'avea parlato; ond'ella fessi\
+> Lucente più assai di quel ch'ell'era.\
+> Sì come'l sol che si cela egli stessi\
+> Per troppa luce, quando 'l caldo ha rose\
+> Le temperanze de' vapori spessi;\
+> Per più letizia sì mi si nascose\
+> Dentro al suo raggio la figura santa,\
+> E così chiusa chiusa mi rispose.
 
 Il riso de' beati è dunque raccoglimento ed insieme espansione: secondo la natura della perfezione, che le cose e gli atti più disparati raccoglie in unità di armonia perfetta. È un tremolare, uno scintillar di luce, uno splendere ciascuno in sè e tutti l'un nell'altro, nell'unità infinita per la quale non vogliono nè possono chiudersi solitari e segregati; e per ciò stesso, il loro concentramento addiventa uno svelarsi ed un entrare in più intimi ed immediati rapporti con gli altri spiriti e con tutta la natura vivente dell'alito di Dio. Sicchè, in tanto consorzio d'amore vicendevole, e di signoria sopra la materia universa, si spande da per tutto una vita soprannaturale e temperata variamente nelle diverse nature in che si diffonde: la quale dagli astri rotanti negli altissimi spazii del firmamento, discende fino all'atomo che è più interno alla terra: e così corre in tutta la creazione un riso sfavillante, reso più vivo dal vario riflettersi dell'uno spirito all'altro nell'infinito sorriso di Dio, il quale di tante armonie, di tanti gaudi, fa un gaudio solo, una vita sola, infinita e divina.

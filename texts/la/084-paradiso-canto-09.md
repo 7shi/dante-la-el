@@ -520,24 +520,24 @@ Salendo il Poeta dal pianeta di Mercurio a quel di Venere, tocca anzi tutto del 
 
 E dopo ciò, entratovi dentro, subito ce ne fa nascere un concetto nuovo e degno, alla bellezza di tant'astro veramente corrispondente, dicendo che
 
-. . . come in fiamma favilla si vede,\
-E come voce in voce si discerne,\
-Quando una è ferma, e l'altra va e riede;
+> . . . come in fiamma favilla si vede,\
+> E come voce in voce si discerne,\
+> Quando una è ferma, e l'altra va e riede;
 
 così
 
-Vid'*egli* in essa luce altre lucerne\
-Muoversi in giro più e men correnti,\
-Al modo... di lor viste eterne;
+> Vid'*egli* in essa luce altre lucerne\
+> Muoversi in giro più e men correnti,\
+> Al modo... di lor viste eterne;
 
 e il movimento all'astro era dato da forze, non che solo nobilissime, come a sì attraente pianeta si richiedeva, ma da uno de'più cari e splendidi ordini angelici, cioè i Serafini: il rotear poi delle anime dentro accompagnavano cantici di Paradiso:
 
-. . . . . . . . . que'lumi divini\
-. . . . . a noi venir, lasciando il giro\
-Pria cominciato in gli alti Serafini.\
-E dentro a quei che più 'nnanzi appariro,\
-Sonava *Osanna*, sì che unqua poi\
-Di riudir non fui senza disiro.
+> . . . . . . . . . que'lumi divini\
+> . . . . . a noi venir, lasciando il giro\
+> Pria cominciato in gli alti Serafini.\
+> E dentro a quei che più 'nnanzi appariro,\
+> Sonava *Osanna*, sì che unqua poi\
+> Di riudir non fui senza disiro.
 
 Così l'Alighieri, nella luce del Cristianesimo, tornava poeticamente a quella stella il vero suo concetto, banditone il pagano; e senza dubbio in quel momento egli pensò a Colei, a significar la quale con un incanto che rapisce, e che tanto corrisponde alla sua eccelsa e divina virtù e alla missione che misticamente compie in conforto di noi naviganti nel mar tenebroso di questa vita, la Chiesa, con quella sapienza che le è propria, tolse dalla suddetta stella il vocabolo, cantando:
 
@@ -547,19 +547,19 @@ Di tal modo questo universo, che negli aberramenti pagani era addivenuto un caos
 
 E qui unendo il presente canto al precedente, di cui è compimento, aggiungiamo cosa, che forse a qualcuno parrà strana, ma che per noi non ha dubbio di sorta; e cioè, che il ricordo fatto dal Poeta nella penultima terzina del presente, vogliam dire di Nazaret,
 
-Là dove Gabriello aperse l'ali,
+> Là dove Gabriello aperse l'ali,
 
 benchè egli lo indirizzi ad un rimprovero, che nulla ha che fare con la stella di Venere, per una misteriosa genesi, la quale spesso accade ne' nostri pensieri, gli si presentò, senza che per avventura l'avvertisse, come antitesi della fosca luce, in cui si avvolgono le prime tre terzine del suo canto precedente, dove dice:
 
-Solea creder lo mondo in suo periclo\
-Che la bella Ciprigna il folle amore\
-Raggiasse, volta nel terzo epiciclo:\
-Perchè non pure a lei faceano onore\
-Di sacrifici e di votivo grido\
-Le genti antiche nell'antico errore;\
-Ma Dione onoravano e Cupido,\
-Quella per madre sua, questo per figlio,\
-E dicean ch'ei sedette in grembo a Dido.
+> Solea creder lo mondo in suo periclo\
+> Che la bella Ciprigna il folle amore\
+> Raggiasse, volta nel terzo epiciclo:\
+> Perchè non pure a lei faceano onore\
+> Di sacrifici e di votivo grido\
+> Le genti antiche nell'antico errore;\
+> Ma Dione onoravano e Cupido,\
+> Quella per madre sua, questo per figlio,\
+> E dicean ch'ei sedette in grembo a Dido.
 
 Leggasi nel Vangelo la discesa di Gabriele in Nazaret, ed il colloquio avvenuto fra lui e la Vergine, e ci si dirà se l'antitesi non è maravigliosa. Impossibile di trovare un altro dramma di luce più eterea e di effetto più divino!
 

@@ -16,19 +16,19 @@ In this thirty-first canto, which begins: *One and the same tongue stung me*, et
 
 In the second, which begins there:
 
-E io scorgeva già; I was already discerning.
+> E io scorgeva già; I was already discerning.
 
 it treats in particular of one Giant famous in Sacred Scripture, namely Nimrod.
 
 In the third, which begins there:
 
-Facemmo adoncha; We therefore made a longer journey,
+> Facemmo adoncha; We therefore made a longer journey,
 
 mention is made of another Giant, of whom the poets speak, namely Ephialtes.
 
 In the fourth, which begins there:
 
-Noi procedemmo più avante; We then proceeded farther,
+> Noi procedemmo più avante; We then proceeded farther,
 
 it treats of another Giant, distinct from the others, of whom mention is made among historians and also among poets, who with his own hands placed Virgil and the author in the circle of the pit of the abyss.
 
@@ -168,10 +168,10 @@ In this thirty-first canto two of the most notable events of biblical history ar
 
 Arriving with his guide at the ninth and last circle of his Inferno, he seems to see far, far off, upon a plain, some lofty towers; and marveling thereat, he asks Virgil what town that is: Virgil points out to him that those which he saw were by no means towers, but Giants, who rose by half their height out of the well in which they stood enclosed. The Poet's astonishment increased all the more when, having come near those monsters, and having fixed his gaze upon the first that presented himself before him,
 
-. . . . . . there seemed to him\
-His face . . . . . long and large\
-As the pine-cone of Saint Peter's at Rome,\
-And in proportion to it were his other bones.
+> . . . . . . there seemed to him\
+> His face . . . . . long and large\
+> As the pine-cone of Saint Peter's at Rome,\
+> And in proportion to it were his other bones.
 
 Then, with no less surprise, he begins to hear his strange speech:
 
@@ -179,8 +179,8 @@ Then, with no less surprise, he begins to hear his strange speech:
 
 words, perhaps, drawn from several tongues of the East, where the confusion took place with which God struck the builders of the Tower of Babel, and the formation of the new languages began. And Virgil then points out to him the one who had perhaps proposed to the others that proud design, although Scripture makes no mention of this:
 
-This is Nimrod, through whose evil thought\
-One single language is not used in the world.
+> This is Nimrod, through whose evil thought\
+> One single language is not used in the world.
 
 The pairing which the Poet sets here of these two biblical events is of the deepest significance: giving us on the one hand an idea of what human free will must have been in innocent man—a truly gigantic power, with which without difficulty or toil of any sort he would have held sway over the whole universe, even as God had laid the command upon him; and on the other hand showing us the terrible rending wrought by sin upon the divine work, whereby the unity of thought and of will was broken apart in man, and little by little the unity of language, of action, of knowledge, and of life; there remaining to him thereof nothing but as it were a mournful memory, and a hope, since God had promised him its restoration.
 

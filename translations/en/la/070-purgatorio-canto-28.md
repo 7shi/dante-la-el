@@ -36,7 +36,7 @@ There appeared to me just as sometimes appears; E li ci apparve, siccom'egli app
 
 In the third part the author raised a question to this lady concerning the wind and the water, which are there contrary to the natural course; which begins there:
 
-And you who are in front; E tu che dinanze.
+> And you who are in front; E tu che dinanze.
 
 In the fourth part, which begins there:
 
@@ -183,27 +183,27 @@ I then turned myself wholly back to my poets, and saw that with a smile they had
 
 In a few tercets of this Canto, the Poet marvelously sums up the history of innocent man, his tragic fall, and the work of divine pity in saving him.
 
-The highest good, which pleases itself alone,\
-Made man good, and the good of this place\
-Gave to him as an earnest of eternal peace.
+> The highest good, which pleases itself alone,\
+> Made man good, and the good of this place\
+> Gave to him as an earnest of eternal peace.
 
 But unhappily man
 
-Through his own default dwelt here a little while;\
-Through his own default to weeping and to distress\
-Changed honest laughter and sweet sport.
+> Through his own default dwelt here a little while;\
+> Through his own default to weeping and to distress\
+> Changed honest laughter and sweet sport.
 
 Yet divine pity did not will him lost without remedy; and through the redemption it restored to him the possibility of returning to the place from which he had been shut out. Yet even though he has repented and expiated his fault, how could he regain in that place, an earnest of eternal peace, his primitive happiness, with the perpetual remembrance of the misdeed committed? We know from the Holy Scriptures that this will be blotted out from our conscience utterly. And the Poet has here found a stupendous image to signify it, namely, the water of a
 
-. . . . . . . fountain steadfast and sure,\
-Which draws back so much from the will of God\
-As it pours forth, opened on two sides:
+> . . . . . . . fountain steadfast and sure,\
+> Which draws back so much from the will of God\
+> As it pours forth, opened on two sides:
 
 which water, on one side
 
-. . . . . . . with power descends\
-That takes from others memory of the sin,\
-On the other, of every good deed restores it.
+> . . . . . . . with power descends\
+> That takes from others memory of the sin,\
+> On the other, of every good deed restores it.
 
 And he recalls Genesis, where it says: "A fountain went up out of the earth, watering the whole face of the earth (Gen. II)." This water, limpid and pure as of an unfallen creation, we believe was in the Poet's conception, as it is in itself, a fair symbol of the supernatural transformation that in the final palingenesis will be wrought in all created things, when all their scattered beauties shall be gathered together into a new harmony—unimaginable to us who are still wayfarers upon this earth—of which that of the earthly Paradise was a foretaste. And of this harmony, marred almost immediately by sin, memory is encountered, if nothing else, in all the pagan mythologies—a sure proof that it existed in fact; which harmony, neither being nor able to be perfect on account of the finitude and finality of creation itself, was bound to have its fulfillment in another that is infinite and enduring eternally.
 
@@ -211,6 +211,6 @@ Therefore in a supernatural end lies the full happiness for which we have been c
 
 Nor can man renounce it. We see this in the very restless frenzy of our century, stubbornly bent on wanting to attain it upon this earth, imagining we know not what ordering of nations in which sorrow shall have an end: experiments already made repeatedly and always failed, and which will similarly fail today and in the future; because only an infinite virtue can be its principle as well as its fulfillment—the virtue which God had given to man in the earthly Paradise. Through his own default he stripped himself of it, and from that day forth there were falls: ineffable falls and sorrows, which are remedied only by that same virtue brought back to us by Christ, yet leaving expiation remaining. Let man indeed better his lot here below with whatever of intellect and strength he feels within himself; thereby he corresponds to one of the ends that God had in creating him; but to presume to arrive at full happiness apart from a supernatural aid that joins him to another life is such a madness as can scarcely be conceived. What then! Does not death, to which we are inexorably condemned, suffice to convince us of this? Or shall we believe that a desperate heroism in meeting it can take away the sorrow of it? And even granting that annihilation followed upon death—besides there being no other idea of such horror for one who possesses life—where is the dreamed-of happiness? Our reasoning is strengthened by the stupendous image that the Poet knew how to find in the water of the
 
-. . . . . . fountain steadfast and sure,
+> . . . . . . fountain steadfast and sure,
 
 in which, before entering into heaven, one must lose all memory of past transgressions, and regain that of every good deed. Because, just as the force of evil committed is the worst torment by which the human spirit is lacerated (let one recall Manzoni's Unnamed, who cried out: "I have Hell in my heart!"); so the vision of good, done without admixture of evil, is the only true delight that man tastes even upon this earth. A vision which, since it cannot exist outside of truth—because outside of it no good is conceivable—calls to our mind another truth, which would furnish matter for profound meditations: namely, that what here below seems evil to us, short-sighted of mind as we are, becomes in the designs of divine Providence an element of good; we speak insofar as it has anything of the true, of the positive, and of the real. Wherefore it is written that God brings light out of darkness, and that from disorder He draws a higher and more perfect order, in which what was violated is restored and acquires greater nobility. And the fact of the first sin suffices, which had for its remedy the divine work of the Incarnation, in which humanity was raised to the greatest participation in the divinity to which it could ever attain—if nothing else, hastening it, even supposing it had been the primary end that God had in drawing this universe out of nothing.

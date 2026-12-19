@@ -16,19 +16,19 @@
 
 第2の部分は、次の箇所から始まるが、
 
-愛され崇められる神の御目。Gli occhi de Dio diletti et venerati、
+> 愛され崇められる神の御目。Gli occhi de Dio diletti et venerati、
 
 ここで著者は、いかにして処女マリアの執り成しによって自らが最高善すなわち神の観照に到達したかを示す。
 
 第3の部分は、次の箇所から始まるが、
 
-おお、それほどまでに自らを高く掲げたまう至高の光よ。O summa luce, che tanto te lieve、
+> おお、それほどまでに自らを高く掲げたまう至高の光よ。O summa luce, che tanto te lieve、
 
 ここで著者は、この卓越性についていくらかでも明らかにすることができるようにと、神に懇願を行う。
 
 第4の部分は、次の箇所から始まるが、
 
-深く澄みわたった実在のうちに。Nella profonda e chiara subsistenzia、
+> 深く澄みわたった実在のうちに。Nella profonda e chiara subsistenzia、
 
 ここで著者は神性と結合した人間性を描写し、自らの作品に終わりを置く。
 
@@ -214,13 +214,13 @@
 
 この最終歌においてダンテがベルナールの唇に託したマリアへの祈りは、この偉大なる僕の懇願によって彼女が御子から次のことを彼のために得てくださるようにというものである。すなわち、詩人である彼が、最下層の淀みから天上の最も高き事柄に至るまでの長い旅路を終えた後、永遠の救いを獲得できるように、ということである。この祈りは、人生の幾多の逆境の後に彼がどこに慰めを見いだしたかを我々に告げている。その慰めのうちに彼の魂は安らぎを得て、自らが観念的かつ詩的に観想し描写した事柄の現実の中へと彼を導き入れるはずの大いなる移行へと備えたのであった。そしてその祈りに際し、神の御母の眼差しが祈り手の上に注がれて彼女がそれを受け入れたことを示しているのを見たとき、彼にはもはや望むべきものは何一つ残らなかったのである。
 
-L'ardor del desiderio in me finii,
+> L'ardor del desiderio in me finii,
 
 と彼は言う。そして神に真っ直ぐに眼差しを注いで、こう叫ぶ。
 
-O somma luce, che tanto ti levi\
-Da' concetti mortali, alla mia mente\
-Ripresta un poco di quel che parevi:\
-E fa' la lingua mia tanto possente\
-Ch' una favilla sol della tua gloria\
-Possa lasciare alla futura gente.
+> O somma luce, che tanto ti levi\
+> Da' concetti mortali, alla mia mente\
+> Ripresta un poco di quel che parevi:\
+> E fa' la lingua mia tanto possente\
+> Ch' una favilla sol della tua gloria\
+> Possa lasciare alla futura gente.

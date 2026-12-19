@@ -16,31 +16,31 @@ In the fourth canto, which begins: *It broke the deep sleep in my head*, the aut
 
 In the second, which begins there:
 
-Quivi segondo ch'io per ascultare; Here, according as I, by listening,
+> Quivi segondo ch'io per ascultare; Here, according as I, by listening,
 
 is described the punishment of those who are in this circle, in general.
 
 In the third, which begins there:
 
-Dimmi, maiestro, dimmi, signore; Tell me, master, tell me, lord,
+> Dimmi, maiestro, dimmi, signore; Tell me, master, tell me, lord,
 
 the author makes a request of Virgil regarding the aforesaid matter.
 
 In the fourth, which begins there:
 
-No[n] lasciavam l'andar, perch'ei dicesse; We did not cease our going, though he spoke,
+> No[n] lasciavam l'andar, perch'ei dicesse; We did not cease our going, though he spoke,
 
 he goes to the place and dwelling of the poets.
 
 In the fifth, which begins there:
 
-Cusi andando in fina a la lumera; Thus going as far as the light,
+> Cusi andando in fina a la lumera; Thus going as far as the light,
 
 is described the abode of wisdom, into which he entered with the other wise men.
 
 In the sixth and last, which begins there:
 
-Poi che'nalzai un poco piò; After I raised my eyelids a little higher,
+> Poi che'nalzai un poco piò; After I raised my eyelids a little higher,
 
 the author places the great philosophers, etc.
 
@@ -253,17 +253,17 @@ It has always seemed to us that it was not by chance that Alighieri, in this fou
 
 Indeed, when the Poet has entered
 
-Into the first circle that girds the abyss,
+> Into the first circle that girds the abyss,
 
 where,
 
-. . . . . so far as listening could tell,\
-There was no weeping other than of sighs,\
-Which made the eternal air tremble;
+> . . . . . so far as listening could tell,\
+> There was no weeping other than of sighs,\
+> Which made the eternal air tremble;
 
 he learns from his master who the spirits confined therein are—the spirits who, having lived before the coming of Christ, unhappily had not baptism, that baptism (as he has Virgil say),
 
-Which is the portal of the faith that you believe.
+> Which is the portal of the faith that you believe.
 
 Not by chance, we repeat, is Alighieri so eager to show what his beliefs are, and the integrity with which he professed them; since, alas, there was in those days in Florence a sect of unbelievers—among them Farinata degli Uberti and Cavalcante Cavalcanti—who had adhered to materialism and atheism: a company that frightened him, and whose final lot filled him with loathing and horror.
 
@@ -271,8 +271,8 @@ His faith, therefore, was that into which one enters through baptism, that is to
 
 Jesus Christ inaugurated His divine mission by opening precisely this portal through receiving Himself the baptism that He was instituting for us; an act whereby He confirmed His consecration as eternal priest of humanity, which He had come to redeem. That solemn ceremony, there on the bank of the Jordan, was its manifestation and feast. Indeed, as a feast—that is, a communication with the higher world—the four Evangelists described that prodigy. As Jesus came up out of the water, the heaven opened, and the Holy Spirit descended therefrom, as in the visible form of a dove, which rested upon Him; and a voice was heard that said: This is My beloved Son, in whom I am well pleased. This was a sensible apparition, in which and through which the interior life of God—namely, the Trinity—was manifested to intellects: the Father, who consecrates; the Son, who is consecrated; the Holy Spirit, who is the substance and fruit of the consecration. That opening of the bosom of the visible heaven to the eyes of the body was a sign of the opening to intellects of the bosom of God, the internal generation, the interior divine life, which is the Trinity. The Trinity is life, is generation, is the internal and eternal act, and eternally new, through which and in which the Father, the Son, and their Love subsist, and all three are one God alone. In that moment this explicit revelation was made to humanity; a revelation which, through baptism, is repeated for each one of us, and is for each one of us, and for all, the portal of faith, of theology, of the great and true science, which begins from God and in God has its completion. Alighieri, with those words
 
-. . . . . They had not baptism,\
-Which is the portal of the faith that you believe,
+> . . . . . They had not baptism,\
+> Which is the portal of the faith that you believe,
 
 formulated the immense theological doctrine that has its foundation in baptism, and upon which all other knowledge rests.
 

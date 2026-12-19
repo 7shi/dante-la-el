@@ -524,16 +524,16 @@ I vari concetti poi dell' intelletto, avvivati dall'amore, e ripetuti a noi con 
 
 E tutto questo, o noi c'inganniamo, il Poeta lo esprime nell'ammirabile terzina che dice:
 
-Lo Ben, che fa contenta questa corte,\
-Alfa ed Omega è di quanta scrittura\
-Mi legge amore o lievemente o forte.
+> Lo Ben, che fa contenta questa corte,\
+> Alfa ed Omega è di quanta scrittura\
+> Mi legge amore o lievemente o forte.
 
 Cioè da Dio procede la parola per essenza, il suo Verbo divino, di cui ogni altra parola non è che una imitazione e ripetizione, esprimendo variamente, più o meno, quanto in esso è infinitamente contenuto.
 
 Molte questioni si sono fatte e si fanno oggi sulla genesi e la natura della parola umana; e benchè questo fatto resterà sempre uno de'più profondi misteri che mostrano all'uomo la limitatezza del suo intendere, non però sono da riputare inutile sforzo i profondi studi che mirano a penetrarvi dentro, quanto più sia possibile. Ma il risultato che fin qui se ne ottenne, nulla aggiunge a quanto il Poeta nostro ne espresse in quest'altra ammirabile terzina:
 
-Opera naturale è ch'uomo favella;\
-Ma così o così, natura lascia\
-Poi fare a voi, secondo che v'abbella.
+> Opera naturale è ch'uomo favella;\
+> Ma così o così, natura lascia\
+> Poi fare a voi, secondo che v'abbella.
 
 Questa teoria ci mostra nella umana natura le cagioni psicologiche, fisiologiche e meccaniche della parola; cagioni esaminate acutamente da opposti sistemi, ne'quali a torto si vollero opporre le une alle altre. Diciamo a torto, perchè esse son vere, ma per sè sole insufficienti a spiegare il fatto; e tutto quello che ci danno a conoscere è il naturale impulso che ha l'uomo a parlare, con le radicali, contenenti i più estesi e comprensivi concetti, che egli ricevette da Dio. Il resto, se l'uomo si fosse tenuto innocente, da quegli estesi e comprensivi concetti, i quali contenevano tutto il verbo che egli ne averebbe derivato nella contemplazione dell'universo, si sarebbe naturalmente svolto in lui con un linguaggio unico che vi corrispondesse: ma rotto con la colpa quell'ordine mentale, ne venne di necessità la rottura della parola; fenomeno che in tanta diversità di lingue nell'umana specie, non manca di una sapienza ammirabile e di una bellezza divina. Qui ricordiamo quel che fu da noi accennato in un altro canto: cioè, che come a mano a mano si venne oscurando dopo la colpa originale la primitiva rivelazione, l'umano linguaggio, il quale da principio fu unico, si venne sempre più corrompendo e spezzando; e così col dilatarsi ogni dì più anche scientificamente il Verbo divino della Chiesa cattolica, forse può stare che si ricomponga un dì in una tal quale unità di linguaggio, che si accosti a quella che fu nel concetto divino della creazione.

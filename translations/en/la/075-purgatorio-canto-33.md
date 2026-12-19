@@ -186,21 +186,21 @@ About to enter Paradise, the Poet, having cast a rapid glance at the evils that 
 
 Here is his prediction.
 
-Not for all time shall be without an heir\
-The eagle that left its plumage on the car,\
-Whereby it became a monster, and then a prey;\
-For I see with certainty, and therefore tell it,\
-Stars already near to give us a time,\
-Secure from every hindrance and every bar,\
-In which a five hundred, ten, and five,\
-Sent by God, shall slay the thievish woman\
-And that giant who sins together with her.\
-And perchance my dark narration,\
-Like Themis and Sphinx, persuades you less,\
-Because after their fashion it clouds the intellect;\
-But soon the facts shall be the Naiades\
-That will solve this hard enigma,\
-Without loss of flocks or of crops.
+> Not for all time shall be without an heir\
+> The eagle that left its plumage on the car,\
+> Whereby it became a monster, and then a prey;\
+> For I see with certainty, and therefore tell it,\
+> Stars already near to give us a time,\
+> Secure from every hindrance and every bar,\
+> In which a five hundred, ten, and five,\
+> Sent by God, shall slay the thievish woman\
+> And that giant who sins together with her.\
+> And perchance my dark narration,\
+> Like Themis and Sphinx, persuades you less,\
+> Because after their fashion it clouds the intellect;\
+> But soon the facts shall be the Naiades\
+> That will solve this hard enigma,\
+> Without loss of flocks or of crops.
 
 But if conscience and reason assure us of this, and this comforts us in the tempestuous upheavals that at times seem to threaten the final social catastrophe, it is folly and rashness—from which great intellects always know how to guard themselves—to fashion, with utopian anticipations, the how and the when the new order will come, of which the aforesaid social convulsions are the laborious and painful preparation. This is a secret that God reserves to Himself, and so far beyond human foresight that the outcome always proves new and unexpected even to the most intelligent, who, willing or unwilling, are compelled to confess that a sovereign and omnipotent hand guides and brings all human events to the ends of His infinite wisdom. And whoever knows how to read in history cannot but confess it.
 

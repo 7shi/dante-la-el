@@ -44,17 +44,17 @@ In isto vicesimoctavo capitulo, quod incipit: *Postquam contra presentem vitam*,
 
 In secunda parte, que incipit ibi:
 
-Domina mea que videbat; La mia donna che me vedea,
+> Domina mea que videbat; La mia donna che me vedea,
 
 disputatur subtiliter una questio circa motum angelorum. In tertia parte, que incipit ibi:
 
-Et postquam verba sua; E poie che le parole sue,
+> Et postquam verba sua; E poie che le parole sue,
 
 auctor specificat in speciali omnes supradictos ordines angelorum.
 
 In quarta parte, que incipit ibi:
 
-Isti ordines sursum; Questi ordini de su, .
+> Isti ordines sursum; Questi ordini de su, .
 
 auctor ponit actus ierargicos angelorum.
 
@@ -522,12 +522,12 @@ Difatti, invitato da Beatrice a mirare il cerchio che più a Dio è congiunto, e
 
 L'Alighieri risponde:
 
-. . . . . . Se il mondo fosse posto\
-Come l'ordin ch'io veggio in quelle ruote,\
-Sazio m'avrebbe ciò che m'è proposto.\
-Ma nel mondo sensibile si puote\
-Veder le volte tanto più divine\
-Quant' elle son dal centro più rimote.
+> . . . . . . Se il mondo fosse posto\
+> Come l'ordin ch'io veggio in quelle ruote,\
+> Sazio m'avrebbe ciò che m'è proposto.\
+> Ma nel mondo sensibile si puote\
+> Veder le volte tanto più divine\
+> Quant' elle son dal centro più rimote.
 
 Abbiamo qui due fatti opposti: cioè un moto che tanto più si fa veloce quanto più è vicino al centro, e un moto che tanto più si fa celere quanto più dal centro si allontana; l'uno e l'altro procedenti dallo stesso principio e aventi una stessa ragione. Ma mentre nello spirito il moto è quiete (il che pare contraddittorio), nella materia la quiete manca, perchè la sua natura vi si oppone. Or come può verificarsi, negli spiriti, moto e quiete simultaneamente?
 
@@ -537,12 +537,12 @@ Vediamo ora che cosa sia la quiete, di cui il moto pare il contrapposto. La quie
 
 Giovi qui mettere a riscontro i versi del Poeta che si riferiscono al muoversi degli spiriti, con gli altri di sopra riferiti, che esprimono il muoversi della materia in ragione diametralmente opposta:
 
-Così l'ottavo, e 'l nono; e ciascheduno\
-Più tardo si movea, secondo ch'era\
-In numero distante più dall'uno.
+> Così l'ottavo, e 'l nono; e ciascheduno\
+> Più tardo si movea, secondo ch'era\
+> In numero distante più dall'uno.
 
-. . . . . . . . . . . . . . .
+> . . . . . . . . . . . . . . .
 
-Così veloci seguono i suoi vimi,\
-Per somigliarsi al punto quanto ponno,\
-E posson quanto a veder son sublimi.
+> Così veloci seguono i suoi vimi,\
+> Per somigliarsi al punto quanto ponno,\
+> E posson quanto a veder son sublimi.

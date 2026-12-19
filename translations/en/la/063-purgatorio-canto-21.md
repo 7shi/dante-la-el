@@ -22,7 +22,7 @@ And the wise leader: Now I see the net; E 'l savio duca: Omai veggio la rethe, V
 
 In the fourth, which begins there:
 
-Yet I smiled; Io pure subrisi,
+> Yet I smiled; Io pure subrisi,
 
 the author makes Virgil known to that aforesaid spirit. First, however, the author connects what is to be said with what has been said. For at the end of the preceding canto [he said] that he never had a will so kindled to know anything as he had to know what that earthquake was. [Now] the author touches upon this desire under the name of natural thirst. In sum the author means to say that three things troubled him: namely, doubt about the aforesaid matter; secondly, the obstructed way; thirdly, the compassion with which he felt pity for the souls who are purged here. Note, according to Aristotle in the first book of the *Metaphysics*: all men naturally desire to know. That appetite is here called by the author natural thirst, which is insatiable philosophically unless it apprehend the First Being and clearly behold Him. Theologically also, the natural appetite cannot be satiated unless the human intellective soul clearly sees God, which does not come about except through divine grace, concerning which Christ said to the Samaritan woman that He would give her water which would wholly satiate her. Note that, as is had in the tenth chapter of John, once Christ with His disciples came to a city of Samaria, which was then called Sychar, and now is called Nablus; and outside the city was a well, upon which Christ, wearied from the journey, sat down. A Samaritan woman—that is, from Samaria—came to draw water, from whom Christ asked water to drink. To whom the Samaritan woman said: How do you ask water of me, since you are a Jew, and I am a Samaritan woman? For Samaritans had no dealings with Jews. To whom Christ said: O woman, if you knew the gift of God, and who it is that asks water of you, perhaps you would have asked of Him. To whom the woman said: You have nothing with which to draw, and the well is deep. To whom Christ said: Whoever drinks of this water will thirst again; but whoever drinks of the water that I will give him will not thirst forever, rather there shall be made in him a fountain of water springing up into eternal life. Which is understood of the sanctifying grace of God.
 
@@ -152,12 +152,12 @@ And he rises, supply "and" says: Now you can comprehend the greatness of the lov
 
 # Connection between the Order of Nature and the Supernatural
 
-The natural thirst, which never is sated\
-Save with the water whereof the humble\
-Samaritan woman begged the grace,\
-Was troubling me; and haste was pricking me,\
-Along the encumbered way behind my guide;\
-And I was grieving at the just vengeance.
+> The natural thirst, which never is sated\
+> Save with the water whereof the humble\
+> Samaritan woman begged the grace,\
+> Was troubling me; and haste was pricking me,\
+> Along the encumbered way behind my guide;\
+> And I was grieving at the just vengeance.
 
 These first two tercets of the present canto allude to the theory of the Franciscan School concerning the supernatural: namely, that the order of nature must not be reckoned as something so complete in itself as to find within its own limits an entire finality, but rather has it in the supernatural, to which it attains by a gratuitous divine gift.
 
@@ -171,8 +171,8 @@ The insufficiency of nature to quiet the boundless longings of the human heart i
 
 Alas, there are unbelievers, and, worse, such as boast of not believing and hold the faith of believers up to derision. And yet we are certain that whosoever of them should read without mockery the narrative to which the Poet alludes with the first tercet of this canto:
 
-The natural thirst, which never is sated\
-Save with the water whereof the humble\
-Samaritan woman begged the grace;
+> The natural thirst, which never is sated\
+> Save with the water whereof the humble\
+> Samaritan woman begged the grace;
 
 that is, the revelation which Christ made to that fortunate woman concerning the kingdom of His grace, in the admirable colloquy which He had with her beside Jacob's well in Sychar (John IV); we are certain, we say, that by this alone he would feel himself lifted to such a region of light and love that not to believe in the supernatural would become impossible to him. The words of Jesus in that dialogue are so divine, so dazzling is the light that issues from them, and the force—which in the very depths of the soul makes us feel the excellence of our destiny in another life—so powerful, that resisting them does not succeed. Whatever the two greatest philosophers of pagan antiquity, Socrates and Plato, possess that is most sublime and attractive is less than a shadow; there is lacking in it, in a word, life.

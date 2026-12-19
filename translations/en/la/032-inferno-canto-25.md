@@ -16,19 +16,19 @@ In the twenty-fifth canto, which begins: *At the end, or toward the end, of his 
 
 In the second part, which begins there:
 
-Mentre ch'io parlava; While I was speaking,
+> Mentre ch'io parlava; While I was speaking,
 
 he treats of the second species of robbery, in which one modern spirit is named.
 
 In the third part, which begins there:
 
-Com'el ramarro; Like the lizard,
+> Com'el ramarro; Like the lizard,
 
 he treats of the third species of robbery in another modern spirit.
 
 In the fourth part, which begins there:
 
-Insieme si risposero; Together thus they answered one another.
+> Insieme si risposero; Together thus they answered one another.
 
 there is described in detail the transformation of this last robber limb by limb.
 
@@ -162,18 +162,18 @@ And although my eyes were somewhat confused, and my mind dismayed, that is, fear
 
 When, not many years ago, a Committee of distinguished gentlemen was formed in Florence to devise the most fitting means to put an end to blasphemy, which so horrendously prevails in that part of Italy to such disgrace of our vaunted civilization, as well as with most grievous offense to the Religion we profess (and the committee had to dissolve at its very first public sitting, on account of brutal insults and assaults by the hired rabble of the streets), there came to our mind this twenty-fifth canto of the *Inferno*, where Dante portrayed so vividly all the enormity of blasphemy, recounting that which was hurled against God by the impious Vanni Fucci of Pistoia, and the frightful punishment with which he saw him struck when in an instant a serpent coiled itself about his neck,
 
-As if it said: I will not have you speak more;\
-And another bound his arms again,\
-Riveting itself so tightly in front\
-That he could not give a single shake with them!
+> As if it said: I will not have you speak more;\
+> And another bound his arms again,\
+> Riveting itself so tightly in front\
+> That he could not give a single shake with them!
 
 The Abbot Michele Colombo already observed that it is impossible to imagine a more fitting and terrible punishment. Nor, in truth, we add, could one more vividly and fittingly represent the fierce rage and hatred of a damned soul against God! Blasphemy in the mouth of this wretch has an expression so obscene and vile that the very devils feel horror at it: yet the punishment corresponds to it. Nor could anyone ever portray this impious man better than he did of himself, saying:
 
-. . . . . I rained down from Tuscany,\
-A short time ago, into this fierce gullet:\
-A bestial life pleased me, and not a human one,\
-Just like a mule that I was: I am Vanni Fucci,\
-Beast, and Pistoia was a worthy den for me.
+> . . . . . I rained down from Tuscany,\
+> A short time ago, into this fierce gullet:\
+> A bestial life pleased me, and not a human one,\
+> Just like a mule that I was: I am Vanni Fucci,\
+> Beast, and Pistoia was a worthy den for me.
 
 All this, for certain modern commentators, who yet show themselves most jealous of the honor of the Italian name, is nothing! They take offense at other things! and they count it a great feat to wound the Church!
 

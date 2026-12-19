@@ -144,23 +144,23 @@ And henceforward let our *viste*—that is, sights—be *satie*, that is, let us
 
 The guilty ones whom the Poet encounters, struck by the terrible justice of God in the eighth circle called Malebolge,
 
-All of stone and of an iron color,\
-Like the barrier that winds around it,
+> All of stone and of an iron color,\
+> Like the barrier that winds around it,
 
 where with his master he had been shaken from the back of Geryon, confirm what we said at the end of the preceding canto: namely, that the fearful beast here treated of is none other than Fraud in general, insofar as it lends itself to every manner of offenses, whoever may commit them. And we insist upon this, because even recently some have wished to make of it a special creation of the Poet, intended to mark exclusively the distinctive character of persons of the Church, and above all of the supreme head who stands at its governance. Once the Poet is set down in the aforesaid circle, and has set out to the left with his leader, they see new torments and new tormented souls, with which the first of the ten bolge of that circle was filled; and part of them came toward them, part walked in their same direction, but with larger steps; just thus,
 
-As the Romans, because of the great throng,\
-In the year of Jubilee, upon the bridge\
-Have taken means for the people to pass over,\
-So that on the one side all have their faces\
-Toward the Castle, and go to Saint Peter's,\
-On the other bank they go toward the mount.
+> As the Romans, because of the great throng,\
+> In the year of Jubilee, upon the bridge\
+> Have taken means for the people to pass over,\
+> So that on the one side all have their faces\
+> Toward the Castle, and go to Saint Peter's,\
+> On the other bank they go toward the mount.
 
 Who were these? And for what guilt were they thus punished? They were the seducers of women, nor does the Poet name any person of the Church. And first, among the others, Alighieri sees Venedico Caccianimico of Bologna, guilty of the infamy which Serravalle, like history, sufficiently explains. The second is a nobleman of Lucca, Alessio Interminei, who cries out,
 
-. . . . . beating his pate:\
-Down here flatteries have submerged me,\
-Wherewith my tongue was never weary.
+> . . . . . beating his pate:\
+> Down here flatteries have submerged me,\
+> Wherewith my tongue was never weary.
 
 And others of a like stamp follow.
 

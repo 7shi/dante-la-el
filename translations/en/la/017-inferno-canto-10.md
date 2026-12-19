@@ -16,23 +16,23 @@ In the tenth canto, which begins: *Already, or now, one goes along a secret path
 
 In the second, which begins there:
 
-Allora surse; Then arose,
+> Allora surse; Then arose,
 
 another modern spirit is set forth, who likewise was of that sect.
 
 In the third, which begins there:
 
-Quillo altro magnanimo; But that other magnanimous one,
+> Quillo altro magnanimo; But that other magnanimous one,
 
 the author returns to speaking with the first spirit, and to finishing a matter which he had begun to treat.
 
 In the fourth, which begins there:
 
-De, si ripose; If your seed may ever rest,
+> De, si ripose; If your seed may ever rest,
 
 he incidentally raises a question to the aforesaid spirit. In the fifth, which begins there:
 
-Già el maiestro mio; And already my master was calling me back, [etc.]
+> Già el maiestro mio; And already my master was calling me back, [etc.]
 
 As to the first part he says: Now along a narrow path between the wall of the city and the torments, that is, the places of torments, went my master, and I behind, that is, behind him. Because in the preceding canto a description was made of the punishment of heretics in general, and no particular mention was made, therefore he asks Virgil, seeking his goodwill, about some species in particular.
 

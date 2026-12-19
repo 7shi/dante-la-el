@@ -36,17 +36,17 @@ In isto capitulo tertiodecimo, quod incipit: *Nondum redierat Nexus*, auctor pon
 
 *Non era anchora di là Nesso arrivato*. *Nondum, transeundo, Nexus ad ripam pervenerat*: istud est tertiumdecimum capitulum huius Inferni, in quo auctor tractat de pena violentorum, inferentium violentiam in semetipsos, in personam propriam, scilicet interficiendo se, et in sua bona, idest dissipando et dislapidando bona sua; et dividitur in quatuor partes. In quarum prima ponitur in generali pena dictorum violentorum. In secunda fit mentio de uno spiritu moderno, et ostenditur sua dampnatio; que secunda pars incipit ibi:
 
-El buono maestro; Et bonus magister: Primo.
+> El buono maestro; Et bonus magister: Primo.
 
 In tertia parte, que incipit ibi:
 
-Uno poco attese; Unum modicum expectavit,
+> Uno poco attese; Unum modicum expectavit,
 
 moventur alique questiones dicto spiritui.
 
 In quarta tractatur de violentis, qui violentiam fecerunt in bona propria, illa dissipando; que incipit ibi:
 
-Noi eravamo anchora; Nos eramus adhuc ad trunchum attentes.
+> Noi eravamo anchora; Nos eramus adhuc ad trunchum attentes.
 
 Vult in prima parte dicere auctor, continuando dicenda cum fine precedentis capituli, quod Nexus, qui conduxerat eos usque retro versus suos sotios, nondum attigerat ad ripam, etc. Et dicit sic: Nondum erat Nexus versus ad ripam arrivatus, idest ad ripam attingens, quando nos misimus nos, idest posuimus, idest intravimus, per unum nemus, quod a nemine semita erat signatum, idest in quo nemore nullum erat signum alicuius semite, sive vie. Non frondes virides, idest non folia viridia; sed coloris *fuschi*, idest nigri. Non rami *schietti*, idest nitidi; sed nodosi et involuti. Non poma erant; sed *stecchi*, idest deformes rami, cum *tossico*, idest veneno. In isto versu ternario tangitur pena in genere.
 

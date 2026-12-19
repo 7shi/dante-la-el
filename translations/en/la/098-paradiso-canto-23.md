@@ -132,19 +132,19 @@ There triumphs beneath the high Son of God, that is, beneath Christ and Mary, ov
 
 If the prayer that the Poet, at the close of this his last Canticle, places upon the lips of Saint Bernard in praise of Mary is divinely beautiful and most moving,
 
-Humble and exalted more than any creature,\
-Fixed goal of eternal counsel,
+> Humble and exalted more than any creature,\
+> Fixed goal of eternal counsel,
 
 so that she, at his prayers, may obtain for him from God, whose mother she is, the drawing of profit unto salvation from the threefold vision he has had, and thereby makes known to us with what a living and profound affection he loved her, as a most tender son loves his own mother; this same living and profound affection of his is no less manifested in the admirable art with which, in this twenty-third canto, he celebrates the compassionate office that she holds, of imploring pardon and grace for the wandering children of Eve, exiles in this vale of sorrow. He finds images so beautiful, so fitting, so new and divine, that it seems to you that you find yourself in a celestial springtime, and are born to a life not yet known. Ideas and style are informed by a simplicity that touches the sublime; and as you read, you feel yourself transported into a light so pure and transcendent, that the soul is thereby imparadised. Which light issues from a Rose, all surrounded by angelic choirs, who adore the divine Word made flesh in her, and it is a light that fills with itself the whole eternal mansion. No commentary could ever equal the verses of the Poet, informed by the sublimity whence he drew his inspiration; and from the twenty-seventh tercet,
 
-As to a ray of sun that streams pure,
+> As to a ray of sun that streams pure,
 
 to the forty-sixth,
 
-Here triumphs, beneath the high Son\
-of God and of Mary, of his victory,\
-and with the ancient and the new council,\
-he who holds the keys of such glory,
+> Here triumphs, beneath the high Son\
+> of God and of Mary, of his victory,\
+> and with the ancient and the new council,\
+> he who holds the keys of such glory,
 
 it is poetry of unattainable beauty.
 
@@ -152,34 +152,34 @@ Whence ever came so great a power of inspiration in the Poet at the sight of a d
 
 Nor would he, without such a conception, that is, without the illumination of a most living faith to which the affection of the heart corresponded, ever have written, nor been able to write, verses of such great beauty. For only in the light of such a faith could similar ideas and images be born; ideas and images that purely human conceptions will never succeed in imitating; nor from anything other than the power of such faith working upon the heart could burst forth the purest poetic wave and the word that corresponded to it. He alludes clearly to this faith of his where he says that the name of Mary, invoked by him morning and evening, was what concentrated him wholly within himself, turning him to Christ:
 
-The name of the fair flower, which I ever invoke\
-both morning and evening, wholly drew\
-my mind to gaze upon the greatest fire.
+> The name of the fair flower, which I ever invoke\
+> both morning and evening, wholly drew\
+> my mind to gaze upon the greatest fire.
 
 He then manifests the emotion of his heart in the ineffable delight that he shows he feels at the course of the circling harmonic wave, in which all the celestial spirits
 
-Made the name of Mary resound;
+> Made the name of Mary resound;
 
 and in depicting for us with such great and tender feeling the act with which the spirits, among whom he found himself, raised their gazes toward the divine Mother, as they saw her ascend higher toward her Son: in that act the Poet expresses the sweet pain that his heart felt at that departure.
 
-And like a little child who toward its mother\
-stretches out its arms after it has taken the milk,\
-through the spirit that even outwardly takes fire,\
-each of those white flames stretched upward\
-with its summit so that the deep affection\
-that they bore to Mary was made manifest to me.
+> And like a little child who toward its mother\
+> stretches out its arms after it has taken the milk,\
+> through the spirit that even outwardly takes fire,\
+> each of those white flames stretched upward\
+> with its summit so that the deep affection\
+> that they bore to Mary was made manifest to me.
 
 Then they sing *Regina coeli*, as if in compensation for that distance, and he feels no less comfort from it.
 
-Then they remained there in my sight,\
-singing *Regina coeli* so sweetly,\
-that the delight has never departed from me.
+> Then they remained there in my sight,\
+> singing *Regina coeli* so sweetly,\
+> that the delight has never departed from me.
 
 Finally, no less full of faith and piety is the conclusion:
 
-Oh how great is the abundance that is stored\
-in those most rich coffers, which were\
-good sowers for sowing here below.\
-Here one lives and rejoices in the treasure\
-that was acquired weeping in the exile\
-of Babylon, where gold was left behind.
+> Oh how great is the abundance that is stored\
+> in those most rich coffers, which were\
+> good sowers for sowing here below.\
+> Here one lives and rejoices in the treasure\
+> that was acquired weeping in the exile\
+> of Babylon, where gold was left behind.

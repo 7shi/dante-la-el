@@ -38,17 +38,17 @@ Troya, que sita fuit in extremitate Europe; aliquas victorias habuerunt reges Si
 
 In secunda parte, que incipit ibi:
 
-Or nunc ad questionem primam; Or qui alla question prima,
+> Or nunc ad questionem primam; Or qui alla question prima,
 
 predictus spiritus breviter discurrit et perstringit mirabilia gesta et facta sub signo aquile imperialis.
 
 In tertia parte, que incipit ibi:
 
-Ammodo potes iudicare; Ormai poi iudicare,
+> Ammodo potes iudicare; Ormai poi iudicare,
 
 arguit illos qui faciunt contra predictum signum, tam Guelfos quam Gebellinos, et sapienter arguit et loquitur. In quarta parte, que incipit ibi:
 
-Et intra istam presentem margaritam; E dentro alla presente margherita,
+> Et intra istam presentem margaritam; E dentro alla presente margherita,
 
 describit iste Iustinianus unam umbram modernam, que est beata in predicta spera Mercurii.
 
@@ -530,9 +530,9 @@ Quatuor filias habuit, et quamlibet reginam, Raymundus Beringerius; et hoc sibi 
 
 Contiene questo canto una lode altissima di Giustiniano, come quello che giunto all'impero, si adoperò nella riduzione delle immense leggi romane ad una formola, quanto era allora possibile, breve e razionale, a tutela e a progredimento della società cristiana. Trovatolo il Poeta nel cielo di Mercurio, lo ravvisa alla manifestazione che quei gli fa di sè, dicendo:
 
-Cesare fui, e son Giustinïano,\
-Che, per voler del primo amor ch'io sento,\
-D'entro alle leggi trassi il troppo e'l vano.
+> Cesare fui, e son Giustinïano,\
+> Che, per voler del primo amor ch'io sento,\
+> D'entro alle leggi trassi il troppo e'l vano.
 
 Sono le leggi la sociale espressione del giure; distintivo carattere della gente romana, da Dio ordinata alla preparazione del regno di verità e di giustizia, che il suo Figliuolo sarebbe venuto a stabilir su la terra; ed il giure, nel generalissimo suo concetto, può definirsi il dovere e il diritto che ha l'uomo di tenersi nell'attitudine in cui venne posto da Dio nel crearlo; cioè unito al suo Creatore per soggezione, e alle altre creature inferiori per signoria: dovere e diritto che, estrinsecato nella parola, addiventa legge, nel cui vincolo la società sussiste e avanza al suo fine. La legge dunque è la giustizia estrinsecata per la parola, e la società una moltitudine di genti dalla legge strette insieme, sommesse a Dio, uguali fra loro, e superiori alle altre creature.
 
@@ -540,19 +540,19 @@ Ma questa giustizia, interiormente parlata per naturale rivelazione nella nostra
 
 Inutile il dire che per la sola rivelazione noi conosciamo il giure nella sua integrezza, che la sola Chiesa ne è la custoditrice e l'interprete suprema, e che fuori delle sue dottrine esso resta distrutto od offeso. Però il Poeta fa dire a Giustiniano:
 
-Tosto che con la Chiesa mossi i piedi,\
-A Dio, per grazia, piacque d'inspirarmi\
-L'alto lavoro, e tutto a lui mi diedi.
+> Tosto che con la Chiesa mossi i piedi,\
+> A Dio, per grazia, piacque d'inspirarmi\
+> L'alto lavoro, e tutto a lui mi diedi.
 
 Vero è che il Poeta riconosceva immediatamente dato da Dio al vagheggiato suo Impero il giure rispetto alla parte sociale, non però senza qualche dipendenza dalla Chiesa; ed in questo errò: ma pur troppo sí avvera sempre quel che egli mette in bocca allo stesso Giustiniano per colpire le fazioni Ghibelline e Guelfe, ove si voglia prescindere da Dio nel dettare e nel promulgar le leggi, per le quali la società vuol esser governata; cioè:
 
-Faccian gli Ghibellin, faccian lor arte\
-Sott'altro segno; chè mal segue quello\
-Sempre chi la giustizia e lui diparte;
+> Faccian gli Ghibellin, faccian lor arte\
+> Sott'altro segno; chè mal segue quello\
+> Sempre chi la giustizia e lui diparte;
 
 nè riusciran meglio (egli prosegue) i Guelfi, perchè Dio da ultimo pareggia anche quaggiù le ragioni della sua giustizia violata, la quale è unica e divina; e a causa di tale superbia ben
 
-Molte volte già pianser li figli\
-Per le colpe del padre.
+> Molte volte già pianser li figli\
+> Per le colpe del padre.
 
 Ma che direm noi di Giustiniano? Vi fu chi lo definì «affettatore vanitoso di grandezza, di potenza, di religione, ma non potente in realtà, nè religioso, nè prode. Facitore di leggi affrettate, conservatrici del passato, non ispiratrici della nuova civiltà, nè dell'uguaglianza naturale, nè della evangelica equità: che contro i barbari conduceva guerre barbare nell'Italia, devastata, smunta d'uomini e d'oro, schiava di vincitori più barbari, pervertita ne' costumi già pervertiti, e che preparava la conquista più barbara fra le barbare, il regno de' Longobardi.» In verità è soverchio; imperocchè ben possiamo domandare, se rispetto alle leggi sarebbesi potuto far di più a que' dì! E infine, non valuteremo noi che la sua legislazione è stata fin quasi ad oggi la sola scorta e tutrice di tutte le nazioni civili d'Europa?

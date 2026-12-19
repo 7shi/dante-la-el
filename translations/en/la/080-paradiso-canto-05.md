@@ -155,29 +155,29 @@ Just as the sun, which conceals itself on account of its excessive light, becaus
 
 Of freedom in relation to the vow the Poet speaks in this canto.
 
-The greatest gift that God of His bounty\
-Made in creating, and to His own goodness\
-Most conformed, and that which He prizes most,\
-Was the freedom of the will,\
-Wherewith intelligent creatures,\
-Both all and only they, were and are endowed.\
-Now will appear to you, if hence you argue,\
-The high worth of the vow, if it be so made\
-That God consents when you consent;\
-For, in sealing the compact between God and man,\
-A victim is made of this treasure,\
-Such as I say, and is made by its own act.
+> The greatest gift that God of His bounty\
+> Made in creating, and to His own goodness\
+> Most conformed, and that which He prizes most,\
+> Was the freedom of the will,\
+> Wherewith intelligent creatures,\
+> Both all and only they, were and are endowed.\
+> Now will appear to you, if hence you argue,\
+> The high worth of the vow, if it be so made\
+> That God consents when you consent;\
+> For, in sealing the compact between God and man,\
+> A victim is made of this treasure,\
+> Such as I say, and is made by its own act.
 
 But what victim is this? To one who cannot rise above sense, it is a foolish and pitiable victim; but not, assuredly, in the judgment of the Poet, who discourses upon it with such reverence, because with his most profound intellect he saw and understood that, just as from an absolute law—and therefore substantially and essentially distinct from the spirit—is derived the greatest gift that God of His bounty made to us, namely freedom, so the vow, duly uttered and sworn, proceeds from a force deriving from a similarly absolute principle, which is freedom: a power which reveals to us within the spirit the mysterious light of the infinite, and gives us a foretaste of what the pagans called divine kinship. And indeed, contemplating this sublime power of the human spirit, with a mind emptied of preconceptions, we cannot but feel ourselves enraptured with wonder at it; for we understand its royal, nay divine, nobility, which brings it so close to its Maker. Yes, assuredly, in this act it shows itself ineffably great, both in understanding and in willing; we mean, in the exercise of these powers of its own, which know no bounds and through which it can give a law to itself: and it seems to us the greatest offense against human dignity that can be conceived, to wish to impugn its right and its worth; worse still, to claim that it is an illicit and unworthy limitation of the greatest gift that God had made to us.
 
 A promise, in fact, in general, is an attestation of freedom; since if all our actions were necessitated, it would be absurd to promise, because it would be a matter above and contrary to our power. To promise means to have consciousness of being able to carry out what is promised, and hence it attests the freedom of the one who promises; and it also shows us the singular characteristic of the spirit, which lives in the ævum, that is, in the extra-temporal, even though its acts flash, like frequent and successive lightning-bolts, in the dark flowing of time. Freedom on the one hand, which gives it the power to do and not to do, and extra-temporality on the other, which extends its action to the past through memories, and to the future through foreseeings and hopes, renders the spirit capable of a comprehensive act, binding into unity a series of acts, to which it is a law—a moral law, and therefore one of freedom, of rights, and of duties. The vow, therefore, is an essentially, nay supremely, free act; so free, that every circumstance which detracts from the most spontaneous freedom of the one who promises and from his knowledge diminishes its obligation, and, within certain limits, can even annul it. How then can an act be called an impediment to freedom which freely extends its efficacy into the very future, which coordinates all its acts together in mighty unity, and condenses them into a supreme act that partakes almost of the infinite? True it is that precisely on account of the divine loftiness of the vow, and the inviolability of the obligation resulting from it, it requires a magisterium not private, but of divine authority, to regulate its exercise and to interpret with wise discernment its scope and extent. Hence the wise words of the poet.
 
-Be, Christians, more grave in your moving;\
-Be not like a feather to every wind,\
-And think not that every water washes you.\
-You have the Old and the New Testament,\
-And the Shepherd of the Church who guides you:\
-Let this suffice you for your salvation;
+> Be, Christians, more grave in your moving;\
+> Be not like a feather to every wind,\
+> And think not that every water washes you.\
+> You have the Old and the New Testament,\
+> And the Shepherd of the Church who guides you:\
+> Let this suffice you for your salvation;
 
 which, as is often the case with other verses of great profundity, on that very account have such breadth of signification—which is a polysemy—[that] they can be admirably and with all truth adapted to many other cases different from the one thought of here by the immortal Alighieri.
 

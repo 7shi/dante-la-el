@@ -14,19 +14,19 @@ In this thirty-first canto, which begins: *In the form therefore of a white rose
 
 *In the form therefore of a white rose*. *In forma adonche de candida rosa*: this is the thirty-first canto of this *Paradiso*, in which the author describes the aforesaid form of the heavenly court and of the Empyrean heaven, which is the seat of God and of the blessed souls. It is divided into four principal parts. In the first of these the author describes the action and attire of the angels, who are the many courtiers of this court. In the second part, which begins there:
 
-O threefold light, that art a single star; O trina luce, che in unica stella,
+> O threefold light, that art a single star; O trina luce, che in unica stella,
 
 the author describes his prayer and happy contemplation.
 
 In the third part, which begins there:
 
-The general form of Paradise; La forma generale del Paradiso,
+> The general form of Paradise; La forma generale del Paradiso,
 
 are described the apparition of a great contemplative man and the ascent of Beatrice to the seat assigned to her.
 
 In the fourth part, which begins there:
 
-And the holy old man: So that you; E'l santo sene: Acciò che tu,
+> And the holy old man: So that you; E'l santo sene: Acciò che tu,
 
 the author shows first how, by the guidance and help of this holy elder, he came to the knowledge of this entire heavenly court and especially of the lady Queen of this kingdom.
 
@@ -155,19 +155,19 @@ The images of the Poet, little by little as he ascends on high, grow refined and
 
 The Dantesque ideal is Catholic, hence indefinite in its ascending, because it aims at the infinite; and little by little as it rises through the boundless celestial spaces, it points to the loosing of the spirit from the confines of space that now enclose it and fetter its action.
 
-From that region which thunders highest up,\
-No mortal eye is so far distant,\
-Whichever plunges deepest into the sea,\
-As from Beatrice was my sight:\
-But it mattered nothing to me; for her effigy\
-Did not descend to me mingled through a medium.
+> From that region which thunders highest up,\
+> No mortal eye is so far distant,\
+> Whichever plunges deepest into the sea,\
+> As from Beatrice was my sight:\
+> But it mattered nothing to me; for her effigy\
+> Did not descend to me mingled through a medium.
 
 The distances of the heavens, incommensurable to us, who, too great to stop at the finite and too small to reach the infinite, wander in the indeterminate of philosophical universals, of computations of vastnesses, and of vanishing quantities themselves, which are in themselves determinate because under the action of an eternal law; those distances no longer hinder the Poet's seeing (*it mattered nothing to me*), because he no longer operates through a mingled medium. And it means that spatial distance, inasmuch as it points to the multiplicity and vastness of creation, is a phenomenon and nothing more, with respect to the necessity of mediated operation which seems to us to result from it: up there where he now finds himself, the eye, and with it all his other senses (because the highest contains all the lower), flies across, or rather, receives immediately and purely the images of things, even though they be most distant, and therefore has them or can have them all present in one manner. As long as man is in the state of the wayfarer, the laws of space and time bind him, like an infant in swaddling clothes, and hinder his motions, making them slow and laborious. Nor are these laws to be called tyrannical; it suffices to observe that through them we have the subject of that part of the natural sciences which comes closest to the rank of perfect science, namely mechanics: they are therefore providential, inasmuch as, so small of mind and heart as we are, if those laws did not exist, we would easily abuse the power received, and would throw the universe into confusion. And with profound reason Alighieri, using the Aristotelian hypothesis of the moving intelligences of the spheres, assigns their office to the angels confirmed in grace after they had happily passed the test, placing the Proud One who wished to lord it over them, bound by all the weights of the world that serve him as chains. In short, it is well that the use of created forces is now limited for us, so that the substantial harmony of the whole may remain safe, according as God ordained it.
 
 But our intellect glimpses and feels the possibility of being able to free itself from such laws, and aspires to it: and indeed, little by little as it advances in perfection, we see its power expand. The Saints, moreover, we see surmount them by working miracles, more or less according to the abundance of supernatural gifts received. Which power of theirs, even if it is not always manifested outwardly in sensible prodigies, all nevertheless possess within, and from it proceed the supernatural acts of heroic virtue practiced by them; acts so much more superior to external miracles, as the spiritual order surpasses the material. And this surmounting the natural laws of matter and of spiritual inertia is a true freeing of oneself into liberty, which does not have for its norm caprice or pleasure, as the licentious would have it, but the good and the true. "The truth shall make you free" (John VIII, 131), said He who truly knew its origin and essence. And therefore to the Poet ascending to heaven is a liberation; it is, let us say, the liberation from the laws of natural necessity, which today some would preach as absolute, not surmountable by any force whatsoever.
 
-Thou hast drawn me from a slave to liberty\
-By all those ways, by all the means\
-That had the power to do this.
+> Thou hast drawn me from a slave to liberty\
+> By all those ways, by all the means\
+> That had the power to do this.
 
 The goal, therefore, of human perfectibility is, according to Christianity, liberty; that liberty of which the pagans, even while exalting it, always lacked the full concept, since it was never taken by them in all its universality, nay rather they restricted it to politics, denying it to slaves, to women, to children, to foreigners, to enemies; and, therefore, to the greater part of the human race. So faintly did its pure splendor flash upon pagan minds, which afterward shone forth most brightly through the word of Christ! And today, amid so much enthusiasm and so much shouting about liberty, alas its idea is once again obscured: and the blind and dark empire of necessity finds, among the exaggerators of liberty, fervent apostles. But the immortal doctrines of Jesus Christ, truly free and liberating, cannot fail to prevail: for they alone find in our souls, naturally Christian, echoes of wondrous harmonies, and show themselves divinely efficacious, and therefore cannot fail in the realization of that kingdom of liberty, the kingdom of God, which it pleased the Poet to place in the sublime heights above the celestial spheres, but which he saw also to be most intimate to us, according to that divine word: "The kingdom of God is within you (Luke XVII, 21)," and society to be able to enjoy it, if it pleases, even upon this earth.

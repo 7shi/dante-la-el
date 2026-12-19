@@ -486,11 +486,11 @@ Essendo questo il canto, in cui l'Alighieri mostrossi terribilmente sdegnato con
 
 E però è che, dato sfogo all'amarezza dell'anima sua, contro quelle che riputò colpe del pontefice più di tutti gli altri da lui malmenato, con parole che non mai le più gravi, tornato in sè stesso, ne riconosce e vendica la legittimità, che in quell'impeto pareva aver negato, fulminando gli scherani che in Anagni l'avevano assalito, imprigionato, percosso, abbeverato di fiele, confitto in croce!
 
-Veggo in Alagna entrar lo Fiordaliso,\
-E nel VICARIO SUO Cristo esser catto;\
-Veggiolo un'altra volta esser deriso;\
-Veggio rinnovellar l'aceto e il fele\
-E tra' vivi ladroni esser anciso.
+> Veggo in Alagna entrar lo Fiordaliso,\
+> E nel VICARIO SUO Cristo esser catto;\
+> Veggiolo un'altra volta esser deriso;\
+> Veggio rinnovellar l'aceto e il fele\
+> E tra' vivi ladroni esser anciso.
 
 « Esempio a noi (conchiuderemo con la fine del capitolo XVI del secondo volume del nostro *Romano Pontificato nella storia d'Italia*) non che del profondo rispetto, che si deve a quella
 
@@ -498,12 +498,12 @@ E tra' vivi ladroni esser anciso.
 
 somma autorità divina, ma del come si debbano vendicare le glorie nostre, e il nostro paese dagli oltraggi che ci sono fatti da gente straniera, che vorrebbe renderci apostati. A noi specialmente, figli di questa patria gloriosa e diletta, si convengono quelle sue parole:
 
-Siate, cristiani, a muovervi più gravi,\
-Non siate come penna ad ogni vento,\
-E non crediate che ogni acqua vi lavi;\
-Avete il vecchio e il nuovo Testamento,\
-E il Pastor della Chiesa che vi guida;\
-Questo vi basti a vostro salvamento. »
+> Siate, cristiani, a muovervi più gravi,\
+> Non siate come penna ad ogni vento,\
+> E non crediate che ogni acqua vi lavi;\
+> Avete il vecchio e il nuovo Testamento,\
+> E il Pastor della Chiesa che vi guida;\
+> Questo vi basti a vostro salvamento. »
 
 In quanto poi alla storia di quel pontefice (messe da parte le favole) ripetiamo che oggi, per gli studii fatti e i documenti pubblicati, è ben altra da quella che correva a' tempi turbinosissimi del Serravalle, ed anche dipoi; e il non tenerne conto, come alcuni fanno, non è onestà, nè giovare alla storia e a questa cara Italia, che diciamo di amar tanto! Non fanno così gli stranieri, rispetto alla storia del loro paese!
 

@@ -536,9 +536,9 @@ Ad invidendum tanto palatino (hic accipitur invidere in bonum), idest ad sequend
 
 Al canto precedente, consacrato a San Francesco ed al suo Ordine, le cui lodi sono poste in bocca di San Tommaso d'Aquino, con severe parole in fine contro i tralignati costumi di alcuni del proprio Instituto, segue il presente, consacrato a San Domenico ed al suo Ordine, che vengono celebrati da San Bonaventura, il quale da ultimo deplora, a sua volta, l'*obscuratum est aurum* de' proprii fratelli. E come in quello si commendava l'amore, così in questo si commenda la scienza: imperocchè, se
 
-L'un fu tutto serafico in ardore,\
-L'altro per sapïenza in terra fue\
-Di cherubica luce uno splendore.
+> L'un fu tutto serafico in ardore,\
+> L'altro per sapïenza in terra fue\
+> Di cherubica luce uno splendore.
 
 Ma questa differenza vuolsi intendere con discrezione. Non già, cioè, che all'inclita famiglia di San Domenico manchi calor d'affetto, senza di cui non può aversi santità, la quale si sostanzia nell'amore; o quella di Francesco difetti di sapienza, la quale dal cuore trae anch'essa alimento: ma sì che nell'una, pur congiunto all'affetto, abbia predominio il pensiero; nell'altra, non separato dalla mente, signoreggi l'amore: l'una, in somma, abbia scienza scaldata dall'amore, e però non arida e vana, ma viva ed efficace; l'altra abbia cuore illuminato dalla sapienza, e però non cieco nè superstizioso, sì nell'integrezza de' principii circospettivamente audace. Dà saggio di assai povera filosofia, e di falso e ristretto procedere, chi vuol dividere quel che nella natura è indiviso, presumendo di poter fare dello spirito quel che gli anatomici fanno del corpo umano, tagliato nelle singole sue parti sulla tavola marmorea, le quali dopo la sezione, come prima, non formano già un corpo umano, ma soltanto son parti di esso. È bensì anche lo spirito metafisicamente composto, perchè creato; ma ad un tempo è semplice sostanzialmente: nella cui mirabile armonia, de' tanti e così vari atti che n'escono, invano ne cercheremmo un solo, a cui con intimissimo nesso tutti gli altri non sian congiunti. Quello che noi diciamo atto di volontà, è atto, in somma, in cui il volere *sporge*, direbbe Dante, ovvero si pone in primo luogo, quasi principe, ma seguito e secondato ordinatamente dalle rimanenti facoltà. E così è dell'intelletto.
 

@@ -28,19 +28,19 @@ In isto quintodecimo capitulo, quod incipit: *Quanto, a termino hore tertie*, au
 
 In secunda parte, que incipit ibi:
 
-Meus magister et ego; Lo mio maiestro e io,
+> Meus magister et ego; Lo mio maiestro e io,
 
 auctor declarat quoddam dubium positum in capitulo precedenti, et solvit quamdam dubitationem, que oritur de solutione dicti dubii.
 
 In tertia parte, que incipit ibi:
 
-Quando ego volebam dicere; Quando io voleva dicere,
+> Quando ego volebam dicere; Quando io voleva dicere,
 
 auctor describit quamdam visionem, per quam potest haberi bona doctrina ad temperandum vitium ire.
 
 In quarta parte, que incipit ibi:
 
-Quando anima mea; Quando l'anima mia,
+> Quando anima mea; Quando l'anima mia,
 
 ponit auctor interpretationem et causam visionis, et causam huius visionis facte.
 
@@ -550,20 +550,20 @@ Con tale scoppio di procella vide il Salmista l'ira divina rivendicar la sua giu
 
 Vizio così reo e funesto, detestato sinceramente, non poteva venir punito nel Purgatorio con pena più propria che la medesima tempesta, con cui già attentò all'opera dell'onnipotenza divina. Ed è il buio d'inferno, immaginato dal Poeta, da dove le anime, che lo attraversano, implorano quella pace e quella misericordia, che quassù ebbero tanto brutalmente calpestate. E tali invocazioni appunto egli ode, entrando in que'globi vorticosi:
 
-Io sentia voci, e ciascuna pareva\
-Pregar per pace e per misericordia\
-L'Agnel di Dio che le peccata leva.\
-Pur *Agnus Dei* eran le loro esordia:\
-Una parola in tutti era e un modo\
-Sì che parea tra esse ogni concordia.
+> Io sentia voci, e ciascuna pareva\
+> Pregar per pace e per misericordia\
+> L'Agnel di Dio che le peccata leva.\
+> Pur *Agnus Dei* eran le loro esordia:\
+> Una parola in tutti era e un modo\
+> Sì che parea tra esse ogni concordia.
 
 Queste le voci. Ma il difficile, anzi difficilissimo, era trovar modo di porre qui immagini a tal vizio opposte, la cui bellezza rivelasse a'puniti e facesse loro veder tutto l'orrore in quello contenuto. Ed il Poeta vi riesce a maraviglia, avanzando sempre meglio nella spiritualizzazione de'suoi concetti, e insieme trovando sempre adattatissime immagini ad incarnarle. Egli immagina una visione (bellissima visione, se tra due fatti divini non fosse per intero fuor di luogo un fatto profano): alla quale rapito, vede, da prima, dentro di un tempio
 
-...una donna in su l'entrar, con atto\
-Dolce di madre, dicer: Figliuol mio,\
-Perchè tu hai così verso noi fatto?\
-Ecco dolenti lo tuo padre ed io\
-Ti cercavamo;
+> ...una donna in su l'entrar, con atto\
+> Dolce di madre, dicer: Figliuol mio,\
+> Perchè tu hai così verso noi fatto?\
+> Ecco dolenti lo tuo padre ed io\
+> Ti cercavamo;
 
 poi (e qui è dove la sua inspirazione non fu felice) la mitezza di Pisistrato, stimolato a vendicar la figliuola oltraggiata; appresso il giovane levita Stefano, che sotto una grandine di sassi prega pe'suoi lapidatori. E cessata la visione, egli ne ritorna a sè stesso così illuminato e commosso (e qui sta l'insegnamento), che conosce quel che prima non aveva ben conosciuto, che, cioè,
 
@@ -571,8 +571,8 @@ poi (e qui è dove la sua inspirazione non fu felice) la mitezza di Pisistrato, 
 
 non nel fuoco e nello scoppio dell'ira, come da' più si pensa, ma nella mitezza, nella pietà, nella misericordia, nel perdono, sta il vero trionfo dell'uomo, la vera sua nobiltà e grandezza.
 
-Quando l'anima mia tornò di fuori\
-Alle cose che son fuor di lei vere,\
-Io riconobbi i miei non falsi errori.
+> Quando l'anima mia tornò di fuori\
+> Alle cose che son fuor di lei vere,\
+> Io riconobbi i miei non falsi errori.
 
 E così è veramente. L'ira attenta all'umana unità, la quale, se quella potesse prevalere, caderebbe annientata; e suo contrapposto è la misericordia; atto vitale, che nutre l'unità, che la sostiene, che, oltraggiata e ferita, la medica, la rinvigorisce, la risana, e che generosa come Dio, da cui procede, accorre da per tutto dove un dolore nel corpo sociale si manifesti, non badando a stranieri, o a colori di razze, o a nemici, e nè anche ad erranti o colpevoli; ma tutti come figli dello stesso Padre accoglie nel suo seno. Virtù pertanto, che sopra tutte le altre fa l'uomo simile a Dio, ch'è amore infinito e infinita misericordia, come l'ira sopra tutte ne lo fa disforme; e però da Cristo sopra tutte e in più modi raccomandata, talmente che non rendendocela abito di vita, ne saremo eternamente esclusi. E noi sappiamo se egli ce ne porse esempio! Chè non solamente non può esser giustizia dove l'ira prevalga; ma neanche può essere giustizia piena e perfetta, ove la misericordia manchi. « Siate misericordiosi (ha detto Cristo) come anche il Padre vostro misericordioso è. Non giudicate, e non sarete giudicati. Non condannate e non sarete condannati. Perdonate e vi sarà perdonato. Date e sarà dato a voi: misura buona, pigiata e scossa e soprabbondante daranno nel vostro seno. Chè con la stessa misura che misurate, sarà rimisurato a voi. » (Luc. VI). In queste parole divine sta la base, come il compimento, della giustizia vera, della giustizia commutativa, fatta piena e perfetta dalla misericordia.

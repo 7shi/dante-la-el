@@ -30,17 +30,17 @@ In tricesimoprimo capitulo, quod incipit: *Et tu qui es ultra sacrum flumen*, au
 
 In secunda parte, que incipit ibi:
 
-Semper ad hoc ut minorem verecundiam portes; Tuttavia perchè men vergogna porte,
+> Semper ad hoc ut minorem verecundiam portes; Tuttavia perchè men vergogna porte,
 
 arguitur contra Dantem, et probatur quod nulla ratio, nulla causa, debebat eum facere ita turpiter errare. In tertia parte, que incipit ibi:
 
-Et statim quod mea facies se extendit; Et come la mia faccia se distese,
+> Et statim quod mea facies se extendit; Et come la mia faccia se distese,
 
 ostendit quomodo fuit lotus et oblatus predictis dominabus et assignatus illis.
 
 In quarta, que incipit:
 
-Sic cantando inceperunt, et postea; Così cantando cominciar, e poi,
+> Sic cantando inceperunt, et postea; Così cantando cominciar, e poi,
 
 ostendit auctor quomodo pervenit in perfectam cognitionem Beatricis.
 
@@ -554,25 +554,25 @@ Questo tanto instare che fa il Poeta sul concetto della confessione, mostra che 
 
 Le terzine che esprimono questa dottrina, sono così belle che non possiamo non ripeterle. È Beatrice che parla a Dante.
 
-O tu, che se' di là dal fiume sacro,\
-Volgendo suo parlare a me per punta,\
-Che pur per taglio m'era paruto acro,\
-Ricominciò, seguendo senza cunta,\
-Di' di', se questo è vero; a tanta accusa\
-Tua confession conviene esser congiunta.\
-Era la mia virtù tanto confusa,\
-Che la voce si mosse, e pria si spense\
-Che dagli organi suoi fosse dischiusa.\
-Poco sofferse; poi disse: Che pense?\
-Rispondi a me; chè le memorie triste\
-In te non sono ancor dall'acque offense.\
-. . . . . . . . . . . . . . . .\
-Di penter sì mi punse ivi l'ortica,\
-Che di tutt'altre cose, qual mi torse\
-Più nel suo amor, più mi si fe' nimica.\
-Tanta *riconoscenza* il cuor mi morse,\
-Ch'io caddi vinto; e quale allora femmi,\
-Salsi colei che la cagion mi porse.
+> O tu, che se' di là dal fiume sacro,\
+> Volgendo suo parlare a me per punta,\
+> Che pur per taglio m'era paruto acro,\
+> Ricominciò, seguendo senza cunta,\
+> Di' di', se questo è vero; a tanta accusa\
+> Tua confession conviene esser congiunta.\
+> Era la mia virtù tanto confusa,\
+> Che la voce si mosse, e pria si spense\
+> Che dagli organi suoi fosse dischiusa.\
+> Poco sofferse; poi disse: Che pense?\
+> Rispondi a me; chè le memorie triste\
+> In te non sono ancor dall'acque offense.\
+> . . . . . . . . . . . . . . . .\
+> Di penter sì mi punse ivi l'ortica,\
+> Che di tutt'altre cose, qual mi torse\
+> Più nel suo amor, più mi si fe' nimica.\
+> Tanta *riconoscenza* il cuor mi morse,\
+> Ch'io caddi vinto; e quale allora femmi,\
+> Salsi colei che la cagion mi porse.
 
 Allora Beatrice lo tuffa nel sacro fiume, e dipoi lo consegna a quattro sue ancelle, dalle quali è menato a tre altre, che lo iniziano alla visione dell'ordine eterno.
 

@@ -22,19 +22,19 @@ In capitulo vicesimoquinto, quod incipit: *In fine, vel ad finem, verborum suoru
 
 In secunda parte, que incipit ibi:
 
-Mentre ch'io parlava; Interim quod ego loquebar,
+> Mentre ch'io parlava; Interim quod ego loquebar,
 
 tractatur de secunda specie latrocinii, in qua nominatur unus spiritus modernus.
 
 In tertia parte, que incipit ibi:
 
-Com'el ramarro; Sicut stellio,
+> Com'el ramarro; Sicut stellio,
 
 tractatur de tertia specie latrocinii in uno alio spiritu moderno.
 
 In quarta parte, que incipit ibi:
 
-Insieme si risposero; Insimul sic sibi responderunt.
+> Insieme si risposero; Insimul sic sibi responderunt.
 
 describitur particulariter transformacio huius ultimi latronis membratim.
 
@@ -552,18 +552,18 @@ Et quamquam occuli mei confusi essent aliquantulum, et animus smagatus, idest ti
 
 Quando, non molti anni fa, si compose in Firenze un Comitato di egregi signori per avvisare i modi più propri a far cessare la bestemmia, che così orrendamente domina in quella parte d'Italia con tanto vitupero della vantata nostra civiltà, oltrechè con offesa gravissima alla Religione che professiamo (e il comitato ebbe a sciogliersi con la prima seduta pubblica, per brutali insulti e assalimenti della canaglia prezzolata di piazza), ci sovvenne di questo ventesimoquinto canto dell'Inferno, dove Dante ritrasse tanto al vivo tutta l'enormità della bestemmia, riferendo quella scagliata contro Dio dall'empio Vanni Fucci di Pistoia, e la spaventevole punizione, di cui lo vide colpito nell'avvoltarglisi sull'istante al collo una serpe,
 
-Come dicesse: Io non vo che più diche;\
-E un'altra alle braccia rilegollo,\
-Ribadendo sè stessa sì dinanzi\
-Che non potea con esse dare un crollo!
+> Come dicesse: Io non vo che più diche;\
+> E un'altra alle braccia rilegollo,\
+> Ribadendo sè stessa sì dinanzi\
+> Che non potea con esse dare un crollo!
 
 Osservava già l'abate Michele Colombo, essere impossibile immaginare più propria e terribile punizione. Nè, per verità, aggiungiamo noi, si saprebbe più vivamente e propriamente rappresentare la feroce rabbia e l'odio di un dannato contro Dio! La bestemmia in bocca a questo sciagurato ha un'espressione talmente oscena e villana, che gli stessi diavoli ne sentono orrore: ma la punizione vi corrisponde. Nè alcuno mai potrebbe ritrar meglio cotesto empio, di quello che fece egli di sè medesimo, dicendo:
 
-. . . . . Io piovvi di Toscana,\
-Poco tempo è, in questa gola fera:\
-Vita bestial mi piacque, e non umana,\
-Siccome a mul ch'i' fui: son Vanni Fucci\
-Bestia, e Pistoia mi fu degna tana.
+> . . . . . Io piovvi di Toscana,\
+> Poco tempo è, in questa gola fera:\
+> Vita bestial mi piacque, e non umana,\
+> Siccome a mul ch'i' fui: son Vanni Fucci\
+> Bestia, e Pistoia mi fu degna tana.
 
 Tutto questo per certi moderni comentatori, che pur mostransi gelosissimi dell'onore del nome italiano, è nulla! Ei s'adombrano d'altro! ed hanno per gran valentia ferir la Chiesa!
 

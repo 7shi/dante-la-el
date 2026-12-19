@@ -14,17 +14,17 @@ In the seventh canto, namely in this one, which begins, *Hosanna, Holy God Sabao
 
 In the second part, which begins there:
 
-According to my ineffable seeing; Secondo el mio ineffabile avviso,
+> According to my ineffable seeing; Secondo el mio ineffabile avviso,
 
 the lady Beatrice states the doubt which Dante had in his mind, arising from the things said in the preceding canto.
 
 In the third part, which begins there:
 
-It ought not henceforth to appear to you; Non de' oramai parere più forte,
+> It ought not henceforth to appear to you; Non de' oramai parere più forte,
 
 Beatrice further raises a doubt and explains it to the author. In the fourth part, which begins there:
 
-Now for fulfilling well every desire of yours; Or per riempere bene omne tuo desio,
+> Now for fulfilling well every desire of yours; Or per riempere bene omne tuo desio,
 
 Beatrice again raises a doubt which might rightly be raised on account of the aforesaid things.
 
@@ -152,7 +152,7 @@ And hence you can further argue your resurrection, if you reflect how human fles
 
 When Justinian had finished speaking, and had resumed together with the other souls the motion of his wheel, veiling himself from the Poet like swiftest sparks by sudden distance, Beatrice, beaming upon him with a smile
 
-Such as would make a man happy even in the fire,
+> Such as would make a man happy even in the fire,
 
 undertakes to expound to him, with a theology as profound as it is succinct, the mystery of the Redemption and the bond that joins it to creation no less than to the universal resurrection of bodies on the last of days, pointing to the hidden harmonies that exist between nature and grace, between the natural and the supernatural, between the finite and the infinite, between the temporal and the eternal, which in God are one single thing.
 
@@ -160,27 +160,27 @@ And a most beautiful as well as sublime conception is this of the Poet, whereby 
 
 Man, as we saw elsewhere, had been ordained by God to a supernatural end: once he had separated himself from God through sin, could he ever again attain it? Hear the Poet:
 
-Man could never, within his own limits, make satisfaction, because he could not go so far down in humility, by afterward obeying, as in disobeying he had intended to go up; and this is the reason why man was shut out from being able to make satisfaction by himself.
+> Man could never, within his own limits, make satisfaction, because he could not go so far down in humility, by afterward obeying, as in disobeying he had intended to go up; and this is the reason why man was shut out from being able to make satisfaction by himself.
 
-Therefore it behooved God, with His own ways, to restore man to his full life—I mean with the one way, or else with both.
+> Therefore it behooved God, with His own ways, to restore man to his full life—I mean with the one way, or else with both.
 
-But because the work of the doer is the more pleasing, the more it shows forth of the goodness of the heart whence it has issued; the divine goodness, which stamps the world, was content to proceed through all its ways to raise you up again.
+> But because the work of the doer is the more pleasing, the more it shows forth of the goodness of the heart whence it has issued; the divine goodness, which stamps the world, was content to proceed through all its ways to raise you up again.
 
 That is to say, God ordained that Jesus Christ His Son—already, according to many theologians (among whom is our great Alexander of Hales, master of Thomas of Aquino and of Bonaventura of Bagnoregio), the prototype of creation and the means of sublimation, had original innocence remained in man—ordained, we say, that after sin and because of sin He should become the means of redemption. And in Him and through Him in truth we were redeemed, justice having been satisfied by His death, guilt blotted out, and divine communion restored to us in grace, which in soul and body shall become full in heaven.
 
 The Poet says that all other ways would have been
 
-. . . . . . . . . scant\
-For justice, if the Son of God\
-Had not humbled Himself to become incarnate;
+> . . . . . . . . . scant\
+> For justice, if the Son of God\
+> Had not humbled Himself to become incarnate;
 
 and it is most true: yet at the same time greater simplicity of means would have been impossible, which indicates the infinite power of the operating virtue; nor would wider and sweeter mercy have been possible. For if the sorrows endured by the God-Man to redeem us fill us with dread, making us know all the horror that sin contains in itself and the integrity of punitive justice, that same spectacle of such anguish in the divine Only-Begotten makes us feel the ineffable charity wherewith we have been redeemed.
 
 Moreover, the whole course of the process of redemption shows us that human freedom, even when it wills to set itself in opposition to the divine will, does not arrest it at all, because, even while our freedom remains intact, His ordinances are always fulfilled, inasmuch as they are absolute and leave at their term an infinite variety of ways, which do not go outside the sea of the divine immensity, and which, though they may lengthen the journey, do not prevent reaching the port. Nor can we omit to observe that, on the occasion of sin, virtue received from redemption greater luster, worth, and loftiness than before, sacrifice and suffering having been added to it as an integral element; for everyone understands of himself how much more worthy is the same act of virtue in one who acts with sacrifice and self-denial, facing, when need be, with intrepid spirit even death itself, than is the act of him who, without a shadow of toil and sorrow, finds delight and satisfaction therein. And therefore the Poet says most fittingly that
 
-. . . more bountiful was God in giving Himself,\
-To make man sufficient to uplift himself,\
-Than if He had solely of Himself remitted;\
-And all other ways were scant\
-For justice, if the Son of God\
-Had not humbled Himself to become incarnate.
+> . . . more bountiful was God in giving Himself,\
+> To make man sufficient to uplift himself,\
+> Than if He had solely of Himself remitted;\
+> And all other ways were scant\
+> For justice, if the Son of God\
+> Had not humbled Himself to become incarnate.

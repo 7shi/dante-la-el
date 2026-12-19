@@ -36,17 +36,17 @@ In isto tricesimo capitulo, quod incipit: *Quando septemtrion primi celi*, aucto
 
 *Quando septemtrion primi celi*. *Quando 'l septemtrion del primo celo*: istud est tricesimum capitulum huius Purgatorii, in quo describitur illa nobilis et desiderata Beatrix, scilicet Sacra Theologia, que habet curam et custodiam totius Ecclesie militantis. Quod quidem capitulum dividitur in quatuor partes. In quarum prima ostenditur quomodo iste exercitus accampavit se et se posuit. In secunda parte, que incipit ibi:
 
-Ego vidi iam in principio diei; Io vidi già nel comenciar del giorno,
+> Ego vidi iam in principio diei; Io vidi già nel comenciar del giorno,
 
 auctor describit Beatricem, quantum ad habitum et effectum et affectum.
 
 In tertia, que incipit ibi:
 
-Vidi dominam que prius michi apparuit; Vidi la donna che prima m'appario,
+> Vidi dominam que prius michi apparuit; Vidi la donna che prima m'appario,
 
 ponitur increpatio Beatricis, quam fecit ipsi Danti. In quarta, que incipit ibi:
 
-Non solum propter operam rotarum magnarum; Non pur per l'opre de le rote magne,
+> Non solum propter operam rotarum magnarum; Non pur per l'opre de le rote magne,
 
 ponitur laus quam fecit Beatrix de ipso auctore, propter posse licentius reprehendere ipsum.
 
@@ -520,18 +520,18 @@ Altum fatum Dei, idest divina ordinatio, esset ruptum, idest esset destructa div
 
 La descrizione di Beatrice, o la scienza divina, che cala dall'alto, sul carro, attorniata dagli angeli che versan fiori, e velata da candida nube, a cui cede il luogo Virgilio, o la scienza terrena, è tra le più felici creazioni del Poeta. Forse, come notava acutamente il Tommaseo, egli l'aveva pensata fin da principio immaginando il suo poema; poi come da picciol seme spunta e cresce pianta alta e frondosa, il concetto largamente gli si svolse nella magnificenza di cui risplende. È descrizione di tale incanto che non possiamo non ripeterla, benchè non vi è forse lettore della Divina Commedia il quale non l'abbia presente.
 
-Io vidi già nel cominciar del giorno\
-La parte oriental tutta rosata\
-E l'altro ciel di bel sereno adorno,\
-E la faccia del sol nascere ombrata,\
-Sì che, per temperanza di vapori,\
-L'occhio lo sostenea lunga fiata:\
-Così dentro una nuvola di fiori,\
-Che dalle mani angeliche saliva\
-E ricadeva giù dentro e di fuori,\
-Sovra candido vel cinta d'oliva\
-Donna m'apparve, sotto verde manto,\
-Vestita di color di fiamma viva.
+> Io vidi già nel cominciar del giorno\
+> La parte oriental tutta rosata\
+> E l'altro ciel di bel sereno adorno,\
+> E la faccia del sol nascere ombrata,\
+> Sì che, per temperanza di vapori,\
+> L'occhio lo sostenea lunga fiata:\
+> Così dentro una nuvola di fiori,\
+> Che dalle mani angeliche saliva\
+> E ricadeva giù dentro e di fuori,\
+> Sovra candido vel cinta d'oliva\
+> Donna m'apparve, sotto verde manto,\
+> Vestita di color di fiamma viva.
 
 E pure in tanta celestiale bellezza di cose, il Poeta per la subita sparizione di Virgilio sente tal dolore che gli si riga di lacrime il volto; senza che la vista di quella Beatrice, la cui memoria sempre gli fu sì dolce, e che ora più viva che mai risvegliò in lui la potenza dell'antico affetto, basti a serenarlo; anzi tanta è la confusione e la vergogna che sente delle colpe commesse, che quantunque già purgato e pentito, non ha coraggio di rimirar quella creatura celeste e neanche l'immagine di sè stesso nello specchio dell'acqua, ma china gli occhi alla terra smaltata di fiori. Che è egli ciò? Vi fu chi scrisse, con questo aver voluto il Poeta significare, che l'uomo fino alla morte deve piangere le proprie colpe e farne ammenda, anche se già perdonate e soddisfatte con rigorosa penitenza, sicchè la sua vita debba fino all'ultimo istante alimentarsi di pianto. Ma vero il fatto, a cui si vorrebbe che il Poeta qui alludesse, non crediamo che fosse questo l'intendimento suo: perocchè egli stesso già ci si mostrò, appena bagnato nelle acque di Lete, e benchè tuttora vivo, cessare all'istante dal piangere e dal vergognarsi, e salire di gaudio in gaudio per le sfere celesti. E vuol dire che dunque non dalla morte è tolta ai giusti la pena che l'uomo deve sostenere per aver peccato, ma dall'arrivare, o in morte, o dopo il Purgatorio, alla chiara vista dell'ordine eterno e della piena conformazione ad esso di sè medesimo.
 

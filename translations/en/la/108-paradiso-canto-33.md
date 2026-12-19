@@ -16,19 +16,19 @@ In this last canto, namely the thirty-third of the *Paradiso*, and the last of t
 
 In the second part, which begins there:
 
-The eyes of God, beloved and venerated; Gli occhi de Dio diletti et venerati,
+> The eyes of God, beloved and venerated; Gli occhi de Dio diletti et venerati,
 
 the author shows how by the intercession of the Virgin Mary he attained to the vision of the highest good, namely God.
 
 In the third part, which begins there:
 
-O highest light, that dost so lift thyself up; O summa luce, che tanto te lieve,
+> O highest light, that dost so lift thyself up; O summa luce, che tanto te lieve,
 
 the author makes a supplication to God, that he may be able to make manifest something of this excellence.
 
 In the fourth part, which begins there:
 
-In the deep and clear subsistence; Nella profonda e chiara subsistenzia,
+> In the deep and clear subsistence; Nella profonda e chiara subsistenzia,
 
 the author describes humanity conjoined with the deity and brings his work to an end.
 
@@ -214,13 +214,13 @@ Therefore those who pray have habitually within themselves a ray of heaven that 
 
 The prayer to Mary, which Dante in this final canto places upon the lips of Bernard, so that at the supplications of this so great servant of hers she may obtain for him from her own Son that he, the Poet, after the long journey made from the lowest pool up to the highest celestial things, may attain eternal salvation, tells us where, after the many adversities of life, he found that comfort in which his soul might grow quiet and dispose itself for the great passage that was to place him in the reality of the things ideally and poetically contemplated and described by him. And at that prayer, having seen the eyes of the divine Mother so fixed upon the speaker that they showed she had accepted it, he had nothing more to desire.
 
-The ardor of desire within me I ended,
+> The ardor of desire within me I ended,
 
 he says; and having fixed his gaze directly upon God, he exclaims:
 
-O supreme Light, that so far dost lift Thyself\
-From mortal concepts, to my mind\
-Lend back a little of what Thou didst appear:\
-And make my tongue so mighty\
-That a single spark only of Thy glory\
-It may leave to the future race.
+> O supreme Light, that so far dost lift Thyself\
+> From mortal concepts, to my mind\
+> Lend back a little of what Thou didst appear:\
+> And make my tongue so mighty\
+> That a single spark only of Thy glory\
+> It may leave to the future race.

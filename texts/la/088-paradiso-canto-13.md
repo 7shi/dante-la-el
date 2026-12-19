@@ -52,19 +52,19 @@ In isto decimotertio capitulo, quod incipit: *Ymaginetur qui bene intelligere cu
 
 In secunda parte, que incipit ibi:
 
-Ex quo tantum ultra nostrum usum; Poich'è tanto di là [da] nostra usancia,
+> Ex quo tantum ultra nostrum usum; Poich'è tanto di là [da] nostra usancia,
 
 introducitur Spiritus Sancti Thome de Aquino iterum ad loquendum, qui demonstrat auctori opinionem quam habebat de illo dicto auctor, scilicet, Non surrexit secundus.
 
 In tertia parte, que incipit ibi:
 
-Nunc si ego non procederem ulterius; Or s'io non procedessi avante più,
+> Nunc si ego non procederem ulterius; Or s'io non procedessi avante più,
 
 Sanctus Thomas declarat suam intentionem.
 
 In quarta parte, que incipit ibi:
 
-Cum ista distinctione apprehende meum dictum; Con questa distintion prendi il mio dicto.
+> Cum ista distinctione apprehende meum dictum; Con questa distintion prendi il mio dicto.
 
 auctori dat Sanctus Thomas unum bonum consilium.
 
@@ -512,9 +512,9 @@ Non credat domina [Berta] vel ser Martinus, propter videre, idest videndo, unum,
 
 Fra le tesi di alta Teologia accennate in questo canto, fermò sempre l'attenzione di tutti i Commentatori quella dell'eterna generazione del Verbo divino, tanto maravigliosamente espressa dal Poeta con la terzina seguente:
 
-Ciò che non muore e ciò che può morire\
-Non è se non splendor di quella idea\
-Che partorisce, amando, il nostro Sire.
+> Ciò che non muore e ciò che può morire\
+> Non è se non splendor di quella idea\
+> Che partorisce, amando, il nostro Sire.
 
 Pertanto non senza sorpresa leggemmo in una recente pubblicazione quanto segue: « Non è a maravigliare se certi Commentatori poco profondi in Teologia, qui si confondano e vadano rasente all'eresia. Ti accadrà di leggere che l'idea è il Verbo, cui il Padre partorisce amando. Questo parlare non è esatto. Il Tommaseo... adopera un laconismo che nulla spiega... Povero Dante! in che mani sei capitato. Adunque prima di tutto mettiamo in salvo la fede... Il dire che lo Spirito Santo non procede dal Padre insieme e dal Figlio è eresia; come pur l'è, dicendo che il Padre, amando, cioè spirando lo Spirito Santo, genera il Figlio, giacchè così il Figlio procederebbe dal Padre e dallo Spirito Santo. » E poi seguita, esponendo a suo modo la profonda terzina nel senso, che « Dio Padre, Figliuolo e Spirito Santo, ossia il Padre generando il Verbo ed amando, partorisce creando le immagini finite di sè medesimo, quali sono tutte le creature »; le quali « perchè immagini di Dio, possonsi dire splendori dell'idea che è il Verbo. » E trova che « il Verbo divino non può dirsi partorito, bensì si può e si deve dire generato; giacchè il termine della generazione è interno, cioè, è nel generante »; e quindi il « partorire... non si può applicare all'idea, ma allo splendore. » Gravissime parole son queste, le quali non vorremmo che facessero dubitare qualcuno dell'interpretazione dallo scrittore oppugnata, e seguita non già soltanto da alcuni « poco profondi in Teologia », ma da tutti indistintamente gli studiatori del gran Poema, tra'quali il nostro da Serravalle, e assolutamente richiesta dalla grammatica e dal buon senso, e fondata sopra i principii della Teologia più sana.
 

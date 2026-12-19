@@ -178,15 +178,15 @@ The Poet, having described in the preceding canto the punishment with which he f
 
 I went along, he says, all pensive behind my master,
 
-When I heard: "Come, here is the passage,"\
-Spoken in a manner so gentle and benign\
-As is not heard within this mortal march.\
-With open wings, which seemed like those of a swan,\
-He who so spoke to us turned us upward,\
-Between the two walls of the hard rock.\
-He moved his feathers then and fanned us,\
-Affirming *they that mourn* to be blessed,\
-For they shall have their souls mistresses of consolation.
+> When I heard: "Come, here is the passage,"\
+> Spoken in a manner so gentle and benign\
+> As is not heard within this mortal march.\
+> With open wings, which seemed like those of a swan,\
+> He who so spoke to us turned us upward,\
+> Between the two walls of the hard rock.\
+> He moved his feathers then and fanned us,\
+> Affirming *they that mourn* to be blessed,\
+> For they shall have their souls mistresses of consolation.
 
 *Blessed are they that mourn*. It seems strange: yet it is indeed so. Only he who knows that toil, hardship, and suffering—created by man, and not by God—were meant to be and were, in the designs of His infinite wisdom, only a relative evil, and not an absolute one, namely punishment and expiation for the absolute evil that was the cause thereof and was forgiven; only, we say, he who knows this doctrine, brought to the world by Christ, can taste here below the comfort of a true consolation, and nobly resign himself to the sufferings of the present life, acquiring that manly mastery and lordship over himself, without which there is nothing but stupidity or despair. Then alone does man truly possess that heroism of which *if the shattered world should collapse, the ruins will strike him undismayed* (a calculated pagan despair) was not even a distant shadow: then alone does he possess a truly divine virtue, which makes him superior to whatever earthly catastrophe there may be: a virtue which is merit, and sees and knows that a splendid crown is prepared for it. Then to labor with all our strength unto the end is not only no punishment, but a most noble satisfaction, and death, if need be, a triumph. Then man truly represents his Creator upon earth. Author and exemplar of this sublime heroism was the God-man, Jesus Christ, He who took upon Himself all human suffering and made it divine!
 

@@ -20,17 +20,17 @@ In decimoseptimo capitulo, quod incipit: *Ecce feram cum cauda acuta*, auctor de
 
 *Ecco la fiera con la coda*. *Ecce feram cum cauda acuta*: istud est decimumseptimum capitulum huius Inferni, in quo auctor vult describere fraudem per figuram unius feri animalis et complere materiam violentie, scilicet loqui de usuris; et demum intrabit circulum fraudulentie. Quod quidem capitulum dividitur in quatuor partes. In quarum prima auctor describit in generali istam feram. In secunda, que incipit ibi:
 
-E quando a lei venuti semo; Et quando ad ipsam venimus,
+> E quando a lei venuti semo; Et quando ad ipsam venimus,
 
 auctor reflectit se retro ad tractandum de una alia specie violentie, de qua nondum dixerat in speciali.
 
 In tertia, que incipit ibi:
 
-E io temendo; Et ego timendo,
+> E io temendo; Et ego timendo,
 
 describit quomodo super bestiam ascendit propter transire de circulo violentorum in istam aliam fossam profundam. In quarta, que ponitur ibi:
 
-E disse: Gerion, movete; E dixit: Gerion, moveas te,
+> E disse: Gerion, movete; E dixit: Gerion, moveas te,
 
 describit transportationem, scilicet quomodo Gerion transportabat eos ad aliud fossum.
 
@@ -518,30 +518,30 @@ Di fatti, la frode è tal malizia che si presta ad ogni genere di misfatti, non 
 
 La frode (giova ripeterlo) è arte malvagia, che entra e può entrare in ogni genere d'iniquità; e i promotori de' vizi, nei precedenti canti, come nel presente, dal Poeta colpiti, ci dicono quale concetto egli ne avesse: vogliam dire i Gianfigliazzi di Firenze, i Dal Dente di Padova, i Buiamonti, e tutti quegli altri che egli riconosce al color della tasca, che lor pendeva dal collo.
 
-Poi che nel viso a certi gli occhi porsi,\
-Nei quali il doloroso fuoco casca\
-. . . . . . . . . io m'accorsi\
-Che dal collo a ciascun pendea una tasca,\
-Ch'avea certo colore, e certo segno;\
-E quindi par che 'l lor occhio si pasca.\
-E com'io riguardando tra lor vegno,\
-In una borsa gialla vidi azzurro,\
-Che d'un lione avea faccia e contegno.\
-Poi procedendo di mio sguardo il curro,\
-Vidine un'altra come sangue rossa,\
-Mostrare un'oca bianca più che burro.\
-Ed un, che d'una scrofa azzurra e grossa\
-Segnato avea lo suo sacchetto bianco,\
-Mi disse: Che fai tu in questa fossa?\
-Or te ne va': e perchè se' vivo anco,\
-Sappi che 'l mio vicin Vitaliano\
-Sederà qui dal mio sinistro fianco.\
-Con questi Fiorentin son Padovano:\
-Spesse fïate m'intronan gli orecchi,\
-Gridando: Vegna il cavalier sovrano,\
-Che recherà la tasca co' tre becchi.\
-Quindi storse la bocca, e di fuor trasse\
-La lingua, come bue che 'l naso lecchi.
+> Poi che nel viso a certi gli occhi porsi,\
+> Nei quali il doloroso fuoco casca\
+> . . . . . . . . . io m'accorsi\
+> Che dal collo a ciascun pendea una tasca,\
+> Ch'avea certo colore, e certo segno;\
+> E quindi par che 'l lor occhio si pasca.\
+> E com'io riguardando tra lor vegno,\
+> In una borsa gialla vidi azzurro,\
+> Che d'un lione avea faccia e contegno.\
+> Poi procedendo di mio sguardo il curro,\
+> Vidine un'altra come sangue rossa,\
+> Mostrare un'oca bianca più che burro.\
+> Ed un, che d'una scrofa azzurra e grossa\
+> Segnato avea lo suo sacchetto bianco,\
+> Mi disse: Che fai tu in questa fossa?\
+> Or te ne va': e perchè se' vivo anco,\
+> Sappi che 'l mio vicin Vitaliano\
+> Sederà qui dal mio sinistro fianco.\
+> Con questi Fiorentin son Padovano:\
+> Spesse fïate m'intronan gli orecchi,\
+> Gridando: Vegna il cavalier sovrano,\
+> Che recherà la tasca co' tre becchi.\
+> Quindi storse la bocca, e di fuor trasse\
+> La lingua, come bue che 'l naso lecchi.
 
 In letteratura, come in scienza, non vi è peggio della cabala, che ne è morte; non rimanendo che maliziosa goffaggine, la quale a poco a poco si converte in tale viziamento dello spirito, che addiventa da ultimo qualche cosa di orrido: perchè se lo spirito discende dalle alte regioni del vero e del bello, al cui apprendimento e possesso venne creato, si perde nei bassi e intricati laberinti della materia, fra i quali bene spesso si travolge in un totale rinnegamento di sè stesso.
 

@@ -138,9 +138,9 @@ In touching upon this theme, first we must recall the tercet from the twenty-eig
 
 "Hence may be seen how blessedness is founded on the act that sees, not on that which loves, which follows after"; inasmuch as from this tercet the majority of Commentators, among whom are also the very greatest, inferred that without any doubt he held the opinion which places the *formal principle* of eternal beatitude in the act of understanding, as opposed to the other opinion which places it in the act of the will. Yet in this present canto he expressly determines its formal principle to lie in the will, made one single thing with the divine will. Piccarda instructs us in this, saying:
 
-"Brother, the power of charity quiets our will, making us long only for what we have, and gives us thirst for nothing else.
+> "Brother, the power of charity quiets our will, making us long only for what we have, and gives us thirst for nothing else.
 
-If we desired to be higher up, our desires would be discordant with the will of Him who here assigns our lot; which, you will see, has no place in these circles, if to be in charity is here *necesse* [of necessity], and if you rightly consider its nature; nay, it is *formal* [essential] to this blessed *esse* [being] to hold ourselves within the divine will, whereby our own wills themselves are made one."
+> If we desired to be higher up, our desires would be discordant with the will of Him who here assigns our lot; which, you will see, has no place in these circles, if to be in charity is here *necesse* [of necessity], and if you rightly consider its nature; nay, it is *formal* [essential] to this blessed *esse* [being] to hold ourselves within the divine will, whereby our own wills themselves are made one."
 
 The first opinion belongs to the Thomistic school, the second to the Franciscan, led by the Subtle Doctor Scotus.
 

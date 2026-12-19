@@ -21,21 +21,21 @@ Now in one canto is set forth in general the punishment of these traitors, which
 
 In the second, which begins there:
 
-After I had looked around a little; Quando io ebbe,
+> After I had looked around a little; Quando io ebbe,
 
 the first species of traitors is treated in particular, and he names some traitors against their own blood.
 
 In the third, which begins there:
 
-Afterward I saw a thousand; Poscia vid'io mille visi,
+> Afterward I saw a thousand; Poscia vid'io mille visi,
 
 the second species of traitors is treated, who betrayed their own homeland or Commune.
 
 In the fourth, which begins there:
 
-Noi eravam già partiti:
+> Noi eravam già partiti:
 
-Already we had departed from him,
+> Already we had departed from him,
 
 explicit mention is made of two spirits of the aforesaid second species.
 
@@ -170,32 +170,32 @@ O you who show, by so bestial a sign, hatred upon him whom you eat, tell me why,
 
 Alighieri being ever most severe both in his conceptions and in his modes of expressing them wherever dogma is concerned, it cannot fail to cause wonder that, having arrived at the bottom of his Inferno, he finds there, instead of a furnace of most ardent fire,
 
-. . . . . . . . . . . . . . . a lake which, through frost, had the semblance of glass and not of water,
+> . . . . . . . . . . . . . . . a lake which, through frost, had the semblance of glass and not of water,
 
 in which,
 
-. . . even as the frog stays to croak\
-With its muzzle out of the water, when\
-The peasant woman oft dreams of gleaning,\
-Livid, up to where shame appears\
-Were the sorrowing shades, . . .\
-Setting their teeth to the note of a stork.
+> . . . even as the frog stays to croak\
+> With its muzzle out of the water, when\
+> The peasant woman oft dreams of gleaning,\
+> Livid, up to where shame appears\
+> Were the sorrowing shades, . . .\
+> Setting their teeth to the note of a stork.
 
 What else does revelation show us in that depth, except a blazing and devouring fire? The solemn words of Christ suffice: "If your hand is a stumbling-block to you, cut it off: for it is better that you enter maimed into life with one hand, than to go with both to torment in the unquenchable fire, where their worm dies not and the fire is not quenched." And He repeats it of the foot, of the eye—in short, of whatever man holds most dear—always concluding that that fire will remain eternally kindled (MATTH. XVIII). How ever, we have asked ourselves more than once, was the Poet here so bold as to substitute the opposite for it, namely such ice that
 
-Never made so thick a veil over its course\
-In winter the Danube in Austria,\
-Nor the Don yonder beneath the cold sky,\
-As was here: so that if Tambernic\
-Had fallen upon it, or Pietrapana,\
-It would not, even at the edge, have given a creak?
+> Never made so thick a veil over its course\
+> In winter the Danube in Austria,\
+> Nor the Don yonder beneath the cold sky,\
+> As was here: so that if Tambernic\
+> Had fallen upon it, or Pietrapana,\
+> It would not, even at the edge, have given a creak?
 
 This stumbling-block never vanished from our mind, until through the latest marvelous results of the natural sciences we saw that the same had succeeded in achieving by art what had never come to pass in nature—namely, such intensity of cold and freezing of bodies, that our organism receives therefrom burns in no way dissimilar to, nay more violent than, those of fire. We wondered then whether the Poet, with the power—which we may call well-nigh prodigious—of his genius, had not had a presentiment of such a discovery; which on the other hand comes wonderfully to confirm what, with respect to the damned, the Scriptures and with them almost all the Fathers and masters in sacred sciences intimate: that, namely, at the bottom of the infernal abyss the most disparate torments are suffered all joined together by the wretched—assertions from which, in some not ancient writing, men sought to draw ridicule in mockery of divine revelation and of the Church. Needless then to say with what fitness he punished the traitors in such a manner; for whom, as they have a soul wholly void of all gratitude and affection, nothing was better suited than an intense ice, so well corresponding to their perverse soul: there resulting moreover a marvelous contrast between the beatitude which the elect enjoy in heaven and the agony of those wretches in the depth of the abyss: the former resulting from a point of infinite light and heat, by which the spirits up above are penetrated and kindled; the latter from a fearful abyss of darkness and from the ices of death, which make for the wretched *their faces, through cold, livid and pinched*.
 
 And since it is the property of light and of heat to spread and extend themselves, communicating themselves to as many other beings as they meet, therefore in these two wondrous agents is composed the harmony of the universe, which, scarcely begun here below, will have its fulfillment in the final transformation that will be brought about in it through them. On the contrary, it being the property of darkness and of cold to contract and shut themselves in, disdaining—if we may use this phrase—every relation save with themselves, therefore the Poet finds the guilty ones, punished in that well, with their faces fixed downward, fiercely disdainful of being touched and known by anyone whosoever; so much so that, having seized one by the scruff of the neck to make him name himself, the latter replies to him in a tone of rage:
 
-. . . Though you strip me of my hair,\
-I will not tell you who I am, nor show it to you,\
-If a thousand times you tumble upon my head.
+> . . . Though you strip me of my hair,\
+> I will not tell you who I am, nor show it to you,\
+> If a thousand times you tumble upon my head.
 
 Penetration of intellect, depth of doctrine, and the most difficult mastery of art here reach the summit. And moreover there is an allusion to the theories of mysticism, according to which the perpetrators of the gravest crimes are transformed as it were into so many demons. A most beautiful conception, we repeat, because, as Tommaseo acutely noted, as soon as the *soul betrays*—that is, the soul of the traitor conceives and resolves upon the betrayal—it plunges headlong into Hell; showing us the justice of God, searcher of hearts, so abhorring such a crime that it strikes it down as soon as the thought of it is formed. The soul conceives and resolves upon the betrayal, and the demon accomplishes it: as it were a crime to which human nature, finite alike in good and in evil, is of itself impotent—so great is its appalling enormity!

@@ -28,19 +28,19 @@ In isto quinto capitulo, quod incipit: *Iam ego ab illis umbris recesseram*, auc
 
 *Ego iam ab illis umbris recesseram*. *Io era già da quelle ombre partito*: istud est quintum capitulum huius Purgatorii, in quo auctor tractat de quarta specie negligentie et pigritie illorum, qui neglexerunt et tardaverunt penitentiam usque ad mortem, occupati in armis, et qui fuerunt preventi morte; quos tamen in morte penituit omnium suorum peccatorum. Et dividitur in quatuor partes. In quarum prima iterum auctor tangit aliquid de conditione ipsarum predictarum, continuando dicta dicendis. In secunda parte, que incipit ibi:
 
-Et interim per montem ex transverso; Et intanto per la costa de traverso,
+> Et interim per montem ex transverso; Et intanto per la costa de traverso,
 
 auctor tangit in generali de ista quarta specie negligentium illorum, qui sunt religati in isto loco.
 
 In tertia, que incipit ibi:
 
-Et unus incepit; E uno incomenciò,
+> Et unus incepit; E uno incomenciò,
 
 auctor in speciali tractat de aliquibus spiritibus nobilibus modernis.
 
 In quarta parte, que incipit ibi:
 
-Io dico vero,
+> Io dico vero,
 
 auctor tractabit de potentia demonum circa aieris impressiones.
 
@@ -494,12 +494,12 @@ Corpus meum gelatum super fauce reperuit Archianum rubestum, idest impetuosum, e
 
 L'episodio, che il Poeta mette qui di Buonconte da Montefeltro, perito nella sconfitta che gli Aretini ebbero da que'di Firenze non lontano da Poppi, nel piano di Campaldino, la mattina dell'11 giugno del 1289; dove combattè lo stesso Dante, e dove, al dire del Villani, i due eserciti si affrontarono più ordinatamente che mai s'affrontasse battaglia in Italia; ci ferma specialmente per il racconto, che v'è inserito, del come, caduto che fu tra' balzi dell'Archiano, questo improvvisamente ingrossato per dirotta pioggia, ne travolse il corpo in Arno.
 
-Lo corpo mio, gelato, in su la foce\
-Trovò l'Archian rubesto; e quel sospinse\
-Nell'Arno, e sciolse al mio petto la croce\
-Ch'i' fei di me quando il dolor mi vinse:\
-Voltommi per le ripe e per lo fondo;\
-Poi di sua preda mi coperse e cinse.
+> Lo corpo mio, gelato, in su la foce\
+> Trovò l'Archian rubesto; e quel sospinse\
+> Nell'Arno, e sciolse al mio petto la croce\
+> Ch'i' fei di me quando il dolor mi vinse:\
+> Voltommi per le ripe e per lo fondo;\
+> Poi di sua preda mi coperse e cinse.
 
 Come mai il Poeta ci mostra qui lo spirito di Buonconte conoscere quel che era avvenuto del suo corpo dopo di essersene separato con lo spirito, mentre in tutta la rimanente sua Cantica ottimamente tiene e insegna, che le anime passate all'altra vita, nulla più per sè posson sapere di quanto accade nella presente, la quale non è più loro, da che vennero trasferite nell'eternità? Il che s'intende facilmente, avvertendo che quanto di qui può o deve avvenire, di là eternamente è; ed è, e non fu, quanto, per noi qui già è stato: onde non memoria, propriamente detta, vi sarà di quel che di qui già fu, nè preveggenza o presentimento di quel che ancora è da venire. Là sarà visione, e non più che visione, di un presente eterno, come appunto è l'eternità. Che dunque? Rispondiamo che il fatto immaginato dal Poeta in Buonconte, accenna ad un opinamento, non escluso dalla Scolastica, vale a dire che tra l'anima ed il corpo resti una misteriosa relazione pur dopo che la morte gli avrà separati, e che per tale relazione conosca l'anima in qualche modo ciò che accaderà del suo compagno, in bene o in male, fino all'estremo de' giorni, e ne riceva sollievo o pena: la quale relazione e il quale conoscimento le saranno impossibili, rispetto ad ogni altra cosa o avvenimento di questa vita, fuor che per una speciale rivelazione divina. Quindi il culto dei morti sì vivo e sacro appresso tutte le nazioni; quindi il parerci di sentir sempre presenti le anime dove ne riposano i corpi che già ebbero informati; quindi l'esser chiamata la morte de' giusti dolce sonno di pace; quindi la crudele ferita che ogni oltraggio fatto ai sepolcri apre ne' nostri cuori!
 

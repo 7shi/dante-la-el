@@ -14,19 +14,19 @@ In this tenth canto, which begins: *Gazing, or looking, upon His Son*, the autho
 
 In the second part, which begins there:
 
-The greatest minister of nature; Lo ministro maior de la natura,
+> The greatest minister of nature; Lo ministro maior de la natura,
 
 the author describes his ascent into the sphere of the sun.
 
 In the third part, which begins there:
 
-And Beatrice began: Give thanks; Et Beatrice commenzò: Rengratia,
+> And Beatrice began: Give thanks; Et Beatrice commenzò: Rengratia,
 
 the author is instructed by Beatrice to give thanks to God, who had led him to the sphere of the sun.
 
 In the fourth part, which begins there:
 
-And within one I heard; Ed entro all'un sentii,
+> And within one I heard; Ed entro all'un sentii,
 
 there is described a certain singular modern spirit, of great excellence, who points out himself and his companions in that sphere. As for the first part, the author, in order that he may arrive at the matter which he intends, first sets forth beforehand the disposition of heaven, because of these tercets it is necessary to have good consideration, since in them are touched most beautiful matter, subtle theology, and sound astrology. The author says therefore: God, who is triune and one, through His power, wisdom, and love, gave the order due to natural things and to all creatures, through which all things are preserved, and without it nothing could stand. The primal and ineffable worth; that is, the first person in the Godhead, who is the fount and fontal principle of all production, that is, the almighty Father; worth, to whom is attributed immense power, just as wisdom is attributed to the Son and love to the Holy Spirit; looking upon His Son, whom He eternally produces by generation, with Love, that is, the Holy Spirit, whom the Father and the Son produce by spiration, equally, brought forth all order that can be comprehended either by mind or by place. No one could clearly behold that order without participation in that divine power; or thus, that creatures could not long endure nor stand without participation in that divinity. We see so many contraries, such as fire, water, air, [and] earth, which are preserved together; and this could not be, unless there were some first principle that held and preserved them together. And from these things the author invites the hearer to contemplate the celestial spheres, and especially around the zodiacal circle. For which it is to be noted that the ninth sphere is moved from east to west with a diurnal motion: whereas all the other spheres are moved by their own proper motion from west to east; yet by the motion of rapture, by which the Primum Mobile sweeps them along, they are also moved with the diurnal motion. Now in the firmament is placed the zodiacal circle, in which there are twelve signs; and there are two motions there, namely the diurnal motion and the proper motion of the firmament. Note that the zodiacal circle stands oblique in the sphere; and the upper part, in which is the sign of Cancer, tends toward the Arctic pole; the lower part to us, in which is Capricorn, tends toward the Antarctic pole. Moreover, the zodiac declines from the tropic of Cancer down to the tropic of Capricorn; and in the sign of Aries and in the sign of Libra, the zodiac touches the meridional and equinoctial circle. Six signs of the zodiac are called northern, which look toward the north; and the other six are called southern, because they look toward the south. In the firmament, in which is the zodiacal circle, beneath which all the planets move, there are two contrary motions. Moreover, the author leads the reader to contemplate that part of heaven where the contrary motions are, namely at the zodiacal circle, and there he considers the divine art, that is, the order given to created things, upon which God ever looks: so much does He love it. And the author tells the reader to consider in the zodiac how it is divided into two branches, of which branches one has six signs and likewise the other, and how the circle bears the planets, that is, beneath it the planets move in order to satisfy the world. On which account it must be noted that the sphere is divided into five equal parts; of which three, according to some, are habitable, namely that which [extends] on the meridional circle up to the tropic of Cancer, and that which is beneath the equinoctial circle, and that region which is between the meridional circle and the tropic of Capricorn. Some say that only two quarters, or regions, are habitable, because they say that the region beneath the equinoctial circle is not habitable. Concerning these opinions there is no need to trouble at present. Rather, it must be seen how it is necessary that the sun pass beneath the oblique zodiacal circle. For if the sun always stood at the meridian, those parts which are between the meridional circle and the tropic of Cancer could never bear fruit, because they would not have sufficient cold or heat for the generation of things, etc. Because the sun, which has to illumine the whole world and warm the parts where the generations of natural things take place, would not reach [them], and would always be too far distant from them. The same would have to be said of that part which is between the meridional circle and the tropic of Capricorn. And thus those parts would not have fitting cold: and thus a great part of heaven and of its power would be in vain; and the receptive potency here below would also be in vain. Now to the text.
 
@@ -164,9 +164,9 @@ The unity of nature, which in the Trinity of persons constitutes the divine esse
 
 From this it is understood why in the sun, the greatest symbol of the divine unity that we know in creation, the Poet placed as a garland the Doctors of the Church, each of them as it were a sun, and all united together a most marvelous sun, saying:
 
-I saw many living and conquering splendors\
-Make a center of us and of themselves a crown,\
-More sweet in voice than shining in appearance.
+> I saw many living and conquering splendors\
+> Make a center of us and of themselves a crown,\
+> More sweet in voice than shining in appearance.
 
 And he means to say that each of them was and is a reflection of the infinite idea of God in correspondence with the aptitudes received for the lofty speculations to which they rose in the field of knowledge, illumined by the light of divine revelation, and within the limits which it is not given to our reason to cross: which reflections, in what is essential, do not contradict one another, nay rather are in full harmony; and therefore, whether upon the credible made intelligible, according to the fine phrase of Saint Bonaventura, or upon what is intelligible by reason alone, they give us a marvelous unity, to which the highest flights of the intellect are not opposed; nay rather, from it the intellect receives light to rise higher and expand itself in the most transcendental speculations.
 
@@ -174,24 +174,24 @@ And this is easily understood by one who considers that truth is one, nor could 
 
 From this unity of true science proceeds another singular excellence of it, namely that its light is always even and most gentle, so that, while it illumines the intellect, it quiets the heart. And the Poet alludes to this property of it, saying that although the aforesaid spirits are so shining, their voice is even sweeter than their light is vivid; and with a most beautiful figure he compares their song to the harmony of the clock, which in the morning awakens the spouse of God to canticles of love.
 
-Then like a clock that calls us\
-In the hour when the spouse of God rises\
-To sing matins to her spouse that he may love her,\
-Wherein one part draws and urges the other,\
-Sounding tin tin with so sweet a note\
-That the well-disposed spirit swells with love;\
-So did I see the glorious wheel\
-Move, and render voice to voice, in measure\
-And in sweetness that cannot be known,\
-Save there where joy becomes eternal.
+> Then like a clock that calls us\
+> In the hour when the spouse of God rises\
+> To sing matins to her spouse that he may love her,\
+> Wherein one part draws and urges the other,\
+> Sounding tin tin with so sweet a note\
+> That the well-disposed spirit swells with love;\
+> So did I see the glorious wheel\
+> Move, and render voice to voice, in measure\
+> And in sweetness that cannot be known,\
+> Save there where joy becomes eternal.
 
 Finally, to show in what reverence he held this sublime unity of knowledge, having caused himself to be invited by Beatrice to thank the sun of the angels, who by His grace had raised him to so great a height, he continues:
 
-Heart of mortal was never so disposed\
-To devotion, and to surrender itself to God\
-With all its good will, so swiftly,\
-As at those words I became:\
-And so wholly was my love set upon Him,\
-That Beatrice was eclipsed in oblivion.
+> Heart of mortal was never so disposed\
+> To devotion, and to surrender itself to God\
+> With all its good will, so swiftly,\
+> As at those words I became:\
+> And so wholly was my love set upon Him,\
+> That Beatrice was eclipsed in oblivion.
 
 Nor is Beatrice offended by this eclipse of herself; on the contrary, she sweetly smiles thereat, because he has reached the point for which his intellect had so long sighed; and he, happy in that contemplation and absorbed therein, nevertheless does not lose all feeling of Beatrice: and this signifies that the efforts made here below by us to attain true science and to diffuse it will have their reward also in heaven. "He that shall do and teach (Jesus has said), he shall be called great in the kingdom of heaven." (Matt. 5:19).

@@ -26,51 +26,51 @@ talibus liberari. Demum ducam te per regnum illorum qui dolent in igne, et tamen
 
 EXPOSITIO LIBRI. — Ad expositionem libri accedendo, primo est sciendum, quod liber primaria divisione dividitur in prohemium et tractatum. Tractatus incipit in principio tertii capituli huius primi libri, scilicet Inferni, quod incipit vulgariter:
 
-Per me si va ne la città dolente;
+> Per me si va ne la città dolente;
 
 litteraliter vero incipit:
 
-Per me itur in civitatem dolentium.
+> Per me itur in civitatem dolentium.
 
 Adhuc, prima pars dividitur in duas. Quarum in prima ponuntur alique disposiciones ipsius auctoris. In secunda ponitur invocatio. Secunda pars incipit ibi, vulgariter:
 
-Lo giorno se ne andava
+> Lo giorno se ne andava
 
 in principio secundi capituli; litteraliter:
 
-Dies iam declinabat.
+> Dies iam declinabat.
 
 Adhuc prima pars, que est primum capitulum, quod incipit vulgariter:
 
-Nel mezo del camin de nostra vita;
+> Nel mezo del camin de nostra vita;
 
 litteraliter:
 
-In medio itineris vite nostre,
+> In medio itineris vite nostre,
 
 dividitur in quatuor partes principales. In prima ponit auctor suam visionem. In secunda ostendit, quomodo perveniens ad quemdam collem, super quem ascendere volebat, tres bestie contra ipsum venerunt ad impediendum iter suum, seu ascensum: ibi vulgariter:
 
-Ed eccho quasi al comenzare;
+> Ed eccho quasi al comenzare;
 
 litteraliter:
 
-Et ecce quasi in principio ascensus.
+> Et ecce quasi in principio ascensus.
 
 In tertia parte ostendit quomodo, dum erat in tali periculo, apparuit sibi unus incognitus, qui sibi auxilium prestitit: ibi vulgariter:
 
-Mentre che io ruinava in basso loco;
+> Mentre che io ruinava in basso loco;
 
 litteraliter:
 
-Dum sic ruinarem in ymum locum.
+> Dum sic ruinarem in ymum locum.
 
 In quarta parte ostenditur, quomodo Virgilius sibi consuluit, declarando sibi multa: ibi vulgariter:
 
-A te convene tenere altro viagio;
+> A te convene tenere altro viagio;
 
 litteraliter:
 
-Aliud iter te oportet tenere.
+> Aliud iter te oportet tenere.
 
 Ad intelligendum primam partem, notandum est, quod auctor consideravit tres species viatorum; scilicet peccantes et obstinatos in peccatis, et penitentes et virtuose operantes. De his fecit libros tres in hac Comedia: de primis fecit primum librum, scilicet Infernum: de secundis fecit secundum librum, scilicet Purgatorium: de tertiis fecit tertium, scilicet Paradisum.
 

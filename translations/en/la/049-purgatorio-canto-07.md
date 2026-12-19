@@ -16,17 +16,17 @@ In the seventh canto, namely in this one, which begins: *After the affectionate 
 
 In the second, which begins there:
 
-O glory of the Latins; O gloria di Latini,
+> O glory of the Latins; O gloria di Latini,
 
 the author sets forth the praise of Sordello, spoken concerning the eloquence of Virgil.
 
 In the third, which begins there:
 
-But if you know; Ma si tu sai,
+> But if you know; Ma si tu sai,
 
 the author describes in general the place where those worthy princes and lords are shown, who are here for the aforesaid reason. In the fourth, which begins there:
 
-Before the little sun; Prima che il poco sole,
+> Before the little sun; Prima che il poco sole,
 
 the author sets forth and names in particular some of them.
 

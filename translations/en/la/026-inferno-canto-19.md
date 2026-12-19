@@ -146,23 +146,23 @@ Since this is the canto in which Alighieri showed himself terribly indignant aga
 
 And therefore it is that, having given vent to the bitterness of his soul against what he deemed the faults of the pontiff whom above all others he roughly handled with words than which none were ever sterner, returning to himself, he recognizes and vindicates his legitimacy, which in that outburst he had seemed to deny, hurling thunderbolts against the ruffians who in Anagni had assaulted, imprisoned, struck him, given him gall to drink, and nailed him to the cross!
 
-I see the Fleur-de-lis enter Alagna,\
-And in HIS VICAR Christ made captive;\
-I see Him mocked a second time;\
-I see the vinegar and gall renewed,\
-And between living thieves Him slain.
+> I see the Fleur-de-lis enter Alagna,\
+> And in HIS VICAR Christ made captive;\
+> I see Him mocked a second time;\
+> I see the vinegar and gall renewed,\
+> And between living thieves Him slain.
 
 "An example to us (we shall conclude with the end of chapter XVI of the second volume of our *Romano Pontificato nella storia d'Italia*) not only of the profound respect that is owed to that supreme divine authority, but of how our glories and our country ought to be avenged from the outrages done to us by foreign peoples who would fain make us apostates. To us especially, sons of this glorious and beloved fatherland, those words of his are fitting:
 
 <!-- p. 250 (0304) -->
 <!-- first paragraph joined to p. [249] (0303) -->
 
-Be, Christians, more grave in moving,\
-Be not like a feather to every wind,\
-And think not that every water washes you;\
-You have the Old and the New Testament,\
-And the Shepherd of the Church who guides you;\
-Let this suffice you for your salvation."
+> Be, Christians, more grave in moving,\
+> Be not like a feather to every wind,\
+> And think not that every water washes you;\
+> You have the Old and the New Testament,\
+> And the Shepherd of the Church who guides you;\
+> Let this suffice you for your salvation."
 
 As for the history of that pontiff (setting fables aside), we repeat that today, through the studies made and the documents published, it is very different from what was current in the most turbulent times of Serravalle, and also afterward; and to take no account of this, as some do, is neither honesty, nor does it serve history and this dear Italy which we profess to love so much! Foreigners do not act thus with respect to the history of their own country!
 

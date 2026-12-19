@@ -14,19 +14,19 @@ In this fifth canto, which begins: *Already I had departed from those shades*, t
 
 *I had already departed from those shades*. *Io era già da quelle ombre partito*: this is the fifth canto of this *Purgatorio*, in which the author treats of the fourth species of negligence and sloth, of those who neglected and delayed repentance until death, being occupied in arms, and who were overtaken by death; whom nevertheless in death it repented of all their sins. And it is divided into four parts. In the first of which the author again touches somewhat upon the condition of those aforementioned [shades], continuing what has been said with what is to be said. In the second part, which begins there:
 
-And meanwhile across the mountain-side; Et intanto per la costa de traverso,
+> And meanwhile across the mountain-side; Et intanto per la costa de traverso,
 
 the author treats in general of this fourth species of the negligent, namely those who are confined in this place.
 
 In the third, which begins there:
 
-And one began; E uno incomenciò,
+> And one began; E uno incomenciò,
 
 the author treats in particular of certain noble modern spirits.
 
 In the fourth part, which begins there:
 
-Io dico vero,
+> Io dico vero,
 
 the author will treat of the power of demons concerning the impressions of the air.
 
@@ -144,12 +144,12 @@ The impetuous Archiano found my frozen body at its mouth, and drove it into the 
 
 The episode which the Poet places here concerning Buonconte da Montefeltro, who perished in the defeat that the Aretines suffered from those of Florence not far from Poppi, on the plain of Campaldino, on the morning of June 11, 1289—where Dante himself fought, and where, as Villani says, the two armies engaged in more orderly array than any battle had ever been joined in Italy—arrests our attention especially on account of the narrative inserted therein, telling how, once he had fallen among the crags of the Archiano, this stream, suddenly swollen by a torrential rain, swept his body away into the Arno.
 
-My frozen body, at the mouth,\
-The impetuous Archiano found; and thrust it\
-Into the Arno, and loosed upon my breast the cross\
-Which I made of myself when pain overcame me:\
-It rolled me along the banks and along the bed;\
-Then with its spoil it covered and girt me.
+> My frozen body, at the mouth,\
+> The impetuous Archiano found; and thrust it\
+> Into the Arno, and loosed upon my breast the cross\
+> Which I made of myself when pain overcame me:\
+> It rolled me along the banks and along the bed;\
+> Then with its spoil it covered and girt me.
 
 How is it that the Poet here shows us the spirit of Buonconte knowing what had happened to his body after having been separated from it in spirit, whereas throughout the rest of his Canticle he most rightly holds and teaches that souls passed into the other life can no longer of themselves know anything of what takes place in the present life, which is no longer theirs, since they have been translated into eternity? This is easily understood if we observe that whatever can or must happen here below eternally is there beyond; and that which for us here has already been, is, and was not: whence there will be no memory, properly so called, of what has already been here below, nor foresight or presentiment of what is yet to come. There will be vision, and nothing other than vision, of an eternal present, such as eternity precisely is. What then? We reply that the fact imagined by the Poet in Buonconte points to an opinion, not excluded by Scholasticism, namely, that between the soul and the body there remains a mysterious relation even after death has separated them, and that through this relation the soul knows in some measure what shall befall its companion, for good or for ill, until the last of days, and receives therefrom solace or pain: which relation and which knowledge will be impossible for it with respect to every other thing or event of this life, except through a special divine revelation. Hence the cult of the dead, so lively and sacred among all nations; hence our seeming ever to feel the souls present where the bodies rest which they once informed; hence the death of the righteous being called a sweet sleep of peace; hence the cruel wound that every outrage done to sepulchers opens in our hearts!
 

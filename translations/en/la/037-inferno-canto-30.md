@@ -20,13 +20,13 @@ Ma nè di Tebe furie; But never furies of the Thebans, the author treats of the 
 
 In the third, which begins there:
 
-Io vidi uno a guisa di liuto:
+> Io vidi uno a guisa di liuto:
 
 I saw one made, the punishment of those who falsified coin is set forth.
 
 In the fourth, which is placed there:
 
-E io a lui: Chi son; And I to him: Who are they?
+> E io a lui: Chi son; And I to him: Who are they?
 
 the punishment of those who falsified the alloy of gold is set forth, together with one good lesson.
 
@@ -162,17 +162,17 @@ Dreams! Behold one of the deepest psychological phenomena, whose understanding a
 
 Alighieri penetrated far more deeply into this phenomenon, perceiving in it a mystery that until him had escaped all the philosophers who had made a special study of it. And it is this: that when sleep is about to be overcome by its opposite, which is waking, as the spirit resumes all its original activity, at that moment it grasps in embryo the real that stands outside and compares it with the ideal that it has before it within, yet in such a confused perception mistaking the one for the other—which would not happen if both were not perceived by it. This contact of the real with the ideal at the moment when man is about to pass from sleep to waking, and the exchange that the spirit makes of them at that instant, is, we repeat, a phenomenon that no philosopher before Dante had noticed, and whose explanation remains nevertheless closed to our limited understanding. Here are the Poet's words:
 
-And as is he who dreams of his own harm,\
-Who, dreaming, desires to dream,\
-So that what is, as though it were not, he longs for;\
-Such I became, unable to speak,\
-For I intended to excuse myself, and excused\
-Myself all the while, and did not think I was doing it.
+> And as is he who dreams of his own harm,\
+> Who, dreaming, desires to dream,\
+> So that what is, as though it were not, he longs for;\
+> Such I became, unable to speak,\
+> For I intended to excuse myself, and excused\
+> Myself all the while, and did not think I was doing it.
 
 We recall having read in Plutarch, as a saying of Heraclitus, that man, when waking, turns to a common world, whereas in a dream he finds himself in a world of his own: and in this sense Democritus also said that the sun, that is, the day, unites intelligences; signifying that in a dream man works with imagination upon his own phantasms: a reality known only to him who dreams. Yet this is true only in part, inasmuch as the cited philosophers stopped solely at the relations that man has with what is outside himself, through the senses, omitting the intellectual ones, which are more interior to the spirit than those. However, since it is a law of creation that the intellect never operates without the concurrence of the senses, it happens all too often that the mind, in dreaming, moves only amid vanities; and hence the stern prohibition made by
 
 God, that any sort of faith be placed in dreams: "For thus says the Lord of hosts, the God of Israel: Let not your prophets who are in the midst of you, and your diviners, seduce you; and give no heed to your dreams which you dream (Jer. 29:8)." Yet how shall we then explain that more than once God made use of dreams to make supernatural revelations; such as were, in the New Testament alone—to pass over all the others in silence—that received by the Magi, after they had adored the newborn King of the universe in Bethlehem, not to pass again through Jerusalem on returning to their own country; and the other to Joseph, that he should save the Son of God and His Virgin mother from the fierce searches of Herod, sheltering them in Egypt? The answer is not difficult. Absolute master of nature, He who made it by creating it can at His pleasure employ the whole of it for the ends of His infinite wisdom. And in such a case dreams are no longer a product exclusively our own (to which dreams God sternly forbids us to give credence: "Give no heed to YOUR dreams, which you dream"), but are a human and divine work together: human, because dreaming is natural; divine, that which God for the ends of His wisdom reveals to us in the dream, and the command He lays upon us, leaving us no doubt that He is its author. How closely, moreover, dreaming is connected with such revelations, when it pleases God to make them thus, is easy to understand for anyone who notices the mysterious yet true relations by which the spirit is joined to the infinite act of God who creates and preserves; and to these Dante himself alludes, where he says that the soul at times
 
-In its visions is almost divine.
+> In its visions is almost divine.
 
 We have wished to pause upon this subject in order to point out that, in the same way as everything is bound together in nature—even those that would seem the most disparate, such as dreaming and waking, like two polarities of the spirit between which the present life alternates—so, once it has reached its goal, it will come to rest in an intermediate state between the two, in which it will take up what is positive in the one and in the other, with clear consciousness of the relations that in waking it had with nature, and likewise of those that inwardly it had with itself and with God: relations which the mind, upon reflection, discovers even in the present life with respect both to the former and to the latter; like a dawn, as a philosopher wrote, heralding the eternal divine sun, toward which the human spirit powerfully and unceasingly aspires, and in whose splendors it will at last find its fulfillment, its full felicity.

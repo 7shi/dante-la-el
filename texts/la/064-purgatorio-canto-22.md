@@ -30,19 +30,19 @@ In isto vicesimosecundo capitulo, quod incipit: *Iam erat angelus*, auctor prose
 
 In secunda, que incipit ibi:
 
-Or quando tu cantasti arma cruda; Or quando tu cantasti le crude armi,
+> Or quando tu cantasti arma cruda; Or quando tu cantasti le crude armi,
 
 Virgilius petit a Statio formam sue conversionis.
 
 In tertia, que incipit ibi:
 
-Tu igitur qui levasti michi cooperturam:
+> Tu igitur qui levasti michi cooperturam:
 
-Tu dunque che leva[sti] tal coperchio,
+> Tu dunque che leva[sti] tal coperchio,
 
 Statius petit a Virgilio de aliquibus poetis illustribus. In quarta, que incipit ibi:
 
-Tacebant iam ambo illi poete; Taceansi amendui già li poeti.
+> Tacebant iam ambo illi poete; Taceansi amendui già li poeti.
 
 tangitur purgatio et pena peccati gule, sive gulosorum. Primo tamen auctor continuat dicta dicendis. Iam angelus retro nos remanserat, angelus qui nos converterat ad sextum gyrum, idest circulum, et iam a facie mea unum ictum, unum P, sive signum de illis que sculpserat angelus cum cuspide ensis, abraserat; et illi qui habent ad iustitiam eorum desiderium, dixerant: Beati, in suis vocibus, consitio, sine aliqua re, idest nullam rem dicendo, hoc compleverunt.
 
@@ -568,12 +568,12 @@ Mel vel locuste fuerunt fercula et nutriverunt Baptistam, scilicet Sanctum Ioann
 
 Nel passare il Poeta dal quinto girone al sesto del suo Purgatorio, fa che gli avari e i prodighi, che già eransi purificati delle loro reità, o meglio gli Angioli per essi, gli ricordino la virtù della giustizia, nel cui possesso, al dire di Cristo, sta la vera pace del cuore.
 
-Già era l'angel dietro a noi rimaso,\
-L'angel che n'avea volti al sesto giro,\
-Avendomi dal viso un colpo raso;\
-E quei ch'hanno a giustizia lor disiro\
-Detto n'avean *Beati* in le sue voci\
-Con *sitio*, e senz'altro ciò forniro.
+> Già era l'angel dietro a noi rimaso,\
+> L'angel che n'avea volti al sesto giro,\
+> Avendomi dal viso un colpo raso;\
+> E quei ch'hanno a giustizia lor disiro\
+> Detto n'avean *Beati* in le sue voci\
+> Con *sitio*, e senz'altro ciò forniro.
 
 Certo, non poteva egli dimenticare nell'immortale sua Cantica questa principalissima delle virtù, che è base della società e della religione. E secondo che a noi pare, egli la riserbò a questo luogo, per essere i vizi dell'avarizia e della prodigalità quelli che più ce la fanno oltraggiare.
 

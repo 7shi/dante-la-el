@@ -22,17 +22,17 @@ In vicesimosecundo capitulo, quod incipit: *Oppressus stupore ad meam ducem*, au
 
 In secunda parte, que incipit ibi:
 
-Et ego ad eum: Affectus quem demonstras; Ed io a lui: L'affecto che dimostri,
+> Et ego ad eum: Affectus quem demonstras; Ed io a lui: L'affecto che dimostri,
 
 auctor movet dubium isti spiritui, qui respondet sibi. In tertia parte, que incipit ibi:
 
-Dulcis domina tunc retro me pinxit; La dolce donna di retro allor me pinse,
+> Dulcis domina tunc retro me pinxit; La dolce donna di retro allor me pinse,
 
 auctor ponit ascensum suum in octavam speram, idest in firmamentum, sive celum stellatum.
 
 In quarta parte, que incipit ibi:
 
-Tu es ita prope; Tu se' sì presso,
+> Tu es ita prope; Tu se' sì presso,
 
 ipse auctor de precepto Beatricis revolvit oculos versus terram, et intuitus est terram et omnia elementa, et omnes septem speras, per quas ascenderat.
 
@@ -562,4 +562,4 @@ Di cherubica luce uno splendore, qui canta e celebra Benedetto, creatore del Mon
 
 il monastero successe ad attuarlo in tutti gli ordini sociali. E ci par singolare e notevole, che il Poeta, prevenendo i tempi, facciasi chiamare dal Santo con l'appellazione di Frate. La grande missione religiosa e sociale di Benedetto fu questa: che mirando egli a portare fra gli uomini Il nome di Colui che in terra addusse La verità che tanto ci sublima, diboscava e riduceva a coltura le terre, e apriva scuole, dalle quali usciva una maravigliosa luce di sapienza; e così, senza predicarsi redentore di plebi, emancipatore di schiavi, nè sollevar tumultuose passioni con fantastiche idealità, alle quali nulla corrisponde, operava, quanto al suo tempo era consentito, una vera redenzione ed emancipazione, chiamando ed invitando e con l'esempio traendo efficacemente la gente al lavoro, solo mezzo di riscatto, pratico, giusto, efficace e glorioso. Che se a Dante, in distanza di non molti secoli, la figura del grande Archimandrita apparve come fonte di tutto quel bene che il Poeta vedeva nella società, non certo felicissima, dei suoi giorni, ma pure, in confronto di quella che aveva trovata il Santo, tanto più potente, ampia e civilmente perfezionata: a noi che, retrocedendo col pensiero in tanti secoli scorsi, possiamo raccogliere in sintetica unità il mirabile germogliamento di tanti frutti di arte, di scienza, d'incivilimento, da Cristo santificati, e fecondati dall'opera monastica sino al presente maravigliosissimo spandersi in sociale e cristiana beneficenza d'ogni maniera; a noi, dico, l'immagine del Santo deve risplendere anche più luminosa per l'aureola di tanta perfezione, sicchè gli sia ottimamente appropriato il nome di Margarita, la maggiore e più luculenta tra quante ne vide il Poeta ingemmate nel cielo di Saturno, e debba riguardarsi come una tra le più stupende apparizioni del mistico cielo della Chiesa, sotto cui compie il laborioso suo corso la civile società per conseguire, dopo il terreno, il suo fine immortale.
 
-Io stava come quei che'n sè ripreme La punta del disio, e non s'attenta Di dimandar, sì del troppo si teme; E la maggiore e la più luculenta Di quelle margarite innanzi fessi, Per far di sè la mia voglia contenta.
+> Io stava come quei che'n sè ripreme La punta del disio, e non s'attenta Di dimandar, sì del troppo si teme; E la maggiore e la più luculenta Di quelle margarite innanzi fessi, Per far di sè la mia voglia contenta.

@@ -16,25 +16,25 @@ In the fifth canto, which begins: *Thus we descended*, the author sets forth the
 
 In the second, which begins there:
 
-Ora s'incomenza le dolente note; Now begin the doleful notes,
+> Ora s'incomenza le dolente note; Now begin the doleful notes,
 
 the punishment of the lustful is set forth in general.
 
 In the third, which begins there:
 
-La prima de cuye tu voie, The first of those of whom you wish to know news,
+> La prima de cuye tu voie, The first of those of whom you wish to know news,
 
 express mention is made of the ancient spirits.
 
 In the fourth, which begins there:
 
-E poi che io ebbi il mio dottore, ec.; After I had heard my teacher,
+> E poi che io ebbi il mio dottore, ec.; After I had heard my teacher,
 
 two modern spirits are treated of.
 
 In the fifth, which begins there:
 
-Poi me revolsi a lui; Afterward I turned to him,
+> Poi me revolsi a lui; Afterward I turned to him,
 
 he asks a question of those two modern spirits. Having divided the canto, it must be noted that just as lustful and enamored men, given over to the vice of lust, are never at rest, but are always in continual motion, are always tormented—now they are in one place, now in another, now they sing, now they weep, now they laugh, now they sigh, now they look out at windows, now they go to fairs to see their mistress, now to churches, now to pardons [indulgences], now to weddings, now to jousts, and thus they never rest—so the author feigns that here, in this second circle of Hell, the air trembles, there is a violent wind, which transports the spirits through the shadowy, murky, and dark air, just as in this world too the enamored are blind, nor do they see the light with their intellect, they do not discern honor from shame, the profitable from the harmful, nor do they believe those who counsel and correct them, because of the love in which they are submerged—which love is feigned by the poets to be blind—which spirits without end are thus harassed by that wind, without hope of any diminution of such punishment. These things having been said, [let us proceed] to the exposition of the first part.
 
@@ -238,8 +238,8 @@ It must be noted here that this actually happened to Dante once. Dante, seized w
 
 A terrible figure is Minos, who, lord of the second circle of Hell, there horribly snarls, and before whom the soul, to whose lot the place of eternal sorrow unhappily falls, stripped of its mortal veil, is forced to confess itself wholly; after which, seeing the place that befits it,
 
-He girds himself with his tail as many times\
-As the grades down which he wills that it be sent.
+> He girds himself with his tail as many times\
+> As the grades down which he wills that it be sent.
 
 In this inexorable judge of the ill-born souls, whose figure strikes terror, the Poet without doubt willed allegorically to figure the conscience which each of those souls—loosed, through separation from the body, from sensible relations with the present universe, and wholly centered in itself and in the intellectual objects of its own thought—will have of its moral being, there suddenly seeing clearly what previously distractions, and affection led astray and weakened amid the multiplicity of sensible things, prevented it from seeing while it remained in the present life: namely, its interior state, the sum of the merits and demerits acquired, and the new condition into which it enters and in which it will endure eternally: whence that gnawing worm which, according to Christ's word, will never die, and which will eternally repeat that which will indeed be the eternal torment of that unhappy soul.
 

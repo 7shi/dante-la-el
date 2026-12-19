@@ -534,21 +534,21 @@ Una solenne lezione dà qui il Poeta a chi non volendo riconoscere la limitatezz
 
 Figurando egli di voler conoscere dalla sua guida, come gli aerei corpi di cui eran là gli spiriti rivestiti, non facessero ombra, e ad un tempo soffrissero tormenti, e caldi e geli, ne riceve questa risposta:
 
-... se innanzi a me nulla s'adombra\
-Non ti maravigliar, più che de'cieli,\
-Che l'uno all'altro raggio non ingombra.\
-A sofferir tormenti, e caldi e gieli\
-Simili corpi la virtù dispone,\
-Che, come fa, non vuol ch'a noi si sveli.\
-Matto è chi spera che nostra ragione\
-Possa trascorrer la'nfinita via.\
-Che tiene una Sustanzia in tre Persone.\
-State contenti, umana gente, al *quia*:\
-Chè, se potuto aveste veder tutto,\
-Mestier non era partorir Maria;\
-E disiar vedeste senza frutto\
-Tai, che sarebbe lor desio quetato,\
-Ch'eternamente è dato lor per lutto.
+> ... se innanzi a me nulla s'adombra\
+> Non ti maravigliar, più che de'cieli,\
+> Che l'uno all'altro raggio non ingombra.\
+> A sofferir tormenti, e caldi e gieli\
+> Simili corpi la virtù dispone,\
+> Che, come fa, non vuol ch'a noi si sveli.\
+> Matto è chi spera che nostra ragione\
+> Possa trascorrer la'nfinita via.\
+> Che tiene una Sustanzia in tre Persone.\
+> State contenti, umana gente, al *quia*:\
+> Chè, se potuto aveste veder tutto,\
+> Mestier non era partorir Maria;\
+> E disiar vedeste senza frutto\
+> Tai, che sarebbe lor desio quetato,\
+> Ch'eternamente è dato lor per lutto.
 
 « Stupenda lezione sopra un punto (dice un recente Commentatore) che spinge tanti nell'eretica pravità per l'intemperanza di voler saper troppo!» (LUBIN, *Commedia* ecc. *esposta e commentata*, part. II, cap. XIX). Ci siamo oggi straordinariamente in noi stessi inorgogliti per i larghi progressi fatti, in special modo nelle naturali scienze! Eppure, a che si riducono essi cotesti progressi, da levarcene in tanto orgoglio contro chi n'ebbe creato la possibilità e ci dette la virtù di raggiungerli? « Noi, per esempio (cito le parole di un vasto e profondo intelletto cattolico), quando la sera miriamo questa volta azzurra del cielo scintillante, il cuore si rasserena, e si fa più agile e sente nuovi amori e si sente più accompagnato; ma l'intelletto rimane smarrito e non intende il perchè di quegli splendori, e di que' movimenti, e di quelle assemblee che fanno tra loro, e di que' cenni che pare si mandino l'un all'altro, o a noi che non l'intendiamo. Che se l'intelletto ha qualche notizia di astronomia, e si sveglia e comincia a pensare la grandezza enorme di que' mucchi di materia ardente che ci paiono un punto, e l'enorme distanza degli uni dagli altri, e la loro fuga infaticabile, e la forza che li raggiunge in ogni momento a qualunque lontananza, e li costringe a ritornare in sentiero; finisce quello stupore, e principia un altro, ch'è segno d'ignoranza tuttavia, e ci domandiamo: Perchè tanti ammassi di tanta materia? perchè tanti incendii? perchè tante corse? perchè tanti intervalli? a che fine? a chi servono? Se mediante il calcolo impariamo a numerare quanti passi a punto hanno fatto finora le stelle, e quanti ne faranno in avvenire, e in quanti minuti di tempo, e per qual direzione; e se anche mediante la luce spettrale impariamo a pesare in che proporzione si trovi in ciascuna di loro l'idrogeno mescolato col ferro o con l'oro o la selce o altro corpo; ma non sappiamo la loro destinazione morale e il rapporto che hanno con le creature capaci del bene e del male; è ammirabile senza dubbio la nostra scienza, ma dimezzata, esteriore, scompagnata, insufficiente. » (FORNARI, *Vita di Gesù Cristo*, tom. II).
 

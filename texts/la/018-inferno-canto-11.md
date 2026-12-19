@@ -32,19 +32,19 @@ in decem circulectos, qui vocantur decem Malibolgie. Fides vero duplata, que rum
 
 In secunda, que incipit ibi:
 
-Figliuolo mio; Fili mi, intra illa saxa,
+> Figliuolo mio; Fili mi, intra illa saxa,
 
 auctor facit generalem distinctionem omnium circulorum Inferni, ostendendo quomodo in quolibet ponitur aliquod vitium.
 
 In tertia, que incipit ibi:
 
-E io maiestro; Et ego magister,
+> E io maiestro; Et ego magister,
 
 satis clare movet auctor unam questionem Virgilio circa predictam materiam.
 
 In quarta, que incipit ibi:
 
-Anchora un poco; Adhuc unum modicum,
+> Anchora un poco; Adhuc unum modicum,
 
 tangit unum aliud dubium circa eamdem materiam ipsi Virgilio.
 

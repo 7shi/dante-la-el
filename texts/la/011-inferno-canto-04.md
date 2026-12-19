@@ -30,31 +30,31 @@ In quarto capitulo, quod incipit: *Rupit michi altum sompnum in capite*, auctor 
 
 In secunda, que incipit ibi:
 
-Quivi segondo ch'io per ascultare; Hic secundum quod ego propter auscultare,
+> Quivi segondo ch'io per ascultare; Hic secundum quod ego propter auscultare,
 
 describitur pena illorum, qui sunt in isto circulo, in generali.
 
 In tertia, que incipit ibi:
 
-Dimmi, maiestro, dimmi, signore; Dic michi, magister, dic michi, domine,
+> Dimmi, maiestro, dimmi, signore; Dic michi, magister, dic michi, domine,
 
 facit auctor unam petitionem a Virgilio circa predictam materiam.
 
 In quarta, que incipit ibi:
 
-No[n] lasciavam l'andar, perch'ei dicesse; Non dimictebamus iter, licet loqueretur,
+> No[n] lasciavam l'andar, perch'ei dicesse; Non dimictebamus iter, licet loqueretur,
 
 vadit ad locum et habitaculum poetarum.
 
 In quinta, que incipit ibi:
 
-Cusi andando in fina a la lumera; Sic eundo usque ad lumeriam,
+> Cusi andando in fina a la lumera; Sic eundo usque ad lumeriam,
 
 describitur hospitium sapientie, in quod intravit cum aliis sapientibus.
 
 In sexta et ultima, que incipit ibi:
 
-Poi che'nalzai un poco piò; Postquam elevavi aliquantulum plus cilia,
+> Poi che'nalzai un poco piò; Postquam elevavi aliquantulum plus cilia,
 
 ponit auctor philosophos magnos, etc.
 
@@ -640,17 +640,17 @@ A noi parve sempre, che non a caso l'Alighieri, in questo quarto canto dell'Infe
 
 Entrato, di fatti, il Poeta
 
-Nel primo cerchio che l'abisso cinge,
+> Nel primo cerchio che l'abisso cinge,
 
 dove,
 
-. . . . . secondo che per ascoltare,\
-Non avea pianto, ma' che di sospiri,\
-Che l'aura eterna facevan tremare;
+> . . . . . secondo che per ascoltare,\
+> Non avea pianto, ma' che di sospiri,\
+> Che l'aura eterna facevan tremare;
 
 impara dal suo maestro chi siano gli spiriti ivi confinati; gli spiriti che, vissuti innanzi alla venuta di Cristo, sventuratamente non ebbero il battesimo; quel battesimo (si fa dire da Virgilio),
 
-Che è porta della fede che tu credi.
+> Che è porta della fede che tu credi.
 
 Non a caso, ripetiamo, l'Alighieri è così sollecito di mostrare quali sian le sue credenze, e l'integrezza con cui le professava; da che, pur troppo, fosse a que' dì in Firenze una setta d'increduli, tra'quali Farinata degli Uberti e Cavalcante Cavalcanti, i quali avevano aderito al materialismo e all'ateismo; compagnia, che lo spaventava, e la cui sorte finale gli metteva ribrezzo ed orrore.
 
@@ -658,8 +658,8 @@ La sua fede, dunque, fu quella in cui si entra per il battesimo, vale a dire per
 
 Inaugurava Gesù Cristo la sua divina missione, aprendo appunto questa porta con ricevere egli stesso il battesimo, che instituiva per noi; atto onde confermava la sua consacrazione a sacerdote eterno dell'umanità, che egli era venuto a redimere. Quella solenne cerimonia, là in riva al Giordano, ne fu la manifestazione e la festa. Difatti, siccome una festa, cioè una comunicazione col mondo superiore, descrissero quel prodigio i quattro Evangelisti. Mentre Gesù usciva dall'acqua, si apriva il cielo, e ne scendeva lo Spirito Santo, come in forma visibile d'una colomba, che si fermava sopra di lui; e si udì una voce che disse: Questo è il mio figliuolo diletto, nel quale mi compiaccio. Fu questa una sensibile apparizione, in cui e per cui si manifestò agli intelletti l'interiore vita di Dio, cioè la Trinità: il Padre, che consacra; il Figliuolo, che è consacrato; lo Spirito Santo, che è sostanza e frutto della consacrazione. Quell'aprirsi agli occhi del corpo il seno del cielo visibile, fu un segno dell'aprirsi agli intelletti il seno di Dio, l'interna generazione, la vita divina interiore, che è la Trinità. La Trinità è vita, è generazione, è l'atto interno ed eterno, ed eternamente nuovo, pel quale e nel quale sussistono il Padre, il Figliuolo e il loro Amore, e son tutti e tre un Dio solo. In quel momento venne fatta all'umanità questa rivelazione esplicita; rivelazione, che, per il battesimo, viene a ciascun di noi ripetuta, ed è per ciascun di noi, e per tutti, la porta della fede, della teologia, della grande e vera scienza, la quale comincia da Dio e in Dio ha il suo compimento. L'Alighieri, con quelle parole
 
-. . . . . Non ebber battesmo,\
-Che è porta della fede che tu credi,
+> . . . . . Non ebber battesmo,\
+> Che è porta della fede che tu credi,
 
 formolava l'immensa dottrina teologica, che nel battesimo ha il suo fondamento, e su cui poggia ogni altro sapere.
 

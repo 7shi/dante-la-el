@@ -30,13 +30,13 @@ hoc est quartum capitulum huius Purgatorii, quod dividitur in quatuor partes. In
 
 Et ego non perpenderam; Et io non m'era accorto, tractat de via et de loco, unde oportebat eos transire. In tertia parte, que incipit ibi:
 
-Oculos prius direxi:
+> Oculos prius direxi:
 
 Gli occhi prima drizzai, describit dispositionem celi, quomodo erat in isto emispirio inferiori astrologice.
 
 In quarta parte, que incipit ibi:
 
-Sed si tibi placet, libenter scirem:
+> Sed si tibi placet, libenter scirem:
 
 Ma se te piace, volentier saperei, auctor tractat de una anima moderna.
 
@@ -518,18 +518,18 @@ Et iam poeta ante me ascendebat, dicendo: Venias ammodo, videas quod ego tango m
 
 Più che splendore di stile e magistero di verso, ammira il Tommaseo in questo canto le difficoltà tentate dal Poeta, e, a parer suo, superate, di esprimer bene e poeticamente cose difficili; tra l'altre, quella esposta qui incidentalmente, ma che fa testo all'intero Poema, cioè dell'unità sostanziale dell'anima umana. In verità, le prime quattro terzine contengono tanta luce su questo tema, quanta non ne darebbe un lungo trattato, appositamente scritto.
 
-Quando, per dilettanze ovver per doglie,\
-Che alcuna virtù nostra comprenda,\
-L'anima bene ad essa si raccoglie;\
-Par ch'a nulla potenzia più intenda:\
-E questo è contra quello error, che crede\
-Ch'un'anima sopr'altra in noi s'accenda.\
-E però, quando s'ode cosa o vede\
-Che tenga forte a sè l'anima volta,\
-Vassene'l tempo, e l'uom non se n'avvede:\
-Ch'altra potenzia è quella che ascolta,\
-Ed altra è quella ch'ha l'anima intera;\
-Questa è quasi legata, e quella è sciolta.
+> Quando, per dilettanze ovver per doglie,\
+> Che alcuna virtù nostra comprenda,\
+> L'anima bene ad essa si raccoglie;\
+> Par ch'a nulla potenzia più intenda:\
+> E questo è contra quello error, che crede\
+> Ch'un'anima sopr'altra in noi s'accenda.\
+> E però, quando s'ode cosa o vede\
+> Che tenga forte a sè l'anima volta,\
+> Vassene'l tempo, e l'uom non se n'avvede:\
+> Ch'altra potenzia è quella che ascolta,\
+> Ed altra è quella ch'ha l'anima intera;\
+> Questa è quasi legata, e quella è sciolta.
 
 Volgare errore, e ristrettezza d'intelletto, è confondere quel che in sè è distinto, o quel che è distinto separare; nell'uno e nell'altro caso distruggendo l'armonia, senza di cui ogni possibilità di scienza, di bellezza, di razionalità, di pensieri si dilegua. E diciamo che è error volgare, non già nel senso che sia esso comune, ripugnandovi in ciascun di noi la naturale coscienza, prima e nativa fonte di verità; ma nel senso di scienza superficiale, che non penetra nell'intimo delle cose. Sono, senza dubbio, nell'uomo potenze varie ed opposte, come l'intelletto, il senso, la vita; ma se voi vi avvisate di dare a ciascuna di esse un soggetto diverso, senza ridurle all'unico principio sostanziale, in cui sian tutte contenute virtualmente (virtualmente, cioè germinalmente ed attuosamente, e per naturale risultanza della sua natura, non già per trasmutazione, che ne avvenga; poichè il principio non è di tempo ad esse potenze anteriore), che cosa avete fatto voi dell'uomo? No, non è che nella dottrina scolastica, comecchè variamente, secondo le varie scuole, spiegata, che l'uomo rimane compendio e cima della creazione, e l'anima umana, come diceva Pitagora, un'armonia intimissima e radicale di tutte le forze dell'universo, che in lei si unificano senza confondersi, si distinguono senza spartirsi, quasi come nella mente giudicante si accolgono simultaneamente opposte cose, e come Dio (diciamo analogamente) è termine d'infinite relazioni, cioè della triplice relazione, che ha in sè stesso, mentre è infinita unità.
 

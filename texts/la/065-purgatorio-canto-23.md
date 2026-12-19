@@ -30,19 +30,19 @@ In isto vicesimotertio capitulo, quod incipit: *Dum oculos per frondes*, etc., a
 
 In secunda parte, que incipit ibi:
 
-Iam eram ad mirandum; Già era in admirar,
+> Iam eram ad mirandum; Già era in admirar,
 
 auctor introducit unum spiritum in speciali involutum valde in vitio gule.
 
 In tertia parte, que incipit ibi:
 
-De! frater, nunc fac quod plus non; De! frate, or fa',
+> De! frater, nunc fac quod plus non; De! frate, or fa',
 
 movet questionem isti spiritui.
 
 In quarta, que incipit ibi:
 
-Et ego: Foresis, ab illo die; E io a lui: Forese, da quel dì,
+> Et ego: Foresis, ab illo die; E io a lui: Forese, da quel dì,
 
 auctor pandit et manifestat se et duces suos, scilicet Virgilium et Statium.
 
@@ -516,7 +516,7 @@ Virgilius est iste, qui michi sic dicit. Et digito eum ostendi. Et illa alia est
 
 Due cose specialmente ci hanno sempre fermato in questo canto: la pietà, con cui Dante ci fa sapere di aver pianto l'amico suo Forese quando fu morto, e che ora sente non meno viva verso di lui; e la cara figura di Nella, così buona, così pietosa, e così fedele all'amore del suo sposo diletto pur dopo di averlo perduto, che non solamente non ne smesse mai l'amoroso pensiero, ma con preghiere continue e caldi sospiri lo ha avvicinato al cielo. Il Poeta, avvenutosi nell'amico suo, tutto contraffatto dalle pene che soffriva, e da lui pregato che non lo abborrisse per quella contraffazione, tutto commosso gli risponde:
 
-La faccia tua, ch'io lagrimai già morta, Mi dà di pianger mo non minor doglia.
+> La faccia tua, ch'io lagrimai già morta, Mi dà di pianger mo non minor doglia.
 
 Ecco pe' credenti la perennità degli affetti, che, cominciando su questa terra, non si rompono per la morte, nè se ne arresta la vicendevole communicazione, anzi in quella separazione momentanea si rafforzano maggiormente: negli uni per la fede e la pietà che a'già dipartiti li fa compassionevoli; in questi per il puro amore, come lo chiama Caterina da Genova, di cui già divampano nel Purgatorio, rapidamente avanzando verso il bene sommo, dove sta il compimento della nostra vita, e dove pertanto un dì tutti ci raggiungeremo in un amplesso ineffabile, fatti, spirito e corpo, una immensa società celeste. Cara dottrina, per la quale quelli che già son di là, ricevono il suffragio del nostro amore, e se ne allevia e accorcia la prova, e che a noi che tuttavia restiamo, è d'immenso conforto per le benedizioni che ci attira e la sicurezza che ci dà di rivederci tutti nel cielo.
 
@@ -526,9 +526,9 @@ La Nella poi, a Dio sì cara e sì diletta, per aver Con suoi prieghi devoti e c
 
 Questo canto del Poeta, appunto per tali pensieri che racchiude, ci parve sempre soprammodo bello e commoventissimo: ed egli stesso accenna di aver sentito diletto della materia che vi trattò, dicendo:
 
-Io volsi 'l viso e 'l passo non men tosto Appresso ai savi, che parlavan sie, Che l'andar mi facean di nullo costo.
+> Io volsi 'l viso e 'l passo non men tosto Appresso ai savi, che parlavan sie, Che l'andar mi facean di nullo costo.
 
-Ed ecco piangere e cantar s'udie:
+> Ed ecco piangere e cantar s'udie:
 
 *Labia mea Domine*, per modo Tal, che diletto e doglia parturie.
 

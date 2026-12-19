@@ -536,31 +536,31 @@ Ibi, scilicet inter Sarracenos, fui ego ab illa gente turpi, scilicet Sarracenor
 
 « Questo canto ed il seguente (scriveva il Tommaseo) sono insieme genealogia domestica e civile epopea. L'uomo ed il cittadino, la famiglia ed il secolo, vi stanno dipinti. » E nota la bella armonia che, per la natura dell'argomento, fa qui la semplicità dello stile con la severità solita del Poeta, profondamente commosso al ricordo dei be'tempi della non peranco corrotta sua Firenze. Nè chi legga questo canto, può non avvertire l'importanza speciale, che il Poeta ravvisava nella donna così nella vita domestica come nella civile. In parecchie terzine vi allude chiaramente.
 
-Fiorenza, dentro della cerchia antica,\
-Ond'ella toglie ancora e terza e nona,\
-Si stava in pace, sobria e pudica.\
-Non avea catenella, non corona,\
-Non donne contigiate, non cintura\
-Che fosse a veder più che la persona.\
-Non faceva, nascendo, ancor paura\
-La figlia al padre; chè 'l tempo e la dote\
-Non fuggian, quinci e quindi, la misura.\
-. . . . . . . . . . . . .\
-Bellincion Berti vid' io andar cinto\
-Di cuoio e d'osso, e venir dallo specchio\
-La donna sua senza 'l viso dipinto.\
-E vidi quel de' Nerli e quel del Vecchio\
-Esser contenti alla pelle scoverta,\
-E le sue donne al fuso e al pennecchio.\
-Oh fortunate! e ciascuna era certa\
-Della sua sepoltura; ed ancor nulla\
-Era, per Francia, nel letto deserta.\
-L'una veghiava a studio della culla,\
-E consolando usava l' idioma\
-Che pria li padri e le madri trastulla:\
-L'altra, traendo alla rocca la chioma,\
-Favoleggiava con la sua famiglia\
-De' Troiani, e di Fiesole, e di Roma.
+> Fiorenza, dentro della cerchia antica,\
+> Ond'ella toglie ancora e terza e nona,\
+> Si stava in pace, sobria e pudica.\
+> Non avea catenella, non corona,\
+> Non donne contigiate, non cintura\
+> Che fosse a veder più che la persona.\
+> Non faceva, nascendo, ancor paura\
+> La figlia al padre; chè 'l tempo e la dote\
+> Non fuggian, quinci e quindi, la misura.\
+> . . . . . . . . . . . . .\
+> Bellincion Berti vid' io andar cinto\
+> Di cuoio e d'osso, e venir dallo specchio\
+> La donna sua senza 'l viso dipinto.\
+> E vidi quel de' Nerli e quel del Vecchio\
+> Esser contenti alla pelle scoverta,\
+> E le sue donne al fuso e al pennecchio.\
+> Oh fortunate! e ciascuna era certa\
+> Della sua sepoltura; ed ancor nulla\
+> Era, per Francia, nel letto deserta.\
+> L'una veghiava a studio della culla,\
+> E consolando usava l' idioma\
+> Che pria li padri e le madri trastulla:\
+> L'altra, traendo alla rocca la chioma,\
+> Favoleggiava con la sua famiglia\
+> De' Troiani, e di Fiesole, e di Roma.
 
 Questa virtù dell'antica donna fiorentina, così amorosamente vagheggiata dal Poeta, e che era ed è la vera virtù della donna rifatta dal Cristianesimo, questa, e non altra, vorrebb'essere anch'oggi e sempre, pur tenuto conto del progressivo perfezionarsi della civile società, e questa avrebbero a promuovere, con sincera carità di patria, tutti coloro che possono come che sia contribuirvi, non già stoltamente deviarne con funeste utopie questa nobilissima e tanto importante creatura, in opposizione all'ordinamento divino. E in che si compendii questa parte che nella storia umana venne assegnata da Dio alla donna, non crediamo che si possa meglio tratteggiare del come fece in una sua breve, ma sugosissima, pubblicazione l'egregio amico nostro Professore Isidoro Del Lungo co'tratti seguenti, che ci onoriamo di riferire.
 

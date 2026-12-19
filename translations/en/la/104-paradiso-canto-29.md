@@ -14,19 +14,19 @@ In the twenty-ninth canto, which begins: *When both children of Latona*, the aut
 
 In the second part, which begins there:
 
-Nor would one come by counting; Nè se veneria numerando al vinti,
+> Nor would one come by counting; Nè se veneria numerando al vinti,
 
 the author treats thoroughly the ruin and fall of the angels, and removes certain doubts concerning the angelic nature.
 
 In the third part, which begins there:
 
-You do not go below along one path; Voi non andate giù per un sentiero,
+> You do not go below along one path; Voi non andate giù per un sentiero,
 
 the author inveighs against those who subordinate and pervert Sacred Scripture.
 
 In the fourth part, which begins there:
 
-But because we have digressed; Ma perchè siam disgressi,
+> But because we have digressed; Ma perchè siam disgressi,
 
 the author describes, as best he can, the number of the angels.
 
@@ -168,12 +168,12 @@ You see now the height and the bounty of the eternal Worth, that is, of God, sin
 
 The sublime contemplation of the intellectual order, which in shining becomes personalized, and the myriads of sparkling ardors in which eternal love opens itself and which mirror the entire universe, raise the Poet to the mysteries of grace, which, lovingly infused by God into the rational creature, is to it the principle of merit, nay rather establishes and fructifies its life; and up there in those heights he sees the nobility of preaching in its highest meaning, which is to manifest to the world of intelligences the moral order that ought to unite them in one same thought, which, centering itself in God and radiating from him, gathers them into a single family. Noble, to tell the truth, is always the ministry of the word, ordained to incarnate the truth, of which it becomes the representation, and opens its treasures to the intellect; and more or less it has dignity and importance, according to the various degrees in which the truth informs it, up to the highest and supreme degree, in which it is communicated to it in its supernatural entity, so that it is no longer a human word, but with human sound becomes a divine word. To attain to this ineffable height, besides receiving from God the vocation and the mandate for it, it is necessary that, in him who is chosen for so great an office, wisdom be converted into holiness, and that he imitate the good angels, modest in himself as
 
-. . . . . . . (*they*) were modest\
-In acknowledging themselves to be from the goodness\
-Which had made them ready for so much understanding.\
-Wherefore their visions were exalted\
-With illuminating grace and with their merit;\
-So that they have a full and steadfast will.
+> . . . . . . . (*they*) were modest\
+> In acknowledging themselves to be from the goodness\
+> Which had made them ready for so much understanding.\
+> Wherefore their visions were exalted\
+> With illuminating grace and with their merit;\
+> So that they have a full and steadfast will.
 
 Then only will his word be able to ring pure, powerful, and holy, and to mirror the ineffable truths of which it makes itself the sign and which infuse into it the force of conviction that it ought to possess. Alas, the love of appearance (and the whole universe is appearance and shadow, through which God, the supreme reality, manifests himself) drags us to make the subject of our words not the eternal truth, on which the moral order hinges and which raises us to infinite heights, but the empty conceptions of our intellect, which, separating itself from God, falls into nothingness; wherefore our speech, instead of nourishment of substantial life, turns out to be bladders full of wind, idle chatter, in short, as with sculptural word the immortal Poet expresses himself. Nor does it avail to help ourselves with swollen and high-sounding phrases, in a haughty attitude, upon a throne of clouds; rather, this is the most manifest sign of the nothingness that lies beneath. No, it is not greatness to isolate oneself, so that whoever sees and hears us asks who we are and what we mean to say: instead, it is greatness with the word so to chain minds and hearts to the things preached by us that they no longer know how to separate themselves from them. And this happens when the intellect is in the truth, in the fullness of the truth, and with the word manifests it to others; who of necessity must consent to it, nor can they resist it without doing violence to themselves. Then the word is power, which reaches to the very depth of the spirit and conquers it, and at the same time is the sweetness of paradise, because it is the revealer of all the light that is diffused from the truth. And it is a word wholly divine in the ministry that is entrusted to us in the Church of Jesus Christ.
 
@@ -181,8 +181,8 @@ Oh, if the preachers of themselves, rather than of Jesus Christ, would consider,
 
 When, in the holy ministry of Catholic preaching, the word makes one forget the speaker, his art, his human learning, and makes the audience forget itself and every other care, transporting it into the object that it proposes for holy meditation, then it is truly a divine word, and the divine, not the human, enraptures and transforms us; a word that, according to the scriptural phrase, stands and does not fail. It may well be assailed, derided, contradicted; but its triumph cannot fail: nineteen centuries of history stand as proof of it. All other words will also have some charm, and will bear fruit according as they portray more or less of the true, the beautiful, the good; yet always so limitedly that neither the intellect nor the heart can ever be satisfied with them. Of certain enthusiasms, moreover, all too human, no one can be ignorant that they are phosphorescences of a moment, and leave no trace. The Word of God alone stands, rules over spirits, traverses the centuries. O heralds of revealed truths, do not deceive yourselves: your triumph depends upon portraying that unique truth,
 
-. . . . . . . . . . which has made\
-For itself so many mirrors, in which it is broken,\
-Remaining one in itself, as before.
+> . . . . . . . . . . which has made\
+> For itself so many mirrors, in which it is broken,\
+> Remaining one in itself, as before.
 
 And if this mirroring is not in you, in vain do you labor to be regenerators of society, which stands in need of medicine and of health.

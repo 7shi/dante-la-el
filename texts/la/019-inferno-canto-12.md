@@ -46,17 +46,17 @@ In duodecimo capitulo, quod incipit: *Locus per quem descendere*, etc., auctor d
 
 In secunda, que ponitur ibi:
 
-Ma ficca [gli occhi] a valle; Sed fige inferius oculos,
+> Ma ficca [gli occhi] a valle; Sed fige inferius oculos,
 
 ponitur in generali pena horum violentorum.
 
 In tertia, que incipit ibi:
 
-Noi ci appressammo; Nos appropinquavimus,
+> Noi ci appressammo; Nos appropinquavimus,
 
 narrat auctor quomodo receptus fuit ab hiis qui erant ibi. In quarta, que ponitur ibi:
 
-Ora ci movemmo co' la scorta fida; Iam movimus nos, etc.,
+> Ora ci movemmo co' la scorta fida; Iam movimus nos, etc.,
 
 ponit aliquos violentos famosos. Primo describit auctor passum, per quem debebant descendere in istum circulum violentorum. Et si capitulum precedens fuit difficile, istud est magis.
 
@@ -550,21 +550,21 @@ Ma il profondo intelletto dell'Alighieri, nutrito di quella maravigliosa scienza
 
 Dante, pertanto, non che temer di abbassarsi credendo a que' prodigi accaduti nella morte di Cristo, si gloria di credervi, e li consacra in questo canto, mentre discende per un dirupato cammino nel settimo cerchio dell'Inferno.
 
-Così prendemmo via giù per lo scarco\
-Di quelle pietre, che spesso moviensi\
-Sotto i miei piedi per lo nuovo carco.\
-Io gia pensando, e quei disse: Tu pensi\
-Forse a questa rovina, che è guardata\
-Da quell'ira bestial ch'io ora spensi.\
-Or vo'che sappi che l'altra fiata\
-Ch'io discesi quaggiù nel basso Inferno,\
-Questa roccia non era ancor cascata.\
-Ma, certo, poco pria, se ben discerno,\
-Che venisse Colui che la gran preda\
-Levò a Dite del cerchio superno,\
-Da tutte parti l'alta valle feda\
-Tremò sì, che io pensai che l'universo\
-Sentisse amor, per lo quale è chi creda\
-Più volte il mondo in caos converso.
+> Così prendemmo via giù per lo scarco\
+> Di quelle pietre, che spesso moviensi\
+> Sotto i miei piedi per lo nuovo carco.\
+> Io gia pensando, e quei disse: Tu pensi\
+> Forse a questa rovina, che è guardata\
+> Da quell'ira bestial ch'io ora spensi.\
+> Or vo'che sappi che l'altra fiata\
+> Ch'io discesi quaggiù nel basso Inferno,\
+> Questa roccia non era ancor cascata.\
+> Ma, certo, poco pria, se ben discerno,\
+> Che venisse Colui che la gran preda\
+> Levò a Dite del cerchio superno,\
+> Da tutte parti l'alta valle feda\
+> Tremò sì, che io pensai che l'universo\
+> Sentisse amor, per lo quale è chi creda\
+> Più volte il mondo in caos converso.
 
 Nè tale arresto momentaneo dell'armonia del creato, fu soltanto nella parte materiale e visibile; esso ebbe corrispondenza nella parte sua più intima, che sono gli spiriti: in somma, nello spirar che fece Gesù, si arrestò per un istante la vita universale. Nè, in verità, altrimenti s'intenderebbe come il Centurione e i suoi soldati, appena spirato Gesù sul patibolo, scendessero dal monte atterriti, percotendosi il petto e dicendo: Veramente costui era l'uom giusto; era egli il figliuolo di Dio; essi che dovevano aver veduto chi sa quante morti violente e quante forme della morte, e chi sa quante altre volte la natura in iscompiglio. Ei dunque sentirono in fondo dell'anima un crollo misterioso; sentirono la momentanea interruzione del moto spirituale, come del materiale, dell'universo. E con ciò è tutt'altro che favola quel che si racconta di Dionigi Areopagita, che, cioè, al veder l'ecclissi che avvenne del Sole nell'istante, in cui il Figliuolo di Dio e di Maria spirò, gridasse: *Aut naturae auctor patitur, aut dissolvitur machina universi*. Era il necessario sentimento di un'anima, che alla profonda filosofia, a cui si era inspirata, univa un vivo sentimento della divinità e delle sue relazioni con l'universo. E questa fede e questa sapienza, checchè si faccia e si dica, dureranno finchè l'umanità resti viatrice su questa terra.

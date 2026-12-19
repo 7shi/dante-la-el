@@ -54,17 +54,17 @@ In isto secundo capitulo, quod incipit: *O vos qui estis in parvula barcha*, auc
 
 In secunda, que incipit ibi:
 
-Concreata et perpetua sitis; La concreata et perpetua sete,
+> Concreata et perpetua sitis; La concreata et perpetua sete,
 
 auctor ostendit quomodo intravit speram lune, et describit illam, scilicet lunam.
 
 In tertia, que incipit ibi:
 
-Sed dicatis michi, que sunt illa signa obscura; Ma ditemi, che son li segni scuri,
+> Sed dicatis michi, que sunt illa signa obscura; Ma ditemi, che son li segni scuri,
 
 auctor movet questionem de nubecula illa, sive macula, que est in luna, et arguit contra communem opinionem. In quarta parte, que incipit ibi:
 
-Or sicut ab ictibus; Or come ai colpi,
+> Or sicut ab ictibus; Or come ai colpi,
 
 auctor ponit causam huius macule, etc.
 
@@ -548,28 +548,28 @@ Ab ipsa venit, idest procedit, id quod de luce ad lucem apparet differens, idest
 
 In questo canto tocca il Poeta della maravigliosa unità dell'universo. Comincia dal cielo empireo, dove nella contemplazione di Dio i beati godono eterna pace e in cui sta
 
-. . . un corpo, nella cui virtute\
-L'esser di tutto suo contento giace;
+> . . . un corpo, nella cui virtute\
+> L'esser di tutto suo contento giace;
 
 cioè in cui sta il germe di tutto il visibile creato. Poi a mano a mano scende giù per gli altri cieli inferiori, tutti da quel primo dipendenti e mirabilmente tra loro connessi, e ne addita i parziali fini e i prodotti, a' quali vennero ordinati, unitamente a' beati motori, che Dio ne pose al governo, e dall'azione dei quali il moto e la virtù di essi cieli s'inizia, e ne restano così improntati,
 
-Come dal fabro l'arte del martello.
+> Come dal fabro l'arte del martello.
 
 Ma fin qui non è che l'idea comune dell'universo. Non egli, pertanto, vi si ferma il nostro Poeta; sì penetrando fino all'essenza del concetto di creazione, la compie aggiungendo:
 
-E il ciel, cui tanti lumi fanno bello,\
-Dalla mente profonda che lui volve\
-Prende l'image, e fassene suggello.
+> E il ciel, cui tanti lumi fanno bello,\
+> Dalla mente profonda che lui volve\
+> Prende l'image, e fassene suggello.
 
 È questo cielo il primo mobile, da cui tutti gli altri sono dipendenti.
 
 Ma a chi accenna egli con quella *mente profonda*? Forse all'angelica Intelligenza, da cui il detto cielo vien mosso e governato? Così tenne la comune de' commentatori; noi per contrario, col nostro Padre Lombardi, preceduto dal Landino e dal Vellutello (checchè n'abbia dipoi scritto in contrario il Parenti), teniamo che abbia accennato all'infinita mente divina. Senza dubbio « in questo luogo Dante (egli scriveva) ebbe in vista que'versi di Severino Boezio, che contengono la più sublime filosofia platonica:
 
-Tu triplicis mediam naturae cuncta moventem\
-Connectens animam per consona membra resolvis;\
-Quae cum secta duos motum glomeravit in orbes,\
-In semet reditura meat, mentemque profundam\
-Circuit, et simili convertit imagine coelum. »
+> Tu triplicis mediam naturae cuncta moventem\
+> Connectens animam per consona membra resolvis;\
+> Quae cum secta duos motum glomeravit in orbes,\
+> In semet reditura meat, mentemque profundam\
+> Circuit, et simili convertit imagine coelum. »
 
 Dice Dante: il moto e la virtù di ciascun cielo procede dalla sua intelligenza motrice, o angelica, come l'arte fabbrile procede dal fabbro. Ma il complesso de'cieli e degli astri, cioè l'universo, prende immagine dalla mente profonda che lo muove in giro, e se ne impronta. Questa mente profonda, secondo i Platonici, è l'anima del mondo. E dice *profonda*, perchè ha, per così dire, le sue radici in seno alla divinità. L'anima del mondo si risolve per le sue membra, o per i suoi organi, che sono i cieli, *per consona membra resolvis*, come l'anima nostra si risolve per le membra corporali conformate a diverse potenze. E così moltiplicandosi per le stelle, cioè riflettendosi e diffondendosi per i corpi celesti, *gira sè sopra sua unitate*: *In semet reditura meat*. Ma con più sana esposizione può dirsi che Dante, il quale suppone anche nel *Convivio* che le sostanze angeliche, o Intelligenze, muovano ciascun cielo, intenda poi che una suprema intelligenza motrice, che è Dio, ordini e diriga il movimento generale dell'universo, e chiami *mente profonda* questa sovrana intelligenza, di cui sono ministre le Intelligenze angeliche motrici de'corpi celesti. » In verità, quel mente profonda, *mentemque profundam*, noi non siam punto usi riferirlo agli angelici spiriti; il suono che dà e il significato che vi annettiamo, ci portano all'eterna ed infinita mente creatrice. Nè vale il dire che Dante volle con quella parola significare l'unità interna e nascosta dell'intelligenza angelica, che presiede al cielo memorato, quantunque la sua *immagine* venga ritratta e la sua *bontà* moltiplicata in quante stelle enumera; imperocchè ciò si potrebbe egualmente affermare di tutte le rimanenti Intelligenze che presiedono ai cieli inferiori, non esclusa la Terra. Nè ci muove di più l'avvertire che la qualificazione *profonda* è sostanzialmente diversa dalla *divina*. Verissimo; ma certo è egualmente che nell'usitato parlare troviamo spessissimo dato per partecipazione il *divino* agli angelici spiriti, e non mai il *profondo* quantunque facilmente diamo tale qualificazione all'intelletto umano, a dinotare la forza che esso deve possedere per toccare il fondo delle verità difficili, che gli rimangono oscure; dove agli angioli tutto è luce, e luce chiarissima ed infinita, nella quale ad intendere ciò che lor rivela non si richiede sforzo di sorta. E tanto più crediamo che questo sia stato il concetto di Dante, in quanto che, altissimo intelletto, largamente nutrito delle dottrine dell'Aquinate e del Serafico Dottore, non poteva fermarsi a quella superficiale e incompleta idea dell'universo. Le parole *universo, mondo, natura*, ci danno l'idea di cosa unica e singolare; nè ci è possibile pensarlo diversamente; idea che non può venire se non dall'essere questo universo un'immagine della sostanziale, unica, infinita ed esemplare idea organica, che Dio ne ha dall'eternità. E che l'universo, quanto dalla sua finitezza è consentito, vi corrisponda, le leggi per le quali è governato, e che a mano a mano si vengono scoprendo, ogni dì meglio ce ne fanno convinti. Indubitato è che i nostri sen-
 
@@ -577,7 +577,7 @@ Dice Dante: il moto e la virtù di ciascun cielo procede dalla sua intelligenza 
 
 timenti, co' quali apprendiamo la natura, non ci porgono altro che moltitudine di cose e non mai una cosa unica e singolare; e nondimeno è similmente un fatto che, usando noi la parola *universo, mondo, natura*, il concetto che vi corrisponde nella nostra mente è sempre un concetto di cosa singolare e individua. Come poi si effettui e si svolga questa estrinsecazione dell'unica ed infinita idea divina nel creato, e come questo a perfezione vi corrisponda e la rappresenti, ottimamente avverte il Poeta che noi non l'intenderemo appieno, se non
 
-… in quell'essenzia, in che si vede\
-Come nostra natura e Dio s'unio.
+> … in quell'essenzia, in che si vede\
+> Come nostra natura e Dio s'unio.
 
 Accennando a questo argomento in altri due nostri lavori, (il *Breviloquium di Frate Gherardo da Prato*; Prato 1882; e *Della vera filosofia e delle dottrine del Serafico Dottore San Bonaventura*, Genova, 1874), facemmo notare l'importanza della Scuola Francescana per quello che ha portato di nuovo in questa parte della teologia, specialmente col far uscire dal creato quel profondo significato spirituale, che parecchi dei Padri avevano intraveduto. E vogliam dire che la creazione non è soltanto una manifestazione dell'infinita potenza, sapienza e bontà di Dio, uno specchio maraviglioso delle sue infinite ed increate perfezioni; ma è come una immagine riflessa e vivente della vita di lui; è per così dire, il suo libro, in cui da ogni parola escono torrenti di luce, che, avvolgendoti e spiritualizzandoti, ti trasformano e ti portano nell'ineffabile e infinita vita divina, dove nel mistero dell'Unità e della Trinità intendi quello della creazione, che ha in esso la sua possibilità e ne è una maravigliosa imitazione. Questo singolar pregio della Scuola Francescana viene dall'aver essa a base di tutte le sue speculazioni l'amore. L'universo, anche superficialmente contemplato, narra, certo, le glorie di Dio; ma nella sopraddetta intelligenza spirituale addiventa un poema maraviglioso, che ci rapisce e c'india fin da questa terra.

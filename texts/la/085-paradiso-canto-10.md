@@ -28,19 +28,19 @@ In isto decimo capitulo, quod incipit: *Intuendo, seu respiciendo, in suum filiu
 
 In secunda parte, que incipit ibi:
 
-Minister maior nature; Lo ministro maior de la natura,
+> Minister maior nature; Lo ministro maior de la natura,
 
 auctor describit ascensum suum in speram solis.
 
 In tertia parte, que incipit ibi:
 
-Et Beatrix incepit: Regratiare; Et Beatrice commenzò: Rengratia,
+> Et Beatrix incepit: Regratiare; Et Beatrice commenzò: Rengratia,
 
 auctor edocetur a Beatrice, ut regratietur Deo, qui eum conduxerat ad speram solis.
 
 In quarta parte, que incipit ibi:
 
-Et intra unum sensi; Ed entro all'un sentii,
+> Et intra unum sensi; Ed entro all'un sentii,
 
 describitur unus spiritus singularis modernus, magne excellentie, qui indicat se et suos sotios in illa spera. Quantum ad primam partem auctor, ut possit pervenire ad materiam quam intendit, primo premictit dispositionem celi, quod de istis ternariis oportet habere bonam considerationem, quia in eis tangitur pulcherrima materia et subtilis theologia et bona astrologia. Dicit igitur auctor: Deus, qui est trinus et unus, per suam potentiam, sapientiam et amorem, dedit ordinem naturalibus rebus debitum et creaturis cunctis, per quem omnia conservantur, et sine eo nihil posset stare. Primus et ineffabilis valor; idest, prima persona in divinis, qui est fons et fontale principium omnis productionis, idest Pater omnipotens; valor, cui attribuitur immensa potentia, sicut attribuitur sapientia Filio et amor Spiritui Sancto; respiciendo in Filium suum, quem eternaliter producit gignitive, cum Amore, idest Spiritu Sancto, quem Pater et Filius producunt spirative, equaliter, omnem ordinem, qui comprehendi potest vel mente vel loco, produxit. Nemo posset illum ordinem clare intueri, sine participatione virtutis illius divine; vel sic, quod creature non possent diu durare nec stare sine participatione illius divinitatis. Nos videmus tot contraria, sicut sunt ignis, aqua, aier, terra, que simul conservantur; et hoc non posset esse, nisi esset aliquod primum principium, quod illa teneret et conservaret invicem. Et invitat auctor ex hiis auditorem ad contemplandum speras celestes et maxime circa zodiacum circulum. Pro quo notandum, quod nona spera movetur ab oriente in occidentem motu diurno: alie vero spere omnes moventur motu proprio ab occidente in orientem; motu vero raptus, quo rapit eas primum mobile, moventur etiam motu diurno. Sed in firmamento ponitur circulus zodiacus, in quo sunt duodecim signa; et ibi sunt duo motus, scilicet diurnus et motus proprius firmamenti. Nota quod circulus zodiacus stat in spera obliquus; et pars superior, in qua est Cancri signum, tendit versus polum Arthicum; pars inferior nobis, in qua est Capricornus, tendet versus polum Antarthicum. Declinat autem zodiacus a tropico Cancri usque
 
@@ -544,9 +544,9 @@ L'unità di natura, che nella Trinità delle persone costituisce l'essenza divin
 
 Da ciò s'intende perchè nel sole, il maggiore simbolo, che nel creato conosciamo dell'unità divina, il Poeta ponesse a ghirlanda i Dottori della Chiesa, ciascun d'essi quasi un sole, e tutti uniti insieme un sole maravigliosissimo, dicendo:
 
-Io vidi più fulgor vivi e vincenti\
-Far di noi centro e di sè far corona,\
-Più dolci in voce che in vista lucenti.
+> Io vidi più fulgor vivi e vincenti\
+> Far di noi centro e di sè far corona,\
+> Più dolci in voce che in vista lucenti.
 
 E vuol dire che ciascun d'essi fu ed è un riflesso dell'infinita idea di Dio in rispondenza delle attitudini ricevute per le alte specolazioni, alle quali s'innalzarono nel campo del sapere, illustrati dalla luce della rivelazione divina, e dentro i limiti che alla ragion nostra non è dato di valicare: i quali riflessi, nell'essenziale, non contraddicono l'uno all'altro, anzi pienamente si armonizzano; e pertanto, sia sopra il credibile, secondo la bella frase di San Bonaventura, fatto intelligibile, sia sopra l'intelligibile per sola ragione, ci danno una unità maravigliosa, a cui i più alti voli dell'intelletto non si oppongono; anzi questo ne riceve luce a maggiormente alzarsi e dilatarsi nelle più trascendentali specolazioni.
 
@@ -554,24 +554,24 @@ E ciò facilmente s'intende, chi consideri che unico è il vero, nè ve ne potre
 
 Da questa unità della scienza vera procede un altro singolar suo pregio, che, cioè, la luce sua è sempre equabile e soavissima, sì che, mentre illustra l'intelletto, quieta il cuore. Ed il Poeta accenna a questa sua proprietà, dicendo, che quantunque i sopraddetti spiriti siano cotanto lucenti, la loro voce è ancora più dolce di quel che il lume sia vivo; e con bellissima figura ne paragona il canto all'armonia dell'oriuolo, che sul mattino sveglia la sposa di Dio ai cantici dell'amore.
 
-Indi come orologio, che ne chiami\
-Nell'ora che la sposa di Dio surge\
-A mattinar lo sposo perchè l'ami,\
-Che l'una parte l'altra tira ed urge\
-Tin tin sonando con sì dolce nota\
-Che'l ben disposto spirto d'amor turge;\
-Così vid' io la gloriosa ruota\
-Muoversi, e render voce a voce, in tempra\
-Ed in dolcezza ch'esser non può nota,\
-Se non colà dove il gioir s'insempra.
+> Indi come orologio, che ne chiami\
+> Nell'ora che la sposa di Dio surge\
+> A mattinar lo sposo perchè l'ami,\
+> Che l'una parte l'altra tira ed urge\
+> Tin tin sonando con sì dolce nota\
+> Che'l ben disposto spirto d'amor turge;\
+> Così vid' io la gloriosa ruota\
+> Muoversi, e render voce a voce, in tempra\
+> Ed in dolcezza ch'esser non può nota,\
+> Se non colà dove il gioir s'insempra.
 
 Finalmente a mostrare in quale riverenza avesse egli questa sublime unità di sapere, fattosi invitar da Beatrice a ringraziare il sole degli angioli, che per sua grazia lo avesse levato a tanta altezza, prosegue:
 
-Cuor di mortal non fu mai sì digesto\
-A divozione, ed a rendersi a Dio\
-Con tutto il suo gradir, cotanto presto,\
-Come a quelle parole mi fec' io:\
-E sì tutto il mio amore in lui si mise,\
-Che Beatrice ecclissò nell'oblio.
+> Cuor di mortal non fu mai sì digesto\
+> A divozione, ed a rendersi a Dio\
+> Con tutto il suo gradir, cotanto presto,\
+> Come a quelle parole mi fec' io:\
+> E sì tutto il mio amore in lui si mise,\
+> Che Beatrice ecclissò nell'oblio.
 
 Nè Beatrice si offende di questo proprio ecclissamento, anzi dolcemente ne sorride, perchè egli ha toccato il punto, a cui l'intelletto suo aveva sì lungamente sospirato; ed egli, felice di quella contemplazione ed in essa assorbito, tuttavia non perde ogni sentimento di Beatrice: e significa che gli sforzi fatti quaggiù da noi per raggiungere la scienza vera e per diffonderla, avranno il loro compenso anche in cielo. « Qui fecerit et docuerit (ha detto Gesù), hic magnus vocabitur in regno coelorum. » (Matth. V, 19).

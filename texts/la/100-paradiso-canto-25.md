@@ -48,7 +48,7 @@ Ridendo tunc Beatrix dixit; Ridendo allora Beatrice disse, auctor ostendit quomo
 
 Interim quod ego dicebam; Mentre ch'io dicea, predictus spiritus facit unam aliam petitionem auctori. In quarta parte, que incipit ibi:
 
-Postmodum inter ipsas; Poscia tra esse,
+> Postmodum inter ipsas; Poscia tra esse,
 
 auctor introducit unum alium spiritum, qui debet examinare ipsum auctorem de tertia virtute theologica, scilicet de Caritate, qui est spiritus Sancti Ioannis Evangeliste. Primo igitur auctor, continuans dicta dicendis, ostendit quomodo circa finem capituli precedentis auctor finxit quod spiritus Sancti Petri amplexus est eum, laudando eum de optima responsione. Modo, volens de Spe tractare, premictit de una spe quam habebat, scilicet de redeundo ad patriam, de qua iniuste erat exclusus; et dicit hoc conditionaliter, quod si unquam eveniat casus, quod propter compilationem istius operis reducatur in patriam, ipse tunc coronabitur, idest laureabitur, corona laurea in loco illo ubi prius sumpsit fidem, ubi fuit baptizatus, scilicet in Sancto Ioanne, ubi est baptismus: que fides reddi[di]t ipsum gratum Deo, et perduxit eum usque ad gratiam divinam. Dicit igitur textus: Si (pro non, ut patuit ex eventu) unquam contingat, quod poema sacrum (istud opus est sacrum et sanctum, quia est de materia sacra, scilicet theologica: dicit etiam Tullius, quod poetam oportet habere intellectum divinum; quod procedit a celo), ad quod posuit manum celum et terra (celum in scientia divina, terra in scientia naturali et philosophica seculari, acquisita per industriam humanam: vel dicas, celum et terram, idest
 
@@ -490,10 +490,10 @@ Le virtù teologiche, in quant'all'abito che ne è la sostanza, ragione e teolog
 
 Che cosa è ella cotesta Speranza? Risponde il Poeta:
 
-Speme... è un attender certo\
-Della gloria futura, il qual produce\
-Grazia divina e precedente merto.\
-Da molte stelle mi vien questa luce:
+> Speme... è un attender certo\
+> Della gloria futura, il qual produce\
+> Grazia divina e precedente merto.\
+> Da molte stelle mi vien questa luce:
 
 e le numera tutte, dal sommo cantore del Cristo venturo, che fu David ne'suoi Salmi, fino all'Apostolo dell'amore, che nell'ultima cena posò sul petto di lui, e n'ebbe arcane rivelazioni di Paradiso.
 

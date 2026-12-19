@@ -550,15 +550,15 @@ Il Poeta, descritta nel canto precedente la pena, con cui trovò punito questo v
 
 Me n'andava, egli dice, tutto pensoso dietro al mio maestro,
 
-Quand'io udi': Venite, qui si varca,\
-Parlare in modo soave e benigno,\
-Qual non si sente in questa mortal marca.\
-Con l'ale aperte che parean di cigno,\
-Volseci in su colui che sì parlonne,\
-Tra i duo pareti del duro macigno.\
-Mosse le penne poi e ventilonne,\
-*Qui lugent* affermando esser beati,\
-Ch'avran di consolar l'anime donne.
+> Quand'io udi': Venite, qui si varca,\
+> Parlare in modo soave e benigno,\
+> Qual non si sente in questa mortal marca.\
+> Con l'ale aperte che parean di cigno,\
+> Volseci in su colui che sì parlonne,\
+> Tra i duo pareti del duro macigno.\
+> Mosse le penne poi e ventilonne,\
+> *Qui lugent* affermando esser beati,\
+> Ch'avran di consolar l'anime donne.
 
 *Beati qui lugent*. Pare strano: ma pur è così. Solo chi sa che la fatica, lo stento e il dolore, creati dall'uomo, e non da Dio, dovevano essere e furono, ne' disegni della sua sapienza infinita, soltanto un male relativo, e non assoluto, pena cioè ed espiazione del male assoluto, che ne fu cagione, e venne perdonato; solo, diciamo, chi conosce questa dottrina, portata al mondo da Cristo, può gustar quaggiù il conforto di una verace consolazione, e nobilmente rassegnarsi ai patimenti della presente vita, acquistando quella virile padronanza e signoria di sè, senza di cui non vi è che la stupidità o la disperazione. Allora soltanto l'uomo possiede davvero quell'eroismo, di cui il *si fractus illabatur orbis, impavidum ferient ruinae* (calcolata disperazione pagana) neppur fu una lontana ombra: allora soltanto possiede una virtù veramente divina, che lo fa a qualunque siasi terrena catastrofe, superiore: virtù che è merito, e vede e sa esserle preparata una splendida corona. Allora l'operare con tutte le forze nostre sino alla fine non pur non è pena, ma soddisfazione nobilissima, e la morte, se occorra, un trionfo. Allora l'uomo rappresenta veramente il suo Creatore su la terra. Autore e tipo di questo sublime eroismo fu l'uomo Dio, Gesù Cristo, egli che assunse in sè tutto l'umano dolore e lo fece divino!
 

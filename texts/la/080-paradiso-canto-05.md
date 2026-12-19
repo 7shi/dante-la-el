@@ -512,29 +512,29 @@ Sicut sol, qui se celat ipsemet propter nimiam lucem, quia non permictit se vide
 
 Della libertà rispetto al voto parla il Poeta in questo canto.
 
-Lo maggior don, che Dio per sua larghezza\
-Fesse creando, e alla sua bontate\
-Più conformato, e quel ch'ei più apprezza,\
-Fu della volontà la libertate,\
-Di che le creature intelligenti,\
-E tutte e sole, furo e son dotate.\
-Or ti parrà, se tu quinci argomenti\
-L'alto valor del voto, se è sì fatto,\
-Che Dio consenta quando tu consenti;\
-Chè, nel fermar tra Dio e l'uomo il patto,\
-Vittima fassi di questo tesoro,\
-Tal, qual io dico, e fassi col suo atto.
+> Lo maggior don, che Dio per sua larghezza\
+> Fesse creando, e alla sua bontate\
+> Più conformato, e quel ch'ei più apprezza,\
+> Fu della volontà la libertate,\
+> Di che le creature intelligenti,\
+> E tutte e sole, furo e son dotate.\
+> Or ti parrà, se tu quinci argomenti\
+> L'alto valor del voto, se è sì fatto,\
+> Che Dio consenta quando tu consenti;\
+> Chè, nel fermar tra Dio e l'uomo il patto,\
+> Vittima fassi di questo tesoro,\
+> Tal, qual io dico, e fassi col suo atto.
 
 Ma qual vittima è questa? A chi non sa levarsi oltre il senso, è vittima stolta e compassionevole; ma non, certo, a giudizio del Poeta, che ne discorre con tanta riverenza, perchè col profondissimo suo intelletto vide ed intese che, come da una legge assoluta, e però sostanzialmente ed essenzialmente distinta dallo spirito, derivasi il maggior dono che Dio per sua larghezza ci fece, cioè la libertà, così il voto, debitamente emesso e giurato, procede da una forza derivante da un principio similmente assoluto, che è la libertà: potenza, che ci rivela nello spirito la luce misteriosa dell'infinito, e ci fa pregustare quella che i pagani chiamarono cognazione divina. E davvero, contemplando questo sublime potere dello spirito umano, avendo vuoto l'animo di preoccupazioni, non possiamo non sentircene rapiti di maraviglia; imperocchè ne intendiamo la regale, anzi divina, nobiltà, che tanto lo avvicina al suo Fattore. Sì, certo, in quest'atto, egli si mostra ineffabilmente grande, sia nell'intendere, sia nel volere; vogliam dire, nell'esercizio di queste sue potenze, le quali non conoscono confini e per cui egli può dare una legge a sè medesimo: e ci pare la maggiore offesa che possa concepirsi dell'umana dignità, il volerne impugnare il diritto ed il valore; peggio poi, pretendere che sia una illecita e indegna limitazione del maggior dono che Dio ci ebbe fatto.
 
 La promessa, difatti, in generale, è attestazione di libertà; poichè se tutte le azioni nostre fossero necessitate, sarebbe assurdo il promettere, perchè si tratterebbe di cosa sopra e contro il nostro potere. Promettere significa aver coscienza di potere eseguire il promesso, e quindi attesta la libertà del promettente; ed anche ci mostra la singolare caratteristica dello spirito, il quale vive nell'evo, cioè nell'estemporaneo, benchè gli atti suoi guizzino, quasi lampi spessi e successivi, nel tenebroso fluire del tempo. La libertà da un lato, che gli dà il poter di fare e non fare, e l'estemporaneità dall'altro, che ne amplia l'azione al passato per le ricordanze, ed al futuro per le previsioni e le speranze, rende lo spirito capace di un atto complessivo, collegante in unità una serie di atti, a' quali esso è legge, legge morale, e quindi di libertà, di diritti e di doveri. È adunque il voto un atto essenzialmente, anzi supremamente, libero; tanto libero, che ogni circostanza, la quale detragga alla libertà spontaneissima di chi promette e al suo conoscimento, ne scema l'obbligazione, e, in certi limiti, può anche annullarla. Come dunque potrà dirsi impeditivo di libertà un atto, che liberamente stende l'efficacia sua nel futuro stesso, che tutti i suoi atti coordina insieme in possente unità, e li condensa in un atto supremo che ha quasi dell'infinito? Vero è che appunto per l'altezza divina del voto, e l'inviolabilità dell'obbligazione che ne risulta, esso richiede un magistero non privato, ma di autorità divina, che ne regoli l'esercizio, e ne interpreti con savio discernimento la portata e l'estensione. Quindi le savie parole del poeta.
 
-Siate, Cristiani, a muovervi più gravi;\
-Non siate come penna ad ogni vento,\
-E non crediate ch'ogni acqua vi lavi.\
-Avete 'l vecchio e'l nuovo Testamento,\
-E 'l Pastor della Chiesa che vi guida:\
-Questo vi basti a vostro salvamento;
+> Siate, Cristiani, a muovervi più gravi;\
+> Non siate come penna ad ogni vento,\
+> E non crediate ch'ogni acqua vi lavi.\
+> Avete 'l vecchio e'l nuovo Testamento,\
+> E 'l Pastor della Chiesa che vi guida:\
+> Questo vi basti a vostro salvamento;
 
 le quali, come spesso altri versi di grande profondità, per ciò stesso hanno tale ampiezza di significazione, che è un polisenso, possono adattarsi mirabilmente e con tutta verità a più altri casi diversi dal pensato qui dall'immortale Alighieri.
 

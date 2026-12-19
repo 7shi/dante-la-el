@@ -36,7 +36,7 @@ Et sapiens dux: Admodo video rethe; E 'l savio duca: Omai veggio la rethe, Virgi
 
 In quarta, que incipit ibi:
 
-Ego tamen subrisi; Io pure subrisi,
+> Ego tamen subrisi; Io pure subrisi,
 
 auctor manifestat Virgilium illi spiritui predicto. Primo tamen auctor continuat dicta dicendis. Nam in fine precedentis capituli [dixit], quod nunquam habuit voluntatem accensam ad sciendum aliquid, quantum habebat de sciendo quid esset ille terremotus. [Nunc] tangit auctor voluntatem sub nomine sitis naturalis. Summaliter vult dicere auctor, quod tria genabant eum; scilicet dubium predicte rei; secundo, via implicita; tertio, compaxio, qua compaxiebatur animabus, que hic purgantur. Nota, secundum Aristotilem in primo Methaphisice: omnes homines naturaliter scire desiderant. Ille appetitus vocatur hic ab auctore sitis naturalis, que insatiabilis philosophice, nisi apprehendat primum ens et ipsum clare speculetur. Theologice etiam, naturalis appetitus non potest satiari, nisi anima intellectiva humana clare videat Deum, quod non fit nisi mediante gratia divina, de qua dixit Christus mulieri Samaritane, quod daret sibi aquam, que omnino ipsam satiaret. Nota, quod, sicut habetur Ioannis decimo capitulo, semel Christus cum suis discipulis venit ad unam civitatem Samarie, que vocabatur tunc Siccar, nunc vero vocatur Nabulis; et extra civitatem erat unus puteus, supra
 
@@ -502,12 +502,12 @@ Et ipse surgit, supple [et] ait: Nunc potes comprehendere quantitatem amoris, qu
 
 # Nesso fra l'ordine di natura e il soprannaturale
 
-La sete natural, che mai non sazia\
-Se non con l'acqua onde la femminetta\
-Samaritana dimandò la grazia,\
-Mi travagliava; e pungeami la fretta,\
-Per la 'mpacciata via dietro al mio duca;\
-E condoleami alla giusta vendetta.
+> La sete natural, che mai non sazia\
+> Se non con l'acqua onde la femminetta\
+> Samaritana dimandò la grazia,\
+> Mi travagliava; e pungeami la fretta,\
+> Per la 'mpacciata via dietro al mio duca;\
+> E condoleami alla giusta vendetta.
 
 Queste due prime terzine del presente canto, accennano alla teorica della Scuola Francescana intorno al soprannaturale: ed è, che l'ordine di natura non deve riputarsi qualche cosa di così compiuto in sé, da trovare dentro i propri limiti una intera finalità, ma l'ha invece nel soprannaturale, a cui giunge per gratuito dono divino.
 
@@ -521,8 +521,8 @@ L'insufficienza della natura a quietare le voglie senza confine dell'uman cuore,
 
 Pur troppo vi ha de'non credenti, e, peggio, che si fan gloria di non credere e la fede de'credenti mettono in derisione. Eppure noi siam certi che qualunque d'essi leggesse senza beffa il racconto, a cui accenna il Poeta con la prima terzina di questo canto:
 
-La sete natural, che mai non sazia\
-Se non con l'acqua onde la femminetta\
-Samaritana dimandò la grazia;
+> La sete natural, che mai non sazia\
+> Se non con l'acqua onde la femminetta\
+> Samaritana dimandò la grazia;
 
 cioè la rivelazione, che a quella donna fortunata fece Cristo del regno della sua grazia, nell'ammirabile colloquio che ebbe con essa presso il pozzo di Giacobbe in Sichar (IoAN. IV); siam certi, diciamo, che con ciò solo si sentirebbe levare a tale regione di luce e di amore, che il non credere al soprannaturale gli addiventerebbe impossibile. Le parole di Gesù in quel dialogo sono così divine, così smagliante è la luce che n'esce, e la forza, che proprio in fondo dell'anima ci fa sentire l'eccellenza della nostra destinazione in un'altra vita, così potente, che il resistervi non riesce. Quanto hanno di più sublime ed attraente i due maggiori filosofi dell'antichità pagana, Socrate e Platone, è meno che ombra; vi manca, insomma, la vita.

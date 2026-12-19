@@ -504,27 +504,27 @@ Da prima la vediamo rifulgere di tutta la purissima e trascendentale sua luce al
 
 Ma questa novella società non era puro spirito, bensì spirito e corpo, benchè rigenerati in Cristo; e dunque in lui, dopo l'alito di vita che n'ebbe ricevuto, doveva trovare anche tutto il necessario per avanzare a poco a poco alla piena sua perfezione. Ed ecco allora San Benedetto, da cui veniva sostituito il monaco all'eremita, cioè l'uomo che vive non soltanto a sè, ma altresì alla società di cui è parte e che coopera ai destini di lei secondo l'ordinamento del Creatore. E fu la sua instituzione perenne, perchè corrispondente ad uno stato della novella società cristiana, il quale durerebbe sino alla fine. Il grande Archimandrita accenna l'opera sua al Poeta co' seguenti versi del canto ventesimosecondo:
 
-Quel monte, a cui Cassino è nella costa,\
-Fu frequentato già in su la cima\
-Dalla gente ingannata e mal disposta.\
-Ed io son quei che su vi portai prima\
-Lo nome di Colui che in terra addusse\
-La verità che tanto ci sublima;\
-E tanta grazia sovra a me rilusse\
-Ch' io ritrassi le ville circostanti\
-Dall'empio culto che 'l mondo sedusse.\
-Questi altri fuochi tutti contemplanti\
-Uomini furo, accesi di quel caldo\
-Che fa nascere i fiori e i frutti santi.\
-Qui è Maccario, qui è Romoaldo;\
-Qui son li Frati miei, che dentro a' chiostri\
-Fermâr li piedi, e tennero 'l cuor saldo.
+> Quel monte, a cui Cassino è nella costa,\
+> Fu frequentato già in su la cima\
+> Dalla gente ingannata e mal disposta.\
+> Ed io son quei che su vi portai prima\
+> Lo nome di Colui che in terra addusse\
+> La verità che tanto ci sublima;\
+> E tanta grazia sovra a me rilusse\
+> Ch' io ritrassi le ville circostanti\
+> Dall'empio culto che 'l mondo sedusse.\
+> Questi altri fuochi tutti contemplanti\
+> Uomini furo, accesi di quel caldo\
+> Che fa nascere i fiori e i frutti santi.\
+> Qui è Maccario, qui è Romoaldo;\
+> Qui son li Frati miei, che dentro a' chiostri\
+> Fermâr li piedi, e tennero 'l cuor saldo.
 
 Ma non bastava. Costituita così la novella società cristiana, essa doveva talmente fermarsi nel novello suo assetto, ogni dì meglio perfezionandosi, che non venisse più meno. E allora nacquero le Fraterie, nel concetto di fraternità spirituale, per la quale si verificassero quelle parole di Cristo: « Unico è il Padre vostro che sta ne' cieli, e voi tutti quaggiù siete tanti fratelli, che dovete studiare a divenir perfetti come egli perfetto è. » (MATTH. V.) E questo si ebbe per i due grandi Ordini di Francesco e di Domenico. Viva fede, amore operoso e potente, distacco, non dagli uomini, che sono fratelli nostri, ma da tutto ciò che quaggiù è illusione, da ciò che è transitorio e puramente terreno; e disciplina ordinata dell'intera società a conseguire il doppio suo fine, terreno e celeste, questo compimento di quello; fu il sublime concetto, che inspirò la doppia creazione: doppia, ma così una in due, che l'una non può dall'altra separarsi, come non potranno mai separarsi le due precipue e sostanziali facoltà dello spirito umano, alle quali corrispondono, cioè intelletto e volontà. E però
 
-. . . . . . . . . . . . . . . . . d'amendue\
-Si dice, l'un pregiando, qual ch' uom prende,\
-Perchè ad un fine fur l'opere sue.
+> . . . . . . . . . . . . . . . . . d'amendue\
+> Si dice, l'un pregiando, qual ch' uom prende,\
+> Perchè ad un fine fur l'opere sue.
 
 Si potrebbe dire: o dunque, dopo quelle, non vi furono più altre manifestazioni della divina idealità di Cristo nella cri-
 

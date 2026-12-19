@@ -14,19 +14,19 @@
 
 *Now my eyes were turned back to the countenance*. *Già era[n] l'occhi mei refixi al volto*: this is the twenty-first canto of this *Paradiso*, in which, having finished the treatise on the Jovial souls in the preceding canto, the author sets forth and treats of the Saturnian souls, that is, of those who are beatified in the star, or planet, of Saturn. Which is divided into four parts. In the first of which the author describes his and Beatrice's ascent into Saturn, and marvels at the sign that appears, namely, above, a ladder, and the souls placed there. In the second part, which begins there:
 
-And that which held itself closest to me; E quello che presso me più se ritenne,
+> And that which held itself closest to me; E quello che presso me più se ritenne,
 
 the author introduces a modern contemplative spirit, to whom he proposes doubts.
 
 In the third part, which begins there:
 
-I see well, said I, O sacred lamp; Eo veggio bene, diss'io, sacra lucerna,
+> I see well, said I, O sacred lamp; Eo veggio bene, diss'io, sacra lucerna,
 
 the author raises, or sets forth, a doubt which arises from the solution of the question asked.
 
 In the fourth part, which begins there:
 
-Between two shores of Italy; Tra dui liti de Italia,
+> Between two shores of Italy; Tra dui liti de Italia,
 
 this spirit reveals himself and his life, denouncing and rebuking the cardinals of today, etc.
 
@@ -151,35 +151,35 @@ Around this one, namely the soul of Peter of Damian, they came and grew quiet, t
 
 A place mute of every light, where hollow howlings of wrath and of desperate grief resound which shall have no more end, is Hell as Alighieri describes it: and it corresponds to that "dark land and covered with the mist of death, a land of misery and darkness, where the shadow of death, and no order, but everlasting horror, dwells," at the thought of which Job felt himself terrified (Job X). Light and love illumine and comfort his Purgatory: yet a light and a love which, if they give resignation and hope, do not quiet the spirit at all; nay, so do they quicken in it, as Saint Catherine of Genoa wrote, such a desire for the light and the love in which the eternal life of God consists, that should a doubt come to it of not being able to attain thereto, in that very instant it would have hell complete (*Treatise on Purgatory*, ch. VI). Purest and infinite light, the conception of which transcends every imagination, and a torrent of ineffable and boundless love, which will infinitely sum up all loves and make the spirit live with the very life of God, is Paradise. Abundant are the descriptions which Alighieri in this part of his Poem gives us of laughter, in the sense of the joy that will make the soul blessed; and most noteworthy for superfine psychological observation are the effects and the causes together, which he notes, of such joy: namely, the concentrating of the soul within itself, and the expanding outward through the fullness of life that floods it. Already he had said in the *Convito* that laughter is a flashing forth of the soul, which delights and with its delight creates an outward apparent light of the interior joy; and in other words, that laughter is an interior light of wisdom, which manifests itself through some veiling. Even here below, to tell the truth, there sometimes radiates in the soul a flash of this laughter: yet besides being rarely, and only for a few instants, here it is not nor can it ever be disjoined from sorrow, and all the more lively and strong the purer the soul is and the more conditioned for divine joy: and therefore we indeed find that Christ wept repeatedly, but that he ever laughed never, although as God he was eternally blessed in himself. This laughter, then, is reserved for us in heaven. And the Poet shows it to us in the sparkling which the Blessed make there: that is, a sparkling inwardly to themselves through recollection, in which precisely they feel themselves blessed; and all the more intensely blessed, the more intensely great the sparkling is: a sparkling which also diffuses itself outward, without a single drop of it overflowing or being lost. And therefore the Poet sings:
 
-O blessed life, who stayest hidden\
-Within thy gladness, make known to me\
-The cause that draws thee so close to me;
+> O blessed life, who stayest hidden\
+> Within thy gladness, make known to me\
+> The cause that draws thee so close to me;
 
 forasmuch as that soul's staying thus hidden in itself did not hinder its flaming forth, which manifested its being blessed. And already another so radiant he had seen, at the end of canto V; which then, through a new, more intimate joy that it felt within itself, became invisible to him, even as sometimes the sun hides itself from us through excess of light.
 
-O well-born one, to whom to see the thrones\
-Of the eternal triumph grace concedes,\
-Before the warfare be abandoned,\
-With the light that spreads through all the heaven\
-We are enkindled: and therefore, if thou desirest\
-To enlighten thyself of us, sate thyself at thy pleasure.\
-Thus by one of those pious spirits\
-Was it said to me; and by Beatrice: Speak, speak\
-Confidently, and believe as in Gods.\
-I see well how thou nestlest\
-In thine own light, and that from thine eyes thou drawest it,\
-Wherefore they flash even as thou smilest;\
-But I know not who thou art, nor why thou hast,\
-O worthy soul, the rank of the sphere\
-That veils itself from mortals with another's rays.\
-This said I, turned directly toward the light\
-Which first had spoken to me; whereupon it became\
-Far more resplendent than it was before.\
-Even as the sun, which conceals itself\
-Through excess of light, when the heat has gnawed away\
-The tempering of the dense vapors;\
-So through greater gladness hid itself from me\
-Within its ray the holy figure,\
-And thus, all enclosed, it answered me.
+> O well-born one, to whom to see the thrones\
+> Of the eternal triumph grace concedes,\
+> Before the warfare be abandoned,\
+> With the light that spreads through all the heaven\
+> We are enkindled: and therefore, if thou desirest\
+> To enlighten thyself of us, sate thyself at thy pleasure.\
+> Thus by one of those pious spirits\
+> Was it said to me; and by Beatrice: Speak, speak\
+> Confidently, and believe as in Gods.\
+> I see well how thou nestlest\
+> In thine own light, and that from thine eyes thou drawest it,\
+> Wherefore they flash even as thou smilest;\
+> But I know not who thou art, nor why thou hast,\
+> O worthy soul, the rank of the sphere\
+> That veils itself from mortals with another's rays.\
+> This said I, turned directly toward the light\
+> Which first had spoken to me; whereupon it became\
+> Far more resplendent than it was before.\
+> Even as the sun, which conceals itself\
+> Through excess of light, when the heat has gnawed away\
+> The tempering of the dense vapors;\
+> So through greater gladness hid itself from me\
+> Within its ray the holy figure,\
+> And thus, all enclosed, it answered me.
 
 The laughter of the blessed is therefore recollection and at the same time expansion: according to the nature of perfection, which gathers the most disparate things and acts into a unity of perfect harmony. It is a trembling, a sparkling of light, a shining each in himself and all in one another, in the infinite unity whereby they neither will nor can shut themselves up solitary and segregated; and for that very reason, their concentration becomes a revealing of themselves and an entering into more intimate and immediate relations with the other spirits and with all nature living by the breath of God. So that, in so great a fellowship of mutual love, and of lordship over universal matter, there spreads everywhere a supernatural life, variously tempered in the diverse natures into which it diffuses itself: which from the stars wheeling in the highest spaces of the firmament descends even to the atom that is innermost in the earth: and thus there runs throughout all creation a sparkling laughter, rendered more vivid by the varied reflection of one spirit into another in the infinite smile of God, who out of so many harmonies, out of so many joys, makes one sole joy, one sole life, infinite and divine.

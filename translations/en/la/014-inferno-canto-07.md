@@ -16,21 +16,21 @@ The seventh canto of the *Inferno*, in which the punishment of the avaricious an
 
 In the second, which begins there:
 
-Ay iustitia di Dio:
+> Ay iustitia di Dio:
 
-Ah, justice of God,
+> Ah, justice of God,
 
 he treats in general of the punishment of the avaricious and the prodigal.
 
 In the third, which begins there:
 
-Maiestro mio; My master,
+> Maiestro mio; My master,
 
 he incidentally declares what Fortune is.
 
 In the fourth, which begins there:
 
-Or discendiamo omai; Now let us descend straightway,
+> Or discendiamo omai; Now let us descend straightway,
 
 he will treat of the wrathful and the slothful together.
 
@@ -234,11 +234,11 @@ None of the principal Catholic dogmas was omitted by Alighieri in his immortal C
 
 Alighieri marks that fault with a phrase that has something novel about it, and that arrests the reader's attention, calling it *proud defilement* [*superbo strupo*]. When Plutus wishes to bar his way to the descent, Virgil turns to those *swollen lips*, and says to him:
 
-. . . . . . Peace, accursed wolf,\
-Consume thyself within with thy rage:\
-Not without cause is this journey to the deep,\
-It is willed on high, there where Michael\
-Wrought the vengeance of the proud defilement.
+> . . . . . . Peace, accursed wolf,\
+> Consume thyself within with thy rage:\
+> Not without cause is this journey to the deep,\
+> It is willed on high, there where Michael\
+> Wrought the vengeance of the proud defilement.
 
 Why *proud defilement* [*superbo strupo*]? Among others, Father Gianlorenzo Berti already treated this point in a manner worthy of him, whose words it is well to quote. "If we wish to dwell in thought (he says) upon that dark Tartarean realm, described by that superhuman, most prodigious intellect, it would be an easy thing to discern with what insight he called the sin of the rebel angels in the seventh canto *proud defilement*, showing himself in just two words most conversant with the diverse opinions of the Holy Fathers and of the Theologians: of whom some thought that sin was pride, like Saints Athanasius, Cyril, Augustine, and the Theologians who follow Saint Thomas; some imagined it was unchastity and carnal defilement, like Athenagoras, Tertullian, and Lactantius (to which opinion Moore gave poetic coloring in our own days); and some maintain it ought to be reckoned a spiritual lust, like the most acute Scotus, and the most flourishing school founded by him: opinions judiciously united together and explained by that *proud defilement*." Thus Berti; and together with him, a modern commentator adheres to the explanation of the Franciscan school, showing at length the groundlessness of the others.
 

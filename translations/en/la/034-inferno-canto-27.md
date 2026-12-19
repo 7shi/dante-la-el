@@ -16,19 +16,19 @@ In this twenty-seventh canto, which begins: *Already the flame had raised itself
 
 In the second part, which begins there:
 
-I was still down below; Io era giuso ancora,
+> I was still down below; Io era giuso ancora,
 
 the author, at the request of the said spirit, describes the entire province of Romagna.
 
 In the third, which begins there:
 
-After the fire somewhat; Poichè 'l fuoco,
+> After the fire somewhat; Poichè 'l fuoco,
 
 that spirit makes known the circumstances of his life.
 
 In the fourth, which begins there:
 
-Francis came afterward; Francesco venne poi per me,
+> Francis came afterward; Francesco venne poi per me,
 
 the said spirit relates his damnation.
 
@@ -187,15 +187,15 @@ To show us this torment, Alighieri chose above all others (and it arouses wonder
 
 According to what the Poet tells us in this canto, his conversion was not so strong that he did not fall back; and, what is worse, with so evil a conscience that rightly, in the fiction here constructed, the Seraphic Patriarch, whose son he had become, could not succeed in snatching him from the clutches of the black Cherubim, who, once he was dead, claimed his soul as their prey. Alighieri therefore feigns to find him in his Hell, terribly fixed upon those plots and factions that had been the greater part of his life. And Guido, surprised by that unexpected apparition, immediately asks him how matters stood in Romagna, which he had formerly stained so deeply with blood.
 
-If you have just now fallen into this blind world\
-From that sweet Latian land,\
-Whence I bring all my guilt,\
-Tell me, have the Romagnols peace or war?
+> If you have just now fallen into this blind world\
+> From that sweet Latian land,\
+> Whence I bring all my guilt,\
+> Tell me, have the Romagnols peace or war?
 
 And by the most singular exception of the journey, granted from on high to the Poet through those subterranean bolge, he receives an answer; yet such an answer as rivets and makes, if that were possible, his torment even deeper.
 
-Your Romagna is not, and never was,\
-Without war in the hearts of its tyrants.
+> Your Romagna is not, and never was,\
+> Without war in the hearts of its tyrants.
 
 The art (and it is this that we admire here) with which the Poet, while preserving entire the revealed concept of infernal punishments, varies their manner infinitely according to the nature of the passion that is punished, is supreme. Already we saw the Diviners, who, for having proudly wished to know the future in this life, stand down there suspended as it were over nothingness, gazing at a future that for them will never become present: here we see the men who, through lust for command, made themselves weavers of plots and scourges of war to cities and nations, frightfully enclosed and terribly fixed in the vision of the deceits already woven and the desolations already spread: every other light eternally mute! A thought which, upon meditation, terrifies.
 

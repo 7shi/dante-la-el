@@ -16,19 +16,19 @@
 
 第2部においては、それは次の箇所から始まるが、
 
-私はすでに驚きつつあった；Già era in admirar,
+> 私はすでに驚きつつあった；Già era in admirar,
 
 著者は大食の悪徳に深く陥っていた1つの霊を個別に取り上げる。
 
 第3部においては、それは次の箇所から始まるが、
 
-ああ、兄弟よ、今やもはや〜なきようにしてくれ；De! frate, or fa',
+> ああ、兄弟よ、今やもはや〜なきようにしてくれ；De! frate, or fa',
 
 著者はこの霊に問いを投げかける。
 
 第4部においては、それは次の箇所から始まるが、
 
-そして私は、フォレーゼよ、あの日以来；E io a lui: Forese, da quel dì,
+> そして私は、フォレーゼよ、あの日以来；E io a lui: Forese, da quel dì,
 
 著者は自分自身と自分の案内者たち、すなわちウェルギリウスとスタティウスとを開示し明らかにする。
 
@@ -174,7 +174,7 @@
 
 この歌において、とりわけ2つの事柄が常に我々の心を留めてきた。すなわち、ダンテが友フォレーゼの死に際して泣いたことを我々に知らせ、そして今なお彼に対してそれに劣らず生き生きと抱いている敬愛の念と、ネッラの愛すべき姿である。彼女は極めて善良で、極めて敬虔であり、愛する夫を失った後でさえその愛に対して極めて忠実であって、夫への愛情深い思いを片時も絶やさなかったばかりか、絶えざる祈りと熱い溜め息とをもって彼を天に近づけたのである。詩人は、苦しんでいた罰のためにすっかり変わり果てた友に出会い、その変貌のゆえに自分を忌み嫌わないでほしいと彼に懇願され、深く心を動かされて次のように答える。
 
-La faccia tua, ch'io lagrimai già morta, Mi dà di pianger mo non minor doglia.
+> La faccia tua, ch'io lagrimai già morta, Mi dà di pianger mo non minor doglia.
 
 見よ、信じる者たちにとっての愛情の永続性を。その愛情はこの地上で始まり、死によって断ち切られることもなければ、それによって相互の交わりが止められることもなく、むしろあの一時的な別離の中でいっそう強められるのである。一方の者たちにおいては、すでに旅立った者たちへの憐れみを抱かせる信仰と敬愛の念によって、他方の者たちにおいては、ジェノヴァのカタリナが「純粋な愛」と呼ぶものによってである。煉獄において彼らはその純粋な愛ですでに燃え上がっており、我々の生の完成がある至高の善へと速やかに前進している。そしてその場所において、いつの日か我々はみな言葉に尽くしがたい抱擁のうちに再び巡り合い、霊と体において、1つの広大な天上の共同体となるのである。なんと尊い教えであろうか。この教えによって、すでに彼岸にいる者たちは我々の愛の執り成しを受け、その試練が和らげられ短くされるのであり、またなお留まっている我々にとっては、それが我々に引き寄せる祝福と、天においてみなで再会するという確信とによって、計り知れない慰めとなるのである。
 
@@ -184,9 +184,9 @@ La faccia tua, ch'io lagrimai già morta, Mi dà di pianger mo non minor doglia.
 
 詩人のこの歌は、まさにこのような思想を内に宿しているゆえに、我々には常にこの上なく美しく、極めて感動的なものと思われてきた。そして彼自身も、その中で扱った題材に喜びを感じたことをほのめかし、次のように述べている。
 
-Io volsi 'l viso e 'l passo non men tosto Appresso ai savi, che parlavan sie, Che l'andar mi facean di nullo costo.
+> Io volsi 'l viso e 'l passo non men tosto Appresso ai savi, che parlavan sie, Che l'andar mi facean di nullo costo.
 
-Ed ecco piangere e cantar s'udie:
+> Ed ecco piangere e cantar s'udie:
 
 *Labia mea Domine*, per modo Tal, che diletto e doglia parturie.
 

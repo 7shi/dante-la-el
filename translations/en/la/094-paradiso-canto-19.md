@@ -170,9 +170,9 @@ Note that Nicosia is a royal city in the kingdom of Cyprus, and so is Famagosta:
 
 With the image of an Eagle, which the Poet feigns to find in the heaven of Jove, composed of the souls that there sing of the justice loved and practiced by them upon this earth; an eagle which nevertheless speaks as if it were a single person; he points to that highest ideal perfection, in which variety and multiplicity, while still remaining what they are, compose a supreme and infinite unity, of which each of the created things, and all creation together, have and display the imprint; yet which in its reality remains infinitely superior to them and to it, precisely because it is infinite; an infinity which no finite thing would ever be capable of receiving. Whence the Poet: God
 
-Could not so impress His power\
-Throughout all the universe, that His Word\
-Did not remain in infinite excess.
+> Could not so impress His power\
+> Throughout all the universe, that His Word\
+> Did not remain in infinite excess.
 
 This supreme unity in its most general conception we all feel within ourselves; yet insofar as it will one day gather all created intelligences into the same supreme divine unity, it could only be made known to us through revelation: and this was made by Christ in that sublime prayer, with which He prayed to His Father that as many as would believe in Him, that is, in Christ, might be in Him and in His same Father one single thing, just as the Father was one single thing with Him, and He was one single thing with the Father.
 
@@ -180,12 +180,12 @@ As to the first mode, it sums up the supreme law of the true, the beautiful, and
 
 JOHN XVII.» None more than our Poet penetrated to the depths of these two sublime concepts, which are identified into one, philosopher and theologian as he was of an astonishing breadth of mind; and as we think, he marvellously expressed their supreme synthesis, by causing to resound in the voice of the eagle, formed by the souls that rejoice in the heaven of *Jove, I and My*, where the concept was *We and Our*, and then addressing to them an apostrophe that has something of the divine.
 
-. . . . . . . O perpetual flowers\
-Of eternal gladness, that make all your\
-Odors seem to me as but one,\
-Loose for me, breathing forth, the great fast\
-Which long has held me in hunger,\
-Finding no food for it on earth.
+> . . . . . . . O perpetual flowers\
+> Of eternal gladness, that make all your\
+> Odors seem to me as but one,\
+> Loose for me, breathing forth, the great fast\
+> Which long has held me in hunger,\
+> Finding no food for it on earth.
 
 In truth, this life of the just, whether as it will be full in the divine unity in heaven, or as it is shared here below in our union with Christ through His faith and charity, and above all by means of the Eucharistic Sacrament, there is no concept that can equal it, nor word express it. Certain it is that, since we form part of His Church, to which He gave His own life in His flesh and in His blood, and since we nourish ourselves upon it, we become one with Him, just as He is one with His Father, and the Father is one with Him: that is, on the one hand we become united with God, and on the other among ourselves. We become united with God, the fontal principle of life, with the same interior bond whereby Jesus Christ is united to His Father, and through the same bond we become united among ourselves and true brothers, because we live by His same human-divine life. The unity of the human species, begun here below in Adam, and completed in Christ the Redeemer, who, having joined it to His divinity, drew it into heaven, here shines with marvellous light. Wherefore a profound Theologian wrote: «The unity of man in persons, more than in the progeny of Adam, where nevertheless I recognize it, is evident to me in the progeny of the Church, in which it is illumined, restored, increased, and perfected.» Given such a union of ours with God through Jesus Christ, there appears manifest the unity of will in the heart of all the Just upon this earth, so as to become one supremely single will with that of God in heaven: for in such a union, our life here below is in short nothing other than an emanation of the life of Christ in our spirit, which thereby becomes divine.
 

@@ -40,21 +40,21 @@ Movetur unum dubium hic tale. Illi pueri, qui moriebantur ante usum rationis, no
 
 In secunda parte, que incipit ibi:
 
-Et scias quod a gradu inferiori; E sappi che del grado in giù,
+> Et scias quod a gradu inferiori; E sappi che del grado in giù,
 
 auctor describit gloriam et beatitudinem parvorum innocentium, et pertractat unum dubium subtile circa materiam illam.
 
 In tertia parte, que incipit ibi:
 
-Respice ammodo in faciem:
+> Respice ammodo in faciem:
 
-Riguarda omai nella faccia,
+> Riguarda omai nella faccia,
 
 auctor describit felicitatem et gloriam Beate Virginis Marie, que omnes excedit.
 
 In quarta parte, que incipit ibi:
 
-Sed venias ammodo; Ma vieni omai,
+> Sed venias ammodo; Ma vieni omai,
 
 auctor describit aliquos spiritus illustres tam veteris quam novi Testamenti.
 
@@ -594,12 +594,12 @@ All'ordine di moralità è essenziale il merito, come al principio del pensiero 
 
 L'idea del merito sta tra due altre, che essa congiunge in vincolo di giustizia e di amore, cioè l'innocenza e il premio; ed è il merito come il fiore che sboccia dall'innocenza e che dà il frutto di vita eterna. Qui in terra, dove l'ordine di dignità si stende in ordine di successione, i tre stati, d'innocenza, di merito e di premio, si svolgono l'un dopo l'altro, intrecciandosi e compenetrandosi con vicenda di incrementi e di decrescimenti continui, secondo che la creatura più o meno seconda l'opera della grazia divina; ma nel cielo, dove tutto ha raggiunto il suo termine di perfezione ideale, sono immanenti innocenza, merito e premio, come tre lati di una piramide che si raggiungono nella punta e a vicenda si compiono. Non ivi pertanto meritano più oltre i beati; ma ricchi del grado di merito acquistato o ricevuto ed in esso consumati, hanno tutta la felicità a cui aspirarono: felicità in ciascun d'essi e in tutti così piena ed abbondante, che ogni esigenza della natura n'è soverchiata infinitamente.
 
-Lo Rege, per cui questo regno pausa\
-In tanto amore ed in tanto diletto,\
-Che nulla volontade è di più ausa,\
-Le menti tutte in suo lieto cospetto\
-Creando, a suo piacer di grazia dota\
-Diversamente; e qui basti l'effetto.
+> Lo Rege, per cui questo regno pausa\
+> In tanto amore ed in tanto diletto,\
+> Che nulla volontade è di più ausa,\
+> Le menti tutte in suo lieto cospetto\
+> Creando, a suo piacer di grazia dota\
+> Diversamente; e qui basti l'effetto.
 
 Questa sovreminente altezza del premio, che è Dio medesimo, ci mostra che le tre doti suddette sono un dono divino, perchè nessuna creatura, perciò solo che è creatura, cioè finita, potrebbe acquistare una perfezione proporzionata. E dunque dono divino è la soprannaturale innocenza, per cui l'anima diventa una partecipazione dell'innocenza divina, e per ciò stesso sente che merita di esserne retribuita: divino è il merito da essa acquistato con gli atti proprj, perchè sente e vede che n'ebbe da Dio l'impulso, l'ispirazione, la forza: dono divino è il premio, perchè è lo stesso Dio che sotto ogni aspetto gratuitamente le si dona.
 

@@ -16,19 +16,19 @@ In the eighteenth canto, which begins: *He had put an end to his reasoning*, the
 
 In the second, which begins there:
 
-Your words:
+> Your words:
 
-Le tue parole,
+> Le tue parole,
 
 a question is raised from the solution of the said petition, or from the reply.
 
 In the third, which begins
 
-The moon, delayed as it were to midnight; La luna quasi a mezza notte tarda,
+> The moon, delayed as it were to midnight; La luna quasi a mezza notte tarda,
 
 the punishment and purgation of the slothful is treated in general. In the fourth, which begins there:
 
-O folk, in whom keen fervor; O gente, in cui [fervore] acuto,
+> O folk, in whom keen fervor; O gente, in cui [fervore] acuto,
 
 a certain very slothful modern spirit is treated of, and how by teaching the vice of sloth can be corrected. As to the first, linking what has been said with what is to be said, the author wishes to know from Virgil what love is. For such a request was necessary: because he had said that all sins, and also virtues, had their origin from love: now it could be said, I do not know what love is: therefore, lest anything be left unknown, he wishes to know what this love is, from which are all vices and all virtues. The text says therefore: He had put an end to his reasoning, that is, he had finished speaking and spoke no more, the lofty teacher, namely the excellent Virgil (because he had said how every vice was born from love, and so every moral virtue), and intently gazed into my face, to see if I appeared content, that is, if I was fully satisfied with his words, that is, if I had understood completely: and I, whom a new thirst, that is, desire, still goaded, that is, urged, kept silent outwardly, and within myself said: Perhaps too much questioning, which I make, troubles him; that is, a new desire of knowing wearies. Within himself the author perhaps was disputing with reason, whether it seemed to him that Virgil had treated the matter of love well enough, and was saying within himself: Certainly not, because it would be needful for me to know what love is, which has not yet been explained. Yet I did not ask this with my tongue, fearing lest my excessive questioning might trouble him. Hereby teaching is given that no one should overly trouble a teacher when he is not disposed to answer.
 
@@ -160,9 +160,9 @@ Afterward, when those shades were so far parted from us that they could not be s
 
 In this canto the Poet completes the treatise on love which he began in the preceding one—a treatise that has always amazed us for the most profound metaphysical doctrine which it contains. Most of us, when naming the human spirit, have as our sole concept of it that of an intelligent and free activity, created to apprehend and to act; and the generality of those who call themselves philosophers confine themselves to explaining how from these two principal powers of its the other secondary ones derive, and the manner which they follow in acting. Yet if the human spirit is unity—unity by participation and likeness of the supreme and infinite unity, of which it is a handiwork by creation—there must be a very first root-principle, in which and through which its life begins, which afterward unfolds and manifests itself through its various powers. This root-principle for us, as for the Poet, is the heart, or what is the same thing, love; and love in the creature is intelligent, conscious to itself of itself, whence comes the term, so fitting, of consciousness [*coscienza*], to signify the possession which the human spirit, in uniting itself to the body, takes of itself and becomes conscious to itself of itself. Which principle—from which is born all its intelligence and energy for acting, and in which every thought and purpose of its is made fruitful, expands, and extends without bounds—was expressed by Alighieri in the following tercet:
 
-The mind, which is created quick to love,\
-Is mobile toward every thing that pleases,\
-Soon as by pleasure it is waked to act.
+> The mind, which is created quick to love,\
+> Is mobile toward every thing that pleases,\
+> Soon as by pleasure it is waked to act.
 
 "*Mobile*," comments Tommaseo with the *Summa* of Saint Thomas, "because to understand and to will is motion"; *and intelligent motion*, we add. Which love by the Seraphic Doctor Saint Bonaventure, whose works were very familiar to the Poet, was called with a new and powerful phrase, the breath of the spirit.
 

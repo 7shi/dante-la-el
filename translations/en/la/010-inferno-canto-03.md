@@ -16,39 +16,39 @@ Per me se va ne la città dolente; Through me one goes into the city of the sorr
 
 Here, the proem having been completed in the two preceding cantos, begins the book, or treatise, which by its primary division is divided into three principal parts. In the first of these it treats of the vices and crimes of those obstinate in sins, which is called *Inferno*. In the second it treats of penitent sinners not yet thoroughly cleansed, which is called *Purgatorio*, which begins there, at the beginning of *Purgatorio*:
 
-Per correre meglior acqua; In order to run better water.
+> Per correre meglior acqua; In order to run better water.
 
 In the third it treats of the virtues and the virtuous and their rewards. This is called *Paradiso*, which begins there at the beginning of the first canto of *Paradiso*, namely:
 
-La gloria de coluio che tucto move; The glory of Him who moves all things.
+> La gloria de coluio che tucto move; The glory of Him who moves all things.
 
 Furthermore, the first part is divided into three principal parts: in the first of which it treats of sinners obstinate in sins not excessively foul; which part is called Ante-Hell. In the second it treats of sinners obstinate in foul sins; which part begins there, at the beginning of the ninth canto:
 
-Quel color che viltà fuori me depenxe; That color which cowardice outward, etc.
+> Quel color che viltà fuori me depenxe; That color which cowardice outward, etc.
 
 In the third it treats of the worst obstinate sinners, sinning exceedingly foully; which is called the pit, or depth, or well of the abyss; and it begins there, at the beginning of the thirtieth canto:
 
-Una medesma lengua, One and the same tongue.
+> Una medesma lengua, One and the same tongue.
 
 Furthermore, the first is divided into two parts; in the first part of which it treats of the punishment of certain tormented ones outside every circle of Hell; in the second he enters the first circle of Ante-Hell. The second part begins there, at the beginning of the fourth canto:
 
-Ruppemi l'alto sompno; It broke my deep sleep.
+> Ruppemi l'alto sompno; It broke my deep sleep.
 
 Furthermore, the first part is divided into five parts; in the first of which he describes the entrance into Hell, and by whom Hell was made, and why and when. In the second part, which begins there:
 
-E poie che la sua mano a la mia pose; After his hand,
+> E poie che la sua mano a la mia pose; After his hand,
 
 he describes the punishment of one sect of wretched sinners in general. In the third part, which begins there:
 
-Mentre che io reguardava; While I was gazing,
+> Mentre che io reguardava; While I was gazing,
 
 he made special mention of one spirit who was among these; and he makes, or sets forth, a particular punishment. In the fourth, which begins there:
 
-Poie che a reguardare ultra me diedi; After I looked farther ahead,
+> Poie che a reguardare ultra me diedi; After I looked farther ahead,
 
 he sets forth the passage through which all must cross who go to Hell. In the fifth, which begins there:
 
-Figliolo mio, disse il maiestro; My son, said the master,
+> Figliolo mio, disse il maiestro; My son, said the master,
 
 he resolves certain doubts. For the understanding of the first part it must be noted that the author places an open gate, which is not closed now; it used to be closed before the death of Christ. And this gate is outside the circles of Hell, through which nevertheless pass all who go into Hell; above which is a gloomy inscription full of dread.
 
@@ -169,7 +169,7 @@ Now Acheron is derived from *A*, which means *without*, and *chaire*, which mean
 
 Since Virgil told Dante that his request would be fulfilled when they should be upon the sad bank of Acheron, and gave no other answer; then with bashful and downcast eyes, Dante, fearing lest his speaking should be troublesome to Virgil himself, refrained from speaking all the way to the river. But why does the author feign that on account of Virgil's words he refrained from speaking, and why did Virgil bind him to keeping silent thus? It must be noted that at the beginning it was necessary to proceed very cautiously and attentively with the intellect, in order to meditate; as if saying: first one must exert the intellect; then we shall come to the outcome. And here it must be noted that in the world there are persons of fourfold condition. Touching upon the matter at hand: some know little and speak little; these are to be taught with a joyful heart: some know a small amount and speak much; these are to be driven away and spurned: some know much and speak much; these are to be borne with: some know much and speak little; these are to be honored, praised, etc. Of the number of the fourth condition was Virgil; so too was the author Dante himself. Therefore he said:
 
-Temendo che 'l mio parlare no gle fosse grave.
+> Temendo che 'l mio parlare no gle fosse grave.
 
 *And behold, coming toward us*: he feigns that here there is a boatman bearing souls, who is always in action.
 
@@ -262,12 +262,12 @@ I, the aforesaid Bishop, heard, while I was lector and regent master in the Conv
 
 Having arrived at the gate of Hell, Alighieri finds written above it these words of dark color:
 
-Through me is the way into the sorrowing city,\
-Through me is the way into the eternal grief,\
-Through me is the way among the lost people.\
-Justice moved my high Maker;\
-Divine Power made me,\
-Supreme Wisdom, and Primal Love.
+> Through me is the way into the sorrowing city,\
+> Through me is the way into the eternal grief,\
+> Through me is the way among the lost people.\
+> Justice moved my high Maker;\
+> Divine Power made me,\
+> Supreme Wisdom, and Primal Love.
 
 That distinguished theologian, so great an honor to the Augustinian Order and to Tuscany, Gianlorenzo Berti, in a brief yet most pithy work published by him, *On the Theological Doctrine Contained in the Divine Comedy of Dante Alighieri*, wrote upon these verses as follows: “I see very clearly in the description of Hell, fashioned by Justice and jointly by the three divine persons, the foreknowledge of sin existing from eternity in the mind of God and the reprobation of the wicked, whose foreseen guilt the antecedent decree of creation neither could nor ought to annul. I see the aforesaid three persons distinguished with the most fitting and most expressive titles, employed by the Holy Fathers, of *Power*, of *Wisdom*, of *Love*; I see demonstrated in them one sole operation, indivisible and inseparable, in producing created things; and such an identity between the attributes and the essence of God, that rather than saying *Omnipotence* of the *Father*, *Wisdom* of the *Son*, and *Love* of the *Holy Spirit*, we shall say, with our matchless Poet and with Father Saint Augustine in the fifteenth book *De Trinitate*, God infinite *Power*, supreme *Wisdom*, *Primal Love*.” And he continues thereafter through several other particulars, pointing out how Dante was a most profound connoisseur of the divine Scriptures, of the Holy Fathers and Theologians, and therefore his Poem is a most perfect theological work. What arrests our attention here, as it has already arrested others', is the part that *Primal Love* had in the formation of Hell and in the endless torment of the spirits who fall therein. If Hell had been formed by infinite Power alone and by supreme Wisdom, wrote Lacordaire, it would not frighten me; what terrifies me is that Primal Love cooperated in it! And in truth, from this it follows that whoever unhappily enters its gate must abandon every hope.
 

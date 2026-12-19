@@ -185,19 +185,19 @@ Afterward, full of suspicion and fierce with wrath, he unloosed the monster and 
 
 Between heaven and earth, amid the immense joy and the torrents of light that already enfold the Poet, it is not without profound mystery that there appears before him once again the image of that fatal tree, of which we already saw an offshoot punish, for the purgation of those who made themselves guilty thereof, the excesses of gluttony; yet it is no longer, as before, with laden and thriving branches, rich in leaves and fruits, which richly perfume the air all around, but shows itself stripped and dry, although most sturdy, and as it rises higher and higher, spreading its crown so wide that
 
-. . . . . it would by the Indians\
-In their woods be marveled at for its height.
+> . . . . . it would by the Indians\
+> In their woods be marveled at for its height.
 
 It is the tree of the knowledge of good and evil, whereof man, having willed to partake without God, received deadly poison; a poison that contaminated the tree itself, formerly so luxuriant through the watering of the streams of grace, and afterward made parched and widowed of foliage and of fruits. Yet no sooner had the mystic griffin drawn the chariot of his Church to the foot of it and bound it thereto, than straightway it renews itself, covers itself with blossoms between purple-red and vermilion, as of bright blood, and regains all its loveliness.
 
-As our plants, when there falls\
-Downward the great light mingled with that\
-Which beams behind the celestial carp,\
-Become swollen, and then is renewed\
-Each in its own color, before the sun\
-Yokes his steeds beneath another star;\
-Less than of roses, and more than of violets,\
-Disclosing a hue, the plant renewed itself,\
-Which before had its boughs so bare.
+> As our plants, when there falls\
+> Downward the great light mingled with that\
+> Which beams behind the celestial carp,\
+> Become swollen, and then is renewed\
+> Each in its own color, before the sun\
+> Yokes his steeds beneath another star;\
+> Less than of roses, and more than of violets,\
+> Disclosing a hue, the plant renewed itself,\
+> Which before had its boughs so bare.
 
 Such circumstances, colored by the Poet with such marvelous art, show us what conception he held of knowledge, and how he understood the mysterious prohibition that God laid upon man against touching that tree which above every other rose flourishing and full of fragrance in the earthly Paradise. Man reweaves within himself, and we might almost say co-creates, the intellectual order of knowing, the crown of the material order and the flower of the divine thought; yet in this, among all his operations the most marvelous, it behooves him to proceed with perfect acquiescence to the order which God Himself had established and created, manifesting it to us; that is, he must beware of touching and offending it in any way whatsoever and of converting it into his own dominion. This comes to pass through that abuse of the freedom of thought which, just as among temptations it is the strongest, so in its effects it is the deadliest, because it corrupts knowledge, the fountain of life alike to individuals and to nations. Human thought copies, does not create, and only by virtue of grace, and not exactly, co-creates. To claim otherwise is to break the correspondence between the intellectual order and the real, and to wound the moral order that embraces both, whence evil results: the evil of the intellect, namely error; the evil of the heart, namely guilt, which, though through the knowledge it gives us of itself—that is, of evil set over against good—it makes us apprehend more vividly the excellence of the latter, yet implants in the human spirit a seed of death, which in a brief hour destroys every religious and civil development of human life. Nor to so great a ruin can any other bring remedy save God, by means of a fresh watering of His grace, that is, of a new revelation. And this, after the first transgression and the great ruin that ensued therefrom, Christ did through the institution of His Church; and therefore the Poet places Beatrice, the true and whole conscience of the good, seated as guardian of the mysterious tree, wherein the Church was figured by him—a tree which through Christ is marvelously made fruitful again and clothed with new leaves and blossoms that shall nevermore die; that is, it is clothed with just, pure, and holy thoughts and with corresponding affections, worthy of eternal life. What is certain is that every branch severed from that tree withers; nor are there any works of science, of literature, or of art, not nourished by it, that have attained true and full immortality. What this vital divine nourishment is, none other can tell better than this [work] of the immortal Italian Poet.

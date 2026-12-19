@@ -34,13 +34,13 @@ Ma nè di Tebe furie; Sed nunquam Thebenarum furie, auctor tractat de pena illor
 
 In tertia, que incipit ibi:
 
-Io vidi uno a guisa di liuto:
+> Io vidi uno a guisa di liuto:
 
 Ego vidi unum factum, ponitur pena illorum, qui falsaverunt monetam.
 
 In quarta, que ponitur ibi:
 
-E io a lui: Chi son; Et ego ad eum: Qui sunt illi?
+> E io a lui: Chi son; Et ego ad eum: Qui sunt illi?
 
 ponitur pena illorum, qui falsaverunt ligam auri; cum uno bono documento.
 
@@ -544,17 +544,17 @@ I sogni! ecco uno de' più profondi fenomeni psicologici, la cui intelligenza e 
 
 Penetrò molto più addentro in questo fenomeno l'Alighieri, avvertendovi un mistero, fino a lui sfuggito a quanti filosofi ne avevano fatto studio speciale. Ed è questo: che quando il sonno sta per essere vinto dal suo contrario, che è la veglia, ripigliando lo spirito tutta la sua originaria attività, in quel momento coglie in embrione il reale che sta di fuori e lo paragona coll'ideale che ha dentro dinanzi, ma in tale percezione confusa scambiandoli l'un coll'altro: il che non sarebbe se non fossero entrambi da esso percepiti. Questo contatto del reale coll'ideale nel momento in cui l'uomo sta per passare dal sonno alla veglia e lo scambio che ne fa in tale istante lo spirito, è, ripetiamo, un fenomeno, che nessun filosofo prima di Dante aveva avvertito, e la cui spiegazione sta tuttavia chiusa alla limitata nostra intelligenza. Ecco le parole del Poeta:
 
-E qual è quei che suo dannaggio sogna,\
-Che sognando desidera sognare\
-Sì che quel ch'è, come non fosse, agogna;\
-Tal mi fec'io non potendo parlare;\
-Chè divisava scusarmi, e scusava\
-Me tuttavia, e nol mi credea fare.
+> E qual è quei che suo dannaggio sogna,\
+> Che sognando desidera sognare\
+> Sì che quel ch'è, come non fosse, agogna;\
+> Tal mi fec'io non potendo parlare;\
+> Chè divisava scusarmi, e scusava\
+> Me tuttavia, e nol mi credea fare.
 
 Ci ricorda di aver letto in Plutarco come sentenza di Eraclito, che l'uomo, vegliando, si volge ad un mondo comune, dove nel sogno trovasi in un mondo proprio: e in questo senso anche Democrito disse, che il sole, cioè il giorno, unisce le intelligenze; a significare che nel sogno lavora l'uomo d'immaginativa sopra i proprii fantasmi: realtà nota soltanto a colui che sogna. Ma questo non è vero che in parte; in quanto che i citati filosofi si fermarono unicamente alle relazioni che ha l'uomo col di fuori di sè, per mezzo de' sensi, omettendo le intellettuali, che più di quelle sono allo spirito interiori. Se non che, essendo legge di creazione, che l'intelletto non operi mai senza il concorso de' sensi, accade pur troppo che la mente, sognando, non si aggiri che fra vanità; e quindi il severo divieto fatto da
 
 Dio, che ne' sogni si metta fede di sorta: «Haec enim dicit Dominus exercituum, Deus Israel: Non vos seducant prophetae vestri, qui sunt in medio vestrum, et divini vestri; et ne attendatis ad somnia vestra, quae vos somniatis (IEREM. XXIX, 8)». Ma come spiegheremo noi allora, che più d'una volta si valse Iddio de' sogni a far rivelazioni soprannaturali; come furono, nel solo Nuovo Testamento, a tacer di tutte le altre, quella ricevuta dai Magi, dopo che in Betlem ebbero adorato il nato re dell'universo, di non più ripassare per Gerusalemme nel far ritorno al proprio paese; e l'altra a Giuseppe, che salvasse il Figliuol di Dio e la Vergine sua madre dalle feroci ricerche di Erode, riparandoli in Egitto? La risposta non è difficile. Assoluto padrone della natura, Colui che l'ebbe fatta, creandola, può a suo piacimento adoperarla tutta quanta ai fini dell'infinita sua sapienza. E in tal caso i sogni non sono più un prodotto esclusivamente nostro (ai quali sogni Dio severamente ci vieta di prestar fede: «Nè attendatis ad somnia VESTRA, quae vos somniatis»), ma sono opera umana e divina insieme: umano, perchè naturale, il sognare; divino quel che Dio per i fini della sua sapienza nel sogno ci rivela, e il comando che c'impone, non lasciandoci alcun dubbio d'esserne lui l'autore. Quanto poi il sogno abbia, con tali rivelazioni, strette attinenze, ove a Dio piaccia di così farle, è facile a intendersi da chi avverta le misteriose quanto vere relazioni per le quali lo spirito è congiunto all'atto infinito di Dio che crea e conserva, e ad esse accenna lo stesso Dante, dove dice che l'anima talvolta
 
-Nelle sue vision quasi è divina.
+> Nelle sue vision quasi è divina.
 
 Abbiam voluto fermarci su questo argomento, per accennare che, a quella guisa che ogni cosa è legata in natura, eziandio quelle che parrebbero le più disparate, come il sogno e la veglia, quasi due polarità dello spirito, fra le quali si alterna la presente vita; così raggiunto che esso avrà il suo termine, quieterà in uno stato medio tra i due, in cui piglierà il positivo dell'uno e dell'altro, con la chiara coscienza delle relazioni che nella veglia ebbe con la natura, e sì di quelle che dentro ebbe con sè stesso e con Dio: relazioni che la mente, riflettendo, trova anche di presente sì rispetto alle prime come alle seconde; quasi aurora, scriveva un filosofo, annunziatrice dell'eterno sole divino, a cui l'umano spirito potentemente e senza posa aspira, e nei cui splendori troverà da ultimo il suo appagamento, la piena sua felicità.

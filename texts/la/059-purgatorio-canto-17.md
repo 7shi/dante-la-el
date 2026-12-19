@@ -38,19 +38,19 @@ In isto decimoseptimo capitulo, quod incipit: *Recorderis, lector*, auctor ponit
 
 In secunda parte, que incipit ibi:
 
-Sicut frangitur sompnus; Come se frangie el sonno.
+> Sicut frangitur sompnus; Come se frangie el sonno.
 
 ponitur apparitio angeli, qui purgat et lavat auctorem a vitio ire.
 
 In tertia, que incipit ibi:
 
-Iam erant supra nos; Già eran sopra noi,
+> Iam erant supra nos; Già eran sopra noi,
 
 auctor subtiliter investigat unde nascatur accidia.
 
 In quarta, que incipit ibi:
 
-Hinc apprehendere potes; Quinci comprender poie,
+> Hinc apprehendere potes; Quinci comprender poie,
 
 concludit auctor quod amor est semen, ex quo oriuntur omnes actus meritorii et etiam demeritorii.
 

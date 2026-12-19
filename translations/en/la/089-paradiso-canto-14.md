@@ -150,9 +150,9 @@ Leaving aside the manifestly erroneous opinions, which deny the reality of the b
 
 And behold why the two schools, Franciscan and Dominican, do not agree in everything concerning the nature of the increase of joy in the Blessed, and consequently of the pain in the Damned, when they shall resume their bodies; the former conceiving it as an increase of entity and of extension, that is, inasmuch as it embraces more things and extends to more objects, and inasmuch as in its substance it becomes more vigorous, full, and perfect through the recovered wholeness of nature in the union of the soul with its body; the latter limiting it to the first property, that is, to the acquisition of greater extension. Now let us hear Dante.
 
-When the glorious and holy flesh shall be put on again, our person shall be more pleasing, through being all complete:
+> When the glorious and holy flesh shall be put on again, our person shall be more pleasing, through being all complete:
 
-Because there shall be increased what the highest Good gives us of gratuitous light, light that conditions us to see Him.
+> Because there shall be increased what the highest Good gives us of gratuitous light, light that conditions us to see Him.
 
 These verses are a stupendous explanation of the first position. Which, while on the one hand it causes one to note with so much force the distinction of body and spirit, so that the former consists of various formal principles, gathered, harmonized, and united in the soul, which is its supreme and perfecting form, at the same time (and we would say through the very distinction itself rendered more vivid) wondrously brings into relief their radical, most substantial, and most intimate union in a single natural principle of operation, diverse only virtually; diverse, that is, in different respects in the various powers or aptitudes in which it unfolds its innate virtue; whence it comes about that, through this its greater perfection and wholeness, it causes greater energy to flow back into the operations of all the aforesaid powers, the intellectual ones least of all excluded.
 

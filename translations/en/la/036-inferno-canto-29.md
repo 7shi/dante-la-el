@@ -14,21 +14,21 @@ In this twenty-ninth canto, which begins: *The many people and the diverse wound
 
 In the second, which begins there:
 
-Cosi parlammo insino; Thus we spoke until the first place,
+> Cosi parlammo insino; Thus we spoke until the first place,
 
 the punishment of false alchemists is treated.
 
 In the third, which begins there:
 
-Qual sopra il ventre:
+> Qual sopra il ventre:
 
-One upon his belly,
+> One upon his belly,
 
 he treats of the punishment of alchemists in the persons of two modern spirits, great alchemists.
 
 In the fourth, which begins there:
 
-Ed io disse al Poeta; And I said to the Poet,
+> Ed io disse al Poeta; And I said to the Poet,
 
 the author makes an exclamation and mockery of the Sienese people.
 
@@ -148,42 +148,42 @@ In this tenth bolgia Alighieri finds the falsifiers of every kind punished with 
 
 When the Poet has come to them, he questions them as follows:
 
-So may your memory not steal away\
-From human minds in the first world,\
-But may it live on under many suns;\
-Tell us who you are and of what peoples;\
-Let not your unseemly and loathsome punishment\
-Frighten you from making yourselves known to me.
+> So may your memory not steal away\
+> From human minds in the first world,\
+> But may it live on under many suns;\
+> Tell us who you are and of what peoples;\
+> Let not your unseemly and loathsome punishment\
+> Frighten you from making yourselves known to me.
 
 Griffolino answers him:
 
-I was of Arezzo. . . . . . . . . .\
-. . . . . . . in the last bolgia of the ten\
-Me, for the alchemy that I practiced in the world,\
-Minos condemned, to whom it is not permitted to err.
+> I was of Arezzo. . . . . . . . . .\
+> . . . . . . . in the last bolgia of the ten\
+> Me, for the alchemy that I practiced in the world,\
+> Minos condemned, to whom it is not permitted to err.
 
 And Capocchio:
 
-. . . . . . . sharpen your eye toward me\
-So that my face may answer you well:\
-Thus you will see that I am the shade of Capocchio,\
-Who falsified metals by alchemy:\
-And you ought to remember, if I look closely at you,\
-How I was a good ape of nature.
+> . . . . . . . sharpen your eye toward me\
+> So that my face may answer you well:\
+> Thus you will see that I am the shade of Capocchio,\
+> Who falsified metals by alchemy:\
+> And you ought to remember, if I look closely at you,\
+> How I was a good ape of nature.
 
 Why this punishment for the alchemists? For, after all, alchemy was the occasion whereby the human intellect penetrated into the secrets of the various compositions of bodies, arriving little by little at marvelous discoveries, which at last, with Lavoisier, gave us the most noble science of modern chemistry; a science doubtless destined to produce astonishing transformations, through which man will acquire, according as God, creating him in His own image and likeness, enjoined upon him, full dominion and lordship over the earth and universal nature.
 
 And we answer that Alighieri did not condemn alchemy as the observation of nature, but only the falsifying alchemists, apes of the power and wisdom of God, who set before themselves aims impossible of fulfillment. Which had already been noted by the Anonimo, who adduced a text from the Summa of Saint Thomas, corroborated by the authority of Saint Augustine, and demonstrated that the human intellect, by instinct, and better by the tradition of scattered facts linked to bold inductions, could have a presentiment—and did have a presentiment—of what science and art would come to discover: not indeed by adulterating certain bodies so as to make men believe they had created others; but truly by penetrating into the divine work as far as God established that man can reach, in order that he may grow every day more in admiration of Him and in His love. The alchemy condemned by Alighieri was marvelously expressed by him in the words placed in the mouth of Capocchio:
 
-Thus you will see that I am the shade of Capocchio,\
-Who falsified metals by alchemy:\
-And you ought to remember, if I look closely at you,\
-How I was a good ape of nature.
+> Thus you will see that I am the shade of Capocchio,\
+> Who falsified metals by alchemy:\
+> And you ought to remember, if I look closely at you,\
+> How I was a good ape of nature.
 
 Indeed, alchemy, besides having had as its principal motive the unbridled greed for gold, boasted of being able to do that which is possible to the creative power alone, and, in order to deceive the unwary, wrapped itself in every kind of superstition, not shrinking even from the invocation of demons. The immortal Poet could not be ignorant of the doctrine of the schools of those days, and in particular of the marvelous writings which at that very time (1286, 1287, 1290) had been published on this, as on many other most important subjects, by the celebrated Philosopher, Theologian, and Blessed Martyr of Christ, Raymond Lull, of the Order of Friars Minor, recently placed by a Belgian theologian—nothing less—among the semi-heretics! Whose conclusions on alchemy are summed up in the following paragraphs: "Whether alchemy exists in reality, or in reason alone?" And he answers: "That no artificer can transform one animal into another, or one plant into another: similarly neither can an alchemist transmute one species of metal into another... and therefore it is clear that alchemy does not exist in the truth of the thing... But it is otherwise in the operation of the alchemist, who endeavors to transubstantiate silver into gold; because in the species of silver there has never been, in habit and potency, the species of gold (*Quest. vegetat. et elementat*., q. CLXVI)." And elsewhere: "Whether art can improve the operations of nature, or make anything better than nature?" And the answer is: "Art properly speaking cannot improve the operation of nature, nor make anything better than nature (*Liber super quaestiones magistri Thomae Attrebatensis*, q. XXVIII)." And, not to go on endlessly, in his *Libro felix, o Maravillas del orbe* [Book of Felix, or Marvels of the World], he wrote: "In the transmutation of one metal into another, there must be a substantial and accidental transmutation: that is, that the form and the matter be transmuted in all their accidents; and such an operation cannot be performed artificially, since nature has need of all her power."
 
 Alighieri found these apes of the divine work in a continual and agonizing trembling of their whole frame:
 
-And trembling each one turned toward me.
+> And trembling each one turned toward me.
 
 A most fitting punishment, which precisely makes them feel all the cruel violence of being there eternally withdrawn from those laws of nature from which with their arts they sought to withdraw themselves up here, as if they could stand against the Almighty.

@@ -16,7 +16,7 @@ In this twelfth canto, which begins: *Side by side, or equally, like oxen*, the 
 
 In the second, which begins:
 
-I saw him who was created noble:
+> I saw him who was created noble:
 
 Vidi colui che fu nobile creato, he brings forward many examples in brief, showing the wondrous effects that followed from pride and vainglory, and that is the best way of curbing this vice.
 
@@ -169,12 +169,12 @@ To the examples of humility set on high, and to the moral considerations upon th
 
 The Poet
 
-• • • had moved on, and followed willingly\
-The steps of *his* master; and both\
-Already showed how light they were,\
-*When he to him* said: "Turn your eyes downward;\
-It will be good for you, to lighten the way,\
-To behold the bed of your feet."
+> • • • had moved on, and followed willingly\
+> The steps of *his* master; and both\
+> Already showed how light they were,\
+> *When he to him* said: "Turn your eyes downward;\
+> It will be good for you, to lighten the way,\
+> To behold the bed of your feet."
 
 He looked, and
 

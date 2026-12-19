@@ -17,19 +17,19 @@ In the eleventh canto, which begins: *Upon the extremity*, or on one extremity o
 
 In the second, which begins there:
 
-Figliuolo mio; My son, within those rocks,
+> Figliuolo mio; My son, within those rocks,
 
 the author makes a general distinction of all the circles of Hell, showing how in each one some vice is placed.
 
 In the third, which begins there:
 
-E io maiestro; And I, master,
+> E io maiestro; And I, master,
 
 the author quite clearly raises a question to Virgil regarding the aforesaid matter.
 
 In the fourth, which begins there:
 
-Anchora un poco; Yet a little,
+> Anchora un poco; Yet a little,
 
 he touches upon another doubt regarding the same matter to Virgil himself.
 

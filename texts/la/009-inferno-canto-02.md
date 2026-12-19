@@ -30,11 +30,11 @@ Dies declinabat et aier obscurus; Lo yorno se ne andava e l'aier bruno.
 
 Hoc est secundum capitulum Inferni, in quo auctor facit quatuor principaliter, et sic capitulum dividitur in quatuor partes principales. Nam in prima invocat. In secunda dubitat, ibi:
 
-Io comenzai: Poeta che me guide.
+> Io comenzai: Poeta che me guide.
 
 In tertia Virgilius removet dubium, confortans ipsum auctorem, ibi:
 
-S'io ò bene la tua parola intesa.
+> S'io ò bene la tua parola intesa.
 
 In quarta parte ponitur bonus effectus procedens ex comfortamine Virgilii, qui subcucurrit illi et a quo missus est, ibi: Doncha che haie; perchè, perchè ristaie?
 
@@ -42,7 +42,7 @@ Ad primam partem procedendo, dico quod auctor premictit descriptionem temporis, 
 
 Sed hic oritur dubium; nam dixit in capitulo immediate precedenti:
 
-Tempo era del principio del mattino:
+> Tempo era del principio del mattino:
 
 tempus erat matitunale, idest mane, circa ortum solis. Respondetur, quod posuit tempus matitunale, quando habuit sompnialem visionem; quod tempus dicitur congruum ad habendum visionem non procedentem ex crapula, etc., ut est dictum in capitulo precedenti. Hic, modo, describitur tempus, quo incipit descendere in Infernum, scilicet principium noctis, volens adactare tempus itineri. Quia Infernus est locus tenebrarum; ideo fingit noctem, que est tenebrosa, et tempus ad peccandum aptum, quia omnis qui male agit, odit lucem (IOHAN. III capit.). Vult auctor dicere in effectu: Tali hora temporis, scilicet iam facta nocte, ego incepi magnum laborem; et erat duplex labor, mentalis et corporalis. *Lo yorno*. *Dies declinabat*: sol occiderat iam. *L'aier bruno*: scilicet obscurus fiebat. Pro aiere possunt intelligi cetera elementa, quia quasi omnia animalia de nocte se tollunt a laboribus suis, idest quiescunt.
 
@@ -106,19 +106,19 @@ tempus erat matitunale, idest mane, circa ortum solis. Respondetur, quod posuit 
 
 (1) o Virgilio. — (2) Enea. — (3) mortale.
 
-*O musa*: modo invocat more poetarum. Poete solent invocare unam Musarum, scilicet Euraniam, vel Calliopem, vel Erato, vel Clio. Sed iste invocat altiori modo, dicendo: O musa.
+*O musa*: modo invocat more poetarum. Poete solent invocare unam Musarum, scilicet Euraniam, vel Calliopem, vel Erato, vel Clio. Sed iste invocat altiori modo, dicendo: > O musa.
 
 Tria etenim expediebant auctori ad huius operis perfectionem: scilicet profunditas scientiarum, subtilitas ingenii, vivacitas memorie. Primum tangit, quando dicit:
 
-O musa.
+> O musa.
 
 Secundum tangit, dum dicit:
 
-O alto ingegno.
+> O alto ingegno.
 
 Tertium tangit, dum dicit:
 
-O mente che scrivisti.
+> O mente che scrivisti.
 
 Iste sequitur Virgilium invocantem in primo Eneydos, sic dicentem: Musa, causas mihi memora, etc.
 
@@ -392,7 +392,7 @@ Ergo vade cum tua magna eloquentia et cum omnibus rationibus et argumentis et su
 
 *Et ego*: scilicet Virgilius, cepi loqui: captat benevolentiam, dicens:
 
-O donna de vertù, per cui,
+> O donna de vertù, per cui,
 
 per quam spes humana excedit omnia, que continentur sub circulo lune; idest, excedit scientiam naturalem, perveniens usque ad Deum. Circulus lune habet minores circulos, quia inter omnes planetas est minor.
 
@@ -440,7 +440,7 @@ Vult dicere, quod omnis scientia naturalis debet se subicere rationi supernatura
 
 Infernum? Et licet littera appareat loqui de Inferno reali, tamen debet intelligi de morali. Dicunt enim aliquando homines minus sapientes, quod pexime fuit factum, quod sacra Theologia deberetur [inveniri] in mentibus mortalium, involutis in tot fraudibus et fallaciis. Et sic dicit Virgilius, dum inquit:
 
-Ma dimene la casion:
+> Ma dimene la casion:
 
 dic michi causam, quare non caves descendere huc, in hunc locum, ab amplo loco ad quem redire tam ardens es. Sed Theologia respondens, dicit: Non timeo descendere in hunc locum, idest, in animas et mentes fraudulentium, quia vestra miseria non me tangit, nec contingere potest. Sed, ex quo tu desideras scire tantum intra me, dicam tibi quare non timeo venire.
 
@@ -636,9 +636,9 @@ Questa consacrazione che l'Alighieri fece di Roma nel principio del suo Poema co
 
 Sacra dunque fu Roma all'Alighieri; e non tanto la Roma, a cui diede principio Enea, e la cui vita si svolse fino alla caduta dell'Impero che in lui s'iniziava, quanto Roma pontificale: Roma onde Cristo è romano; Roma luogo santo, destinato a sede dei successori del primo suo vicario, a cui affidava la visibile sua rappresentanza su questa terra. E appunto per questo altissimo concetto, che egli aveva di Roma pontificale e della Chiesa, i due pontefici Niccolò III e Bonifazio VIII, ai quali erano stati apposti gravissimi delitti, così aspramente malmenava nell'Inferno. Nel luogo santo del Figliuolo di Dio, santi debbono essere coloro che ne tengono le veci, investiti del supremo suo potere divino. Non disprezzo dunque, sì veramente zelo pio e fervente della santità della Chiesa, lo fa tanto concitatamente parlare, volendo che la diletta sposa di Cristo risplendesse di tutta la sua luce immortale. Di fatti, incontrato il primo nella vita di là, e chiamatolo, come le ragioni del suo dramma esigevano, al pari di tutti gli altri, al giudizio divino, mentre ne flagella la colpa, mette solennemente in salvo la riverenza dovuta al supremo potere che rappresentava; e alla vista di Bonifazio, in Anagni catturato, deriso e abbeverato di fiele come Cristo, di cui era vicario e rappresentante, sente scoppiarsene il cuore di tale amarezza che, volto al cielo, grida:
 
-O Signor mio, quando sarò io lieto\
-A veder la vendetta che, nascosa\
-Fa dolce l'ira nel tuo segreto?
+> O Signor mio, quando sarò io lieto\
+> A veder la vendetta che, nascosa\
+> Fa dolce l'ira nel tuo segreto?
 
 Inoltre, di lui, come vicario di Cristo, volle eternare il memorabilissimo fatto della grande perdonanza, bandita per la prima volta al mondo intero, incominciando il misterioso suo viaggio nel triplice regno dell'eternità il giovedì santo (11 aprile) del 1300, dopo di essere forse stato in Roma prosciolto dalle proprie colpe e avervi ricevuto l'apostolica benedizione.
 

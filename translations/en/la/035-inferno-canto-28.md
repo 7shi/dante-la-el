@@ -14,19 +14,19 @@ In this twenty-eighth canto, which begins: *Who could ever*, etc., the author tr
 
 In the second, which begins there:
 
-Dum vegghia per mezzul; Already a *vegia*, that is, a barrel, on account of a *mezulium*,
+> Dum vegghia per mezzul; Already a *vegia*, that is, a barrel, on account of a *mezulium*,
 
 it treats in particular of a most wicked and schismatic spirit, namely Mahomet.
 
 In the third, which begins there:
 
-Un altro, che forato avea la gola; Another, who [had his throat] pierced,
+> Un altro, che forato avea la gola; Another, who [had his throat] pierced,
 
 it treats of a certain modern schismatic, namely Pier da Medicina.
 
 In the fourth, which begins there:
 
-Eo a lui: Dimonstrami; And I to him: Show me,
+> Eo a lui: Dimonstrami; And I to him: Show me,
 
 it treats of a modern spirit, namely the spirit of Bertran de Born, etc., who sowed discord between father and son.
 
@@ -179,12 +179,12 @@ I made father and son rebels against one another in themselves. Ahithophel did n
 
 # The Unity of Catholicism and the Punishment of the Divisions That Rent the Church
 
-Who could ever, even with unshackled words,\
-Tell of the blood and of the wounds in full\
-Which I now saw, though recounting many times?\
-Every tongue would surely fall short,\
-By reason of our speech and of the mind,\
-Which have too little capacity to comprehend so much.
+> Who could ever, even with unshackled words,\
+> Tell of the blood and of the wounds in full\
+> Which I now saw, though recounting many times?\
+> Every tongue would surely fall short,\
+> By reason of our speech and of the mind,\
+> Which have too little capacity to comprehend so much.
 
 This opening at once and clearly makes known the extraordinary gravity of the subject here taken up for treatment. And indeed, absorbed as the Poet is in the great conception of the supreme unity, from which through creation derives every light, every truth, and in them every ideality and germ of life, and which cannot in any way whatsoever be offended without creation, restoration, the finality of beings, every science, every hope, every perfection becoming names void of meaning, he gives us in this canto such a description of the mangling of those who with heresies and schisms made an attempt against it, that this alone suffices to show him to us as one of the most transcendent and profound intellects that have appeared here below, and the supreme Poet of Catholicism.
 

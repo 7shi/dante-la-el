@@ -14,17 +14,17 @@ In this thirtieth canto, which begins: *When the septentrion of the first heaven
 
 *When the septentrion of the first heaven*. *Quando 'l septemtrion del primo celo*: this is the thirtieth canto of this *Purgatorio*, in which is described that noble and longed-for Beatrice, namely Sacred Theology, who has the care and guardianship of the entire Church Militant. Which canto indeed is divided into four parts. In the first of which it is shown how this army encamped and stationed itself. In the second part, which begins there:
 
-I have seen ere now at the beginning of day; Io vidi già nel comenciar del giorno,
+> I have seen ere now at the beginning of day; Io vidi già nel comenciar del giorno,
 
 the author describes Beatrice, as to her array and effect and affection.
 
 In the third, which begins there:
 
-I saw the lady who first appeared to me; Vidi la donna che prima m'appario,
+> I saw the lady who first appeared to me; Vidi la donna che prima m'appario,
 
 is set forth the rebuke of Beatrice, which she made to Dante himself. In the fourth, which begins there:
 
-Not only through the working of the great wheels; Non pur per l'opre de le rote magne,
+> Not only through the working of the great wheels; Non pur per l'opre de le rote magne,
 
 is set forth the praise which Beatrice made of the author himself, in order to be able to reprove him more freely.
 
@@ -145,18 +145,18 @@ The high decree of God, that is, the divine ordinance, would be broken, that is,
 
 The description of Beatrice, or divine science, who descends from on high upon the chariot, surrounded by the angels who scatter flowers, and veiled by a white cloud, to whom Virgil, or earthly science, gives place, is among the happiest creations of the Poet. Perhaps, as Tommaseo acutely noted, he had conceived it from the very beginning when imagining his poem; then, as from a tiny seed a tall and leafy tree sprouts and grows, the conception unfolded amply before him in the magnificence with which it shines. It is a description of such enchantment that we cannot refrain from repeating it, although there is perhaps no reader of the *Divine Comedy* who does not have it present in mind.
 
-I have beheld ere now at break of day\
-The eastern region all suffused with rose,\
-And the rest of heaven adorned with fair serene,\
-And the face of the sun rise shadowed over,\
-So that, through the tempering of vapors,\
-The eye endured it for a long space:\
-Even so, within a cloud of flowers,\
-Which from the angelic hands rose upward\
-And fell back down within and without,\
-Crowned with olive over a white veil\
-A lady appeared to me, beneath a green mantle,\
-Clothed in the color of living flame.
+> I have beheld ere now at break of day\
+> The eastern region all suffused with rose,\
+> And the rest of heaven adorned with fair serene,\
+> And the face of the sun rise shadowed over,\
+> So that, through the tempering of vapors,\
+> The eye endured it for a long space:\
+> Even so, within a cloud of flowers,\
+> Which from the angelic hands rose upward\
+> And fell back down within and without,\
+> Crowned with olive over a white veil\
+> A lady appeared to me, beneath a green mantle,\
+> Clothed in the color of living flame.
 
 And yet amid so great a celestial beauty of things, the Poet, at the sudden disappearance of Virgil, feels such grief that his face is streaked with tears; nor does the sight of that Beatrice, whose memory was ever so sweet to him, and who now, more vivid than ever, reawakened in him the power of the ancient love, suffice to calm him; nay, so great are the confusion and the shame he feels for the faults committed, that although already purged and repentant, he has not the courage to gaze upon that celestial creature, nor even upon his own image in the mirror of the water, but lowers his eyes to the ground enameled with flowers. What is the meaning of this? There have been those who wrote that by this the Poet wished to signify that man even unto death must weep for his own faults and make amends for them, even if already forgiven and satisfied by rigorous penance, so that his life must down to the last instant be nourished on tears. Yet however true the fact to which some would have the Poet here allude, we do not believe that this was his intention: for he himself already showed himself to us, as soon as he was bathed in the waters of Lethe, and although still living, instantly ceasing from weeping and from feeling shame, and ascending from joy to joy through the celestial spheres. And this means, then, that the pain which man must endure for having sinned is not taken away from the just by death, but by attaining—either at death or after Purgatory—to the clear sight of the eternal order and of one's own full conformity thereto.
 

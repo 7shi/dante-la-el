@@ -22,23 +22,23 @@ nec ego sum ligatus a Mynoi; ideo bene possumus ire per has vias: hic querit lib
 
 *Propter currere meliorem aquam elevat vela*. *Per correr miglior acqua alza le vele*: iste est secundus liber Comedie Dantis, etc., etc., sive est Purgatorium; et talis liber dividitur sua primaria divisione in prohemium et tractatum. Prohemium continetur in primo capitulo; tractatus incipit in principio secundi capituli:
 
-Già era; Iam sol pervenerat.
+> Già era; Iam sol pervenerat.
 
 In prohemio aliqua auctor premictit, invocat, et describit tempus; et sic istud primum capitulum primi Purgatorii, in quo continetur prohemium, potest dividi, et debet, in quatuor partes. In quarum prima parte patefacit quod dictum est, aliqua proponit, invocat et tempus describit. In secunda parte, que incipit ibi:
 
-Como del loro sguardo; Quam cito ab eorum aspectu,
+> Como del loro sguardo; Quam cito ab eorum aspectu,
 
 describit auctor custodem, seu ianitorem, huius passus, facientem Virgilio et auctori aliquas petitiones.
 
 In tertia parte, que incipit ibi:
 
-Marcia piacque tanto; Marcia placuit tantum,
+> Marcia piacque tanto; Marcia placuit tantum,
 
 ianitor, sive custos, concedit passum, faciendo sibi aliqua precepta.
 
 In quarta parte, que incipit ibi:
 
-Così sparì, e io su mi levai; Sic disparuit, et ego sursum,
+> Così sparì, e io su mi levai; Sic disparuit, et ego sursum,
 
 ostendit quomodo auctor fecit ea, que fuerunt sibi imposita.
 
@@ -46,7 +46,7 @@ Primo igitur dicit auctor: Dum cucurri aquam, idest materiam Inferni, idest pecc
 
 Mirum est quod dicit hic auctor, meliorem esse aquam Purgatorii aqua Inferni, cum comparativum semper presupponit positivum: sequitur, igitur, quod aqua Inferni sit quodammodo bona. Respondetur, concedendo quod aqua Inferni est bona ratione divine iustitie; nam in Inferno resplendet severitas divine iustitie, sicut in Paradiso benignitas clementie divinalis: ideo aqua Inferni est aliquo modo bona; ideo dicitur in tertio capitulo Inferni:
 
-Iustitia movet meum altum Factorem;
+> Iustitia movet meum altum Factorem;
 
 que iustitia terret considerantes ipsam. Secunda aqua est melior, in qua fulget iustitia et misericordia. Tertia est optima, quoniam in ipsa fulget eternum bonum, summa felicitas ac beatitudo.
 
@@ -518,15 +518,15 @@ Ibi me cingit, sicut alteri, idest Cathoni, placuit. O mirum! quod qualem ipse e
 
 Come l'abisso immaginato dall'Alighieri è un cono immenso rovescio dentro il nostro globo, i cui gironi, risonanti di bestemmie, pianti ed alti guai, si ristringono a mano a mano che si scende, finchè nel centro, in mezzo alla circonferenza (il maggiore allontanamento da Dio che per noi si possa ideare) trovasi dentro un pozzo schiacciato e stretto dalle immensurabili forze che quivi convergono di tutto l'universo, il gran Malvagio, che fu la prima causa d'ogni rovina; così un'immensa montagna a cono, che dalla marina dell'emisferio opposto al nostro s'innalza altissima verso del cielo, e su la cui cima non si sale che penosissimamente per balzi circolari che l'avvolgono, sempre più stretti e difficili come più si ascende, è il suo Purgatorio; il luogo che per noi si possa immaginare più vicino al sommo bene, essendo quivi il Terrestre Paradiso, da cui con breve volo si ottiene il possesso delle più alte sfere. La corrispondenza del concetto poetico al domma, qui, come sempre, è maravigliosa. Tenebre, pianto, digrignamento di denti è l'Inferno, come hanno ripetutamente i Vangeli di Matteo e di Luca: nè altro potrebbe trovarsi tra i reietti per sempre dall'eterno amore; e però il Poeta legge su la porta, per cui s'entra, quelle fiere parole:
 
-Per me si va nella città dolente,\
-Per me si va nell'eterno dolore,\
-Per me si va tra la perduta gente.\
-Giustizia mosse il mio alto Fattore,\
-Fecemi la divina Potestate,\
-La somma Sapienza e'l primo Amore.\
-Dinanzi a me non fur cose create\
-Se non eterne, ed io eterna duro:\
-Lasciate ogni speranza, voi ch'entrate.
+> Per me si va nella città dolente,\
+> Per me si va nell'eterno dolore,\
+> Per me si va tra la perduta gente.\
+> Giustizia mosse il mio alto Fattore,\
+> Fecemi la divina Potestate,\
+> La somma Sapienza e'l primo Amore.\
+> Dinanzi a me non fur cose create\
+> Se non eterne, ed io eterna duro:\
+> Lasciate ogni speranza, voi ch'entrate.
 
 Invece, il domma del Purgatorio non importa che una temporanea espiazione di pena nell'assicurato possesso dell'amor divino, alla quale debbono sottostare le anime trapassate in grazia e destinate alla gloria: e perciò Dante, non appena fu uscito con la sua guida dall'aura infernale, che fisicamente e moralmente lo aveva tanto contristato, ed ebbe sporto il capo nell'opposto emisferio, rivide delle cose belle, le quali di nuovo gli allietarono la mente ed il cuore. E in prima,
 
@@ -542,7 +542,7 @@ del cui splendore pareva che il cielo si allietasse. In somma, siamo nel regno d
 
 Ma a questo non si arriva se non salendo con infinito stento tutto il monte, e a mano a mano che si sale spogliando tutto lo scoglio,
 
-Ch'esser non lascia... Dio manifesto.
+> Ch'esser non lascia... Dio manifesto.
 
 E qui sta il martirio. Ineffabile martirio; a cui però si congiunge un gaudio poco men che di Paradiso, per esserne principale agente l'infinito amor divino, che investe le anime chiamate a tanta sorte, e le affina così che diventino degne dell'amplesso suo immortale. Il che veniva maravigliosamente espresso nel suo *Trattato del Purgatorio* da quel miracolo di donna, che fu Caterina da Genova, dopo che « ancora in carne, trovandosi posta nel Purgatorio dell'affocato divino amore, il quale tutta la bruciava e purificava di quanto era in lei da purificare, acciocchè, passando di questa vita, potesse essere presentata innanzi al cospetto del suo dolce amore Iddio; per questo, di questo amoroso fuoco, comprendeva nell'anima sua come stavano le anime del Purgatorio, per purgare ogni ruggine e macchia di peccato, che in questa vita non avessero ancora purgato » (*Tratt. del Purgat*., cap. I).
 

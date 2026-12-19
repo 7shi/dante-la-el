@@ -14,19 +14,19 @@ In the ninth canto, which begins: *That color*, the author shows how, in despite
 
 In the second, which begins there:
 
-E altro disse; ma non l'ho a mente; And other things he said; but I do not remember,
+> E altro disse; ma non l'ho a mente; And other things he said; but I do not remember,
 
 he describes the infernal monsters that appeared upon that tower above the gate, for the sake of denying entry to the aforesaid.
 
 In the third, however, which begins there:
 
-E già veneva; And already he was coming over the turbid waves,
+> E già veneva; And already he was coming over the turbid waves,
 
 is described he who brought them into the city, the gate having been opened.
 
 In the fourth, which is placed there:
 
-E io che avea di riguardar disio; And I who had the desire of seeing,
+> E io che avea di riguardar disio; And I who had the desire of seeing,
 
 is described the first punishment of those who are in the city, which is found there at the entrance of the gate, namely the punishment of the heretics, etc.
 
@@ -195,11 +195,11 @@ Here there are angels, good and evil; a division that came about through the eve
 
 The Poet with his master is at the gates of the city of Dis, where he feels himself terribly threatened with finding every way closed against returning back, should they insist upon entering. Dismayed, he clings close to his guide, and they are surprised by a sudden and headlong flight of wretched souls at the arrival, in imperious bearing, of a messenger from heaven who, having touched the gate of the city with a mysterious little wand, opens it, crying out:
 
-O outcasts from heaven, despised race, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+> O outcasts from heaven, despised race, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Whence is this arrogance harbored in you?
+> Whence is this arrogance harbored in you?
 
-Why do you kick against that will whose end can never be cut off, and which has many times increased your sorrow?
+> Why do you kick against that will whose end can never be cut off, and which has many times increased your sorrow?
 
 And the two enter into the dreaded city.
 
@@ -211,7 +211,7 @@ and nourished by deep biblical and theological studies, it could not fail to inc
 
 There is no need, moreover, to say that the will,
 
-Whose end can never be cut off,
+> Whose end can never be cut off,
 
 is the supreme divine will, creator and governor of the universe toward the attainment of the end of its infinite wisdom. And through this very will, infinite and eternal, which so visibly and solemnly manifested itself in Christ and in His redemption; through the power of Him to whom, as redeemer, all authority in heaven, on earth, and in the abysses was conferred; that power was doubled which, from the beginning, Michael and his companions had over the fallen spirits, continual contrivers of ruin. The action of the good angels for the continual repression of the wicked and for the salvation of the elect manifests itself most perceptibly in the epochs of the Church's greatest struggles. Moments arrive when even the most incredulous confess that society finds itself as it were in the power of a dark and terrible force, which agitates and overturns it: impossible otherwise to explain certain frenzies and catastrophes, which precisely by their horribleness show that they cannot proceed from anything other than an infernal conspiracy and machination. Yet all at once that fearful turmoil ceases; and with clear skies return tranquillity and peace! This means that, once the faults have been punished through the agency of those very beings who cause them to be committed (and these are the spirits of the abyss), the spirits of heaven descend to repress them and to cast them down more deeply into their sorrow. Whoever reads the prophets, especially Ezekiel, and the Apocalypse of Saint John, will be convinced of what we say.
 
