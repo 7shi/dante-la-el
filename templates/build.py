@@ -1423,6 +1423,8 @@ COMMENTARY_UI = {
         ),
         "canticles": {"inferno": "Inferno", "purgatorio": "Purgatorio", "paradiso": "Paradiso"},
         "canto": "Canto {n}",
+        "lines": "lines {s}–{e}",
+        "line": "line {n}",
     },
     "el": {
         "appendix": "Παράρτημα (σχόλια)",
@@ -1447,6 +1449,8 @@ COMMENTARY_UI = {
         ),
         "canticles": {"inferno": "Κόλαση", "purgatorio": "Καθαρτήριο", "paradiso": "Παράδεισος"},
         "canto": "Άσμα {n}",
+        "lines": "στίχοι {s}–{e}",
+        "line": "στίχος {n}",
     },
     "eo": {
         "appendix": "Apendico (komentarioj)",
@@ -1470,6 +1474,8 @@ COMMENTARY_UI = {
         ),
         "canticles": {"inferno": "Infero", "purgatorio": "Purgatorio", "paradiso": "Paradizo"},
         "canto": "Kanto {n}",
+        "lines": "versoj {s}–{e}",
+        "line": "verso {n}",
     },
 }
 
@@ -1488,67 +1494,166 @@ def load_commentaries() -> list[Commentary]:
     return out
 
 
-def render_commentary(c: Commentary, canticle: str, canto: int) -> str:
-    """A commentary, its quotes set as tables of the Italian and the
-    translation.  The whole canto is shown: the lines between a quote and
-    the last line shown before it come first in its table, dimmed
-    (.unquoted), and the lines after the last quote stand before the
-    closing section (one with no quote) or at the end.  A quote of lines
-    already shown (the commentary going back) shows them again."""
+LINES_RE = re.compile(r"^<!-- lines (\d+)(?:-(\d+))? -->$")
+SECTION_NUMBER_RE = re.compile(r"^\d+\.\s+")
+
+
+@dataclass
+class Unit:
+    """Lines of a canto in a section of a commentary: a quote with the
+    commentary that follows it (annotated), or lines no quote of the section
+    covers (plain).  `lines` holds (number, Italian, translation, quoted)."""
+
+    lines: list[tuple[int, str, str, bool]]
+    body: str = ""
+    annotated: bool = False
+
+
+@dataclass
+class Segment:
+    start: int
+    end: int
+    heading: str
+    units: list[Unit]
+
+
+def render_commentary(c: Commentary, canticle: str, canto: int) -> dict:
+    """A commentary set as dante-commentary sets it: the whole canto, line by
+    line in the Italian and the translation, in the sections of the
+    commentary, each section over the lines its range comment
+    (`<!-- lines 1-12 -->` under its heading) gives.  A quote and the
+    commentary after it make one unit, placed by its lines; the lines no
+    quote covers stand alone, dimmed.  A quote outside the range of its
+    section (a reference to lines discussed elsewhere) and a quote in the
+    closing section are set in the commentary as small tables.  A commentary
+    whose ranges do not tile the canto is set as sections of commentary
+    only, with the whole canto after them (and a warning)."""
     src, out = c.src(canticle, canto), c.out(canticle, canto)
     lines = src.read_text().split("\n")
-    # The heading of the commentary is the title of the page.
     if lines and lines[0].startswith("# "):
         lines = lines[1:]
     italian = originals("it", canticle, canto)
     texts = translations(f"{c.key}/it", canticle, canto)
     total = max(italian)
-    heads = [i for i, line in enumerate(lines) if line.startswith("## ")]
-    closing = None
-    if heads and not any(QUOTE_REF_RE.match(line) for line in lines[heads[-1]:]):
-        closing = heads[-1]
     stash: dict[str, str] = {}
-    seen: set[int] = set()
-    shown = 0
 
-    def table(numbers: list[int], quoted: set[int]) -> str:
-        rows = []
-        for n in numbers:
-            classes = [k for k, on in (("tercet", n % 3 == 1), ("unquoted", n not in quoted)) if on]
-            attrs = f' class="{" ".join(classes)}"' if classes else ""
-            if n not in seen:
-                seen.add(n)
-                attrs += f' id="v{n}"'
-            rows.append(
-                f'<tr{attrs}><td class="pair-num"><a class="pair-vnum" href="#v{n}">{n}</a></td>'
-                f'<td class="pair-original" lang="it">{inline(italian[n], src, out)}</td>'
-                f'<td class="pair-translation" lang="{c.key}">{inline(texts[n - 1], src, out)}</td></tr>'
-            )
+    def verse(n: int, quoted: bool) -> tuple[int, str, str, bool]:
+        return (n, inline(italian[n], src, out), inline(texts[n - 1], src, out), quoted)
+
+    def table(numbers: list[int]) -> str:
+        rows = "".join(
+            f'<tr><td class="pair-num">{n}</td>'
+            f'<td class="pair-original" lang="it">{inline(italian[n], src, out)}</td>'
+            f'<td class="pair-translation" lang="{c.key}">{inline(texts[n - 1], src, out)}</td></tr>'
+            for n in numbers
+        )
         key = f"VERSE{len(stash)}X"
-        stash[key] = f'<table class="verse-pair commentary-verse">{"".join(rows)}</table>'
+        stash[key] = f'<table class="verse-pair commentary-verse">{rows}</table>'
         return key
 
-    body: list[str] = []
-    for i, line in enumerate(lines):
-        if i == closing and shown < total:
-            body += [table(list(range(shown + 1, total + 1)), set()), ""]
-            shown = total
-        m = QUOTE_REF_RE.match(line)
-        if m and m.group(1) == "it":
-            numbers = parse_spec(m.group(2))
-            gap = list(range(shown + 1, min(numbers)))
-            body.append(table(gap + numbers, set(numbers)))
-            shown = max(shown, max(numbers))
-        else:
-            body.append(line)
-    if shown < total:
-        body += ["", table(list(range(shown + 1, total + 1)), set())]
-    html = render("\n".join(body), src, out)
-    for key, div in stash.items():
-        html = html.replace(f"<p>{key}</p>", div)
-    if re.search(r"VERSE\d+X", html):
+    def prose(text_lines: list[str]) -> str:
+        html = render("\n".join(text_lines).strip(), src, out)
+        for key, div in stash.items():
+            html = html.replace(f"<p>{key}</p>", div)
+        return html
+
+    # The intro, then (heading, range or None, body lines) per section.
+    heads = [i for i, line in enumerate(lines) if line.startswith("## ")]
+    intro = lines[: heads[0]] if heads else lines
+    sections = []
+    for i, h in enumerate(heads):
+        body = lines[h + 1 : heads[i + 1] if i + 1 < len(heads) else len(lines)]
+        span = None
+        if body and (m := LINES_RE.match(body[0])):
+            span = (int(m.group(1)), int(m.group(2) or m.group(1)))
+            body = body[1:]
+        sections.append((lines[h][3:].strip(), span, body))
+    closing = None
+    if sections and sections[-1][1] is None:
+        closing = sections.pop()
+    expected = 1
+    for _, span, _ in sections:
+        if span is None or span[0] != expected:
+            break
+        expected = span[1] + 1
+    tiles = bool(sections) and expected == total + 1
+    if not tiles:
+        print(f"warning: {src.relative_to(ROOT)}: the ranges of the sections do not tile the canto")
+
+    def chunks(body: list[str]) -> tuple[list[str], list[tuple[list[int], list[str]]]]:
+        """The prose before the first quote, and each quote with the prose
+        after it."""
+        lead: list[str] = []
+        out_: list[tuple[list[int], list[str]]] = []
+        for line in body:
+            m = QUOTE_REF_RE.match(line)
+            if m and m.group(1) == "it":
+                out_.append((parse_spec(m.group(2)), []))
+            else:
+                (out_[-1][1] if out_ else lead).append(line)
+        return lead, out_
+
+    def inline_quotes(body: list[str]) -> list[str]:
+        lead, parts = chunks(body)
+        for numbers, text in parts:
+            lead += ["", table(numbers), ""] + text
+        return lead
+
+    segments: list[Segment] = []
+    for heading, span, body in sections:
+        heading = inline(SECTION_NUMBER_RE.sub("", heading), src, out)
+        if not tiles:
+            segments.append(Segment(0, 0, heading, [Unit([], prose(inline_quotes(body)), True)]))
+            continue
+        start, end = span
+        lead, parts = chunks(body)
+        groups: list[tuple[list[int], list[str]]] = []
+        for numbers, text in parts:
+            if start <= min(numbers) and max(numbers) <= end:
+                groups.append((numbers, text))
+            else:
+                target = groups[-1][1] if groups else lead
+                target += ["", table(numbers), ""] + text
+        if not groups:
+            print(f"warning: {src.relative_to(ROOT)}: no quote in the range of a section")
+            segments.append(Segment(start, end, heading, [
+                Unit([verse(n, False) for n in range(start, end + 1)]),
+                Unit([], prose(lead), True),
+            ]))
+            continue
+        groups[0] = (groups[0][0], lead + [""] + groups[0][1])
+        # A section may quote out of order: place its quotes by their lines,
+        # merging those that overlap.
+        groups.sort(key=lambda g: min(g[0]))
+        merged: list[tuple[set[int], list[str]]] = []
+        for numbers, text in groups:
+            if merged and min(numbers) <= max(merged[-1][0]):
+                merged[-1][0].update(numbers)
+                merged[-1][1].extend([""] + text)
+            else:
+                merged.append((set(numbers), list(text)))
+        units: list[Unit] = []
+        cursor = start
+        for numbers, text in merged:
+            lo, hi = min(numbers), max(numbers)
+            if cursor < lo:
+                units.append(Unit([verse(n, False) for n in range(cursor, lo)]))
+            units.append(Unit([verse(n, n in numbers) for n in range(lo, hi + 1)], prose(text), True))
+            cursor = hi + 1
+        if cursor <= end:
+            units.append(Unit([verse(n, False) for n in range(cursor, end + 1)]))
+        segments.append(Segment(start, end, heading, units))
+    if not tiles:
+        segments.append(Segment(1, total, "", [Unit([verse(n, False) for n in range(1, total + 1)])]))
+
+    result = {"intro": prose(intro), "segments": segments, "closing": None}
+    if closing:
+        result["closing"] = (inline(closing[0], src, out), prose(inline_quotes(closing[2])))
+    if any(re.search(r"VERSE\d+X", html) for html in [result["intro"]] + [
+        u.body for s in segments for u in s.units
+    ] + ([result["closing"][1]] if closing else [])):
         print(f"warning: {src.relative_to(ROOT)}: a quote left")
-    return html
+    return result
 
 
 def main(parts: set[str] | None = None) -> None:
@@ -1722,7 +1827,7 @@ def main(parts: set[str] | None = None) -> None:
                 canticle=canticle,
                 canto=canto,
                 title=title,
-                body=render_commentary(c, canticle, canto),
+                page=render_commentary(c, canticle, canto),
                 prev=pages[i - 1] if i > 0 else None,
                 next=pages[i + 1] if i + 1 < len(pages) else None,
                 current_commentary=c.key,

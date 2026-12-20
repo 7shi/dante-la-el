@@ -3,12 +3,49 @@
 {% block title %}{{ cui.canticles[canticle] }} {{ canto }} — {{ cui.title }} — {{ site_title }}{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow"><a href="{{ base }}{{ commentary.index }}">{{ cui.title }}</a> · {{ cui.canticles[canticle] }} · {{ cui.canto.format(n=canto) }}</p>
-    <h1>{{ title|safe }}</h1>
+    <p class="eyebrow"><a href="{{ base }}{{ commentary.index }}">{{ cui.title }}</a></p>
+    <h1>{{ cui.canticles[canticle] }} · {{ cui.canto.format(n=canto) }}</h1>
+    <p class="canto-subtitle">{{ title|safe }}</p>
     <p class="draft-note">{{ cui.note.format(url=repo_url)|safe }}</p>
 </header>
-<article class="transcription">
-    {{ body|safe }}
+<article class="transcription commentary-page">
+    {% if page.intro %}
+    <div class="canto-intro">{{ page.intro|safe }}</div>
+    {% endif %}
+    {% for seg in page.segments %}
+    <section class="segment"{% if seg.heading %} id="s{{ seg.start }}"{% endif %}>
+        {% if seg.heading %}
+        <h2 class="segment-heading">
+            <a href="#s{{ seg.start }}">{{ seg.heading|safe }}</a>
+            {% if seg.start %}<span class="segment-range">{{ cui.lines.format(s=seg.start, e=seg.end) if seg.start != seg.end else cui.line.format(n=seg.start) }}</span>{% endif %}
+        </h2>
+        {% endif %}
+        {% for unit in seg.units %}
+        <div class="unit {{ 'annotated' if unit.annotated else 'plain' }}{{ '' if unit.body else ' no-commentary' }}">
+            {% if unit.lines %}
+            <div class="bilingual">
+                {% for n, it, tr, quoted in unit.lines %}
+                <div class="line{{ '' if quoted else ' unquoted' }}{{ ' tercet-end' if n % 3 == 0 and not loop.last else '' }}" id="v{{ n }}">
+                    <span class="lineno"><a href="#v{{ n }}">{{ n }}</a></span>
+                    <span class="text" lang="it">{{ it|safe }}</span>
+                    <span class="text" lang="{{ commentary.key }}">{{ tr|safe }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            {% if unit.body %}
+            <div class="commentary{{ ' commentary-only' if not unit.lines else '' }}">{{ unit.body|safe }}</div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </section>
+    {% endfor %}
+    {% if page.closing %}
+    <section class="conclusion">
+        <h2>{{ page.closing[0]|safe }}</h2>
+        {{ page.closing[1]|safe }}
+    </section>
+    {% endif %}
 </article>
 <nav class="pager">
     {% if prev %}<a class="prev" href="{{ base }}{{ commentary.out(prev[0], prev[1]) }}">&larr; {{ cui.canticles[prev[0]] }} {{ prev[1] }}</a>{% else %}<span></span>{% endif %}

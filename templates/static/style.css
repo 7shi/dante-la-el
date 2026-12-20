@@ -369,8 +369,6 @@ html[lang="ja"] .sidebar-title a { font-style: normal; }
 .transcription table.verse-pair + table.verse-gloss { margin-top: -0.75rem; }
 .verse-gloss td.pair-gloss { width: 100%; }
 .verse-pair tr.tercet:not(:first-child) td { padding-top: 0.8rem; }
-/* The lines of a canto that its commentary (appendix) does not quote. */
-.verse-pair tr.unquoted td { color: var(--link-faint); }
 .commentary-list { padding-left: 0; list-style: none; }
 .commentary-list li { margin: 0 0 0.3rem; }
 .commentary-list li > a { display: inline-block; min-width: 5.5rem; font-family: var(--font-ui); font-size: 0.875rem; }
@@ -388,6 +386,90 @@ a.pair-vnum:hover, .pair-vnum:target { color: var(--accent); }
     .verse-pair td.pair-num { grid-row: span 2; width: auto; }
     .verse-pair td.pair-original, .verse-pair td.pair-translation { width: auto; }
     .verse-pair td.pair-translation { color: var(--ink-soft); }
+}
+
+/* --- commentary pages (appendix) --------------------------------------
+   The design of dante-commentary: the whole canto, line by line, in the
+   sections of the commentary; a quote and the commentary after it make one
+   bordered unit, the lines no quote covers stand alone, dashed and dimmed. */
+
+.commentary-page .canto-intro,
+.commentary-page .conclusion {
+    background: var(--sidebar-bg);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+}
+.commentary-page .conclusion { margin: 2rem 0 0; }
+.commentary-page .conclusion h2 { margin-top: 0; font-size: 1.1rem; }
+.commentary-page .canto-intro > :last-child,
+.commentary-page .conclusion > :last-child,
+.commentary-page .commentary > :last-child { margin-bottom: 0; }
+.canto-subtitle { margin: 0.35rem 0 0; font-size: 1.1rem; color: var(--ink-soft); }
+.commentary-page .segment { margin-top: 1.5rem; }
+.commentary-page h2.segment-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 1.05rem;
+    margin: 0 0 0.5rem;
+}
+.segment-heading a { color: var(--ink); text-decoration: none; }
+.segment-range { font-family: var(--font-ui); font-size: 0.8rem; font-weight: 400; color: var(--link-faint); }
+.unit + .unit { margin-top: 1rem; }
+.bilingual {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 0.75rem 1.25rem;
+}
+.unit.plain .bilingual { background: transparent; border-style: dashed; }
+.unit.annotated:not(.no-commentary) .bilingual { border-radius: 12px 12px 0 0; border-bottom: none; }
+.bilingual .line {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr 1fr;
+    column-gap: 1.25rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+    line-height: 1.6;
+}
+.bilingual .line:last-child { border-bottom: none; }
+.bilingual .line.tercet-end { border-bottom-color: var(--accent); }
+.bilingual .line.unquoted .text { color: var(--link-faint); }
+.bilingual .lineno { text-align: right; padding-top: 0.15rem; }
+.bilingual .lineno a {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    text-decoration: none;
+}
+.bilingual .line:target .lineno a, .bilingual .lineno a:hover { color: var(--accent); }
+.commentary-page .commentary {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-top-color: var(--accent);
+    border-radius: 0 0 12px 12px;
+    padding: 1rem 1.25rem;
+}
+.commentary-page .commentary.commentary-only { border-top-color: var(--rule); border-radius: 12px; }
+/* A quote of lines outside the section (or in the closing section), set in
+   the commentary. */
+.commentary-page table.commentary-verse { margin: 0 0 0.9rem; font-size: 0.95rem; }
+.commentary-verse td.pair-num {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    vertical-align: top;
+    padding-top: 0.2rem;
+}
+@media (max-width: 640px) {
+    .bilingual .line { grid-template-columns: 2rem 1fr; row-gap: 0.15rem; }
+    .bilingual .lineno { grid-row: span 2; }
+    .bilingual .text:last-child { color: var(--ink-soft); }
 }
 
 /* --- pager and footer ------------------------------------------------- */
