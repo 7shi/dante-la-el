@@ -1,4 +1,4 @@
-# テンプル・クラシックス『天国篇』（1910）
+# テンプル・クラシックス『天国篇』（1899）
 
 ウェブサイトの日本語版の目次ページ（texts/temple/paradiso/index-ja.html）の原稿。英語版は [texts/en-paradiso/README.md](../../../texts/en-paradiso/README.md) の最初の段落から作られており、以下はその日本語版にあたる。
 

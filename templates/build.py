@@ -173,7 +173,7 @@ BOOKS = [
     ("en", None, "en", [("en", "texts/en", None)]),
     (
         "temple",
-        "The Temple Classics (1903, 1904, 1910)",
+        "The Temple Classics (1903, 1904, 1899)",
         "en",
         [
             ("en-oelsner", "texts/temple/inferno", "Inferno"),
@@ -257,7 +257,7 @@ LABELS_JA = {
 # The Japanese of the names that the READMEs give in English: the Temple
 # Classics, the short names of its volumes, the parts of the Contents and
 # the heads of their tables.
-BOOK_NAMES_JA = {"temple": "テンプル・クラシックス（1903、1904、1910）"}
+BOOK_NAMES_JA = {"temple": "テンプル・クラシックス（1903、1904、1899）"}
 SHORT_JA = {"Inferno": "地獄篇", "Purgatorio": "煉獄篇", "Paradiso": "天国篇"}
 PARTS_JA = {
     "Front matter": "前付",

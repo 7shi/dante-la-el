@@ -16,7 +16,7 @@ The workflow, which can be reused for other OCR-checked books, is in [GUIDE.md](
 | `ja/en/` | Carlyle's *Inferno* (1889): the Italian text's English prose translation, notes, and front matter | 41 |
 | `ja/en-oelsner/` | The Temple Classics *Inferno* (1903) | 41 |
 | `ja/en-purgatorio/` | The Temple Classics *Purgatorio* (1904) | 40 |
-| `ja/en-paradiso/` | The Temple Classics *Paradiso* (1910) | 39 |
+| `ja/en-paradiso/` | The Temple Classics *Paradiso* (1899) | 39 |
 | `en/grc/`, `ja/grc/` | Musurus's Greek verse translation of the *Inferno* (1882) | 38 |
 | `en/la/`, `ja/la/` | Serravalle's Latin verse translation and commentary (1416, printed 1891) | 110 |
 

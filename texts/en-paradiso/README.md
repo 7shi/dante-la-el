@@ -1,4 +1,4 @@
-# The Temple Classics Paradiso (1910)
+# The Temple Classics Paradiso (1899)
 
 *The Paradiso of Dante Alighieri*, The Temple Classics (London: J. M. Dent & Co.; first issued December 1899, the reprint of November 1910): the Italian text edited by H. Oelsner, the English prose translation and the arguments by Philip H. Wicksteed, the notes by both. The companion of [`../en-oelsner/`](../en-oelsner/) (the *Inferno*) and [`../en-purgatorio/`](../en-purgatorio/), in the same layout: the Italian and the English face each other tercet by tercet; each canto has an argument, the editor's marginal labels, and notes, and some are followed by maps, diagrams or tables.
 
