@@ -123,7 +123,7 @@ anima que est celestis, et corpus quod est terrestre; et in hoc opere animam auc
 
 Modo loquitur de spiritu Sancti Iacobi, {{diceus|dicens}}: Inde movit se unum lumen versus nos, de illa spera unde exivit primitia (scilicet anima Sancti Petri, qui fuit primus princeps Ecclesie), quam Christus fundavit, quam dimisit Christus de vicariis suis.
 
-Et mea domina, scilicet Beatrix, plena letitia, michi dixit: Respice, inspice, ecce Baro, propter quem inferius visitatur Gallitia. Iste baro est Sanctus Iacobus, ad cuius ecclesiam (in qua corpus eius requiescit, quam ecclesiam fecit fieri Karolus Magnus, ad quam visitandam, vadunt multi {{pere grini|peregrini}}, etc.; que ecclesia est in ultimis partibus occidentalibus Christianorum et in regno Hyspanie), [vadunt peregrinantes].
+Et mea domina, scilicet Beatrix, plena letitia, michi dixit: Respice, inspice, ecce Baro, propter quem inferius visitatur Gallitia. Iste baro est Sanctus Iacobus, ad cuius ecclesiam (in qua corpus eius requiescit, quam ecclesiam fecit fieri Karolus Magnus, ad quam visitandam, vadunt multi peregrini, etc.; que ecclesia est in ultimis partibus occidentalibus Christianorum et in regno Hyspanie), [vadunt peregrinantes].
 
 Nunc auctor ponit unam comparationem columbarum, ad ostendendum quomodo fecerunt ad invicem isti duo spiritus apostolici, scilicet Sancti Petri et Sancti Iacobi: quando una columba est in pastura, et alia columba supervenit illi, et una columba applaudit alteri, monstrando affectionem ad invicem. Sicut quando columbus se ponit prope sotium, et unus et alter pandit, gyrando, idest circumeundo se, et murmurando, affectionem; sic vidi ego unum ab alio grandi glorioso principe esse collectum, receptum, laudando cibum qui eos ibi in prandio satiat.
 

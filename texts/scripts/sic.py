@@ -74,7 +74,8 @@ def join(head, tail, join_fixed):
     head[:-1] + sep + tail. When a mark ends `head` (`{{lati-|alti-}}`,
     `{{Ghibil|Ghibel}}-`, `{{them|them-}}`) or begins `tail` (`ne-` / `{{cessita|cessità}}`),
     the join is decided on the fixed side and one mark is written over the joined word, its
-    printed side joined the same way (or with a space where the print has no hyphen)."""
+    printed side joined the same way. A line-end hyphen missing in the print leaves nothing
+    to mark once the line break is gone (`{{them|them-}}` / `selves` gives `themselves`)."""
     hm = MARK_END.search(head)
     tm = MARK.match(tail)
     if not hm and not tm:
@@ -99,7 +100,9 @@ def join(head, tail, join_fixed):
     if hp.endswith("-"):
         p = hp[:-1] + ("-" if core == hf + tf else "") + tp
     else:
-        p = hp + " " + tp
+        p = hp + tp
+    if p == core:
+        return joined
     lst = (hm and hm.group(2)) or (tm and tm.group(2))
     lst = f"{lst}|" if lst else ""
     return f"{pre}{{{{{p}|{lst}{core}}}}}{rest}"
