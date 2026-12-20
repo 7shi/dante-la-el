@@ -18,6 +18,9 @@
     {% if volume.variants|length > 1 %}
     <p>{{ ui.translated[book.lang] }}</p>
     {% endif %}
+    {% if volume.grammars %}
+    <p>{{ ui.grammar_contents }}</p>
+    {% endif %}
     {{ contents|safe }}
 </section>
 {% endblock %}

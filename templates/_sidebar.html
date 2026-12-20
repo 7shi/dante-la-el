@@ -19,7 +19,7 @@
             {% for tf in item.cantos %}
             {% set active = current_file is defined and current_volume == vol.key and current_file == tf.stem %}
             {% if active %}{% set ns.active = tf %}{% endif %}
-            <li><a href="{{ base }}{{ tf.outs(variant) }}" title="{{ tf.titles[variant] }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.canto }}</a></li>
+            <li><a href="{{ base }}{{ tf.link(variant) }}" title="{{ tf.title(variant) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.canto }}</a></li>
             {% endfor %}
         </ul>
         {% if ns.active and ns.active.pages[variant] %}{{ page_list(ns.active) }}{% endif %}
@@ -28,7 +28,7 @@
     {% set tf = item.file %}
     {% set active = current_file is defined and current_volume == vol.key and current_file == tf.stem %}
     <li>
-        <a href="{{ base }}{{ tf.outs(variant) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.titles[variant] }}</a>
+        <a href="{{ base }}{{ tf.link(variant) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.title(variant) }}</a>
         {% if active and tf.pages[variant] %}{{ page_list(tf) }}{% endif %}
     </li>
     {% endif %}

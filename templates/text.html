@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 {% set title = text.titles[variant] %}
-{% block title %}{{ title }}{% if variant == "en" %} ({{ variant_names[variant] }}){% endif %} — {{ volume.names[lang] }} — {{ site_title }}{% endblock %}
+{% block title %}{{ title }}{% if variant == "en" %} ({{ variant_names[variant] }}){% elif variant.endswith("-grammar") %} — {{ variant_names[variant] }}{% endif %} — {{ volume.names[lang] }} — {{ site_title }}{% endblock %}
 {% block meta %}
-{% if volume.variants|length > 1 %}
-{% for v in volume.variants %}
+{% if text.variants|length > 1 %}
+{% for v in text.variants %}
+{% if not v.endswith("-grammar") %}
 <link rel="alternate" hreflang="{{ v or book.lang }}" href="{{ text.name(v) }}">
+{% endif %}
 {% endfor %}
 {% endif %}
 {% endblock %}
@@ -13,10 +15,10 @@
 <header class="page-header">
     <p class="eyebrow"><a href="{{ ui.home }}">{{ volume.names[lang] }}</a>{% if text.part %} · {{ parts_ja.get(text.part, text.part) if lang == "ja" else text.part }}{% endif %} · pp. {{ text.printed }}</p>
     <h1>{% if not variant and text.heading_html %}{{ text.heading_html|safe }}{% else %}{{ title }}{% endif %}</h1>
-    {% if volume.variants|length > 1 %}
+    {% if text.variants|length > 1 %}
     <nav class="variant-tabs" aria-label="{{ ui.language }}">
-        {% for v in volume.variants %}
-        {% if v == variant %}<span aria-current="page">{{ variant_names[v] }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v or book.lang }}">{{ variant_names[v] }}</a>{% endif %}
+        {% for v in text.variants %}
+        {% if v == variant %}<span aria-current="page">{{ variant_names[v] }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v.split("-")[0] or book.lang }}">{{ variant_names[v] }}</a>{% endif %}
         {% endfor %}
     </nav>
     {% endif %}
@@ -33,7 +35,7 @@
     {% if prev %}<a class="prev" href="{{ prev.name(variant) }}">&larr; {{ prev.titles[variant] }}</a>{% else %}<span></span>{% endif %}
     {% if next %}<a class="next" href="{{ next.name(variant) }}">{{ next.titles[variant] }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
-{% if volume.variants|length > 1 %}
+{% if text.variants|length > 1 %}
 <script>
 // Carry the printed page in view over to the other variants: they share the
 // anchors of the pages (#p-5).
