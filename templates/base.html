@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ lang }}">
+<html lang="{{ page_lang or lang }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,7 +15,7 @@
         {% include "_sidebar.html" %}
         <main class="content">
             {% block content %}{% endblock %}
-            <footer class="page-footer">
+            <footer class="page-footer"{% if page_lang %} lang="{{ lang }}"{% endif %}>
                 {% block footer %}{% endblock %}
                 <p>{{ ui.footer }}{{ " " if lang == "en" }}<a href="{{ repo_url }}">{{ ui.github }}</a>{{ "。" if lang == "ja" else "." }}</p>
             </footer>

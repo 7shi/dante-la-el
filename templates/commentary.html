@@ -1,16 +1,17 @@
 {% extends "base.html" %}
-{% block title %}{{ ui.canticles[canticle] }} {{ canto }} — {{ commentary.title(lang) }} — {{ site_title }}{% endblock %}
+{% set cui = commentary.ui %}
+{% block title %}{{ cui.canticles[canticle] }} {{ canto }} — {{ cui.title }} — {{ site_title }}{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow"><a href="{{ base }}{{ commentary.index(lang) }}">{{ commentary.title(lang) }}</a> · {{ ui.canticles[canticle] }} · {{ ui.canto.format(n=canto) }}</p>
-    <h1 lang="{{ commentary.key }}">{{ title|safe }}</h1>
-    <p class="draft-note">{{ note|safe }}</p>
+    <p class="eyebrow"><a href="{{ base }}{{ commentary.index }}">{{ cui.title }}</a> · {{ cui.canticles[canticle] }} · {{ cui.canto.format(n=canto) }}</p>
+    <h1>{{ title|safe }}</h1>
+    <p class="draft-note">{{ cui.note.format(url=repo_url)|safe }}</p>
 </header>
-<article class="transcription" lang="{{ commentary.key }}">
+<article class="transcription">
     {{ body|safe }}
 </article>
 <nav class="pager">
-    {% if prev %}<a class="prev" href="{{ base }}{{ commentary.out(prev[0], prev[1]) }}">&larr; {{ ui.canticles[prev[0]] }} {{ prev[1] }}</a>{% else %}<span></span>{% endif %}
-    {% if next %}<a class="next" href="{{ base }}{{ commentary.out(next[0], next[1]) }}">{{ ui.canticles[next[0]] }} {{ next[1] }} &rarr;</a>{% else %}<span></span>{% endif %}
+    {% if prev %}<a class="prev" href="{{ base }}{{ commentary.out(prev[0], prev[1]) }}">&larr; {{ cui.canticles[prev[0]] }} {{ prev[1] }}</a>{% else %}<span></span>{% endif %}
+    {% if next %}<a class="next" href="{{ base }}{{ commentary.out(next[0], next[1]) }}">{{ cui.canticles[next[0]] }} {{ next[1] }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
 {% endblock %}

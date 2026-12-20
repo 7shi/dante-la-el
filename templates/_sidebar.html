@@ -36,7 +36,7 @@
     {% endfor %}
 </ul>
 {% endmacro %}
-<nav class="sidebar" aria-label="{{ ui.contents }}">
+<nav class="sidebar" aria-label="{{ ui.contents }}"{% if page_lang %} lang="{{ lang }}"{% endif %}>
     <div class="sidebar-title"><a href="{{ base }}{{ ui.home }}">{{ site_title }}</a></div>
     <p class="sidebar-group">{{ ui.books }}</p>
     {% for book in books %}
@@ -64,12 +64,12 @@
     {% for c in commentaries %}
     {% set current = current_commentary is defined and current_commentary == c.key %}
     <section class="sidebar-book{% if current %} current{% endif %}">
-        <h2><a href="{{ base }}{{ c.index(lang) }}"{% if current and current_canto is not defined %} class="active" aria-current="page"{% endif %}>{{ c.names[lang] }}</a></h2>
+        <h2><a href="{{ base }}{{ c.index }}"{% if current and current_canto is not defined %} class="active" aria-current="page"{% endif %}>{{ c.names[lang] }}</a></h2>
         {% if current %}
         <ul class="sidebar-volumes">
             {% for canticle in canticles %}
             <li>
-                <h3>{{ ui.canticles[canticle] }}</h3>
+                <h3 lang="{{ c.key }}">{{ c.ui.canticles[canticle] }}</h3>
                 <ul class="sidebar-files">
                     <li>
                         <ul class="sidebar-cantos" aria-label="{{ ui.cantos }}">

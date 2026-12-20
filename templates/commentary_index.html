@@ -1,24 +1,23 @@
 {% extends "base.html" %}
-{% block title %}{{ commentary.title(lang) }} — {{ site_title }}{% endblock %}
-{% block meta %}{% include "_alternates.html" %}{% endblock %}
+{% set cui = commentary.ui %}
+{% block title %}{{ cui.title }} — {{ site_title }}{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow">{{ ui.commentaries }}</p>
-    <h1>{{ commentary.title(lang) }}</h1>
-    {% include "_lang_tabs.html" %}
+    <p class="eyebrow">{{ cui.appendix }}</p>
+    <h1>{{ cui.title }}</h1>
 </header>
 <section class="prose">
-    <p>{{ ui.commentary_intro }}</p>
-    <p>{{ ui.commentary_note.format(url=repo_url)|safe }}</p>
+    <p>{{ cui.intro }}</p>
+    <p>{{ cui.note.format(url=repo_url)|safe }}</p>
 </section>
 <section class="contents">
-    <h2>{{ ui.contents }}</h2>
-    <p>{{ ui.commentary_contents }}</p>
+    <h2>{{ cui.contents }}</h2>
+    <p>{{ cui.contents_note }}</p>
     {% for canticle in canticles %}
-    <h3>{{ ui.canticles[canticle] }}</h3>
+    <h3>{{ cui.canticles[canticle] }}</h3>
     <ul class="commentary-list">
         {% for n, t in commentary.cantos[canticle] %}
-        <li><a href="{{ base }}{{ commentary.out(canticle, n) }}">{{ ui.canto.format(n=n) }}</a> <span lang="{{ commentary.key }}">{{ t|safe }}</span></li>
+        <li><a href="{{ base }}{{ commentary.out(canticle, n) }}">{{ cui.canto.format(n=n) }}</a> <span>{{ t|safe }}</span></li>
         {% endfor %}
     </ul>
     {% endfor %}

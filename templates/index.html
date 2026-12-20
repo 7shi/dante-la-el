@@ -22,7 +22,7 @@
     <p>{{ ui.commentary_intro }}</p>
     <ul>
         {% for c in commentaries %}
-        <li><a href="{{ c.index(lang) }}">{{ c.title(lang) }}</a></li>
+        <li><a href="{{ c.index }}">{{ c.title(lang) }}</a></li>
         {% endfor %}
     </ul>
 </section>
