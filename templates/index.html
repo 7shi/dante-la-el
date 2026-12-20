@@ -21,8 +21,8 @@
     <h2>{{ ui.commentaries }}</h2>
     <p>{{ ui.commentary_intro }}</p>
     <ul>
-        {% for name in ui.commentary_langs %}
-        <li>{{ name }}</li>
+        {% for c in commentaries %}
+        <li><a href="{{ c.index(lang) }}">{{ c.title(lang) }}</a></li>
         {% endfor %}
     </ul>
 </section>

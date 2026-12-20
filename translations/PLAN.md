@@ -199,7 +199,8 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
    `en/la/` and `ja/la/` landed (2026-12-10; see Japanese landed above). The bracketed name
    forms and the nouns of lemmas quoting the poem were settled (2026-12-10; see DONE.md).
 2. `translations/README.md`: written (2026-12-10).
-3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`.
+3. HTML side-by-side conversion pairing `texts/` and `translations/{en,ja}/`: done (2026-12-20;
+   the site of `templates/`, see templates/README.md).
 4. Resolve all `for-main.tsv` items (`ocr/` → reconvert `texts/`): none open (2026-12-10).
 
 Commits when the user asks.

@@ -61,9 +61,29 @@
     </section>
     {% endfor %}
     <p class="sidebar-group">{{ ui.commentaries }}</p>
-    {% for name in ui.commentary_langs %}
-    <section class="sidebar-book">
-        <h2>{{ name }}</h2>
+    {% for c in commentaries %}
+    {% set current = current_commentary is defined and current_commentary == c.key %}
+    <section class="sidebar-book{% if current %} current{% endif %}">
+        <h2><a href="{{ base }}{{ c.index(lang) }}"{% if current and current_canto is not defined %} class="active" aria-current="page"{% endif %}>{{ c.names[lang] }}</a></h2>
+        {% if current %}
+        <ul class="sidebar-volumes">
+            {% for canticle in canticles %}
+            <li>
+                <h3>{{ ui.canticles[canticle] }}</h3>
+                <ul class="sidebar-files">
+                    <li>
+                        <ul class="sidebar-cantos" aria-label="{{ ui.cantos }}">
+                            {% for n, t in c.cantos[canticle] %}
+                            {% set active = current_canto is defined and current_canticle == canticle and current_canto == n %}
+                            <li><a href="{{ base }}{{ c.out(canticle, n) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ n }}</a></li>
+                            {% endfor %}
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
     </section>
     {% endfor %}
 </nav>

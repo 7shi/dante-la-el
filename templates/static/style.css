@@ -369,6 +369,11 @@ html[lang="ja"] .sidebar-title a { font-style: normal; }
 .transcription table.verse-pair + table.verse-gloss { margin-top: -0.75rem; }
 .verse-gloss td.pair-gloss { width: 100%; }
 .verse-pair tr.tercet:not(:first-child) td { padding-top: 0.8rem; }
+/* The lines of a canto that its commentary (appendix) does not quote. */
+.verse-pair tr.unquoted td { color: var(--link-faint); }
+.commentary-list { padding-left: 0; list-style: none; }
+.commentary-list li { margin: 0 0 0.3rem; }
+.commentary-list li > a { display: inline-block; min-width: 5.5rem; font-family: var(--font-ui); font-size: 0.875rem; }
 .pair-vnum {
     font-family: var(--font-ui);
     font-size: 0.75rem;
