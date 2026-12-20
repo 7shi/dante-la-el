@@ -1254,13 +1254,13 @@ def root_section(name: str, src: Path = ROOT / "README.md") -> str:
 
 def landing(lang: str) -> tuple[Path, str, str]:
     """The landing page: the README it comes from, the site title and the
-    introduction (the paragraph under the heading of the root README; in
+    introduction (the two paragraphs under the heading of the root README; in
     Japanese, translations/ja/README.md, its heading and its section
     このサイトについて)."""
     if lang == "ja" and JA_README.exists():
         title = JA_README.read_text().splitlines()[0].lstrip("# ").strip()
         return JA_README, title, root_section("このサイトについて", JA_README)
-    return ROOT / "README.md", SITE_TITLE, (ROOT / "README.md").read_text().split("\n\n")[1]
+    return ROOT / "README.md", SITE_TITLE, "\n\n".join((ROOT / "README.md").read_text().split("\n\n")[1:3])
 
 
 # The groups of the Source section of the root README, by the start of
