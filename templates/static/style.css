@@ -437,7 +437,6 @@ a.pair-vnum:hover, .pair-vnum:target { color: var(--accent); }
 }
 .bilingual .line:last-child { border-bottom: none; }
 .bilingual .line.tercet-end { border-bottom-color: var(--accent); }
-.bilingual .line.unquoted .text { color: var(--link-faint); }
 .bilingual .lineno { text-align: right; padding-top: 0.15rem; }
 .bilingual .lineno a {
     font-family: var(--font-ui);

@@ -197,10 +197,9 @@ file|description
   comment under its heading (`<!-- lines 13-18 -->`); the ranges tile
   the canto.  In a section, a quote reference
   (`<!-- quote it 1-3 verse=el/it -->`) and the commentary after it make
-  one unit, placed by its lines (a section may quote out of order), with
-  the lines between its first and last line that it does not quote
-  dimmed; the lines no quote of the section covers stand alone, dashed
-  and dimmed.  A quote outside the range of its section (a reference to
+  one unit, placed by its lines (a section may quote out of order); the
+  lines no quote of the section covers stand alone on a plain, dashed
+  panel, in text as dark as the quoted lines.  A quote outside the range of its section (a reference to
   lines discussed in another section) and a quote in the closing section
   are set as small tables (`.commentary-verse`) in the commentary.  A
   commentary whose ranges do not tile the canto is set as its sections

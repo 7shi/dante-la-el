@@ -1418,8 +1418,7 @@ COMMENTARY_UI = {
         ),
         "contents": "Contents",
         "contents_note": (
-            "The pages set the whole canto, line by line, in the Italian and the translation; "
-            "the lines that the commentary does not quote are dimmed."
+            "The pages set the whole canto, line by line, in the Italian and the translation."
         ),
         "canticles": {"inferno": "Inferno", "purgatorio": "Purgatorio", "paradiso": "Paradiso"},
         "canto": "Canto {n}",
@@ -1444,8 +1443,7 @@ COMMENTARY_UI = {
         ),
         "contents": "Περιεχόμενα",
         "contents_note": (
-            "Κάθε σελίδα παραθέτει ολόκληρο το άσμα, στίχο προς στίχο, στα ιταλικά και σε μετάφραση· "
-            "οι στίχοι που δεν παραθέτουν τα σχόλια εμφανίζονται αχνοί."
+            "Κάθε σελίδα παραθέτει ολόκληρο το άσμα, στίχο προς στίχο, στα ιταλικά και σε μετάφραση."
         ),
         "canticles": {"inferno": "Κόλαση", "purgatorio": "Καθαρτήριο", "paradiso": "Παράδεισος"},
         "canto": "Άσμα {n}",
@@ -1469,8 +1467,7 @@ COMMENTARY_UI = {
         ),
         "contents": "Enhavo",
         "contents_note": (
-            "Ĉiu paĝo donas la tutan kanton, verson post verso, en la itala kaj en la traduko; "
-            "la versoj, kiujn la komentario ne citas, estas montrataj pale."
+            "Ĉiu paĝo donas la tutan kanton, verson post verso, en la itala kaj en la traduko."
         ),
         "canticles": {"inferno": "Infero", "purgatorio": "Purgatorio", "paradiso": "Paradizo"},
         "canto": "Kanto {n}",
@@ -1523,7 +1520,7 @@ def render_commentary(c: Commentary, canticle: str, canto: int) -> dict:
     commentary, each section over the lines its range comment
     (`<!-- lines 1-12 -->` under its heading) gives.  A quote and the
     commentary after it make one unit, placed by its lines; the lines no
-    quote covers stand alone, dimmed.  A quote outside the range of its
+    quote covers stand alone, without commentary.  A quote outside the range of its
     section (a reference to lines discussed elsewhere) and a quote in the
     closing section are set in the commentary as small tables.  A commentary
     whose ranges do not tile the canto is set as sections of commentary
