@@ -362,6 +362,10 @@ html[lang="ja"] .sidebar-title a { font-style: normal; }
 .verse-pair td { padding: 0 0.75rem 0 0; border: none; line-height: 1.6; }
 .verse-pair td.pair-num { width: 2.5rem; padding-right: 0.5rem; text-align: right; }
 .verse-pair td.pair-original, .verse-pair td.pair-translation { width: 50%; }
+/* Under a table of the Greek and the Modern Greek (el-grc), the table of the
+   translations of the Greek. */
+.transcription table.verse-pair + table.verse-gloss { margin-top: -0.75rem; }
+.verse-gloss td.pair-gloss { width: 100%; }
 .verse-pair tr.tercet:not(:first-child) td { padding-top: 0.8rem; }
 .pair-vnum {
     font-family: var(--font-ui);

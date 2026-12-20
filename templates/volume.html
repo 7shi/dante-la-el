@@ -19,7 +19,7 @@
     <p>{{ ui.translated[book.lang] }}</p>
     {% endif %}
     {% if volume.grammars %}
-    <p>{{ ui.grammar_contents }}</p>
+    <p>{{ ui.grammar_contents }}{% if volume.grammars|select("in", ["en-grammar-el", "ja-grammar-el"])|list %}{{ ui.grammar_el_contents }}{% endif %}</p>
     {% endif %}
     {{ contents|safe }}
 </section>

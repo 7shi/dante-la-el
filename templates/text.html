@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% set title = text.titles[variant] %}
-{% block title %}{{ title }}{% if variant == "en" %} ({{ variant_names[variant] }}){% elif variant.endswith("-grammar") %} — {{ variant_names[variant] }}{% endif %} — {{ volume.names[lang] }} — {{ site_title }}{% endblock %}
+{% block title %}{{ title }}{% if variant == "en" %} ({{ variant_names[variant] }}){% elif "-grammar" in variant %} — {{ variant_names[variant] }}{% endif %} — {{ volume.names[lang] }} — {{ site_title }}{% endblock %}
 {% block meta %}
 {% if text.variants|length > 1 %}
 {% for v in text.variants %}
-{% if not v.endswith("-grammar") %}
+{% if "-grammar" not in v %}
 <link rel="alternate" hreflang="{{ v or book.lang }}" href="{{ text.name(v) }}">
 {% endif %}
 {% endfor %}
