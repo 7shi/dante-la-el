@@ -111,6 +111,15 @@ TRANSLATIONS = ["en", "ja"]
 # for grc), after the other.
 GRAMMARS = ["en-grammar", "en-grammar-el", "ja-grammar", "ja-grammar-el"]
 
+# The transcriptions written wholly in another language than that of their
+# book, by "VOLUME/STEM": the Italian front matter of the Latin book, by its
+# editors.  (Pages that only mix in another language, as the Italian essays
+# that close the Latin cantos, keep the language of the book.)
+ORIGINAL_LANGS = {
+    "la/002-dedication-to-leo-xiii": "it",
+    "la/003-notizie-preliminari": "it",
+}
+
 # The wording of the site in each language of its pages: the English pages
 # (the transcriptions and the English translations) and the Japanese ones.
 # The Japanese site title, the introduction of the landing page and the
@@ -141,7 +150,7 @@ UI = {
         "github": "Source on GitHub",
         # The tabs of a text page: "" by the language of the book.
         "variants": {
-            "": {"en": "English", "grc": "Greek", "la": "Latin"},
+            "": {"en": "English", "grc": "Greek", "la": "Latin", "it": "Italian"},
             "en": "English",
             "ja": "Japanese",
             "en-grammar": "English (grammar)",
@@ -199,7 +208,7 @@ UI = {
         "footer": "パブリックドメインの書籍の翻刻（ページ画像と照合済み）。",
         "github": "GitHub のソース",
         "variants": {
-            "": {"en": "英語", "grc": "ギリシア語", "la": "ラテン語"},
+            "": {"en": "英語", "grc": "ギリシア語", "la": "ラテン語", "it": "イタリア語"},
             "en": "英語",
             "ja": "日本語",
             "en-grammar": "英語（文法解説）",
@@ -1778,6 +1787,7 @@ def main(parts: set[str] | None = None) -> None:
                         if book.lang != "en":
                             note += UI[lang]["verse_note"]
                     names = UI[lang]["variants"]
+                    original_lang = ORIGINAL_LANGS.get(f"{tf.volume}/{tf.stem}", book.lang)
                     # the pages of the same variant, in the order of the volume
                     files = [f for f in vol.files if variant in f.variants]
                     i = files.index(tf)
@@ -1790,10 +1800,11 @@ def main(parts: set[str] | None = None) -> None:
                         variant=variant,
                         has_sic=not variant and 'class="sic' in rendered[tf.outs(variant)] + tf.heading_html,
                         variant_names={
-                            v: names[v][book.lang] if v == "" else names[v] for v in tf.variants
+                            v: names[v][original_lang] if v == "" else names[v] for v in tf.variants
                         },
+                        original_lang=original_lang,
                         draft_note=note,
-                        article_lang=lang if variant in GRAMMARS else variant or book.lang,
+                        article_lang=lang if variant in GRAMMARS else variant or original_lang,
                         body=rendered[tf.outs(variant)],
                         prev=files[i - 1] if i > 0 else None,
                         next=files[i + 1] if i + 1 < len(files) else None,

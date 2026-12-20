@@ -5,7 +5,7 @@
 {% if text.variants|length > 1 %}
 {% for v in text.variants %}
 {% if "-grammar" not in v %}
-<link rel="alternate" hreflang="{{ v or book.lang }}" href="{{ text.name(v) }}">
+<link rel="alternate" hreflang="{{ v or original_lang }}" href="{{ text.name(v) }}">
 {% endif %}
 {% endfor %}
 {% endif %}
@@ -18,7 +18,7 @@
     {% if text.variants|length > 1 %}
     <nav class="variant-tabs" aria-label="{{ ui.language }}">
         {% for v in text.variants %}
-        {% if v == variant %}<span aria-current="page">{{ variant_names[v]|tab }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v.split("-")[0] or book.lang }}">{{ variant_names[v]|tab }}</a>{% endif %}
+        {% if v == variant %}<span aria-current="page">{{ variant_names[v]|tab }}</span>{% else %}<a href="{{ text.name(v) }}" hreflang="{{ v.split("-")[0] or original_lang }}">{{ variant_names[v]|tab }}</a>{% endif %}
         {% endfor %}
     </nav>
     {% endif %}

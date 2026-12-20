@@ -101,7 +101,9 @@ file|description
 - **Translations**: each section file has a page for each of its
   translations in `translations/LANG/DIR/` (`004-canto-01-en.html`,
   `004-canto-01-ja.html`).  Tabs under the title link the pages (Greek
-  or Latin, English, Japanese; English, Japanese), and a small
+  or Latin, English, Japanese; English, Japanese; Italian for the two
+  Italian files of the Latin book, `ORIGINAL_LANGS` in build.py, which
+  also give their transcriptions `lang="it"`), and a small
   script carries the printed page in view over as the anchor (`#p-5`),
   since they share the page marks; the `hreflang` alternates name all.
   On a translation the sidebar and the pager link to the translations
