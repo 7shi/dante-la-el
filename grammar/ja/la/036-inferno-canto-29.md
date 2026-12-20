@@ -444,8 +444,8 @@
 
 <!-- quote la-la 103-105 verse=ja/la-la -->
 
-- *Si vestra memoria non s’imbolet* は、イタリア語で *se* が導く呼びかけを保つ。ここに述べる願いが106行の依頼につながる。*vestra memoria* は単数主格で、「あなた方についての記憶」の意である。*s’imbolet* は2つの言語の形を組み合わせた *s’imboli* の訳である。エリジオン（母音字省略）を受けた俗語の再帰代名詞 *s’* を残し、借用した動詞にはラテン語の接続法現在3人称単数の語尾を付けている。*-et* は能動態の語尾であるが、意味は「奪い去られる」という受動態である。
-- *In vestro mundo* では *in* に場所を表す奪格が続く。ここでの所有詞 *vestro*「あなた方の」は、この写本の *primo*「最初の」とは異なる本文の読み、あるいは異なる解釈を反映している。*de humanis mentibus* は *dell’humane menti* を、奪い去ることを表す動詞に結びつけた訳である。*de* と複数奪格によって、どこから記憶が奪われうるのかを示す。
+- *Si vestra memoria non s’imbolet* は、イタリア語で *se* が導く呼びかけを保つ。ここに述べる願いが106行の依頼につながる。*vestra memoria* は単数主格で、「あなたがたについての記憶」の意である。*s’imbolet* は2つの言語の形を組み合わせた *s’imboli* の訳である。エリジオン（母音字省略）を受けた俗語の再帰代名詞 *s’* を残し、借用した動詞にはラテン語の接続法現在3人称単数の語尾を付けている。*-et* は能動態の語尾であるが、意味は「奪い去られる」という受動態である。
+- *In vestro mundo* では *in* に場所を表す奪格が続く。ここでの所有詞 *vestro*「あなたがたの」は、この写本の *primo*「最初の」とは異なる本文の読み、あるいは異なる解釈を反映している。*de humanis mentibus* は *dell’humane menti* を、奪い去ることを表す動詞に結びつけた訳である。*de* と複数奪格によって、どこから記憶が奪われうるのかを示す。
 - *Sed ipsa vivat* は *ma s’ella viva* の対比を保つが、*si* は繰り返さない。強意の主格 *ipsa* が女性名詞 *memoria* を受け、*vivat*（*vivo* の能動態接続法現在3人称単数）が引き続き願いを表す。*doppo molti soli* に代わる *sub multos soles* では、*sub* に複数対格を伴わせることで、多くの太陽が過ぎた後にも記憶が残るとするのではなく、そのもとで記憶が生き続けるべき時として、多くの太陽を示している。
 
 <!-- quote la-it 106 verse=ja/la-it -->
@@ -460,7 +460,7 @@
 <!-- quote la-la 107-108 verse=ja/la-la -->
 
 - *Vestra incomportabilis et fastidiosa pena* は、冠詞を省き、*la vostra sconcia e fastidiosa pena* の語順に忠実に従う。形容詞はいずれも女性単数主格の *pena* に一致する。これは *poena* の中世の綴りで、*terreat* の主語である。*incomportabilis*「耐え難い」は、*sconcia* を、姿を醜くするという点からではなく、耐えられないという点から解した訳である。*fastidiosa* はイタリア語の形容詞をほぼそのまま再現する。
-- *Ut publicetis michi* は、前置詞に導かれた不定詞 *di palesarvi a me* を、*ut* と *publicetis*（*publico*「明らかにする」の能動態接続法現在2人称複数）で置き換える。意味の上では「あなた方が私に素性を明かすのを」と、思いとどまらせる動作にかかる。ここでの *ut* は、その動詞に続く節を緩やかに結ぶもので、より古典ラテン語らしい *quominus* は用いられていない。*michi* は *a me* に当たる。イタリア語の *palesarvi* と *non vi spaventi* にある2つの接語に対し、ラテン語で明示される *vos* は1つだけである。これを *non terreat* と結びつけて読めば、脅かされる相手を指し、*publicetis* の再帰の目的語は省略されていると解される。
+- *Ut publicetis michi* は、前置詞に導かれた不定詞 *di palesarvi a me* を、*ut* と *publicetis*（*publico*「明らかにする」の能動態接続法現在2人称複数）で置き換える。意味の上では「あなたがたが私に素性を明かすのを」と、思いとどまらせる動作にかかる。ここでの *ut* は、その動詞に続く節を緩やかに結ぶもので、より古典ラテン語らしい *quominus* は用いられていない。*michi* は *a me* に当たる。イタリア語の *palesarvi* と *non vi spaventi* にある2つの接語に対し、ラテン語で明示される *vos* は1つだけである。これを *non terreat* と結びつけて読めば、脅かされる相手を指し、*publicetis* の再帰の目的語は省略されていると解される。
 - *non terreat* は否定の命令を表し、*terreo* の能動態接続法現在3人称単数を用いて *non … spaventi* に対応する。古典ラテン語で接続法による命令の否定に通常用いる *ne* ではなく *non* を用いるのは、イタリア語に従ったものである。
 
 ## 109–120行 — 火刑と錬金術による断罪

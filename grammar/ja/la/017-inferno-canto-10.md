@@ -104,7 +104,7 @@
 
 <!-- quote la-la 25-27 verse=ja/la-la -->
 
-- *Tua loquela te facit manifestum* は *La tua loquela ti fa manifesto* の語順に従い、冠詞だけを落としている。*Tua* は女性・単数・主格の *loquela*「話し方」と一致する。*facit*（*facio* の直説法・現在・能動態・3人称単数）は *te* を対格の目的語とし、*manifestum* をそれに一致する述語形容詞として、「お前が何者かを分かるようにする」の意を表す。
+- *Tua loquela te facit manifestum* は *La tua loquela ti fa manifesto* の語順に従い、冠詞だけを落としている。*Tua* は女性・単数・主格の *loquela*「話し方」と一致する。*facit*（*facio* の直説法・現在・能動態・3人称単数）は *te* を対格の目的語とし、*manifestum* をそれに一致する述語形容詞として、「あなたが何者かを分かるようにする」の意を表す。
 - *Ex illa nobili patria natum* は、*Di quella nobil patria natio* と同じく、出身を表す句を、その句が修飾する語の前に置いている。*Ex* は奪格を取るため、*illa nobili patria* となる。イタリア語の形容詞 *natio*「その地生まれの」に当たるラテン語の *natum* は、形式受動態動詞 *nascor* の完了分詞で、「生まれた」の意である。男性・単数・対格であり、*patria* ではなく *te* と一致する。
 - *Cui* は *a la qual* を格だけで表す。先行詞は *patria* だが、*molestus*「煩わしい」が、煩わしさを被る人や事物を与格に取るため、与格となる。*forte* はここでは副詞で、*forse* に対応する。*fui* は *sum* の直説法・完了・1人称単数である。*nimis molestus* は *troppo molesto* に倣うが、ここでの述語形容詞は、明示されていない1人称の主語と一致して主格となる。
 
@@ -209,7 +209,7 @@
 
 <!-- quote la-la 51 verse=ja/la-la -->
 
-- *Sed vestri* は *Ma e vostri* に倣う。*vestri* は所有形容詞 *vester* を名詞的に用いた形（男性・複数・主格、「あなた方の者たち」）であり、イタリア語の複数の冠詞 *e* に対応するものはない。*non apprehenderunt bene* は *non appreser ben* と語順が一致する。*apprehenderunt*（*apprehendo* の直説法・能動態・完了の3人称複数）では、イタリア語の動詞と同根のラテン語動詞を「学んだ、習得した」の意味で用いている。
+- *Sed vestri* は *Ma e vostri* に倣う。*vestri* は所有形容詞 *vester* を名詞的に用いた形（男性・複数・主格、「あなたがたの者たち」）であり、イタリア語の複数の冠詞 *e* に対応するものはない。*non apprehenderunt bene* は *non appreser ben* と語順が一致する。*apprehenderunt*（*apprehendo* の直説法・能動態・完了の3人称複数）では、イタリア語の動詞と同根のラテン語動詞を「学んだ、習得した」の意味で用いている。
 - *illam artem* は *quell’arte* を、単なる冠詞ではなく指示詞を用いて訳す。*illam*（*ille* の格変化形）は *artem*（*ars* の格変化形）と女性・単数・対格で一致し、句全体が *apprehenderunt* の目的語である。
 
 <!-- quote la-it 52-53 verse=ja/la-it -->
@@ -390,7 +390,7 @@
 <!-- quote la-la 94 verse=ja/la-la -->
 
 - *De!* はイタリア語の間投詞をそのまま移したものである。*si quiescat* は願望を表す定型句 *se riposi* にならう。*quiescat* は *quiesco* の能動態接続法現在3人称単数で、希求法の働きをし、条件に対する帰結は明示されていない。
-- *amodo*「今から後」は中世ラテン語の副詞で、位置の上では *mai*「いつか」に対応するが、意味は厳密には一致しない。*vestrum semen* は後置された主語で、*semen* は中性単数主格であり、所有形容詞もこれに一致する。所有者の人称はこの写本の *nostra semenza* と異なり、*vestrum* は「私たちの」ではなく「あなた方の」の意である。
+- *amodo*「今から後」は中世ラテン語の副詞で、位置の上では *mai*「いつか」に対応するが、意味は厳密には一致しない。*vestrum semen* は後置された主語で、*semen* は中性単数主格であり、所有形容詞もこれに一致する。所有者の人称はこの写本の *nostra semenza* と異なり、*vestrum* は「私たちの」ではなく「あなたがたの」の意である。
 
 <!-- quote la-it 95-96 verse=ja/la-it -->
 
@@ -405,7 +405,7 @@
 <!-- quote la-la 97-99 verse=ja/la-la -->
 
 - *Videtur quod vos videatis* は *E’ par che voi veggiate* を忠実になぞる。*Videtur* は *video* の受動態直説法現在3人称単数で、「～と思われる」の意で非人称に用いられる。不定詞を伴う古典ラテン語の人称構文ではなく、イタリア語の型に従って *quod* が定形動詞をもつ内容節を導く。*vos* は明示された *voi* を残したもので、*videatis* は *video* の能動態接続法現在2人称複数であり、*veggiate* に対応する。挿入句 *si bene audio* も同様に *se ben odo* を残しており、*audio* は能動態直説法現在1人称単数である。
-- *Ante* は98行の冒頭にあるが、修飾するのは *videatis* であり、「あなた方は前もって見る」の意となる。写本の98行にこれに当たる語はない。*illud quod* は *ciò che* の訳で、*illud* は *videatis* の中性単数対格の目的語、関係代名詞 *quod* は *adducit*（*adduco* の能動態直説法現在3人称単数）の目的語である。中性単数主格の主語 *tempus* には、*presente* に当たる形容詞が付かない。*secum* は再帰代名詞 *se* に *cum* を後置した形で、*tempus* を指す。*seco* が *tempo* を指すのと同じである。
+- *Ante* は98行の冒頭にあるが、修飾するのは *videatis* であり、「あなたがたは前もって見る」の意となる。写本の98行にこれに当たる語はない。*illud quod* は *ciò che* の訳で、*illud* は *videatis* の中性単数対格の目的語、関係代名詞 *quod* は *adducit*（*adduco* の能動態直説法現在3人称単数）の目的語である。中性単数主格の主語 *tempus* には、*presente* に当たる形容詞が付かない。*secum* は再帰代名詞 *se* に *cum* を後置した形で、*tempus* を指す。*seco* が *tempo* を指すのと同じである。
 - *Et in presenti* は構文の上では *E nel futuro* に対応するが、読みは異なる。*presenti*（古典ラテン語の綴りは *praesenti*）は *in* に続く単数奪格で、*tempore* が省略されている。したがってラテン語では、*ante* すなわち前もって見ることと、*in presenti* すなわち現在については見方が異なることとが対比される。これに対して、所掲のイタリア語本文が明示するのは98行では現在、99行では未来である。
 - *tenetis alium modum* は *tenete altro modo* に忠実で、*alium* は直接目的語である男性単数対格の *modum* と一致する。*tenetis* は *teneo* の能動態直説法現在2人称複数である。対比の後半に用いられるのは直説法であって、*videatis* と並ぶ2つ目の接続法ではない。
 
@@ -432,7 +432,7 @@
 - *Quando se appropinquant, et sunt* は *Quando s’appressono* の時を表す接続詞と再帰表現を保つ。*appropinquant* は *appropinquo* の能動態直説法現在3人称複数である。このラテン語動詞は再帰代名詞なしで「近づく」の意を表せるが、イタリア語の用法に従って対格の再帰代名詞 *se* を伴う。*et* が *o* に代わるため、2つの直説法現在の動詞は二者択一ではなく並列的な付加を表す。*sunt* は述語形容詞を伴わず、「現にそこにある」の意で用いられる。
 - *totus est vanus / Noster intellectus* は *tutt’è vano / Nostro intellecto* と同じく、主語を後置し、2つの形容詞の間に *est* を置く。*totus* は主語をその全体にわたって捉え、*vanus* は述語として用いられる。どちらも、所有詞 *noster* および第4変化名詞 *intellectus* と同じく男性単数主格である。
 - *et si alter non nobis apportat* は *e s’altri non ci apporta* に従う。*alter*（男性単数主格）は名詞的に用いられ、「ほかの者」の意である。*nobis* は *ci* に当たり、受け手を表す与格である。*apportat*（*apporto* の能動態直説法現在3人称単数）は、「もたらす」という具体的な動詞をそのまま用い、目的語も明示しない。*si* は、成否を未定とする条件を表し、直説法現在を伴う。
-- 主節 *nihil scimus* では、不変化の中性語 *nihil* が *Nulla* と同じく前置された目的語であり、*scimus* は *scio* の能動態直説法現在1人称複数である。*de vestro statu humano* は *di … stato humano* と同じく、話題を前置詞句で表す。*statu* は第4変化名詞 *status* の単数奪格で、*vestro* と *humano* はこれに一致する。ただし、所有詞の違いはこの写本との意味上の相違である。*vestro* は「あなた方の」の意で、*nostro*「私たちの」とは異なる。
+- 主節 *nihil scimus* では、不変化の中性語 *nihil* が *Nulla* と同じく前置された目的語であり、*scimus* は *scio* の能動態直説法現在1人称複数である。*de vestro statu humano* は *di … stato humano* と同じく、話題を前置詞句で表す。*statu* は第4変化名詞 *status* の単数奪格で、*vestro* と *humano* はこれに一致する。ただし、所有詞の違いはこの写本との意味上の相違である。*vestro* は「あなたがたの」の意で、*nostro*「私たちの」とは異なる。
 
 <!-- quote la-it 106-108 verse=ja/la-it -->
 
@@ -464,7 +464,7 @@
 - *Facias scire ei*「知らせよ、彼に」は *Diteli* を敷衍した表現である。*Facias* は *facio* の能動態接続法現在2人称単数で、イタリア語の命令法に代わって命令を表す。また、相手への呼びかけもイタリア語の複数形から単数形に変わる。*scire* は *scio* の不定詞能動態現在で、与格 *ei* は前接語 *-li* を訳したものである。
 - *quod feci* は知らせるべき内容を示す。古典ラテン語なら不定詞付き対格を用いうるところで、定形動詞を伴う *quod* 節がイタリア語の *ch’io ’l fei* に倣っている。*feci* は *facio* の能動態直説法完了1人称単数である。*io* にも目的語の代名詞 *’l* にも、ラテン語では独立した対応語がない。
 - *quia cogitabam iam in errore* は、*iam* を動詞の後に置く点に至るまで、*per ch’io pensava / Già nell’errore* に忠実である。*quia* は直説法を伴い、話者がそうした理由を導く。*cogitabam* は *cogito* の能動態未完了過去1人称単数である。*in errore* はイタリア語の *nell’errore* に倣い、*in* と奪格で思いを向けていた事柄を表す。
-- *quem michi solvistis*「それを私のためにあなた方が解いた」は *che m’avete soluto* を訳したものである。*quem* は先行詞 *errore* と同じく男性単数だが、*solvistis* の目的語なので対格である。*michi* は与格 *mihi* の中世の綴りである。単純完了形 *solvistis*（*solvo* の能動態直説法完了2人称複数）はイタリア語の複合完了形を訳し、相手への呼びかけを再び複数形に戻している。
+- *quem michi solvistis*「それを私のためにあなたがたが解いた」は *che m’avete soluto* を訳したものである。*quem* は先行詞 *errore* と同じく男性単数だが、*solvistis* の目的語なので対格である。*michi* は与格 *mihi* の中世の綴りである。単純完了形 *solvistis*（*solvo* の能動態直説法完了2人称複数）はイタリア語の複合完了形を訳し、相手への呼びかけを再び複数形に戻している。
 
 <!-- quote la-it 115 verse=ja/la-it -->
 

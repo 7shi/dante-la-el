@@ -25,7 +25,7 @@
 
 - *Non mictatis vos in pelagus* は *Non vi mettete in pelago* に忠実に従っている。*mictatis* は *mittatis*（*mitto* の能動態接続法現在2人称複数）の *tt* を *ct* と綴ったものである。*Non* と接続法の組み合わせで禁止を表すが、古典ラテン語ではこの場合、*non* よりも *ne* を用いるのが普通である。対格の *vos* はイタリア語の再帰用法を保っているが、動詞の後に置かれる。*in* は対格の *pelagus* を取り、大海へと入っていく動きを示す。
 - *in quo forsan* は、理由を表す *chè forse*「なぜならおそらく」とは異なる仕方で前後を結びつけている。*quo* は *pelagus* を指す中性単数奪格の関係代名詞で、*in quo* は「その中で」を意味する。*forsan* の後に終止符があるものの、関係節の動詞は6行にあり、*forsan* は *rema[ne]retis* を修飾する。
-- *Perdendo me* はイタリア語の語句を語順・構文ともに再現している。*perdo* の動名詞の奪格が対格の *me* を取り、結果を左右する条件「もし汝らが私を見失ったならば」を示す。*rema[ne]retis*（*remaneo* の能動態接続法未完了過去2人称複数）は条件法の *rimarreste* を訳したものである。男性複数主格の *smariti* は、省略された主語「汝ら」の述語として用いられている。セッラヴァッレは *smarriti* を *r* 1つの綴りで取り入れ、ラテン語の形容詞として用いている。
+- *Perdendo me* はイタリア語の語句を語順・構文ともに再現している。*perdo* の動名詞の奪格が対格の *me* を取り、結果を左右する条件「もしあなたがたが私を見失ったならば」を示す。*rema[ne]retis*（*remaneo* の能動態接続法未完了過去2人称複数）は条件法の *rimarreste* を訳したものである。男性複数主格の *smariti* は、省略された主語「あなたがた」の述語として用いられている。セッラヴァッレは *smarriti* を *r* 1つの綴りで取り入れ、ラテン語の形容詞として用いている。
 
 <!-- quote la-it 7 verse=ja/la-it -->
 
@@ -72,7 +72,7 @@
 <!-- quote la-la 16-18 verse=ja/la-la -->
 
 - 角括弧で囲まれたラテン語の詩行では、*Gloriosi*（*gloriosus* の男性複数主格を名詞的に用いたもの）が指示詞なしで *Quei gloriosi* に当たる。*qui fuerunt ad Colchum* は *che passaro a Colco* を「コルキスへ行った者たち」と言い換えている。*qui* は複数主格で主語をなし、*passaro* を渡る動作を表す動詞で訳す代わりに、*fuerunt*（*sum* の直説法完了3人称複数）を *ad* および対格とともに用いて、ある場所へ行ってきたことを表している。
-- *Non mirati sunt*（形式受動態動詞 *miror* の直説法完了3人称複数）は、再帰代名詞を用いずに *Non s’ammiraron* の意味を表している。*mirati* は完了分詞の男性複数主格で、*sunt* とともに能動態の意味をもつ完了形を作る。イタリア語の *come voi farete* に当たる箇所で、*plus quam vos* は「汝ら以上に」と程度の比較を明示している。*vos* は省略された驚嘆を表す動詞の主語であり、ラテン語には *farete* に対応する未来形が明示されていない。
+- *Non mirati sunt*（形式受動態動詞 *miror* の直説法完了3人称複数）は、再帰代名詞を用いずに *Non s’ammiraron* の意味を表している。*mirati* は完了分詞の男性複数主格で、*sunt* とともに能動態の意味をもつ完了形を作る。イタリア語の *come voi farete* に当たる箇所で、*plus quam vos* は「あなたがた以上に」と程度の比較を明示している。*vos* は省略された驚嘆を表す動詞の主語であり、ラテン語には *farete* に対応する未来形が明示されていない。
 - *Quando Yason vider* では時を表す接続詞と動詞の間に目的語が挟まるが、*Quando viderunt* では接続詞の直後に動詞が置かれる。*viderunt*（*video* の能動態直説法完了3人称複数）は *Iasonem* を対格の目的語とし、*bifulcum*（単数対格、*bubulcum* に相当）をその目的語について述べる述語名詞とする。したがってラテン語では「イアソンを耕作人として見た」となり、*facto bifolco* の *facto* に対応する分詞はない。
 
 <!-- quote la-it 19-21 verse=ja/la-it -->
@@ -231,7 +231,7 @@
 
 - *Sed dic michi* は *Ma dimmi* の訳である。*dic* は *dico* の能動態命令法現在2人称単数であり、イタリア語の前接語 *-mi* は独立した与格形 *michi* となる。これは *mihi* の中世の綴りである。
 - *illud quod*「……するところのそれ」は *quel che* の訳である。*illud* は中性単数対格で *dic* の目的語であり、関係代名詞 *quod* は中性単数対格で *cogitas*（*cogito* の能動態直説法現在2人称単数）の目的語である。主語 *tu* は両本文ともに明示されている。
-- 写本に呼格 *Dante* と *ne pensi*「それについて汝が考える」とがある箇所で、セッラヴァッレの訳には人名がなく、*ne* に単独で対応する語もない。その代わりに、*a te*（*a* と奪格）によって考えの出どころを示している。「汝が自らの意で考えるところのもの」である。
+- 写本に呼格 *Dante* と *ne pensi*「それについてあなたが考える」とがある箇所で、セッラヴァッレの訳には人名がなく、*ne* に単独で対応する語もない。その代わりに、*a te*（*a* と奪格）によって考えの出どころを示している。「あなたが自らの意で考えるところのもの」である。
 
 <!-- quote la-it 59-60 verse=ja/la-it -->
 
@@ -377,7 +377,7 @@
 
 - *Tria specula apprehendes* は *Tre specchi prenderai* の目的語を先頭に置く語順と、指示を表す未来を保っている。*Tria* と *specula*（*speculum* に由来）は中性複数対格、*apprehendes* は *apprehendo* の能動態直説法未来2人称単数である。*et duo removeas* では、*duo* は *duo specula* の代わりに用いられ、*removeas*（*removeo* の能動態接続法現在2人称単数）は *rimuovi* を「二つを遠ざけよ」という指示として表している。
 - *Ita de uno modo*「そのように、同じ仕方で」は *d’un modo* を踏襲し、様態の奪格を単独で用いず、*de uno modo* として前置詞まで残している。ラテン語には、距離を測る起点を明示する *Da te* に相当する語句がない。*et aliud remotius* は *removeas* に結びつけて「そして他の一つをより遠くへ［置け］」と取るのが最も自然である。*aliud* は *alius* の中性単数対格で、*speculum* が省略されている。*remotius* は *più rimosso* が表す比較を示す。
-- *Intra prima* では *intra* が対格を取る。*prima* は中性複数で、「最初の［鏡］」の意である。*ambo* に相当する独立の語はない。より重要な相違は、セッラヴァッレが *ritrovi* の主語を変えていることである。イタリア語では主語は *l’altro*、すなわちより遠くの鏡であり、*gl’ochi tuoi* が目的語である。*oculi tui se reperiant* では、*oculi tui* は複数主格、*se* は再帰代名詞の目的語であり、*reperiant*（*reperio* の能動態接続法現在3人称複数）は「汝の両眼が最初の［鏡］の間に自らを見いだすようにせよ」という指示を表す。
+- *Intra prima* では *intra* が対格を取る。*prima* は中性複数で、「最初の［鏡］」の意である。*ambo* に相当する独立の語はない。より重要な相違は、セッラヴァッレが *ritrovi* の主語を変えていることである。イタリア語では主語は *l’altro*、すなわちより遠くの鏡であり、*gl’ochi tuoi* が目的語である。*oculi tui se reperiant* では、*oculi tui* は複数主格、*se* は再帰代名詞の目的語であり、*reperiant*（*reperio* の能動態接続法現在3人称複数）は「あなたの両眼が最初の［鏡］の間に自らを見いだすようにせよ」という指示を表す。
 
 <!-- quote la-it 100-102 verse=ja/la-it -->
 
@@ -393,7 +393,7 @@
 <!-- quote la-la 103-105 verse=ja/la-la -->
 
 - *Quamvis* は譲歩を表す *Benchè* の訳で、*extendat*（*extendo* の能動態接続法現在3人称単数）を取る。*in quanto* は *nel quanto* に忠実に倣い、*quantus* の中性奪格を名詞化したもので、「大きさに関して」の意である。*tantum* は副詞的に用いられ、*tanto* に対応し、*se non extendat* は *non s’extenda* の再帰用法を保っている。
-- イタリア語では *s’extenda* の主語 *La vista più lontana* が動詞の後に置かれている。セッラヴァッレは *extendat* にこれに相当する名詞の主語を与えていない。代わりに置かれた *ad visionem tuam* は「汝の視覚に」という前置詞句で、*visionem*（*visio* の単数対格）に所有詞が添えられている。*ad longe*「遠くに」は比較級の形容詞 *più lontana* を距離を表す句に変えたもので、比較級は明示されていない。*ibi*「そこで」も補われている。*videbis*（*video* の能動態直説法未来2人称単数）は *vederai* に正確に対応する。
+- イタリア語では *s’extenda* の主語 *La vista più lontana* が動詞の後に置かれている。セッラヴァッレは *extendat* にこれに相当する名詞の主語を与えていない。代わりに置かれた *ad visionem tuam* は「あなたの視覚に」という前置詞句で、*visionem*（*visio* の単数対格）に所有詞が添えられている。*ad longe*「遠くに」は比較級の形容詞 *più lontana* を距離を表す句に変えたもので、比較級は明示されていない。*ibi*「そこで」も補われている。*videbis*（*video* の能動態直説法未来2人称単数）は *vederai* に正確に対応する。
 - *Quomodo* は *Com’* に倣い、読者が何を見ることになるかを述べる節を導く。*convenit*（*convenio* の能動態直説法現在3人称単数）は非人称用法で、イタリア語の *ei* に対応する代名詞はない。*quod equaliter resplendeat* は何が必要であるかを述べる。セッラヴァッレは *convien ch’… risplenda* に倣い、不定詞構文ではなく定形動詞を伴う *quod* 節を用いている。*resplendeat* は *resplendeo* の能動態接続法現在3人称単数であり、*equaliter*（古典ラテン語では *aequaliter*）は *equalmente* の訳である。
 
 ## 106–117行 — 裸の質料、光、諸天
@@ -410,7 +410,7 @@
 
 <!-- quote la-la 109 verse=ja/la-la -->
 
-- *così* が *come* に呼応するのと同様に、*Sic* は *sicut* に呼応するが、*remanebit*（*remaneo* の能動態直説法未来3人称単数）によって構文が変わる。イタリア語の *rimaso te* は「汝がそのように残されて」の意の分詞構文で、*te* が *rimaso* の主語である。これに対してラテン語では、主格を明示せずに定形動詞で「そのように汝に残るであろう」と予告している。*tibi* は与格であって主語ではない。*in intellectu* は *nell’intellecto* に従い、場所を表す *in* と第4変化名詞 *intellectus* の単数奪格を用いている。
+- *così* が *come* に呼応するのと同様に、*Sic* は *sicut* に呼応するが、*remanebit*（*remaneo* の能動態直説法未来3人称単数）によって構文が変わる。イタリア語の *rimaso te* は「あなたがそのように残されて」の意の分詞構文で、*te* が *rimaso* の主語である。これに対してラテン語では、主格を明示せずに定形動詞で「そのようにあなたに残るであろう」と予告している。*tibi* は与格であって主語ではない。*in intellectu* は *nell’intellecto* に従い、場所を表す *in* と第4変化名詞 *intellectus* の単数奪格を用いている。
 
 <!-- quote la-it 110-111 verse=ja/la-it -->
 
@@ -469,7 +469,7 @@
 <!-- quote la-la 126 verse=ja/la-la -->
 
 - *Ita quod postea scias* は *Sì che poi sappi* に倣っている。*quod* はここでも様態の副詞と相関する接続詞であるが、ここでは意図された結果が接続法で表されている。*scias*（*scio* の能動態接続法現在2人称単数）は法の点で *sappi* と一致し、*postea* は *poi* と同じ位置を占める。
-- *solus tenere guadum* は *sol tener lo guado* の語順を保っている。*solus* は男性単数主格で、*scias* の省略された主語と一致する。すなわち「汝が一人で」であって、「ただ保つことだけを」ではない。*tenere*（*teneo* の能動態不定詞現在）は *scias* の補語となり、「保つすべを知る」の意となる。その目的語 *guadum* は中世ラテン語の *guadum* の単数対格で、古典ラテン語の *vadum*「浅瀬」よりもイタリア語の *guado* に近い形である。冠詞 *lo* に相当する語はラテン語にはない。
+- *solus tenere guadum* は *sol tener lo guado* の語順を保っている。*solus* は男性単数主格で、*scias* の省略された主語と一致する。すなわち「あなたが一人で」であって、「ただ保つことだけを」ではない。*tenere*（*teneo* の能動態不定詞現在）は *scias* の補語となり、「保つすべを知る」の意となる。その目的語 *guadum* は中世ラテン語の *guadum* の単数対格で、古典ラテン語の *vadum*「浅瀬」よりもイタリア語の *guado* に近い形である。冠詞 *lo* に相当する語はラテン語にはない。
 
 <!-- quote la-it 127-129 verse=ja/la-it -->
 
@@ -547,4 +547,4 @@
 
 イタリア語の影響は小辞と前置詞にとりわけ明瞭に現れている。セッラヴァッレはイタリア語の *che* に対して、定形動詞を伴う *quod* 節を繰り返し用いている。*credo quod* は陳述を、*facias quod* は指示を、*ita … quod* は結果を導く。原因を表す *per* に不定詞が続く構文は、*propter refrangi*「反射されるために」のように、二箇所で *propter* に不定詞を伴う構文となっている。時には文をつなぐ *Or*「さて」までがそのままラテン語に持ち込まれている。こうした借用は、*quae* を *que*、*mihi* を *michi*、*mittere* を *mictere* と書く中世ラテン語の綴りの慣習とは区別される。これに対して、*smarriti*「当惑した」に当たる *smariti* は、イタリア語の語をラテン語の述語形容詞として用いたものである。
 
-文法上の小さな変化が、語彙の近さから想像される以上に重要な意味をもつことがある。31行と35行では、ラテン語の *me* がイタリア語の *ne*「私たちを」の指す範囲を話者一人に限定し、37行では、*ego eram corpus*「私は物体であった」によって、*s’io era corpo*「もし私が物体であったならば」にあった条件が消えている。98–99行で変わるのは文法上の役割である。イタリア語では遠い方の鏡が主語、両眼がその目的語であるのに対し、*oculi tui se reperiant* は「汝の両眼が自らを見いだすようにせよ」の意である。個々の語にも、バルトロメオの本文とは異なる読みを示すものがある。*vede*「見る」に対して *credit*「信じる」、*loco*「場所」に対して *lacum*「湖」となっている。これらは2つの本文の間の相違であって、必ずしもセッラヴァッレが意図的に語を置き換えたものではない。
+文法上の小さな変化が、語彙の近さから想像される以上に重要な意味をもつことがある。31行と35行では、ラテン語の *me* がイタリア語の *ne*「私たちを」の指す範囲を話者一人に限定し、37行では、*ego eram corpus*「私は物体であった」によって、*s’io era corpo*「もし私が物体であったならば」にあった条件が消えている。98–99行で変わるのは文法上の役割である。イタリア語では遠い方の鏡が主語、両眼がその目的語であるのに対し、*oculi tui se reperiant* は「あなたの両眼が自らを見いだすようにせよ」の意である。個々の語にも、バルトロメオの本文とは異なる読みを示すものがある。*vede*「見る」に対して *credit*「信じる」、*loco*「場所」に対して *lacum*「湖」となっている。これらは2つの本文の間の相違であって、必ずしもセッラヴァッレが意図的に語を置き換えたものではない。

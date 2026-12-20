@@ -41,7 +41,7 @@
 
 <!-- quote la-la 13-15 verse=ja/la-la -->
 
-- *Domina* は *domina* の単数呼格で、呼びかけの *Donna* に対応する。*es tantum grandis, et tantum vales* では、セッラヴァッレは *se’ tanto grande, e tanto vali* の語順と *tanto* の反復を保っている。*es*（*sum* の直説法現在2人称単数）は女性単数主格の *grandis* を述語形容詞にとり、*vales*（*valeo* の能動態直説法現在2人称単数）は *vali* を「汝には力がある」の意の動詞で訳している。*tantum* はいずれの箇所でも副詞的に用いられているが、古典ラテン語では *tam grandis* とする方が自然である。
+- *Domina* は *domina* の単数呼格で、呼びかけの *Donna* に対応する。*es tantum grandis, et tantum vales* では、セッラヴァッレは *se’ tanto grande, e tanto vali* の語順と *tanto* の反復を保っている。*es*（*sum* の直説法現在2人称単数）は女性単数主格の *grandis* を述語形容詞にとり、*vales*（*valeo* の能動態直説法現在2人称単数）は *vali* を「あなたには力がある」の意の動詞で訳している。*tantum* はいずれの箇所でも副詞的に用いられているが、古典ラテン語では *tam grandis* とする方が自然である。
 - *Quod* は、*che* が *tanto* に呼応するのと同様に、反復される *tantum* に呼応し、関係節ではなく結果を表す節を導く。古典ラテン語なら通常 *ut* と接続法で結果を表すところに、*quod* と直説法の *vult* を用いており、イタリア語の構文に忠実に従っている。
 - *quicumque*「……する者は誰でも」は、*qual* の不定関係代名詞としての意味を明示している。男性単数主格で、*vult*（*volo* の能動態直説法現在3人称単数）と *recurrit*（ここでは *recurro* の能動態直説法現在3人称単数）の両方の主語である。*gratiam* は *gratia* の単数対格で、前者の動詞の目的語である。*et ad te non recurrit* は *et a te non ricorre* の接続詞、否定辞の位置、前置詞句による補語を保っている。*ad* は対格の *te* をとる。
 - *Suum desiderium vult volare sine alis* は *sua desianza vuol volar senz’hali* の語順を保っているが、イタリア語の英訳からは読み取れない構文解釈も可能である。2番目の *vult* の主語を *quicumque* と解すれば、*suum desiderium* は *volare*（「飛ぶ」の意の *volo* の能動態不定詞現在で、「望む」の意の *volo* とは別語）の対格主語となり、「その者は自らの望みが飛ぶことを望む」の意となる。この場合、再帰所有詞 *suum* は通常の用法どおり、望む当人を指す。中性単数の *suum desiderium* は主格でも同形であるため、語尾だけでは「その者の望みが飛ぶことを望む」という読みを排除できない。*sine* は *ala* の複数奪格 *alis* を支配する。
@@ -118,14 +118,14 @@
 - *Adhuc te precor* は *Ancor ti prego* の語順を保っている。まず副詞、次に願いを向ける相手（対格 *te*）、次に *precor*（形式は受動態だが意味は能動態である形式受動態動詞 *precor* の直説法現在1人称単数）が来る。
 - *O Regina, que potes quidquid tu vis* は *o Regina, che puoi ciò che tu vuoli* に従っている。*Regina* は呼格であり、*que*（*quae* に相当）は女性単数主格で、*potes*（*possum* の直説法現在2人称単数）の主語である。関係節で2人称が保たれているのは、先行詞が呼びかけの相手だからである。不定関係代名詞 *quidquid*「いかなることも」が1語で *ciò che* の役割を果たしており、*vis*（*volo* の直説法現在2人称単数）の中性対格の目的語である。明示された主語 *tu* も保たれている。
 - *quod conserves* は、関係節を挟んで *te precor* を受ける。この *quod* は *que* とは異なり、接続詞である。古典ラテン語ならば *ut* と接続法を用いる方が自然なところで、イタリア語の *che conservi* に従い、願いの内容を導いている。*conserves* は *conservo* の能動態接続法現在2人称単数である。
-- *ei sanos … affectus suos* では、*sani* と *gl’affecti suoi* が離れているのと同じ配置が保たれている。*affectus*（第4変化名詞 *affectus* に由来）は複数対格で、*conserves* の目的語であり、*sanos* はこれに対する述語形容詞で、「〔情愛を〕健全に保つ」の意である。ラテン語では与格 *ei*「彼のために」を加え、さらに *suoi* も *affectus* と一致する *suos* として保っている。この所有詞が指すのは受益者であって、文法上の主語「汝」ではない。古典ラテン語における *suus* の通常の再帰用法よりも、イタリア語に従ったものである。
+- *ei sanos … affectus suos* では、*sani* と *gl’affecti suoi* が離れているのと同じ配置が保たれている。*affectus*（第4変化名詞 *affectus* に由来）は複数対格で、*conserves* の目的語であり、*sanos* はこれに対する述語形容詞で、「〔情愛を〕健全に保つ」の意である。ラテン語では与格 *ei*「彼のために」を加え、さらに *suoi* も *affectus* と一致する *suos* として保っている。この所有詞が指すのは受益者であって、文法上の主語「あなた」ではない。古典ラテン語における *suus* の通常の再帰用法よりも、イタリア語に従ったものである。
 - *Post tantum videre* は、不定詞の名詞化に至るまで *Doppo tanto veder* を再現している。*videre*（*video* の能動態現在不定詞）は見るという行為を表し、*tantum* はその程度を表す。通常は対格の名詞句を支配する *post* の後にこの不定詞表現をそのまま置くのは、イタリア語に忠実にならったものである。
 
 <!-- quote la-it 37 verse=ja/la-it -->
 
 <!-- quote la-la 37 verse=ja/la-la -->
 
-- *Vincat*（*vinco* の能動態接続法現在3人称単数）は、独立して願望を表す接続法 *Vinca* を訳したものである。語順は変わらず、動詞、主格の主語 *tua custodia*「汝の保護」、対格の目的語 *motiones humanas* の順である。*motiones*（*motio* の複数対格）は女性であるため、男性の *humani* に代わって *humanas* が用いられている。イタリア語の *movimenti* の前の冠詞 *e* に対応するものはラテン語にはない。
+- *Vincat*（*vinco* の能動態接続法現在3人称単数）は、独立して願望を表す接続法 *Vinca* を訳したものである。語順は変わらず、動詞、主格の主語 *tua custodia*「あなたの保護」、対格の目的語 *motiones humanas* の順である。*motiones*（*motio* の複数対格）は女性であるため、男性の *humani* に代わって *humanas* が用いられている。イタリア語の *movimenti* の前の冠詞 *e* に対応するものはラテン語にはない。
 
 <!-- quote la-it 38-39 verse=ja/la-it -->
 
@@ -246,7 +246,7 @@
 - *O summa lux* は *O somma luce* の語順を保っている。*lux* は単数呼格で、女性最上級の *summa* がこれに一致している。関係代名詞 *que*（*quae* に当たる）は女性単数主格である。先行詞は呼びかけの対象である光だが、格は *ellevas* の主語であることによって決まる。
 - *tantum te ellevas* は *tanto ti lievi* に1語ずつ忠実に従っている。*tantum* は副詞的に用いられ、「かくも高く」の意である。*te* は再帰代名詞の対格、*ellevas* は *elevo* の能動態直説法現在2人称単数で、*l* が重ねられている。*A conceptibus* は *da concepti* の構文を保ち、*a* と *conceptus* の複数奪格で分離を表している。イタリア語では *mortal* が想念を修飾しているのに対し、*mortalium* は名詞化された形容詞で、*mortalis* の複数属格である。「死すべき者たちの」の意である。
 - 単数与格の *mee menti*（*meae menti*）は、*a la mia mente* と同じく動詞の前に置かれているが、前置詞と冠詞は用いられていない。*Iterum presta* は *ripresta* を「再び」を意味する副詞と、*praesto* の能動態命令法現在2人称単数 *presta*（*praesta* に当たる）とに分けている。
-- *unum modicum* は *un poco* の *un* まで再現している。*modicum* は名詞化された中性形容詞で、*presta* の対格目的語であり、*unum* がこれに一致している。*de illo* は *ille* の中性単数奪格を用いて、*di quel* の部分を表す構文を保っている。*quod apparebas* では、*quod* は *illo* を指すが、述語的に用いられており、「汝が［そうであると］見えていたもの」の意である。*apparebas* は *appareo* の能動態直説法未完了過去2人称単数で、*parevi* に対応する。
+- *unum modicum* は *un poco* の *un* まで再現している。*modicum* は名詞化された中性形容詞で、*presta* の対格目的語であり、*unum* がこれに一致している。*de illo* は *ille* の中性単数奪格を用いて、*di quel* の部分を表す構文を保っている。*quod apparebas* では、*quod* は *illo* を指すが、述語的に用いられており、「あなたが［そうであると］見えていたもの」の意である。*apparebas* は *appareo* の能動態直説法未完了過去2人称単数で、*parevi* に対応する。
 
 <!-- quote la-it 70-72 verse=ja/la-it -->
 
@@ -263,7 +263,7 @@
 
 - *Quia* は *chè* と同じく理由を導入する。この節の中で、*propter redire* と *propter sonare* は *per tornar* と *per sonar* の並行構文を再現している。*redire*（*redeo* に由来）と *sonare*（*sono* に由来）は、前置詞の後で名詞として用いられた能動態現在不定詞である。これはイタリア語風の構文である。古典ラテン語では *propter* は対格の名詞またはその相当語句を支配し、通常は不定詞をそのまま従えることはない。
 - *aliquantulum* は副詞的に用いられた指小形で、「わずかに」の意である。セッラヴァッレはこれを繰り返し、*alquanto* と *un poco* に同一の形を与えている。*ad meam memoriam* は *a mia memoria* に従い、*ad* と到達点を表す対格を用いている。*in istis versibus* は *in questi versi* に従い、*in* と場所を表す複数奪格を用いている。*iste* に由来する *istis* は「これらの」という指示の意味をもつ。
-- *Plus concipietur* は *più* を冒頭に置く語順を保ち、*si conceperà* を語形変化による受動態で訳している。*concipietur* は *concipio* の受動態直説法未来3人称単数であり、*plus* は *multum* の中性比較級で、「より多く」の意である。*de tua victoria* は *de* と奪格を用いて、部分を表す *di tua victoria* を保っている。「汝の勝利についてより多く」の意である。
+- *Plus concipietur* は *più* を冒頭に置く語順を保ち、*si conceperà* を語形変化による受動態で訳している。*concipietur* は *concipio* の受動態直説法未来3人称単数であり、*plus* は *multum* の中性比較級で、「より多く」の意である。*de tua victoria* は *de* と奪格を用いて、部分を表す *di tua victoria* を保っている。「あなたの勝利についてより多く」の意である。
 
 <!-- quote la-it 76-77 verse=ja/la-it -->
 

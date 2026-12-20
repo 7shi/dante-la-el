@@ -236,7 +236,7 @@
 - *Capias* は、単数の命令法 *Pigla* を、*capio* の能動態接続法現在2人称単数を独立に用いて命令の意味を持たせることで訳している。その目的語 *illud*（*ille* の中性単数対格）は、イタリア語の *Quel* と同じく次の行に送られている。
 - *illud quod ego dicam tibi* の *quod* は中性単数の関係代名詞で、*illud* に一致し、*dicam* の目的語であるため対格となっている。*ego* は明示された *io* を保っているが、受け手を表す *ti* は与格の *tibi* となって動詞の前から後へ移っている。*dicam*（*dico* の1人称単数）は形の上では接続法現在とも取りうるが、ここでは能動態直説法未来として未来形 *dicerò* に対応する。
 - *si vis satiari* は *se vuoi* と同じく直説法現在（*vis*、*volo* の2人称単数）を用いているが、再帰形 *satiarti* は *satio* の受動態現在不定詞「満たされること」で訳している。
-- *Et circa illud te subtilem facias* は、単一の再帰動詞 *t’assottigla* を「お前自身を繊細にせよ」と展開している。*facias*（*facio* の能動態接続法現在2人称単数）は *capias* と並列された2つ目の命令である。*te* はその目的語となる対格の再帰代名詞で、*subtilem* はこれに一致する述語形容詞である。*circa* は対格の *illud* とともに *intorno da esso* という句全体を訳しており、*da* に個別に相当する語はない。
+- *Et circa illud te subtilem facias* は、単一の再帰動詞 *t’assottigla* を「あなた自身を繊細にせよ」と展開している。*facias*（*facio* の能動態接続法現在2人称単数）は *capias* と並列された2つ目の命令である。*te* はその目的語となる対格の再帰代名詞で、*subtilem* はこれに一致する述語形容詞である。*circa* は対格の *illud* とともに *intorno da esso* という句全体を訳しており、*da* に個別に相当する語はない。
 
 <!-- quote la-it 64-66 verse=ja/la-it -->
 
@@ -277,7 +277,7 @@
 <!-- quote la-la 73-75 verse=ja/la-la -->
 
 - *Quare*「それゆえ、この理由で」は *Perchè* を受ける。*si tu ... circumdas* は、主語の代名詞を明示したままにし、条件節に直説法現在を用いる点で *se tu ... circonde* に従っている。*circumdas*（*circumdo* の能動態直説法現在2人称単数）は *circonde*「巻きつける」のイメージを保っており、他のものの周りに巻きつけるものが *tuam mensuram*（単数対格）である。
-- *ad virtutem ... non ad apparentiam* は *alla virtù ... non all’apparenza* の並行構造を再現している。*circumdo* は周りを取り巻かれるものを与格で表すことができるが、セッラヴァッレはイタリア語の前置詞にならい、「……にお前の尺度を当てる」というように、*ad* と対格を用いている。また、最初の句を動詞の前に、それと対照をなす句を動詞の目的語の後に置く語順も保っている。
+- *ad virtutem ... non ad apparentiam* は *alla virtù ... non all’apparenza* の並行構造を再現している。*circumdo* は周りを取り巻かれるものを与格で表すことができるが、セッラヴァッレはイタリア語の前置詞にならい、「……にあなたの尺度を当てる」というように、*ad* と対格を用いている。また、最初の句を動詞の前に、それと対照をなす句を動詞の目的語の後に置く語順も保っている。
 - *Substantiarum*（*substantia* の複数属格）は *apparentiam* に従属し、*delle substantie* を訳したものである。*que tibi apparent rotunde* の *que* は女性複数主格である。性と数は *substantiarum* によって、格は *apparent*（*appareo* の能動態直説法現在3人称複数）の主語であることによって決まる。*tibi* は見る者を表す与格で、*t’appaion* の *t’* に相当する。*rotunde* は *que* と一致する述語形容詞であり、動詞を修飾する副詞ではない。*que* と *rotunde* はいずれも中世ラテン語の綴りで、*ae* の代わりに *e* を用いている（古典ラテン語では *quae*、*rotundae*）。
 
 <!-- quote la-it 76-78 verse=ja/la-it -->

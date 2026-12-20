@@ -116,7 +116,7 @@
 <!-- quote la-la 35-36 verse=ja/la-la -->
 
 - *Et ipsa dixit michi* は *Ella mi disse* の冒頭に *et* を加えている。*ipse* の女性単数主格 *ipsa* は、「彼女」という人称代名詞の働きをして主語となる。*dixit* は *dico* の能動態直説法完了3人称単数であり、*michi* は与格 *mihi* の中世の綴りで、発話の受け手を表す *mi* を動詞の前ではなく後に置いて訳している。
-- *Ille qui te suprastat* は *Quel che ti sovranza* を「お前を凌ぐそのお方」という、男性であることを明示する構文にしている。*Ille* は36行の *est* の主格主語であり、関係代名詞 *qui* は *suprastat*（*suprasto* の能動態直説法現在3人称単数）の主格主語である。*te* はその対格目的語として働く。すなわち、この動詞は単に「上に立つ」という空間的な意味ではなく、*sovranza* の意味で他動詞として用いられている。
+- *Ille qui te suprastat* は *Quel che ti sovranza* を「あなたを凌ぐそのお方」という、男性であることを明示する構文にしている。*Ille* は36行の *est* の主格主語であり、関係代名詞 *qui* は *suprastat*（*suprasto* の能動態直説法現在3人称単数）の主格主語である。*te* はその対格目的語として働く。すなわち、この動詞は単に「上に立つ」という空間的な意味ではなく、*sovranza* の意味で他動詞として用いられている。
 - *Est virtus* は *È virtù* の繋辞と述語名詞を保っている。*virtus* は単数主格であり、この名詞が女性であることによって関係代名詞 *qua* の形が決まる。*a qua* は奪格を用い、*da cui* に従っている。イタリア語では *nulla* が単独で主語となるのに対し、ラテン語では *res* を補い、*nulla* は女性単数主格の形容詞となっている。*se reparat* は *si rappara* に忠実に従っている。*se* は *reparat*（*reparo* の能動態直説法現在3人称単数）の対格目的語となる再帰代名詞であり、ここではラテン語で通常の「自らを元に戻す」ではなく、イタリア語の「身を守る」という意味で用いられている。
 
 ## 37–48行 — 知恵、広がった心、微笑み
@@ -161,7 +161,7 @@
 
 - *Tu vidisti res* は明示された *Tu* を保ち、複合過去形 *hai veduto* を *video* の能動態直説法完了2人称単数 *vidisti* で訳している。*res*（*res* の複数対格）は目的語で、*cose* に対応する。
 - *ex quibus* は *che* を「それらの結果として」と因果関係の面から解釈したものである。*quibus* は *ex* に支配される複数奪格の関係代名詞で、*res* を先行詞とする。イタリア語がそのような事物を見た結果を述べるのに対し、ラテン語はそれらの事物こそが新たな能力の源であることを明示している。
-- *potens es factus* は、述語形容詞 *potens* を動詞の前に、助動詞を分詞の前に置く点に至るまで *possente se’ facto* に従っている。*Es factus* は *facio* の受動態直説法完了2人称単数であり、*fio* の完了形「お前はなった」をも兼ねる。*factus* は男性単数主格で、*tu* と一致する。
+- *potens es factus* は、述語形容詞 *potens* を動詞の前に、助動詞を分詞の前に置く点に至るまで *possente se’ facto* に従っている。*Es factus* は *facio* の受動態直説法完了2人称単数であり、*fio* の完了形「あなたはなった」をも兼ねる。*factus* は男性単数主格で、*tu* と一致する。
 - *ad sustinendum risum meum* は *a sostener lo riso mio* の訳である。イタリア語で *a* の後に不定詞を置くのに代えて、ラテン語では *ad* に対格の動形容詞句を続け、話しかけられている相手が今や何をなしうるようになったかを明示している。*sustineo* に由来する *sustinendum* は男性単数対格の *risum*（辞書形 *risus*）と一致する。所有詞 *meum* は *mio* と同じく名詞の後に置かれている。
 
 ## 49–60行 — 忘れられた幻と言い表しえぬ微笑み
@@ -233,7 +233,7 @@
 
 <!-- quote la-la 70-72 verse=ja/la-la -->
 
-- *Quare* は疑問を表す *Perchè*「なぜ」を訳したものである。*facies mea* は *la faccia mia* の名詞・所有詞の語順を保ち、女性単数主格で *trahit*（*traho* の能動態直説法現在3人称単数）の主語となっている。イタリア語の動詞1語 *t’innamora* を、ラテン語では *te ad amorem trahit*「お前を愛へと引き寄せる」と敷衍している。*te* は直接目的語、*ad amorem* は到達点である。*ita* は *sì* の表す程度を保ち、後続の *quod* と呼応する。
+- *Quare* は疑問を表す *Perchè*「なぜ」を訳したものである。*facies mea* は *la faccia mia* の名詞・所有詞の語順を保ち、女性単数主格で *trahit*（*traho* の能動態直説法現在3人称単数）の主語となっている。イタリア語の動詞1語 *t’innamora* を、ラテン語では *te ad amorem trahit*「あなたを愛へと引き寄せる」と敷衍している。*te* は直接目的語、*ad amorem* は到達点である。*ita* は *sì* の表す程度を保ち、後続の *quod* と呼応する。
 - *ita … quod* は結果を表す *sì … Che*「かくも……なので、その結果……」を再現している。この *quod* は接続詞であり、直説法の *revolvis* を伴って、古典ラテン語の *ut* と接続法の組み合わせではなく、イタリア語の結果節に従っている。*te tu non revolvis* は *tu non ti rivolgi* の2つの代名詞をともに残すが、対格の再帰代名詞 *te* を、明示された主格の主語 *tu* よりも前に出している。*revolvis* は *revolvo* の能動態直説法現在2人称単数で、再帰的に用いられ、「自らの身を翻す」の意である。
 - *ad pulchrum viridarium* は *al bel giardino* の表す方向を保ち、*ad* が中性単数対格を支配する。2つ目の *quod* は1つ目とは異なり、関係代名詞である。先行詞 *viridarium* に従って中性単数となり、*floret* の主語として主格に立つ。*sub radiis Christi* は *sotto e raggi di Chrysto* を訳すにあたり、位置を表すのに *sub* と *radius* の複数奪格を、所有を表すのに単数属格 *Christi* を用いている。*floret*（*floreo* の能動態直説法現在3人称単数）は「花咲く」の意の自動詞であり、*s’infiora* に対応する再帰代名詞を必要としない。
 

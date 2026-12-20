@@ -397,7 +397,7 @@
 <!-- quote la-la 93 verse=ja/la-la -->
 
 - *Iacendo stricti* は *giacendo strecti* に忠実に倣う。*Iacendo* は *iaceo*「横たわる」の動名詞の奪格で、ここでも付随する動作を表す。*stricti* は *stringo* の受動態完了分詞を形容詞として用いたもので、男性複数主格である。一致する相手は非人称の動名詞ではなく二人の男であり、二人がどのような姿勢で横たわっているかを示す。
-- *ad tuos dextros [confines]* は *a tuo’ dextri confini* のほぼ逐語訳である。対格を伴う *ad* が示すのは、人に向かう動きではなく、その人の傍らという位置である。角括弧内の *confines* は「限界、境界」を意味する男性複数の名詞を補ったもので、所有詞 *tuos* と形容詞 *dextros* はこの名詞と一致する。句全体が「お前の右側に」を意味するイタリア語の表現に倣っている。
+- *ad tuos dextros [confines]* は *a tuo’ dextri confini* のほぼ逐語訳である。対格を伴う *ad* が示すのは、人に向かう動きではなく、その人の傍らという位置である。角括弧内の *confines* は「限界、境界」を意味する男性複数の名詞を補ったもので、所有詞 *tuos* と形容詞 *dextros* はこの名詞と一致する。句全体が「あなたの右側に」を意味するイタリア語の表現に倣っている。
 
 ## 94–108行 — 師アダムとシノンの殴り合い
 
@@ -474,7 +474,7 @@
 - *Unde ipse respondit* は *Ond’ei rispose* の逐語訳である。*unde* は「そこで」というつなぎの語であり、*ipse*（男性単数主格）は主語の代名詞 *ei* に当たり、必ずしも「彼自身」を意味しない。*respondit* は *respondeo* の能動態直説法完了3人称単数である。
 - *quando tu ibas ad ignem* は、*quando tu andavi al fuoco* の時を表す節と、そこに明示された *tu* を保っている。*ibas* は *eo* の能動態直説法未完了過去2人称単数である。*ad* は対格の *ignem* を取り、そこへ向かう動きを表す。
 - *non habebas tu illud ita velox* では、*habebas*（*habeo* の能動態直説法未完了過去2人称単数）が *havei* の時制を保ち、*tu* の位置も動詞の後のままである。一方、目的語の位置は変わる。動詞に先行する接語 *l’* は、*tu* の後に置かれた独立の対格形 *illud* となる。*velox* は *presto* に当たる「素早い」という述語形容詞であり、*habebas* を修飾する副詞ではない。中性単数対格で *illud* と一致している。イタリア語の代名詞が指すのは先に出た *il braccio* であるから、この中性形は注目に値する。
-- *Sed sic et plus habebas ipsum quando cudebas* は *ma sì e più l’havei quando coniavi* に忠実に従う。*sic* は「そのように」の意で *ita velox* を受け、*plus* は「なおいっそう」の意で副詞的に用いられている。繰り返される *l’* はラテン語では再び動詞の後に置かれ、今度は *illud* を受ける *ipsum* となる。*cudebas*（*cudo* の能動態直説法未完了過去2人称単数）は *coniavi* と同じく目的語を明示せずに用いられ、「お前は貨幣を打っていた」の意である。
+- *Sed sic et plus habebas ipsum quando cudebas* は *ma sì e più l’havei quando coniavi* に忠実に従う。*sic* は「そのように」の意で *ita velox* を受け、*plus* は「なおいっそう」の意で副詞的に用いられている。繰り返される *l’* はラテン語では再び動詞の後に置かれ、今度は *illud* を受ける *ipsum* となる。*cudebas*（*cudo* の能動態直説法未完了過去2人称単数）は *coniavi* と同じく目的語を明示せずに用いられ、「あなたは貨幣を打っていた」の意である。
 
 <!-- quote la-it 112 verse=ja/la-it -->
 
@@ -489,7 +489,7 @@
 
 - *Sed tu non fuisti ita verus testis* は *ma tu non fosti sì ver testimonio* の語順を保っている。*fuisti* は *sum* の直説法完了2人称単数である。*testis* は述語主格であり、*ita* は形容詞 *verus* を修飾して「それほど正直な」の意となる。
 - この写本では場所を表す *dove*「～するところで」が用いられているが、*Quando* は従属節を「～するとき」という時の節にする。*de vero* は *del ver* が示す問いの主題を保っている。*vero* は名詞として用いられた中性形 *verum* の奪格である。*Troye* は *Troyae*（古典ラテン語では *Troiae*）に当たる単数所格で、「トロイアで」の意である。語末の *e* は *ae* を表し、イタリア語の *a* の働きを格だけで担っている。
-- *fuisti … requisitus* は *fosti … richiesto* を訳し、助動詞と分詞の間に地名を挟む語順を保っている。*requisitus* は *requiro* の受動態完了分詞で、男性単数主格で *tu* と一致する。「お前は問われた」という過去に完結した出来事を受動態で表すのに、セッラヴァッレは *fuisti* と分詞を組み合わせている。古典ラテン語の通常の受動態完了なら *requisitus es* となるところである。
+- *fuisti … requisitus* は *fosti … richiesto* を訳し、助動詞と分詞の間に地名を挟む語順を保っている。*requisitus* は *requiro* の受動態完了分詞で、男性単数主格で *tu* と一致する。「あなたは問われた」という過去に完結した出来事を受動態で表すのに、セッラヴァッレは *fuisti* と分詞を組み合わせている。古典ラテン語の通常の受動態完了なら *requisitus es* となるところである。
 
 <!-- quote la-it 115-117 verse=ja/la-it -->
 
@@ -498,7 +498,7 @@
 - *Si ego dixi falsum, tu falsasti cuneum* は、*s’io dissi ’l falso, tu falsasti el conio* で明示的に対比された2つの主語を保っている。ここで *Si* は、過去の事実に反するとは仮定しない条件を表し、直説法を取る。*dixi* は *dico* の能動態直説法完了1人称単数である。*falsum* は「偽りであること」の意で名詞として用いられた中性対格の目的語であり、112行の *verum* と呼応する。
 - *falsasti* はイタリア語の動詞と同じ形だが、ラテン語では *falso* の能動態直説法完了2人称単数 *falsavisti* の縮約形と分析できる。*cuneum*（*cuneus* の単数対格）は、同根の *conio* を「貨幣を打つための刻印」という専門的な意味で訳したものであり、打ち上がった貨幣を指す語を用いたのではない。
 - *Dixit Sinon* は発話者を示す節を *disse Synone* と同じ位置に置き、*dixit*（*dico* の能動態直説法完了3人称単数）の後に主語 *Sinon* を主格で置く。*et sum hic pro una fallacia* は *e so’ qui per un fallo* に従う。*sum* は直説法現在1人称単数であり、*pro* は奪格を伴って *hic*「ここに」いる理由を示す。*fallacia* は広く「過ち」をいうのではなく、「欺瞞」と特定する。*una* は *pluribus* と対比されるので、単なる冠詞ではなく数詞である。
-- *Sed tu pro pluribus* は写本の *e* を *sed* に替え、対比を明示する。イタリア語と同じく動詞は省略されており、「お前は［ここにいる］」と2人称で補う。*pluribus* は比較級 *plus* の複数奪格で、*fallaciis* が省略されている。*quam aliquis alter demon* では、*quam* が比較を表す *ch’* に当たる。*aliquis alter demon* は主格で、「ほかのどの悪魔が［ここにいる］よりも」という比較の節の主語である。*demon* は *daemon* の *ae* を中世の綴りで *e* とした形である。
+- *Sed tu pro pluribus* は写本の *e* を *sed* に替え、対比を明示する。イタリア語と同じく動詞は省略されており、「あなたは［ここにいる］」と2人称で補う。*pluribus* は比較級 *plus* の複数奪格で、*fallaciis* が省略されている。*quam aliquis alter demon* では、*quam* が比較を表す *ch’* に当たる。*aliquis alter demon* は主格で、「ほかのどの悪魔が［ここにいる］よりも」という比較の節の主語である。*demon* は *daemon* の *ae* を中世の綴りで *e* とした形である。
 
 <!-- quote la-it 118-120 verse=ja/la-it -->
 
@@ -506,7 +506,7 @@
 
 - *Recorderis periurii equi* は *ricorditi* を命令の意味をもつ接続法現在に置き換える。*recorderis* は形式受動態動詞 *recordor* の2人称単数で、形は受動態だが意味は能動態であり、「思い出せ」の意である。イタリア語の *-ti* に当たる独立の再帰代名詞はない。*periurii*（*periurium* の単数属格）は想起を表す動詞の目的語である。さらに *equi*（*equus* の単数属格）が *periurii* にかかり、*del cavallo* が表す「馬についての」という関係を保っている。
 - *Respondit ille qui habebat inflatam epam* は *rispose quel ch’havea gonfiata l’epa* に従う。*ille* は *respondit* の主格の主語であると同時に、*habebat*（*habeo* の能動態直説法未完了過去3人称単数）の主語である主格の *qui* の先行詞でもある。*epam* は、イタリア語の *epa* に第1変化の対格語尾を付けてラテン語に取り入れた形である。*inflatam* は *inflo* の受動態完了分詞で、*epam* と一致し、腹の状態を述べる。*habebat inflatam* は「膨らませてしまっていた」を意味する過去完了ではない。
-- *Et tibi sit reum* は *e sieti reo* の各要素を別々の語で表す。*tibi* は不利益を被る人を示す与格であり、*sit*（*sum* の接続法現在3人称単数）は願望を表す。*reum* は述語として用いられた中性単数形であり、話しかけられている相手を指す男性対格ではない。ここでの語義はイタリア語の *reo* に従い、「それがお前にとって苦痛であるように」の意である。
+- *Et tibi sit reum* は *e sieti reo* の各要素を別々の語で表す。*tibi* は不利益を被る人を示す与格であり、*sit*（*sum* の接続法現在3人称単数）は願望を表す。*reum* は述語として用いられた中性単数形であり、話しかけられている相手を指す男性対格ではない。ここでの語義はイタリア語の *reo* に従い、「それがあなたにとって苦痛であるように」の意である。
 - *quod totus mundus scit illud* は、説明を加える *che* の節を保っている。*totus mundus* は *scit*（*scio* の能動態直説法現在3人称単数）の主格の主語であり、*illud* はその中性対格の目的語である。このようにセッラヴァッレは、*sallo*「それを知っている」で動詞に付いている代名詞を残しながら、*scit* の後に独立した語として置いている。
 
 ## 121–132行 — 罵り合いと師の叱責
@@ -596,7 +596,7 @@
 <!-- quote la-la 142-143 verse=ja/la-la -->
 
 - *Maiorem defectum minor verecundia lavat* はイタリア語の目的語・主語・動詞という語順を保つ。*Maiorem*（*magnus* の比較級）は男性単数対格の *defectum* と一致し、*minor*（*parvus* の比較級）は女性単数主格の *verecundia* と一致する。こうして *men vergogna* はともに格変化する形容詞と名詞で表され、*lavat*（*lavo* の能動態直説法現在3人称単数）は能動態のままである。すなわち、恥が主語で、過ちが目的語である。
-- *Dixit magister* は挿入句 *Disse ’l maestro* を再現し、*dico* の能動態直説法完了3人称単数の後に、冠詞を伴わない主格の主語を置く。*quam tuus fuerit* が *maiorem defectum* の比較の相手を示す。男性主格の *tuus* は *tuus defectus*「お前の過ち」の名詞を省いたもので、*verecundia* を指すのではない。ここでの *fuerit* は *sum* の接続法完了3人称単数で、イタリア語の直説法の複合形 *è stato* と対照をなす。
+- *Dixit magister* は挿入句 *Disse ’l maestro* を再現し、*dico* の能動態直説法完了3人称単数の後に、冠詞を伴わない主格の主語を置く。*quam tuus fuerit* が *maiorem defectum* の比較の相手を示す。男性主格の *tuus* は *tuus defectus*「あなたの過ち」の名詞を省いたもので、*verecundia* を指すのではない。ここでの *fuerit* は *sum* の接続法完了3人称単数で、イタリア語の直説法の複合形 *è stato* と対照をなす。
 
 <!-- quote la-it 144 verse=ja/la-it -->
 

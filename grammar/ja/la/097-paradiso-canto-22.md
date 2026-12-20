@@ -44,7 +44,7 @@
 <!-- quote la-la 10-12 verse=ja/la-la -->
 
 - *Quomodo te transmutasset cantus* は *Come t’havrebbe trasmutato el canto* の語順を保っている。疑問副詞が冒頭に置かれ、対格の目的語 *te* が動詞に先行し、主語 *cantus*（単数主格）が後置されている。*transmutasset* は *transmutavisset*（*transmuto* の能動態接続法過去完了3人称単数）の縮約形であり、ラテン語ではこの動詞1語でイタリア語の条件法過去の複合形を訳している。何が起こったであろうかという問いは、次行の *cogitare potes* に従属する間接疑問となっている。
-- *Et ego ridendo* は *Et io ridendo* に忠実に従っている。主格の *ego* が第2の主語となり、変容させるという動作がここでも暗に補われる。すなわち「そして［いかに］私が、ほほえむことで、［お前を変容させたであろうか］」である。*ridendo* は *rideo* の動名詞の奪格で、手段または様態を表し、分詞と異なり *ego* とは一致しない。*nunc* は *mo* の訳であり、*cogitare* は *potes*（*possum* の直説法現在2人称単数）に従属する能動態不定詞現在である。イタリア語の *lo* は先に述べた内容を受け直すが、ラテン語では代名詞で受け直さず、その内容をそのまま目的語としている。
+- *Et ego ridendo* は *Et io ridendo* に忠実に従っている。主格の *ego* が第2の主語となり、変容させるという動作がここでも暗に補われる。すなわち「そして［いかに］私が、ほほえむことで、［あなたを変容させたであろうか］」である。*ridendo* は *rideo* の動名詞の奪格で、手段または様態を表し、分詞と異なり *ego* とは一致しない。*nunc* は *mo* の訳であり、*cogitare* は *potes*（*possum* の直説法現在2人称単数）に従属する能動態不定詞現在である。イタリア語の *lo* は先に述べた内容を受け直すが、ラテン語では代名詞で受け直さず、その内容をそのまま目的語としている。
 - *Postquam clamor te movit tantum* は *Poscia che ’l grido t’ha mosso cotanto* の訳である。*Postquam* は時を表す節を導き、この節は同時に *potes* の根拠も示している。*clamor*（単数主格）が主語であり、複合形 *ha mosso* に代わる *movit*（*moveo* の能動態直説法完了3人称単数）は *te* を目的語に取る。*tantum* は節末の *cotanto* と同じく副詞的に用いられ、「それほどまでに」の意である。
 
 <!-- quote la-it 13-15 verse=ja/la-it -->
@@ -125,7 +125,7 @@
 <!-- quote la-la 31-33 verse=ja/la-la -->
 
 - *Postea intra eam audivi* は *Poi dentr’a lei udi’* の語順を保っている。副詞 *postea* の後に女性単数対格の *eam* を伴う *intra* が続き、次いで *audivi*（*audio* の能動態直説法完了1人称単数）が来る。聞いた内容はその後に直接話法で示される。
-- *si tu scires quanta est caritas*「もしお前が愛の大きさがどれほどかを知っていたならば」は *Se tu vedessi, Com’io, la carità* を言い換えたものである。*scires*（*scio* の能動態接続法未完了過去2人称単数）は *vedessi* の仮定の意味を保ちながら、見ることを知ることに変えている。セッラヴァッレは比較を表す *Com’io*「私のように」を省いている。また、*caritas* を動詞の直接目的語とせず、*est* の主格の主語とし、疑問形容詞 *quanta* をその述語として女性単数主格に置いている。*scires* に続く間接疑問では、古典ラテン語なら通常は接続法を用いるところに、直説法の *est* が保たれている。
+- *si tu scires quanta est caritas*「もしあなたが愛の大きさがどれほどかを知っていたならば」は *Se tu vedessi, Com’io, la carità* を言い換えたものである。*scires*（*scio* の能動態接続法未完了過去2人称単数）は *vedessi* の仮定の意味を保ちながら、見ることを知ることに変えている。セッラヴァッレは比較を表す *Com’io*「私のように」を省いている。また、*caritas* を動詞の直接目的語とせず、*est* の主格の主語とし、疑問形容詞 *quanta* をその述語として女性単数主格に置いている。*scires* に続く間接疑問では、古典ラテン語なら通常は接続法を用いるところに、直説法の *est* が保たれている。
 - *que intra nos ardet* は *che tra noi arde* に従っている。*que* は女性単数主格の *quae* の中世の綴りであり、*caritas* と一致し、*ardet*（*ardeo* の能動態直説法現在3人称単数）の主語となっている。*intra* はここでも対格（ここでは *nos*）を支配し、*tra* を「……の間で」の意味で訳している。
 - *Tui conceptus essent iam expressi* は仮定に対する帰結を示す。*Tui conceptus* は *Li tuoi concepti* から冠詞を除いて訳したものである。*conceptus* は第4変化名詞 *conceptus* の複数主格で、所有詞 *tui* がこれに一致している。*essent*（*sum* の接続法未完了過去3人称複数）は *expressi*（*exprimo* の受動態完了分詞、男性複数主格）とともに、結果として生じる状態を「言い表された状態にあるだろう」と表し、イタリア語の条件法 *sarebben* に *expressi* を伴う形に対応する。*iam*「すでに」は訳に際して補われたものである。
 
@@ -136,7 +136,7 @@
 - *Sed ad hoc ut* は目的を表す接続詞を含む *Ma perchè* を敷衍したもので、逐語的には「しかしこのために、すなわち……するように」である。否定は、古典ラテン語で否定の目的を表すのに通常用いられる接続詞 *ne* に組み込まれるのではなく、目的節 *ut tu … non tardes* の中に置かれている。*tardes*（*tardo* の能動態接続法現在2人称単数）は *tarde* を訳したもので、明示された主語 *tu* も保たれている。
 - *expectando* は *aspectando* と同じ位置に挿入されている。これは *expecto*（*exspecto* とも綴る）の動名詞の単数奪格で、遅れを生じさせかねない行為を表すために副詞的に用いられている。*Ad altum finem* は *All’alto fin* に倣い、遅れることを表す動詞に到達目標を結びつけている。*ad* は単数対格の *finem* を支配し、*altum* がこれに一致している。
 - *ego tibi faciam responsionem* は *io ti farò risposta* に忠実に従い、強調のための主語代名詞を保ち、単一の動詞 *respondeo* を用いずに「返答をなす」という構文を残している。*tibi* は返答の受け手を表す単数与格である。*faciam* は、*farò* からも確認できるように、ここでは *facio* の能動態直説法未来1人称単数であり、*responsionem* はその対格の目的語である。
-- *Solum ad cogitationem* は *Pur al pensier* を限定の意味に解している。副詞としての *solum* は「……のみ」を意味し、女性名詞 *cogitationem* を修飾する形容詞ではない。*a qua tu ita caves* は *di che sì te riguarde* を「それに対してお前がそれほどまでに用心している」と解したものである。*qua* は *a* に続く女性単数奪格で、*cogitationem* を指す。*ita* は *sì* を訳したものである。能動態の *caves*（*caveo* の直説法現在2人称単数）には再帰代名詞 *te* に相当する語は不要である。セッラヴァッレは主語 *tu* を補っている。
+- *Solum ad cogitationem* は *Pur al pensier* を限定の意味に解している。副詞としての *solum* は「……のみ」を意味し、女性名詞 *cogitationem* を修飾する形容詞ではない。*a qua tu ita caves* は *di che sì te riguarde* を「それに対してあなたがそれほどまでに用心している」と解したものである。*qua* は *a* に続く女性単数奪格で、*cogitationem* を指す。*ita* は *sì* を訳したものである。能動態の *caves*（*caveo* の直説法現在2人称単数）には再帰代名詞 *te* に相当する語は不要である。セッラヴァッレは主語 *tu* を補っている。
 
 <!-- quote la-it 37-39 verse=ja/la-it -->
 
@@ -408,7 +408,7 @@
 
 <!-- quote la-la 115-117 verse=ja/la-la -->
 
-- *Vobiscum*（「お前たちとともに」、*vos* の複数奪格に *cum* を後置した形）は両方の動詞にかかる。ラテン語では *con voi* を1度訳すだけで、*vosco* に当たる箇所で繰り返してはいない。*nascebatur*（形式受動態動詞 *nascor* の直説法未完了過去3人称単数）と *abscondebatur*（*abscondo* の受動態直説法未完了過去3人称単数）は、*nasceva* と *s’ascondeva* の未完了過去を保っている。後者の動詞では、再帰代名詞を別に用いる代わりに、「隠されていた」という受動態を用いている。
+- *Vobiscum*（「あなたがたとともに」、*vos* の複数奪格に *cum* を後置した形）は両方の動詞にかかる。ラテン語では *con voi* を1度訳すだけで、*vosco* に当たる箇所で繰り返してはいない。*nascebatur*（形式受動態動詞 *nascor* の直説法未完了過去3人称単数）と *abscondebatur*（*abscondo* の受動態直説法未完了過去3人称単数）は、*nasceva* と *s’ascondeva* の未完了過去を保っている。後者の動詞では、再帰代名詞を別に用いる代わりに、「隠されていた」という受動態を用いている。
 - イタリア語と同様に主語は後置されている。*ille qui est* は、指示詞の後に関係代名詞を置いて *colui ch’è* を訳しており、両者とも男性単数主格である。*pater* は *est* に続く述語主格である。イタリア語の *di* を伴う補語は単数属格の *omnis mortalis vite* となり、*omnis* と *mortalis* は *vite*（*vitae* に当たる）と一致している。
 - *Quando ego sensi* は時を表す接続詞を保っているが、*quando senti’* にはない主語代名詞を補っている。*sensi* は *sentio* の能動態直説法完了1人称単数である。*a principio*（「初めから」、*a* と奪格の組み合わせ）は副詞的に用いられた *da prima* を訳している。*aierem* は *aerem* の異綴りで、*aer* の単数対格であり、*sensi* の直接目的語である。*Tuscum* はこれと一致し、*l’* に相当する冠詞はない。
 
@@ -445,14 +445,14 @@
 <!-- quote la-la 127 verse=ja/la-la -->
 
 - *Et ideo, priusquam* は *E però, prima che* の訳である。*ideo* は推論を表し、「それゆえ」の意である。*priusquam* は時を表す節を導き、その動作はまだこれから起こることなので接続法を伴う。
-- *tu illi fias magis propinquus* は *più tu t’inlei* を言い換えたものである。セッラヴァッレは、あるものの内により深く没入することを表す再帰動詞を再現する代わりに、「お前がそれにより近くなる」と訳している。*fias* は「なる」を意味する *fio* の接続法現在2人称単数である。*propinquus* は *tu* と一致する述語主格である。*magis* は、比較級 *propinquior* を用いる代わりに原級の形容詞を修飾することで、*più* の意を表している。*illi*（*ille* の単数与格）は *propinquus* に従属し、先に出た *salutem* を指す。これは *lei* の指すものを表しており、再帰の *t’* に当たるものではない。
+- *tu illi fias magis propinquus* は *più tu t’inlei* を言い換えたものである。セッラヴァッレは、あるものの内により深く没入することを表す再帰動詞を再現する代わりに、「あなたがそれにより近くなる」と訳している。*fias* は「なる」を意味する *fio* の接続法現在2人称単数である。*propinquus* は *tu* と一致する述語主格である。*magis* は、比較級 *propinquior* を用いる代わりに原級の形容詞を修飾することで、*più* の意を表している。*illi*（*ille* の単数与格）は *propinquus* に従属し、先に出た *salutem* を指す。これは *lei* の指すものを表しており、再帰の *t’* に当たるものではない。
 
 <!-- quote la-it 128-129 verse=ja/la-it -->
 
 <!-- quote la-la 128-129 verse=ja/la-la -->
 
 - *Respice infra* は、*respice*（*respicio* の能動態命令法現在2人称単数）と方向を表す1語の副詞 *infra* で *Rimira in giù* を訳したものである。2つ目の命令法 *vedi* を訳すに当たって、セッラヴァッレは法を変えている。*et videas* は先の命令と並列された命令で、*video* の能動態接続法現在2人称単数で表されている。
-- *quantum mundum* は *quanto mondo* の形容詞と名詞の組み合わせを保っており、*quantum* は男性単数対格で *mundum* と一致する。この句は *videas* に従属する間接疑問を導くとともに、*feci* を用いた使役構文において *esse*（*sum* の現在不定詞）の対格主語となっている。「世界のどれほどの部分を私がお前の足の下にあらしめたかを見よ」の意である。
+- *quantum mundum* は *quanto mondo* の形容詞と名詞の組み合わせを保っており、*quantum* は男性単数対格で *mundum* と一致する。この句は *videas* に従属する間接疑問を導くとともに、*feci* を用いた使役構文において *esse*（*sum* の現在不定詞）の対格主語となっている。「世界のどれほどの部分を私があなたの足の下にあらしめたかを見よ」の意である。
 - *Sub pedibus* は *Sotto li piedi* に従い、位置を表すので *sub* の後に *pes* の複数奪格を用いている。*iam esse tibi feci* は *già esser ti fei* に忠実に従っている。*iam* は *già* に対応し、*tibi* は *ti* の与格としての働きを明示し、*feci*（*facio* の能動態直説法完了1人称単数）は *fei* の時制と末尾の位置を保っている。古典ラテン語ならば通常は接続法を用いる間接疑問の中でも、セッラヴァッレは直説法を保っている。
 
 <!-- quote la-it 130-131 verse=ja/la-it -->

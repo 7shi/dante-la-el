@@ -133,7 +133,7 @@
 <!-- quote la-la 37-39 verse=ja/la-la -->
 
 - *O Niobe, cum quibus oculis dolentibus* は *O Nyobe, con che ochi dolenti* の語順を保っている。*Niobe* は呼格である。感嘆を表す *che* は、*cum* に続く *oculis* と一致する複数奪格の *quibus* となる。*doleo* の能動態現在分詞 *dolentibus* も同じく *oculis* と一致し、目そのものが「嘆いている」と描写されている。
-- *Videbam ego te signatam* は、明示された主語 *ego* を動詞の後に置く点まで *Vedea io te segnata* に倣っている。*Videbam* は *video* の能動態直説法未完了過去1人称単数である。*te* はその対格目的語であり、*signo* の受動態完了分詞 *signatam* は女性単数対格で、述語的に用いられている。「私はお前が描かれているのを見ていた」の意である。*super strata* は、場所を表す奪格を支配する1つの前置詞で *in sulla strada* を訳している。*strata* は「道」を意味する中世ラテン語の女性名詞である。
+- *Videbam ego te signatam* は、明示された主語 *ego* を動詞の後に置く点まで *Vedea io te segnata* に倣っている。*Videbam* は *video* の能動態直説法未完了過去1人称単数である。*te* はその対格目的語であり、*signo* の受動態完了分詞 *signatam* は女性単数対格で、述語的に用いられている。「私はあなたが描かれているのを見ていた」の意である。*super strata* は、場所を表す奪格を支配する1つの前置詞で *in sulla strada* を訳している。*strata* は「道」を意味する中世ラテン語の女性名詞である。
 - *Inter septem et septem* は2つの数を合算せず、*tra septe e septe* をそのまま保っている。格変化しない *septem* には格が形の上で現れないが、*inter* に続く *tuos filios extinctos* は複数対格である。*extinguo* の受動態完了分詞 *extinctos* は、*spenti* の意味も行末の位置も保っている。
 
 <!-- quote la-it 40-42 verse=ja/la-it -->
@@ -151,13 +151,13 @@
 - *O follis Aragnes* は *O folle Aragne* を原文に忠実にラテン語化したものである。*follis* は、古典ラテン語の名詞 *follis* の通常の意味「ふいご、袋」ではなく、ロマンス諸語での意味「愚かな」で形容詞として用いられている。*Aragnes* は直接の呼びかけに用いられ、その綴りは古典ラテン語の *Arachne* の *chn* ではなく、*Aragne* の *gn* を保っている。
 - *sic videbam ego te* は、*ego* を後置する点も含め、*sì vedea io te* を逐語的に再現している。*Iam semiaraneam* では前行の構文が行をまたいで続き、*semiaraneam* は女性単数対格で、*te* について述語的に用いられている。*semi-* を付けた複合語によって *mezzo ragno* を1語にまとめ、*ragno* には女性名詞 *aranea* を用いている。*tristem*（*tristis* の単数対格）は *te* についての2つ目の述語で、*trista* に対応する。
 - *super stratia* は *in su li stracci* の訳である。*stratia* は *stracci* をラテン語化したものとみられ、38行の *strata* のような奪格ではなく、*super* に続く中性複数対格として扱われている。ここでの *Opere* は、女性名詞 *opera* の単数属格 *operae* の中世ラテン語における綴りと読むのが最も妥当である。「作品のぼろ切れ」の意である。この読み方なら、*dell’opera* との対応も、後に続く女性での一致も説明できる。
-- *que*（*quae* に相当）は女性単数主格で、*fuit facta* の主語である。セッラヴァッレは *che male per te si fe’* を、*si* を用いた構文から明示的な受動態に変えている。*facta* は *facio* の受動態完了分詞で、*que* と一致する。*sum* の直説法完了3人称単数 *fuit* がその助動詞を務めているが、古典ラテン語の受動態完了ならば通常ここには *est* が用いられる。*male per te* はイタリア語の各語を元の順に保っているが、ラテン語の *per te* は行為者を示す「お前によって」の意味に解しやすいのに対し、イタリア語の *male per te* は呼びかけの相手にとって不利な結果を表す。
+- *que*（*quae* に相当）は女性単数主格で、*fuit facta* の主語である。セッラヴァッレは *che male per te si fe’* を、*si* を用いた構文から明示的な受動態に変えている。*facta* は *facio* の受動態完了分詞で、*que* と一致する。*sum* の直説法完了3人称単数 *fuit* がその助動詞を務めているが、古典ラテン語の受動態完了ならば通常ここには *est* が用いられる。*male per te* はイタリア語の各語を元の順に保っているが、ラテン語の *per te* は行為者を示す「あなたによって」の意味に解しやすいのに対し、イタリア語の *male per te* は呼びかけの相手にとって不利な結果を表す。
 
 <!-- quote la-it 46-48 verse=ja/la-it -->
 
 <!-- quote la-la 46-48 verse=ja/la-la -->
 
-- *O Roboam, iam non apparet quod mineris* は *O Roboam, già non par che minacci* と同じように始まるが、脅す主体が変わっている。イタリア語では次行の *el tuo segno* が主語となり、「お前の像はもはや脅しているようには見えない」の意である。ラテン語では *apparet*（*appareo* の能動態直説法現在3人称単数）が非人称で用いられ、*mineris* は形式受動態動詞 *minor* の接続法現在で、2人称単数であることが語形に明示されている。「お前が脅しているようにはもはや見えない」の意である。不定詞構文を用いず、定形動詞を伴う *quod* 節を用いたのは、イタリア語の *che* に倣ったものである。
+- *O Roboam, iam non apparet quod mineris* は *O Roboam, già non par che minacci* と同じように始まるが、脅す主体が変わっている。イタリア語では次行の *el tuo segno* が主語となり、「あなたの像はもはや脅しているようには見えない」の意である。ラテン語では *apparet*（*appareo* の能動態直説法現在3人称単数）が非人称で用いられ、*mineris* は形式受動態動詞 *minor* の接続法現在で、2人称単数であることが語形に明示されている。「あなたが脅しているようにはもはや見えない」の意である。不定詞構文を用いず、定形動詞を伴う *quod* 節を用いたのは、イタリア語の *che* に倣ったものである。
 - そのため *Ibi est tuum signum* では、イタリア語では *par* の主語となる名詞句に *est* を補い、*quivi el tuo segno* を独立した1つの文にしている。*tuum signum* は中性単数主格である。*sed plenum pavefactione* は *ma pien di spavento* をそのまま保っている。*plenum* は中性単数で像の様子を述べ、*pavefactione* は *plenum* に続く内容の奪格で、*di* とそれに続く名詞に代わるものである。
 - *Illud portat unus currus* では、目的語である指示詞を動詞とその主語の前に置いている。*Illud* は中性単数対格で、*signum* を受け、*nel porta* に含まれる目的語の代名詞を独立した語として明示している。方向を表す *ne*「そこから離れて」に個別に対応するラテン語はない。*portat* は能動態直説法現在3人称単数である。*unus* は単数主格の *currus* と一致し、「一」という数を強調するのではなく、*un carro* の不定冠詞の役割を果たしている。
 - *sine quod alius illud impellat* では、*prima ch’altri el cacci* が表す関係が変わっている。イタリア語では「……する前に」、ラテン語では「……することなしに」である。*sine quod* は前置詞 *sine* の用法を拡張し、通常の奪格名詞句ではなく定形動詞を伴う節を導いている。*alius*「他の者」は単数主格で、*impellat*（*impello* の能動態接続法現在3人称単数）の主語である。2度目の *illud* もやはり *signum* を受けている。
@@ -188,7 +188,7 @@
 - *Monstrabat ruinam et grandem scempionem* は、*mostrava* の2つの並列された目的語を、ともに対格で保っている。*ruinam* は *la ruina* にそのまま対応する。*’l crudo scempio* については、セッラヴァッレは形容詞が表す性質を変え、「残酷な」ではなく *grandem*「大いなる」としている。*scempionem* はイタリア語の名詞にラテン語の第3変化の対格語尾を付したものである。
 - *Quam fecit Thamir* は、主語 *Thamir* を *fecit* の後に置き、*che fe’ Thamyri* の語順を保っている。語形の変わらないイタリア語の *che* と異なり、*fecit* の直接目的語 *quam* は明示的に女性単数の形をとる。先行する2つの目的語をまとめて複数で示すのではなく、語形上は *ruinam* と一致している。
 - *quando dixit Cyro* は *quando disse a Cyro* に倣っている。時を表す節には直説法完了の *dixit*（*dico* の3人称単数）が用いられ、*Cyrus* の単数与格 *Cyro* は *a* を伴わずに発話の相手を表す。
-- *Sanguinem sitisti* は *Sangue sitisti* で目的語が前置されている点を保っている。*sitisti* は *sitio* の能動態直説法完了2人称単数の縮約形（*sitivisti* に代わる形）で、他動詞として用いられ、「お前は血を渇望した」の意である。*et ego sanguine te impleo* では、*ego* が原文の明示された *io* を保つ一方、*sanguis* の単数奪格 *sanguine* は *di sangue* に代わり、その人を何で満たすかを表す。*te* は能動態直説法現在1人称単数の *impleo* の対格目的語であり、両語で *t’empio* に対応する。
+- *Sanguinem sitisti* は *Sangue sitisti* で目的語が前置されている点を保っている。*sitisti* は *sitio* の能動態直説法完了2人称単数の縮約形（*sitivisti* に代わる形）で、他動詞として用いられ、「あなたは血を渇望した」の意である。*et ego sanguine te impleo* では、*ego* が原文の明示された *io* を保つ一方、*sanguis* の単数奪格 *sanguine* は *di sangue* に代わり、その人を何で満たすかを表す。*te* は能動態直説法現在1人称単数の *impleo* の対格目的語であり、両語で *t’empio* に対応する。
 
 <!-- quote la-it 58-60 verse=ja/la-it -->
 
@@ -211,7 +211,7 @@
 
 <!-- quote la-la 62-63 verse=ja/la-la -->
 
-- *O Ylyon* は *Ylion* の綴りを変えつつ、直接の呼びかけを保っている。感嘆を表す *quomodo* は *come* の訳である。*te bassum et vile* では、*te* が *monstrabat* の目的語で、形容詞は述語的に用いられている。「彫刻がお前をなんと低く卑しく示していたことか」の意である。*bassum* と *vile* は中性単数対格で、意味上、都市名 *Ylyon* と一致している。男性形 *vilem* ではなく *vile* であることから、性が明らかとなる。後期ラテン語の *bassus* は *basso* によく対応する。
+- *O Ylyon* は *Ylion* の綴りを変えつつ、直接の呼びかけを保っている。感嘆を表す *quomodo* は *come* の訳である。*te bassum et vile* では、*te* が *monstrabat* の目的語で、形容詞は述語的に用いられている。「彫刻があなたをなんと低く卑しく示していたことか」の意である。*bassum* と *vile* は中性単数対格で、意味上、都市名 *Ylyon* と一致している。男性形 *vilem* ではなく *vile* であることから、性が明らかとなる。後期ラテン語の *bassus* は *basso* によく対応する。
 - *Monstrabat*（*monstro* の能動態直説法未完了過去3人称単数）は *mostrava* の時制を保ち、イタリア語と同じく主語の *signum*（中性単数主格）に先行する。ここでこの語は像ないし彫刻を指す。*quod ibi discernitur* は *che lì si discerne* に倣っている。*quod* は *signum* を指す主格の関係代名詞であり、*discernitur*（*discerno* の受動態直説法現在3人称単数）はイタリア語の *si* 構文を人称受動態で訳したもので、「そこで見分けられるところの」の意である。
 
 <!-- quote la-it 64-65 verse=ja/la-it -->
@@ -251,7 +251,7 @@
 - *cum visu altero* は *col viso altero* に忠実に倣っている。*cum* は *visu*（*visus* の単数奪格）を支配し、*altero* はこれと一致している。*visus* は通常、顔ではなく視覚ないし視線を表す。この文脈での *altero* の「高慢な」という意味は、同形のイタリア語に由来するもので、通常のラテン語の *alter*「他の」に由来するものではない。
 - *Fili Eve* は *Figluoli d’Eva* と同じく直接の呼びかけである。*Fili* は複数呼格として機能し、*filii* のように *i* を2つではなく1つだけ書く。2つの命令表現がともに複数形であることからも、この数が確認できる。*Eve* は *Eva* の単数属格で、中世の表記法に従って *ae* の代わりに *e* を用い、イタリア語の *d’Eva* を前置詞のない属格で置き換えている。
 - *et non inclinetis visum* は *e non chinate il volto* の訳である。*inclinetis*（*inclino* の能動態接続法現在2人称複数）は *non* を伴って禁止を表す接続法であり、古典ラテン語では *ne* を用いるのがより一般的なところで、イタリア語の否定表現に忠実に倣っている。*visum* は単数対格の目的語である。ラテン語では *viso* と *volto* の双方に *visus* を繰り返し用いている。
-- *Ita quod videatis* は中世ラテン語の *ita quod* と接続法を用いて *sì che veggiate* に倣ったもので、「お前たちが見ることができるような仕方で」の意である。古典ラテン語では通常 *ita ut* を用いる。*videatis* は *video* の能動態接続法現在2人称複数である。*el vostro mal sentiero* の名詞1語に対して、セッラヴァッレは *vestram viam malam semitam* で女性対格の名詞を2つ用いている。すなわち *vestram viam*「お前たちの道」を *malam semitam*「悪しき小道」で言い換えている。
+- *Ita quod videatis* は中世ラテン語の *ita quod* と接続法を用いて *sì che veggiate* に倣ったもので、「あなたがたが見ることができるような仕方で」の意である。古典ラテン語では通常 *ita ut* を用いる。*videatis* は *video* の能動態接続法現在2人称複数である。*el vostro mal sentiero* の名詞1語に対して、セッラヴァッレは *vestram viam malam semitam* で女性対格の名詞を2つ用いている。すなわち *vestram viam*「あなたがたの道」を *malam semitam*「悪しき小道」で言い換えている。
 
 ## 73–84行 — 頭を上げよ
 

@@ -6,6 +6,13 @@ The grammar commentaries of this plan are done: step 1 (`grammar/en/en/`), step 
 
 The `el`, `commentary`, and `la` branches have been merged into `main` (see [DONE.md](DONE.md)), and work now continues on `main`, with no branch. If `translations` or other work on `main` changes `texts/en*`, run `fix_quote_blocks.py`, check any affected English quotes and bullets in `grammar/`, and check the reports as [editions/PLAN.md](../editions/PLAN.md) says.
 
+## The second person in ja/
+
+- Since 2026-12-21 the second person of `grammar/ja/` (every set) is あなた for the singular and あなたがた for the plural, as in `verse/ja/` (see [verse/PLAN.md](../verse/PLAN.md)) and [translations/PLAN.md](../translations/PLAN.md). The quote references of `la` and `grc` take the lines of `verse/ja/` when expanded, so the glosses (「…」) and the prose paragraphs were brought into line with them: お前, おまえ, 汝, 君, そなた became あなた, and their plurals (お前たち, 汝ら, あなた方, あなたたち, and the like) あなたがた.
+- In the `en` sets as well: the English *thou* and *you* render the Italian *tu* and *voi* (1,076 glosses of *tu* → *thou*, 213 of *voi* → *you*, none of *tu* → *you*), so the distinction is one of number, or of the respectful *voi* to one person, not of age; 汝 for *thou* marked nothing that あなた / あなたがた do not.
+- Kept on purpose: the gate inscription of Inferno III 9, 「入る汝らよ」, in the prose of `en/009-canto-03.md`, `en-oelsner/004-canto-03.md`, and `grc/006-canto-03.md`; the titles 「我が君」 (*Signor mio*, the widow to Trajan) and 「至高の君」 (`grc` XVII).
+- When replacing by pattern, なお前 is not お前: 「なお前置詞」 (`el-grc` II) and 「なお前の知覚動詞」 (`en-purgatorio` XVII) stay.
+
 ## Later
 
 To be decided now that the English commentaries are done, up to `grammar/en/la/`:

@@ -267,7 +267,7 @@
 
 <!-- quote la-la 62-63 verse=ja/la-la -->
 
-- *Et si* は *se* に、前文とつなぐ語を加えている。*de hoc* は *di ciò* を、*de* と *hic* の中性単数奪格で訳したものである。*vuoi* は目的語に先立つが、*queris* は目的語の後に置かれる。これは *quaero* の能動態直説法現在2人称単数（古典ラテン語では *quaeris*）で、「汝は求める」の意である。直説法は、条件が成り立つかどうかを未定のまま示す。
+- *Et si* は *se* に、前文とつなぐ語を加えている。*de hoc* は *di ciò* を、*de* と *hic* の中性単数奪格で訳したものである。*vuoi* は目的語に先立つが、*queris* は目的語の後に置かれる。これは *quaero* の能動態直説法現在2人称単数（古典ラテン語では *quaeris*）で、「あなたは求める」の意である。直説法は、条件が成り立つかどうかを未定のまま示す。
 - *probationem vel testimonium* は *fede o testimonio* を、*probationem*（*probatio* の対格）と *testimonium*（中性単数）という2つの対格目的語で表している。*probationem* を選んだのは、*fede* を「信じること」ではなく「証拠」と解したためである。
 - *Reduc tibi ad mentem* は *recati a mente* の各要素に1つずつ対応する。*Reduc* は *reduco* の能動態命令法現在2人称単数の短形で、「連れ戻せ」の意である。*tibi* は話しかけられている相手を指す与格であり、*ad* は対格 *mentem* を支配する。心に呼び戻すべきものを示すのは対格句 *nostrum avarum sinum* であり、2つの形容詞はともに、男性名詞 *sinus* の対格 *sinum* と一致する。冠詞 *el* はないが、*nostro avaro seno* の語順は保たれている。
 
@@ -278,7 +278,7 @@
 - *Sic loquentem eum* は、*così parlando* で語っているのが誰かを明示する。セッラヴァッレはイタリア語のジェルンディオを *loquentem*、すなわち形式受動態動詞 *loquor* の現在分詞の男性単数対格に置き換えている。この分詞は意味の上では能動態であり、*percussit* の目的語 *eum*「彼を」と一致する。イタリア語の *’l percosse* では目的語の代名詞が動詞の前に置かれるが、ラテン語では分詞と代名詞が隣り合う。
 - *percussit* は *percutio* の能動態直説法完了3人称単数である。イタリア語と同じく主語は動詞の後に置かれる。*unus demon* の *unus* は「一」という数を強調するものではなく、冠詞 *un* のように用いられている。*demon* は単数主格で、*daemon* の *ae* を *e* と綴った形である。
 - *De suo flagello* は、手段を表す *con la sua scuriata* を、中世ラテン語で手段を示す *de* と奪格で訳している。古典ラテン語であれば奪格だけでも表せる。再帰の所有詞 *suo* は主語を指すが、形の上で一致するのは所有者ではなく、中性単数の *flagello* である。
-- *et dixit* は *e disse* をそのまま移している（*dixit* は *dico* の能動態直説法完了3人称単数）。イタリア語の1語の命令 *via* は *vade vias* となる。*vade* は *vado* の能動態命令法現在2人称単数であり、*vias* は通る道筋を示す複数対格で、逐語的には「行け、お前の道を」である。*Leno* は主格と同形の単数呼格で、直接の呼びかけ *ruffian* に当たる。
+- *et dixit* は *e disse* をそのまま移している（*dixit* は *dico* の能動態直説法完了3人称単数）。イタリア語の1語の命令 *via* は *vade vias* となる。*vade* は *vado* の能動態命令法現在2人称単数であり、*vias* は通る道筋を示す複数対格で、逐語的には「行け、あなたの道を」である。*Leno* は主格と同形の単数呼格で、直接の呼びかけ *ruffian* に当たる。
 - *hic non sunt femine* は *qui non è femine* の語順を保つが、存在を表す動詞を複数の主語と一致させている。*sunt* は *sum* の直説法現在3人称複数であり、その主語 *femine* は複数主格 *feminae* に当たる。*de conio* は *da conio* に忠実にならい、*conio* を *de* に続く単数奪格として扱う。ラテン語訳は、金を稼ぐことを表す動詞を補わず、貨幣の鋳造に関わるイタリア語の語を残している。
 
 <!-- quote la-it 67 verse=ja/la-it -->
@@ -563,7 +563,7 @@
 - *Taydis est meretrix* は冠詞を置かず、*Tayda è la puctana* の語順を保つ。*Taydis* は古典ラテン語の属格 *Thaidis* に似た形だが、ここでは主格の人名として働く。*meretrix* は述語となる主格である。
 - *que respondit drudo suo* は *che rispose al drudo suo* の訳である。*que*（*quae* に当たる）は女性単数主格で、*respondit*（*respondeo* の能動態直説法完了3人称単数）の主語である。この動詞は返答の相手を与格に取るため、*drudo suo* には *al* に対応する前置詞が要らない。中世ラテン語の *drudus* はイタリア語の *drudo* という語そのものを取り入れている。所有詞 *suo* は与格の名詞に一致し、返答した女を所有者として指す。
 - *quando dixit* は時を表す節 *quando disse* を保っており、その主語は情夫と解される。*Habeo gratias* では、*habeo*（能動態直説法現在1人称単数）の語尾が、*Ho io gratie* で明示される *io* の役割を果たす。ラテン語でも対格の目的語 *gratias* はイタリア語と同じく複数であり、疑問の小辞は加えられていない。
-- *Apud te magnas* は *apud te*（「汝のもとで」。*apud* は対格を支配する）を *magnas* の前に置き、*Grandi appo te* の語順を逆にして、*magnas* を *gratias* から引き離している。*Ymo* は *immo* の中世の綴りであり、*Anzi* と同じく、先の表現をより強いものに言い直す。*mirabiles* は *magnas* と同じく女性複数対格で、*gratias* に一致する。この名詞は返答では繰り返す必要がない。
+- *Apud te magnas* は *apud te*（「あなたのもとで」。*apud* は対格を支配する）を *magnas* の前に置き、*Grandi appo te* の語順を逆にして、*magnas* を *gratias* から引き離している。*Ymo* は *immo* の中世の綴りであり、*Anzi* と同じく、先の表現をより強いものに言い直す。*mirabiles* は *magnas* と同じく女性複数対格で、*gratias* に一致する。この名詞は返答では繰り返す必要がない。
 
 <!-- quote la-it 136 verse=ja/la-it -->
 

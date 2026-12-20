@@ -295,7 +295,7 @@
 <!-- quote la-la 67-69 verse=ja/la-la -->
 
 - *Vos qui vivitis* は *voi che vivete* をそのまま保っている。*vos* は *reducitis* の複数主格の主語で、関係代名詞 *qui* は *vivitis* の男性複数主格の主語である。関係節の動詞の人称は *vos* に従い、*vivitis*（*vivo* から）も *reducitis*（*reduco* から）も能動態直説法現在2人称複数である。
-- *omnem causam reducitis* は *ogni cagion recate* の目的語の単数形とその位置を保っている。*reducitis*「あなた方は引き戻す、さかのぼってたどる」は、*recate* よりも、何かに原因を帰するという意味を明確に表している。*Solum sursum ad celum* は *pur suso al cielo* に忠実に従っている。*solum* は「ただ」の意の副詞で、*sursum* は方向を表し、*ad* は63行の場所を表す *in celo* とは対照的に、対格 *celum*（古典ラテン語では *caelum*）をとる。
+- *omnem causam reducitis* は *ogni cagion recate* の目的語の単数形とその位置を保っている。*reducitis*「あなたがたは引き戻す、さかのぼってたどる」は、*recate* よりも、何かに原因を帰するという意味を明確に表している。*Solum sursum ad celum* は *pur suso al cielo* に忠実に従っている。*solum* は「ただ」の意の副詞で、*sursum* は方向を表し、*ad* は63行の場所を表す *in celo* とは対照的に、対格 *celum*（古典ラテン語では *caelum*）をとる。
 - 2つ目の *pur* には *solum* を繰り返さず、*sic ac si* で *pur come se* を「ちょうどあたかも……であるかのように」という比較の表現に訳している。*Moveret* は他動詞 *moveo* の能動態接続法未完了過去3人称単数で、仮定的な比較における *movesse* に対応する。省略された主語は天であり、*totum* は名詞的に用いられた中性単数対格の目的語で、「すべてのものを」の意である。*secum*「それ自身とともに」は再帰代名詞 *se* に後置された *cum* が結びついたもので、*seco* と同じくその主語を指す。*de necessitate* は前置詞を伴わない奪格 *necessitate* ではなく、*de* と奪格を用いて *di necessitate* を再現している。
 - *tutto* と *totum* はそれぞれ *movesse* と *moveret* の目的語で、両動詞の主語は天である。すなわち「あたかも天がすべてのものをそれ自身とともに必然的に動かすかのように」の意である。両英訳ではこれを “It moved” と訳している。
 
@@ -337,7 +337,7 @@
 <!-- quote la-la 79-81 verse=ja/la-la -->
 
 - *Maiori fortitudini et meliori nature* は *A maggior forza et a miglior natura* の2つの句を動詞の前に置いたまま、2度現れる *a* をいずれも *subiacetis* の支配する与格に置き換えている。*Maiori*（*magnus* の比較級 *maior* に由来）は女性単数の *fortitudini*（*fortitudo* に由来）と一致し、*meliori*（*bonus* の比較級 *melior* に由来）は *nature* と一致する。後者は単数与格 *naturae* の *ae* を *e* と綴ったものである。
-- *Liberi subiacetis* は語順・構文ともに *Liberi subiacete* に従っている。*Liberi* は動詞を修飾する副詞ではなく、省略された「あなた方」と一致する男性複数主格の述語形容詞である。*subiacetis* は *subiaceo* の能動態直説法現在2人称複数であり、形は能動態であるが、「……に従属している」の意である。
+- *Liberi subiacetis* は語順・構文ともに *Liberi subiacete* に従っている。*Liberi* は動詞を修飾する副詞ではなく、省略された「あなたがた」と一致する男性複数主格の述語形容詞である。*subiacetis* は *subiaceo* の能動態直説法現在2人称複数であり、形は能動態であるが、「……に従属している」の意である。
 - *et illa creat / Mentem in vobis* は *e quella cria* の指示詞、動詞、次いで *La mente in voi* の目的語という順序を保っている。*illa* は女性単数主格で、先行する *nature* を指すが、ここでは *creat*（*creo* の能動態直説法現在3人称単数）の主語となっている。*Mentem* は *mens* の単数対格で、冠詞を伴わない。*in vobis* は奪格を用いて場所を表す。
 - *quam celum non habet in sua cura* は *che ’l ciel non ha in sua cura* に忠実に従っている。語形の変わらない *che* とは異なり、*quam* は先行詞 *mentem* との一致（女性単数）と、*habet*（*habeo* の能動態直説法現在3人称単数）の対格目的語としての機能とをともに語形で示す。*celum* は主格の主語である。*in sua cura* では、*cura* は単数奪格であり、再帰所有詞 *sua* は *celum* を指すが、語形は *cura* と一致する。
 

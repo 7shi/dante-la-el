@@ -36,7 +36,7 @@
 <!-- quote la-la 10-12 verse=ja/la-la -->
 
 - *Isti est necessarium* は *A costui fa mestier* を別の構文に改めたものである。*isti* は *iste* の単数与格で、ある事柄を必要とする人を示す。*fa* を用いた慣用表現は *est* に中性単数の述語形容詞 *necessarium* を添えた形となる。何が必要かは不定詞 *ire* で表され、イタリア語の *andar* と同じく12行までその出現が遅らされている。
-- *et vobis non dicit* は *e non vel dice* の接続詞と否定辞を保っている。*dicit*（*dico* の能動態直説法現在3人称単数）の暗黙の主語は *isti* が指す人物である。複数与格 *vobis* は *vel*（「あなた方に……それを」）に含まれる受け手を表すが、ラテン語では何を言わないのかは暗黙の目的語として省かれている。
+- *et vobis non dicit* は *e non vel dice* の接続詞と否定辞を保っている。*dicit*（*dico* の能動態直説法現在3人称単数）の暗黙の主語は *isti* が指す人物である。複数与格 *vobis* は *vel*（「あなたがたに……それを」）に含まれる受け手を表すが、ラテン語では何を言わないのかは暗黙の目的語として省かれている。
 - *Nec cum voce etiam nec cogitando* は *nè ... nè* に対応して *nec* を繰り返している。*cum voce*（voce は *vox* の単数奪格）は *co’ la voce* にならい、表現の手段を示すのに前置詞を明示している。*cogitando* は *cogito* の動名詞の単数奪格で、「考えることによって」の意であり、イタリア語のジェルンディオ *pensando* に対応する。*etiam* は時間を表す「いまだ」ではなく「さえ」の意味をもち、2つ目の *nec* の前に置かれるのに対し、*ancora* は *pensando* の後に続く。
 - *Alterius veri ire ad radicem* は *D’un altro vero andar a la radice* の特徴的な語順を保っている。*Alterius veri* は間に不定詞を挟みながらも *radicem* にかかる。*veri* は名詞化された中性形 *verum*「一つの真実」の単数属格で、*alter* の単数属格 *alterius* によって修飾される。*ire*（*eo* の能動態不定詞現在）は *ad* と単数対格 *radicem* を取って到達点を表す。
 
@@ -47,7 +47,7 @@
 <!-- quote la-la 13-15 verse=ja/la-la -->
 
 - *Dicite ei* は *Diteli* の訳である。*dicite* は *dico* の命令法現在2人称複数で、前接語 *-li* は独立した単数与格の *ei*「彼に」となる。*si* は *se* と同じく「……かどうか」という間接疑問を導く。セッラヴァッレは、古典ラテン語の用法に従って疑問文を接続法に改めることなく、*rimarrà* にならって、*si* の後でも直説法未来の *remanebit*（*remaneo* の3人称単数）を用いている。
-- *lux, unde floret vestra substantia* は *la luce, onde s’infiora vostra substanzia* の語順に従っている。*lux* は *remanebit* の主語で主格であり、同じく単数主格の *vestra substantia* は *floret*（*floreo* の直説法現在3人称単数）の後に置かれた主語である。関係副詞 *unde* は *onde* に対応するが、イタリア語の再帰形 *s’infiora* は能動態の自動詞となり、「そこからあなた方の実体が花咲く」となる。
+- *lux, unde floret vestra substantia* は *la luce, onde s’infiora vostra substanzia* の語順に従っている。*lux* は *remanebit* の主語で主格であり、同じく単数主格の *vestra substantia* は *floret*（*floreo* の直説法現在3人称単数）の後に置かれた主語である。関係副詞 *unde* は *onde* に対応するが、イタリア語の再帰形 *s’infiora* は能動態の自動詞となり、「そこからあなたがたの実体が花咲く」となる。
 - *vobiscum* は、通常の用法どおり代名詞の奪格 *vobis* の後に *cum* を置いて *con voi* を訳したものである。*Eternaliter* は *eternalmente* の訳で、*aeternaliter* の *ae* に代えて中世の綴りの *e* を用いている。*sicut ipsa est nunc* では、接続詞 *sicut* 1語が *sì com’* の働きをする。*ipsa* は女性単数主格で、*ell’* が *luce* を受けるのと同じく *lux* を受ける。
 
 <!-- quote la-it 16-18 verse=ja/la-it -->
@@ -55,9 +55,9 @@
 <!-- quote la-la 16-18 verse=ja/la-la -->
 
 - *et, si remanet, dicite quomodo* では、*si* は今度は *e, se rimane* の *se* と同じく条件を表す。*remanet* は *remanebit* と同じ動詞の直説法現在3人称単数である。*dicite* は先の命令法の繰り返しであり、*quomodo* は *come* と同じく様態を問う疑問文を導く。
-- *postquam* は *poi che* を時を表す1つの接続詞にまとめたものである。*Eritis … facti* は *sum* の未来形と男性複数主格の完了分詞 *facti*（*facio* に由来）とを組み合わせて、受動態未来完了2人称複数「あなた方は造られているであろう」を作る。述語形容詞 *visibiles* は省略された複数の主語と一致する。セッラヴァッレは *sarete visibili rifacti* の語順を保ちながら、*rifacti* を *iterum*「再び」と *facti* の2語に分けて訳している。
+- *postquam* は *poi che* を時を表す1つの接続詞にまとめたものである。*Eritis … facti* は *sum* の未来形と男性複数主格の完了分詞 *facti*（*facio* に由来）とを組み合わせて、受動態未来完了2人称複数「あなたがたは造られているであろう」を作る。述語形容詞 *visibiles* は省略された複数の主語と一致する。セッラヴァッレは *sarete visibili rifacti* の語順を保ちながら、*rifacti* を *iterum*「再び」と *facti* の2語に分けて訳している。
 - *Esse poterit* は *esser potrà* の語順と非人称構文をともに保っている。現在不定詞 *esse* は *possum* の直説法未来3人称単数 *poterit* に従属する。ここでも間接疑問に直説法が用いられている。何があり得るのかを示すのは後続の *quod* 節である。*noceat* は *noceo* の接続法現在3人称単数で、接続法の *nôi* に対応し、光がその主語と解される。
-- *visui non noceat vobis* では、前置詞と不定詞からなる *a veder* が、第4変化名詞 *visus* の単数与格 *visui* に置き換えられている。*noceo* は害を受けるものを与格で表し、ここでは *visui* がそれに当たる。*vobis* は影響を受ける人々を表す *vi* を引き継いでおり、したがって「あなた方の視覚に害を与えない」という意味になる。
+- *visui non noceat vobis* では、前置詞と不定詞からなる *a veder* が、第4変化名詞 *visus* の単数与格 *visui* に置き換えられている。*noceo* は害を受けるものを与格で表し、ここでは *visui* がそれに当たる。*vobis* は影響を受ける人々を表す *vi* を引き継いでおり、したがって「あなたがたの視覚に害を与えない」という意味になる。
 
 <!-- quote la-it 19-21 verse=ja/la-it -->
 

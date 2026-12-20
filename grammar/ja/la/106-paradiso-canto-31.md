@@ -248,7 +248,7 @@
 <!-- quote la-la 65-66 verse=ja/la-la -->
 
 - *Unde ipse* は *Ond’elli* にほぼ忠実に従っている。*unde* は「そこで」の意で接続の働きをし、*ipse*（男性単数主格）はここでも人称代名詞として働く。両文とも発話を表す動詞を省略している。
-- *Ad terminandum tuum desiderium* は目的を表す句を主動詞の前に置いたままにしている。イタリア語の *a terminar* では不定詞が直接目的語を取るのに対し、ラテン語では *ad* が対格の *tuum desiderium* を支配し、動形容詞 *terminandum*（*termino* に由来）がこれに中性単数で一致する。「お前の望みをかなえるために」の意である。*tuum* は *tuo* を訳したもので、冠詞 *el* に単独で対応する語はない。
+- *Ad terminandum tuum desiderium* は目的を表す句を主動詞の前に置いたままにしている。イタリア語の *a terminar* では不定詞が直接目的語を取るのに対し、ラテン語では *ad* が対格の *tuum desiderium* を支配し、動形容詞 *terminandum*（*termino* に由来）がこれに中性単数で一致する。「あなたの望みをかなえるために」の意である。*tuum* は *tuo* を訳したもので、冠詞 *el* に単独で対応する語はない。
 - *Movet Beatrix me de loco meo* は *Mosse Beatrice me del luogo mio* における動詞、主語、目的語、出発点の語順を保っている。ただし時制は異なり、*movet* は *moveo* の能動態直説法現在3人称単数であって、*mosse* に対応する完了形ではない。*Beatrix* は主格、*me* は対格である。*de* は奪格の *loco meo* を取り、イタリア語と同じく所有詞が名詞の後に置かれている。
 
 <!-- quote la-it 67-69 verse=ja/la-it -->
@@ -453,7 +453,7 @@
 - *istud esse iocundum* は *quest’esser giocondo* に1語ずつ従っている。現在不定詞 *esse*（*sum* に由来）は中性単数の名詞として用いられ、*fiet* の主語となっている。指示詞 *istud* と形容詞 *iocundum* はこれに一致している。
 - *Incepit ipse* は *Cominciò elli* の挿入句としての位置も、動詞・主語の語順も保っている。*Incepit* は *incipio* の能動態直説法完了3人称単数で、「話すこと」が省略されている。主格の *ipse* は人称代名詞の働きをし、必ずしも「彼自身」を意味するわけではない。
 - *non fiet tibi notum* は *non ti sarà noto* の「知られないだろう」を「知られるようにはならないだろう」に変えている。*fiet* は *fio* の直説法未来3人称単数である。*notum* は中性単数主格の述語形容詞であり、*tibi* は主語の指すものが誰に知られるようになるかを示す与格である。
-- *Tenendo oculos* は *teneo* の動名詞の単数奪格に複数対格を支配させて、*Tenendo gl’ochi* を再現している。両テクストとも定形動詞を用いた条件節はないが、この句は「お前が保っているならば」という条件の意味をもつ。*solum* は副詞的に用いられ、*pur* を訳している。*hic infra* は *quaggiù* を「ここ」と「下に」に分け、*ad fundum* は *al fondo* に倣って *ad* と対格を用いている。
+- *Tenendo oculos* は *teneo* の動名詞の単数奪格に複数対格を支配させて、*Tenendo gl’ochi* を再現している。両テクストとも定形動詞を用いた条件節はないが、この句は「あなたが保っているならば」という条件の意味をもつ。*solum* は副詞的に用いられ、*pur* を訳している。*hic infra* は *quaggiù* を「ここ」と「下に」に分け、*ad fundum* は *al fondo* に倣って *ad* と対格を用いている。
 
 <!-- quote la-it 115-117 verse=ja/la-it -->
 

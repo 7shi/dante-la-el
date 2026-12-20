@@ -309,7 +309,7 @@
 
 <!-- quote la-la 66 verse=ja/la-la -->
 
-- *Quicumque sis* は *Qual che tu sia* を、不定の関係代名詞と動詞の2語にまとめる。*Quicumque* は男性単数主格で「誰であれ」の意である。*sis* は *sum* の接続法現在2人称単数で、相手を特定しないこの譲歩表現において、*sia* の接続法を保つ。ラテン語では *tu* に当たる代名詞を置かず、主語「お前」は動詞の語尾で示す。
+- *Quicumque sis* は *Qual che tu sia* を、不定の関係代名詞と動詞の2語にまとめる。*Quicumque* は男性単数主格で「誰であれ」の意である。*sis* は *sum* の接続法現在2人称単数で、相手を特定しないこの譲歩表現において、*sia* の接続法を保つ。ラテン語では *tu* に当たる代名詞を置かず、主語「あなた」は動詞の語尾で示す。
 - 対をなす *sive … sive* は *o … o* を「……であれ……であれ」と訳す。*umbra* と *homo* はいずれも、省略された *sis* の述語となる主格で、2つの可能性を示す。*certus* は *homo* と一致する男性単数主格である。*homo certus* は *huomo certo* の言い回しにそのまま従い、*certus* を「現実の」の意に取る。本人が確信を抱いているという意味ではない。
 
 ## 67–78行 — ウェルギリウス、名乗ってダンテに問う
@@ -354,7 +354,7 @@
 
 <!-- quote la-la 76 verse=ja/la-la -->
 
-- *Sed tu quare* は *Ma tu perchè* に従い、明示された主語 *tu* を保ち、疑問副詞 *quare*「なぜ」を用いる。*redis*（*redeo* の能動態直説法現在2人称単数）は「お前は戻る」の意であって、「お前は私のもとに来る」の意ではない。*mi* に当たる与格はない。したがってラテン語訳は、この写本の *mi vieni* よりも *ritorni* のような読みに対応する。
+- *Sed tu quare* は *Ma tu perchè* に従い、明示された主語 *tu* を保ち、疑問副詞 *quare*「なぜ」を用いる。*redis*（*redeo* の能動態直説法現在2人称単数）は「あなたは戻る」の意であって、「あなたは私のもとに来る」の意ではない。*mi* に当たる与格はない。したがってラテン語訳は、この写本の *mi vieni* よりも *ritorni* のような読みに対応する。
 - *ad tantum nocumentum* は *a tanta noia* の方向を示す構文を保っている。*nocumentum*「害、損傷」は *ad* に続く単数対格であり、*tantum* は副詞ではなく、これに一致する中性の形容詞である。
 
 <!-- quote la-it 77-78 verse=ja/la-it -->
@@ -535,7 +535,7 @@
 
 <!-- quote la-la 112-113 verse=ja/la-la -->
 
-- *Unde ego* は、*Ond’io* の接続の働きと、主語を明示する点の双方を保っている。*unde* は逐語的には「そこから」であるが、ここでは推論を表し、「それゆえに」の意である。*pro tuo meliori* は *per lo tuo me’* に忠実に従う。*pro* は奪格を支配し、比較級 *meliori*（*melior, melius* の一形）は名詞として用いられ、句全体で「お前にとってよりよいことのために」の意となる。*tuo* はこの比較級と一致するが、冠詞 *lo* に対応する語はラテン語にはない。
+- *Unde ego* は、*Ond’io* の接続の働きと、主語を明示する点の双方を保っている。*unde* は逐語的には「そこから」であるが、ここでは推論を表し、「それゆえに」の意である。*pro tuo meliori* は *per lo tuo me’* に忠実に従う。*pro* は奪格を支配し、比較級 *meliori*（*melior, melius* の一形）は名詞として用いられ、句全体で「あなたにとってよりよいことのために」の意となる。*tuo* はこの比較級と一致するが、冠詞 *lo* に対応する語はラテン語にはない。
 - *cogito et discerno* は *penso e discerno* の語順を保っている。2つの動詞はそれぞれ *cogito* と *discerno* の直説法・能動態・現在・1人称単数である。両者に共通する補語は *quod tu me sequaris* であり、話し手が何を最善と判断するかを示す。
 - *Quod* は、定形動詞をもつ内容節を導く接続詞として *che* を訳している。陳述の内容を示すのに古典ラテン語なら通常は不定詞付き対格を用いるところで、中世ラテン語ではこの構文がよく用いられる。ここでの内容は事実の陳述ではなく勧めである。*sequaris* は形式受動態動詞 *sequor* の接続法・現在・2人称単数であり、形は受動態だが意味は能動態である。*tu* がその主語、*me* が対格の目的語であり、語順は *tu mi segui* と同じである。
 - *et ego ero tuus dux* は *et io sarò tua guida* に従い、*quod* 節の外で先の主節と並列の陳述をなす。*ero* は *sum* の直説法・未来・1人称単数であり、*dux* は *ego* を指す述語主格である。したがって所有詞は、*guida* と一致する女性形 *tua* ではなく、男性・単数・主格の *tuus* となる。
@@ -622,7 +622,7 @@
 
 <!-- quote la-la 130-131 verse=ja/la-la -->
 
-- *Et ego ad eum* は *Et io a lui* の省略構文を再現する。発言を表す動詞が省かれており、*ad* は対格の *eum* を支配する。*Poeta* は単数呼格で、主格と同形である。*ego te requiro* は、2度目の *io* に当たる主語も明示し、目的語 *ti* を保つ。*requiro*（能動態直説法現在1人称単数）は *richieggio* とよく響き合い、ここでは「私はお前に請い願う」の意である。
+- *Et ego ad eum* は *Et io a lui* の省略構文を再現する。発言を表す動詞が省かれており、*ad* は対格の *eum* を支配する。*Poeta* は単数呼格で、主格と同形である。*ego te requiro* は、2度目の *io* に当たる主語も明示し、目的語 *ti* を保つ。*requiro*（能動態直説法現在1人称単数）は *richieggio* とよく響き合い、ここでは「私はあなたに請い願う」の意である。
 - *Et per illum Deum* は、原文では *Per* の前にない *et* を加える一方、*per* と対格による懇願の定型表現を保つ。*illum* は *quello* の訳である。*quem tu non cognovisti* の *quem* は男性単数対格で、*cognovisti*（*cognosco* の能動態直説法完了2人称単数）の目的語である。*tu* と完了形によって、*tu non conoscesti* の人称、強調、時制が保たれる。
 
 <!-- quote la-it 132 verse=ja/la-it -->

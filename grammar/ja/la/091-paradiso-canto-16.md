@@ -29,7 +29,7 @@
 <!-- quote la-la 7 verse=ja/la-la -->
 
 - *Bene es tu mantellus* は、明示された主語 *tu* を *es*（*sum* の直説法現在2人称単数）の後に置く点でも *Ben se’tu manto* に倣っている。*Bene* は「まことに」という *ben* の強調用法に倣っている。述語主格 *mantellus* は *manto* に対応する縮小辞を用いた語形である。
-- *qui cito retraheris* は *che tosto raccorce* の訳である。*qui* は先行詞 *mantellus* を受けて男性単数主格であるが、*retraheris*（*retraho* の受動態直説法現在）は2人称で、*tu* への呼びかけが関係節にも引き継がれ、「すぐに引き縮められる汝」の意となる。受動態を用いることで、縮むことを表すこの表現に自動詞的な意味を持たせている。
+- *qui cito retraheris* は *che tosto raccorce* の訳である。*qui* は先行詞 *mantellus* を受けて男性単数主格であるが、*retraheris*（*retraho* の受動態直説法現在）は2人称で、*tu* への呼びかけが関係節にも引き継がれ、「すぐに引き縮められるあなた」の意となる。受動態を用いることで、縮むことを表すこの表現に自動詞的な意味を持たせている。
 
 <!-- quote la-it 8-9 verse=ja/la-it -->
 
@@ -526,7 +526,7 @@
 <!-- quote la-la 140-141 verse=ja/la-la -->
 
 - *O Bondelmontes* は人名にラテン語化した語尾を付し、*O Buondalmonte* の直接の呼びかけを保っている。その機能は呼格である。感嘆を表す *quantum*「いかほどに」が *come* に代わり、*come* が *mal* を修飾するのと同様に、副詞 *male* を修飾する。
-- *fugisti*（*fugio* の能動態直説法完了2人称単数）は、次行の目的語に先立つ位置に至るまで *fuggisti* を再現している。ここでは他動詞として用いられ、*nuptias*（「婚姻」を意味する複数名詞 *nuptiae* の複数対格）が *le nozze* に対応する。角括弧内の *[suas]* は *nuptias* に一致し、*sue* を再現している。イタリア語では所有詞は先に述べた家を指すが、ラテン語の通常の再帰用法では *suas* は *fugisti* の主語を指し、「汝自身の」の意となるはずである。
+- *fugisti*（*fugio* の能動態直説法完了2人称単数）は、次行の目的語に先立つ位置に至るまで *fuggisti* を再現している。ここでは他動詞として用いられ、*nuptias*（「婚姻」を意味する複数名詞 *nuptiae* の複数対格）が *le nozze* に対応する。角括弧内の *[suas]* は *nuptias* に一致し、*sue* を再現している。イタリア語では所有詞は先に述べた家を指すが、ラテン語の通常の再帰用法では *suas* は *fugisti* の主語を指し、「あなた自身の」の意となるはずである。
 - 対格を伴う *propter* は、*per* が原因を表すことを明示する。*alterius*（*alter* の単数属格）は所有詞 *altrui* を「他の一人の」と訳し、*confortationes*（*confortatio* の複数対格）は「促し、勧め」の意で *conforti* に忠実に従っている。セッラヴァッレは *confortationes* に一致する *malas* を加えている。すなわちラテン語では、動詞を修飾する *male* を残すだけでなく、勧めそのものをも悪いとしている。
 
 <!-- quote la-it 142-144 verse=ja/la-it -->
@@ -535,7 +535,7 @@
 
 - *Multi essent leti* は *Molti sarebben lieti* の語順を保っている。*Multi* は名詞的に用いられた複数主格で、*leti*（*laeti* に当たる）はその述語形容詞である。*essent*（*sum* の接続法未完了過去3人称複数）はイタリア語の条件法を訳したもので、次行の過去の事実に反する条件から生じる、現在の事実に反する帰結を表す。
 - *qui nunc sunt tristes* の *qui* は男性複数主格で、*multi* を指し、*sunt* の主語となっている。直説法現在は *son* をそのまま受け継ぎ、接続法の *essent* と対照をなす。*nunc* はこの対照を明示するもので、*che son tristi* にはこれに個別に対応する語はない。
-- *Si Deus tibi concessisset ad Emam* は *se* と、明示された主語 *Dio* と、接続法過去完了とを保っている。*concessisset* は *concedo* の能動態接続法過去完了3人称単数である。代名詞の構文上の扱いは変わっている。*t’havesse conceduto ad Ema* では *t’* は委ねられる人を表すが、ラテン語の *tibi* は「汝に」の意の与格であり、対格の *te* ではない。セッラヴァッレは *ad* にエマ川の名の対格を伴わせる形を保ち、呼びかけの相手に何が許されたのかは明示していない。
+- *Si Deus tibi concessisset ad Emam* は *se* と、明示された主語 *Dio* と、接続法過去完了とを保っている。*concessisset* は *concedo* の能動態接続法過去完了3人称単数である。代名詞の構文上の扱いは変わっている。*t’havesse conceduto ad Ema* では *t’* は委ねられる人を表すが、ラテン語の *tibi* は「あなたに」の意の与格であり、対格の *te* ではない。セッラヴァッレは *ad* にエマ川の名の対格を伴わせる形を保ち、呼びかけの相手に何が許されたのかは明示していない。
 - *Prima vice* は *la prima volta* に当たる、前置詞を伴わない時の奪格である。関係代名詞 *qua* は *vice* に一致し、それ自体も「その時に」の意で時を表す。*ad civitatem* は *venisti*（*venio* の能動態直説法完了2人称単数）の示す移動の到着点を表し、構文・語順ともに *a città venisti* に従っている。
 
 <!-- quote la-it 145-147 verse=ja/la-it -->

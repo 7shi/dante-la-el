@@ -88,7 +88,7 @@
 - *Et ipse* は *Et elli a me* の訳である。*ipse*（男性単数主格）は人称代名詞「彼」として機能する。どちらの本文でも発話を表す動詞は省略されており、ラテン語では *a me* も省かれている。
 - *Ex eo quod*「……という事実から」は、原因を表す *però che* の訳である。*eo* は *is* の中性単数奪格で、*ex* に支配される。*quod* 節がその原因を述べる。*transcurris*（*transcurro* の能動態直説法現在2人称単数）は *transcorri* によく対応するが、ラテン語では語尾だけで人称が分かるため、イタリア語の *tu* は不要である。*Per tenebras* はイタリア語の前置詞を保ち、*tenebras*（*tenebrae* の複数対格）をその目的語とする。*nimis a longe* は *troppo da la lungi* に忠実に従い、副詞 *longe* の前に *a* を置くところまで原文にならっている。
 - *Evenit quod* は *advien che* の訳である。*evenit*（*evenio* の能動態直説法現在3人称単数）は非人称で、何が起こるかを後続の節が示す。*quod* と直説法を組み合わせるこの用法はイタリア語にならったものであり、古典ラテン語で典型的なのは *evenit ut* に接続法を伴う構文である。
-- *postea* は *poi* の訳であるが、*in ymaginatione* では、イタリア語の *nel ’maginar* に見られる名詞化された不定詞を、*in* と奪格の名詞の組み合わせに置き換えている。*ymaginatione* は *imaginatione* の中世の綴りである。ラテン語ではここで主語 *tu* を明示する。*aborris* は *abhorri* を「君は道を誤る」というイタリア語の意味で再現している。その意味も語尾も、古典ラテン語の *abhorres*（*abhorreo* の能動態直説法現在2人称単数）「君は……にひるんで身を引く」よりも、俗語であるイタリア語に近い。
+- *postea* は *poi* の訳であるが、*in ymaginatione* では、イタリア語の *nel ’maginar* に見られる名詞化された不定詞を、*in* と奪格の名詞の組み合わせに置き換えている。*ymaginatione* は *imaginatione* の中世の綴りである。ラテン語ではここで主語 *tu* を明示する。*aborris* は *abhorri* を「あなたは道を誤る」というイタリア語の意味で再現している。その意味も語尾も、古典ラテン語の *abhorres*（*abhorreo* の能動態直説法現在2人称単数）「あなたは……にひるんで身を引く」よりも、俗語であるイタリア語に近い。
 
 <!-- quote la-it 25-26 verse=ja/la-it -->
 
@@ -114,7 +114,7 @@
 <!-- quote la-la 29-31 verse=ja/la-la -->
 
 - *Et dixit* は *dico* の能動態直説法完了3人称単数を用いて *e disse* を訳している。*Priusquam* は *pria che* の2語の働きを1語で担う。*nos simus ulterius* は *noi siam più avanti* に忠実に従う。どちらも主語の代名詞を明示し、これから実現する状態を「いる」の接続法現在（*simus* は *sum* の1人称複数）で表し、その意味を副詞で補う。*ulterius* はそれ自体が「さらに先に」を意味する比較級である。
-- *Ad hoc ut* は目的を明示して *acciò che* を訳している。*ad* が中性単数対格の *hoc* を支配して「この目的のために」を表し、*ut* が目的節を導く。*factum*（中性単数主格で、*facio* の分詞を名詞として用いたもの）は *’l facto* に対応し、*appareat*（*appareo* の能動態接続法現在3人称単数）の主語である。*tibi* は誰にそう見えるかを示す与格で、述語をなす *extraneum* は *factum* に一致する。写本の否定表現 *non ti paia strano* に代えて、セッラヴァッレは比較級 *minus* を用い、「君にはそれほど奇妙に見えないように」としている。
+- *Ad hoc ut* は目的を明示して *acciò che* を訳している。*ad* が中性単数対格の *hoc* を支配して「この目的のために」を表し、*ut* が目的節を導く。*factum*（中性単数主格で、*facio* の分詞を名詞として用いたもの）は *’l facto* に対応し、*appareat*（*appareo* の能動態接続法現在3人称単数）の主語である。*tibi* は誰にそう見えるかを示す与格で、述語をなす *extraneum* は *factum* に一致する。写本の否定表現 *non ti paia strano* に代えて、セッラヴァッレは比較級 *minus* を用い、「あなたにはそれほど奇妙に見えないように」としている。
 - *Scias*（*scio* の能動態接続法現在2人称単数）は独立して命令を表し、命令法の *sappi* に対応する。*quod* は知るべき内容を導く。これは *scio* の後に古典ラテン語の不定詞付き対格を用いるのではなく、イタリア語の *che* にならったものである。イタリア語では主語を明示しないが、セッラヴァッレは指示詞 *isti*（*iste* の男性複数主格）を主語として補っている。角括弧内の繫辞 *[sunt]*（*sum* の直説法現在3人称複数）に対し、*turres* と *Gigantes* はいずれも述語をなす主格であり、*non … ma* と同様に *non … sed* で結ばれて対比される。
 
 <!-- quote la-it 32-33 verse=ja/la-it -->
@@ -278,7 +278,7 @@
 
 <!-- quote la-la 73-74 verse=ja/la-la -->
 
-- *Quere tibi ad collum* は *Cercati ’l collo* の各要素を分けて表している。*Quere* は *quaero* の命令法現在2人称単数 *quaere* に当たり、中世の綴りで *ae* に代えて *e* を用いている。*tibi* は呼びかけの相手自身を指す与格である。セッラヴァッレは首を直接目的語とせず、*ad* と対格 *collum* で「君の首のあたりで」と、探る場所を示している。
+- *Quere tibi ad collum* は *Cercati ’l collo* の各要素を分けて表している。*Quere* は *quaero* の命令法現在2人称単数 *quaere* に当たり、中世の綴りで *ae* に代えて *e* を用いている。*tibi* は呼びかけの相手自身を指す与格である。セッラヴァッレは首を直接目的語とせず、*ad* と対格 *collum* で「あなたの首のあたりで」と、探る場所を示している。
 - *et reperies sogam* は *e troverai* の未来を保っている。*reperies* は *reperio* の能動態直説法未来2人称単数である。イタリア語の *la soga* は、ラテン語では冠詞を伴わず、中世の名詞 *soga* の単数対格 *sogam* となる。
 - *Que tenet eum ligatum* は *Che ’l tien legato* の訳である。*Que* は *quae* に当たる。先行詞が *sogam* であるため女性単数であり、関係節内では *tenet* の主語であるため主格である。*eum* は目的語であり、*ligo* の受動態完了分詞 *ligatum* は、綱が角笛をどのような状態に保つかを示す。男性の *eum ligatum* は、中性のラテン語 *cornu* ではなく、イタリア語の *corno* の性に従っている。
 - *o anima confusa* は *o anima confusa* をそのまま保っている。*confusa* は *confundo* の受動態完了分詞を形容詞として用いたもので、呼格 *anima* と一致する。
@@ -288,7 +288,7 @@
 <!-- quote la-la 75 verse=ja/la-la -->
 
 - *Et vide ipsum* は *E vedi lui* に従っている。*vide* は *video* の命令法現在2人称単数である。対格 *ipsum* は「それ」を指す代名詞として用いられている。後に続く男性の関係代名詞 *qui* から、ここでも角笛が男性として扱われていることが明らかである。
-- *qui grande pectus tibi ornat* では、*qui* が *ornat*（*orno* の能動態直説法現在3人称単数）の主語であり、*grande pectus* がその中性単数対格の目的語である。*tibi* は、それが誰の胸であるかを示す与格である。こうしてセッラヴァッレは、目的語、人称代名詞、動詞の語順を保ちながら、*che ’l gran pecto ti toga* を「それが君の大きな胸を飾る」という構文にしている。
+- *qui grande pectus tibi ornat* では、*qui* が *ornat*（*orno* の能動態直説法現在3人称単数）の主語であり、*grande pectus* がその中性単数対格の目的語である。*tibi* は、それが誰の胸であるかを示す与格である。こうしてセッラヴァッレは、目的語、人称代名詞、動詞の語順を保ちながら、*che ’l gran pecto ti toga* を「それがあなたの大きな胸を飾る」という構文にしている。
 
 <!-- quote la-it 76 verse=ja/la-it -->
 
@@ -475,7 +475,7 @@
 <!-- quote la-la 122-123 verse=ja/la-la -->
 
 - *Pone nos infra* は *Mettine giù* の各要素に対応する。*pone*（*pono* の命令法・現在・能動態・2人称単数）は、前接語 *-ne* に代えて独立した対格の代名詞 *nos* を取る。*infra* は「下方へ」を意味する副詞である。
-- 否定の願いを表す *non tibi veniat schifum* は、*non ten vegna schifo* の *non* と接続法を保つが、前とつなぐ *e* は省く。*veniat* は *venio* の接続法・現在・能動態・3人称単数であり、*tibi* は影響を受ける人を表す与格である。*schifum* は *schifo* にラテン語の中性の語尾を付けたもので、主格の主語として働く。全体で「嫌気が君に起こらぬように」の意である。イタリア語の *ten* に含まれる *ne*（「そのことについて」）には、ラテン語で個別に対応する語がない。
+- 否定の願いを表す *non tibi veniat schifum* は、*non ten vegna schifo* の *non* と接続法を保つが、前とつなぐ *e* は省く。*veniat* は *venio* の接続法・現在・能動態・3人称単数であり、*tibi* は影響を受ける人を表す与格である。*schifum* は *schifo* にラテン語の中性の語尾を付けたもので、主格の主語として働く。全体で「嫌気があなたに起こらぬように」の意である。イタリア語の *ten* に含まれる *ne*（「そのことについて」）には、ラテン語で個別に対応する語がない。
 - *Ubi* は *Dove* に対応して場所を表す節を導くが、*Cocitus a frigore clauditur* では *Coccyto la freddura serra* の文法上の役割が逆転している。イタリア語では *Coccyto* が目的語、*la freddura* が主語であるのに対し、ラテン語の *Cocitus* は主格で、*clauditur*（*claudo* の直説法・現在・受動態・3人称単数）の主語である。*a frigore*（*frigus* の奪格・単数）は閉ざされる原因として寒さを挙げるが、原因を示す奪格を単独では用いず、あたかも動作主を示すかのように *a* を用いている。
 
 <!-- quote la-it 124 verse=ja/la-it -->

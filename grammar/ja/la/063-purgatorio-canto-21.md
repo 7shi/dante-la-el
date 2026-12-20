@@ -295,7 +295,7 @@
 <!-- quote la-la 79 verse=ja/la-la -->
 
 - *Nunc qui fuisti* は *Hora chi foste* の語順を保っている。*qui* は男性単数主格の疑問代名詞で、*fuisti* の主語が誰であったかを問う。*fuisti* は *sum* の直説法完了2人称単数である。イタリア語で一人の相手に向けて用いられた複数形 *foste* に対し、ラテン語では *piacciati* の単数形 *-ti* に合わせて単数形を用いている。疑問節はそれが従属する表現の前に置かれ、直説法を保っている。
-- *precor te ut sciam* では *piacciati ch’io sappia* の構文が変わっている。話しかける相手を与格で表す「お前の気に入るように」に代えて、ラテン語では「私はお前に願う」とし、*precor*（形は受動態だが意味は能動態である形式受動態動詞 *precor* の直説法現在1人称単数）が対格の *te* を支配する。*ut sciam* は願いの内容を表す。*sciam* は *scio* の能動態接続法現在1人称単数で、*sappia* に対応し、*io* に当たる語は別に置かれていない。
+- *precor te ut sciam* では *piacciati ch’io sappia* の構文が変わっている。話しかける相手を与格で表す「あなたの気に入るように」に代えて、ラテン語では「私はあなたに願う」とし、*precor*（形は受動態だが意味は能動態である形式受動態動詞 *precor* の直説法現在1人称単数）が対格の *te* を支配する。*ut sciam* は願いの内容を表す。*sciam* は *scio* の能動態接続法現在1人称単数で、*sappia* に対応し、*io* に当たる語は別に置かれていない。
 
 <!-- quote la-it 80-81 verse=ja/la-it -->
 
@@ -303,7 +303,7 @@
 
 - *Et, quare per tot secula hic iacuisti* では、2つ目の間接疑問が前に置かれ、今度は *capiam* に従属する。*quare* は疑問を表す *perchè* を訳したものである。*per tot secula* は *cotanti secoli* を訳すにあたり、対格を伴って継続期間を表す *per* を補っている。*tot* は無変化である。*secula* は *seculum* の中性複数対格で、*saeculum* の *ae* に代えて中世の綴り *e* を用いている。
 - *hic iacuisti* では *Qui* を80行に繰り上げ、複合形 *giaciuto … se’* を1語の動詞 *iacuisti*（*iaceo* の能動態直説法完了2人称単数）に置き換えている。ここでも間接疑問での直説法の使用はイタリア語の用法に倣ったものである。
-- *Per tua verba ego capiam* は *ne le parole tue mi cappia* の構文を組み替えたものである。答えのありかを「お前の言葉の中に」とするのではなく、*per* に複数対格の *tua verba* を伴わせて、言葉を理解の手段としている。ラテン語では、理解する主体の表し方も変わっている。イタリア語では、答えが *mi*「私にとって」収まる余地を得るようにというのであるが、ラテン語では *ego* が主語として明示され、先行する疑問節が理解すべき内容を示す。*capio* に由来する *capiam* は、形の上では能動態接続法現在1人称単数とも能動態直説法未来1人称単数とも取れるが、願いを述べていることとイタリア語の *cappia* とから、「私に理解させてほしい」という意志を表す接続法と解するのが妥当である。
+- *Per tua verba ego capiam* は *ne le parole tue mi cappia* の構文を組み替えたものである。答えのありかを「あなたの言葉の中に」とするのではなく、*per* に複数対格の *tua verba* を伴わせて、言葉を理解の手段としている。ラテン語では、理解する主体の表し方も変わっている。イタリア語では、答えが *mi*「私にとって」収まる余地を得るようにというのであるが、ラテン語では *ego* が主語として明示され、先行する疑問節が理解すべき内容を示す。*capio* に由来する *capiam* は、形の上では能動態接続法現在1人称単数とも能動態直説法未来1人称単数とも取れるが、願いを述べていることとイタリア語の *cappia* とから、「私に理解させてほしい」という意志を表す接続法と解するのが妥当である。
 
 ## 82–93行 — スタティウス、自らの名と詩作を明かす
 
@@ -442,7 +442,7 @@
 <!-- quote la-la 112-114 verse=ja/la-la -->
 
 - *Et si tantum laborem simul assumas* は *De! se tanto lavoro in ben assommi* から離れている。間投詞 *De!* に対応する間投詞はなく、ラテン語は接続詞 *et* で始まる。イタリア語の *se* が願望を導くのに対し、ラテン語の *si* は *assumas*（*assumo* の能動態接続法現在2人称単数）とともに条件を提示する。*tantum laborem* はその男性単数対格の目的語である。
-- *simul assumas*「お前が共に引き受ける」は *assommi* の音を響かせてはいるが、*in ben assommi*「お前が善き結末へと導く」の構文は再現していない。*simul* が「共に」という意味を添えており、大仕事の結末を示す *in ben* に対応するものはラテン語にはない。
+- *simul assumas*「あなたが共に引き受ける」は *assommi* の音を響かせてはいるが、*in ben assommi*「あなたが善き結末へと導く」の構文は再現していない。*simul* が「共に」という意味を添えており、大仕事の結末を示す *in ben* に対応するものはラテン語にはない。
 - 挿入句の *dixit*（*dico* の能動態直説法完了3人称単数）は、主語の代名詞を別に置かずに *Diss’ei* を訳している。*quare* はここの *perchè* と同じく疑問を表し、110行の *perchè* のように結果を表すものではない。*tua facies* は主格の主語で、*nunc* は *testeso* を訳したものであり、両者の語順はイタリア語のままである。
 - *Unum lampiggiare risus* は *Un lampeggiar di riso* を異例なほど忠実に再現している。*lampiggiare* はイタリア語の動詞を名詞的用法の不定詞としてそのまま残したもので、*monstravit* の対格目的語である。*unum* は不定詞に合わせて中性単数となっており、イタリア語の *un* を写したものである。ここの *risus* は106行の *risus* とは異なり、*di riso* に代わる単数属格である。
 - *dimostrommi* では代名詞が前接語となっているのに対し、*michi monstravit* では受け手を表す語を動詞から切り離している。*michi* は与格 *mihi*「私に」の中世の綴りであり、*monstravit* は *monstro* の能動態直説法完了3人称単数である。この直説法は *quare* が導く直接疑問文のものであり、*dixit* に従属する間接疑問のものではない。
@@ -477,7 +477,7 @@
 
 <!-- quote la-la 121-122 verse=ja/la-la -->
 
-- *Unde ego* は *Ond’io* を発話動詞の省略も含めてそのまま残すが、*a lui* は省いている。*Forsan* は *forse* に対応する。イタリア語では単に *ti maravigli* とあるところで、ラテン語訳は *tu miraris* の前に *quod* を挿入している。したがって「おそらくお前は驚いている［ということだ］」の意であり、*quod* は *miraris* の目的語となる関係代名詞ではない。
+- *Unde ego* は *Ond’io* を発話動詞の省略も含めてそのまま残すが、*a lui* は省いている。*Forsan* は *forse* に対応する。イタリア語では単に *ti maravigli* とあるところで、ラテン語訳は *tu miraris* の前に *quod* を挿入している。したがって「おそらくあなたは驚いている［ということだ］」の意であり、*quod* は *miraris* の目的語となる関係代名詞ではない。
 - *miraris* は形式受動態動詞 *miror* の直説法現在2人称単数である。中動態の意味をもつため、*ti* に対応する再帰目的語を必要とせず、代わりに *tu* で主語を明示している。*Antique spiritus* は途中に挟まる呼びかけを保っている。両語とも単数呼格で、形容詞 *antiquus* は語尾が変わるが、第4変化名詞 *spiritus* は主格と同じ形を保つ。
 - *miror* は対格を直接とることもできるが、*de risu* は *del rider* にならい、驚きのきっかけを前置詞を用いた補語で表している。イタリア語の名詞化された不定詞は名詞 *risus* に置き換えられ、*de* の後で単数奪格となる。*quem feci* の *quem* は *risu* と性・数が一致するが、*feci* の目的語であるため対格となる。*facio* の直説法完了1人称単数で *fei* を訳し、*io* は繰り返していない。
 
@@ -486,14 +486,14 @@
 <!-- quote la-la 123 verse=ja/la-la -->
 
 - *Sed plus admirationis* は *ma più ammiration* を冒頭に置いたまま、*plus* を「より多くの量」を意味する名詞的用法の中性比較級とし、単数の部分属格 *admirationis* を伴わせている。この句は *capias* の目的語で、従属節の中から前に出されている。
-- *volo quod tu capias* は *vo’ che* にならい、直説法現在1人称単数の *volo* に、不定詞付き対格ではなく定形動詞をもつ *quod* 節を続けている。しかし *tu capias*（*capio* の能動態接続法現在2人称単数）では、*ti pigli* が表す関係が変わっている。イタリア語では驚嘆が「お前を」捉えることが望まれているのに対し、ラテン語では「お前が」より多くの驚嘆を捉える、すなわち感じることが望まれている。
+- *volo quod tu capias* は *vo’ che* にならい、直説法現在1人称単数の *volo* に、不定詞付き対格ではなく定形動詞をもつ *quod* 節を続けている。しかし *tu capias*（*capio* の能動態接続法現在2人称単数）では、*ti pigli* が表す関係が変わっている。イタリア語では驚嘆が「あなたを」捉えることが望まれているのに対し、ラテン語では「あなたが」より多くの驚嘆を捉える、すなわち感じることが望まれている。
 
 <!-- quote la-it 124-126 verse=ja/la-it -->
 
 <!-- quote la-la 124-126 verse=ja/la-la -->
 
 - *Iste, qui conducit in altum oculos meos* は *Questi, che guida in alto gl’ochi miei* の語順を保っている。指示詞 *iste* は *est* の主語で男性単数、関係代名詞 *qui* も *conducit*（*conduco* の直説法現在3人称単数）の主語であるため、同じく主格である。*in altum* は名詞化された中性形容詞の対格を伴い、「高みへ」という方向を表す。*oculos meos* は対格の目的語で、所有詞の後置は保つが、冠詞は省いている。
-- *Est ille Virgilius* は *è quel Virgilio* の訳である。*ille* は単に冠詞の代わりをするのではなく指示詞として働き、*Virgilius* は述語主格である。*a quo* は *dal qual* と同じく、誰から得たかを示す。*tu sumpsisti* は代名詞を残し、*togliesti* を *sumo* の能動態直説法完了2人称単数で訳しており、「お前は受け取った」または「お前は引き出した」の意である。
+- *Est ille Virgilius* は *è quel Virgilio* の訳である。*ille* は単に冠詞の代わりをするのではなく指示詞として働き、*Virgilius* は述語主格である。*a quo* は *dal qual* と同じく、誰から得たかを示す。*tu sumpsisti* は代名詞を残し、*togliesti* を *sumo* の能動態直説法完了2人称単数で訳しており、「あなたは受け取った」または「あなたは引き出した」の意である。
 - *Fortiter* は *sumpsisti* を修飾する副詞であり、写本の *forse*「おそらく」に相当する語ではない。セッラヴァッレは121行ではこの語を *forsan* と訳している。ここでのラテン語訳はむしろ、*forza*「力」という異読に通じる、力にかかわる解釈を示唆する。ただし、*fortiter* は「力強く」という様態を表すのであって、*sumpsisti* の目的語となる名詞を補うものではない。
 - *ad cantandum* は *a cantar* を、*ad* に *canto* の動名詞の対格を伴わせて訳したもので、目的を表す。*de hominibus et diis* は *degl’huomini e de’ Dei* を歌の題材としてそのまま残している。1つの *de* が、*homo* の複数奪格 *hominibus* と *deus* の複数奪格 *diis* の両方を支配する。
 

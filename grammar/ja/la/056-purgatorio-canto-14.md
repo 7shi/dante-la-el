@@ -20,7 +20,7 @@
 
 <!-- quote la-la 5-6 verse=ja/la-la -->
 
-- *Interroga illum tu* は *Dimandal tu* の各要素を分けて表したものである。*interroga* は *interrogo* の能動態命令法現在単数、*illum* はその対格の目的語であり、強調された主語 *tu* は命令を表す動詞の後という位置を保っている。*qui vicinior es sibi* では、*che più li t’avvicini* における、*più* の修飾を受けて接近を表す再帰動詞を、*es*「お前は……である」を伴う比較級の述語形容詞に変えている。*vicinior*（*vicinus* に由来）は、誰により近いかを表すのにその人を与格に取る。したがって *sibi* は *li* に相当し、*illum* を指すのであって、再帰的に主語 *tu* を指すのではない。
+- *Interroga illum tu* は *Dimandal tu* の各要素を分けて表したものである。*interroga* は *interrogo* の能動態命令法現在単数、*illum* はその対格の目的語であり、強調された主語 *tu* は命令を表す動詞の後という位置を保っている。*qui vicinior es sibi* では、*che più li t’avvicini* における、*più* の修飾を受けて接近を表す再帰動詞を、*es*「あなたは……である」を伴う比較級の述語形容詞に変えている。*vicinior*（*vicinus* に由来）は、誰により近いかを表すのにその人を与格に取る。したがって *sibi* は *li* に相当し、*illum* を指すのであって、再帰的に主語 *tu* を指すのではない。
 - *Et dulciter ita, quod loquaris* は *E dolcemente, sì che parli* に従い、古典期の用法なら *ita … ut* が好まれるところで、*ita … quod* によって意図した結果を導いている。*loquaris* は明らかに形式受動態動詞 *loquor* の接続法現在2人称単数である。すなわち、セッラヴァッレは、話しかけられている相手がこれから話す当人であると解している。写本の *a colo* は、目的語の代名詞が付いた動詞ではなく、前置詞を用いた表現 *ad colum* として扱っている。ここでの *colum* の意味は不明である。
 - 写本の *a colo* は意味が明らかでなく、*ad colum* はその一字一字に従っている。イタリア語本文の英訳はこれを *lo* の付いた命令法と解して “welcome him” とし、*parli* を3人称と解しているのに対し、ラテン語本文の英訳は “speak to him” としている。
 
@@ -82,7 +82,7 @@
 
 <!-- quote la-la 20-21 verse=ja/la-la -->
 
-- *Dicere vobis* は *dirvi* を *dico* の能動態不定詞現在と、独立した複数与格「あなた方に」とに分けて表している。*quis sum* は *dicere* に支配される間接疑問である。*quis* は主格、*sum* は直説法現在1人称単数である。*ch’io sia* では接続法が用いられているのに対し、セッラヴァッレは古典ラテン語の間接疑問で通常用いられる *quis sim* ではなく、直接疑問「私は誰か」の法を用いている。
+- *Dicere vobis* は *dirvi* を *dico* の能動態不定詞現在と、独立した複数与格「あなたがたに」とに分けて表している。*quis sum* は *dicere* に支配される間接疑問である。*quis* は主格、*sum* は直説法現在1人称単数である。*ch’io sia* では接続法が用いられているのに対し、セッラヴァッレは古典ラテン語の間接疑問で通常用いられる *quis sim* ではなく、直接疑問「私は誰か」の法を用いている。
 - *dicere vobis quis sum* という句全体が *esset*（*sum* の接続法未完了過去3人称単数）の主語であり、この動詞が *saria* の仮定の意味を表す。述語はもう1つの不定詞 *loqui*（形式受動態動詞 *loquor* の不定詞現在）で、*indarno* に相当する副詞 *frustra* を伴う。
 - *Quia* は *che* の表す理由の意味を明示している。中性単数主格の *nomen meum* は所有詞を名詞の後に置いたまま、*’l nome mio* の冠詞を省いている。*adhuc non multum sonat* では、*adhuc* が *ancor* に相当し、*non* は今度は副詞的に用いられた *multum* に先行する。「まだ、さほど響かない」の意である。*sonat*（*sono* の能動態直説法現在3人称単数）は *suona* という動詞の比喩的用法を保っている。
 
@@ -303,7 +303,7 @@
 - *Ex quo*「そこから、そこで」は接続の働きをする *Onde* の訳である。*ex* は関係代名詞の奪格を支配し、この関係代名詞は直前に述べられたことを指す。*Spiritus*（単数主格）は、*lo spirito* が *Ricominciò* の主語であるのと同じく、*reincepit* の主語である。いずれも主語と動詞の間に関係節が介在する。
 - *qui prius loquutus michi erat* は *che di pria parlomi* の訳である。*qui* は男性単数主格で、*loquutus … erat* の主語であり、*prius* は「より先に」を意味する比較級の副詞である。イタリア語では単純過去形に代名詞が付いているのに対し、ラテン語では直説法過去完了によって動作の先行を示す。*loquutus*（形式受動態動詞 *loquor* の完了分詞 *locutus* の異綴り）は *qui* と一致し、能動の意味をもつ。*michi* は与格 *mihi* の中世の綴りで、分詞と助動詞の間に置かれている。
 - *Reincepit*（*reincipio* の能動態直説法完了3人称単数）は、「再び」を意味する接頭辞に至るまで *Ricominciò* とよく対応する。*Tu vis quod ego me deducam* の *tu vis*（*volo* の直説法現在2人称単数）と *ego me deducam* は、*Tu vuoi ch’io mi deduca* で明示されている両節の主語と再帰代名詞の目的語をそのまま残している。*deducam*（*deduco* の能動態接続法現在1人称単数）を含む *quod* 節は、不定詞付き対格を用いず、願望を表す動詞の後に *che* と接続法を用いるイタリア語の構文に従っている。
-- *Ad faciendum tibi*「お前のためになすところまで」は *me deducam* の目指すところを示す。イタリア語の *nel far* は前置詞と名詞化された不定詞からなるが、ラテン語では *ad* と *facio* の動名詞の対格を用いる。*tibi* はその行為が誰のためになされるかを示す与格で、*a te* に対応する。
+- *Ad faciendum tibi*「あなたのためになすところまで」は *me deducam* の目指すところを示す。イタリア語の *nel far* は前置詞と名詞化された不定詞からなるが、ラテン語では *ad* と *facio* の動名詞の対格を用いる。*tibi* はその行為が誰のためになされるかを示す与格で、*a te* に対応する。
 - *id quod tu facere non vis michi* では、*id* は *faciendum* の目的語で中性対格、関係代名詞 *quod* は、77行の *vis* の後の接続詞とは異なり、*facere* の目的語である。この2語で *ciò che* を訳している。*facere* は *non vis* に従属する能動態不定詞現在である。ラテン語では *far* に当たる語を願望を表す動詞の前に置いたまま、*vuomi* の代名詞を動詞から切り離し、*tibi* と呼応する与格 *michi* として末尾に置いている。
 
 <!-- quote la-it 79-80 verse=ja/la-it -->
@@ -326,7 +326,7 @@
 <!-- quote la-la 82-84 verse=ja/la-la -->
 
 - *Fuit sanguis meus ita accensus invidia* は冒頭の *Fu* の位置を保ち、*’l sangue [mio]* で補われている所有詞を明示する。*meus* は主格の *sanguis* と一致する。*Fuit*（*sum* の直説法完了3人称単数）は、主語と一致する受動態完了分詞 *accensus*（*accendo* に由来）とともに過去の状態を描写する。*accensus*「火をつけられた」は *riarso* に含まれる燃焼の意味を引き継ぎ、原因を表す *d’invidia* は前置詞を伴わない奪格 *invidia* となる。
-- *ita … quod* は *sì … Che* に対応する。*ita* は *accensus* を修飾し、*quod* は結果を導く。古典ラテン語ならばここでは通常 *ut* を用いる。結果そのものは、過去の事実に反する仮定を表す条件文 *si vidissem … vidisses*「もし私が見ていたならば……お前は見たであろう」の形を取る。両動詞とも *video* の能動態接続法過去完了で、それぞれ1人称単数と2人称単数である。こうして、イタリア語では異なる複合形である *veduto havessi* と *visto m’haresti* が、ラテン語では同じ時制・法の形となる。
+- *ita … quod* は *sì … Che* に対応する。*ita* は *accensus* を修飾し、*quod* は結果を導く。古典ラテン語ならばここでは通常 *ut* を用いる。結果そのものは、過去の事実に反する仮定を表す条件文 *si vidissem … vidisses*「もし私が見ていたならば……あなたは見たであろう」の形を取る。両動詞とも *video* の能動態接続法過去完了で、それぞれ1人称単数と2人称単数である。こうして、イタリア語では異なる複合形である *veduto havessi* と *visto m’haresti* が、ラテン語では同じ時制・法の形となる。
 - *hominem fieri letum* では、*hominem* は知覚の目的語であると同時に、不定詞 *fieri*「なる」の対格の主語でもある。ここでは不定冠詞も再帰代名詞も用いずに *huom farsi* を訳している。*letum*（*laetum* の *ae* を中世の綴りで *e* としたもの）は、*hominem* と一致する述語形容詞の男性単数対格である。
 - *Vidisses me de livore conspersum* は、*di livore sparso* を、見られる人物の様子を描写する表現としてそのまま残している。*me* は対格の目的語であり、*conspersum* はそれと一致する *conspergo* の受動態完了分詞で、「振りかけられた、斑にされた」の意である。*de livore* はイタリア語の *di livore* に従い、奪格のみではなく前置詞と奪格を用いる。*livor* は青黒い変色と嫉みのいずれをも表しうる。
 
@@ -457,7 +457,7 @@
 
 - *O Bertenorium* は *O Brettinoro* の直接の呼びかけを保ち、地名を呼格と主格が同形のラテン語の中性形にしている。*quare* は *che* の疑問の意味を明示する。*non fugis tu* は *non fuggi* の直説法現在2人称単数を保つが（*fugis* は *fugio* の活用形）、動詞の後に主格の代名詞 *tu* を加えている。
 - *per viam* はイタリア語の副詞 *via*「遠くへ」を名詞 *via*「道」と解している。対格を伴う *per* は、単に立ち去ることではなく、通って行く経路を表す。
-- *Postquam recessit* は *poi che gita se n’è* の訳である。接続詞は時を表し、「……した後に」または「……した今では」の意である。*recessit*（*recedo* の能動態直説法完了3人称単数）は立ち去ることを1つの動詞で表し、*se ne* にもイタリア語の助動詞と分詞にも個別に対応する語はない。主語はやはり動詞の後に置かれるが、この写本の *la mia famigla* に対し、*tua familia* は2人称の所有詞を用いて「お前の家族」としている。
+- *Postquam recessit* は *poi che gita se n’è* の訳である。接続詞は時を表し、「……した後に」または「……した今では」の意である。*recessit*（*recedo* の能動態直説法完了3人称単数）は立ち去ることを1つの動詞で表し、*se ne* にもイタリア語の助動詞と分詞にも個別に対応する語はない。主語はやはり動詞の後に置かれるが、この写本の *la mia famigla* に対し、*tua familia* は2人称の所有詞を用いて「あなたの家族」としている。
 - *Et multa gens* は *recessit* に主格の主語をもう1つ加える。ラテン語でもイタリア語と同じく、並列された主語に先立って単数の動詞が置かれ、*gente* に当たる *gens* は女性単数の集合名詞である。*ut non efficiatur prava* は *per non esser ria* の目的を表す不定詞の否定形を、定動詞を用いた目的節に変えている。*efficiatur* は *efficio* の受動態接続法現在3人称単数で、「……にされる」または「……になる」の意である。*prava* は述語主格で、*gens* と同じく女性単数である。*esser* を *efficiatur* に変えたことで、邪悪であるというよりも邪悪になるという意味が生じる。
 
 <!-- quote la-it 115 verse=ja/la-it -->

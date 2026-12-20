@@ -150,7 +150,7 @@
 
 <!-- quote la-la 33 verse=ja/la-la -->
 
-- *Vel* は *O* と同じく、もう1つの可能性を導く。*non est dictum tuum michi bene manifestum?* では繋辞を前に出し、主語 *dictum tuum* を与格 *michi* の前に置いているのに対し、イタリア語の *m’è* では人称代名詞が繋辞に先行する。*dictum*（中性単数主格）は *dico* の受動態完了分詞を名詞化したもので、*decto*「お前が言ったこと」によく対応し、*tuum* はこれに一致する。*manifestum* は同じ性・数・格の述語形容詞で、*bene* の修飾を受ける。「お前の言葉は私に明らかでないのか」という構文であって、話者を主語として理解を表すラテン語の動詞を用いたものではない。
+- *Vel* は *O* と同じく、もう1つの可能性を導く。*non est dictum tuum michi bene manifestum?* では繋辞を前に出し、主語 *dictum tuum* を与格 *michi* の前に置いているのに対し、イタリア語の *m’è* では人称代名詞が繋辞に先行する。*dictum*（中性単数主格）は *dico* の受動態完了分詞を名詞化したもので、*decto*「あなたが言ったこと」によく対応し、*tuum* はこれに一致する。*manifestum* は同じ性・数・格の述語形容詞で、*bene* の修飾を受ける。「あなたの言葉は私に明らかでないのか」という構文であって、話者を主語として理解を表すラテン語の動詞を用いたものではない。
 
 <!-- quote la-it 34 verse=ja/la-it -->
 
@@ -242,7 +242,7 @@
 <!-- quote la-la 54 verse=ja/la-la -->
 
 - *Sed factum est alterius forme* は *Ma el fact’è d’altra forma* に倣う。*factum* は「事柄」を意味する中性単数の名詞で、繫辞 *est* の主語である。ここでの *factum est* は動詞の受動態の複合形ではない。*alterius forme*「別の種類の」は述語として用いられた性質の属格である。*alterius* は *alter* の単数属格で、*forme*（*formae* の *ae* を中世の綴りに従って *e* としたもの）と一致する。
-- *quam tu stanties* は *che non stanzi* の訳である。*quam* は *alterius* の後で比較を導く。ラテン語では、思い描くこと自体を否定するわけではないイタリア語の比較の *non* を省き、主語の代名詞 *tu* を補う。*stanties* は「お前は思い描く」の意味の *stanzi* をラテン語化したもので、*stantiare* の能動態接続法現在2人称単数の形をとる。
+- *quam tu stanties* は *che non stanzi* の訳である。*quam* は *alterius* の後で比較を導く。ラテン語では、思い描くこと自体を否定するわけではないイタリア語の比較の *non* を省き、主語の代名詞 *tu* を補う。*stanties* は「あなたは思い描く」の意味の *stanzi* をラテン語化したもので、*stantiare* の能動態接続法現在2人称単数の形をとる。
 
 <!-- quote la-it 55-57 verse=ja/la-it -->
 
@@ -356,7 +356,7 @@
 - *Queras* は命令法 *cerca* を、命令の意味で用いた *quaero* の能動態接続法現在2人称単数で訳したものである（古典期の綴りは *quaeras*）。*misera* はイタリア語と同じく女性単数呼格である。
 - *circum circa* は *intorno* に対して「周囲に」を意味する語を2つ重ねたもので、その後に対格 *tuas proras* が続く。セッラヴァッレは *da le prode* を縁や岸辺を指す語句として訳さず、*prode* を航海用語の「船首」の意に取っている（*proras* は *prora* に由来）。最初の *tuas* はセッラヴァッレが補ったもので、イタリア語では所有詞が付くのは *marine* だけである。
 - *Tuas mariptimas* は *le tue marine* を訳したもので、女性複数対格のまま *queras* の目的語となっている。*mariptimas* は *maritimas* の珍しい綴りで、形容詞 *maritimus* を沿岸部の意で名詞的に用いたものである。
-- *et postea* は *e poi* に従っている。*respicias*（*respicio* の能動態接続法現在2人称単数）は2つ目の命令で、*guarda* に対応する。セッラヴァッレは再帰代名詞 *ti* を対格の目的語としてではなく、与格 *tibi*「お前自身のために」として移している。*in sinum* は *sinus* の単数対格を用い、「懐の中へ」と視線の方向を表している。
+- *et postea* は *e poi* に従っている。*respicias*（*respicio* の能動態接続法現在2人称単数）は2つ目の命令で、*guarda* に対応する。セッラヴァッレは再帰代名詞 *ti* を対格の目的語としてではなく、与格 *tibi*「あなた自身のために」として移している。*in sinum* は *sinus* の単数対格を用い、「懐の中へ」と視線の方向を表している。
 
 <!-- quote la-it 87 verse=ja/la-it -->
 
@@ -387,7 +387,7 @@
 <!-- quote la-la 91-93 verse=ja/la-la -->
 
 - *Ay* は感嘆の声 *Hay* をそのまま取り入れている。*gentem*（*gens* の単数対格）は感嘆の対格であり、呼格形 *gens* をとらずに、直接の呼びかけに用いられた *gente* の役割を果たしている。関係代名詞 *que*（*quae* に当たり、中世の表記で *ae* の代わりに *e* を用いたもの）は女性単数主格である。性と数は *gentem* によって決まるが、格は *deberes* の主語としての役割によって決まる。
-- *deberes esse devota* は *dovresti esser devota* の2人称による呼びかけを保っている。*deberes* は *debeo* の能動態接続法未完了過去2人称単数で、「お前は……すべきである」の意をもつ。*esse* はその補語となる不定詞であり、*devota* は述語として用いられた女性単数主格で、*que* と一致しており、*gentem* に合わせて対格となっているのではない。
+- *deberes esse devota* は *dovresti esser devota* の2人称による呼びかけを保っている。*deberes* は *debeo* の能動態接続法未完了過去2人称単数で、「あなたは……すべきである」の意をもつ。*esse* はその補語となる不定詞であり、*devota* は述語として用いられた女性単数主格で、*que* と一致しており、*gentem* に合わせて対格となっているのではない。
 - *Et permictere* は *E lassar* を、*deberes* に支配される第2の不定詞を用いて訳したものである。*permictere* は *permittere*（*permitto* の能動態不定詞現在）の中世の綴りで、*-tt-* の代わりに *-ct-* を用いている。*sedere Cesarem* の語順は *seder Cesare* に従っている。*sedere* は *sedeo* の能動態不定詞現在であり、*Cesarem*（*Caesarem* に当たる）は許可を表す動詞に続くこの不定詞の対格の主語である。*in sella* には位置を表す奪格が用いられ、*in la sella* の冠詞はない。
 - *Si bene intelligis* は *Se ben intendi* に従っており、*intelligis* は *intelligo* の能動態直説法現在2人称単数である。*id quod* は指示詞と関係代名詞を用いて *ciò che* を再現している。*id* は *intelligis* の中性対格の目的語であり、*quod* は *notat* の中性対格の目的語である。*Deus tibi notat* は *Dio ti nota* の語順を保ち、*ti* が与格であることを明示している。*notat*（*noto* の能動態直説法現在3人称単数）はここでは「指し示す」の意である。
 
@@ -521,7 +521,7 @@
 
 <!-- quote la-la 127-129 verse=ja/la-la -->
 
-- *Florentia mea* は直接の呼びかけで、原文どおり地名の後に所有詞を置く。両語とも単数呼格である。*bene potes esse contenta* は *ben puoi esser contenta* の逐語訳である。*potes*（*possum* の直説法現在2人称単数）は現在不定詞 *esse* を支配し、述語として用いられた *contenta* は女性単数主格で、省略された主語「お前」と一致する。
+- *Florentia mea* は直接の呼びかけで、原文どおり地名の後に所有詞を置く。両語とも単数呼格である。*bene potes esse contenta* は *ben puoi esser contenta* の逐語訳である。*potes*（*possum* の直説法現在2人称単数）は現在不定詞 *esse* を支配し、述語として用いられた *contenta* は女性単数主格で、省略された主語「あなた」と一致する。
 - *De tali transgressione* は *d’esta digression* を訳したものである。*de* と奪格が *contenta* の補語をなすが、*tali* は「この」ではなく「そのような」を意味する。*transgressio* はここでは本題からの逸脱を指す。*que*（*quae*）は *transgressione* と同じく女性単数であるが、*tangit*（*tango* の能動態直説法現在3人称単数）の主語であるため主格となる。対格 *te* は *che non ti tocha* の *ti* を訳したものである。
 - *Gratia populi tui* は *Mercè del popol tuo* の語順に従う。*Gratia* は「……のおかげで」の意で用いられた単数奪格で、それに係る属格 *populi tui* が後に続くが、古典ラテン語では前置詞として用いられる *gratia* は通常、属格の後に置かれる。*qui* は単数の *populi* を受けるが、*argumentat* の主語であるため主格となる。*se argumentat* は *s’argomenta*「力を尽くす、工夫する」に忠実に倣っている。セッラヴァッレは古典ラテン語の形式受動態動詞 *argumentatur*「論じる」を用いず、*argumentat* に能動態現在3人称単数の語尾を付し、さらに再帰代名詞の対格を明示している。
 
@@ -589,10 +589,10 @@
 
 <!-- quote la-la 142-144 verse=ja/la-la -->
 
-- *Respectu tui* は *verso di te* のもつ「お前と比べて」という比較の意味を表している。*Respectu* は第4変化名詞 *respectus* の単数奪格で、2人称単数代名詞の属格 *tui* を伴い、前置詞のように用いられている。
+- *Respectu tui* は *verso di te* のもつ「あなたと比べて」という比較の意味を表している。*Respectu* は第4変化名詞 *respectus* の単数奪格で、2人称単数代名詞の属格 *tui* を伴い、前置詞のように用いられている。
 - *que*（*quae*）は呼びかけの相手を女性単数で受け、*facis* の主語として主格に置かれている。先行詞が2人称であるため、*facis* は *facio* の能動態直説法現在2人称単数となる。*tam subtilia providimenta* は *tanto sottili provedimenti* の語順を保っている。*tam* は *subtilia*（*subtilis* に由来）を修飾し、*subtilia* は直接目的語である中世ラテン語の名詞 *providimenta*（*providimentum* の中性複数対格）と一致する。
 - *tam … quod* は *tanto … ch’* にならって結果を表す節を導く。古典ラテン語なら通常 *ut* に接続法を続けるところで、セッラヴァッレは *non giugne* に合わせて *quod* に直説法の *non pervenit*（*pervenio* の現在3人称単数）を続けている。*ad medium novembris* は到達点を動詞の前に置いたままである。*medium* は名詞化した形容詞で、*ad* の後に置かれた中性対格であり、*novembris* は月を特定する属格である。
-- *id quod* は *ciò che* の訳である。*id* は *pervenit* の後に置かれた中性単数主格の主語であるのに対し、関係代名詞 *quod* は *filas* の目的語で対格である。*de octobri* は時を表す *d’octobre* に忠実に従い、ラテン語なら時の奪格だけでも表せるところに *de* と奪格を用いている。*filas*（*filare* の能動態直説法現在2人称単数）は *fili*「お前は紡ぐ」の形と意味をともに保っている。
+- *id quod* は *ciò che* の訳である。*id* は *pervenit* の後に置かれた中性単数主格の主語であるのに対し、関係代名詞 *quod* は *filas* の目的語で対格である。*de octobri* は時を表す *d’octobre* に忠実に従い、ラテン語なら時の奪格だけでも表せるところに *de* と奪格を用いている。*filas*（*filare* の能動態直説法現在2人称単数）は *fili*「あなたは紡ぐ」の形と意味をともに保っている。
 
 ## 145–151行 — 休みなき変化
 

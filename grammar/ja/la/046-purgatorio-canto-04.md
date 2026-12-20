@@ -165,7 +165,7 @@
 <!-- quote la-la 37 verse=ja/la-la -->
 
 - *Et ipse ad me* は *Et elli a me* の語順と省略を保っている。*ipse*（*ipse* の男性単数主格）は人称代名詞「彼」として働き、*ad* は対格の *me* を取る。いずれの本文にも発言を表す動詞は補われていない。
-- *Nullus tuus passus cadat* は *Nessun tuo passo caggia* の逐語訳である。*Nullus* と *tuus* は第4変化名詞 *passus*（男性単数主格）と一致し、否定は「汝のいかなる歩みも……ない」というように主語に含まれている。*cadat*（*cado* の能動態接続法現在3人称単数）は命令の用法で、*caggia* に対応する。
+- *Nullus tuus passus cadat* は *Nessun tuo passo caggia* の逐語訳である。*Nullus* と *tuus* は第4変化名詞 *passus*（男性単数主格）と一致し、否定は「あなたのいかなる歩みも……ない」というように主語に含まれている。*cadat*（*cado* の能動態接続法現在3人称単数）は命令の用法で、*caggia* に対応する。
 
 <!-- quote la-it 38-39 verse=ja/la-it -->
 
@@ -296,13 +296,13 @@
 <!-- quote la-la 67 verse=ja/la-la -->
 
 - *Quomodo hoc sit* は *come ciò sia* に倣い、間接疑問を冒頭に置いたままにしている。*hoc* はその中性単数の主語であり、*sit* は *sum* の接続法現在3人称単数である。
-- *si tu vis id posse cogitare* は「もし汝が望むなら、できることを、それを思い描くことが」という順序を保っている。*vis*（*volo* の直説法現在2人称単数）は *possum* の不定詞現在 *posse* を取り、さらに *posse* が能動態不定詞現在 *cogitare* を取る。*id* は *cogitare* の対格の目的語で、*se ’l vuo’* の代名詞と同じく、先の間接疑問を受けている。セッラヴァッレは主語 *tu* を明示している。
+- *si tu vis id posse cogitare* は「もしあなたが望むなら、できることを、それを思い描くことが」という順序を保っている。*vis*（*volo* の直説法現在2人称単数）は *possum* の不定詞現在 *posse* を取り、さらに *posse* が能動態不定詞現在 *cogitare* を取る。*id* は *cogitare* の対格の目的語で、*se ’l vuo’* の代名詞と同じく、先の間接疑問を受けている。セッラヴァッレは主語 *tu* を明示している。
 
 <!-- quote la-it 68-70 verse=ja/la-it -->
 
 <!-- quote la-la 68-70 verse=ja/la-la -->
 
-- *Intra te intentus* は *dentro raccolto* を敷衍したものである。*intra* は対格の *te* を取り、「汝自身の内に」という意味を明示する。一方、*intentus*「心を傾けた、集中した」は *intendo* の男性単数主格の分詞で、話しかけられている相手について述語的に用いられている。
+- *Intra te intentus* は *dentro raccolto* を敷衍したものである。*intra* は対格の *te* を取り、「あなた自身の内に」という意味を明示する。一方、*intentus*「心を傾けた、集中した」は *intendo* の男性単数主格の分詞で、話しかけられている相手について述語的に用いられている。
 - *ymagineris*（形式受動態動詞 *imaginor* の接続法現在2人称単数）は命令法の *ymagina* を命令の接続法に置き換えたものである。語尾は形の上では受動態であるが、意味は能動態である。語頭の *y* はイタリア語の綴りに対応する。
 - *Syon cum isto monte super terram stare* は *Syon con questo monte in su la terra stare* の不定詞構文を保っている。格変化しない *Syon* は *stare*（*sto* の能動態不定詞現在）の対格の主語として働く。*cum isto monte* は奪格を用いて同伴を表す句であり、文法上の第2の主語ではない。*in su la terra* に代わって、対格を伴う *super terram* が用いられている。
 - *Ita, quod ambo habeant* は *sì, ch’amendue han* に倣っている。古典ラテン語ならむしろ *ita ut* を用いるところで、中世ラテン語の *ita quod* が、想像の中での結果ないし配置を表す節を導いている。ここでは *ambo* が複数主格の主語となり、*habeant*（*habeo* の能動態接続法現在3人称複数）がイタリア語の直説法に代わっている。
@@ -355,7 +355,7 @@
 
 <!-- quote la-la 82-84 verse=ja/la-la -->
 
-- *Propter rationem* は *propter* と対格を用いて *per la ragion* を訳したものである。*che di’* では能動態現在の動詞を用いて「汝が述べる」としているのに対し、角括弧内の *[dicta est a te]* では受動態完了を用いて「汝によって述べられた」としている。したがって *que*（*quae* に相当）は主格で、関係節の動詞の目的語ではなく主語である。*dico* の受動態完了分詞 *dicta* は女性単数でこれに一致し、*a te* は人である動作主を表す。
+- *Propter rationem* は *propter* と対格を用いて *per la ragion* を訳したものである。*che di’* では能動態現在の動詞を用いて「あなたが述べる」としているのに対し、角括弧内の *[dicta est a te]* では受動態完了を用いて「あなたによって述べられた」としている。したがって *que*（*quae* に相当）は主格で、関係節の動詞の目的語ではなく主語である。*dico* の受動態完了分詞 *dicta* は女性単数でこれに一致し、*a te* は人である動作主を表す。
 - *hinc recedit*「ここから退く」は *quinci si parte* を訳したものである。副詞自体が出発点を表し、自動詞として用いられた能動態の *recedit*（*recedo* の能動態直説法現在3人称単数）には再帰代名詞を要しない。*Versus septemtrionem* は *verso septentrion* の語順を保ち、前置詞として用いられた *versus* が *septemtrio* の単数対格を支配している。
 - *quando Hebrei videbant* は *quando gl’Hebrei vedevan* に忠実に従っている。時を表す接続詞が視点の対照をも表しており、別に逆接の接続詞を用いてはいない。*Hebrei*（*Hebraei* に相当）は複数主格で、*videbant*（*video* の能動態直説法未完了過去3人称複数）の主語である。*ille* の男性単数対格 *illum* は、*lui* と同じ位置で *circulus* を受け、目的語となっている。
 - *versus callidam partem* では *verso la calda parte* に対して再び *versus* と対格を用いている。*callidam* は女性の *partem* に一致する。イタリア語から明らかなように、ここでは *calidam*「暖かい」の意で *l* を重ねて綴ったものであり、古典ラテン語の *callidam*「賢い」の意ではない。
@@ -549,7 +549,7 @@
 - *Postea incepi* は *Poi cominciai* に倣っている。*incepi* は *incipio* の能動態直説法完了1人称単数で、「話す」を意味する不定詞を伴わずに直接話法を導入する。*Bivilaqua* はセッラヴァッレが用いる *Belacqua* の語形で、ここでは直接の呼びかけに用いられている。
 - *michi non dolet de te ammodo* は *a me non duole di te omai* に忠実に倣っている。*dolet*（*doleo* の能動態直説法現在3人称単数）はここでは非人称で、「私には心が痛む」の意である。*michi* は *mihi* の中世の綴りで、痛みを感じる人を表す与格である。*De te* はイタリア語の前置詞を伴う補語をそのまま残し、*te* は奪格である。*ammodo* は「今後」を意味する中世の副詞である。
 - *sed dic* は *ma dimmi* の訳で、前接語 *-mi* に当たる語は明示されていない。*dic* は *dico* の能動態命令法現在2人称単数である。*quare* は命令法に続く疑問文を導入する。*es* は古典ラテン語の間接疑問に用いられる接続法をとらず、直接疑問と同じく直説法のままである。
-- *ad sedendum positus hic es* は *assiso qui ritto se’* を敷衍したものである。セッラヴァッレは *assiso* に分詞1語を当てるのではなく、*ad* に *sedeo* の動名詞の対格を続けて「座るために」とし、さらに *positus*（*pono* の受動態完了分詞、男性単数主格）に *es* を添えて「汝は置かれている」としている。この分詞は動作の結果としての姿勢を表す。場所を強調する表現 *qui ritto* は *hic* 1語で訳されている。
+- *ad sedendum positus hic es* は *assiso qui ritto se’* を敷衍したものである。セッラヴァッレは *assiso* に分詞1語を当てるのではなく、*ad* に *sedeo* の動名詞の対格を続けて「座るために」とし、さらに *positus*（*pono* の受動態完了分詞、男性単数主格）に *es* を添えて「あなたは置かれている」としている。この分詞は動作の結果としての姿勢を表す。場所を強調する表現 *qui ritto* は *hic* 1語で訳されている。
 
 <!-- quote la-it 126 verse=ja/la-it -->
 

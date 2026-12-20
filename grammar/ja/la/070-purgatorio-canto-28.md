@@ -371,7 +371,7 @@
 <!-- quote la-la 101-102 verse=ja/la-la -->
 
 - *Iste mons*（男性単数主格）は *questo monte* の指示詞を残している。*ascendit* はここでは *salio* に対応する *ascendo* の能動態直説法完了3人称単数であるが、綴りは現在形と同じである。*versus celum tantum* は副詞 *tantum*「それほど高く」を末尾に置く点まで *verso ’l ciel tanto* に従っている。*versus* は対格 *celum*（*caelum* に代わる形）を支配する。
-- *Et liberavit*（*libero* の能動態直説法完了3人称単数）も引き続き *iste mons* を主語とする。*vos* は「あなた方を」と明示する複数対格であり、写本の *liberonne* に含まれる前接語 *-ne* の表す「私たちを」ではない。*inde ubi*「そこから、そこでは……」は *da indi onde* の場所を表す2つの要素を残している。*serratur*（中世ラテン語の *serro*「閉ざす」の受動態直説法現在3人称単数）は主語を明示せず、受動態の語尾によって *si serra* を訳している。
+- *Et liberavit*（*libero* の能動態直説法完了3人称単数）も引き続き *iste mons* を主語とする。*vos* は「あなたがたを」と明示する複数対格であり、写本の *liberonne* に含まれる前接語 *-ne* の表す「私たちを」ではない。*inde ubi*「そこから、そこでは……」は *da indi onde* の場所を表す2つの要素を残している。*serratur*（中世ラテン語の *serro*「閉ざす」の受動態直説法現在3人称単数）は主語を明示せず、受動態の語尾によって *si serra* を訳している。
 
 <!-- quote la-it 103-105 verse=ja/la-it -->
 

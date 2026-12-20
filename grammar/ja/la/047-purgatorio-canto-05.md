@@ -390,7 +390,7 @@
 <!-- quote la-la 91-93 verse=ja/la-la -->
 
 - *Et ego ad eum* は、発言を表す動詞の省略も含めて *Et io a lui* を再現している。*ego* は主格で、*ad* は対格 *eum* を取る。*Qualis vis, et qualis fortuna* では、繰り返される疑問詞 *qual* を *qualis*「いかなる」として残し、それぞれの名詞に一致する女性単数主格としているが、イタリア語で選択を表す *o* がある箇所には *et* を用いている。
-- *Te deviavit* では、*Ti traviò* と同じく目的語を動詞の前に置いている。*te* は対格で、*deviavit*（*deviare* の能動態直説法完了3人称単数）は「お前を道から逸らした」の意で他動詞として用いられている。ラテン語では *et* で主語を並列しているにもかかわらず、動詞は単数のままである。*ita extra Campeldinum* は *sì fuor di Campaldino* に倣っている。*ita* は程度を表し、*extra* はラテン語化した地名の対格を取り、*di* に相当する語は別に置かれていない。
+- *Te deviavit* では、*Ti traviò* と同じく目的語を動詞の前に置いている。*te* は対格で、*deviavit*（*deviare* の能動態直説法完了3人称単数）は「あなたを道から逸らした」の意で他動詞として用いられている。ラテン語では *et* で主語を並列しているにもかかわらず、動詞は単数のままである。*ita extra Campeldinum* は *sì fuor di Campaldino* に倣っている。*ita* は程度を表し、*extra* はラテン語化した地名の対格を取り、*di* に相当する語は別に置かれていない。
 - *ita … quod* は結果を表す *sì … che*「それほど……なので」を訳したものである。ラテン語では、古典ラテン語で通例の *ut* と接続法による結果構文ではなく、*quod* と直説法を用いている。*non si seppe … tua sepoltura* に対しては、*tua sepultura* が *scita … fuit* の主語として主格で明示されている。*scita* は *scire* の受動態完了分詞の女性単数形で、古典ラテン語なら通常 *est* を用いるところで、*fuit*（*esse* の直説法完了3人称単数）が受動態の助動詞の役割を果たしている。*nunquam … unquam* では、*non … mai* に対応する「決して……かつて一度も」を *fuit* の前後に振り分けている。
 
 <!-- quote la-it 94-96 verse=ja/la-it -->
@@ -441,7 +441,7 @@
 
 <!-- quote la-la 106-107 verse=ja/la-la -->
 
-- *Tu tecum portas* は明示された主語を保ち、*te ne porti* の人称代名詞の接語を *tecum*「お前と共に」（奪格 *te* に *cum* を付した形）で訳している。*ne* に個別に対応する語はない。*portas* は *porto* の能動態直説法現在2人称単数である。
+- *Tu tecum portas* は明示された主語を保ち、*te ne porti* の人称代名詞の接語を *tecum*「あなたと共に」（奪格 *te* に *cum* を付した形）で訳している。*ne* に個別に対応する語はない。*portas* は *porto* の能動態直説法現在2人称単数である。
 - *de isto eternum* は *di costui l’ etterno* の有標の語順に従い、所有を表す句が目的語に先行する。所有の属格を用いず、*de* に男性奪格の *isto* を伴わせてイタリア語の *di costui* を再現している。*eternum*（*aeternum* に当たる）は名詞化した形容詞の中性単数対格で、「永遠なる部分」の意である。セッラヴァッレは「魂」を意味する名詞を補っていない。
 - *Propter unam lacrymolam* は原因を表す *Per una lagrimetta* を、*propter* に対格を伴わせて訳している。女性形 *unam* は *una* の数詞としての意味を保ち、指小形 *lacrymolam* は *lagrimetta* の指小形を保っている。
 - *que*（*quae* に当たる）は女性単数主格で、*lacrymolam* を指すが、*tollit*（*tollo* の能動態直説法現在3人称単数）の主語を務める。*michi* は *mihi* の中世の綴りで、何かを奪われる人を表す与格であり、*mi* に対応する。イタリア語では目的語の接語が *’l* 1つであるのに対し、ラテン語では *eum*「彼を」と *illud*「それを」の両方があり、男性形はその人を、中性形は前出の *eternum* を指す。この2つは *tollit* の目的語の位置を競う対格であって、動詞が要求する別々の補語ではない。

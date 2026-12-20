@@ -271,7 +271,7 @@
 
 <!-- quote la-la 69 verse=ja/la-la -->
 
-- *Ab eorum moribus* は *Da’ lor costumi* と同じく文頭に置かれる。*Ab* は分離の奪格 *moribus*（*mos* の複数・奪格）を取り、*eorum* は *lor* に対応する、所有を表す複数・属格形である。この句は意味の上では *te abstergas*「汝は自らを拭い清める」にかかる。
+- *Ab eorum moribus* は *Da’ lor costumi* と同じく文頭に置かれる。*Ab* は分離の奪格 *moribus*（*mos* の複数・奪格）を取り、*eorum* は *lor* に対応する、所有を表す複数・属格形である。この句は意味の上では *te abstergas*「あなたは自らを拭い清める」にかかる。
 - *fac quod te abstergas* は *fa’ che tu ti forbi* の構文を忠実に写す。*fac* は *facio* の命令法・現在・単数であり、*quod* は *abstergas*（*abstergeo* の接続法・現在・能動態・2人称単数）を含む節を導いて、求められる行為を示す。古典ラテン語なら、ここで *fac ut* と接続法を用いることができる。*tu* に当たる主語は動詞の語尾だけで示せるが、再帰代名詞 *ti* は対格 *te* として残る。
 
 <!-- quote la-it 70-72 verse=ja/la-it -->
@@ -458,7 +458,7 @@
 <!-- quote la-la 111-114 verse=ja/la-la -->
 
 - *Si habuisses*（*habeo* の能動態接続法過去完了2人称単数）は、複合形 *Se havessi havuto* を1つの動詞の活用形で表す。その対格の目的語 *voluntatem* は *brama* を「望み」ないし「欲求」と訳す。*de tali re*「そのような事柄への」は *di tal tigna* の位置と前置詞構文を保つ一方、具体的な名詞 *tigna* を一般的な *res* に置き換える。*tali* は *de* の後で *re* と単数奪格で一致する。
-- *Illum poteris* は *Colui potei* の語順を保つ。男性・単数対格の *illum* は *poteris* ではなく *videre* の目的語である。*poteris*（*possum* の直説法未来2人称単数）は「汝」への呼びかけを明確にするが、*potei*「汝はできた」の時制を変えている。したがって、過去の仮定 *si habuisses* に続くのは、過去の事実に反する仮定を表す通常の構文で予想される接続法過去完了ではなく、直説法未来である。
+- *Illum poteris* は *Colui potei* の語順を保つ。男性・単数対格の *illum* は *poteris* ではなく *videre* の目的語である。*poteris*（*possum* の直説法未来2人称単数）は「あなた」への呼びかけを明確にするが、*potei*「あなたはできた」の時制を変えている。したがって、過去の仮定 *si habuisses* に続くのは、過去の事実に反する仮定を表す通常の構文で予想される接続法過去完了ではなく、直説法未来である。
 - *qui a Servo Servorum fuit translatus* は、動作主を動詞の前に置く点まで *che dal Servo de’Servi fu transmutato* に従う。*qui* は *illum* を指すが、関係節の主語であるため主格となる。*a* は奪格の *Servo* とともに人を動作主として示し、*Servorum* は *Servo* にかかる複数属格である。
 - *Fuit translatus* は中世ラテン語の受動態の複合過去形である。古典ラテン語の通常の受動態完了なら *translatus est* となるところで、*sum* の完了形 *fuit* が *fu* の時制に従っている。*translatus* は *transfero* の受動態完了分詞で、*qui* と男性・単数主格で一致する。「移された」という意味は、*d’Arno in Bachilone* に忠実に従った *de Arno*（起点、奪格）と *in Bachilionem*（到達点、対格）が表す移動に即している。
 - *Ubi dimisit* は関係副詞 *dove* を受け継ぐが、*dimisit*（*dimitto* の能動態直説法完了3人称単数）は「見出した」ではなく「残した」を意味する。つまりラテン語に対応するのは、この写本の *trovò* ではなく *lasciò* である。*male protensos nervos* は冠詞 *li* を省いて *mal protesï nervi* の語順を保つ。*male* は *protensos* を修飾する副詞である。*protensos* は *protendo* の受動態完了分詞で、目的語 *nervos* と一致して男性・複数対格となる。
@@ -482,7 +482,7 @@
 
 <!-- quote la-la 119-120 verse=ja/la-la -->
 
-- *Sit tibi recommissus meus Thesaurus* は *Sieti raccomandato el mio Thesoro* の各要素を忠実に展開している。*Sit*（*sum* の接続法現在3人称単数）は願いまたは指示を表す。前接語 *-ti* は独立した与格の *tibi* となり、物を託される相手を示す。*recommissus* は *recommitto* の受動態完了分詞で、後置された主語 *meus Thesaurus* と男性・単数主格で一致する。「私の宝典が汝に託されるように」という意である。所有詞は保たれるが、冠詞 *el* は保たれない。
+- *Sit tibi recommissus meus Thesaurus* は *Sieti raccomandato el mio Thesoro* の各要素を忠実に展開している。*Sit*（*sum* の接続法現在3人称単数）は願いまたは指示を表す。前接語 *-ti* は独立した与格の *tibi* となり、物を託される相手を示す。*recommissus* は *recommitto* の受動態完了分詞で、後置された主語 *meus Thesaurus* と男性・単数主格で一致する。「私の宝典があなたに託されるように」という意である。所有詞は保たれるが、冠詞 *el* は保たれない。
 - *In quo ego vivo adhuc* は *Nel qual io vivo ancor* に従う。*quo* は関係代名詞の男性・単数奪格で、場所を表す *in* に支配され、*Thesaurus* を指す。*vivo*（*vivo* の直説法現在1人称単数）だけですでに人称は示されるが、*ego* は原文に明示された *io* を再現する。*adhuc*「なおも」は *ancor* と同じく節末に置かれる。
 - *et plus non quero* は *e più non chieggio* の語順を保つ。*plus* は中性単数の比較級で、名詞として目的語となり、「何かそれ以上のもの」を意味する。*quero* は *quaero*（直説法現在1人称単数）の中世の綴りで、ここでは「求める」の意である。
 

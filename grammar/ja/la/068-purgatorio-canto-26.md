@@ -9,7 +9,7 @@
 - *Dum sic* は *mentre che sì* の訳である。接続詞 *dum* 1語で時を表す節を導き、*sic* は *sì*「このように」に対応する。*per extremitatem* は *per l’orlo* をそのまま移したもので、*per* が *extremitas* の単数対格を支配する。*unus ante alium* の *unus* は主格で、*ibamus*「私たちは行っていた」の複数の主語をなす各人に配分的に用いられている。「一人」の意であり、不定冠詞ではない。*ante* は対格 *alium* を支配し、2つ目の前置詞を用いずに *anzi all’altro* を訳している。
 - *Ibamus*（*eo* の能動態直説法未完了過去1人称複数）は、*ci andavamo* の動詞を後に置く語順と未完了過去を保っているが、*ci* に個別に対応する語はない。*et sepe bonus magister* はイタリア語の語順に従っている。*sepe* は *saepe*「しばしば」の中世の形であり、主格の *bonus magister* には冠詞を必要としない。
 - *Dicebat michi* は *dicendo* を定形動詞（*dico* の能動態直説法未完了過去3人称単数）で訳し、話しかける相手を補っている。*michi* は *ego* の単数与格 *mihi* の中世の綴りである。未完了過去は *sepe* と相まって、繰り返し語りかけたことを表す。
-- *Caveas*（*caveo* の能動態接続法現在2人称単数）は、命令法 *guarda* に対応し、独立して「気をつけよ」という命令を表す。セッラヴァッレは *giovi*「お前の役に立つように」を個別には訳していない。*quod ego te scaltro* は *caveas* に直接続き、*quod* は「というのも……だから」という理由を表すものと解される。*ego te* はイタリア語の主語と目的語 *io ti* を保ち、*scaltro* はイタリア語の動詞そのものを取り入れ、「私はお前に用心させる」の意の現在1人称として機能している。
+- *Caveas*（*caveo* の能動態接続法現在2人称単数）は、命令法 *guarda* に対応し、独立して「気をつけよ」という命令を表す。セッラヴァッレは *giovi*「あなたの役に立つように」を個別には訳していない。*quod ego te scaltro* は *caveas* に直接続き、*quod* は「というのも……だから」という理由を表すものと解される。*ego te* はイタリア語の主語と目的語 *io ti* を保ち、*scaltro* はイタリア語の動詞そのものを取り入れ、「私はあなたに用心させる」の意の現在1人称として機能している。
 
 <!-- quote la-it 4-6 verse=ja/la-it -->
 
@@ -54,7 +54,7 @@
 <!-- quote la-la 16-18 verse=ja/la-la -->
 
 - *O tu, qui vadis* は *O tu, che vai* の呼びかけの代名詞と関係節を保っている。*qui* は男性単数主格であり、*vadis*（*vado* の能動態直説法現在2人称単数）の人称は *tu* によって決まる。
-- *ut non sis magis tardus* では構文と否定の及ぶ範囲が変わっている。*non per esser più tardo* では、*non* は「お前がより遅いからではなく」と、1つの理由として挙げられたものを退けるが、ラテン語では *ut* が目的を表す節を導き、*non* が *sis*（*sum* の接続法現在2人称単数）を否定する。*magis tardus* は比較級 *tardior* を用いず、*più tardo* にならって分析的に比較を表している。古典ラテン語では否定の目的を表すのに通常 *ne* を用いる。
+- *ut non sis magis tardus* では構文と否定の及ぶ範囲が変わっている。*non per esser più tardo* では、*non* は「あなたがより遅いからではなく」と、1つの理由として挙げられたものを退けるが、ラテン語では *ut* が目的を表す節を導き、*non* が *sis*（*sum* の接続法現在2人称単数）を否定する。*magis tardus* は比較級 *tardior* を用いず、*più tardo* にならって分析的に比較を表している。古典ラテン語では否定の目的を表すのに通常 *ne* を用いる。
 - *Sed forsan reverens, post alios* は *ma forse* を保ち、*reverente* を形式受動態動詞 *revereor* の現在分詞の単数主格で訳しており、意味は能動である。この分詞は *tu* と一致し、*vadis* に伴う状況を表す。*post alios* では *agl’altri dopo* の語順を再現せず、前置詞をそれが支配する対格の前に置いている。
 - *Responde michi qui in siti et in igne ardeo* は *Risponde a me che ’n sete et in foco ardo* に忠実に従っている。*Responde* は *respondeo* の命令法現在2人称単数であり、*a me* に代わって与格 *michi*（*mihi* の中世の綴り）が用いられている。関係代名詞 *qui* は *michi* を指すが、*ardeo*（能動態直説法現在1人称単数）の主語であるため主格となる。繰り返された *in* はそれぞれ奪格 *siti*（*sitis* の奪格）と *igne*（*ignis* の奪格）を支配する。
 
@@ -62,7 +62,7 @@
 
 <!-- quote la-la 19-21 verse=ja/la-la -->
 
-- *Non solum michi tuum responsum est opus* は *Non sol a me la tua risposta è huopo* に従い、ここでも *a me* を与格に置き換えている。*tuum responsum* を中性主格の主語、*opus* を述語と取り、「お前の返答が必要である」と読むのが自然である。より一般的な非人称構文では、*tuo responso opus est* のように必要とされるものを奪格で表す。
+- *Non solum michi tuum responsum est opus* は *Non sol a me la tua risposta è huopo* に従い、ここでも *a me* を与格に置き換えている。*tuum responsum* を中性主格の主語、*opus* を述語と取り、「あなたの返答が必要である」と読むのが自然である。より一般的な非人称構文では、*tuo responso opus est* のように必要とされるものを奪格で表す。
 - *Sed omnes isti* では、理由を表す *Chè*（「なぜなら」）による接続を逆接に変え、*non solum* に *sed*（「しかし」）を呼応させている。*omnes isti* はいずれも男性複数主格で、*questi* に当たる指示詞 *isti* は名詞的に用いられている。*habent*（*habeo* の能動態直説法現在3人称複数）は *maiorem sitim* を目的語とする。*maiorem* は *magnus* の比較級の女性単数対格で、*sitim* と一致する。
 - *de eo* は *n’hanno* の *n’* を明示的に表したものである。*eo* は中性単数奪格で、*responsum* を指す。*Quam* は *maiorem* を受けて比較の相手を導く。*de aqua frigida* はイタリア語の *d’acqua fredda* に忠実に従い、渇きの対象を *de* で表す構文を繰り返している。*Indus vel Ethiops* では、イタリア語の *Yndo o Etyopo* と同じく、省略された *habet* の主語となる2つの単数主格が選択的に並べられており、いずれの名詞も *de* に従属しない。
 
@@ -441,7 +441,7 @@
 <!-- quote la-la 127-129 verse=ja/la-la -->
 
 - *Nunc, si tu habes ita amplum privilegium* は *Hor, se tu hai sì ampio privilegio* にほぼ逐語的に従っている。*si* は *habes*（*habeo* の能動態直説法現在2人称単数）とともに、成否を未定とする条件を導く。ラテン語でも主語 *tu* は明示されたままである。*amplum* は対格の目的語 *privilegium*（中性単数）と一致し、*ita* は *sì* と同じく程度を示す。
-- *Quod licitum tibi sit ire ad claustrum* は *ita amplum* を補って「行くことがお前に許されるほどに広い」という意味を成す。結果を表す *quod* は、古典ラテン語なら通常 *ut* を用いるところで、イタリア語の *che* に従っている。*licitum ... sit* は非人称構文である。*licitum* は中性単数の述語、*sit* は *sum* の接続法現在3人称単数であり、不定詞 *ire*（*eo* に由来）が何を許されているかを示す。*tibi* は許可を受ける人を表す与格で、*ti* に対応する。*ad claustrum* は *al chiostro* に当たり、*ad* に行き先を表す対格を伴う。
+- *Quod licitum tibi sit ire ad claustrum* は *ita amplum* を補って「行くことがあなたに許されるほどに広い」という意味を成す。結果を表す *quod* は、古典ラテン語なら通常 *ut* を用いるところで、イタリア語の *che* に従っている。*licitum ... sit* は非人称構文である。*licitum* は中性単数の述語、*sit* は *sum* の接続法現在3人称単数であり、不定詞 *ire*（*eo* に由来）が何を許されているかを示す。*tibi* は許可を受ける人を表す与格で、*ti* に対応する。*ad claustrum* は *al chiostro* に当たり、*ad* に行き先を表す対格を伴う。
 - *In quo* は *nel quale* の訳である。*quo* は *in* に続く中性単数奪格で、*claustrum* を指す。*Christus est abbas collegii* では、*Christus* が主語、*abbas* が述語主格である。*collegii*（*collegium* の単数属格）は前置詞も冠詞も用いずに *del collegio* を訳している。
 
 <!-- quote la-it 130-132 verse=ja/la-it -->
@@ -514,8 +514,8 @@
 
 - *Nunc ego precor vos* は冒頭の *Ara* を *nunc*「今」として残す一方、*vos* を動詞の後に置き、主語 *ego* を補っている。*precor* は形式受動態動詞 *precor* の直説法現在1人称単数で、形は受動態だが意味は能動態である。*vos* は懇願の相手を表す対格である。*per illam virtutem* は *per achella valor* に忠実に従っている。対格を伴う *per* は何にかけて懇願するかを示し、*illam* は女性の *virtutem* と一致する。
 - *Que conducit vos* は *Ch’e vus guida* を訳したもので、目的語を動詞の後に置いている。*Que*（*quae* の異綴り）は女性単数主格である。性と数は *virtutem* によって決まるが、格は *conducit*（*conduco* の能動態直説法現在3人称単数）の主語としての働きによって決まる。*ad summum scalarum* は *al son do l’eschalina* を訳したものである。*ad* は名詞化された中性単数の *summum*「頂」を支配し、*scalarum* は通常複数で用いられる *scalae*「階段」の属格である。
-- 146行末に加えられた *quod* は *conducit* ではなく、147行の *subveniat* に結びつく。これは *precor vos* に続いて話者の願いの内容を導くもので、古典ラテン語なら *ut* を用いるほうが自然なところに、中世ラテン語の用法である *quod* と接続法の組み合わせが見られる。*Subveniat*（*subvenio* の能動態接続法現在3人称単数）は、願望の趣を帯びた3人称の *Sovegna* に従っている。*vobis* は与格であり、「あなた方」を意味する主格の主語ではない。
-- *in tempore* は *in* と *tempus* の単数奪格を用いて *a temps* に従っている。*de meis doloribus* は *de ma dolor* を複数に広げたもので、*de* が奪格を支配する。この句は *subveniat vobis* の意図された意味を明らかにする手がかりとなる。セッラヴァッレは、*subvenire* に与格を伴わせて「人の助けに駆けつける」の意を表すラテン語の通常の用法ではなく、写本の想起を表す構文「心に浮かびますように、あなた方に、私の悲しみの数々について」に従っている。
+- 146行末に加えられた *quod* は *conducit* ではなく、147行の *subveniat* に結びつく。これは *precor vos* に続いて話者の願いの内容を導くもので、古典ラテン語なら *ut* を用いるほうが自然なところに、中世ラテン語の用法である *quod* と接続法の組み合わせが見られる。*Subveniat*（*subvenio* の能動態接続法現在3人称単数）は、願望の趣を帯びた3人称の *Sovegna* に従っている。*vobis* は与格であり、「あなたがた」を意味する主格の主語ではない。
+- *in tempore* は *in* と *tempus* の単数奪格を用いて *a temps* に従っている。*de meis doloribus* は *de ma dolor* を複数に広げたもので、*de* が奪格を支配する。この句は *subveniat vobis* の意図された意味を明らかにする手がかりとなる。セッラヴァッレは、*subvenire* に与格を伴わせて「人の助けに駆けつける」の意を表すラテン語の通常の用法ではなく、写本の想起を表す構文「心に浮かびますように、あなたがたに、私の悲しみの数々について」に従っている。
 
 <!-- quote la-it 148 verse=ja/la-it -->
 

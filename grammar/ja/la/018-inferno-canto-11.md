@@ -408,7 +408,7 @@
 <!-- quote la-la 106-108 verse=ja/la-la -->
 
 - *Ab istis rebus* は、*Da queste cose* と同じく文頭に置かれている。*Ab* は複数奪格の *istis rebus* を支配し、*iste* の変化形 *istis* は指示詞 *queste* を訳したものである。この句は主節の構文 *convenit prendere …* にかかるが、どちらの本文でも両者の間に条件節が挿入されている。
-- *si tu tibi reducis bene ad mentem* では、セッラヴァッレは *se ti rechi a mente* を語を補って訳している。*reducis* は *reduco*「連れ戻す」の能動態直説法現在2人称単数である。*tu* がその主語を明示する一方、与格の *tibi* は *ti*「お前自身に」を保っている。*ad mentem* は *a mente* にならい、*ad* に *mens* の単数対格を続けた形であり、*bene* は訳者の補いである。
+- *si tu tibi reducis bene ad mentem* では、セッラヴァッレは *se ti rechi a mente* を語を補って訳している。*reducis* は *reduco*「連れ戻す」の能動態直説法現在2人称単数である。*tu* がその主語を明示する一方、与格の *tibi* は *ti*「あなた自身に」を保っている。*ad mentem* は *a mente* にならい、*ad* に *mens* の単数対格を続けた形であり、*bene* は訳者の補いである。
 - 心に呼び戻されるのは *Genesis*（創世記）である。セッラヴァッレはこの書名を目的語の位置でもこの形のまま用い、イタリア語の冠詞 *lo* も、*Genesim* に見られる対格固有の語尾も用いていない。*a principio* は *dal principio* にならったもので、*a* の後に *principium* の単数奪格を置いている。
 - *convenit* は *convenio* の直説法現在3人称単数を非人称で用いたもので、*conviene* が *prender* と *avanzar* を取るのと同じく、能動態現在の不定詞 *prendere* と *multiplicare* を取る。*Prendere* は *prehendere* の縮約形で、イタリア語の動詞ときわめて近い。*suam vitam* は *sua vita* の所有詞と名詞を保ち、両方を単数対格にしている。ここでの *vitam* は「生計」の意である。
 - 語順がよく対応しているため、構文の変化は目立たない。イタリア語では、末尾の *la gente* を2つの不定詞に共通する主語と解することができる。すなわち「人々が生計を立て、向上する」の意である。これに対しセッラヴァッレは *avanzar* を他動詞と解している。*multiplicare gentem* は「民を増やす」の意で、*gens* の単数対格 *gentem* がその目的語である。ラテン語の2つの不定詞の動作主は明示されていない。

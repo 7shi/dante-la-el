@@ -103,9 +103,9 @@
 <!-- quote la-la 28-30 verse=ja/la-la -->
 
 - ここではイタリア語本文自体がラテン語で書かれている。セッラヴァッレは *O sanguis meus* を呼びかけとしてそのまま残している。*sanguis meus* は機能上は呼格で、語形は主格と同じである。2つ目の呼びかけでは、*infusa* は「注ぎ入れる」を意味する *infundo* の受動態完了分詞で、行をまたいで *gratia* と女性単数で一致する。*super* は「上から」という副詞の働きをし、*Dei* は *Deus* の単数属格で *gratia* に従属する。
-- *sicut tibi* は「汝に対するように」という比較を表し、*cui* は *tibi* と並行する疑問代名詞の単数与格で、「誰に？」の意である。主語は *ianua* で、属格 *celi*（古典ラテン語では *caelum* に由来する *caeli*）がこれに従属する。*reclusa* は *recludo* の受動態完了分詞の女性単数主格で、*ianua* と一致する。*est* が省略されており、これを補うと「開かれた」を意味する受動態完了3人称単数となる。
+- *sicut tibi* は「あなたに対するように」という比較を表し、*cui* は *tibi* と並行する疑問代名詞の単数与格で、「誰に？」の意である。主語は *ianua* で、属格 *celi*（古典ラテン語では *caelum* に由来する *caeli*）がこれに従属する。*reclusa* は *recludo* の受動態完了分詞の女性単数主格で、*ianua* と一致する。*est* が省略されており、これを補うと「開かれた」を意味する受動態完了3人称単数となる。
 - *Bis* は「二度」と、門が開かれた回数を示す。ここに掲げたラテン語本文は、角括弧内の *n* がある点で、イタリア語写本の *unquam*「かつて」と異なる。この文字を加えた *nunquam*（*numquam* とも綴る）は「決して……ない」を意味する。この違いが左右するのは疑問文の肯定・否定であって、*reclusa* の構文ではない。
-- *sicut tibi, cui / Bis unquam celi ianua reclusa*：関係節が「汝に対するように、誰に対してかつて天の門が二度開かれたことがあったか？」という疑問の意味を帯びている。角括弧内の *n* を加えると、ラテン語では *nunquam*「決して……ない」となる。
+- *sicut tibi, cui / Bis unquam celi ianua reclusa*：関係節が「あなたに対するように、誰に対してかつて天の門が二度開かれたことがあったか？」という疑問の意味を帯びている。角括弧内の *n* を加えると、ラテン語では *nunquam*「決して……ない」となる。
 
 <!-- quote la-it 31 verse=ja/la-it -->
 
@@ -287,7 +287,7 @@
 <!-- quote la-la 79-81 verse=ja/la-la -->
 
 - *Sed voluntas et argumentum in mortalibus* は語順・構文ともに *Ma vogla et argomento ne’mortali* に従っている。*voluntas*（女性）と *argumentum*（中性）は単数主格の主語である。*argumentum* はイタリア語の語をそのまま用い、文脈上の意味も「論拠」ではなく「手立て」ないし「能力」として保っている。*in mortalibus* は *in* に名詞化した *mortalis* の複数奪格を伴わせたもので、「死すべき者たちにおいて」の意である。
-- *Propter causam* は対格を支配する *propter* を用いて *per la cagion* に代えたものである。*que*（*quae* に当たる）は女性単数主格である。先行詞は対格の *causam* だが、*que* 自体の格は *est manifesta* の主語という役割によって決まる。セッラヴァッレは女性の述語形容詞 *manifesta* を保つ一方、*a voi*「あなたたちに」を、与格だけで表すのではなく、奪格を伴う *in vobis*、逐語的には「あなたたちの内に」に変えている。
+- *Propter causam* は対格を支配する *propter* を用いて *per la cagion* に代えたものである。*que*（*quae* に当たる）は女性単数主格である。先行詞は対格の *causam* だが、*que* 自体の格は *est manifesta* の主語という役割によって決まる。セッラヴァッレは女性の述語形容詞 *manifesta* を保つ一方、*a voi*「あなたがたに」を、与格だけで表すのではなく、奪格を伴う *in vobis*、逐語的には「あなたがたの内に」に変えている。
 - *Diversimode*「異なった仕方で」は *diversamente* を訳したもので、同じく行頭に置かれている。*sunt pennata* は *son pennute* に従っている。*pennata* は形の上では分詞だが、現在形の *sunt* とともに「羽が生えている」という状態を表す。性の異なる2つの無生物の主語を受けるのに、中性複数主格が用いられている。*in alis* は *ala* の複数奪格 *alis* を用いて *in hali* を保っている。
 
 <!-- quote la-it 82-84 verse=ja/la-it -->
@@ -307,8 +307,8 @@
 
 - *Bene supplico ego tibi* は、明示された主語 *ego* を *supplico*（*supplico* の能動態直説法現在1人称単数）の後に置く点まで *Ben supplico io a te* に従っている。副詞 *bene* は懇願の意を強め、前置詞を伴わない与格 *tibi* は、イタリア語の *a te* に代わって懇願の相手を示す。
 - *vive topati* は呼びかけの *vivo topatio* を2つの男性単数呼格で訳している。*vive* は *vivus* に由来し、*topati* は *-ius* で終わる名詞の呼格語尾 *-i* をもつ。
-- *Quod illud iocale ingemmas* は *che questa gioia pretiosa ingemmi* の語順、すなわち接続語、目的語、動詞の順を保っている。*Quod* は、*topati* に直接呼びかける際に「……するところの者」を表すのに予想される男性形 *qui* をとらずに、関係代名詞 *che* をそのまま引き継いだものと思われる。*ingemmas*（*ingemmo* の能動態直説法現在2人称単数）は *ingemmi*「汝は宝石で飾る」によく対応する。その目的語は中性単数対格の *illud iocale* であり、中世の名詞 *iocale* は *gioia* を「宝石」の意味で訳したものである。*illud* はその宝石を指すが、*questa* に対応する近称の指示詞ではない。*pretiosa* に個別に対応する語はない。
-- *Ad hoc ut*「この目的のために、すなわち……するように」は、願いの内容を導く2つ目の *che* を、関係代名詞である1つ目の *che* と区別している。*hoc* は *ad* に続く中性単数対格で、後続の *ut* 節を先取りして指す。*facias*（*facio* の能動態接続法現在2人称単数）は、*tu* を繰り返さずに接続法の *facci* を訳している。イタリア語と同じく、*me* が目的語で、*satiatum*「満たされた」がその述語である。ラテン語ではイタリア語の *satio* に対して、動詞 *satio* の受動態完了分詞の男性単数対格を用いている。*de tuo nomine* は *del tuo nome* を「汝の名について」という前置詞を伴う補語のまま保っており、*nomine* は *nomen* の単数奪格である。
+- *Quod illud iocale ingemmas* は *che questa gioia pretiosa ingemmi* の語順、すなわち接続語、目的語、動詞の順を保っている。*Quod* は、*topati* に直接呼びかける際に「……するところの者」を表すのに予想される男性形 *qui* をとらずに、関係代名詞 *che* をそのまま引き継いだものと思われる。*ingemmas*（*ingemmo* の能動態直説法現在2人称単数）は *ingemmi*「あなたは宝石で飾る」によく対応する。その目的語は中性単数対格の *illud iocale* であり、中世の名詞 *iocale* は *gioia* を「宝石」の意味で訳したものである。*illud* はその宝石を指すが、*questa* に対応する近称の指示詞ではない。*pretiosa* に個別に対応する語はない。
+- *Ad hoc ut*「この目的のために、すなわち……するように」は、願いの内容を導く2つ目の *che* を、関係代名詞である1つ目の *che* と区別している。*hoc* は *ad* に続く中性単数対格で、後続の *ut* 節を先取りして指す。*facias*（*facio* の能動態接続法現在2人称単数）は、*tu* を繰り返さずに接続法の *facci* を訳している。イタリア語と同じく、*me* が目的語で、*satiatum*「満たされた」がその述語である。ラテン語ではイタリア語の *satio* に対して、動詞 *satio* の受動態完了分詞の男性単数対格を用いている。*de tuo nomine* は *del tuo nome* を「あなたの名について」という前置詞を伴う補語のまま保っており、*nomine* は *nomen* の単数奪格である。
 
 <!-- quote la-it 88-89 verse=ja/la-it -->
 
@@ -329,7 +329,7 @@
 <!-- quote la-la 91-94 verse=ja/la-la -->
 
 - *Postea michi dixit* は *poscia mi disse* に従い、与格を *dixit*（*dico* の能動態直説法完了3人称単数）の前に置いている。*Ille* は単独で用いられた指示詞 *quel* を訳したもので、男性単数主格であり、94行に2度現れる *fuit* のいずれの主語でもある。
-- *a quo dicitur tua cognatio* は *da cui si dice cognation tua* の受動態の意味「その者に由来して汝の一族が名づけられている」を保っている。*quo* は *a* に続く男性単数奪格で、*ille* を指す。*dicitur* は *dico* の受動態直説法現在3人称単数である。主語はやはり動詞の後に置かれているが、その主語の内部では、*tua cognatio* は *cognation tua* の名詞と所有詞の順を逆にしている。
+- *a quo dicitur tua cognatio* は *da cui si dice cognation tua* の受動態の意味「その者に由来してあなたの一族が名づけられている」を保っている。*quo* は *a* に続く男性単数奪格で、*ille* を指す。*dicitur* は *dico* の受動態直説法現在3人称単数である。主語はやはり動詞の後に置かれているが、その主語の内部では、*tua cognatio* は *cognation tua* の名詞と所有詞の順を逆にしている。
 - *et qui* は *e che* を、*ille* を指す2つ目の関係代名詞を用いて訳している。今回は *qui* が *gyravit* の主語であるため主格となる。*centum annis et pluribus* は *cent’anni e piue* に忠実に従っているが、比較級 *plus* の複数奪格 *pluribus* は *annis* と一致しており、「百年とそれ以上の［年］の間」の意である。古典ラテン語なら通常は対格を用いるところで、奪格が期間を表している。
 - *Gyravit montem* は *girato ha ’l monte* をラテン語の単純形の完了で訳している。*gyravit*（*gyro* の能動態直説法完了3人称単数）は、巡る対象として *mons* の単数対格 *montem* を直接目的語にとる。*in prima cornice* では *a la* に代えて *in* に場所を表す奪格を伴わせている。*cornice* は棚を指すイタリア語の建築用語をそのまま取り入れたもので、ラテン語では冠詞を伴わない。
 - *Meus filius fuit, et proavus tuus fuit* は2つの述語主格をともに保ち、*fu … fue* に対応して *fuit*（*sum* の直説法完了3人称単数）を繰り返している。*Meus filius* は *mio figlo* の語順に従うのに対し、*proavus tuus* は *tuo bisavol* の語順を逆にしている。
@@ -524,7 +524,7 @@
 - *Retro ipsum ivi* は *Dietro gl’andai* の語順を保っている。*retro* は男性単数対格の *ipsum*（*ipse* の変化形）を伴う前置詞として用いられ、「彼の後ろに」を意味する。こうしてイタリア語の接語 *gl’* は、前置詞の目的語として明示される。*ivi* は *eo* の能動態直説法完了1人称単数で、「私は行った」を意味し、*andai* に対応する。
 - *contra iniquitatem illius legis* は *incontro* の前置詞としての用法を保っている。*contra* は *iniquitatem*（*iniquitas* の単数対格）を支配し、この語は *la nequitia* を冠詞なしで訳したものである。*Illius legis*（*ille* と *lex* の単数属格）は従属する句 *di quella gente* を訳したものであるが、「あの民の」を「あの掟の」に置き換えている。
 - *cuius populus usurpat* は *el cui popol usurpa* に従っている。所有を表す関係代名詞 *cuius* は単数属格で、*legis* を先行詞とする。*populus* は単数主格の主語で、イタリア語の冠詞 *el* に対応する語はない。*usurpat*（*usurpo* の能動態直説法現在3人称単数）はイタリア語の動詞をそのまま用い、イタリア語と同じく、その目的語は原因を示す句の後まで遅らせてある。
-- *Propter culpam pastorum* は *per colpa de’ pastor* に忠実に従っている。原因を表す *propter* は単数対格の *culpam* を支配し、複数属格の *pastorum*（*pastor* の変化形）は *de’* が示す従属関係を表す。*vestram iustitiam* は *usurpat* の目的語で、女性単数対格である。名詞は *iustitia* と一致するが、*vestram* が表すのは、この写本の *nostra*「私たちの」ではなく、*vostra*「あなたたちの」の意味である。
+- *Propter culpam pastorum* は *per colpa de’ pastor* に忠実に従っている。原因を表す *propter* は単数対格の *culpam* を支配し、複数属格の *pastorum*（*pastor* の変化形）は *de’* が示す従属関係を表す。*vestram iustitiam* は *usurpat* の目的語で、女性単数対格である。名詞は *iustitia* と一致するが、*vestram* が表すのは、この写本の *nostra*「私たちの」ではなく、*vostra*「あなたがたの」の意味である。
 
 <!-- quote la-it 145-147 verse=ja/la-it -->
 

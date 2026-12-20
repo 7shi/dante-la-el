@@ -178,7 +178,7 @@
 
 - *Sed* は *Tuctavia* を逆接の接続詞で訳したものである。2つの *perchè* のそれぞれにセッラヴァッレは *ad hoc ut*「この目的のために、すなわち……するように」を用いる。*ad* は中性対格の *hoc* を取り、*ut* は目的節を導く。2つの動詞 *portes*（*porto* から）と *sis*（*sum* から）はいずれも接続法現在2人称単数である。
 - *minorem verecundiam portes* では *me’ vergogna porte* と同じく目的語を動詞の前に置いているが、比較の対象が変わっている。*me’* は *porte* を修飾する「よりよく」と解されるところを、セッラヴァッレは「より少ない恥」の意に取っている。*minorem* は比較級 *minor* の女性単数対格で、*verecundiam* と一致する。*De tuo errore* は *del tuo errore* の前置詞構文を保ち、*de* が奪格を支配する。
-- *alia vice* は *altra volta* を時の奪格で訳したもので、「別の機会に」の意である（*vice* は *vicis* の単数奪格）。*Audiendo syrenas* は *Udendo le syrene* に忠実に従っている。*audiendo* は *audio* の動名詞の単数奪格で、付帯状況を表すのに用いられ、*syrenas* はその目的語で複数対格である。*sis fortior* では *sia più forte* を形容詞の比較級1語 *fortior*（*fortis* から）を用いて訳している。これは単数主格で、明示されていない主語「汝」について述語の働きをする。
+- *alia vice* は *altra volta* を時の奪格で訳したもので、「別の機会に」の意である（*vice* は *vicis* の単数奪格）。*Audiendo syrenas* は *Udendo le syrene* に忠実に従っている。*audiendo* は *audio* の動名詞の単数奪格で、付帯状況を表すのに用いられ、*syrenas* はその目的語で複数対格である。*sis fortior* では *sia più forte* を形容詞の比較級1語 *fortior*（*fortis* から）を用いて訳している。これは単数主格で、明示されていない主語「あなた」について述語の働きをする。
 
 <!-- quote la-it 46 verse=ja/la-it -->
 
@@ -197,7 +197,7 @@
 
 <!-- quote la-la 49-51 verse=ja/la-la -->
 
-- *Nunquam tibi presentavit natura vel ars* では *Mai non rappresentò natura o arte* と同じく否定の副詞を文頭に置き、選択関係にある2つの主語を動詞の後に置いている。ラテン語の *nunquam*（*numquam* の異形）にはもう1つ否定語を添える必要がない。*presentavit* は *presento*（古典期の綴りは *praesento*）の能動態直説法完了3人称単数で、*rappresentò* の訳であり、*vel* は *o* の訳である。セッラヴァッレは受け手を表す与格 *tibi*「汝に」を補っている。
+- *Nunquam tibi presentavit natura vel ars* では *Mai non rappresentò natura o arte* と同じく否定の副詞を文頭に置き、選択関係にある2つの主語を動詞の後に置いている。ラテン語の *nunquam*（*numquam* の異形）にはもう1つ否定語を添える必要がない。*presentavit* は *presento*（古典期の綴りは *praesento*）の能動態直説法完了3人称単数で、*rappresentò* の訳であり、*vel* は *o* の訳である。セッラヴァッレは受け手を表す与格 *tibi*「あなたに」を補っている。
 - *Complacentiam tantam* では *Piacer* を *presentavit* の対格目的語とし、後に続く *quantum* に先立って女性単数対格の *tantam*「それほど大きな」を補っている。*tantam* と異なり、*quantum* は *complacentiam* と一致せず、*quanto* に従って「……と同じほど」という比較の程度を示す。*pulchra mea membra* は中性複数主格で、比較の節で省略された動詞の主語である。イタリア語では *le belle membra* となっているところで、*mea* が所有関係を明示する。
 - *in quibus* は *in ch’* をより完全な形で表したもので、*membra* を先行詞とし、場所を表す *in* の後に複数奪格を用いている。*Reclusa fui ego* は *io / Rinchiusa fui* に従うが、明示された主語 *ego* を動詞の後に置いている。*Reclusa* は *recludo* の受動態完了分詞で、話者と一致して女性単数主格となっている。古典期の通常の意味である「開かれた」ではなく、*Rinchiusa* の「閉じ込められた」の意を取っている。*fui* は *sum* の直説法完了1人称単数で、ここでは通常の受動態完了に用いる *sum* に代わって受動態の助動詞として用いられている。
 - *et que* は第2の関係節を *in quibus* で始まる関係節と明示的に等位に結ぶ。イタリア語では単に *che* で第2の関係節を導いている。*que*（*quae* に当たり、中世の綴りで *ae* に代えて *e* を用いたもの）は今度は中性複数主格で、*sunt* の主語であり、*spargo* の受動態完了分詞 *sparsa* がこれと一致する。*sunt … sparsa* は *son … sparte* に従って結果としての状態を表す。*in terra* が場所を示すのに対し、ラテン語の *in terram* は方向の対格を用い、地を肢体が散らされて行き着く先と捉えている。
@@ -261,7 +261,7 @@
 
 - *Talis stabam ego* は、動詞の後に主語を明示する点も含めて *Tal mi stav’io* の語順を保つが、*mi* は省いている。*Talis* は *ego* と一致する単数主格で、述語的に用いられ、複数形 *quales* に呼応する。*stabam* は *sto* の直説法未完了過去1人称単数である。*et ipsa dixit* も同様に *Et ella disse* の語順を保ち、*ipsa*（*ipse* の女性単数主格）を人称代名詞として用い、これに *dixit*（*dico* の直説法完了3人称単数）を続ける。
 - *Quando* はイタリア語の *Quando* に従い、時を問う疑問文ではなく、「……なので」という理由を表す節を導く。*Pro auditu* では、前置詞に不定詞を組み合わせた *Per udir* に代えて、*pro* に第4変化名詞 *auditus*「聞くこと」の単数奪格 *auditu* を組み合わせている。*es dolens* は *se’ dolente* によく対応する。*es* は *sum* の直説法現在2人称単数であり、*dolens* は *doleo* の現在分詞の単数主格で、述語的に用いられている。
-- *eleva barbam* は *alza la barba* の動詞と目的語を再現している。*eleva* は *elevo* の能動態命令法現在2人称単数、*barbam* は単数対格で、冠詞に相当する語はない。*Et apprehendes* は命令に続けてその結果を述べ、*E prenderai* の未来を保っている。*apprehendes* は *apprehendo* の能動態直説法未来2人称単数で、逐語的には「汝はつかむだろう」の意である。
+- *eleva barbam* は *alza la barba* の動詞と目的語を再現している。*eleva* は *elevo* の能動態命令法現在2人称単数、*barbam* は単数対格で、冠詞に相当する語はない。*Et apprehendes* は命令に続けてその結果を述べ、*E prenderai* の未来を保っている。*apprehendes* は *apprehendo* の能動態直説法未来2人称単数で、逐語的には「あなたはつかむだろう」の意である。
 - *maiorem dolorem* は、*dolor* の単数対格と、これに一致する比較級の形容詞（*maiorem*、*maior* の男性単数対格）とで *più dogla* を訳している。*respiciendo* は *respicio* の動名詞の奪格で、*riguardando* と同じく末尾に置かれ、「見つめることによって」と、より大きな苦痛を感じることになる手段を示す。
 
 <!-- quote la-it 70-73 verse=ja/la-it -->
@@ -525,7 +525,7 @@
 - *qui non appareret* では、セッラヴァッレは *che non paresse* を結果を表す接続詞ではなく関係代名詞を用いて訳しており、「……のようには見えないであろう者が」の意である。この2度目の *qui* は140行で誰かと問われている人物を指し返す。*appareret*（*appareo* の能動態接続法未完了過去3人称単数）は、仮定上の帰結を表す関係節の中で *paresse* の法と時制を保っている。
 - *habere mentem oppressam* は *haver la mente ingombra* に倣っている。*habere* は *habeo* の能動態現在不定詞で、*appareret* の補語をなし、これと主語を共有する。*mentem*（*mens* の単数対格）はその目的語であり、*opprimo* の受動態完了分詞 *oppressam* は述語として *mentem* と一致し、「心を圧迫された状態で持つ」の意となる。
 - *Tentando reddere te* は *tenptando a render te* の副詞的構文を保っている。*Tentando* は *tento* の動名詞の単数奪格で、「試みながら」の意である。補語をなす能動態現在不定詞 *reddere*（*reddo* の不定詞）には *a* に相当する語を必要としない。*te* はその対格目的語である。
-- *qualis tu apparuisti* は *qual tu paresti* に倣い、*tu* を明示する点まで保っている。*qualis* は *tu* に対して述語をなす単数主格で、「汝が現れたような姿で」の意であり、*te* と一致する対格ではない。*apparuisti* は *appareo* の能動態直説法完了2人称単数で、*paresti* に対応する。
+- *qualis tu apparuisti* は *qual tu paresti* に倣い、*tu* を明示する点まで保っている。*qualis* は *tu* に対して述語をなす単数主格で、「あなたが現れたような姿で」の意であり、*te* と一致する対格ではない。*apparuisti* は *appareo* の能動態直説法完了2人称単数で、*paresti* に対応する。
 
 <!-- quote la-it 144 verse=ja/la-it -->
 

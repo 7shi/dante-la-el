@@ -39,7 +39,7 @@
 
 <!-- quote la-la 10-12 verse=ja/la-la -->
 
-- *Maledicaris tu* は、分詞と「ある」を意味する動詞の接続法とを組み合わせた *Maladecta sia tu* を、1語の受動態動詞の後に強調のため主語の代名詞を置く形に変えている。この願いを表す *maledicaris* は *maledico* の受動態接続法現在2人称単数で、「汝が呪われんことを」の意である。この人称受動態は、*maledicere* に人を表す与格を伴わせる古典ラテン語の通常の構文と対照をなす。*antiqua lupa* は女性単数呼格で、主格と同形である。
+- *Maledicaris tu* は、分詞と「ある」を意味する動詞の接続法とを組み合わせた *Maladecta sia tu* を、1語の受動態動詞の後に強調のため主語の代名詞を置く形に変えている。この願いを表す *maledicaris* は *maledico* の受動態接続法現在2人称単数で、「あなたが呪われんことを」の意である。この人称受動態は、*maledicere* に人を表す与格を伴わせる古典ラテン語の通常の構文と対照をなす。*antiqua lupa* は女性単数呼格で、主格と同形である。
 - *Que*（*quae*）は女性単数主格で、呼びかけの相手である牝狼を指す。*che … hai* と同じく、関係代名詞が主語であるが、動詞 *habes*（*habeo* の能動態直説法現在2人称単数）の人称は呼びかけの相手に従う。*predam*（*praeda* の単数対格で、*ae* を *e* と綴る）はその目的語であり、*preda* に対応する。
 - *plusquam* は *più che* に当たる比較級 *plus* と *quam* を続けて1語に書いたものである。*omnes alie bestie*（*aliae bestiae* で、ここでも *ae* を *e* と綴る）は複数主格であり、他の獣たちが比較の中で省略された「持つ」の主語となる。こうして比較表現、動詞、目的語の順序は *più che tutte l’altre bestie hai preda* にほぼ忠実に従っている。
 - *Propter* に対格を伴わせることで、*per* が理由を表すことを明示している。*tuam famem* では女性単数の所有詞が *fames* の対格 *famem* と一致する。*sine fine* は *senza fine* にそのまま対応し、*sine* の後に単数奪格 *fine* が続く。末尾の *cupam* はイタリア語の *cupa*「深い」をラテン語の形容詞として取り入れたものである。女性対格の語尾によって、間に *sine fine* を挟んで前の *famem* と結びつき、イタリア語で名詞と形容詞が離れている語順が保たれている。
@@ -132,7 +132,7 @@
 
 - *O anima, que tantum bene loqueris* は呼びかけの *O anima, che tanto ben favelle* に従っている。*anima* は単数呼格である。*quae* の中世の形である *que* は女性単数主格で、性・数は *anima* と一致するが、格は関係節の主語であることによって決まる。*loqueris*（形式受動態動詞 *loquor* の直説法現在2人称単数）は呼びかけの2人称をそのまま残し、*tanto* が *ben* を修飾するのと同じく、*tantum* は副詞 *bene* を修飾する。
 - *Dic michi* は *Dimmi* の2つの要素を分けている。*dic* は *dico* の能動態命令法現在単数であり、*michi* は与格である。*que fuisti* では、*que*（ここでも *quae*）は今度は疑問代名詞であり、*anima* を指すので女性単数で、*fuisti*（*sum* の直説法完了2人称単数）とともに述語をなす。セッラヴァッレは *dic* に従属する疑問節で、古典ラテン語の間接疑問に通常用いられる接続法を用いず、*chi fusti* の直説法をそのまま残している。挿入句の *dissi* は省いている。
-- *et quare* は *e perchè* を訳したもので、2つ目の従属疑問節を導く。*tu sola* は *sola / Tu* の語順を逆にして代名詞と形容詞を並べている。*sola* は女性単数主格で、主語を修飾し、「汝独りが」の意となる。*Istas dignas laudes* は *queste degne lode* の語順に従い、指示詞と形容詞は *laudes*（*laus* の複数対格）に一致している。末尾の *renovas*（*renovo* の能動態直説法現在2人称単数）は *rinnovelle* の位置を保つとともに、最初の疑問節と同じくイタリア語の直説法を残している。
+- *et quare* は *e perchè* を訳したもので、2つ目の従属疑問節を導く。*tu sola* は *sola / Tu* の語順を逆にして代名詞と形容詞を並べている。*sola* は女性単数主格で、主語を修飾し、「あなた独りが」の意となる。*Istas dignas laudes* は *queste degne lode* の語順に従い、指示詞と形容詞は *laudes*（*laus* の複数対格）に一致している。末尾の *renovas*（*renovo* の能動態直説法現在2人称単数）は *rinnovelle* の位置を保つとともに、最初の疑問節と同じくイタリア語の直説法を残している。
 
 ## 37–48行 — 報いの約束と復讐の嘆願
 
@@ -149,10 +149,10 @@
 
 <!-- quote la-la 40-42 verse=ja/la-la -->
 
-- *Et ipse* は *Et elli* を訳したもので、同じく返答を導く動詞を明示していない。*Ego dicam tibi* は *Et io dirò* の冒頭にある2つ目の *Et* を省き、明示された *io* を残し、与格 *tibi*「汝に」を補っている。*dirò* から明らかなように、ここでの *dicam* は *dico* の能動態直説法未来1人称単数であるが、語形だけを見れば接続法現在とも取れる。
+- *Et ipse* は *Et elli* を訳したもので、同じく返答を導く動詞を明示していない。*Ego dicam tibi* は *Et io dirò* の冒頭にある2つ目の *Et* を省き、明示された *io* を残し、与格 *tibi*「あなたに」を補っている。*dirò* から明らかなように、ここでの *dicam* は *dico* の能動態直説法未来1人称単数であるが、語形だけを見れば接続法現在とも取れる。
 - *non propter confortationem* は *non per conforto* を動機の否定と解している。*propter* は古典期以後の名詞 *confortatio* の単数対格を支配する。*Quam* によって、*ch’* が *confortationem* を指す関係代名詞であることが明示される。*Quam* は *expectem*（*expecto* の能動態接続法現在1人称単数）の直接目的語であるため対格となる。接続法の使用は *attenda* に倣ったもので、話者が自らの動機ではないとする慰めがどのようなものかを示している。*Ego* は *io* を残したものであり、*di là* は副詞1語の *illinc*「そこから」で訳されている。
 - *sed quia* は *ma perchè* を原因を表すものと解し、*non propter* に対して実際の理由を肯定の形で示している。*tanta gratia* は単数主格で、*lucet*（*luceo* の能動態直説法現在3人称単数）の主語である。奪格を用いた *in te* は *in te luce* と同じく動詞の前に置かれている。
-- *priusquam sis mortuus* は *pria che sia morto* を訳したものである。*sis* は *sum* の接続法現在2人称単数であり、*mortuus* は形式受動態動詞 *morior* の完了分詞の男性単数主格である。両語を合わせて接続法完了と取り、「汝が死んでしまう前に」とも、*mortuus* が状態を表すと取って「汝が死んだ状態にある前に」とも読める。接続法は、この時間的な限界がなお先のこととして見込まれていることを示す。
+- *priusquam sis mortuus* は *pria che sia morto* を訳したものである。*sis* は *sum* の接続法現在2人称単数であり、*mortuus* は形式受動態動詞 *morior* の完了分詞の男性単数主格である。両語を合わせて接続法完了と取り、「あなたが死んでしまう前に」とも、*mortuus* が状態を表すと取って「あなたが死んだ状態にある前に」とも読める。接続法は、この時間的な限界がなお先のこととして見込まれていることを示す。
 
 <!-- quote la-it 43-45 verse=ja/la-it -->
 
@@ -346,9 +346,9 @@
 
 - *O Domine mi* は *O Signor mio* の語順を保っている。*Domine* は *dominus* の単数呼格、*mi* は *meus* の男性単数呼格の特殊形である。*quando ero ego letus* も同様に、*ero*（*sum* の直説法未来1人称単数）ですでに人称が示されているにもかかわらず、主語代名詞の明示も含めて *quando sarò io lieto* の形を保っている。*letus* は *laetus* の中世の綴りで、男性単数主格の述語形容詞である。
 - *Ad videndum vindictam* は *A veder la vendecta* にきわめて忠実にならっているが、前置詞 *ad* が取るのは不定詞ではなく、動名詞の対格 *videndum*（*video* から）である。この動名詞がさらに直接目的語 *vindictam* を取る。古典ラテン語の散文では、名詞を *ad* の支配下に置き、これに一致する動形容詞を用いて *ad videndam vindictam* とするのがより一般的である。
-- *que*（*quae* に当たる）は女性単数主格である。対格の先行詞 *vindictam* を指すが、それ自体は *facit*（*facio* の能動態直説法現在3人称単数）の主語である。*Facit dulcem iram tuam* は *Fa dolce l’ira tua* に従っており、*iram tuam* が対格の目的語、*dulcem* がその述語形容詞で、「汝の怒りを甘くする」の意である。*in tuo secreto* は所有詞を残し、名詞化した中性形 *secretum* の奪格を *in* とともに用いている。
+- *que*（*quae* に当たる）は女性単数主格である。対格の先行詞 *vindictam* を指すが、それ自体は *facit*（*facio* の能動態直説法現在3人称単数）の主語である。*Facit dulcem iram tuam* は *Fa dolce l’ira tua* に従っており、*iram tuam* が対格の目的語、*dulcem* がその述語形容詞で、「あなたの怒りを甘くする」の意である。*in tuo secreto* は所有詞を残し、名詞化した中性形 *secretum* の奪格を *in* とともに用いている。
 - *que absconsam* を *che nascosa* にそのまま即して読むと、格の不一致が生じる。イタリア語の *nascosa* は、主語として働く復讐の状態を表している。ラテン語の *absconsam*（*abscondo* の受動態完了分詞）は女性単数対格であって、*que* の状態を表すのに必要な主格の *absconsa* ではない。この語尾は *vindictam* に引かれた可能性がある。関係節の中でこの分詞が文法上修飾しうる名詞は *iram* である。
-- *que absconsam / Facit dulcem iram tuam* では、*absconsam* は対格で *iram* に一致し、「それは汝の隠された怒りを甘くする」の意となる。イタリア語では *che nascosa* は主格で、「それは、隠されて、甘くする」の意であり、ラテン語の英訳はこのイタリア語の読みに従っている。
+- *que absconsam / Facit dulcem iram tuam* では、*absconsam* は対格で *iram* に一致し、「それはあなたの隠された怒りを甘くする」の意となる。イタリア語では *che nascosa* は主格で、「それは、隠されて、甘くする」の意であり、ラテン語の英訳はこのイタリア語の読みに従っている。
 
 ## 97–108行 — 昼の祈りとそれに相反する夜の響き
 
@@ -435,7 +435,7 @@
 <!-- quote la-la 116-117 verse=ja/la-la -->
 
 - *Ultimo* は *ultimamente* に当たり、「最後に」の意味で副詞的に用いられている。*hic clamatur* では、*hic* が場所を表す *ci* を訳し、*clamatur*（*clamo* の受動態直説法現在3人称単数）が非人称の *si grida* を非人称受動態で訳している。逐語的には「叫び声が上がる」である。*O Crasse* は *Crassus* の単数呼格によって呼びかけの相手を示している。
-- *Dic nobis* は *Di’* を *dico* の能動態命令法現在単数 *dic* で訳し、言葉の受け手を与格の *nobis* で補っている。挿入句 *tu che sai* は理由を表す *quia id scis*「汝はそれを知っているから」に変わっている。強調の *tu* は脱落し、能動態直説法現在2人称単数の *scis*（*scio* から）が主語を明示し、中性対格の *id* が「知る」の目的語を補っている。
+- *Dic nobis* は *Di’* を *dico* の能動態命令法現在単数 *dic* で訳し、言葉の受け手を与格の *nobis* で補っている。挿入句 *tu che sai* は理由を表す *quia id scis*「あなたはそれを知っているから」に変わっている。強調の *tu* は脱落し、能動態直説法現在2人称単数の *scis*（*scio* から）が主語を明示し、中性対格の *id* が「知る」の目的語を補っている。
 - *cuius saporis*「どのような味の」は *di che sapore* に対応する、述語として用いられた性質の属格である。疑問詞 *cuius* が *saporis*（*sapor* の単数属格）を修飾している。*est aurum* は *è l’oro* の語順と直説法を保っており、*aurum* は中性単数主格である。古典ラテン語ならば、*dic nobis* に続く間接疑問では通常 *est* ではなく *sit* を用いる。
 
 <!-- quote la-it 118-120 verse=ja/la-it -->

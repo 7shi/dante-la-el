@@ -187,7 +187,7 @@
 
 <!-- quote la-la 41-42 verse=ja/la-la -->
 
-- *Quousque redieris* は *mentre che torni* を「お前が戻るまで」と時間の限界を示すものと解している。*redieris* は *redeo* の2人称単数で、未来の *loquar* とともに用いられているので、直説法未来完了と見るのが自然である。戻る時点が話の終点となるからである。ただし、接続法完了も同形であり、*quousque* の後で予期される出来事を表す場合には、この解釈も可能である。
+- *Quousque redieris* は *mentre che torni* を「あなたが戻るまで」と時間の限界を示すものと解している。*redieris* は *redeo* の2人称単数で、未来の *loquar* とともに用いられているので、直説法未来完了と見るのが自然である。戻る時点が話の終点となるからである。ただし、接続法完了も同形であり、*quousque* の後で予期される出来事を表す場合には、この解釈も可能である。
 - *loquar* は形式受動態動詞 *loquor* の直説法未来1人称単数であり、形は受動態だが意味は能動態で、*parlerò* に対応する。*cum ista* は *con questa* の構文を保つ。*cum* は奪格を支配し、*ista* は *iste* の女性単数形を名詞を伴わずに用いたもので、全体で「この者と」の意である。
 - *Ut nobis concedat* は *ut* と *concedo* の能動態接続法現在3人称単数によって、*che ne conceda* が目的を表すことを明示する。主語は *ista* から了解される。*nobis* は受け手を示す与格で、*ne*「我々に」を訳したものである。*suos humeros fortes* では、*humeros*（*humerus* の複数対格）が直接目的語である。*suos* と *fortes* はともにこれと一致し、ここでは再帰所有詞が実際にその節の主語を指す。語順は *suoi humeri forti* に従うが、冠詞 *e* に対応する語はない。
 

@@ -58,7 +58,7 @@
 
 <!-- quote la-la 14-15 verse=ja/la-la -->
 
-- 感嘆を表す *quanto*「どれほど」は、イタリア語と同じく冒頭に置かれている。*apparebas*（*appareo* の能動態直説法未完了過去2人称単数）は *parevi* の時制と人称を保っている。*ardens*（*ardeo* の能動態現在分詞）は *ardente* と同じく、単数主格で述語形容詞として働く。「汝は燃えるように見えた」の意である。
+- 感嘆を表す *quanto*「どれほど」は、イタリア語と同じく冒頭に置かれている。*apparebas*（*appareo* の能動態直説法未完了過去2人称単数）は *parevi* の時制と人称を保っている。*ardens*（*ardeo* の能動態現在分詞）は *ardente* と同じく、単数主格で述語形容詞として働く。「あなたは燃えるように見えた」の意である。
 - *in illis flaillis* は *in* と複数奪格を用いて *in quei favilli* を再現しており、*illis* は指示詞 *quei*「それらの」を訳したものである。*flaillis* は *favilla*「火花、赤く燃える残り火」に由来する *favillis* に相当する非古典的な語形である。
 - *Que*（*quae* の *ae* を *e* と綴ったもの）は *ch’* を訳したものである。女性複数主格であり、性と数は先行詞の火花を表す語によって決まるが、格は *avevan* に対応する *habebant*（*habeo* の能動態直説法未完了過去3人称複数）の主語としての働きによって決まる。
 - *spiritum*（*spiritus* の単数対格）はイタリア語の *spirto* と同じく目的語である。*sol* の位置にある *solum* は「ただ……のみ」と副詞的に読むことができるが、語形上は *spiritum* と一致すると解することもできる。*di pensier sancti* に対してセッラヴァッレは前置詞なしの複数属格 *cogitationum sanctarum* を用い、形容詞を名詞の後に置いたまま、*cogitatio* と一致させるために女性形にしている。

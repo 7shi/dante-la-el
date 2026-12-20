@@ -295,7 +295,7 @@
 
 - *Et incepi*（*incipio* の能動態直説法完了1人称単数）は *E cominciai* を訳したもので、イタリア語と同じく「語る」という不定詞を加えずに発話の内容を導いている。*O pomum* は *O pomo* に従った中性単数呼格である。
 - *quod maturum solum productum fuisti* は *che maturo solo producto fosti* の語順を保っている。*quod* は *pomum* と一致する中性単数の関係代名詞で、関係節内の主語として主格となる。それにもかかわらず動詞が2人称であるのは、先行詞の指すものが呼びかけの相手だからである。*maturum* は果実が産み出されたときの状態を表し、*solum* はそのように産み出されたのがこの果実だけであることを示す。いずれも *quod* と一致する。
-- *productum* は *produco* の受動態完了分詞で、中性単数主格である。*productum fuisti* は助動詞の時制に至るまで *producto fosti* に従っており、*fuisti* は *sum* の直説法完了2人称単数である。「汝は産み出された」という単純な受動態完了を表すには、古典ラテン語では通常 *productum es* を用いる。
+- *productum* は *produco* の受動態完了分詞で、中性単数主格である。*productum fuisti* は助動詞の時制に至るまで *producto fosti* に従っており、*fuisti* は *sum* の直説法完了2人称単数である。「あなたは産み出された」という単純な受動態完了を表すには、古典ラテン語では通常 *productum es* を用いる。
 - *o pater antique* は2番目の呼格として *o padre antico* を再現している。*pater* は主格と呼格が同形であるが、*antique* は明らかに *antiquus* の男性単数呼格である。*Cui* は *a cui* を前置詞なしで関係代名詞の単数与格によって訳している。*omnis femina* は *ciascuna sposa* の意味を「すべての花嫁」から「すべての女」へと広げている。これは *est* の単数主格の主語であり、*filia* と *nurus*（後者は第4変化の女性名詞）の2つが述語主格となっている。
 
 <!-- quote la-it 94-95 verse=ja/la-it -->
@@ -441,7 +441,7 @@
 <!-- quote la-la 131-132 verse=ja/la-la -->
 
 - *Sed sic et sic* は *Ma così o così* と同じく節の冒頭に置かれているが、反復される副詞を *o*「あるいは」ではなく *et*「かつ」で結んでいる。2通りの選択肢があるのは *facere* の仕方であって、自然が選択を委ねる仕方ではない。
-- *natura dimictit / Postea facere vobis* は、*vobis*（*vos* の複数与格）を不定詞の後に置く点に至るまで、*natura lascia / Poi fare a voi* に忠実に従っている。「自然は委ねる、その後になすことを汝らに」の意である。*dimictit* は *dimittit*（*dimitto* の能動態直説法現在3人称単数）の中世の綴りで、*tt* の代わりに *ct* を用いている。「［人にそれを］委ねる」という意味も、能動態現在不定詞 *facere* を伴う構文も、*lascia … fare* に倣っている。
+- *natura dimictit / Postea facere vobis* は、*vobis*（*vos* の複数与格）を不定詞の後に置く点に至るまで、*natura lascia / Poi fare a voi* に忠実に従っている。「自然は委ねる、その後になすことをあなたがたに」の意である。*dimictit* は *dimittit*（*dimitto* の能動態直説法現在3人称単数）の中世の綴りで、*tt* の代わりに *ct* を用いている。「［人にそれを］委ねる」という意味も、能動態現在不定詞 *facere* を伴う構文も、*lascia … fare* に倣っている。
 - *secundum quod placet*「気に入るところに従って」は *secondo che v’abbella* を訳したものである。*secundum quod* は様態を表す節を導く接続詞として働き、*placet*（*placeo* の能動態直説法現在3人称単数）は非人称的に用いられている。ラテン語では *v’* に相当する与格を繰り返さない。誰の気に入るのかは *vobis* から了解される。
 
 <!-- quote la-it 133-135 verse=ja/la-it -->

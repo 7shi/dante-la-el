@@ -436,7 +436,7 @@
 <!-- quote la-la 115-117 verse=ja/la-la -->
 
 - *Ex quo ego ad eum* は前後をつなぐ *Perch’io a lui* を訳したものである。*Ex quo* は逐語的には「そこから」で、直前に述べられた事柄を受ける。前置詞は関係代名詞の奪格を取る。*ego* と *ad eum* は *io* と *a lui* を再現しており、どちらの言語でも発話を表す動詞は省かれている。
-- *Si tu reducis tibi ad mentem* は条件節の直説法現在を保っている。*reducis* は *reduco* の能動態直説法現在2人称単数である。*ad mentem* は *a mente* に倣ったもので、セッラヴァッレは与格の再帰代名詞 *tibi*「お前自身に」を加えている。心に呼び戻す事柄は、後続する2つの *qualis* 節で表される。
+- *Si tu reducis tibi ad mentem* は条件節の直説法現在を保っている。*reducis* は *reduco* の能動態直説法現在2人称単数である。*ad mentem* は *a mente* に倣ったもので、セッラヴァッレは与格の再帰代名詞 *tibi*「あなた自身に」を加えている。心に呼び戻す事柄は、後続する2つの *qualis* 節で表される。
 - *Qualis fuisti mecum et qualis ego tecum fui* は *qual fusti meco e qual io teco fui* における人称の入れ替わりを保っている。2つの *qualis* はいずれも述語となる単数主格で、「どのような者」の意である。*fuisti* と *fui* はそれぞれ *sum* の直説法完了2人称単数と1人称単数である。古典ラテン語の間接疑問なら接続法を用いるところで、セッラヴァッレはイタリア語の直説法を保っている。*mecum* と *tecum* では、奪格の代名詞の後に *cum* が付いている。
 - *Adhuc erit grave rememorare presens* は *Ancor fie grave el memorar presente* に倣っている。*erit* は *sum* の直説法未来3人称単数であり、その主語は不定詞 *rememorare*「思い出すこと」で、形式受動態動詞の不定詞 *rememorari* ではなく能動態の形を取っている。*grave* は中性単数の述語形容詞である。*presens*（古典ラテン語では *ae* を用いて *praesens*）は、*presente* が *el memorar* の後に置かれるのと同じく、名詞的に用いられた不定詞の後に置かれ、「今思い出すこと」の意となる。
 
@@ -446,7 +446,7 @@
 
 - *De illa vita me volvit iste* は *Di quella vita mi volse costui* の語順を保っている。*De* は奪格 *illa vita* を取って分離を表す。*volvo* に由来する *volvit* は、形の上では能動態直説法現在3人称単数とも能動態直説法完了3人称単数とも取れるが、*volse* と後に明示される過去の時点とから、ここでは完了とわかる。*me* はその対格の目的語であり、後置された指示詞 *iste*「この者」は主格の主語である。
 - *Qui vadit ante me* は *che mi va innanzi* を訳したものである。男性単数主格の *Qui* は *iste* を指し、*vadit*（*vado* の能動態直説法現在3人称単数）の主語である。イタリア語の *mi* と副詞 *innanzi* の組み合わせは、*ante* と対格 *me* の組み合わせに変わっている。*pridie*「その前日」は *l’altr’ hier* を訳したもので、現在形の *vadit* ではなく *volvit* の時点を示す。
-- *quando rotunda vobis se monstravi soror illius* は、*rotunda* と *soror* を離して置く点でもイタリア語の語順に従っている。両語とも女性単数主格であり、*rotunda* は述語的に用いられ、姉妹がどのような姿で現れたかを示す。*Vobis* は *vi* を場所の副詞ではなく「お前たちに」を意味する複数与格と解したものである。*se* は *si* に対応する対格の再帰代名詞であり、*ille* の単数属格 *illius* は *di colui*「あの者の」を訳したものである。
+- *quando rotunda vobis se monstravi soror illius* は、*rotunda* と *soror* を離して置く点でもイタリア語の語順に従っている。両語とも女性単数主格であり、*rotunda* は述語的に用いられ、姉妹がどのような姿で現れたかを示す。*Vobis* は *vi* を場所の副詞ではなく「あなたがたに」を意味する複数与格と解したものである。*se* は *si* に対応する対格の再帰代名詞であり、*ille* の単数属格 *illius* は *di colui*「あの者の」を訳したものである。
 - *monstravi* は形の上では1人称で、「私は示した」の意であるが、*se* および *soror* とともにイタリア語の *si mostrò* に当たり、訳文もその意味を取っている。
 
 ## 121–133行 — 二人の案内者の名を明かす
@@ -466,7 +466,7 @@
 
 - *Inde me traxerunt sue persuasiones* は、主語を動詞の後に置く点も含め、*Indi m’han tracto su li suoi conforti* の語順を保っている。*traxerunt*（*traho* の能動態直説法完了3人称複数）は *han tracto* に代わるものである。*inde* は出発点を表すが、*su* が示す上方への方向を表す独立したラテン語の語はない。*persuasiones*（*persuasio* の複数主格）は *conforti* を促しの言葉として表している。*sue*（*suae* に代わる形）は *persuasiones* に一致するが、イタリア語の *suoi* と同じく、*traxerunt* の文法上の主語を再帰的に指すのではなく、案内者を指している。
 - *Ascendendo et circumeundo* は、イタリア語の2つのジェルンディオを *ascendo* と *circumeo* の動名詞の単数奪格で訳し、付随する動作を表している。*Ascendendo* は *Salendo* に対応するが、*circumeundo* の意味は「見つめながら」ではなく「巡りながら」であり、意味の上では本文の *riguardando* よりもむしろ *rigirando* に相当する。中世ラテン語の名詞 *montaneam* は単数対格で、*circumeundo* の直接目的語である。動名詞は目的語を支配する動詞の機能を保っている。
-- *Que dirigit vos quos mundus fecit tortuosos* は *Che drizza voi che ’l mondo fece torti* に忠実に従っている。イタリア語が *che* を2度用いるところで、ラテン語は2つの機能を区別している。*que*（*quae* に代わる形）は女性単数主格で、*montaneam* を指し、*dirigit*（*dirigo* の能動態直説法現在3人称単数）の主語をなす。*quos* は男性複数対格で、*vos* を指し、*fecit* の目的語をなす。*mundus* は *fecit*（*facio* の能動態直説法完了3人称単数）の主格の主語であり、*tortuosos* は *quos* に一致する述語形容詞で、「［お前たちを］歪んだものにした」の意である。
+- *Que dirigit vos quos mundus fecit tortuosos* は *Che drizza voi che ’l mondo fece torti* に忠実に従っている。イタリア語が *che* を2度用いるところで、ラテン語は2つの機能を区別している。*que*（*quae* に代わる形）は女性単数主格で、*montaneam* を指し、*dirigit*（*dirigo* の能動態直説法現在3人称単数）の主語をなす。*quos* は男性複数対格で、*vos* を指し、*fecit* の目的語をなす。*mundus* は *fecit*（*facio* の能動態直説法完了3人称単数）の主格の主語であり、*tortuosos* は *quos* に一致する述語形容詞で、「［あなたがたを］歪んだものにした」の意である。
 
 <!-- quote la-it 127-129 verse=ja/la-it -->
 
@@ -491,7 +491,7 @@
 - *Et digito eum (ostendi)* は *Et additàlo* を複数の語に分けて表している。指さすことが示すという行為に置き換えられ、*digito*（*digitus* の単数奪格）が手段を、*eum*（単数対格）が目的語の *-lo* を表す。丸括弧内の *ostendi* は *ostendo* の能動態直説法完了1人称単数である。
 - *et ille alius est illa umbra* は *est* の前後に指示詞を用いる点で *e quest’altr’è quell’ombra* に従っているが、*quest’altro* の近称の指示詞は *ille* に置き換えられている。*ille alius* は男性単数主格で、「あのもう一人の者」の意である。*illa* は述語名詞 *umbra* に一致して女性単数主格となっている。
 - *Propter quam* は原因を表す *Per cui* を、*propter* と *umbra* を指す女性単数対格の関係代名詞とで訳している。*paulo ante* は *dianzi* を訳したものである。*paulo* は副詞として用いられた *ante* に伴う差の程度の奪格で、句の意味は「少し前に」である。
-- *excussa est … omnis summitas vestri regni* は *scosse ogni pendice Lo vostro regno* の構文を変えている。イタリア語では *Lo vostro regno* が能動態の *scosse* の後置された主語であり、*ogni pendice* がその目的語である。ラテン語では「斜面」に代えて「頂」を用い、*omnis summitas*（単数主格）を主語としている。*excussa est* は *excutio* の受動態直説法完了3人称単数で、その分詞は *summitas* に一致する。*Vestri regni* は今や揺り動かす動作の行為者ではなく、*summitas* に従属する単数属格で、「お前たちの王国の」の意である。
+- *excussa est … omnis summitas vestri regni* は *scosse ogni pendice Lo vostro regno* の構文を変えている。イタリア語では *Lo vostro regno* が能動態の *scosse* の後置された主語であり、*ogni pendice* がその目的語である。ラテン語では「斜面」に代えて「頂」を用い、*omnis summitas*（単数主格）を主語としている。*excussa est* は *excutio* の受動態直説法完了3人称単数で、その分詞は *summitas* に一致する。*Vestri regni* は今や揺り動かす動作の行為者ではなく、*summitas* に従属する単数属格で、「あなたがたの王国の」の意である。
 - *quod a se illum scombrat* は *che da sè lo sgombra* の構文を保っている。*quod* は中性単数主格の関係代名詞である。先行詞の *regni* は属格であるが、関係代名詞は *scombrat* の主語である。*a se* は再帰代名詞の奪格を用いて分離を表す。対格の目的語 *illum* はイタリア語の *lo* にならい、女性の *umbra* に一致するのではなく、男性形でその人物を指している。*scombrat*（*scombro* の能動態直説法現在3人称単数）はイタリア語の動詞そのものをラテン語化したものである。
 
 ## まとめ — ラテン語の語形に見るイタリア語の統語法

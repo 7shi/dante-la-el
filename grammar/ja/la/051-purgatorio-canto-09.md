@@ -223,7 +223,7 @@
 <!-- quote la-la 49 verse=ja/la-la -->
 
 - *Tu ammodo ad Purgatorium devenisti* は強調の *Tu* を保ち、*omai* に中世の副詞 *ammodo* を対応させている。ここでは「今や」の意である。*ad Purgatorium* は *ad* に到着点を表す対格を伴わせたもので、*al Purgatorio* と同じ位置にあるが、冠詞はない。
-- イタリア語の *sei … giuncto* では、複合時制を構成する二要素の間に副詞と到着点を表す語句を挟んでいる。ラテン語では動詞全体を末尾に置いている。すなわち *devenio* の能動態直説法完了2人称単数 *devenisti* で、「汝は到着した」の意である。
+- イタリア語の *sei … giuncto* では、複合時制を構成する二要素の間に副詞と到着点を表す語句を挟んでいる。ラテン語では動詞全体を末尾に置いている。すなわち *devenio* の能動態直説法完了2人称単数 *devenisti* で、「あなたは到着した」の意である。
 
 <!-- quote la-it 50 verse=ja/la-it -->
 

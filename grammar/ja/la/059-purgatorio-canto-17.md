@@ -8,8 +8,8 @@
 
 - *Recorderis, lector* は *Ricorditi, lector* の語順を保っている。*Recorderis* は形式受動態動詞 *recordor* の接続法現在2人称単数で、「思い出せ」という命令に用いられている。*ricorditi* の再帰の要素を表すのに、別に代名詞を必要としない。*lector* は単数呼格である。
 - *si unquam in alpibus* は *se mai nell’alpe* に従っている。*unquam* は「かつて」を意味する *umquam* の異綴りで、*in* は場所を表す奪格を取る。イタリア語の冠詞を伴う単数形は、*Alpes* の複数形 *alpibus* となっている。
-- *Te supervenit nebula* は *Ti colse nebbia* の目的語、動詞、主語という語順を保っている。*supervenio* に由来する *supervenit* は、「汝の上に来た」の意で対格 *te* を取る。綴りの上では直説法現在とも直説法完了とも取れるが、*colse* という形と、過去のある折のことを回想する文脈とから、完了3人称単数と考えられる。
-- *per quam videres* は *per la qual vedessi* に忠実に従っている。*quam* は *nebula* と一致して女性単数であるが、*per* の後に置かれるため対格となる。*videres* は *video* の能動態接続法未完了過去2人称単数で、霧がもたらす作用によってその性質を示す関係節に、イタリア語の接続法を保っている。すなわち、「それを通して汝が見ることができた」のは、後に述べるような仕方でしかなかったのである。
+- *Te supervenit nebula* は *Ti colse nebbia* の目的語、動詞、主語という語順を保っている。*supervenio* に由来する *supervenit* は、「あなたの上に来た」の意で対格 *te* を取る。綴りの上では直説法現在とも直説法完了とも取れるが、*colse* という形と、過去のある折のことを回想する文脈とから、完了3人称単数と考えられる。
+- *per quam videres* は *per la qual vedessi* に忠実に従っている。*quam* は *nebula* と一致して女性単数であるが、*per* の後に置かれるため対格となる。*videres* は *video* の能動態接続法未完了過去2人称単数で、霧がもたらす作用によってその性質を示す関係節に、イタリア語の接続法を保っている。すなわち、「それを通してあなたが見ることができた」のは、後に述べるような仕方でしかなかったのである。
 - *Non aliter, quam* は *non altrimenti, che* の比較表現を再現している。*per pellem talpa* において、*pellem* は *per* の後に置かれた *pellis* の単数対格である。*talpa* は主格で、省略された「見る」の主語であり、「皮」に従属する属格ではない。セッラヴァッレはイタリア語の *talpe* を種全体を代表する単数形に替えているが、動物名は末尾に保っている。
 
 <!-- quote la-it 4-6 verse=ja/la-it -->
@@ -301,7 +301,7 @@
 <!-- quote la-la 73 verse=ja/la-la -->
 
 - *O virtus mea* は *O virtù mia* の呼びかけをそのまま残している。*virtus* とそれに付く所有詞は女性単数呼格で、主格と同形である。ここでの *virtus* は「力」の意の *virtù* に対応する。
-- *quare sic* は *perchè sì*「なぜそのように」を再現している。再帰形 *ti dilegue* に対して、セッラヴァッレは立ち去ることを表す自動詞 *fugis*（*fugio* の能動態直説法現在2人称単数）「汝は逃げる」を選んでいる。*a me* は分離の奪格を用いて、力が誰のもとから去るのかを付け加えている。*me* は力そのものを指す *ti* を訳したものではない。
+- *quare sic* は *perchè sì*「なぜそのように」を再現している。再帰形 *ti dilegue* に対して、セッラヴァッレは立ち去ることを表す自動詞 *fugis*（*fugio* の能動態直説法現在2人称単数）「あなたは逃げる」を選んでいる。*a me* は分離の奪格を用いて、力が誰のもとから去るのかを付け加えている。*me* は力そのものを指す *ti* を訳したものではない。
 
 <!-- quote la-it 74-75 verse=ja/la-it -->
 
@@ -521,7 +521,7 @@
 
 <!-- quote la-la 130-132 verse=ja/la-la -->
 
-- *Si lentus amor … trahit* は *se lento amor … tira* と同じく、直説法現在を用いて、成否を未定とする条件を表している。*lentus* は *trahit*（*traho* に由来）の主語である男性単数主格の *amor* と一致する。*vi* を対格の *nos* に変えたことで、目的語は「汝らを」から「我々を」に変わるが、主節ではセッラヴァッレは再び2人称の *vos* を用いている。
+- *Si lentus amor … trahit* は *se lento amor … tira* と同じく、直説法現在を用いて、成否を未定とする条件を表している。*lentus* は *trahit*（*traho* に由来）の主語である男性単数主格の *amor* と一致する。*vi* を対格の *nos* に変えたことで、目的語は「あなたがたを」から「我々を」に変わるが、主節ではセッラヴァッレは再び2人称の *vos* を用いている。
 - *ad videndum illud … vel ad illud acquirendum* は、並列された2つの目的 *a lui veder … o a lui acquistar* を訳したものである。前者では語順が逆になり、後者では代名詞が動詞形の前に置かれたままである。これらの中性単数形には2通りの分析が可能である。*videndum* と *acquirendum* は、*ad* に続き *illud* を目的語とする動名詞の対格とも、*illud* と一致する動形容詞とも解しうる。ここではどちらの構文も目的を表す。
 - *ista cornix* は *martyrat* の主格の主語であり、*questa* に対応するのが指示詞 *ista* である。*cornix* は *cornice* の語形と女性という性に従ったもので、古典ラテン語の *cornix*「烏」の語義に従ったものではない。訳者がイタリア語の建築用語をラテン語化したものである。
 - *Post iustum penitere* は *dopo giusto pentir* に忠実に倣っている。*penitere*（*paenitere* の中世の綴り）は中性名詞として用いられた能動態不定詞現在で、これに伴う *iustum* は *post* が要求する対格である。*vos martyrat* は *ve … martira* を訳したもので、*martyrat* は *martyro* の能動態直説法現在3人称単数であり、対格の *vos* を取って他動詞として用いられている。*ne*「それについて」に相当する語は明示されていない。

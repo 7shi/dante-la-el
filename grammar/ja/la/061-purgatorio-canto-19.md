@@ -205,7 +205,7 @@
 
 <!-- quote la-la 52 verse=ja/la-la -->
 
-- *Quid habes* は、疑問代名詞の対格を *habes*（*habeo* の能動態直説法現在2人称単数）の目的語として *Che hai* を再現している。*quod … respicis* は説明を加える *che … guati*「お前が……を見るとは」に倣っている。*quod* は接続詞であって、*respicis*（*respicio* の能動態直説法現在2人称単数）の目的語ではない。
+- *Quid habes* は、疑問代名詞の対格を *habes*（*habeo* の能動態直説法現在2人称単数）の目的語として *Che hai* を再現している。*quod … respicis* は説明を加える *che … guati*「あなたが……を見るとは」に倣っている。*quod* は接続詞であって、*respicis*（*respicio* の能動態直説法現在2人称単数）の目的語ではない。
 - *solum* は「ただ」の意で副詞的に用いられ、*pur* に継続ではなく限定の意味を与えている。*versus terram* は *in ver la terra* を訳したもので、*versus* を古典ラテン語での通常の位置である名詞の後ではなく、対格 *terram* の前に置いている。
 
 <!-- quote la-it 53-54 verse=ja/la-it -->

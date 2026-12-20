@@ -262,7 +262,7 @@
 - *Bonus magister* は *buon Maestro* を主格のまま保つが、冠詞 *Lo* は落とす。セッラヴァッレは発言の途中に挿入された *mi disse* も省いており、発話を表す動詞を明示せず、主格だけで発言を導入する。
 - *Ad hoc ut non appareat* は *Acciò che non si paia* を訳すのに再び同じ目的構文を用いる。*appareat*（*appareo* の能動態接続法現在3人称単数）は再帰形でも受動態でもなく、「明らかになる」を意味する。その主語は *quod tu sis hic* という節である。不定詞付き対格も可能なところで、中世ラテン語では定形動詞をもつ *quod* 節を用いている。*sis*（*sum* の接続法現在2人称単数）は *sia* に従う。*tu* はそのまま残り、場所を表す *ci* は *hic* となって動詞の後に置かれる。
 - *infra te absconde* は *giù t’agguatta* の語順に従う。*infra* は「下の方へ」を意味する副詞として用いられ、*te* は *absconde*（*abscondo* の能動態命令法現在2人称単数）の目的語となる再帰代名詞の対格で、両語で「身を隠せ」となる。*Post unum scopulum* は *Dopp’ un scheggion* に当たる表現で、*post* に対格を伴う。*unum* はイタリア語の不定冠詞の役割を果たす。
-- *quia aliqua offensio te non habeat* は *ch’ alcun schermo t’haia* の逐語訳ではない。岩が身を守ってくれることを述べる関係節に代えて、「いかなる危害もお前を捉えないように」と、身を隠すことで得ようとする結果を述べる。*quia* は通常は理由を表すが、ここでは *habeat*（*habeo* の能動態接続法現在3人称単数）を伴って目的を表す。*aliqua offensio* が主格の主語、*te* が対格の目的語である。*alcun* には *aliqua* が対応するが、*schermo* は避けるべき危害を表す語に置き換えられ、否定が補われている。
+- *quia aliqua offensio te non habeat* は *ch’ alcun schermo t’haia* の逐語訳ではない。岩が身を守ってくれることを述べる関係節に代えて、「いかなる危害もあなたを捉えないように」と、身を隠すことで得ようとする結果を述べる。*quia* は通常は理由を表すが、ここでは *habeat*（*habeo* の能動態接続法現在3人称単数）を伴って目的を表す。*aliqua offensio* が主格の主語、*te* が対格の目的語である。*alcun* には *aliqua* が対応するが、*schermo* は避けるべき危害を表す語に置き換えられ、否定が補われている。
 
 <!-- quote la-it 61-62 verse=ja/la-it -->
 

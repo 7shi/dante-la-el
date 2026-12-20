@@ -343,7 +343,7 @@
 
 <!-- quote la-la 93 verse=ja/la-la -->
 
-- *Qui iudicatis terram* も引用文言をそのまま保っている。引用句の内部では、*qui* は男性複数主格で、呼びかけの相手である人々を指す。したがって *iudicatis*（*iudico* の能動態直説法現在）は2人称複数で、「裁く〔汝ら〕」の意である。*terram* はその目的語で単数対格である。
+- *Qui iudicatis terram* も引用文言をそのまま保っている。引用句の内部では、*qui* は男性複数主格で、呼びかけの相手である人々を指す。したがって *iudicatis*（*iudico* の能動態直説法現在）は2人称複数で、「裁く〔あなたがた〕」の意である。*terram* はその目的語で単数対格である。
 - *fuerunt ultima* は *fur sezai* に従っている。引用句の外では *fuerunt* はここでも3人称複数である。*ultima* は *ultimus* の中性複数主格で、*prima* に対応し、*qui* が表す人々ではなく、最後の語を指す。
 
 ## 94–108行 — Mから鷲の頭へ

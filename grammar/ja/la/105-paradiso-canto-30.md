@@ -527,7 +527,7 @@
 <!-- quote la-la 139-141 verse=ja/la-la -->
 
 - *Ceca cupiditas, que vos amaliat* は *la cieca cupidigia, che v’ammalia* の語順を再現している。*Ceca* と *que* はそれぞれ *caeca* と *quae* に相当し、いずれも女性単数主格である。形容詞の方は *cupiditas* を修飾し、関係代名詞の方は *amaliat* の主語を務める。*vos* はイタリア語の *v’* が複数対格であることを明示している。*amaliat* は *ammalia* をラテン語化した形で、*m* を1つとし、ラテン語の能動態現在3人称単数の語尾を付けている。
-- *Similes facit vos parvulo* は、強調のために冒頭に置かれた *simili* をその位置に保つ一方、複合過去 *facti v’à*「あなた方を……にした」を *facio* の能動態直説法現在3人称単数 *facit* に変えている。*vos* は目的語で、*similes* はその述語対格であり、これと一致して複数となる。*parvulo* は名詞化した *parvulus* の単数与格で、*al fantolino* にある前置詞を用いずに、*similes* に続いて比較の対象を示す。
+- *Similes facit vos parvulo* は、強調のために冒頭に置かれた *simili* をその位置に保つ一方、複合過去 *facti v’à*「あなたがたを……にした」を *facio* の能動態直説法現在3人称単数 *facit* に変えている。*vos* は目的語で、*similes* はその述語対格であり、これと一致して複数となる。*parvulo* は名詞化した *parvulus* の単数与格で、*al fantolino* にある前置詞を用いずに、*similes* に続いて比較の対象を示す。
 - *Qui moritur fame et expellit nutricem* は *che muor di fame e caccia via la balia* の並列された2つの現在形を保っている。*Qui* は *parvulo* を指すが、両動詞の主語であるため主格となる。*moritur* は形式受動態動詞 *morior* の直説法現在3人称単数で、意味は能動である。*fame* は原因の奪格で、*di fame* に代わる。*expellit*（*expello* に由来）は *via* が表す外への方向を接頭辞に含み、*nutrix* の単数対格 *nutricem* を目的語に取る。
 
 <!-- quote la-it 142-144 verse=ja/la-it -->

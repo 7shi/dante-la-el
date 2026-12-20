@@ -240,7 +240,7 @@
 <!-- quote la-la 54 verse=ja/la-la -->
 
 - *Non esset*（*sum* の接続法未完了過去3人称単数）は *si ... torqueret* に呼応する。現在の事実に反する仮定を表すのに、イタリア語では帰結節に条件法 *sarebbe* を用いるのに対し、ラテン語では条件節・帰結節ともに接続法未完了過去を用いる。主語は両言語とも後置されている。*ille timor* は *quella tema* の訳で、男性の *ille* が *timor* と一致する。
-- *vobis*（*vos* の複数与格）は *vi* を人称代名詞と解し、「お前たちには」の意に取っている。*ad pectus*（*ad* と単数対格）は、恐れが宿るであろう場所を *in* と奪格で表すのではなく、*al pecto*「胸に」に忠実に従っている。
+- *vobis*（*vos* の複数与格）は *vi* を人称代名詞と解し、「あなたがたには」の意に取っている。*ad pectus*（*ad* と単数対格）は、恐れが宿るであろう場所を *in* と奪格で表すのではなく、*al pecto*「胸に」に忠実に従っている。
 
 <!-- quote la-it 55-56 verse=ja/la-it -->
 
@@ -288,7 +288,7 @@
 - *Et ipse ad me* は *Et elli a me* の語順と省略を保っている。主格の代名詞 *ipse* が *elli* に当たり、*ad* と対格の *me* が話しかける相手を示す。どちらの本文にも発話を表す動詞は補われていない。
 - *Ex eo quod* は原因を表す *però che* の訳であり、逐語的には「……という事実から」である。*eo* は *ex* に続く *is* の中性単数奪格で、*quod* 節がその事実の内容を明示する。*tu refigis* は *tu rifichi* で明示された主語を保っている。*refigis*（*refigo* の能動態直説法現在2人称単数）はイタリア語の語形をよく映している。古典ラテン語の *refigere* は一般に「取り外す」を意味するが、セッラヴァッレはこれを「再び固定する」あるいは「固定したままにする」の意味で用いている。
 - *Mentem*（*mens* の単数対格）は *refigis* の目的語で、イタリア語の *la mente* と同じく次行に持ち越されているが、冠詞はない。副詞として用いられた *solum* は限定を表す *pur* の訳である。*ad res terrenas* は *alle cose terrene* に従って方向を表す前置詞を保ち、*terrenas* は女性複数対格で *res* と一致している。
-- *De vera luce tenebras acquiris* は *di vera luce tenebre dispichi* の起点・目的語・動詞という語順を保っている。*De* は奪格の *vera luce*（luce は *lux* に由来）を支配し、*tenebras* は複数名詞 *tenebrae* の対格である。*acquiris*（*acquiro* の能動態直説法現在2人称単数）は、*dispichi* が表す、何かを摘み取るという動作よりも、その結果を「お前は得る」と訳したものである。
+- *De vera luce tenebras acquiris* は *di vera luce tenebre dispichi* の起点・目的語・動詞という語順を保っている。*De* は奪格の *vera luce*（luce は *lux* に由来）を支配し、*tenebras* は複数名詞 *tenebrae* の対格である。*acquiris*（*acquiro* の能動態直説法現在2人称単数）は、*dispichi* が表す、何かを摘み取るという動作よりも、その結果を「あなたは得る」と訳したものである。
 
 <!-- quote la-it 67-69 verse=ja/la-it -->
 
@@ -338,7 +338,7 @@
 - *Et si mea ratio te non diffamat* は *E se* と *mia ragion* の語順を保つが、冠詞を落とし、目的語 *te* を否定語の前に置いている。*ratio* は単数主格で、*diffamat*（*diffamo* の能動態直説法現在3人称単数）の主語であり、*te* は対格である。条件を表す節の直説法現在に、帰結を表す節の直説法未来が続く。
 - *diffamat* はラテン語本来の語義を表すというよりも、*disfama* の音を再現している。イタリア語の *disfama* は *fame* に由来し、「飢えを癒す」を意味する。ラテン語の *diffamo* は *fames* ではなく *fama* に由来し、「……について噂を広める」、しばしば「……の名誉を傷つける」を意味する。セッラヴァッレはラテン語の動詞にイタリア語の動詞の意味をもたせている。
 - *Videbis Beatricem* は *Vedrai Beatrice* に倣っている。*videbis* は *video* の能動態直説法未来2人称単数で、*Beatricem* を対格の目的語とする。*et ipsa plene* は、*et ella* で主語が明示されていることも、*pienamente* が動詞の前に置かれていることもそのまま保っている。*ipsa*（*ipse* の女性単数主格）は人称代名詞として働き、*plene* は副詞である。
-- *Subtrahet a te* は *Ti torrà* の訳である。*subtrahet*（*subtraho* の能動態直説法未来3人称単数）は取り去ることを表し、イタリア語の接語に代えて *a* に奪格の *te* を伴わせることで、「お前から」という意味を明示している。*istam et quamcumque aliam bramam* は *questa e ciascun’altra brama* に忠実に倣い、全体を通じて女性単数対格を用い、名詞は末尾にのみ明示している。*quamcumque*（*quicumque* に由来）は *ciascun’* を「いかなる……をも」と訳したものであり、*bramam* はイタリア語の名詞にラテン語の第1変化の語尾を付けて取り入れたものである。
+- *Subtrahet a te* は *Ti torrà* の訳である。*subtrahet*（*subtraho* の能動態直説法未来3人称単数）は取り去ることを表し、イタリア語の接語に代えて *a* に奪格の *te* を伴わせることで、「あなたから」という意味を明示している。*istam et quamcumque aliam bramam* は *questa e ciascun’altra brama* に忠実に倣い、全体を通じて女性単数対格を用い、名詞は末尾にのみ明示している。*quamcumque*（*quicumque* に由来）は *ciascun’* を「いかなる……をも」と訳したものであり、*bramam* はイタリア語の名詞にラテン語の第1変化の語尾を付けて取り入れたものである。
 
 <!-- quote la-it 79-81 verse=ja/la-it -->
 
@@ -524,8 +524,8 @@
 
 <!-- quote la-la 120 verse=ja/la-la -->
 
-- *Dixit*（*dico* の能動態直説法完了3人称単数）は関係節を挟んで *dux meus* を受け、*disse* に対応する。*Quid habes* は慣用表現の点でも *che hai* に従っている。疑問代名詞 *quid* は *habes*（*habeo* の直説法現在2人称単数）の対格目的語で、逐語的には「何を持っているのか、お前は」の意である。
-- *quod non potes te sustinere* は、説明を表す *quod* で2つ目の *che* に応じている。この節は「お前が自分を支えられないとは」と、何が問いを発するきっかけとなったかを具体的に示す。*potes*（*possum* の直説法現在2人称単数）は能動態現在不定詞 *sustinere* を支配する。再帰代名詞の対格 *te* は、イタリア語では *puoi* に添えられているが、ラテン語ではそれ自体が目的語となる動詞の直前に置かれている。
+- *Dixit*（*dico* の能動態直説法完了3人称単数）は関係節を挟んで *dux meus* を受け、*disse* に対応する。*Quid habes* は慣用表現の点でも *che hai* に従っている。疑問代名詞 *quid* は *habes*（*habeo* の直説法現在2人称単数）の対格目的語で、逐語的には「何を持っているのか、あなたは」の意である。
+- *quod non potes te sustinere* は、説明を表す *quod* で2つ目の *che* に応じている。この節は「あなたが自分を支えられないとは」と、何が問いを発するきっかけとなったかを具体的に示す。*potes*（*possum* の直説法現在2人称単数）は能動態現在不定詞 *sustinere* を支配する。再帰代名詞の対格 *te* は、イタリア語では *puoi* に添えられているが、ラテン語ではそれ自体が目的語となる動詞の直前に置かれている。
 
 <!-- quote la-it 121-123 verse=ja/la-it -->
 
@@ -579,7 +579,7 @@
 <!-- quote la-la 136 verse=ja/la-la -->
 
 - *Sed interrogavi* は、*Ma domandai* が *domandai* を繰り返すのと同様に、*interrogavi* を繰り返している。*per darti* は定形動詞を用いた目的節 *ut darem* となる。*darem* は *do* の能動態接続法未完了過去1人称単数で、*interrogavi* に続いて過去時制の系列に従っている。
-- *vim*（*vis* の単数対格）は与えられるもので、*forza* に対応する。*pedi*（*pes* の単数与格）はその受け手で、*al piede* に対応する。*-ti* が指す人は、*pedi* と一致する所有詞 *tuo* によって表され、「お前の足に」となる。
+- *vim*（*vis* の単数対格）は与えられるもので、*forza* に対応する。*pedi*（*pes* の単数与格）はその受け手で、*al piede* に対応する。*-ti* が指す人は、*pedi* と一致する所有詞 *tuo* によって表され、「あなたの足に」となる。
 
 <!-- quote la-it 137-138 verse=ja/la-it -->
 

@@ -142,7 +142,7 @@
 
 <!-- quote la-la 37-39 verse=ja/la-la -->
 
-- *Hieronimus vobis scripsit* は *Hieronimo vi scripse* に従っている。*Hieronimus* は単数主格、*vobis* は宛先の人を表す複数与格、*scripsit* は *scribo* の能動態直説法完了3人称単数である。したがってラテン語訳は *vi* を「あなた方に」と、人を指すものと解している。
+- *Hieronimus vobis scripsit* は *Hieronimo vi scripse* に従っている。*Hieronimus* は単数主格、*vobis* は宛先の人を表す複数与格、*scripsit* は *scribo* の能動態直説法完了3人称単数である。したがってラテン語訳は *vi* を「あなたがたに」と、人を指すものと解している。
 - *longum tractum* は *lungo tracto* を対格の名詞句として *scripsit* の後に保っている。*longum* は、第4変化名詞 *tractus*「期間」の単数対格 *tractum* と一致する。*Seculorum* は *seculum*（古典ラテン語の *saeculum* の *ae* を *e* と綴ったもの）の複数属格で、*di secoli* に代わってその期間の長さを測る単位を示す。
 - *angelorum, creatorum* は *degl’angeli, creati* を忠実に再現している。*angelorum* は複数属格であり、*creo* の受動態完了分詞 *creatorum* は男性複数属格でこれと一致する。セッラヴァッレは「天使たちが創造されたこと」を定動詞を用いた節にせず、従属する名詞が緩やかに連なる形を保っている。
 - *Antequam* は *anzi che* の2語を1つの接続詞にまとめている。*alius mundus* は単数主格で主語をなし、*altro* に *alius* を当て、冠詞は用いていない。*esset factus* は *fusse facto* によく対応する。時を表す節で、*sum* の接続法未完了過去と *facio* の受動態完了分詞とが組み合わさって受動態接続法過去完了3人称単数をなし、*factus* は *mundus* と一致する。
@@ -159,7 +159,7 @@
 <!-- quote la-la 42 verse=ja/la-la -->
 
 - *Et tu* は *e tu* に明示された単数の主語を保っている。*de hoc* は *de* と *hic* の中性単数奪格とで *ne* を受け、「このことについて」の意である。*perpendes*（*perpendo*「よく考える、見分ける」の能動態直説法未来2人称単数）は未来形 *avedrai* に対応するが、*te n’avedrai* の再帰代名詞 *te* は用いていない。
-- *si bene respicis* は接続詞、副詞、現在時制のいずれにおいても *se ben agguati* に従っている。*respicis* は *respicio* の能動態直説法現在2人称単数で、ここでは目的語を明示せずに用いられ、「もしお前がよく見入るなら」の意である。
+- *si bene respicis* は接続詞、副詞、現在時制のいずれにおいても *se ben agguati* に従っている。*respicis* は *respicio* の能動態直説法現在2人称単数で、ここでは目的語を明示せずに用いられ、「もしあなたがよく見入るなら」の意である。
 
 <!-- quote la-it 43 verse=ja/la-it -->
 
@@ -210,7 +210,7 @@
 
 - *Principium casus* は *principio del cader* を訳したものである。イタリア語の名詞化された不定詞 *cader* は、第4変化名詞 *casus*「墜落」の単数属格 *casus* になっている。*sum* の直説法完了3人称単数 *fuit* は *fu* をそのまま移したものである。述語主格 *principium* が繋辞に先行し、主語 *maledictum superbire illius* がその後に続く。
 - *’l maladecto superbir* に対して、セッラヴァッレは不定詞の名詞的用法を保っている。*superbire* は *superbio*「高ぶる」の能動態現在不定詞である。このような不定詞は中性単数として扱われるため、*maledico* の受動態完了分詞を形容詞的に用いた *maledictum* がこの形を取る。*’l* に対応する冠詞はない。*ille* の単数属格 *illius* は *di colui* を訳したもので、不定詞が表す行為が誰のものであるかを示す。
-- *quem tu vidisti* は *che tu vedesti* で明示された *tu* をそのまま残している。*quem* は *illius* を指すが、*video* の能動態直説法完了2人称単数 *vidisti* の目的語として男性単数対格になっている。*constringo* の受動態完了分詞 *constrictum* は *quem* と一致する述語的対格である。「その者をお前は見た、縛りつけられた姿で」の意である。*constrecto* と同じく末尾に置かれている。
+- *quem tu vidisti* は *che tu vedesti* で明示された *tu* をそのまま残している。*quem* は *illius* を指すが、*video* の能動態直説法完了2人称単数 *vidisti* の目的語として男性単数対格になっている。*constringo* の受動態完了分詞 *constrictum* は *quem* と一致する述語的対格である。「その者をあなたは見た、縛りつけられた姿で」の意である。*constrecto* と同じく末尾に置かれている。
 - *Ab omnibus ponderibus mundi* は *da tutti e pesi del mondo* に忠実に従っている。*omnibus* は *ponderibus*（*pondus* の複数奪格）と一致し、*mundi* はこれに従属する単数属格である。*tutti e pesi* の *e* は冠詞で、ラテン語にはこれに単独で対応する語はない。ラテン語では前置詞を伴わない手段の奪格を用いても自然なところで、*da* に従って *Ab* と奪格を用い、重みを縛りつける作用の主体として示している。
 
 ## 58–69行 — 謙遜・恩寵・功績
@@ -238,7 +238,7 @@
 <!-- quote la-la 64-66 verse=ja/la-la -->
 
 - *Et nolo quod tu dubites* は *E non voglo che dubbi* に従っている。*nolo*（*nolo* の直説法現在1人称単数）はそれ自体に否定の意味を含む。*quod* は願望の内容を導き、節内には *tu* が明示され、*dubites*（*dubito* の能動態接続法現在2人称単数）が用いられている。*nolo* の後に不定詞付き対格を用いるのではなく、イタリア語の *che* に接続法を伴う構文に従って定形動詞を含む節を用いている。
-- *sed sis certus* は願望を導く接続詞を繰り返さずに、*ma sia certo* の対比を保っている。*sis*（*sum* の接続法現在2人称単数）は語尾によって人称を明示する。*certus* は男性単数主格の述語形容詞である。*nolo* との対比から肯定の願望が読み取れる。すなわち「むしろお前が確信を持つことを［私は望む］」の意である。
+- *sed sis certus* は願望を導く接続詞を繰り返さずに、*ma sia certo* の対比を保っている。*sis*（*sum* の接続法現在2人称単数）は語尾によって人称を明示する。*certus* は男性単数主格の述語形容詞である。*nolo* との対比から肯定の願望が読み取れる。すなわち「むしろあなたが確信を持つことを［私は望む］」の意である。
 - *Quod recipere gratiam est meritorium* は *certus* の内容を示すもので、*Che ricever la gratia è meritorio* に従って再び定形動詞を含む *quod* 節を用いているが、今度は直説法の *est* を用いている。この節内で *recipere*（*recipio* の能動態現在不定詞）は *gratiam* を対格の目的語に取る。不定詞句全体が *est* の主語であるため、述語形容詞 *meritorium* は中性単数となる。
 - *Secundum quod*「……の程度に応じて」は *Secondo che* の訳である。イタリア語の *l’affecto* と同じく、*affectus*（第4変化名詞 *affectus* の単数主格）が主語である。*ei*（*is, ea, id* の単数与格）は *gratia* を指し、*l’è aperto* の代名詞 *l’* に対応する。イタリア語で *è aperto*「開いている」とあるところに、ラテン語では *aperitur*（*aperio* の受動態直説法現在3人称単数）を用いており、「開かれる」、あるいは中動態の意味で「開く」の意である。
 
@@ -257,7 +257,7 @@
 
 <!-- quote la-la 70-72 verse=ja/la-la -->
 
-- *Sed, quia* は *Ma, perchè* をそのまま移したものである。*sed* は文全体を導き、*quia* は73行の *dicam* の理由を導く。*in terra* では場所を表す前置詞に単数奪格を伴わせ、*per vestras scholas* では *per* に複数対格を伴わせて、「お前たちの諸学派を通して」の意を表す。所有詞 *vestras* は *scholas* と一致し、冠詞 *le* に当たる語はない。
+- *Sed, quia* は *Ma, perchè* をそのまま移したものである。*sed* は文全体を導き、*quia* は73行の *dicam* の理由を導く。*in terra* では場所を表す前置詞に単数奪格を伴わせ、*per vestras scholas* では *per* に複数対格を伴わせて、「あなたがたの諸学派を通して」の意を表す。所有詞 *vestras* は *scholas* と一致し、冠詞 *le* に当たる語はない。
 - *Legitur*（*lego* の受動態直説法現在3人称単数）は *si legge* を非人称の受動態で訳したものである。最初の *quod* は読まれる内容を導く。セッラヴァッレは古典ラテン語の間接話法に用いられる不定詞付き対格を用いず、*si legge che* の定動詞を伴う節に倣っている。したがって *angelica natura* は単数主格で、*est* の主語である。
 - *Est talis, quod* は *È tal, che* に倣ったものである。*talis* は *natura* と一致する述語形容詞であり、2つ目の *quod* はその本性がどのような点でそのようなものであるかを具体的に示す。*ut* と接続法を用いる古典ラテン語の結果節に改めず、直説法を用いてイタリア語の構文を保っている。
 - *ipsa*（*ipse* の女性単数主格）は先の *angelica natura* を指し、イタリア語では暗黙のうちに了解される主語を補って明示している。*intelligit*、*recordatur*、*vult* はいずれも直説法現在3人称単数である。*intelligo* と *volo* は能動態であるのに対し、*recordor* は形式受動態動詞であり、*si ricorda* の *si* に当たる代名詞を別に必要としない。
@@ -469,7 +469,7 @@
 
 <!-- quote la-la 129 verse=ja/la-la -->
 
-- *Ita quod* は *sì che* の訳である。ここではこの節が「お前が短縮するように」と、命令によって意図される結果を示す。古典ラテン語ならば *ut* と接続法を用いるところで、*quod* を接続詞として用いる中世の語法はイタリア語の *che* に倣っている。
+- *Ita quod* は *sì che* の訳である。ここではこの節が「あなたが短縮するように」と、命令によって意図される結果を示す。古典ラテン語ならば *ut* と接続法を用いるところで、*quod* を接続詞として用いる中世の語法はイタリア語の *che* に倣っている。
 - *viam cum tempore abbrevies* は *la via col tempo si raccorci* の語順を保つが、構文は変えている。イタリア語では *la via* が *si raccorci* の主語であるのに対し、ラテン語では *viam* が *abbrevio* の能動態接続法現在2人称単数 *abbrevies* の対格の目的語となる。こうして *retorque* で命令を受ける者がここでも動作主となる。*cum tempore* は前置詞句をそのまま残しており、*tempore* は *tempus* の単数奪格である。
 
 <!-- quote la-it 130-132 verse=ja/la-it -->

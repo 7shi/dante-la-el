@@ -150,7 +150,7 @@
 <!-- quote la-la 35 verse=ja/la-la -->
 
 - *Sed tu qui es* は *Ma tu chi se’* の語順を保つ。ここでの *qui* は「誰」という疑問を表す。古典ラテン語なら通常は名詞的に *quis* を用いるところである。33行の *est* と異なり、*es* は *sum* の直説法現在2人称単数で、*tu* に一致する。
-- 2つ目の *qui* は *che* を訳した関係代名詞で、男性単数主格である。*es ita factus turpis* は *sì se’ facto bructo* に従うが、助動詞を副詞 *ita* の前に置く。*es … factus* は形の上では *facio* の受動態完了だが、意味の上では *fio* の完了で、「お前は～になった」の意である。分詞 *factus* も述語形容詞 *turpis* も単数主格で、*tu* を指す。
+- 2つ目の *qui* は *che* を訳した関係代名詞で、男性単数主格である。*es ita factus turpis* は *sì se’ facto bructo* に従うが、助動詞を副詞 *ita* の前に置く。*es … factus* は形の上では *facio* の受動態完了だが、意味の上では *fio* の完了で、「あなたは～になった」の意である。分詞 *factus* も述語形容詞 *turpis* も単数主格で、*tu* を指す。
 
 <!-- quote la-it 36 verse=ja/la-it -->
 
@@ -167,7 +167,7 @@
 
 - *Et ego ad eum* は *Ond’io a lui* の語順と省略を保つ。*ego* は話し手を主格で示し、*ad eum* は話しかける相手を示す。どちらの本文にも発言を表す動詞はない。*Et* は2つの発言をつなぐが、*onde* のように後の発言を前の発言の帰結として示す働きはない。
 - *Cum planctu et cum luctu* は *Con piangere e con lucto* と同じく前置詞を繰り返す。名詞として用いられた不定詞 *piangere* に、セッラヴァッレは名詞 *planctus*「嘆き」を用いる。*luctus* は *lucto* によく対応する。ラテン語の名詞はいずれも第4変化に属し、*cum* の後で単数奪格をとる。句全体は *remaneas* を修飾する。
-- *Spiritus maledicte* は *Spirito maladetto* の呼びかけを保つ。*spiritus* は単数呼格であり、*maledicte* はこれに一致する *maledictus* の呼格である。後者は *maledico* の分詞を形容詞として用いたものである。*remaneas*（*remaneo* の能動態接続法現在2人称単数）は独立して命令を表し、「お前は留まるがよい」の意である。ラテン語の動詞には *ti rimani* の *ti* に当たる代名詞は必要ない。
+- *Spiritus maledicte* は *Spirito maladetto* の呼びかけを保つ。*spiritus* は単数呼格であり、*maledicte* はこれに一致する *maledictus* の呼格である。後者は *maledico* の分詞を形容詞として用いたものである。*remaneas*（*remaneo* の能動態接続法現在2人称単数）は独立して命令を表し、「あなたは留まるがよい」の意である。ラテン語の動詞には *ti rimani* の *ti* に当たる代名詞は必要ない。
 
 <!-- quote la-it 39 verse=ja/la-it -->
 
@@ -251,7 +251,7 @@
 <!-- quote la-la 55-56 verse=ja/la-la -->
 
 - *Et ipse ad me* は *Et elli a me* に従い、ここでも発言を表す動詞を省く。主格の *ipse* が人称代名詞の役割を果たす。*Antequam* は *avanti che* と同じく、これから起こる出来事を示す時の節を導く。その主語 *prora*「船首」には、ここでは「岸辺」を意味するイタリア語 *proda* の別の解釈が現れている。セッラヴァッレはこの語を舟の一部と解しているのである。
-- *Permictat se a te videri* は *ti si lassi veder* の構造を明示した訳である。*Permictat* は *permittat*（*permitto* の能動態接続法現在3人称単数）の異綴りで、*mictendo* と同じく *-tt-* の代わりに *-ct-* を用いる。*antequam* に続く接続法は、その出来事がまだ予期される段階にあることを示す。再帰代名詞 *se* は *prora* を指し、*videri*（*video* の受動態現在不定詞）の対格の主語となる。*a te* は見る者をこの受動態の動作主として明示し、全体で「許す、自らが、お前に、見られることを」の意となる。
+- *Permictat se a te videri* は *ti si lassi veder* の構造を明示した訳である。*Permictat* は *permittat*（*permitto* の能動態接続法現在3人称単数）の異綴りで、*mictendo* と同じく *-tt-* の代わりに *-ct-* を用いる。*antequam* に続く接続法は、その出来事がまだ予期される段階にあることを示す。再帰代名詞 *se* は *prora* を指し、*videri*（*video* の受動態現在不定詞）の対格の主語となる。*a te* は見る者をこの受動態の動作主として明示し、全体で「許す、自らが、あなたに、見られることを」の意となる。
 - *tu eris satur* は *tu sarai satio* とよく対応する。代名詞は原文どおり明示され、*eris* は *sum* の直説法未来2人称単数、*satur*「満ち足りた」は男性単数主格の述語形容詞である。
 
 <!-- quote la-it 57 verse=ja/la-it -->
@@ -543,7 +543,7 @@
 <!-- quote la-la 121-123 verse=ja/la-la -->
 
 - *Et ad me dixit* は *Et a me disse* に従い、前置詞句を *dixit*（*dico* の能動態直説法完了3人称単数）の前に置く。*ad me* は話しかける相手を示すが、ラテン語ではここに与格だけを用いることもできる。
-- *Tu, quamquam ego irascar* は、強調のための *Tu* と *io* を保つ一方、*perch’* を譲歩の意味に取り、「お前は、たとえ私が怒っていても」とする。*irascar* は形式受動態動詞 *irascor* の接続法現在1人称単数で、形は受動態だが意味は能動態であるため、イタリア語の再帰代名詞 *m’* に当たる語を必要としない。*quamquam* の後に接続法を置く点は、事実と認めた上で譲歩するときに通常は直説法を用いる古典ラテン語と異なる。
+- *Tu, quamquam ego irascar* は、強調のための *Tu* と *io* を保つ一方、*perch’* を譲歩の意味に取り、「あなたは、たとえ私が怒っていても」とする。*irascar* は形式受動態動詞 *irascor* の接続法現在1人称単数で、形は受動態だが意味は能動態であるため、イタリア語の再帰代名詞 *m’* に当たる語を必要としない。*quamquam* の後に接続法を置く点は、事実と認めた上で譲歩するときに通常は直説法を用いる古典ラテン語と異なる。
 - *Ne paveas* は *Non sbigottir* を *ne* と *paveo* の能動態接続法現在2人称単数で訳し、イタリア語の否定の不定詞に代えて禁止を表す。*quod* は *ch’* と同じく理由を示すのであって、間接話法を導くのではない。*ego vincam pugnam* は明示された主語 *io* を保ち、*prova* を戦いと解する。*pugnam* は対格の目的語であり、*vincam* は接続法現在と同形だが、*vincerò* が示すとおり、ここでは *vinco* の能動態直説法未来1人称単数である。
 - *Quidquid* は中性単数で、*circumvolvatur* の主語となる主格である。セッラヴァッレは *Qual ch’* を、人を指す「誰が……しようとも」ではなく「何が……しようとも」の意に取る。*ad defensionem intus* は *a la defension dentro* に従い、*ad* と対格で目的を表す。*circumvolvatur*（*circumvolvo* の受動態接続法現在3人称単数）は再帰形 *s’aggiri* に対応し、受動態で「巡り動く」という中動態の意味を表す。接続法は不定かつ譲歩的なこの関係節にふさわしい。
 

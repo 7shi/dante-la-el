@@ -573,7 +573,7 @@
 <!-- quote la-la 140-141 verse=ja/la-la -->
 
 - *Et una vox* は *et una voce* に忠実に従っている。*vox* と一致する女性単数主格の *una* がイタリア語の不定冠詞の働きをしている。*intra per frondes* は *per entro le fronde* の2つの要素をともに再現しているが、その順序は逆である。*intra* は「内に」の意の副詞と解することができ、*per* は「葉」または「葉群」を意味する *frons, frondis* の複数対格 *frondes* を支配する。
-- *Clamavit*（*clamo* の能動態直説法完了3人称単数）は *gridò* の訳であり、同じく直接話法を導く。*De isto cibo* は *di questo cibo* を発話の冒頭に置いたままにし、*de* が奪格を支配する。*habebitis*（*habeo* の能動態直説法未来2人称複数）は *havrete* をそのまま生かしており、その対格目的語 *defectum*（*defectus* に由来）によって、セッラヴァッレが *caro* に与えた意味が明確になる。すなわち「あなた方はこの食物を大切に思うだろう」ではなく、「あなた方はこの食物の欠乏を経験するだろう」である。
+- *Clamavit*（*clamo* の能動態直説法完了3人称単数）は *gridò* の訳であり、同じく直接話法を導く。*De isto cibo* は *di questo cibo* を発話の冒頭に置いたままにし、*de* が奪格を支配する。*habebitis*（*habeo* の能動態直説法未来2人称複数）は *havrete* をそのまま生かしており、その対格目的語 *defectum*（*defectus* に由来）によって、セッラヴァッレが *caro* に与えた意味が明確になる。すなわち「あなたがたはこの食物を大切に思うだろう」ではなく、「あなたがたはこの食物の欠乏を経験するだろう」である。
 
 <!-- quote la-it 142-144 verse=ja/la-it -->
 
@@ -582,7 +582,7 @@
 - *Postea dixit* は *poi disse* に従っている。*postea* は副詞、*dixit* は *dico* の能動態直説法完了3人称単数である。発話中の *plus cogitabat Maria* は、主語を動詞の後に置く点も含めて、*più pensava Maria* の語順を保っている。*Plus* は副詞として用いられ、後続の *quam* と呼応する。*cogitabat* は *cogito* の能動態直説法未完了過去3人称単数である。
 - *unde* はイタリア語の *onde* を、単に場所を表す「どこから」の意ではなく、「どのように」または「いかなる手段で」の意で引き継いでいる。間接疑問 *unde nuptie essent honorabiles et integre* では、*essent*（*sum* の接続法未完了過去3人称複数）が、思考を表す過去時制の動詞に続く *fusser* に対応する。セッラヴァッレは主語 *nuptie* を動詞の前に移している。ラテン語の名詞 *nuptiae* は1つの婚礼を指す場合にも複数形である。*honorabiles* と *integre* はともに女性複数主格の述語形容詞である。*nuptie* と *integre* では *ae* が *e* と綴られている。
 - *Quam ad suum os* は *ch’alla sua bocha* に従っている。*quam* が比較の第2項を導き、*ad* と対格の組み合わせが、思考の向かう対象を示すイタリア語の *a* の働きを再現している。したがって、この比較では婚礼について述べる節と前置詞句とが対置されている。*suum* は中性の *os*（*os, oris* に由来）と一致するが、所有者として指すのは先行する *Maria* である。
-- *quod pro vobis nunc respondet* の *quod* は *os* を指す中性単数の関係代名詞であるが、*respondet*（*respondeo* の能動態直説法現在3人称単数）の主語であるため主格となる。*pro* と奪格の *vobis* の組み合わせは *per voi* に「あなた方に代わって」の意味を与えている。*nunc* に対応する語はイタリア語には明示されていない。
+- *quod pro vobis nunc respondet* の *quod* は *os* を指す中性単数の関係代名詞であるが、*respondet*（*respondeo* の能動態直説法現在3人称単数）の主語であるため主格となる。*pro* と奪格の *vobis* の組み合わせは *per voi* に「あなたがたに代わって」の意味を与えている。*nunc* に対応する語はイタリア語には明示されていない。
 
 <!-- quote la-it 145-146 verse=ja/la-it -->
 

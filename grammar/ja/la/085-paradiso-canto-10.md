@@ -82,8 +82,8 @@
 
 <!-- quote la-la 25 verse=ja/la-la -->
 
-- *Posui*（*pono* の能動態直説法完了1人称単数）は *messo … ò* を1語の動詞で訳している。読者の前に置かれたものが何であるかは、どちらの本文にも明示されていない。*t’ … innanzi* の構文を保つには、*te ante* を「汝の前に」と解し、*ante* がその支配する対格の後に置かれていると見なさなければならない。ラテン語の語順では、*te* を *posui* の目的語と読んで「われは汝を前に置いた」と解することもできる。
-- *ammodo*「今からは」は *omai* の訳である。セッラヴァッレは *per te ti ciba* における2人称代名詞の2通りの用法を保っている。*per te ipsum*「汝自身によって」には強意の *ipsum*（男性単数対格）が加わり、2つ目の *te* は *ciba*（*cibo*「養う」の能動態命令法現在2人称単数）の再帰目的語である。
+- *Posui*（*pono* の能動態直説法完了1人称単数）は *messo … ò* を1語の動詞で訳している。読者の前に置かれたものが何であるかは、どちらの本文にも明示されていない。*t’ … innanzi* の構文を保つには、*te ante* を「あなたの前に」と解し、*ante* がその支配する対格の後に置かれていると見なさなければならない。ラテン語の語順では、*te* を *posui* の目的語と読んで「私はあなたを前に置いた」と解することもできる。
+- *ammodo*「今からは」は *omai* の訳である。セッラヴァッレは *per te ti ciba* における2人称代名詞の2通りの用法を保っている。*per te ipsum*「あなた自身によって」には強意の *ipsum*（男性単数対格）が加わり、2つ目の *te* は *ciba*（*cibo*「養う」の能動態命令法現在2人称単数）の再帰目的語である。
 
 <!-- quote la-it 26-27 verse=ja/la-it -->
 
@@ -383,7 +383,7 @@
 
 <!-- quote la-la 115-117 verse=ja/la-la -->
 
-- *Prope vidi lumen illius cerei* は *Appresso vedi el lume di quel cero* の語順には従っているが、人称と時制は異なる。写本の *vedi*「汝は見る」が現在2人称であるのに対し、*vidi*「われは見た」は *video* の能動態直説法完了1人称単数である。ここでも *prope* は「近くにて」という場所の意味をもつ。*lumen* は中性単数対格の目的語である。*illius cerei* は *di quel cero* を属格で訳したもので、*illius*（*ille* の変化形）が *cerei*（*cereus*「蝋燭」の変化形）を修飾している。
+- *Prope vidi lumen illius cerei* は *Appresso vedi el lume di quel cero* の語順には従っているが、人称と時制は異なる。写本の *vedi*「あなたは見る」が現在2人称であるのに対し、*vidi*「われは見た」は *video* の能動態直説法完了1人称単数である。ここでも *prope* は「近くにて」という場所の意味をもつ。*lumen* は中性単数対格の目的語である。*illius cerei* は *di quel cero* を属格で訳したもので、*illius*（*ille* の変化形）が *cerei*（*cereus*「蝋燭」の変化形）を修飾している。
 - イタリア語の *che* が性を示さないのに対し、ラテン語の中性単数主格 *quod* は男性の *cereus* ではなく *lumen* を受けている。これは *vide* に対応する *vidit*（*video* の能動態直説法完了3人称単数）の主語である。*inferius in carne* は *giù in carne* に忠実に従っている。*inferius* は副詞的に用いられ、*in* は *caro* の単数奪格を取る。*magis intrinsece* は *magis* で副詞 *intrinsece* を修飾し、*più adentro* の2語からなる比較表現を保っている。
 - *Angelicam naturam et ministerium* は冠詞を伴わずに *l’angelica natura e ’l ministero* の語順を保っている。両名詞とも *vidit* の対格目的語である。*angelicam* は *naturam* と女性単数で一致するのに対し、*ministerium* は中性単数で、修飾語は明示されていない。
 

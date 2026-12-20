@@ -81,7 +81,7 @@
 - *Secundum* は対格を支配し、*Secondo* をそのまま訳したものである。*mio infallibile avviso* に対し、セッラヴァッレは *meum ineffabile videre* とする。能動態現在不定詞 *videre* は「見ること」を意味する中性名詞として扱われ、対格の *meum* と *ineffabile* がこれに一致する。形容詞の意味は「誤りのない」ではなく「言い表し難い」であり、表される性質も、その性質を帯びるものを指す名詞も、写本のイタリア語とは異なる。
 - *Sicut* は疑問を表す *Come* に異例なほど忠実に従っている。通常は「ちょうど……のように」と比較を表すが、ここでは間接疑問で「いかにして」の働きをする。*iusta vindicta iuste* は語順を保つとともに、*vendetta* を修飾する形容詞 *giusta* と、罰する行為を修飾する副詞 *giustamente* との区別も保っている。*iusta vindicta* は女性単数主格で、*punita sit* の主語である。
 - *Punita sit* は *punio* の受動態接続法完了3人称単数で、女性単数の完了分詞と *sum* の接続法現在からなる。ラテン語は *fusse punita* の受動態と接続法を保っているが、助動詞を接続法未完了過去とする形ではなく、完了形を用いている。
-- *tibi est in cogitatione immissum* は *t’hai ’n pensier miso* の構文を改めたものである。セッラヴァッレはイタリア語の2人称の構文に代えて、いわば「それが君のために思いの中に入れられた」と記している。*tibi* は与格、*in cogitatione* は *in* と奪格の組み合わせで、*est … immissum* は *immitto* の受動態直説法完了3人称単数である。中性単数の *immissum* は先行する疑問全体を受けており、*vindicta* と一致するのではない。
+- *tibi est in cogitatione immissum* は *t’hai ’n pensier miso* の構文を改めたものである。セッラヴァッレはイタリア語の2人称の構文に代えて、いわば「それがあなたのために思いの中に入れられた」と記している。*tibi* は与格、*in cogitatione* は *in* と奪格の組み合わせで、*est … immissum* は *immitto* の受動態直説法完了3人称単数である。中性単数の *immissum* は先行する疑問全体を受けており、*vindicta* と一致するのではない。
 
 <!-- quote la-it 22 verse=ja/la-it -->
 
@@ -243,7 +243,7 @@
 
 - *Vere* は *Veramente* を副詞として訳したものであり、*quia* は理由を表す接続詞 *però ch’* 全体を訳したものである。理由を表す節は、*dirò* に先立つのと同じく、主節の動詞 *dicam* に先立つ。*ad istud signum* は *a questo segno* の文中の位置とそれが示す方向を保っており、*ad* は対格を支配する。
 - *Multum respicitur et parum discernitur* は *Molto si mira, e poco si discerne* の対句の均衡と語順を保っている。*Multum* と *parum* は副詞として働く。*respicitur* と *discernitur* はそれぞれ *respicio* と *discerno* の受動態直説法現在3人称単数で、イタリア語の *si* を用いた2つの構文に対応して非人称的に用いられている。*respicitur* は *si mira* を、的を狙うというよりも的の方を眺めるという意味に解したものである。
-- *Dicam*（*dico* の能動態直説法未来1人称単数）は *dirò* に対応する。与格 *tibi*「汝に」は、イタリア語の動詞には明示されていない語りかける相手を補っている。*quare* は *perchè* に対応し、間接疑問を導く。*talis modus* はその主格の主語であり、*magis ... dignus* は形容詞の比較級ではなく、副詞と形容詞の原級とで *più degno* を再現している。*fuit*（*sum* の直説法完了3人称単数）は、古典ラテン語ならば間接疑問で通常は接続法を用いるところで、*fu* の法と時制に従っている。
+- *Dicam*（*dico* の能動態直説法未来1人称単数）は *dirò* に対応する。与格 *tibi*「あなたに」は、イタリア語の動詞には明示されていない語りかける相手を補っている。*quare* は *perchè* に対応し、間接疑問を導く。*talis modus* はその主格の主語であり、*magis ... dignus* は形容詞の比較級ではなく、副詞と形容詞の原級とで *più degno* を再現している。*fuit*（*sum* の直説法完了3人称単数）は、古典ラテン語ならば間接疑問で通常は接続法を用いるところで、*fu* の法と時制に従っている。
 
 <!-- quote la-it 64-66 verse=ja/la-it -->
 
@@ -484,7 +484,7 @@
 <!-- quote la-la 128-129 verse=ja/la-la -->
 
 - *Ergo* は *Perchè* を原因ではなく推論を表す「それゆえ」の意味に取っている。*si dictum tuum fuit verum* は *se … è stato vero* を直説法による条件節のまま保っている。*fuit* は *sum* の直説法完了3人称単数で、*verum* は中性単数主格の述語形容詞である。
-- *dictum tuum*「汝の言葉」は、名詞化した分詞 *dictum*（*dico* に由来）の中性単数主格に所有形容詞を添えたものである。これは関係代名詞を用いた構文 *ciò ch’ò decto* に代わるもので、人称も変わっている。写本では「我が語ったこと」であって、*tu* の発言とされているのではない。
+- *dictum tuum*「あなたの言葉」は、名詞化した分詞 *dictum*（*dico* に由来）の中性単数主格に所有形容詞を添えたものである。これは関係代名詞を用いた構文 *ciò ch’ò decto* に代わるもので、人称も変わっている。写本では「我が語ったこと」であって、*tu* の発言とされているのではない。
 - *Esse secure deberent a corruptione* は *Esser*（*esse*、*sum* の現在不定詞）を冒頭に保ちつつ、*secure* をその直後に移している。*secure* は *securus* の女性複数主格 *securae* に当たり、*iste res* の述語をなすもので、*deberent* を修飾する副詞ではない。*deberent*（*debeo* の能動態接続法未完了過去3人称複数）は *esse* を支配し、条件法 *dovrien* に対応して、帰結に可能の意味を与えている。動詞と形容詞の間ではなく末尾に置かれた *a corruptione* は、*a* に分離の奪格を伴わせたもので、*da corruption* に対応する。
 
 <!-- quote la-it 130-132 verse=ja/la-it -->

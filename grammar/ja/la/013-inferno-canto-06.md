@@ -172,7 +172,7 @@
 
 <!-- quote la-la 40-41 verse=ja/la-la -->
 
-- *O tu, qui es … tractus* は *O tu, che se’ … tracto* に倣い、助動詞と分詞の間に *per istum Infernum* を挟む点も原文と同じである。*qui* は男性単数主格だが、先行詞は話し相手を指す *tu* なので、動詞は2人称の *es* となる。*tractus* は *traho* の受動態完了分詞で、*tu* と一致する。*es … tractus* は形式上は「汝は引かれてきた」という受動態完了だが、話し相手の現在の状態をも表しうる。*istum* は *quest’* を指示詞で訳したもので、*per* に続く対格の *Infernum* と一致する。
+- *O tu, qui es … tractus* は *O tu, che se’ … tracto* に倣い、助動詞と分詞の間に *per istum Infernum* を挟む点も原文と同じである。*qui* は男性単数主格だが、先行詞は話し相手を指す *tu* なので、動詞は2人称の *es* となる。*tractus* は *traho* の受動態完了分詞で、*tu* と一致する。*es … tractus* は形式上は「あなたは引かれてきた」という受動態完了だが、話し相手の現在の状態をも表しうる。*istum* は *quest’* を指示詞で訳したもので、*per* に続く対格の *Infernum* と一致する。
 - *Michi dixit* は *Mi disse* の語順を保つ。*michi* は言葉の受け手を示す与格 *mihi* の中世の綴りであり、*dixit* は *dico* の能動態直説法完了3人称単数である。*recognosce* は *recognosco* の能動態命令法現在単数であり、イタリア語の *riconoscemi* では *-mi* が動詞に付くのに対し、ラテン語では目的語 *me* を分けて書く。*si scis* は *se sai* のほぼ逐語訳である。*scis*（*scio* の能動態直説法現在2人称単数）では、何の仕方を知っているのかは明示されない。
 
 <!-- quote la-it 42 verse=ja/la-it -->

@@ -31,8 +31,8 @@
 
 <!-- quote la-la 8-9 verse=ja/la-la -->
 
-- *Siste te* は *Sostati* を、*sisto* の能動態命令法現在2人称単数と、その再帰の目的語 *te* とに分けて訳したもので、「止めよ、お前自身を」の意である。*tu qui* は *tu, ch’* の強意の代名詞と関係代名詞を保つ。*qui* は男性単数主格で、*appares* の主語である。
-- *in habitu* は *all’abito* を *in* と *habitus* の単数奪格で訳し、「服装の点で」の意である。*nobis* は判断する者を表す与格で、*ne sembri* の *ne* が持つ「私たちには」という意味を明示する。*appares* は *appareo* の能動態直説法現在2人称単数で、「お前は～に見える」という人称構文を保つ。
+- *Siste te* は *Sostati* を、*sisto* の能動態命令法現在2人称単数と、その再帰の目的語 *te* とに分けて訳したもので、「止めよ、あなた自身を」の意である。*tu qui* は *tu, ch’* の強意の代名詞と関係代名詞を保つ。*qui* は男性単数主格で、*appares* の主語である。
+- *in habitu* は *all’abito* を *in* と *habitus* の単数奪格で訳し、「服装の点で」の意である。*nobis* は判断する者を表す与格で、*ne sembri* の *ne* が持つ「私たちには」という意味を明示する。*appares* は *appareo* の能動態直説法現在2人称単数で、「あなたは～に見える」という人称構文を保つ。
 - *Esse aliquis* は *Esser alcun* に従う。*esse* は *sum* の現在不定詞で、*appares* の意味を補う。*aliquis* が対格ではなく述語主格であるのは、そう見える当人が *esse* の暗黙の主語でもあるためである。*de nostra terra prava* は *di nostra terra prava* を忠実に再現し、*de* は出自を表す奪格を支配し、2つの形容詞はともに *terra* と一致する。
 
 <!-- quote la-it 10-11 verse=ja/la-it -->
@@ -75,7 +75,7 @@
 - *quem sagiptat natura loci* は、イタリア語の *che saecta la natura del loco* では形の上で区別されない *che* の格を明らかにする。*quem* は *ignis* と一致するため男性単数だが、格は *sagiptat* の目的語なので対格である。主語はイタリア語と同じく後置された *natura*（単数主格）で、*loci*（*locus* の単数属格）がこれを修飾する。*sagiptat* は *sagittat*（*sagitto* の能動態直説法現在3人称単数）「射る」の非標準的な綴りである。
 - *ignis quem sagiptat / Natura loci* の *quem* は対格である。火が目的語、*natura loci* が主語であり、「その場所の性質が射る火」の意となる。イタリア語の *che* も同じように読める。両方の英訳は原文の行の順序を保っている。
 - *Quod convenientior esset … festinantia* は *Che meglo stesse … la frecta* に当たる。*dicerem* の後では、古典ラテン語の間接話法で陳述を表すのに通例用いる不定詞付き対格ではなく、イタリア語の *che* にならって、*quod* が発言内容を表す定動詞を伴う節を導く。*esset* はここでも接続法未完了過去で、仮定の帰結を表す *dicerem* に従属する節に置かれている。
-- *stesse* とともに用いられた副詞 *meglo* は、*esset* とともに用いる述語形容詞 *convenientior*「よりふさわしい」に変わる。この *conveniens* の比較級は、後置された抽象名詞 *festinantia*「急ぎ」と一致して、ここでは女性単数主格である。*tibi* と *eis* は「お前にとって」と「彼らにとって」を表す並行した与格で、*quam* が両者を比較する。いずれも前置詞を用いず、それぞれ *a te* と *a lor* に代わる。
+- *stesse* とともに用いられた副詞 *meglo* は、*esset* とともに用いる述語形容詞 *convenientior*「よりふさわしい」に変わる。この *conveniens* の比較級は、後置された抽象名詞 *festinantia*「急ぎ」と一致して、ここでは女性単数主格である。*tibi* と *eis* は「あなたにとって」と「彼らにとって」を表す並行した与格で、*quam* が両者を比較する。いずれも前置詞を用いず、それぞれ *a te* と *a lor* に代わる。
 
 <!-- quote la-it 19-20 verse=ja/la-it -->
 
@@ -134,7 +134,7 @@
 - *Iste* は *Questi* の訳である。この指示詞は男性・単数・主格で単独で「この者」を表し、それに対応する動詞 *fuit* は36行で初めて現れる。間に挟まる関係節では、*vestigia cuius* は *l’orma di cui* の語順に従うが、1つの足跡が複数形の *vestigia*（*vestigium* の中性・複数・対格）に変わる。*cuius* は関係代名詞の所有の属格であり、足跡は *iste* が指す人物のものである。
 - *tu me scalpitare vides* は *pestar me vedi* の構文を保つが、語順を変えている。イタリア語では明示されない *tu* が *vides*（*video* の直説法・現在・能動態・2人称単数）の主語であり、*me* は *scalpitare*（「踏む、踏みつける」を意味する *scalpito* の現在・能動態の不定詞）の対格の主語である。*vestigia* はこの不定詞の直接目的語である。
 - *Quamquam* は2語からなる譲歩の接続詞 *tutto che* の訳である。*vadat*（*vado* の接続法・現在・能動態・3人称単数）は、法も節末に置かれる点も *vada* に従う。古典ラテン語の *quamquam* は、譲歩の内容を事実として述べる場合には直説法をとるのがより一般的である。*nudus* と *depillatus* はいずれも述語として用いられた主格で、*vadat* の主語と一致する。後者は *depilo* の完了・受動態の分詞であり、通常の *depilatus* とは異なり *l* を重ねて綴る。
-- *Fuit*（*sum* の直説法・完了・3人称単数）は先の *iste* を主語として受け、*fu* を訳す。ラテン語では *di grado maggior* に代えて性質の属格 *gradus maioris* を用いる。*gradus* は第4変化名詞 *gradus* の単数・属格であり、*maioris* はこれに一致する比較級 *maior* の属格である。*quam tu credas* は、イタリア語の虚辞の *non* を用いずに *che tu non credi* を訳す。*quam* が比較を導き、*credas*（*credo* の接続法・現在・能動態・2人称単数）は、*credi* のように直説法を用いず、「お前が思うであろうよりも」と相手の見積もりを仮定的に示す。
+- *Fuit*（*sum* の直説法・完了・3人称単数）は先の *iste* を主語として受け、*fu* を訳す。ラテン語では *di grado maggior* に代えて性質の属格 *gradus maioris* を用いる。*gradus* は第4変化名詞 *gradus* の単数・属格であり、*maioris* はこれに一致する比較級 *maior* の属格である。*quam tu credas* は、イタリア語の虚辞の *non* を用いずに *che tu non credi* を訳す。*quam* が比較を導き、*credas*（*credo* の接続法・現在・能動態・2人称単数）は、*credi* のように直説法を用いず、「あなたが思うであろうよりも」と相手の見積もりを仮定的に示す。
 
 <!-- quote la-it 37 verse=ja/la-it -->
 
@@ -303,7 +303,7 @@
 
 - *Si aliis vicibus ita parum tibi costat* は *Se l’altre volte sì poco ti costa* に従う。時を表す句は複数奪格の *aliis vicibus*「ほかの機会に」となる。*ita* は副詞 *parum* を修飾し、*tibi* は、わずかな負担を負う人を示す与格である。*costat* は *constat*（*consto*「費用がかかる」の直説法現在3人称単数）の中世の形で、イタリア語の *costa* に近い。
 - *Responderunt omnes* は *Risposer tutti* と同じく挿入句であり、その語順も保つ。*responderunt* は *respondeo* の能動態直説法完了3人称複数で、複数主格の *omnes* が主語である。挿入句の後で、*satisfacere alteri* が *costat* の主語となる。こうして *satisfacio* の能動態現在不定詞は、冠詞を伴わずに、イタリア語の冠詞付き不定詞 *el satisfar* と同じ働きをする。*alteri* は *alter* の単数与格で、*altrui* を *satisfacere* が支配する格で表している。
-- *Felicem te* は *Felice te* を感嘆の対格にしたもので、*felicem* は *te* に一致する。写本に *che sì parli* とあるところで、ラテン語は *si sic loqueris*「もしお前がそのように語るならば」と、さらに条件を加える。*si* が *che* に代わり、*sic* はアクセント記号の付いた *sì* に対応する。*loqueris* は形式受動態動詞 *loquor* の直説法現在2人称単数で、形は受動態だが意味は能動態である。*ad placitum tuum* は *a tua posta* に従い、*ad* と対格の *placitum*「好み、選択」を用いる。所有詞は名詞の後に置かれる。
+- *Felicem te* は *Felice te* を感嘆の対格にしたもので、*felicem* は *te* に一致する。写本に *che sì parli* とあるところで、ラテン語は *si sic loqueris*「もしあなたがそのように語るならば」と、さらに条件を加える。*si* が *che* に代わり、*sic* はアクセント記号の付いた *sì* に対応する。*loqueris* は形式受動態動詞 *loquor* の直説法現在2人称単数で、形は受動態だが意味は能動態である。*ad placitum tuum* は *a tua posta* に従い、*ad* と対格の *placitum*「好み、選択」を用いる。所有詞は名詞の後に置かれる。
 
 ## 82–93行 — 記憶にとどめてほしいとの願い、すばやい立ち去り、水の音
 
@@ -319,7 +319,7 @@
 
 <!-- quote la-la 84-85 verse=ja/la-la -->
 
-- *Quando te delectabit dicere* は *Quando ti gioverà dicer* の語順に従う。*delectabit*（*delecto* の能動態直説法未来3人称単数）は時を表す節の直説法未来を保つが、喜びを感じる人を表すのに、*gioverà* が与格 *ti* を取るのに対し、対格 *te* を取る。能動態現在の不定詞 *dicere* が主語として働き、「言うことが……お前を喜ばせるだろう」となる。
+- *Quando te delectabit dicere* は *Quando ti gioverà dicer* の語順に従う。*delectabit*（*delecto* の能動態直説法未来3人称単数）は時を表す節の直説法未来を保つが、喜びを感じる人を表すのに、*gioverà* が与格 *ti* を取るのに対し、対格 *te* を取る。能動態現在の不定詞 *dicere* が主語として働き、「言うことが……あなたを喜ばせるだろう」となる。
 - *Ego fui* は *Io fui* を直接話法のまま保つ。*fui*（*sum* の直説法完了1人称単数）だけですでに人称が示されているが、主語となる主格の代名詞も明示されている。
 - *Facias ut … loquaris* は *Fa’che … favelle* に当たる。イタリア語の命令法は、命令を表す接続法 *facias*（*facio* の能動態接続法現在2人称単数）となる。*ut* は聞き手が何をするよう求められているかを示す節を導く。その動詞 *loquaris* は形式受動態動詞 *loquor* の接続法現在2人称単数で、形は受動態だが意味は能動である。
 - *de nobis ad gentes* では、*di noi a le genti* と同じく、2つの前置詞句がともに動詞の前に置かれる。*de* と奪格 *nobis* は話題を、*ad* と複数対格 *gentes*（*gens* の変化形）は語りかける相手を示す。*le* に当たる語はラテン語にはない。
@@ -503,7 +503,7 @@
 <!-- quote la-la 123 verse=ja/la-la -->
 
 - *Cito* は *Tosto* の反復に対応する。非人称の *oportet*（能動態直説法現在3人称単数）は非人称の *convien* を訳しており、後続する *quod* は接続詞で、122行の関係代名詞とは異なる。ラテン語では不定詞付き対格も用いうるが、ここでは *oportet quod* に接続法の定形動詞を続け、*convien ch’* の構文に忠実に従っている。
-- *tuo visui*（*visus* の単数与格と、それに一致する所有詞）は、*al tuo viso* を「お前の視界に」と与格で訳している。*discooperiatur*（*discooperio* の受動態接続法現在3人称単数）は、セッラヴァッレによる *discopra* の解釈を明示している。主語は待たれているものであり、それが何か別のものを明らかにするのではなく、それ自体が明らかにされるのである。
+- *tuo visui*（*visus* の単数与格と、それに一致する所有詞）は、*al tuo viso* を「あなたの視界に」と与格で訳している。*discooperiatur*（*discooperio* の受動態接続法現在3人称単数）は、セッラヴァッレによる *discopra* の解釈を明示している。主語は待たれているものであり、それが何か別のものを明らかにするのではなく、それ自体が明らかにされるのである。
 
 <!-- quote la-it 124-126 verse=ja/la-it -->
 

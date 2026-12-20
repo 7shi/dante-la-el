@@ -121,7 +121,7 @@
 <!-- quote la-la 27 verse=ja/la-la -->
 
 - *Michi dixit* で結果節が完結する。23行と同じく、*ita quod* は直説法をとる。*dixit*（*dico* の能動態直説法完了3人称単数）は *disse* に対応する。*michi* は *mihi* の中世の綴りで、*mi* に対応し、言葉の受け手を与格で示す。
-- *Adhuc es tu de aliis insipientibus?* は *Ancor se’tu degl’altri sciochi?* に従い、副詞を保つとともに、*es*（*sum* の直説法現在2人称単数）の後に *tu* を明示する。この疑問文には疑問の小辞がない。複数奪格を伴う *de* はイタリア語の *degl’* に従い、「おまえは、ほかの愚か者たちの仲間なのか」のように所属を表す。ラテン語には *unus* はない。*insipientibus* は形容詞 *insipiens* を名詞として用いたもので、*aliis* がこれに一致する。
+- *Adhuc es tu de aliis insipientibus?* は *Ancor se’tu degl’altri sciochi?* に従い、副詞を保つとともに、*es*（*sum* の直説法現在2人称単数）の後に *tu* を明示する。この疑問文には疑問の小辞がない。複数奪格を伴う *de* はイタリア語の *degl’* に従い、「あなたは、ほかの愚か者たちの仲間なのか」のように所属を表す。ラテン語には *unus* はない。*insipientibus* は形容詞 *insipiens* を名詞として用いたもので、*aliis* がこれに一致する。
 
 <!-- quote la-it 28 verse=ja/la-it -->
 
@@ -154,7 +154,7 @@
 
 - 最初の *perchè* は文をつなぐ *quare*「それゆえ」となり、大地が開いた結果を導く。2つ目は疑問の *quare*「なぜか」となる。*clamabant* は *clamo* の能動態直説法未完了過去3人称複数で、*gridavan* に対応する。その主語 *omnes* は複数主格で、*tutti* と同じく動詞の後に置かれる。
 - *Quo ruis* は *Dove rui* に忠実に従う。疑問副詞 *quo* は「どこへ」と方向を問い、*ruis* は *ruo* の能動態直説法現在2人称単数である。*Amphyrae* は人名 *Amphiaraus* の一形態で、直接の呼びかけに用いられているため、機能上は呼格である。その綴りはイタリア語の *Amphyarao* とは異なる。
-- *dimictis* は *lassi*「お前は捨てる」を訳す。これは *dimitto* の能動態直説法現在2人称単数 *dimittis* の非古典的な綴りで、*-tt-* の代わりに *-ct-* を用いる。その単数対格の目的語 *guerram* には、*bellum* ではなく、ロマンス語の *guerra* がラテン語の第1変化名詞として取り入れられている。
+- *dimictis* は *lassi*「あなたは捨てる」を訳す。これは *dimitto* の能動態直説法現在2人称単数 *dimittis* の非古典的な綴りで、*-tt-* の代わりに *-ct-* を用いる。その単数対格の目的語 *guerram* には、*bellum* ではなく、ロマンス語の *guerra* がラテン語の第1変化名詞として取り入れられている。
 
 <!-- quote la-it 35-36 verse=ja/la-it -->
 

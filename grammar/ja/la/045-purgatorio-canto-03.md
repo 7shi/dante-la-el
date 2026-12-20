@@ -396,7 +396,7 @@
 - *Quod* は *Che* の訳で、*credatis* の後に不定詞付き対格ではなく、定形動詞を含む内容節を導く。その節の中で、*non sine virtute* は *non senza virtù* の位置も二重否定も保っている。*non* が否定するのは前置詞句であって *querit* ではなく、*sine* は *virtute*（*virtus* の単数奪格）を支配する。
 - *que a celo veniat* は接続法の使用も含めて *che dal ciel vegna* に従っている。*que* は *quae*（女性単数主格）の中世ラテン語形である。先行詞は *virtute* だが、関係代名詞は *veniat*（*venio* の能動態接続法現在3人称単数）の主語であり、関係節はその力を天から来るものとして特徴づけている。*a celo* は出所を表す。*celo* は *caelum* の単数奪格で、ここでも *ae* の代わりに *e* を用いている。
 - *Querit*（*quaerit* の中世ラテン語形、*quaero* の能動態直説法現在3人称単数）は *quod* 節の動詞である。セッラヴァッレは *cerchi* を3人称と解しているが、イタリア語が *credete* の後に接続法を用いるところで、直説法を用いて事実を述べている。補語となる能動態現在不定詞 *superare* は、前置詞を用いずに *di soperchiar* を訳したものである。
-- *vestram parietem* は指示詞を所有詞に置き換え、*questa parete* を「汝らの壁」と訳したものである。*parietem* は *paries* の単数対格で、*superare* の目的語である。女性対格 *vestram* を用いて、この名詞をイタリア語の *parete* と同じく女性として扱っている。古典ラテン語の *paries* は男性であり、*vestrum* を伴うはずである。
+- *vestram parietem* は指示詞を所有詞に置き換え、*questa parete* を「あなたがたの壁」と訳したものである。*parietem* は *paries* の単数対格で、*superare* の目的語である。女性対格 *vestram* を用いて、この名詞をイタリア語の *parete* と同じく女性として扱っている。古典ラテン語の *paries* は男性であり、*vestrum* を伴うはずである。
 
 ## 100–111行 — 身振りと傷
 

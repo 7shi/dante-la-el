@@ -210,7 +210,7 @@
 
 <!-- quote la-la 46 verse=ja/la-la -->
 
-- *Ammodo*「これから先は」は *omai* を訳したものである。非人称の *convenit*（*convenio* の能動態直説法現在3人称単数）は、ラテン語の不定詞を用いず、*convien che* の構文に忠実に従って *quod* 節を主語に取る。「お前が……する必要がある」の意である。
+- *Ammodo*「これから先は」は *omai* を訳したものである。非人称の *convenit*（*convenio* の能動態直説法現在3人称単数）は、ラテン語の不定詞を用いず、*convien che* の構文に忠実に従って *quod* 節を主語に取る。「あなたが……する必要がある」の意である。
 - *tu* は主語を明示し、*te* は再帰代名詞 *ti* を保つ。*expoltres*（*expoltrare* の能動態接続法現在2人称単数）は、*spoltre* をラテン語化し、「自ら怠惰を振り払う」という意味を保つ。*sic* は *così* に当たり、*ben* に単独で対応する語はない。
 
 <!-- quote la-it 47-48 verse=ja/la-it -->
@@ -588,7 +588,7 @@
 <!-- quote la-la 133-135 verse=ja/la-la -->
 
 - *Postea dixit* は *Poi disse* を副詞と *dico* の能動態直説法完了3人称単数で訳す。*Plus me dolet* は *più* に当たる語を冒頭に保つ一方、*mi duol* の与格 *mi* を、痛みを受ける人を表す対格に替えている。*dolet* は *doleo* の能動態直説法現在3人称単数で、何が痛みを引き起こすかは後続の節で表される。
-- *quod tu me reperisti*「お前が私を見つけたこと」は *che tu m’hai colto* に対応し、彼を苦しめる事実を示す。*quod* は関係代名詞ではなく接続詞であり、この節は間接話法ではなく事実を述べる節である。明示された主語 *tu* と対格目的語 *me* が *reperisti*（*reperio* の能動態直説法完了2人称単数）に先行する。イタリア語の複合形 *hai colto* に代わり、ここでは1語の完了形を用いている。
+- *quod tu me reperisti*「あなたが私を見つけたこと」は *che tu m’hai colto* に対応し、彼を苦しめる事実を示す。*quod* は関係代名詞ではなく接続詞であり、この節は間接話法ではなく事実を述べる節である。明示された主語 *tu* と対格目的語 *me* が *reperisti*（*reperio* の能動態直説法完了2人称単数）に先行する。イタリア語の複合形 *hai colto* に代わり、ここでは1語の完了形を用いている。
 - *In miseria, in qua tu me vides* は *ne la miseria, dove tu mi vedi* の訳である。最初の *in* は、見つけられたときに彼が置かれていた状態を表す奪格をとる。2つ目の *in* は関係代名詞とともに、関係副詞 *dove* に代わる。*qua* は女性単数奪格で *miseria* を指し、*vides* は *video* の能動態直説法現在2人称単数である。
 - *Quam quando* は *che quando* の2語がそれぞれ果たす機能を保つ。*quam* は *plus* で始まった比較を完結させ、*quando* は時を表す節を導く。*ab illa vita* は *ab* と奪格で分離を表し、*dell’altra vita* を「あの生から」と解している。すなわち、*altra* に代わって指示詞 *illa* が用いられる。
 - *fui … ereptus* は *fui … tolto* と同じく、助動詞と分詞を離して置く。*ereptus* は *eripio* の受動態完了分詞で、話者と一致する男性単数主格である。*sum* の完了形が受動態の助動詞として働くこの形は中世ラテン語の複合完了形であり、ここでは古典ラテン語の *ereptus sum* に当たる。
@@ -621,7 +621,7 @@
 
 <!-- quote la-la 140-142 verse=ja/la-la -->
 
-- *Sed ad hoc ut ... nec gaudeas* は *Ma perchè ... non godi* を敷衍した表現で、逐語的には「しかしこの目的のために、すなわちお前が喜ばぬように」である。*ad* は中性対格 *hoc* を取り、その内容を *ut* 節が示す。*gaudeas*（*gaudeo* の接続法現在2人称単数）は目的を明示するが、*godi* は形の上では直説法である。ここで *nec* は単なる否定の *non* の働きをする。古典ラテン語の否定目的節なら、通常は *ne* で始まる。
+- *Sed ad hoc ut ... nec gaudeas* は *Ma perchè ... non godi* を敷衍した表現で、逐語的には「しかしこの目的のために、すなわちあなたが喜ばぬように」である。*ad* は中性対格 *hoc* を取り、その内容を *ut* 節が示す。*gaudeas*（*gaudeo* の接続法現在2人称単数）は目的を明示するが、*godi* は形の上では直説法である。ここで *nec* は単なる否定の *non* の働きをする。古典ラテン語の否定目的節なら、通常は *ne* で始まる。
 - *de tali visione* は *di tal vista* の前置詞と句の位置を保つ。*de* は奪格を取り、*tali* は *visione*（*visio* の奪格）と一致し、句全体で喜びのきっかけを示す。続く *Si unquam eris* は *se mai sarai* に対応し、条件節で直説法未来 *eris*（*sum* の2人称単数）を用いる点も同じである。*extra* は対格 *ista loca obscura* を支配し、*di fuor da’* に代わる前置詞1語である。指示詞 *ista* はイタリア語の冠詞より明確に場所を限定する。*loca* は *locus* の中性複数である。
 - *Aperias aures ... et audi* は *Aprì gl’orechi ... et odi* の2つの命令を異なる形で表す。*Aperias* は指示を表す接続法現在（*aperio* の能動態2人称単数）であるのに対し、*audi* は命令法現在（*audio* の2人称単数）である。*aures*（*auris* の複数対格）は直接目的語で、冠詞を伴わない。
 - *ad meam tristem adnunciacionem* は *ad* と対格を用い、*al mio annuntio* が示す方向を保つ。女性名詞 *adnunciacio* には、これと一致する所有詞 *meam* のほかに、形容詞 *tristem*「悲しい、陰惨な」が添えられている。この形容詞に当たる語はイタリア語本文にない。名詞の綴りは古典ラテン語の *adnuntiationem* と異なり、*-ti-* に代えて中世の *-ci-* を用いる。
@@ -660,7 +660,7 @@
 <!-- quote la-la 151 verse=ja/la-la -->
 
 - *Et hoc dixi* は *E decto l’ho* を組み替えた表現である。目的語の代名詞は、指すものをより明確に示す中性対格の指示詞 *hoc* となって動詞の前に置かれ、イタリア語の分詞と助動詞の組み合わせは *dixi*（*dico* の能動態直説法完了1人称単数）となる。
-- *quia te dolere debeat* は *perchè* に *quia* を当てるが、ここでは137行の *quia* のように直接理由を示すのではなく、目的を表す。*debeat*（*debeo* の能動態接続法現在3人称単数）は能動態現在不定詞 *dolere* を取る。3人称を保つことで、語られたことが苦痛の原因として了解される。*te* は苦痛を受ける人を示す対格で、「それがお前を苦しめるように」の意となり、*doler ti debba* の *ti* に対応する。2人称形 *debeas* の主語となる *tu* ではない。
+- *quia te dolere debeat* は *perchè* に *quia* を当てるが、ここでは137行の *quia* のように直接理由を示すのではなく、目的を表す。*debeat*（*debeo* の能動態接続法現在3人称単数）は能動態現在不定詞 *dolere* を取る。3人称を保つことで、語られたことが苦痛の原因として了解される。*te* は苦痛を受ける人を示す対格で、「それがあなたを苦しめるように」の意となり、*doler ti debba* の *ti* に対応する。2人称形 *debeas* の主語となる *tu* ではない。
 
 ## まとめ — ラテン語をまとった俗語の統語法
 

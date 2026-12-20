@@ -177,7 +177,7 @@
 
 - *Ipsum prostravit arrogantiam Arabum* は *Esso atterrò l’argoglo delli Arabi* の語順を保っている。*Ipsum* はここでも中性単数主格の代名詞である。*prostravit*（*prosterno* の能動態直説法完了3人称単数）は *arrogantiam* を対格目的語に取る。所有を表す句 *delli Arabi* は *Arabs* の複数属格 *Arabum* となっている。
 - *Qui retro Hannibalem transierunt* は *Che dietro ad Annibale passaro* に従っている。*Qui* は *Arabum* を指すが、*transierunt*（*transeo* の能動態直説法完了3人称複数）の主語であるため男性複数主格となっている。*retro* は古典ラテン語で通常見られる「後方へ」という意味の副詞としてではなく、*dietro ad* に相当する前置詞として対格の *Hannibalem* を伴っている。
-- *Alpestres rupes* は *l’alpestre rocce* の語順と、「越えた」の直接目的語としての機能をともに保っている。ラテン語では両語とも明確に女性複数対格である。*Pade* は *Padus* の単数呼格であり、*transierunt* のもう1つの目的語ではない。*di che* では先行詞の数が示されないのに対し、*de quibus* が先行する複数形 *rupes* を指すことは明白である。*de* は奪格を伴って起点を示す。*tu laberis* は *tu labi* で明示された *tu* を残している。*laberis* は形式受動態動詞 *labor* の直説法現在2人称単数で、形は受動態だが意味は能動態であり、「汝は滑り流れる」の意である。
+- *Alpestres rupes* は *l’alpestre rocce* の語順と、「越えた」の直接目的語としての機能をともに保っている。ラテン語では両語とも明確に女性複数対格である。*Pade* は *Padus* の単数呼格であり、*transierunt* のもう1つの目的語ではない。*di che* では先行詞の数が示されないのに対し、*de quibus* が先行する複数形 *rupes* を指すことは明白である。*de* は奪格を伴って起点を示す。*tu laberis* は *tu labi* で明示された *tu* を残している。*laberis* は形式受動態動詞 *labor* の直説法現在2人称単数で、形は受動態だが意味は能動態であり、「あなたは滑り流れる」の意である。
 
 <!-- quote la-it 52-54 verse=ja/la-it -->
 
@@ -185,7 +185,7 @@
 
 - *Sub ipso* は *sub* と位置を表す奪格を用いて *Soct’esso* を訳したものである。*iuvenculi* は指小名詞 *iuvenculus* の複数主格で、「若者ら」の意である。後続の *Scippio et Pompeius* が同格でその名を示す。*e giovanetti* の *e* はトスカーナ方言の男性複数冠詞と解され、ラテン語ではこれに相当する語を必要としない。*triumpharunt* は *triumphaverunt*（*triumpho* の能動態直説法完了3人称複数）の縮約形で、*triunpharo* に対応する。通常の綴り *Scipio* に対し、*Scippio* では *p* が二重になっている。
 - *et illi colli ... apparuit amarum* は *et a quel colle ... parve amaro* に従っているが、イタリア語の前置詞句は前置詞を伴わない与格となっている。*illi* は *ille* の単数与格で、*colli*（*collis* の語形）と一致し、両語で「あの丘に」の意となる。*apparuit*（*appareo* の能動態直説法完了3人称単数）はここでは「……と見えた」の意である。主語は二人の人物から再び、明示されていない *ipsum* に戻り、述語形容詞 *amarum* は中性単数主格でこれと一致する。
-- 間に挟まれた *sub quo tu natus fuisti* は *Socto ’l qual tu nascesti* の位置と語順を保っている。*quo* は *colli* を指すが、*sub* に続くため奪格となっている。セッラヴァッレは1語の過去形 *nascesti* に対して、形式受動態動詞 *nascor* の完了分詞の男性単数主格 *natus* に、*sum* の直説法完了2人称単数 *fuisti* を組み合わせている。この拡張された完了形は通常の *natus es* と同じく「汝は生まれた」の意である。
+- 間に挟まれた *sub quo tu natus fuisti* は *Socto ’l qual tu nascesti* の位置と語順を保っている。*quo* は *colli* を指すが、*sub* に続くため奪格となっている。セッラヴァッレは1語の過去形 *nascesti* に対して、形式受動態動詞 *nascor* の完了分詞の男性単数主格 *natus* に、*sum* の直説法完了2人称単数 *fuisti* を組み合わせている。この拡張された完了形は通常の *natus es* と同じく「あなたは生まれた」の意である。
 
 ## 55–66行 — カエサル、鷲の軍旗を手に取る
 
@@ -258,7 +258,7 @@
 <!-- quote la-la 71-72 verse=ja/la-la -->
 
 - イタリア語が *poi* に転じるところで、セッラヴァッレは *unde* を繰り返す。個々の移動を、単に「次いで」と時間によってではなく、「そこから」と出発点によって結びつけているのである。*se volvit*（*se* と *volvo* の能動態直説法完了3人称単数）は再帰表現 *si rivolse* に従っているが、ラテン語の動詞にはイタリア語の *ri-* に当たる接頭辞がない。
-- *nel vostro occidente* では前置詞と冠詞が縮約されているのに対し、*in nostrum occidentem* では *in* に対格を伴わせて、ある方向への移動を表している。*occidentem* は *occidens, occidentis*「西方」の単数対格で、*nostrum* はこれに一致する。所有詞の人称が変わっており、*nostrum* は「我らの」の意で、この写本の *vostro* のように「汝らの」の意ではない。
+- *nel vostro occidente* では前置詞と冠詞が縮約されているのに対し、*in nostrum occidentem* では *in* に対格を伴わせて、ある方向への移動を表している。*occidentem* は *occidens, occidentis*「西方」の単数対格で、*nostrum* はこれに一致する。所有詞の人称が変わっており、*nostrum* は「我らの」の意で、この写本の *vostro* のように「あなたがたの」の意ではない。
 - *Ubi* は *ove* と同じく、場所を表す関係節を導く。*sentì* が単純過去であるのに対し、*sentiebat*（*sentio* の能動態直説法未完了過去3人称単数）は聞くという行為を進行中のものとして示す。*pompeianam tubam* は *la pompeiana tuba* と同じく形容詞を名詞の前に置いている。ラテン語の両語はいずれも女性単数対格で、冠詞を伴わずに *sentiebat* の目的語をなす。
 
 <!-- quote la-it 73-74 verse=ja/la-it -->

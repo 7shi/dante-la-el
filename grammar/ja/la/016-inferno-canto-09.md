@@ -425,7 +425,7 @@
 
 <!-- quote la-la 98-99 verse=ja/la-la -->
 
-- *Cerberus vester* は呼格ではなく主格で、*portat* の主語である。*Cerbero vostro* と同じく、所有詞は名詞の後に置かれる。途中に挿入された条件節 *si bene recordamini* も *se ben vi ricorda* の位置を保つが、構文は異なる。*vi* はある事柄がその心に浮かぶ当人たちを示すのに対し、*recordamini* は人称構文をとり、形式受動態動詞 *recordor* の直説法現在2人称複数で「お前たちは思い出す」の意である。
+- *Cerberus vester* は呼格ではなく主格で、*portat* の主語である。*Cerbero vostro* と同じく、所有詞は名詞の後に置かれる。途中に挿入された条件節 *si bene recordamini* も *se ben vi ricorda* の位置を保つが、構文は異なる。*vi* はある事柄がその心に浮かぶ当人たちを示すのに対し、*recordamini* は人称構文をとり、形式受動態動詞 *recordor* の直説法現在2人称複数で「あなたがたは思い出す」の意である。
 - *Portat adhuc* は *port’ancor* の語順と現在時制を踏襲するが、*ne*「そこから、その結果として」に独立して対応する語はない。*mentum et gulam* はいずれも *portat* の対格目的語である。*pelato* と同じく、*pilatum*（「毛をむしられた」、*pilo* の受動態完了分詞）は2つの名詞に先行し、両方の状態を述べながら、形の上では近い方の *mentum*（中性単数）と一致する。
 
 <!-- quote la-it 100 verse=ja/la-it -->

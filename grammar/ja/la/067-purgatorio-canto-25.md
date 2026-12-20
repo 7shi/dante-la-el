@@ -129,7 +129,7 @@
 - *Postea cepit* は *Poi cominciò* の語順に従っている。ここでの *cepit* は *coepit*「彼は始めた」（欠如動詞 *coepi* の能動態直説法完了3人称単数）の中世の綴りであり、*capio*「取る」の活用形ではない。両テクストとも「語ること」を省略し、直ちに話者の言葉に移っている。
 - *Si verba mea, Fili, mens tua respicit et retinet* は、*Se le parole mie, Figlo; la mente tua guarda e riceve* における文意の宙吊りまで保っている。すなわち、目的語が呼格と主語に先行する。*verba mea* は中性複数対格で、*respicit* と *retinet*（それぞれ *respicio* と *retineo* の能動態直説法現在3人称単数）に共通の目的語であり、*mens tua* は両動詞の単数主格の主語である。*Fili* は *filius* の単数呼格の縮約形である。ラテン語では、*riceve* に *recipit* を対応させるのではなく、注意を向ける意を *respicit*「見守る、心を留める」に、保持する意を *retinet*「しっかりと保つ」に持たせている。
 - *Lumen tibi erunt* は *Lume ti fiero* の語順と主語の交替を保っている。すなわち、条件節で目的語であった「言葉」が、帰結節では *erunt*（*sum* の直説法未来3人称複数）の省略された主語である。*Lumen* は単数の述語主格であり、動詞の数を決定する主語ではない。*tibi* は単数与格で、*ti* に対応する。
-- *ad quod tu dicis* は *al come che tu die* を「お前が言うことについて」に置き換えている。イタリア語では前置詞と冠詞の結合形の後で *come*「どのように」を名詞化しているが、ラテン語には「どのように」に当たる語がない。代わりに、*ad* が関係代名詞を含む表現 *quod tu dicis* を支配し、その中で *quod* は *dicis*（*dico* の能動態直説法現在2人称単数）の中性単数対格の目的語をも兼ねている。明示された *tu* はそのまま残されている。
+- *ad quod tu dicis* は *al come che tu die* を「あなたが言うことについて」に置き換えている。イタリア語では前置詞と冠詞の結合形の後で *come*「どのように」を名詞化しているが、ラテン語には「どのように」に当たる語がない。代わりに、*ad* が関係代名詞を含む表現 *quod tu dicis* を支配し、その中で *quod* は *dicis*（*dico* の能動態直説法現在2人称単数）の中性単数対格の目的語をも兼ねている。明示された *tu* はそのまま残されている。
 
 <!-- quote la-it 37-39 verse=ja/la-it -->
 
@@ -137,7 +137,7 @@
 
 - *Sanguis perfectus* は男性単数主格で、40行でようやく現れる *apprehendit* の主語である。*perfectus* は *perficio* の受動態完了分詞を形容詞として用いたもので、*Sangue perfecto* と同じく名詞の後に置かれている。*qui* は *sanguis* を受け、*bibitur*（*bibo* の受動態直説法現在3人称単数）の主格の主語となっている。ラテン語の受動態はイタリア語の *non si beve* における *si* を訳したものである。
 - *unquam non* では *poi non* の時間的な意味合いが変わっている。*unquam*（*umquam* とも綴る）は「その時」や「その後」ではなく「かつて」の意であり、否定語と合わせて「決して……ない」の意を表そうとしたものである。*A sitibundis venis* は *Dall’assetate vene* を、人を動作主として示す通常の構文、すなわち *a* と複数奪格を用いて訳している。*sitibundis*「渇いている」は *venis* と一致し、静脈を飲むという動作の主体として扱っている。*et sic remanet* は、副詞の *sic* と *remaneo* の能動態直説法現在3人称単数を用い、*e sì rimane* に忠実に従っている。
-- *Quasi alimentum* はイタリア語の比喩とそこに用いられた単数名詞を保っている。その後は両者の構文が分かれる。*ch’è di mensa leve* は「お前が食卓から取り去るところの」の意で、*leve* が動詞の働きをしている。これに対してセッラヴァッレは、*quod*（中性単数で *alimentum* を指す）を明示された繫辞 *est* の主語とし、*leve* を形容詞と解して *levis*「軽い」としている。その結果生じた *mense levis* は不自然である。*mense* は *mensae* を表す綴りであって、「……から」を意味する前置詞の後に来るはずの奪格 *mensa* ではない。また、*levis* は、*alimentum* の述語形容詞のつもりであれば、必要な中性形 *leve* になっていない。
+- *Quasi alimentum* はイタリア語の比喩とそこに用いられた単数名詞を保っている。その後は両者の構文が分かれる。*ch’è di mensa leve* は「あなたが食卓から取り去るところの」の意で、*leve* が動詞の働きをしている。これに対してセッラヴァッレは、*quod*（中性単数で *alimentum* を指す）を明示された繫辞 *est* の主語とし、*leve* を形容詞と解して *levis*「軽い」としている。その結果生じた *mense levis* は不自然である。*mense* は *mensae* を表す綴りであって、「……から」を意味する前置詞の後に来るはずの奪格 *mensa* ではない。また、*levis* は、*alimentum* の述語形容詞のつもりであれば、必要な中性形 *leve* になっていない。
 - *quod est mense levis* はイタリア語の *ch’è di mensa leve*「食卓から取り去られるところの」に沿ったものである。ラテン語の文面どおりでは、取り去ることを表す語はなく、*levis* は「軽い」の意になる。
 
 <!-- quote la-it 40-42 verse=ja/la-it -->
@@ -396,7 +396,7 @@
 
 - *Inde facimus lacrymas et suspiria* では、*inde* によって *quindi* の反復が続く。*facimus*（*facio* の能動態直説法現在1人称複数）は、2つの目的語に1つの動詞 *facciam* を用いる原文の構文を保っている。*lacrymas* は女性複数対格（*lacrimas* の異綴り）、*suspiria* は *suspirium* の中性複数対格である。ラテン語では *le lagrime* の冠詞に当たる語は置かれていない。
 - *Que per montem* は *che per lo monte* に従っている。*Que* は *quae* の中世の綴りで、*ae* の代わりに *e* を用いたものである。*sentire* の目的語である複数対格で、無生物を指す2つの先行詞を一括して受けるため中性複数となっている。*per* は対格の *montem*（*mons* の変化形）を支配する。
-- *sentire potuisti* では、*haver sentiti puoi* とは時制の配分が異なる。イタリア語では現在の法助動詞に完了不定詞が伴い、その分詞 *sentiti* は複数である。ラテン語では *potuisti*（*possum* の直説法完了2人称単数）で過去を表し、その補語には能動態現在不定詞 *sentire* を用いる。「お前は感じたことがありうる」と「お前は感じることができた」との違いである。
+- *sentire potuisti* では、*haver sentiti puoi* とは時制の配分が異なる。イタリア語では現在の法助動詞に完了不定詞が伴い、その分詞 *sentiti* は複数である。ラテン語では *potuisti*（*possum* の直説法完了2人称単数）で過去を表し、その補語には能動態現在不定詞 *sentire* を用いる。「あなたは感じたことがありうる」と「あなたは感じることができた」との違いである。
 
 <!-- quote la-it 106-107 verse=ja/la-it -->
 
@@ -410,7 +410,7 @@
 <!-- quote la-la 108 verse=ja/la-la -->
 
 - *Et ista est causa* は *e quest’è la cagion* の訳である。*ista*（*iste* の女性単数主格）は述語名詞 *causa* と同じ性・数をとり、*est* は *sum* の直説法現在3人称単数である。ラテン語には *la* に対応する冠詞はない。
-- *de qua tu miraris* は *di che tu miri* に忠実に従っている。関係代名詞 *qua* は *causa* との一致により女性単数となり、*de* に支配されて奪格となる。このようにセッラヴァッレは、驚きの対象を直接目的語とせず、イタリア語の前置詞を伴う補語を保っている。*tu* は原文同様に主語代名詞を明示したものであり、*miraris* は形式受動態動詞 *miror* の直説法現在2人称単数で、「お前は驚く」の意である。
+- *de qua tu miraris* は *di che tu miri* に忠実に従っている。関係代名詞 *qua* は *causa* との一致により女性単数となり、*de* に支配されて奪格となる。このようにセッラヴァッレは、驚きの対象を直接目的語とせず、イタリア語の前置詞を伴う補語を保っている。*tu* は原文同様に主語代名詞を明示したものであり、*miraris* は形式受動態動詞 *miror* の直説法現在2人称単数で、「あなたは驚く」の意である。
 
 <!-- quote la-it 109-110 verse=ja/la-it -->
 

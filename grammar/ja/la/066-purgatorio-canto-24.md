@@ -160,7 +160,7 @@
 
 <!-- quote la-la 40-42 verse=ja/la-la -->
 
-- *O anima, dixi ego* は呼格と挿入句 *diss’io* の語順を保っている。*dixi* は *dico* の能動態直説法完了1人称単数である。*que appares ita cupida* の *que*（*quae* に相当）は女性単数主格で、呼びかけの相手である魂を指す。したがって *appares*（*appareo* の能動態直説法現在）は2人称単数で、「お前は……のように見える」の意である。*cupida* は *que* と一致する述語形容詞で、*ita* は *sì* の訳である。
+- *O anima, dixi ego* は呼格と挿入句 *diss’io* の語順を保っている。*dixi* は *dico* の能動態直説法完了1人称単数である。*que appares ita cupida* の *que*（*quae* に相当）は女性単数主格で、呼びかけの相手である魂を指す。したがって *appares*（*appareo* の能動態直説法現在）は2人称単数で、「あなたは……のように見える」の意である。*cupida* は *que* と一致する述語形容詞で、*ita* は *sì* の訳である。
 - *Loqui mecum* は *di parlar meco* に倣っているが、不定詞の前に前置詞を置かない。形式受動態動詞 *loquor* の現在不定詞 *loqui* が *cupida* の意味を補い、「語ることを切に望む」の意となる。*mecum* ではラテン語の通例どおり、人称代名詞の奪格の後に *cum* が置かれている。
 - *fac sic quod ego te intelligam* は *fa’ sì ch’io t’intenda* を忠実に写している。*fac* は *facio* の命令法単数で、*sic* は実現すべき事柄を表す後続の節を指し示す。古典ラテン語ならば *ut* と接続法を用いるところで、中世ラテン語の接続詞 *quod* がイタリア語の *che* の役割を果たしている。*intelligam* はここでは *intelligo* の能動態接続法現在1人称単数で、主語 *ego* と目的語 *te* が明示されている。
 - *Et te et me cum tuo sermone appaghes* は *E te e me col tuo parlar appaga* の対をなす2つの対格と末尾の動詞を保っている。*sermone*（*sermo* の単数奪格）は名詞化された不定詞 *parlar* に代わるものである。手段を表す *cum* はイタリア語の *con* に倣ったもので、ラテン語では前置詞なしの奪格で足りる。*appaghes* は *appagare* を引き継ぎ、*e* の前でのイタリア語の綴り *gh* まで保っている。語尾は能動態接続法現在2人称単数のもので、イタリア語では命令法 *appaga* を用いている指図を表す。
@@ -187,7 +187,7 @@
 <!-- quote la-la 47-48 verse=ja/la-la -->
 
 - *Si in meo murmurare apprehendisti errorem* は *Se nel mio mormorar prendesti errore* の語順を保っている。ここでもラテン語は能動態現在不定詞を名詞として用いている。*in meo murmurare* は、*in meo murmure* のようにラテン語の名詞を用いるよりも忠実にイタリア語に倣った表現である。*meo* が *in* の後の奪格を示す。*apprehendisti*（*apprehendo* の能動態直説法完了2人称単数）は *errorem* を対格の目的語とし、イタリア語の「誤りを受け取る」という表現を再現している。
-- *Declarabunt te adhuc res vere* は *Dichiareranti ancor le cose vere* の未来時制と主語の後置を保っている。*Declarabunt* は *declaro* の能動態直説法未来3人称複数である。*res vere*（*res verae* に相当）は女性複数主格で、「実際の出来事」を意味し、抽象的な単数の「真実」ではない。*adhuc* は *ancor* に対応し、ここではこれから起こることを指す。イタリア語の前接語 *-ti* は独立した対格形 *te* で訳されている。ラテン語では、ある事柄が誰に明らかにされるかを与格で示すのではなく、「お前に悟らせるだろう」の意で、その人を *declarabunt* の直接目的語としている。
+- *Declarabunt te adhuc res vere* は *Dichiareranti ancor le cose vere* の未来時制と主語の後置を保っている。*Declarabunt* は *declaro* の能動態直説法未来3人称複数である。*res vere*（*res verae* に相当）は女性複数主格で、「実際の出来事」を意味し、抽象的な単数の「真実」ではない。*adhuc* は *ancor* に対応し、ここではこれから起こることを指す。イタリア語の前接語 *-ti* は独立した対格形 *te* で訳されている。ラテン語では、ある事柄が誰に明らかにされるかを与格で示すのではなく、「あなたに悟らせるだろう」の意で、その人を *declarabunt* の直接目的語としている。
 
 ## 49–60行 — 愛の口述に従って書く
 

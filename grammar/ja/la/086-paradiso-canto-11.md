@@ -92,7 +92,7 @@
 - *Tu dubitas, et habes voluntatem* は語順と構文の両面で *Tu dubbi, et hai voler* に従っている。*dubitas*（*dubito* の能動態直説法現在2人称単数）は明示された主語 *tu* を保っている。イタリア語が不定詞 *voler* を名詞として用いるところで、*habes*（*habeo* の能動態直説法現在2人称単数）は対格の名詞 *voluntatem* を取る。
 - *quod recernatur* は *che si ricerna* に従い、*voluntatem* の内容を「それが再び篩い分けられること」と示している。意志を表す表現の後にこのように定動詞を伴う *quod* 節を置くのは中世ラテン語の特徴であり、古典ラテン語で意志を表す接続詞としてより一般的なのは *ut* である。*recernatur*（*recerno* の受動態接続法現在3人称単数）はイタリア語の *si* を用いた受動構文を訳したものである。その主語 *dictum meum* は *lo dicer mio* と同様に24行まで後置されている。
 - *In tam aperta et sic distincta lingua* は *in* を保ち、用いる言葉を表す語を奪格にしている。*aperta* と *distincta* は女性単数奪格で、*lingua* と一致する。反復される *sì … sì* は *tam … sic* となる。*distincta*（「明瞭に区別された、明確に言い表された」）は、*distesa* を言葉の豊かさよりも明瞭さの面から解釈したものである。
-- *Dictum meum* は中性単数主格である。名詞化された不定詞 *dicer* に代わって、名詞化された分詞 *dictum*「言われたこと」が用いられている。2つ目の *quod* は *sì … sì* の後の *che* に対応し、意図された結果を導く。ただし、イタリア語では *’l tuo sentir* が能動態の *discerna* の主語であるのに対し、ラテン語では引き続き *dictum meum* が *sternatur*（*sterno*「敷き広げる」の受動態接続法現在3人称単数）の暗黙の主語である。*tuo velle* は「お前の意志のために」の意である。格変化しない不定詞 *velle* が与格の働きをもつ名詞として用いられ、その格は *tuo* によって示されている。ここでの趣旨の捉え方は *tuo sentir*「お前の理解力」とは異なる。
+- *Dictum meum* は中性単数主格である。名詞化された不定詞 *dicer* に代わって、名詞化された分詞 *dictum*「言われたこと」が用いられている。2つ目の *quod* は *sì … sì* の後の *che* に対応し、意図された結果を導く。ただし、イタリア語では *’l tuo sentir* が能動態の *discerna* の主語であるのに対し、ラテン語では引き続き *dictum meum* が *sternatur*（*sterno*「敷き広げる」の受動態接続法現在3人称単数）の暗黙の主語である。*tuo velle* は「あなたの意志のために」の意である。格変化しない不定詞 *velle* が与格の働きをもつ名詞として用いられ、その格は *tuo* によって示されている。ここでの趣旨の捉え方は *tuo sentir*「あなたの理解力」とは異なる。
 
 <!-- quote la-it 25-26 verse=ja/la-it -->
 

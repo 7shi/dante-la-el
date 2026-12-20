@@ -62,7 +62,7 @@
 - *O super omnia male creata plebs* は、呼びかけの名詞を末尾に置くところまで、*O sovra tucte mal creata plebe* の語順を保つ。*plebs* は単数呼格で、主格と同形である。*creata* は *creo* の受動態完了分詞の女性単数呼格で、副詞 *male* の修飾を受ける。イタリア語の *tucte* は女性複数で、*plebe* と同類の他の集団を含意するのに対し、ラテン語では名詞的に用いた中性複数の *omnia* が *super* の後で対格に立ち、「すべてのものに勝って」の意となる。
 - *Que stas in loco* は *Che stai in luogo* に忠実に従う。*Que*（*quae* の綴りで、*e* を *ae* の代わりに用いる）は女性単数主格で、*plebs* を指し、*stas* の主語となる。それでも動詞は、*stai* と同じく2人称単数で、*sto* の直説法現在である。関係節でも集団への直接の呼びかけが続くためである。*in loco* には場所の奪格が用いられている。
 - *ubi loqui est durum* は *onde* を「それについて」ではなく「そこで」と解している。したがって *loco* は場所を表す関係副詞の先行詞である。イタリア語の名詞化された不定詞 *’l parlar* は、形式受動態動詞 *loquor* の現在不定詞 *loqui* となり、形は受動態だが意味は能動態である。この不定詞が *est* の主語で、中性単数の形容詞 *durum* が述語となる。
-- *Melius si fuissetis*「よりよかったのに、もしお前たちが……であったなら」は *Me’ sareste stati* を別の構文で表す。*bene* の比較級 *Melius* は *Me’* に対応するが、イタリア語の条件法過去は、*si* と *sum* の接続法過去完了2人称複数 *fuissetis* を用いた反事実的な条件節に変わる。主節の「よりよかったであろうに」は省略的に示される。両文とも、集団への単数での呼びかけから、その成員への複数での呼びかけに移る。ラテン語には *qui* に当たる語がない。
+- *Melius si fuissetis*「よりよかったのに、もしあなたがたが……であったなら」は *Me’ sareste stati* を別の構文で表す。*bene* の比較級 *Melius* は *Me’* に対応するが、イタリア語の条件法過去は、*si* と *sum* の接続法過去完了2人称複数 *fuissetis* を用いた反事実的な条件節に変わる。主節の「よりよかったであろうに」は省略的に示される。両文とも、集団への単数での呼びかけから、その成員への複数での呼びかけに移る。ラテン語には *qui* に当たる語がない。
 - *oves vel zebe* は述語となる2つの名詞を保ち、選択を表す *o* を *vel* で訳す。*oves* は *ovis* の複数主格である。*zebe* はイタリア語からそのまま取り入れ、これと並べて複数主格として用いたものである。
 
 <!-- quote la-it 16-18 verse=ja/la-it -->
@@ -84,7 +84,7 @@
 
 <!-- quote la-la 20-21 verse=ja/la-la -->
 
-- *Facias sic*「せよ、そのように」は、*Va’sì* の移動を表す動詞を *facias* に置き換える。これは *facio* の能動態接続法現在2人称単数を、独立して命令として用いたものである。*sic* は *sì, che tu non calchi* に従って後続の *quod tu non calces* を先取りし、「そのように、すなわちお前が踏みつけないように」の意となる。この *quod* が導くのは事実の叙述ではなく、意図された結果である。古典ラテン語では *sic ut* に接続法を伴う構文のほうが一般的である。
+- *Facias sic*「せよ、そのように」は、*Va’sì* の移動を表す動詞を *facias* に置き換える。これは *facio* の能動態接続法現在2人称単数を、独立して命令として用いたものである。*sic* は *sì, che tu non calchi* に従って後続の *quod tu non calces* を先取りし、「そのように、すなわちあなたが踏みつけないように」の意となる。この *quod* が導くのは事実の叙述ではなく、意図された結果である。古典ラテン語では *sic ut* に接続法を伴う構文のほうが一般的である。
 - *tu* はイタリア語の主語代名詞を保つが、人称はすでに *calces* の語尾で明らかである。*calces* は *calco* の能動態接続法現在2人称単数である。*cum plantis* は *colle piante* に忠実に倣う。*plantis* は「足の裏」を意味する *planta* の複数奪格である。古典ラテン語なら手段の奪格だけで足りるところに、イタリア語の *con* に倣って前置詞を用いている。
 - *Capita fratrum miserorum fessorum* は、目的語を後に置き、それに修飾語を続けるイタリア語の語順を保つ。*Capita* は中性名詞 *caput* の複数対格で、*calces* に支配される。*frater* の複数属格 *fratrum* が *de’fratei* に代わる。*miserorum* と *fessorum* は男性複数属格の形容詞で、*capita* ではなく *fratrum* と一致する。
 
@@ -212,7 +212,7 @@
 - *Et unus … dixit* は *Et un … disse* の枠組みを保ち、主語についての説明が終わるまで動詞を後に置いている。*unus* は男性単数主格で、冠詞としてではなく、「一人」の意で単独で用いられる。*qui* も男性単数主格であり、*unus* を受けるが、関係節の主語である。
 - *habebat perditas ambas aures* は *havea perduti ambo gl’orechi* に忠実に従っている。*habebat*（*habeo* の能動態直説法未完了過去3人称単数）は *perditas*（*perdo* の受動態完了分詞）と結びつき、イタリア語の複合過去形を訳している。この構文には「両耳を失われた状態で有していた」という意味が残る。*perditas* は目的語 *aures*（*auris* の女性複数対格）と一致し、*ambo* の女性対格 *ambas* もこれと一致する。そのため、分詞の性はイタリア語の *perduti* とは異なる。冠詞 *gl’* に対応する語はラテン語にはない。ラテン語の能動態過去完了の単純形を用いれば *perdiderat* となる。
 - *Propter frigiditatem* は、*propter* と *frigiditas* の単数対格を用いて、*per la freddura* が原因を表すことを明示している。一方、*tunc* は *pur* を、ここに掲げたイタリア語本文のように継続を表す「なおも」ではなく、時を表す「そのとき」と訳している。*cum visu infra* は *col viso in giue* に従う。*visu*（*visus* の単数奪格）は *cum* に支配され、*infra* は副詞的に用いられる。「向けた」を意味する分詞は明示されていない。
-- *Dixit*（*dico* の能動態直説法完了3人称単数）は直接疑問文を導く。*Quare tantum* は *Perchè cotanto* に対応し、*tantum* は程度を示す副詞として用いられる。*specularis*（形式受動態動詞 *speculor* の直説法現在2人称単数）は、形は受動態であるが、意味は「お前は見つめる」と能動態である。*ti* に対応する独立した再帰代名詞はない。*in nos* は *in noi* の形を保っており、対格の *nos* は視線の向かう先を示す。*speculor* が前置詞なしで取りうる目的語とは異なる。
+- *Dixit*（*dico* の能動態直説法完了3人称単数）は直接疑問文を導く。*Quare tantum* は *Perchè cotanto* に対応し、*tantum* は程度を示す副詞として用いられる。*specularis*（形式受動態動詞 *speculor* の直説法現在2人称単数）は、形は受動態であるが、意味は「あなたは見つめる」と能動態である。*ti* に対応する独立した再帰代名詞はない。*in nos* は *in noi* の形を保っており、対格の *nos* は視線の向かう先を示す。*speculor* が前置詞なしで取りうる目的語とは異なる。
 
 <!-- quote la-it 55-57 verse=ja/la-it -->
 
@@ -386,7 +386,7 @@
 
 <!-- quote la-la 96 verse=ja/la-la -->
 
-- *Quia* は *Che* が理由を表すことを明示する。*male scis adulari* は *mal sai lusingar* を再現している。*male* は *scis*「お前はやり方を知っている」を修飾し、後者は *scio* の直説法現在2人称単数である。その補語となる不定詞 *adulari* は形式受動態動詞の現在形で、形は受動態だが意味は能動態である。
+- *Quia* は *Che* が理由を表すことを明示する。*male scis adulari* は *mal sai lusingar* を再現している。*male* は *scis*「あなたはやり方を知っている」を修飾し、後者は *scio* の直説法現在2人称単数である。その補語となる不定詞 *adulari* は形式受動態動詞の現在形で、形は受動態だが意味は能動態である。
 - *per istam lamam* は *per questa lama* の前置詞と名詞をともに保っている。*istam* は *per* の後で *lamam* と女性単数対格で一致し、ここでは *questa* に相当する。ラテン語の *lama* 自体が窪地や湿地を指す語である。
 
 <!-- quote la-it 97 verse=ja/la-it -->
@@ -455,7 +455,7 @@
 - *Ammodo*「今からは」は *Omai* に対応する中世の副詞である。挿入句 *dixi ego* は *diss’io* に倣ったもので、*dixi* は *dico* の能動態直説法完了1人称単数であり、明示された主語が動詞の後に置かれている。
 - *nolo quod tu loquaris* は *non vo’che tu favelle* に忠実に従っている。*nolo*（*nolo* の直説法現在1人称単数）は動詞自体で否定を表す。セッラヴァッレは不定詞付き対格 *te loqui* を用いず、イタリア語の *che* に倣って *quod* で導かれる定形の補語節を用いている。*loquaris* は形式受動態動詞 *loquor* の接続法現在2人称単数で、形は受動態だが意味は能動態である。その主語 *tu* は主格である。
 - *Maligne proditor* は *Malvagio traditor* を直接の呼びかけとして訳している。*maligne* は副詞ではなく *malignus* の男性単数呼格であり、呼格 *proditor* は主格と同形である。*quoniam* は *ch’*「なぜなら」が理由を表すことを明示する。*in tuam untam* では、*in* が対格を取って意図された結果を表す。*untam* はイタリア語の *onta*「恥辱」をラテン語の第1変化名詞として取り入れたもので、*tuam* はこれに一致する。
-- *Ego portabo de te nova vera* は末尾の句の内部を除いて *Io porterò di te vere novelle* の語順を保っている。*portabo* は *porto* の能動態直説法未来1人称単数である。*de te* は *de* と奪格の組み合わせで「お前について」を意味する。名詞 *novelle* は、形容詞の中性複数形を名詞として用いた *nova*「知らせ」となり、*portabo* の対格目的語である。これを修飾する形容詞 *vera* は訳文ではその後に置かれている。
+- *Ego portabo de te nova vera* は末尾の句の内部を除いて *Io porterò di te vere novelle* の語順を保っている。*portabo* は *porto* の能動態直説法未来1人称単数である。*de te* は *de* と奪格の組み合わせで「あなたについて」を意味する。名詞 *novelle* は、形容詞の中性複数形を名詞として用いた *nova*「知らせ」となり、*portabo* の対格目的語である。これを修飾する形容詞 *vera* は訳文ではその後に置かれている。
 
 <!-- quote la-it 112 verse=ja/la-it -->
 

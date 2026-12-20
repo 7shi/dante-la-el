@@ -114,7 +114,7 @@
 <!-- quote la-la 27 verse=ja/la-la -->
 
 - *Interim quod est in furia* は、節のつなぎ方まで *Mentre ch’è ’n furia* に従う。副詞 *interim* が *quod* とともに「……する間に」という時の節を導く。古典ラテン語ならここで *dum* を用いることができる。*est* は直説法現在で、*in furia* は *in* と奪格で状態を表す。
-- *est bonum quod tu te cales* は *è buon che ti cale* の構文に忠実に倣っている。*bonum* は非人称構文の述語となる中性単数形で、後続の *quod* 節が何をするのがよいのかを示す。*tu* は2人称の主語を明示し、対格の *te* はイタリア語の再帰代名詞 *ti* を保つ。この意味での *cales* は、ロマンス語に基づく *calare*「下ろす」の接続法現在2人称単数で、節の意味は「お前が自分の身を下ろすこと」である。綴りは同じでも、*caleo*「温かい」の直説法ではない。
+- *est bonum quod tu te cales* は *è buon che ti cale* の構文に忠実に倣っている。*bonum* は非人称構文の述語となる中性単数形で、後続の *quod* 節が何をするのがよいのかを示す。*tu* は2人称の主語を明示し、対格の *te* はイタリア語の再帰代名詞 *ti* を保つ。この意味での *cales* は、ロマンス語に基づく *calare*「下ろす」の接続法現在2人称単数で、節の意味は「あなたが自分の身を下ろすこと」である。綴りは同じでも、*caleo*「温かい」の直説法ではない。
 
 <!-- quote la-it 28-30 verse=ja/la-it -->
 
@@ -199,7 +199,7 @@
 
 - *O ceca cupiditas* は *O cieca cupidigia* に忠実に従う。形容詞と名詞はいずれも女性・単数呼格で、*ceca* は *caeca* の綴りである。一方、*o ira fatua*「おお、愚かな怒りよ」は、*o* を繰り返し、名詞を補って、2つ目の呼びかけとしている。これは、この写本の形容詞 *ria*「邪悪な」ではなく、*ira* という読み、あるいはそのような解釈に対応する。*fatua* は *folle* の訳であるが、ここでは *ira* を修飾し、接続詞 *e* はなくなる。
 - *Que sic nos impellis* は *Che sì ci sproni* の語順を保つ。*Que*（*quae* に当たる）は女性・単数主格で、呼びかけの対象を指す。*impellis*（*impello* の直説法・現在・能動態の2人称単数）の人称は、対象を客観的に記述する3人称ではなく、直接の呼びかけに基づく2人称である。*sic* は *sì* に、対格の *nos* は *ci* に当たる。*nella vita corta* が人を駆り立てるのがいつのことかを示すのに対し、*in vitam tortuosam* は *in* と対格によって、人がどのような生へと駆り立てられるかを示す。*tortuosam*「曲がりくねった」は、写本の *corta* よりも *torta* という読みを示唆する。
-- *Et in eterna postea ita male nos balneas* は同じ関係節の続きである。ここで *in eterna*（*in aeterna* に当たる）の形容詞は女性・単数奪格で、*vita* が省略されている。*nell’etterna* に見られる省略は保たれるが、冠詞は引き継がれない。*postea ita male* は *poi sì mal* の語順に従う。*balneas*（*balneo* の直説法・現在・能動態の2人称単数）は対格 *nos* を取り、*c’immolle* に当たる「お前は我々を浸す」の意となる。
+- *Et in eterna postea ita male nos balneas* は同じ関係節の続きである。ここで *in eterna*（*in aeterna* に当たる）の形容詞は女性・単数奪格で、*vita* が省略されている。*nell’etterna* に見られる省略は保たれるが、冠詞は引き継がれない。*postea ita male* は *poi sì mal* の語順に従う。*balneas*（*balneo* の直説法・現在・能動態の2人称単数）は対格 *nos* を取り、*c’immolle* に当たる「あなたは我々を浸す」の意となる。
 
 <!-- quote la-it 52-54 verse=ja/la-it -->
 
@@ -257,7 +257,7 @@
 
 - *Meus magister dixit* は *Lo mio maestro disse* に従い、名詞の前の所有詞を保つ一方、冠詞は省いている。*Meus* は単数主格の *magister* と一致し、*dixit* は *dico* の能動態直説法完了3人称単数である。
 - *responsum faciemus nos* は *la risposta farem noi* を再現し、目的語を返答の冒頭に置き、動詞の後に主語を明示している。*Responsum* は「答え」を意味する名詞の中性単数対格で、*faciemus* は *facio* の能動態直説法未来1人称複数である。単に「我々は答えるであろう」とせず、名詞と動詞の組み合わせによってイタリア語の言い回しを保っている。
-- *Chyroni* は単数与格で、*a Chyron* が表す返答の相手を示す。*istic* は「お前のいるそこに」を意味する副詞で、*costà* に当たる。*prope* も副詞として「すぐ近くで」を意味し、*da presso* を前置詞なしで訳している。
+- *Chyroni* は単数与格で、*a Chyron* が表す返答の相手を示す。*istic* は「あなたのいるそこに」を意味する副詞で、*costà* に当たる。*prope* も副詞として「すぐ近くで」を意味し、*da presso* を前置詞なしで訳している。
 
 <!-- quote la-it 66 verse=ja/la-it -->
 
@@ -322,7 +322,7 @@
 
 - *Quando sibi discooperuit magnum os* は *Quando s’ebbe scoperta la gran bocha* の語順を保つ。*Quando* は直説法を用いる時の節を導く。*discooperuit*（*discooperio* の能動態直説法完了3人称単数）は、イタリア語の複合時制を再現せずに、完了した動作を表す。再帰代名詞の与格 *sibi* は *s’* に対応し、その口が主語自身のものであることを示す。*magnum os* は中性単数対格の目的語で、冠詞を伴わない。
 - *Dixit sotiis* は *Disse a’compagni* に従う。*dixit* は *dico* の能動態直説法完了3人称単数で、話しかけた相手は複数与格だけで示される。*sotiis* は *socius* の複数与格 *sociis* に当たり、母音の前で *ti* と *ci* を交替させる中世の綴りを示す。
-- *Perpendidistis ne vos* は *Sete voi accorti* を1つの動詞で訳す。*perpendidistis*（*perpendo* の能動態直説法完了2人称複数で、セッラヴァッレの *respondidi* と同様に音節の畳音がある）は、ここでは「お前たちは気づいたか」の意である。疑問の小辞 *-ne* は分かち書きされているが、意味の上では動詞に付く。明示された主格 *vos* は *voi* を残したものであるが、助動詞と分詞の間ではなく、動詞全体の後に置かれる。
+- *Perpendidistis ne vos* は *Sete voi accorti* を1つの動詞で訳す。*perpendidistis*（*perpendo* の能動態直説法完了2人称複数で、セッラヴァッレの *respondidi* と同様に音節の畳音がある）は、ここでは「あなたがたは気づいたか」の意である。疑問の小辞 *-ne* は分かち書きされているが、意味の上では動詞に付く。明示された主格 *vos* は *voi* を残したものであるが、助動詞と分詞の間ではなく、動詞全体の後に置かれる。
 - *Quod ille retro movet quidquid tangit* は *che* を用いる構文を保つ。気づいた内容を表すのは、不定詞付き対格ではなく、定形動詞をもつ *quod* 節である。*ille* は男性単数主格の主語で、*quel dirieto* と同じく、副詞 *retro* がどの者を指すかを特定する。*movet* と *tangit* はそれぞれ *moveo* と *tango* の能動態直説法現在3人称単数である。不定関係代名詞 *quidquid* は *ciò ch’* の働きをする。それ自体は *tangit* の中性対格の目的語であり、関係節全体が *movet* の目的語となる。イタリア語が *el* を置くのに対し、ラテン語では *tangit* の主語を明示しない。
 
 <!-- quote la-it 82 verse=ja/la-it -->
@@ -490,7 +490,7 @@
 
 <!-- quote la-la 114 verse=ja/la-la -->
 
-- *Iste sit nunc tibi primus* は *Questi ti fia hor primo* の訳だが、法が変わっている。*fia* は直説法未来「〜であろう」であるのに対し、*sit*（*sum* の接続法現在・3人称単数）は命令を表し、「彼は〜であれ」の意である。*Iste* は男性単数主格の主語、*primus* はその述語形容詞である。*nunc* は *hor* の訳であり、*tibi* は *ti* のように動詞の前にではなく副詞の後に置かれた関係の与格で、「お前にとって」の意である。
+- *Iste sit nunc tibi primus* は *Questi ti fia hor primo* の訳だが、法が変わっている。*fia* は直説法未来「〜であろう」であるのに対し、*sit*（*sum* の接続法現在・3人称単数）は命令を表し、「彼は〜であれ」の意である。*Iste* は男性単数主格の主語、*primus* はその述語形容詞である。*nunc* は *hor* の訳であり、*tibi* は *ti* のように動詞の前にではなく副詞の後に置かれた関係の与格で、「あなたにとって」の意である。
 - *et ego secundus* は *et io secondo* の省略を保つ。*ego* は主格で、*secundus* をその述語とし、繫辞を繰り返さない。
 
 ## 115–126行 — ただ1つの影と浅瀬の渡り

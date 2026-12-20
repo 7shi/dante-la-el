@@ -130,7 +130,7 @@
 
 - *Ideo, dixit magister* は *Però, disse ’l maestro* に倣っている。*ideo* は「それゆえ」の意で、*dixit* は *dico* の能動態直説法完了3人称単数、主格の *magister* は冠詞を伴わず動詞の後に置かれる。*si tu truncas* は *se tu tronchi* に忠実に従い、主語の明示まで引き継いでいる。*truncas*（*trunco* の能動態直説法現在2人称単数）は、未来の *fient* が実現する条件を示す。
 - *Aliquam frondulam* は *truncas* の対格目的語であり、不定の *qualche* に *aliquam*（*aliquis* の女性単数）を、指小形 *fraschetta* に *frondulam*（*frons, frondis*「茂った葉」に由来）を対応させている。*ex una ex istis plantis* は *d’una de este piante* にある2つの関係を再現する。小枝を取るのは *ex una*「一本から」であり、その一本を選ぶのは *ex istis plantis*「これらの草木のうちから」である。どちらの前置詞も奪格を支配する。*una* が女性なのは、省かれた名詞が *planta* だからである。
-- *Cogitamina*（*cogitamen* の中性複数主格）は *li pensier* に対応する主語である。*que*（*quae* に当たる中性複数対格）は *habet*（*habeo* の能動態直説法現在3人称単数）の目的語である。したがって *que habet* は「彼が抱いている」の意で、*c’hai*「お前が抱いている」とは異なる。先行する *tu truncas* には、これに相当する人称の変化はない。
+- *Cogitamina*（*cogitamen* の中性複数主格）は *li pensier* に対応する主語である。*que*（*quae* に当たる中性複数対格）は *habet*（*habeo* の能動態直説法現在3人称単数）の目的語である。したがって *que habet* は「彼が抱いている」の意で、*c’hai*「あなたが抱いている」とは異なる。先行する *tu truncas* には、これに相当する人称の変化はない。
 - *fient*（*fio*「～になる」の直説法未来3人称複数）は再帰形 *si faran* に代わる。*omnia* は *cogitamina* に一致し、述語形容詞 *clara* も同じく中性複数である。*clara* は結果を異なる仕方で解釈している。考えは「明らか」になるのであって、*monchi*「断ち切られた」状態になるのではない。そのためラテン語では *tronchi* と *monchi* の言葉の響き合いが失われる。
 
 <!-- quote la-it 31-32 verse=ja/la-it -->
@@ -213,7 +213,7 @@
 - *Si ipse potuisset credere prius* は *S’elli avesse potuto creder prima* の語順を保つ。*ipse*（男性単数主格）は明示された主語 *elli* に当たり、必ずしも「彼自身」を意味しない。*potuisset*（*possum* の能動態接続法過去完了3人称単数）は複合形 *avesse potuto* を1語の動詞形で訳し、能動態現在不定詞 *credere* を取る。*prius* は「前もって」を意味する比較級の副詞である。
 - *Respondit sapiens meus* は *Rispose ’l savio mio* と同じく、条件節の途中に挿入される。*Respondit* はここでは *respondeo* の能動態直説法完了3人称単数である。*sapiens* はもと *sapio* の現在分詞であるが、ここでは「賢者」の意の名詞として用いられ、冠詞 *’l* に当たる語を必要としない。*o anima lesa* では呼格の小辞 *o* が加わる。*lesa* は *laedo* の受動態完了分詞 *laesa* に当たる形で、*anima* と一致して女性単数呼格となる。
 - *Quidquid vidit* は、指示詞と関係代名詞の組み合わせ（*ciò c’ha veduto*）を、1語の不定関係代名詞 *quidquid*「何であれ」に置き換える。これは中性対格で *vidit*（*video* の能動態直説法完了3人称単数）の目的語となり、関係節全体が *credere* の目的語となる。*cum meo rythimo* は *co’la mia rima* に倣い、*cum* と奪格で「私の詩句によって」を表す。*rythimo* は韻律または詩句を表す語の中世の綴りである。限定を表す *pur* に個別に対応する訳語はない。
-- *Non in te manum extendisset* で、過去の事実に反する条件文が完結する。*extendisset*（*extendo* の能動態接続法過去完了3人称単数）は *potuisset* に呼応し、イタリア語の条件法過去 *non haverebbe … distesa* を訳す。ラテン語では動詞全体が末尾に置かれる。*in te* は方向の対格を用いて「お前に向かって」を表す。*manum*（*manus* の単数対格）に冠詞は不要である。
+- *Non in te manum extendisset* で、過去の事実に反する条件文が完結する。*extendisset*（*extendo* の能動態接続法過去完了3人称単数）は *potuisset* に呼応し、イタリア語の条件法過去 *non haverebbe … distesa* を訳す。ラテン語では動詞全体が末尾に置かれる。*in te* は方向の対格を用いて「あなたに向かって」を表す。*manum*（*manus* の単数対格）に冠詞は不要である。
 
 <!-- quote la-it 50-51 verse=ja/la-it -->
 
@@ -230,7 +230,7 @@
 - *Sed dicas sibi* は *Ma dilli* を、命令法ではなく命令を表す接続法現在（*dicas*、*dico* の能動態2人称単数）で訳す。*sibi* は告げる相手を示す *-lli* の訳で、*dicas* の主語とは別の3人称の人物を指す。古典ラテン語なら通常 *ei* を用いるところである。
 - *qui fuisti* は *chi tu se’* の時制を現在から過去に変える。主語 *tu* は動詞の語尾に委ねられる。*qui* は「誰」を意味する述語の主格であり、*fuisti* は *sum* の直説法完了2人称単数である。この間接疑問では、古典ラテン語で通例の接続法ではなく、直説法が保たれる。
 - *ita quod … faciat* は目的を表す *acciò che … rinfreschi* を、古典ラテン語の *ut* ではなく、「……するように」を意味する中世の接続詞句で訳す。*in recompensa alicuius emende* は *’nvece d’alcuna emenda* に倣う。*in* は中世の語 *recompensa*「報い」の奪格を取り、*alicuius*（*aliquis* の単数属格）は *emende*（*emenda* の単数属格で、*-ae* に代えて *-e* を用いる）を修飾する。
-- *tuam famam recentem faciat* は、1語の動詞 *rinfreschi* を、*faciat*（*facio* の能動態接続法現在3人称単数）に目的語と述語形容詞を添えた構文に展開する。*recentem* は女性単数対格で *famam* と一致し、全体で「お前の名声を新たにする」の意となる。*In mundo superius* は *nel mondo su* の副詞を保つ。*mundo* は場所を表す *in* に続く奪格であるが、*superius* は「上に」を意味する比較級の副詞であり、*mundo* と一致する形容詞ではない。
+- *tuam famam recentem faciat* は、1語の動詞 *rinfreschi* を、*faciat*（*facio* の能動態接続法現在3人称単数）に目的語と述語形容詞を添えた構文に展開する。*recentem* は女性単数対格で *famam* と一致し、全体で「あなたの名声を新たにする」の意となる。*In mundo superius* は *nel mondo su* の副詞を保つ。*mundo* は場所を表す *in* に続く奪格であるが、*superius* は「上に」を意味する比較級の副詞であり、*mundo* と一致する形容詞ではない。
 - *ad quem redire sibi licet* では、*dove tornar* に暗に含まれる方向を、*ad* と、*mundo* を受ける男性単数対格の関係代名詞 *quem* で明示する。非人称の *licet*（能動態直説法現在3人称単数）は、能動態現在不定詞 *redire* と、許可を受ける人を示す与格 *sibi* を取る。ここでも *sibi* はイタリア語の3人称の与格に対応し、この箇所では *li* に当たる。
 
 <!-- quote la-it 55-56 verse=ja/la-it -->
@@ -356,7 +356,7 @@
 
 - *Ideo reincepit* は *Però ricominciò* を再現する。*ideo* は前文からの帰結を示し（「それゆえ」）、*reincepit*（*reincipio* の能動態直説法完了3人称単数）は動詞1語で「再び始めた」を表す。
 - *Si homo tibi faciat* は *Se l’huom ti faccia* に従い、条件の形をとる定型表現で願いを述べ、それに続く依頼を導く。*homo*（単数主格）には *l’* に対応する冠詞も指示詞も付かない。*tibi* は誰のためにその行為がなされるかを示す与格である。*faciat* は *facio* の能動態接続法現在3人称単数で、*faccia* に対応する。
-- *Libere illud quod tuum dicere querit* は *Liberamente ciò che ’l tuo dir prega* の語順を保つ。*Libere* は *faciat* を修飾し、*illud* はその中性対格の目的語である。関係代名詞 *quod* は *querit* の対格の目的語である。*tuum dicere* では *dico* の能動態現在不定詞を中性名詞として用いており（「お前の語ること」）、*’l tuo dir* が *prega* の主語であるのと同じく、句全体が *querit* の主語である。*querit*（*quaero* の能動態直説法現在3人称単数で、*ae* を *e* と書く中世の綴り）は、ここでは「求める」の意味である。
+- *Libere illud quod tuum dicere querit* は *Liberamente ciò che ’l tuo dir prega* の語順を保つ。*Libere* は *faciat* を修飾し、*illud* はその中性対格の目的語である。関係代名詞 *quod* は *querit* の対格の目的語である。*tuum dicere* では *dico* の能動態現在不定詞を中性名詞として用いており（「あなたの語ること」）、*’l tuo dir* が *prega* の主語であるのと同じく、句全体が *querit* の主語である。*querit*（*quaero* の能動態直説法現在3人称単数で、*ae* を *e* と書く中世の綴り）は、ここでは「求める」の意味である。
 - *Spiritus incarcerate* は *Spirito incarcerato* と同じく、願いと依頼の間に置かれる。*Spiritus* は第4変化名詞 *spiritus* の単数呼格である。これと一致する *incarcero* の受動態完了分詞の男性単数形 *incarcerate* を見れば、呼格であることは明らかである。
 - *adhuc tibi placeat* は *ancor ti piaccia* の忠実な訳である。*adhuc* はここでは「さらに」の意味である。*placeat*（*placeo* の能動態接続法現在3人称単数）は丁寧な願いを表し、誰にとって喜ばしいかを与格の *tibi* で示す。その人にとって何が喜ばしいのかは、後に続く不定詞で表される。
 
@@ -589,7 +589,7 @@
 <!-- quote la-la 139-141 verse=ja/la-la -->
 
 - *Et ipse ad nos* は *Et elli a noi* に倣い、発話を表す動詞を明示しない。*ipse*（男性・主格・単数）は人称代名詞「彼」として働き、*ad nos* は語りかける相手を示す。*O anime* は複数呼格で、*ae* の代わりに *e* と綴る。
-- *que appulse estis* は、分詞を助動詞の前に置く点でも *che giuncte sete* に倣っている。*Que* と *appulse* はそれぞれ *quae* と *appulsae* に当たる。関係代名詞は *estis* の主語なので主格であり、分詞はそれと女性複数で一致する。*appulse estis* は形の上では *appello, appellere*「岸に着ける」の直説法・完了・受動態・2人称複数であるが、ここではイタリア語の *essere* を用いた複合形と同じく「あなた方は到着した」の意である。
+- *que appulse estis* は、分詞を助動詞の前に置く点でも *che giuncte sete* に倣っている。*Que* と *appulse* はそれぞれ *quae* と *appulsae* に当たる。関係代名詞は *estis* の主語なので主格であり、分詞はそれと女性複数で一致する。*appulse estis* は形の上では *appello, appellere*「岸に着ける」の直説法・完了・受動態・2人称複数であるが、ここではイタリア語の *essere* を用いた複合形と同じく「あなたがたは到着した」の意である。
 - *ad videndum* は、目的を表す不定詞 *a veder* を、*ad* と *video* の動名詞の対格で訳している。この動名詞自体が対格の目的語 *dilacerationem inhonestam* を取る。ラテン語なら目的語と一致する動形容詞を用いることもできるが、セッラヴァッレは動詞形、名詞、形容詞というイタリア語の語順を保っている。*dilacerationem* は *stratio* が表す引き裂くという動作を明示する。
 - *Que habet membra mea sic a me disiuncta* は *C’ha le mie fronde sì da me disgiuncte* の語順を保つ。この *que* は女性単数で、先行詞 *dilacerationem* は対格だが、それ自体は *habet* の主語なので主格である。*membra mea*「私の肢体」が *le mie fronde* に代わり、冠詞がなくなり、所有詞は名詞の後に置かれる。*disiuncta*（*disiungo* の受動態完了分詞）は *membra* と中性・対格・複数で一致する。*ha … disgiuncte* が複合過去であるのに対し、目的語と分詞を伴う *habet*（*habeo* の直説法・現在・3人称単数）には、「私の肢体を切り離された状態にしている」という結果状態の読みも成り立つ。*a me* は *da me* と同じく分離を表す。
 
@@ -644,4 +644,4 @@
 
 *quae* を *que*、*praesagio* を *presagio*、*mihi* を *michi*、*damni* を *dampni* と書くところに、中世の綴りが見られる。綴り以上に特徴的なのは、イタリア語の語をそのままラテン語に取り込むことである。*rostam* は *rosta* にラテン語の格語尾を付けた形であり、*accorat* には *m’acchora* に含まれる心臓への言及が残る。ただし、形が似ていても意味まで保たれるとは限らない。*fultos* は音の上では *folti*「密生した」を思わせるが、通常は「支えられた」を意味する。
 
-前後の構文がよく似ているからこそ、かえって相違が際立つことがある。*monchi*「途中で断たれた」は *tronchi*「お前が断つ」と響き合うが、*clara*「明らかな」は、思いがどうなったかを示す一方で、語の響き合いを失っている。同じく、*de me facere vilipendium* は *di me fare schermo* の語順を保ちながら、「私を盾にする」という意味を「私を軽蔑して扱う」に変えている。ただし、相違がすべて訳者の選択によるとは限らない。バルトロメオの本文では *sensi*「感覚」であるのに対し、*venas*「静脈」はむしろ、イタリア語本文に *vene* という異読があったことを示唆する。
+前後の構文がよく似ているからこそ、かえって相違が際立つことがある。*monchi*「途中で断たれた」は *tronchi*「あなたが断つ」と響き合うが、*clara*「明らかな」は、思いがどうなったかを示す一方で、語の響き合いを失っている。同じく、*de me facere vilipendium* は *di me fare schermo* の語順を保ちながら、「私を盾にする」という意味を「私を軽蔑して扱う」に変えている。ただし、相違がすべて訳者の選択によるとは限らない。バルトロメオの本文では *sensi*「感覚」であるのに対し、*venas*「静脈」はむしろ、イタリア語本文に *vene* という異読があったことを示唆する。

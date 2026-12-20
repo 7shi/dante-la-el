@@ -141,7 +141,7 @@
 
 <!-- quote la-la 36 verse=ja/la-la -->
 
-- *Si es sapiens* は *Se’savio* を条件節にする。ここに掲げられたイタリア語が「汝は賢明である」とするのに対し、セッラヴァッレは「もし汝が賢明であるなら」とする。*es* は *sum* の直説法現在2人称単数で、*sapiens* は単数主格の述語形容詞である。
+- *Si es sapiens* は *Se’savio* を条件節にする。ここに掲げられたイタリア語が「あなたは賢明である」とするのに対し、セッラヴァッレは「もしあなたが賢明であるなら」とする。*es* は *sum* の直説法現在2人称単数で、*sapiens* は単数主格の述語形容詞である。
 - *intelligis melius* は *intendi me’* に従う。*intelligis* は *intellego* の能動態直説法現在2人称単数で、*melius* は「よりよく」の意の比較級の副詞である。*quam ego ratiociner* は比較節 *ch’io non ragiono* の訳で、明示された主語は保つが、イタリア語で比較に用いられ、動詞を否定するものではない *non* は訳さない。*ratiociner* は形式受動態動詞 *ratiocinor* の接続法現在1人称単数で、形は受動態だが意味は能動態である。イタリア語の直説法「私は語る」に代えて接続法を用いることで、話者がどこまで言葉にできるかを比較の基準としている。
 
 ## 37–48行 — 臆病と放棄された企て
@@ -210,7 +210,7 @@
 
 - *Dicam tibi* は *Dirotti* の要素を2語に分けている。ここで *dicam* は *dico* の能動態直説法未来1人称単数であり、*tibi* は話しかける相手を表す与格で、前接語 *-ti* に対応する。
 - *quare veni et quid intellexi* は「なぜ私が来たか、そして何を私が理解したか」という2つの間接疑問を並列する。*quare* は疑問を表し、*quid* は *intellexi* の対格の目的語である。*veni*（*venio* の形）も *intellexi*（*intellego* の形）も能動態直説法完了1人称単数である。古典ラテン語なら通常は接続法を用いるところで、セッラヴァッレはイタリア語の直説法を保っている。原文に明示された *io* は省き、*intesi* は「聞いた」ではなく「理解した」の意に取っている。
-- *In primo puncto* は *Nel primo punto* に忠実で、ある時点を特定するのに *in* を用い、これに奪格を伴わせている。*quando* は *che* が時を表すことを明示する。*de te* は「汝のことで」というイタリア語の前置詞構文を保つ。*mi dolve* では悲しみを感じた者を *mi* で示すが、*dolui*（*doleo* の能動態直説法完了1人称単数）では人称語尾で示す。
+- *In primo puncto* は *Nel primo punto* に忠実で、ある時点を特定するのに *in* を用い、これに奪格を伴わせている。*quando* は *che* が時を表すことを明示する。*de te* は「あなたのことで」というイタリア語の前置詞構文を保つ。*mi dolve* では悲しみを感じた者を *mi* で示すが、*dolui*（*doleo* の能動態直説法完了1人称単数）では人称語尾で示す。
 
 <!-- quote la-it 52 verse=ja/la-it -->
 
@@ -333,7 +333,7 @@
 
 <!-- quote la-la 81 verse=ja/la-la -->
 
-- *Plus non quero* は非人称表現 *non t’è huopo*「汝には必要がない」を「私は求めない」という人称表現に改める。*quero*（*quaero* に当たり、*quaero* の能動態直説法現在1人称単数）では *ae* の代わりに *e* を用いる。副詞の *plus* は *Più* と同じく冒頭に置かれる。
+- *Plus non quero* は非人称表現 *non t’è huopo*「あなたには必要がない」を「私は求めない」という人称表現に改める。*quero*（*quaero* に当たり、*quaero* の能動態直説法現在1人称単数）では *ae* の代わりに *e* を用いる。副詞の *plus* は *Più* と同じく冒頭に置かれる。
 - *ut aperias* は求める内容を示す名詞節で、*aperio* の能動態接続法現在2人称単数を用いる。こうして、不定詞 *aprirmi* に代わって定形動詞が用いられ、*è huopo* に伴う *t’* が指す人物がその主語となる。*michi* は与格の *-mi* を独立した語で表し、*tuum talentum* は中性単数対格で *aperias* の目的語となる。*talentum* は古代ラテン語での重量単位または貨幣単位の意味ではなく、イタリア語の *talento* の「望み」という意味を受け継いでいる。
 
 ## 82–93行 — ベアトリーチェが恐れない理由
@@ -343,7 +343,7 @@
 <!-- quote la-la 82-84 verse=ja/la-la -->
 
 - *Sed dicas michi causam* は *Ma dimmi la cagion* の訳である。*dimmi* の命令法に代わり、*dicas* は命令の意味をもつ接続法現在（*dico* の能動態2人称単数）で、「告げよ」の意である。イタリア語で動詞に付いた代名詞は、ラテン語では独立した与格 *michi* となる。これは *mihi* の中世の綴りである。*causam* は対格の目的語で、冠詞を伴わない。
-- *quare*「なぜ」は、*la cagion* に続く *che* の意味を明示する。セッラヴァッレは *tibi* を82行の末尾に置く一方、*non caves* は83行に送る。*caves*（*caveo* の能動態直説法現在2人称単数）は「汝は警戒する、用心する」の意である。*tibi* は主語を指す与格で、*ti guardi* の *ti* に当たる。*quare* に続く直説法は、古典ラテン語の間接疑問で通例用いられる接続法ではなく、直接疑問の形に従っている。
+- *quare*「なぜ」は、*la cagion* に続く *che* の意味を明示する。セッラヴァッレは *tibi* を82行の末尾に置く一方、*non caves* は83行に送る。*caves*（*caveo* の能動態直説法現在2人称単数）は「あなたは警戒する、用心する」の意である。*tibi* は主語を指す与格で、*ti guardi* の *ti* に当たる。*quare* に続く直説法は、古典ラテン語の間接疑問で通例用いられる接続法ではなく、直接疑問の形に従っている。
 - *a descendendo* は *dello scender* の構造によく従っている。イタリア語の前置詞と名詞用法の不定詞が、*a* と *descendo* の動名詞の単数奪格との組み合わせになり、「降りることに対して」の意を表す。*inferius* は「より下へ」を意味する比較級の副詞で、*quaggiù* の訳である。*in istud centrum* の対格は到達点を表し、中性単数の *istud* が *questo centro* の指示詞に当たる。
 - *Ab amplo loco* は、*ab* と分離の奪格で *dall’ampio loco* を再現する。場所を表す関係副詞 *ove* に対し、セッラヴァッレは方向を表す *ad quem*「そこへ」を用いる。*quem* は男性単数で、*loco* を指す。*redire*（*redeo* の不定詞能動態現在）は *ardes*（*ardeo* の能動態直説法現在2人称単数）の補語である。こうして *ardi* の比喩と、*tu* を明示した *tornar tu ardi* の語順とがともに保たれる。
 
@@ -492,7 +492,7 @@
 <!-- quote la-la 119-120 verse=ja/la-la -->
 
 - *Ante illam feram* は *dinanzi da la fiera* と同じく冒頭に置かれる。*Ante* は対格 *feram* を支配し、「～の前に」という位置を表す。そこから引き離すという意味は *eripui* が担っており、*da* に相当する別の語があるわけではない。イタリア語が冠詞 *la* を置く箇所で、*ille* の女性単数対格である指示詞 *illam* は「あの」という意味を加える。
-- *te eripui* では *ti levai* と同じく代名詞が動詞の前に置かれる。*eripui* は *eripio* の能動態直説法完了1人称単数で、「私は汝をさっと奪い去った」と、引き離す動作をより強く表す。*te* はその直接目的語である。
+- *te eripui* では *ti levai* と同じく代名詞が動詞の前に置かれる。*eripui* は *eripio* の能動態直説法完了1人称単数で、「私はあなたをさっと奪い去った」と、引き離す動作をより強く表す。*te* はその直接目的語である。
 - *Que* は *quae* の中世の綴り（*ae* に代えて *e*）で、女性単数主格である。先行詞 *feram* は対格だが、関係代名詞自体は *surripuit* の主語である。単数属格の *pulchri montis* は *del bel monte* と同じく、修飾する句の前に置かれる。中性単数対格の *breve iter* は、*el corto andar* を、名詞化した不定詞ではなく「道のり」を意味する名詞で訳している。
 - *tibi surripuit* は *ti tolse* の語順を保つ。*surripuit* は *surripio*「ひそかに奪い去る」の能動態直説法完了3人称単数である。*breve iter* は奪われたものを、与格の *tibi* はそれを奪われた人を示す。英訳は “had robbed” として奪う行為をさらに前の時点に置くが、ラテン語は単純な完了形である。
 
@@ -500,7 +500,7 @@
 
 <!-- quote la-la 121 verse=ja/la-la -->
 
-- *Ergo* は *dunque* の訳だが、*quid dicis?*「汝は何を言うのか」は *che è?*「それは何か」をそのまま訳したものではない。*quid* は中性対格の目的語で、これを取る *dicis* は *dico* の能動態直説法現在2人称単数である。ラテン語はイタリア語の繫辞を残さず、聞き手に直接問いかけている。
+- *Ergo* は *dunque* の訳だが、*quid dicis?*「あなたは何を言うのか」は *che è?*「それは何か」をそのまま訳したものではない。*quid* は中性対格の目的語で、これを取る *dicis* は *dico* の能動態直説法現在2人称単数である。ラテン語はイタリア語の繫辞を残さず、聞き手に直接問いかけている。
 - 反復される *perchè, perchè* に代えて、*quare*「なぜ」を1度だけ用いる。*desistis* は *desisto* の能動態直説法現在2人称単数で、*restai* を「ためらって踏みとどまる」の意に取っている。ラテン語では人称にも時制にも曖昧さがない。
 
 <!-- quote la-it 122 verse=ja/la-it -->
@@ -522,7 +522,7 @@
 
 - ここでの *Postquam* は、時を表す115行の *postquam* とは異なり、理由を表す *da po’ che*「～であるからには」の訳である。これに導かれる節は直前の問いの根拠を示し、直説法現在の2つの動詞 *curant* と *promictit* が並列されている。
 - *tales tres domine benedicte* は *tai tre donne benedecte* の語順を保つ。*tales* は「そのような」の意で、数詞 *tres* とともに、*curant* の主語 *domine* に一致して複数主格となっている。*domine benedicte* は *dominae benedictae* に当たり、女性複数主格の2つの語尾はいずれも *ae* を *e* とする中世の綴りである。*benedicte* は *benedico* の受動態完了分詞を形容詞として用いたものである。
-- *Curant* は *curo* の能動態直説法現在3人称複数で、*curan* に直接対応するが、*per te* は *de te* に置き換わる。ラテン語では人をそのまま *curant* の直接目的語とせず、*de* と奪格を用いて「汝のことを気にかける」とする。*in curia celesti* は *ne la corte del cielo* の場所を表す構文を保ち、*curia* を単数奪格に置く。これに一致する形容詞 *celesti*（古典ラテン語の綴りは *caelesti*、辞書形は *caelestis*）が *del cielo* に代わる。
+- *Curant* は *curo* の能動態直説法現在3人称複数で、*curan* に直接対応するが、*per te* は *de te* に置き換わる。ラテン語では人をそのまま *curant* の直接目的語とせず、*de* と奪格を用いて「あなたのことを気にかける」とする。*in curia celesti* は *ne la corte del cielo* の場所を表す構文を保ち、*curia* を単数奪格に置く。これに一致する形容詞 *celesti*（古典ラテン語の綴りは *caelesti*、辞書形は *caelestis*）が *del cielo* に代わる。
 - *Et meum loqui* は *e’l mio parlar* を忠実になぞっている。*loqui* は形式受動態動詞 *loquor* の現在不定詞で、意味は能動態であり、「私が語ること」として主語をなす。*meum* は名詞化した不定詞に応じて中性単数となる。イタリア語の冠詞に相当する独立した語はラテン語にはない。
 - *tantum bonum* は *tanto ben* を「それほど多くの善」という中性単数対格の名詞句で訳したもので、直接目的語である。*tibi* は *ti* に対応し、受け手を示す与格である。*promictit* は *promitto* の能動態直説法現在3人称単数 *promittit* に当たる、ここでの中世の綴りである。*-tt-* に代えて *-ct-* とする綴りは、写本のイタリア語 *promecte* にも見られる。
 
