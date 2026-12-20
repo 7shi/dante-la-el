@@ -1,0 +1,513 @@
+/* dante-la-el site (the design of ilias-latina) */
+
+:root {
+    --paper: #f7f3ea;
+    --paper-raised: #fffdf8;
+    --ink: #000;
+    --ink-soft: #000;
+    --ink-faint: #000;
+    --link-soft: #5d554c;
+    --link-faint: #6f665b;
+    --rule: #ddd3c2;
+    --rule-soft: #ebe4d6;
+    --accent: #8a2f24;
+    --accent-soft: #f1e1d9;
+    --sidebar-bg: #efe8da;
+    --sic-bg: #f6e7b8;
+    --font-text: "Gentium Book Plus", "Gentium Plus", "Noto Serif", Georgia, serif;
+    --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --sidebar-width: 17rem;
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --paper: #1c1a17;
+        --paper-raised: #23201c;
+        --ink: #e8e1d5;
+        --ink-soft: #b9b0a3;
+        --ink-faint: #9a9184;
+        --link-soft: #b9b0a3;
+        --link-faint: #9a9184;
+        --rule: #3b362f;
+        --rule-soft: #2e2a25;
+        --accent: #e09a85;
+        --accent-soft: #3a2621;
+        --sidebar-bg: #181613;
+        --sic-bg: #4a3f1c;
+        color-scheme: dark;
+    }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-padding-top: 1.5rem; }
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-text);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+}
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* --- layout ------------------------------------------------------------ */
+
+.layout { display: flex; min-height: 100vh; }
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    flex: 0 0 var(--sidebar-width);
+    width: var(--sidebar-width);
+    height: 100vh;
+    overflow-y: auto;
+    padding: 1.5rem 1.25rem 2rem;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+.content {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 52rem;
+    padding: 2.5rem 3rem 3rem;
+}
+
+/* --- sidebar ----------------------------------------------------------- */
+
+.sidebar-title a {
+    font-family: var(--font-text);
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.sidebar-group {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+
+.sidebar-book { margin-bottom: 1rem; }
+.sidebar-book h2 { margin: 0 0 0.25rem; font-size: 0.9375rem; font-weight: 600; }
+.sidebar-book h3 { margin: 0.35rem 0 0.2rem; font-size: 0.875rem; font-weight: 500; }
+
+.sidebar a { color: var(--link-soft); text-decoration: none; }
+.sidebar a:hover { color: var(--accent); }
+.sidebar a.active { color: var(--accent); font-weight: 600; }
+.sidebar-book h2 a { color: var(--ink); }
+
+.sidebar ul { list-style: none; margin: 0; padding: 0; }
+
+.sidebar-volumes { padding-left: 0.75rem !important; }
+.sidebar-files { padding-left: 0.75rem !important; border-left: 1px solid var(--rule); }
+.sidebar-files > li { padding: 0.15rem 0; }
+.sidebar-files > li.sidebar-part {
+    padding: 0.6rem 0 0.15rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.sidebar-files > li.sidebar-part:first-child { padding-top: 0.15rem; }
+
+.sidebar-pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem;
+    margin: 0.4rem 0 0.4rem !important;
+}
+
+.sidebar-pages a {
+    display: inline-block;
+    min-width: 2.4em;
+    padding: 0.1rem 0.25rem;
+    border-radius: 3px;
+    background: var(--paper-raised);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.sidebar-pages a:hover { background: var(--accent-soft); }
+
+/* The cantos as tiles of their numbers; the pages of the current canto
+   under them. */
+.sidebar-cantos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(2rem, 1fr));
+    gap: 0.2rem;
+    margin: 0.2rem 0 0.2rem !important;
+}
+.sidebar-cantos a {
+    display: block;
+    padding: 0.15rem 0;
+    border-radius: 3px;
+    background: var(--paper-raised);
+    font-size: 0.8125rem;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+.sidebar-cantos a:hover { background: var(--accent-soft); }
+.sidebar-cantos a.active { background: var(--accent); color: var(--paper-raised); }
+.sidebar-cantos + .sidebar-pages { margin-top: 0.6rem !important; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
+
+/* --- page header and prose -------------------------------------------- */
+
+.page-header { margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+
+.eyebrow {
+    margin: 0 0 0.25rem;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.eyebrow a { color: var(--link-faint); }
+
+h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
+.subtitle { margin: 0.4rem 0 0; color: var(--ink-soft); font-size: 1.05rem; font-style: italic; }
+html[lang="ja"] .subtitle { font-style: normal; }
+
+.source-note { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.95rem; }
+.source-note p { margin: 0; }
+
+.prose { max-width: 40rem; margin-bottom: 2rem; }
+.prose h2 { margin: 2rem 0 0.75rem; font-size: 1.375rem; }
+.prose h3 { margin: 1.5rem 0 0.5rem; font-size: 1.125rem; }
+.prose ul { padding-left: 1.25rem; }
+.prose li { margin-bottom: 0.4rem; }
+.prose code { font-size: 0.9em; }
+
+/* The contents of a volume, from the tables of its README. */
+.contents { margin-bottom: 2rem; }
+.contents h2 { margin: 2rem 0 0.5rem; font-size: 1.375rem; }
+.contents h3 { margin: 1.75rem 0 0.5rem; font-size: 1.0625rem; }
+.contents table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+.contents th {
+    padding: 0.3rem 0.5rem;
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--ink-faint);
+}
+.contents td { padding: 0.3rem 0.5rem; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.contents td.col-pages { white-space: nowrap; font-family: var(--font-ui); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.contents td.col-canto { white-space: nowrap; }
+
+/* The volumes of a book of several volumes. */
+.volume-list { padding-left: 1.25rem; }
+.volume-list li { margin-bottom: 0.4rem; }
+
+/* --- transcription ----------------------------------------------------- */
+
+.transcription { overflow-wrap: break-word; }
+.transcription p { margin: 0 0 0.9rem; }
+.transcription h2 { margin: 1.75rem 0 0.75rem; font-size: 1.375rem; line-height: 1.3; }
+.transcription h3, .transcription h4 {
+    margin: 1.5rem 0 0.5rem;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+/* Greek is not set in capitals by text-transform: it would lose its
+   accents. */
+.transcription:lang(grc) h3, .transcription:lang(grc) h4 { text-transform: none; letter-spacing: 0; font-size: 0.875rem; }
+
+.page-mark {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 2.25rem 0 1rem;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+}
+.page-mark::before { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.page-mark a { color: var(--link-faint); text-decoration: none; }
+.page-mark a:hover, .page-mark:target a { color: var(--accent); }
+.transcription > .page-mark:first-child { margin-top: 0; }
+
+/* A quotation set indented in the print (Serravalle's commentary). */
+.transcription blockquote { margin: 0 0 0.9rem 2rem; font-size: 0.95rem; }
+.transcription blockquote p { margin: 0 0 0.5rem; }
+.transcription blockquote p:last-child { margin-bottom: 0; }
+
+/* Verse: the line breaks of the print, its numbers in the margin. */
+.transcription p.verse { padding-right: 3rem; }
+.vnum {
+    float: right;
+    margin-right: -3rem;
+    width: 2.5rem;
+    text-align: right;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    line-height: 1.6rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    text-decoration: none;
+}
+a.vnum:hover, .vnum:target { color: var(--accent); }
+/* Serravalle numbers each tercet at its first line, on the left. */
+.vnum-lead {
+    display: inline-block;
+    min-width: 2rem;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    text-decoration: none;
+}
+a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
+
+/* A misprint of the book, corrected; the printed form in its title. */
+.sic { background: var(--sic-bg); border-radius: 2px; padding: 0 0.1em; cursor: help; }
+.sic-removed { display: inline-block; width: 0.5em; height: 1em; vertical-align: text-bottom; }
+
+/* The marginal labels of the Temple Classics, beside their line. */
+.label {
+    float: right;
+    max-width: 11rem;
+    margin: 0.2rem 0 0.2rem 1rem;
+    padding-left: 0.5rem;
+    border-left: 2px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.6875rem;
+    font-style: normal;
+    line-height: 1.35;
+    color: var(--ink-faint);
+}
+
+/* Footnotes, kept at the foot of their page. */
+.fnref { font-family: var(--font-ui); font-size: 0.6875rem; line-height: 0; }
+.fnref a { text-decoration: none; padding: 0 0.1em; }
+.footnote {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0 0 0.6rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.footnote:target { background: var(--accent-soft); }
+.footnote .fn-num { flex: 0 0 1.5rem; font-family: var(--font-ui); font-size: 0.75rem; text-align: right; text-decoration: none; padding-top: 0.15rem; }
+.footnote .fn-body { flex: 1 1 auto; min-width: 0; }
+.footnote .fn-body p { margin: 0 0 0.4rem; }
+.footnote .fn-body p:last-child { margin-bottom: 0; }
+
+.transcription img { display: block; max-width: 100%; height: auto; margin: 0.5rem auto 1rem; }
+
+/* Tables (the family tables of the Temple Classics) */
+.transcription table { border-collapse: collapse; width: 100%; margin: 0 0 1.25rem; font-size: 0.95rem; }
+.transcription th {
+    padding: 0.3rem 0.5rem;
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: var(--ink-faint);
+}
+.transcription td { padding: 0.25rem 0.5rem; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+
+/* The tabs of a text and its translation.  The rule under the tabs is a
+   shadow, which the current tab covers, so that a row of tabs too wide for
+   a phone can scroll on its own. */
+.variant-tabs { display: flex; gap: 0.25rem; margin: 1rem 0 0; font-family: var(--font-ui); font-size: 0.875rem; box-shadow: inset 0 -1px 0 var(--rule); overflow-x: auto; scrollbar-width: none; }
+.variant-tabs a, .variant-tabs span { flex: none; white-space: nowrap; text-align: center; line-height: 1.35; padding: 0.375rem 0.75rem; border: 1px solid transparent; border-bottom: none; border-radius: 4px 4px 0 0; text-decoration: none; }
+.variant-tabs a { color: var(--link-soft); }
+.variant-tabs a:hover { color: var(--accent); }
+.variant-tabs span { color: var(--ink); font-weight: 600; background: var(--paper); border-color: var(--rule); }
+.draft-note { margin: 0.75rem 0 0; font-family: var(--font-ui); font-size: 0.875rem; color: var(--ink-soft); }
+
+/* The Japanese pages; on those of the English books, the Japanese of the
+   English of the poem after each paragraph (.beside). */
+html[lang="ja"] body, .beside { font-family: var(--font-text), "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+html[lang="ja"] body { line-height: 1.8; }
+html[lang="ja"] .sidebar, html[lang="ja"] .page-footer, html[lang="ja"] .eyebrow,
+html[lang="ja"] .variant-tabs, html[lang="ja"] .draft-note, html[lang="ja"] .contents th {
+    font-family: var(--font-ui), "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+}
+html[lang="ja"] .sidebar-title a { font-style: normal; }
+.transcription div.beside { margin: -0.4rem 0 1.1rem; padding-left: 0.9rem; border-left: 3px solid var(--rule); font-size: 0.95rem; line-height: 1.8; color: var(--ink-soft); }
+.transcription div.original p:last-child { margin-bottom: 0.9rem; }
+.transcription div.beside p { margin: 0 0 0.5rem; }
+.transcription div.beside p:last-child { margin-bottom: 0; }
+
+/* The verse of a translation beside its original, line for line. */
+.transcription table.verse-pair { width: 100%; margin: 0 0 1.25rem; font-size: 1rem; }
+.verse-pair td { padding: 0 0.75rem 0 0; border: none; line-height: 1.6; }
+.verse-pair td.pair-num { width: 2.5rem; padding-right: 0.5rem; text-align: right; }
+.verse-pair td.pair-original, .verse-pair td.pair-translation { width: 50%; }
+/* Under a table of the Greek and the Modern Greek (el-grc), the table of the
+   translations of the Greek. */
+.transcription table.verse-pair + table.verse-gloss { margin-top: -0.75rem; }
+.verse-gloss td.pair-gloss { width: 100%; }
+.verse-pair tr.tercet:not(:first-child) td { padding-top: 0.8rem; }
+.commentary-list { padding-left: 0; list-style: none; }
+.commentary-list li { margin: 0 0 0.3rem; }
+.commentary-list li > a { display: inline-block; min-width: 5.5rem; font-family: var(--font-ui); font-size: 0.875rem; }
+.pair-vnum {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    text-decoration: none;
+}
+a.pair-vnum:hover, .pair-vnum:target { color: var(--accent); }
+@media (max-width: 640px) {
+    .verse-pair, .verse-pair tbody, .verse-pair tr { display: block; }
+    .verse-pair tr { display: grid; grid-template-columns: 2rem 1fr; margin-bottom: 0.4rem; }
+    .verse-pair td.pair-num { grid-row: span 2; width: auto; }
+    .verse-pair td.pair-original, .verse-pair td.pair-translation { width: auto; }
+    .verse-pair td.pair-translation { color: var(--ink-soft); }
+}
+
+/* --- commentary pages (appendix) --------------------------------------
+   The design of dante-commentary: the whole canto, line by line, in the
+   sections of the commentary; a quote and the commentary after it make one
+   bordered unit, the lines no quote covers stand alone, dashed and dimmed. */
+
+.commentary-page .canto-intro,
+.commentary-page .conclusion {
+    background: var(--sidebar-bg);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+}
+.commentary-page .conclusion { margin: 2rem 0 0; }
+.commentary-page .conclusion h2 { margin-top: 0; font-size: 1.1rem; }
+.commentary-page .canto-intro > :last-child,
+.commentary-page .conclusion > :last-child,
+.commentary-page .commentary > :last-child { margin-bottom: 0; }
+.canto-subtitle { margin: 0.35rem 0 0; font-size: 1.1rem; color: var(--ink-soft); }
+.commentary-page .segment { margin-top: 1.5rem; }
+.commentary-page h2.segment-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 1.05rem;
+    margin: 0 0 0.5rem;
+}
+.segment-heading a { color: var(--ink); text-decoration: none; }
+.segment-range { font-family: var(--font-ui); font-size: 0.8rem; font-weight: 400; color: var(--link-faint); }
+.unit + .unit { margin-top: 1rem; }
+.bilingual {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 0.75rem 1.25rem;
+}
+.unit.plain .bilingual { background: transparent; border-style: dashed; }
+.unit.annotated:not(.no-commentary) .bilingual { border-radius: 12px 12px 0 0; border-bottom: none; }
+.bilingual .line {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr 1fr;
+    column-gap: 1.25rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+    line-height: 1.6;
+}
+.bilingual .line:last-child { border-bottom: none; }
+.bilingual .line.tercet-end { border-bottom-color: var(--accent); }
+.bilingual .lineno { text-align: right; padding-top: 0.15rem; }
+.bilingual .lineno a {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    text-decoration: none;
+}
+.bilingual .line:target .lineno a, .bilingual .lineno a:hover { color: var(--accent); }
+.commentary-page .commentary {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-top-color: var(--accent);
+    border-radius: 0 0 12px 12px;
+    padding: 1rem 1.25rem;
+}
+.commentary-page .commentary.commentary-only { border-top-color: var(--rule); border-radius: 12px; }
+/* A quote of lines outside the section (or in the closing section), set in
+   the commentary. */
+.commentary-page table.commentary-verse { margin: 0 0 0.9rem; font-size: 0.95rem; }
+.commentary-verse td.pair-num {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--link-faint);
+    vertical-align: top;
+    padding-top: 0.2rem;
+}
+@media (max-width: 640px) {
+    .bilingual .line { grid-template-columns: 2rem 1fr; row-gap: 0.15rem; }
+    .bilingual .lineno { grid-row: span 2; }
+    .bilingual .text:last-child { color: var(--ink-soft); }
+}
+
+/* --- pager and footer ------------------------------------------------- */
+
+.pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.875rem;
+}
+
+.page-footer {
+    margin-top: 3rem;
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    color: var(--ink-faint);
+}
+.page-footer p { margin: 0.25rem 0; }
+.page-footer a { color: var(--link-soft); }
+
+/* --- narrow screens ---------------------------------------------------- */
+
+@media (max-width: 860px) {
+    .layout { display: block; }
+    .sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--rule);
+        padding: 1rem 16px;
+    }
+    .sidebar-book { display: inline-block; vertical-align: top; margin-right: 1.5rem; }
+    .sidebar-book.current { display: block; }
+    .content { padding: 1.5rem 16px 2rem; }
+    h1 { font-size: 1.75rem; }
+    .label { max-width: 7rem; }
+}
