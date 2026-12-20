@@ -51,6 +51,7 @@ from pathlib import Path
 
 import markdown as md
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 from markdown.extensions import Extension
 from markdown.treeprocessors import Treeprocessor
 
@@ -1260,6 +1261,14 @@ def root_sources(lang: str = "en") -> tuple[Path, dict[str, str]]:
     return src, out
 
 
+def tab_label(name: str) -> Markup:
+    """The name of a variant on its tab: a qualifier in parentheses (the
+    grammar commentaries) goes on a second line, to keep the tabs narrow."""
+    if m := re.fullmatch(r"(.+?) ?([(（].+[)）])", name):
+        return Markup(f"{escape(m.group(1))}<br>{escape(m.group(2))}")
+    return Markup(escape(name))
+
+
 # --- build --------------------------------------------------------------
 
 
@@ -1270,6 +1279,7 @@ def main() -> None:
         trim_blocks=True,
         lstrip_blocks=True,
     )
+    env.filters["tab"] = tab_label
     books = []
     for key, name, lang, vols in BOOKS:
         volumes = [load_volume(*v) for v in vols]
