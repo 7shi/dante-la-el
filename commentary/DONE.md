@@ -19,3 +19,11 @@ On 2026-12-10 the line-by-line translations were moved to [`verse/`](../verse/),
 ## Quote references
 
 On 2026-12-10 the quote blocks of all 300 commentaries were written as references to their lines, one comment line each (`<!-- quote it 1-3 verse=el/it -->`), with `quote_refs.py collapse` of [`verse/scripts/`](../verse/scripts/), after checking that expanding every file gives it back exactly; `make fix-quotes` was replaced by `make expand`, and `scripts/generate.py` writes its answers as references.
+
+## Line ranges
+
+On 2026-12-20 the sections of all 300 commentaries were given the lines they cover (`<!-- lines 13-18 -->` under each heading but the closing one), so that the site sets each canto in the sections of its commentary, as dante-commentary does (see [templates/README.md](../templates/README.md)). The ranges were made by the rule of `scripts/line_ranges.py` (see [README.md](README.md#scriptsline_rangespy)); 40 quotes in 39 files were left out of the cores, as references to lines discussed in another section, and three sections start inside a tercet, each at a break of the sentence (`el/inferno/13` at 143, `eo/inferno/12` at 12, `eo/purgatorio/27` at 131). The prose was not changed; the structure was fixed where the rule needed it:
+
+- Four commentaries had two sections in the order opposite to the lines they quote, and were swapped and numbered again: `eo/inferno/05` (6 and 7), `eo/inferno/10` (1 and 2), `eo/purgatorio/05` (4 and 5), and `el/inferno/30` (4 and 5).
+- 24 commentaries had a second title under the first (17 as `##` in `el/` and `eo/`, 7 as `###` in `el/`), which repeated the title; it was deleted.
+- The sections of `en/purgatorio/14` were numbered (1. to 10.), as in the others.

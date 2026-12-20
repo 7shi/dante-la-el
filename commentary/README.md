@@ -15,7 +15,7 @@ The plan is in [PLAN.md](PLAN.md), and what is done in [DONE.md](DONE.md).
 
 For each canto, `<code>/<canticle>/<NN>.md` (`<code>` is `el`, `eo`, or `en`): headings per scene or theme, each quoting the key lines as `> N original` followed by `> (translation)`, then discussing their allegory and background; it ends with a closing section (`## Επίλογος — ...` in `el`). The translation quoted is line N of `verse/<code>/it/<canticle>/<NN>.txt`. The files hold each quote block as a reference to its lines, one comment line (`<!-- quote it 1-3 verse=el/it -->`; see `quote_refs.py` in [verse/README.md](../verse/README.md#scriptsquote_refspy)); `make expand` writes them with the quote blocks put in, into `build/<code>/` (not committed).
 
-Under each heading but the closing one, a comment gives the lines the section covers (`<!-- lines 13-18 -->`); the ranges tile the canto, and the site sets the canto by them (see [templates/README.md](../templates/README.md)). They were added after the commentaries were generated, by rule: the quotes of each section ascend section by section, leaving out as few as possible (a quote of lines discussed in another section), and a section starts at the first tercet after the last line quoted by the section before it (or at its own first quote, if no tercet starts in between). `generate.py` does not write them.
+Under each heading but the closing one, a comment gives the lines the section covers (`<!-- lines 13-18 -->`); the ranges tile the canto, and the site sets the canto by them (see [templates/README.md](../templates/README.md)). They were added after the commentaries were generated, with `make ranges` ([`scripts/line_ranges.py`](#scriptsline_rangespy)); `generate.py` does not write them. `make expand` keeps them as they are.
 
 ## Usage
 
@@ -24,6 +24,7 @@ The scripts and the Makefile are run from this directory. The translation is mad
 ```bash
 cd ../verse && make generate CANTICLE=inferno CANTO=1-3 && make check-quotes
 cd ../commentary && make generate CANTICLE=inferno CANTO=1-3
+make ranges && make check-ranges
 make expand
 ```
 
@@ -50,6 +51,18 @@ argument | description | default
 
 The Italian text, numbered line by line, each line followed by its translation in parentheses, is sent with the commentary prompt, which asks the model to quote the lines with the translation given rather than translate them anew. A canto whose translation is not complete (one line per line of the Italian) is skipped and reported, and a canto whose `<NN>.md` already exists is left as it is. After the commentary is saved, its quote blocks are rebuilt from the Italian and the translation (`fix_quote_blocks.py`) and written as references to the lines (`quote_refs.py`).
 
+After a commentary is generated, `make ranges` gives its sections their lines (see below).
+
 The prompt is written in English, with the language name, the word that opens the closing heading (`closing`), and the extra instruction of the language (`note`) filled in from `LANGUAGES`.
 
 The commentaries of `el/`, `eo/`, and `en/` were generated before the translations were split into `verse/`: the commentary came first, and the translations it quoted seeded the translation of the whole canto (see [DONE.md](DONE.md)). They have not been generated again in the new order.
+
+## scripts/line_ranges.py
+
+```bash
+uv run scripts/line_ranges.py <check|write> -d DIR [-d DIR ...]
+```
+
+`write` adds the range comments to every commentary of `DIR/<canticle>/<NN>.md` that has none (`make ranges`); `check` reports the commentaries whose ranges are missing or do not tile the canto (`make check-ranges`). A file with ranges is not written again.
+
+The ranges follow the quotes, by rule: each section keeps a core of its quotes, one at least, so that the cores ascend section by section, keeping as many quotes as possible; the quotes left out are references to lines discussed in another section. A section starts at the first tercet start (line 1, 4, 7, ...) after the last line of the core before it, up to the first line of its own core (or at that line, if no tercet starts in between), and the last section ends at the last line of the canto. `write` reports the quotes left out and the sections that start inside a tercet, to be checked by hand. A commentary whose quotes give no ranges (a section quoting nothing, or sections in an order no core can follow) is left as it is and reported; it is fixed by hand, e.g. by swapping the sections, as four were (see [DONE.md](DONE.md)).

@@ -4,7 +4,7 @@ The commentaries of `el/`, `eo/`, and `en/` are done for all three canticles (se
 
 ## Published
 
-The commentaries are published on the site as an appendix after the books, since they are made by the model with no printed source (the user, 2026-12-20): each canto sets the whole canto in the Italian and the translation of `verse/<code>/it/`, with the commentary (see [templates/README.md](../templates/README.md)).
+The commentaries are published on the site as an appendix after the books, since they are made by the model with no printed source (the user, 2026-12-20): each canto sets the whole canto in the Italian and the translation of `verse/<code>/it/`, in the sections of the commentary, in the design of dante-commentary (see [templates/README.md](../templates/README.md) and the line ranges in [DONE.md](DONE.md#line-ranges)).
 
 ## On hold
 
