@@ -5,6 +5,7 @@
 <header class="page-header">
     <p class="eyebrow">{{ "ダンテ・アリギエーリ" if lang == "ja" else "Dante Alighieri" }}</p>
     <h1>{{ site_title }}</h1>
+    <p class="subtitle">{{ ui.subtitle }}</p>
     {% include "_lang_tabs.html" %}
 </header>
 <section class="prose">
@@ -13,6 +14,15 @@
     <ul>
         {% for book in books %}
         <li><a href="{{ book.index(lang) }}">{{ book.names[lang] }}</a></li>
+        {% endfor %}
+    </ul>
+</section>
+<section class="prose">
+    <h2>{{ ui.commentaries }}</h2>
+    <p>{{ ui.commentary_intro }}</p>
+    <ul>
+        {% for name in ui.commentary_langs %}
+        <li>{{ name }}</li>
         {% endfor %}
     </ul>
 </section>

@@ -60,4 +60,10 @@
         {% endif %}
     </section>
     {% endfor %}
+    <p class="sidebar-group">{{ ui.commentaries }}</p>
+    {% for name in ui.commentary_langs %}
+    <section class="sidebar-book">
+        <h2>{{ name }}</h2>
+    </section>
+    {% endfor %}
 </nav>
