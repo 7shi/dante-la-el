@@ -1217,6 +1217,8 @@ def main() -> None:
                     out,
                     "volume.html",
                     lang=lang,
+                    # the sidebar of a Japanese page links to the Japanese pages
+                    variant="ja" if lang == "ja" and "ja" in vol.variants else "",
                     alternates=alternates(vol.index),
                     book=book,
                     volume=vol,
