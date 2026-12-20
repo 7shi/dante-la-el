@@ -25,6 +25,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "texts" / "scripts"))
+from sic import fixed  # noqa: E402  (the misprints read as fixed)
+
 MARKER = re.compile(r"^<!-- p\. (\S+) \((\d+)\) -->$")
 END = tuple(".!?:;”’)—")
 REF = re.compile(r"\[\^[^\]]+\](?!:)")
@@ -43,7 +46,7 @@ def blocks(text):
 
 
 def load(src):
-    return blocks(src.read_text(encoding="utf-8"))
+    return blocks(fixed(src.read_text(encoding="utf-8")))
 
 
 DECISIONS = Path(__file__).resolve().parent.parent / "joins.tsv"

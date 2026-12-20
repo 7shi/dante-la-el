@@ -13,6 +13,7 @@
     --accent: #8a2f24;
     --accent-soft: #f1e1d9;
     --sidebar-bg: #efe8da;
+    --sic-bg: #f6e7b8;
     --font-text: "Gentium Book Plus", "Gentium Plus", "Noto Serif", Georgia, serif;
     --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
     --sidebar-width: 17rem;
@@ -33,6 +34,7 @@
         --accent: #e09a85;
         --accent-soft: #3a2621;
         --sidebar-bg: #181613;
+        --sic-bg: #4a3f1c;
         color-scheme: dark;
     }
 }
@@ -280,6 +282,10 @@ a.vnum:hover, .vnum:target { color: var(--accent); }
     text-decoration: none;
 }
 a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
+
+/* A misprint of the book, corrected; the printed form in its title. */
+.sic { background: var(--sic-bg); border-radius: 2px; padding: 0 0.1em; cursor: help; }
+.sic-removed { display: inline-block; width: 0.5em; height: 1em; vertical-align: text-bottom; }
 
 /* The marginal labels of the Temple Classics, beside their line. */
 .label {

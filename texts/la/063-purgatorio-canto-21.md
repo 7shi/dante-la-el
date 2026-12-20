@@ -36,7 +36,7 @@ Virgilius petit ab illo spiritu causam commotionis, sive terremotus predicti et 
 In tertia, que incipit ibi:
 
 > Et sapiens dux: Admodo video rethe;\
-> E 'l savio duca: Omai veggio la rethe,
+> E 'l savio duca: Omai {{viggio|veggio}} la rethe,
 
 Virgilius petit a predicto spiritu, quis ipse fuit in superiori mundo.
 
@@ -229,7 +229,7 @@ Tunc respondens illa umbra dicebat, quod in illo monte nil eveniebat sine ordine
 
 21 Dell'immonditia solver si fa prova,\
 &emsp;Che, tutt'è libero a mutar convento,\
-&emsp;L'alma sorprende, e di volar le giova.
+&emsp;L'alma {{sorpiendo|sorprende}}, e di volar le giova.
 
 21 De [im]munditia solvenda fit experientia,\
 &emsp;Que, tota libera ad mutandum conventum,\
@@ -243,7 +243,7 @@ Nubes dense non apparent, nec rare, non corruscationes, nec filia Thaumantis, id
 
 Siccus vapor non surgit magis ante quam summitatem trium graduum, de quibus locutus fui, ubi habet vicarius Petri plantas, idest angelus, qui fungitur locum, sive vices, sacerdotis confessoris. Notandum est hic, quod vapores aliqui sunt sicci et calidi; aliqui frigidi et humidi. Primi elevantur a terra: secundi ab aqua. Ex primis generantur asub, comete, galassia, et alie impressiones ignite; ex secundis, scilicet frigidis et humidis, fiunt ros, pruina, pluvia, nix, grando, ut clare dicit Aristotiles in libris Metheororum. Ubi etiam vult Aristotiles, quod tonitrua generantur propter ventos reclusos in visceribus terre.
 
-Tremuit forsan magis infra parum [aut] satis; sed propter ventum [quod] in terra abscondatur, nescio qualiter, supple fit alibi, hic nunquam sursum tremuit, idest nunquam fuit terremotus: tremuit hic quando aliqua anima mundi sentiat se, que surgat, que se moveat, propter ascendere sursum, et talis clamor sequitur. Istud resurgere refertur ad avaros, vel prodigos, qui stant hic inclinati ad terram: sed istud, *que se moveat*, referas ad omnes animas, que hic in Purgatorio purgantur, et que sunt in aliis circulis. *Sequitur clamor, vel secundat*, idem est.
+Tremuit forsan magis infra parum [aut] satis; sed propter ventum [quod] in terra abscondatur, nescio qualiter, supple fit alibi, hic nunquam sursum tremuit, idest nunquam fuit terremotus: tremuit hic quando aliqua anima mundi sentiat se, que surgat, que se moveat, propter ascendere sursum, et talis clamor sequitur. Istud resurgere refertur ad avaros, vel prodigos, qui stant hic inclinati ad terram: sed istud, *que se {{moreat|moveat}}*, referas ad omnes animas, que hic in Purgatorio purgantur, et que sunt in aliis circulis. *Sequitur clamor, vel secundat*, idem est.
 
 De [im]munditia solvenda fit experientia, que, tota libera ad mutandum conventum, idest locum, anima sursum apprehenditur, et volare ei prodest, idest delectat.
 
@@ -340,7 +340,7 @@ Nunc qui fuisti, precor te ut sciam, et quare per tot secula, idest annos, hic i
 &emsp;Ubi merui tympora mea ornari mirto.
 
 31 Statio di là la gente ancor mi noma;\
-&emsp;Cantai di Thebe (8), e poi del grande Achylle (9),\
+&emsp;Cantai di Thebe (8), e poi del grande Achylle {{(9,|(9),}}\
 &emsp;Ma caddi in via co'la seconda soma (10).
 
 31 Statium gens adhuc in mundo me nominat:\
@@ -514,7 +514,7 @@ Et ipse surgit, supple [et] ait: Nunc potes comprehendere quantitatem amoris, qu
 > Samaritana dimandò la grazia,\
 > Mi travagliava; e pungeami la fretta,\
 > Per la 'mpacciata via dietro al mio duca;\
-> E condoleami alla giusta vendetta.
+> E {{condoliemi|condoleami}} alla giusta vendetta.
 
 Queste due prime terzine del presente canto, accennano alla teorica della Scuola Francescana intorno al soprannaturale: ed è, che l'ordine di natura non deve riputarsi qualche cosa di così compiuto in sé, da trovare dentro i propri limiti una intera finalità, ma l'ha invece nel soprannaturale, a cui giunge per gratuito dono divino.
 

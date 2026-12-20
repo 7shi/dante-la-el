@@ -9,6 +9,9 @@ import re
 import sys
 from pathlib import Path
 
+import sic
+from sic import fixed
+
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "ocr" / "la"
 DST = ROOT / "texts" / "la"
@@ -237,13 +240,10 @@ ESSAYS = {
     "LA PREGHIERA": "La preghiera",
 }
 
-# Tercet numbers misprinted (ocr/la/PLAN.md, Suspected misprints): (scan, column, tercet) -> printed.
-MISNUMBERED = {(350, "it", 2): 3, (758, "it", 38): 37, (810, "la", 46): 45, (1182, "it", 47): 57}
-# Running heads misprinted: scan -> printed.
-MISPRINTED_HEAD = {710: "PURGATORI"}
 
 SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
-NUMBER = re.compile(r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+|\d+) ")  # a tercet number at the start of a verse line
+# a tercet number at the start of a verse line, or a misprint mark on it (`{{|32 }}`, `{{3|2}} `)
+NUMBER = re.compile(r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+|\d+) |(\{\{[⁰¹²³⁴⁵⁶⁷⁸⁹\d]*\|[⁰¹²³⁴⁵⁶⁷⁸⁹\d]+) ?\}\} ?")
 # The scribe's verses at the end of a cantica, with their own gloss line: scan -> first words.
 COLOPHON = {868: "Qui scripsit scribat", 1268: "Qui scripsit scribat"}
 CLOSING = re.compile(r"(?:FINIT|EXPLICIT) [A-Z ]+\.$")
@@ -251,22 +251,17 @@ GLOSS = re.compile(r"\((?:[¹²³⁴⁵⁶⁷⁸⁹]+|\d{1,2})\)")  # `(1) costu
 
 
 # A misprint mark `{{printed|fixed}}` (ocr/la/PLAN.md, "Misprint marks"), or a correction from the
-# corrigenda, `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"): the text keeps the fix.
-MISPRINT = re.compile(r"\{\{([^{}|]*)\|(?:([0-9]+(?:&[0-9]+)*)\|)?([^{}|]*)\}\}")
-
-
-def fixed(t):
-    return MISPRINT.sub(r"\3", t)
-
+# corrigenda, `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"), is kept in the text (sic.py);
+# the decisions read the fixed side.
 
 def text_of(n):
-    return fixed((SRC / f"{n:04d}.txt").read_text(encoding="utf-8")).replace("’", "'")
+    return (SRC / f"{n:04d}.txt").read_text(encoding="utf-8").replace("’", "'")
 
 
 def drop_signature(lines):
     """The lines without the signature mark at the foot: a number alone (`24`, `154*`, Roman
     `III` in the front matter) after a blank line."""
-    if len(lines) >= 2 and re.fullmatch(r"\d+\*?|[IVXL]+", lines[-1].strip()) and not lines[-2].strip():
+    if len(lines) >= 2 and re.fullmatch(r"\d+\*?|[IVXL]+", fixed(lines[-1]).strip()) and not lines[-2].strip():
         return lines[:-2]
     return lines
 
@@ -317,6 +312,12 @@ HYPHEN_MISSING = set()
 
 
 def join_hyphen(head, tail, where):
+    """Join `head` ending in '-' with `tail`; a misprint mark is widened over the word
+    (sic.join)."""
+    return sic.join(head, tail, lambda h, t: join_plain(h, t, where))
+
+
+def join_plain(head, tail, where):
     m1 = re.search(r"(" + WORD + r")-$", head)
     m2 = re.match(r"\W*?(" + WORD + r")", tail)
     if not m1 or not m2:
@@ -344,7 +345,7 @@ def join_lines(lines, where):
     for l in lines[1:]:
         if text.endswith("*") and l.startswith("*"):
             text, l = text[:-1], l[1:]
-        if re.search(WORD + "-$", text):
+        if re.search(WORD + "-$", fixed(text)):
             text = join_hyphen(text, l, where)
         elif (where, text.rsplit(" ", 1)[-1], l.split(" ", 1)[0]) in HYPHEN_MISSING:
             text += l
@@ -363,7 +364,7 @@ def read_page(n, errors):
         if len(re.findall(r"(?<!\d)\*", l)) % 2:
             errors.append(f"{n:04d}:{i}: italic mark not closed")
     number = None
-    if re.fullmatch(r"\d+", lines[0]):
+    if re.fullmatch(r"\d+", fixed(lines[0])):
         number = int(lines[0])
         if number != n - OFFSET:
             errors.append(f"{n:04d}: page number {number}")
@@ -371,12 +372,26 @@ def read_page(n, errors):
         while lines and not lines[0].strip():
             lines.pop(0)
     title = None
-    if lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", lines[0].strip()) and len(lines[0]) > 4:
+    if lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", fixed(lines[0]).strip()) and len(fixed(lines[0])) > 4:
         title = lines.pop(0).strip()
         # an essay title printed on two lines (0303, 0324)
-        while lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", lines[0].strip()) and len(lines[0]) > 4:
+        while lines and re.fullmatch(r"[A-ZÀ-Ý' .,*]+", fixed(lines[0]).strip()) and len(fixed(lines[0])) > 4:
             title += " " + lines.pop(0).strip()
+        if title != fixed(title):
+            TITLE_MARKS[n] = title  # read as fixed; its marks go into the heading (headed)
+            title = fixed(title)
     return number, title, drop_signature(lines)
+
+
+TITLE_MARKS = {}  # scan -> a heading or running head with misprint marks, as printed
+
+
+def headed(source, out, n):
+    """A heading written anew (`out`) with the misprint marks of its printed form."""
+    out, left = sic.transfer(source or "", out)
+    if left:
+        sys.exit(f"{n:04d}: marks not carried into the heading {out!r}: {left}")
+    return out
 
 
 def split_verse(n, bs, errors):
@@ -409,18 +424,21 @@ def tercets(lines, n, where):
     for l in lines:
         if l.startswith("[") and sum(bool(re.search(WORD, w)) for w in GLOSS.sub("", l).split()) <= 3 and not l.endswith("]") and out:
             out[-1][1][-1] = join_lines([out[-1][1][-1], l[1:]], f"{n:04d}")
-            RUNOVER.append(f"{n:04d} {where}: {out[-1][1][-1][-40:]}")
+            RUNOVER.append(f"{n:04d} {where}: {fixed(out[-1][1][-1])[-40:]}")
             continue
         m = NUMBER.match(l)
         b = re.match(r"\[(\d+) ", l)  # a tercet in printed brackets (0545: `[7 Vidi`)
-        if m:
-            out.append((int(m.group(1).translate(SUP)), [l[m.end():]]))
+        if m and m.group(2):  # a misprinted number: the mark is written for it
+            mark = m.group(2) + "}}"
+            out.append((int(fixed(mark).translate(SUP)), [l[m.end():]], mark))
+        elif m:
+            out.append((int(m.group(1).translate(SUP)), [l[m.end():]], None))
         elif b:
-            out.append((int(b.group(1)), ["[" + l[b.end():]]))
+            out.append((int(b.group(1)), ["[" + l[b.end():]], None))
         elif out and len(out[-1][1]) < 3:
             out[-1][1].append(l)
         else:
-            out.append((None, [l]))  # an unnumbered tercet (the print omits the number)
+            out.append((None, [l], None))  # an unnumbered tercet (the print omits the number)
     return out
 
 
@@ -430,7 +448,7 @@ RUNOVER = []
 def bare(l):
     """A line without its quotation mark and italic marks (`*` not after a digit), for its
     length and its end."""
-    return re.sub(r"(?<!\d)\*", "", l.removeprefix(QUOTE))
+    return re.sub(r"(?<!\d)\*", "", fixed(l).removeprefix(QUOTE))
 
 
 # A line indented in the print as a quotation: the opening words of a part of the commentary
@@ -483,7 +501,7 @@ def add_paragraphs(parts, ps, n, carry):
     for pi, p in enumerate(ps):
         if carry is not None and pi == 0:
             head = parts[carry]
-            if re.search(WORD + r"-\*?$", head):
+            if re.search(WORD + r"-\*?$", fixed(head)):
                 m = re.match(r"(\S+)\s*(.*)", p[0])
                 first = m.group(1)
                 if head.endswith("*") and first.startswith("*"):  # an italic pair, as join_lines
@@ -530,12 +548,12 @@ def convert_prose(first, last, heading, errors):
         number, title, lines = read_page(n, errors)
         parts.append(marker(n, number is not None))
         if title and not lines:  # the half-title
-            parts.append("# " + title.capitalize())
+            parts.append(headed(TITLE_MARKS.get(n), "# " + title.capitalize(), n))
             continue
         if title != heading:
             errors.append(f"{n:04d}: heading {title!r}")
         if number is None:
-            parts.append("# " + heading.capitalize())
+            parts.append(headed(TITLE_MARKS.get(n), "# " + heading.capitalize(), n))
         bs = blocks(lines)
         body = [l for b in bs for l in b]
         width = column_width(body)
@@ -563,7 +581,7 @@ def convert_appendix(errors):
         if title in APPENDIX_HEADINGS:
             parts.append("## " + APPENDIX_HEADINGS[title])
             bs = blocks(lines)
-            while bs and len(bs[0]) == 1 and bs[0][0].isupper():  # the subtitle lines
+            while bs and len(bs[0]) == 1 and fixed(bs[0][0]).isupper():  # the subtitle lines
                 parts.append(bs.pop(0)[0])
         else:
             if title != head or number is None:
@@ -575,7 +593,7 @@ def convert_appendix(errors):
         body = [l for b in bs for l in b]
         width = column_width(body)
         for bi, b in enumerate(bs):
-            if len(b) == 1 and b[0] in APPENDIX_HEADINGS:  # a canto's heading in the column
+            if len(b) == 1 and fixed(b[0]) in APPENDIX_HEADINGS:  # a canto's heading in the column
                 parts.append("## " + APPENDIX_HEADINGS[b[0]])
                 continue
             add_paragraphs(parts, paragraphs(b, width), n, carry if bi == 0 else None)
@@ -607,7 +625,7 @@ def convert_index(errors):
             entries, cur = [], []
             for l in b:
                 cur.append(l)
-                if re.search(r"(?:Pag\.|») *[0-9IVXLCivxlc]+$", l) or l.isupper():
+                if re.search(r"(?:Pag\.|») *[0-9IVXLCivxlc]+$", fixed(l)) or fixed(l).isupper():
                     entries.append(esc(join_lines(cur, f"{n:04d}")))
                     cur = []
             if cur:
@@ -654,7 +672,7 @@ def convert_front(scans, head, errors):
     carry = None
     for n in scans:
         lines = drop_signature(text_of(n).rstrip("\n").split("\n"))
-        number = lines.pop(0) if re.fullmatch(r"[IVXLC]+|\d+", lines[0]) else None
+        number = lines.pop(0) if re.fullmatch(r"[IVXLC]+|\d+", fixed(lines[0])) else None
         if number and number not in (roman(n - ROMAN_OFFSET), str(n - OFFSET)):
             errors.append(f"{n:04d}: page number {number}")
         p = n - OFFSET if n >= 55 else roman(n - ROMAN_OFFSET)
@@ -662,20 +680,20 @@ def convert_front(scans, head, errors):
         bs = blocks(lines)
         if n in TITLE_PAGES:
             if len(bs) == 1 and len(bs[0]) == 1:
-                parts.append("# " + bs[0][0].capitalize())
+                parts.append(headed(bs[0][0], "# " + fixed(bs[0][0]).capitalize(), n))
             else:
                 parts.extend("\\\n".join(esc(l) for l in b) for b in bs)
             carry = None
             continue
-        title = bs[0][0] if bs and len(bs[0]) == 1 and bs[0][0].isupper() else None
+        title = bs[0][0] if bs and len(bs[0]) == 1 and fixed(bs[0][0]).isupper() else None
         if title and head is None:  # a salutation (0013)
             parts.append(bs.pop(0)[0])
         elif title:
             bs.pop(0)
-            if title != head:
-                errors.append(f"{n:04d}: heading {title!r}")
+            if fixed(title) != head:
+                errors.append(f"{n:04d}: heading {fixed(title)!r}")
             if number is None:
-                parts.append("# " + " ".join(w.capitalize() for w in title.split()))
+                parts.append(headed(title, "# " + " ".join(w.capitalize() for w in fixed(title).split()), n))
         elif number is not None:
             errors.append(f"{n:04d}: no running head")
         if not bs:  # a half-title
@@ -687,7 +705,7 @@ def convert_front(scans, head, errors):
         body = [l for b in bs for l in b]
         width = column_width(body)
         for bi, b in enumerate(bs):
-            if re.fullmatch(r"Doc\. \d+\.", b[0]):  # a document's number, then its date
+            if re.fullmatch(r"Doc\. \d+\.", fixed(b[0])):  # a document's number, then its date
                 parts.append("## " + b[0])
                 if len(b) > 1:
                     parts.append("\\\n".join(esc(l) for l in b[1:]))
@@ -711,7 +729,7 @@ def convert_canto(cantica, c, errors):
         number, title, lines = read_page(n, errors)
         if number is not None or lines:
             errors.append(f"{n:04d}: not a half-title")
-        parts += [marker(n, False), "# " + title.capitalize()]
+        parts += [marker(n, False), headed(TITLE_MARKS.get(n), "# " + title.capitalize(), n)]
     for n in range(first, last + 1):
         text = text_of(n)
         if text.strip() == "[Blank page]":
@@ -719,10 +737,10 @@ def convert_canto(cantica, c, errors):
         number, title, lines = read_page(n, errors)
         parts.append(marker(n, number is not None))
         if n == first and title == INCIPIT.get(cantica):
-            parts.append("# " + " ".join(w.capitalize() for w in title.split()))
+            parts.append(headed(TITLE_MARKS.get(n), "# " + " ".join(w.capitalize() for w in title.split()), n))
             while lines and not lines[0].strip():
                 lines.pop(0)
-            title = lines.pop(0).strip() if lines else None
+            title = fixed(lines.pop(0).strip()) if lines else None
         if title:
             if n == first:
                 want = f"CAPITULI {GENITIVES[c - 1]} SUMMARIUM"
@@ -735,10 +753,10 @@ def convert_canto(cantica, c, errors):
             if want != title:
                 errors.append(f"{n:04d}: heading {title!r}")
             if n >= essay and title != head:
-                parts.append(f"# {ESSAYS.get(title, title)}")
+                parts.append(headed(TITLE_MARKS.get(n), f"# {ESSAYS.get(title, title)}", n))
             elif number is None:
-                parts.append("# " + " ".join(w.capitalize() for w in title.split()))
-            elif title not in (head, f"CAPITULUM {ORDINALS[c - 1]}", MISPRINTED_HEAD.get(n)):
+                parts.append(headed(TITLE_MARKS.get(n), "# " + " ".join(w.capitalize() for w in title.split()), n))
+            elif title not in (head, f"CAPITULUM {ORDINALS[c - 1]}"):
                 errors.append(f"{n:04d}: running head {title!r}")
         bs = blocks(lines)
         if n >= essay:
@@ -750,7 +768,7 @@ def convert_canto(cantica, c, errors):
             if [len(t[1]) for t in ti] != [len(t[1]) for t in tl]:
                 errors.append(f"{n:04d}: the columns differ: {[len(t[1]) for t in ti]}"
                               f" / {[len(t[1]) for t in tl]}")
-            for (ni, li), (nl, ll) in zip(ti, tl):
+            for (ni, li, mi), (nl, ll, ml) in zip(ti, tl):
                 if ni is None and len(li) == 1 and len(ll) == 1 and verse["it"]:
                     # the canto's last line, set alone after the last tercet
                     if parts[-1].startswith("<!--"):
@@ -763,8 +781,10 @@ def convert_canto(cantica, c, errors):
                 k = len(verse["it"]) + 1
                 verse["it"].append((n, ni, li))
                 verse["la"].append((n, nl, ll))
-                for lines_ in (li, ll):
-                    parts.append(f"{k} " + "\\\n&emsp;".join(esc(l) for l in lines_))
+                for lines_, mark in ((li, mi), (ll, ml)):
+                    # the number counted, or the misprint mark printed for it
+                    num = mark if mark and fixed(mark) == str(k) else str(k)
+                    parts.append(f"{num} " + "\\\n&emsp;".join(esc(l) for l in lines_))
             parts += [esc(l) for l in ends]
             if gl:
                 parts.append(esc(join_lines(gl, f"{n:04d}")))
@@ -793,7 +813,7 @@ def convert_canto(cantica, c, errors):
             errors.append(f"{cantica} {c} {lang}: {lines} lines,"
                           f" expected {VERSES[cantica][c - 1]}")
         for k, (n, num, _) in enumerate(verse[lang], 1):
-            if num is not None and num != k and MISNUMBERED.get((n, lang, k)) != num:
+            if num is not None and num != k:
                 errors.append(f"{n:04d} {lang}: printed number {num} at tercet {k}")
             if num is None:
                 MISSING_NUMBER.append(f"{n:04d} {lang}: tercet {k}")

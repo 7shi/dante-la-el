@@ -179,7 +179,7 @@ Sed quia fraus est malum proprium hominis, plus displicet Deo, et ideo stant inf
 &emsp;Et in sua bona: et ideo in secundo\
 &emsp;Girone oportet quod eos sine profecto peniteat
 
-15 Qualunque priva sè del vostro mondo,\
+15 Qualunque {{prima|priva}} sè del vostro mondo,\
 &emsp;Biscazza e froda la sua facultade,\
 &emsp;E piange dove debba esser giocondo.
 
@@ -255,7 +255,7 @@ Ista est tertia species. Violentia, que infertur in Deum, est gravior. *Bonitate
 
 22 Onde nel cerchio minor, dov'è il puncto\
 &emsp;Dell'universo in su che (3) Dite siede,\
-&emsp;Qualunque trade in eterno è consunto.
+&emsp;Qualunque trade in eterno è {{consumcto|consunto}}.
 
 22 Ideo in circulo minori, ubi est punctus\
 &emsp;Universi in quo sedet Dites,\
@@ -399,7 +399,7 @@ Si tu bene intueris istam sententiam, et reduxeris tibi ad mentem, qui sunt illi
 
 peccatores, qui cruciantur extra istam civitatem roggiam, idest rubeam, sive ignitam, peccaverunt per incontinentiam; sed illi, qui tormentantur intra civitatem istam, peccaverunt per malitiam et per stultam bestialitatem. De peccato malitie et stulta bestialitate pertractat Aristotiles primo Ethicorum. Nam stulta bestialitas opponitur sapientie, saltem prudentie.
 
-*Anchora un poco*. *Adhuc modicum retro te volve*:
+*Anchora un poco*. *Adhuc modicum retro te {{volre|volve}}*:
 
 hec est quarta pars et ultima istius capituli, in qua auctor facit secundam questionem magistro suo, que est ista: Tu dixisti quod Caorsa, idest usura, offendit divinam bonitatem; declara me de hoc.
 

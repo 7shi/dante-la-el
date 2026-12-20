@@ -34,7 +34,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verse" / "scripts"))
-from source import END_MARKS, GRC_DIR, la_tercets  # noqa: E402
+from source import END_MARKS, GRC_DIR, fixed, la_tercets  # noqa: E402
 
 VERSE_DIR = ROOT / "verse"
 REF_RE = re.compile(r"^<!-- verse (\d+)-(\d+) -->$")
@@ -70,7 +70,7 @@ def grc_layout(canto: int) -> list[tuple[str, bool]]:
     """(number, backslash) of every verse line of a canto of texts/grc: the number
     printed at its end, with its space ("" if none), and whether it ends with a backslash."""
     (path,) = GRC_DIR.glob(f"*-canto-{canto:02d}.md")
-    rows = path.read_text().split("\n")
+    rows = fixed(path.read_text()).split("\n")
     layout = []
     for i in grc_positions(rows):
         text = rows[i].removesuffix("\\")

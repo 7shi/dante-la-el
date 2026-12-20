@@ -42,6 +42,7 @@ import shutil
 import sys
 import xml.etree.ElementTree as etree
 from dataclasses import dataclass, field
+from html import escape
 from pathlib import Path
 
 import markdown as md
@@ -58,6 +59,8 @@ TRANSLATIONS_DIR = ROOT / "translations"
 REPO_URL = "https://github.com/7shi/dante-la-el"
 SITE_TITLE = "Dante in English, Greek and Latin"
 
+sys.path.insert(0, str(TEXTS_DIR / "scripts"))
+from sic import MARK as SIC_RE, fixed  # noqa: E402
 sys.path.insert(0, str(TRANSLATIONS_DIR / "scripts"))
 from pages import blocks as md_blocks, is_verse, prepare as join_paragraphs  # noqa: E402
 from verse_refs import (  # noqa: E402
@@ -107,6 +110,11 @@ UI = {
             'reviewed by translators or scholars.'
         ),
         "verse_note": "  The verse is translated line for line, as a reading aid beside the original.",
+        "sic_title": "Printed: {printed}",
+        "sic_added": "Missing in the original edition",
+        "sic_removed": "Printed in addition: {printed}",
+        "sic_corrigenda": " (in the corrigenda of the book)",
+        "sic_footer": '<span class="sic">Highlighted</span> words correct a misprint in the original edition; the printed form is shown on hover.',
         "license_heading": "License",
         "license": 'The books are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be used, including copying and changing them, without asking permission.',
     },
@@ -139,6 +147,11 @@ UI = {
             '翻訳者や研究者による校閲は受けていません。'
         ),
         "verse_note": "詩は原文の傍らで読むための逐行訳です。",
+        "sic_title": "原著の表記: {printed}",
+        "sic_added": "原著で欠落",
+        "sic_removed": "原著の余分な表記: {printed}",
+        "sic_corrigenda": "（原著の正誤表で訂正）",
+        "sic_footer": '<span class="sic">網掛け</span>の語は原著の誤植を正したもの。カーソルを載せると原著の表記を示す。',
         "license_heading": "ライセンス",
         "license": '書籍はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの部分と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a> によってパブリックドメインに提供されており、複製や改変を含め、許可を求めることなく利用できます。',
     },
@@ -289,8 +302,10 @@ TABLE_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 HEADING_RE = re.compile(r"^(#{1,5}) ", re.M)
 # A verse line with its number at the end (Carlyle, the Temple Classics,
 # Musurus), before any marginal labels, or at the start (Serravalle).
-VNUM_END_RE = re.compile(r"^(.*\S) (\d+)((?: ?<!-- label: .*? -->)*)(\\?)$")
-VNUM_LEAD_RE = re.compile(r"^(\d+) (?=\S)")
+# A number may be a misprint, `{{29|28}}`, rendered by then (sic()).
+VNUM = r'(\d+|<span class="sic"[^>]*>\d+</span>)'
+VNUM_END_RE = re.compile(rf"^(.*\S) {VNUM}((?: ?<!-- label: .*? -->)*)(\\?)$")
+VNUM_LEAD_RE = re.compile(rf"^{VNUM} (?=\S)")
 PARA_RE = re.compile(r"<p>(.*?)</p>", re.S)
 
 
@@ -306,6 +321,7 @@ class TextFile:
     titles: dict[str, str] = field(default_factory=dict)  # label by variant
     pages: dict[str, list[dict]] = field(default_factory=dict)  # by variant
     section_html: str = ""
+    heading_html: str = ""  # the title of the transcription, with a misprint in it
 
     @property
     def canto(self) -> int | None:
@@ -578,11 +594,12 @@ def number_verses(body: str, tf: TextFile, lang: str) -> str:
     # Serravalle numbers the tercets: their anchors are #t1, #t2, ...
     prefix = "t" if lang == "la" else "v"
 
-    def anchor(n: str, cls: str) -> str:
+    def anchor(shown: str, cls: str) -> str:
+        n = re.sub(r"<[^>]*>", "", shown)
         if n in seen:
-            return f'<a class="{cls}" href="#{prefix}{n}">{n}</a>'
+            return f'<a class="{cls}" href="#{prefix}{n}">{shown}</a>'
         seen.add(n)
-        return f'<a class="{cls}" id="{prefix}{n}" href="#{prefix}{n}">{n}</a>'
+        return f'<a class="{cls}" id="{prefix}{n}" href="#{prefix}{n}">{shown}</a>'
 
     def next_number(line: str) -> bool:
         """A line of verse alone in its block (Carlyle's last line of a
@@ -590,7 +607,7 @@ def number_verses(body: str, tf: TextFile, lang: str) -> str:
         next one printed."""
         m = VNUM_END_RE.match(line)
         last = max((int(n) for n in seen), default=0)
-        return bool(m) and last < int(m.group(2)) <= last + 5
+        return bool(m) and last < int(re.sub(r"<[^>]*>", "", m.group(2))) <= last + 5
 
     blocks = body.split("\n\n")
     for b, block in enumerate(blocks):
@@ -649,9 +666,27 @@ def drop_figure_words(body: str, tf: TextFile) -> str:
     return IMAGE_BLOCK_RE.sub(repl, body)
 
 
-def drop_title(body: str, title: str) -> str:
-    """Drop the heading of the file that repeats the title of the page."""
-    return re.sub(rf"^# {re.escape(title)}\n\n?", "", body, count=1, flags=re.M)
+def drop_title(body: str, title: str) -> tuple[str, str]:
+    """Drop the heading of the file that repeats the title of the page:
+    (the body, the heading as written, with any misprint, or "")."""
+    for m in re.finditer(r"^# (.*)\n\n?", body, re.M):
+        if fixed(m.group(1)) == title:
+            return body[:m.start()] + body[m.end():], m.group(1)
+    return body, ""
+
+
+def sic(m: re.Match, lang: str) -> str:
+    """A misprint of the book, `{{printed|fixed}}`: the corrected form
+    shaded, with the printed form in its title (or that the book omits it,
+    or prints more), and whether the book's own corrigenda give it."""
+    ui = UI[lang]
+    printed, lists, text = m.groups()
+    title = (ui["sic_title"].format(printed=printed) if printed and text
+             else ui["sic_removed"].format(printed=printed) if printed else ui["sic_added"])
+    if lists:
+        title += ui["sic_corrigenda"]
+    cls = "sic" if text else "sic sic-removed"
+    return f'<span class="{cls}" title="{escape(title)}">{text}</span>'
 
 
 # Text that Markdown leaves as it is (a line of verse, mostly): no marks of
@@ -679,7 +714,7 @@ def verse_pairs(body: str, tf: TextFile, variant: str, stash: dict[str, str]) ->
     src, out = tf.srcs(variant), tf.outs(variant)
     if tf.volume == "grc":
         canto = tf.canto
-        rows = next(GRC_DIR.glob(f"*-canto-{canto:02d}.md")).read_text().split("\n")
+        rows = fixed(next(GRC_DIR.glob(f"*-canto-{canto:02d}.md")).read_text()).split("\n")
         originals = [rows[i].removesuffix("\\") for i in grc_positions(rows)]
         texts = verse_lines(variant, "grc", "inferno", canto)
     elif m := LA_NAME_RE.search(tf.stem + ".md"):
@@ -856,9 +891,19 @@ def preprocess(body: str, tf: TextFile, lang: str, stash: dict[str, str], varian
         src, body = tf.src, beside(tf, stash)
     body = SCAN_RE.sub("", body)
     body = JOINED_RE.sub("", body)
-    body = drop_title(body, tf.titles[variant])
+    body, heading = drop_title(body, tf.titles[variant])
     if not paired:  # dropped by beside()
         body = drop_figure_words(body, tf)
+    if variant:  # the misprints are shown in the transcription only
+        body = fixed(body)
+    else:
+        body = SIC_RE.sub(lambda m: sic(m, "en"), body)
+        if SIC_RE.search(heading):  # the title of the page, as printed
+            parts, pos = [], 0
+            for m in SIC_RE.finditer(heading):
+                parts += [escape(heading[pos:m.start()], quote=False), sic(m, "en")]
+                pos = m.end()
+            tf.heading_html = "".join(parts) + escape(heading[pos:], quote=False)
     body = extract_footnotes(body, src, out, stash)
     if variant and not paired:
         body = verse_pairs(body, tf, variant, stash)
@@ -1199,6 +1244,7 @@ def main() -> None:
                         volume=vol,
                         text=tf,
                         variant=variant,
+                        has_sic=not variant and 'class="sic' in rendered[tf.outs(variant)] + tf.heading_html,
                         variant_names={
                             v: names[v][book.lang] if v == "" else names[v] for v in vol.variants
                         },

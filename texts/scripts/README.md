@@ -14,6 +14,11 @@ are in [texts/PLAN.md](../PLAN.md).
 | `convert_la.py` | Serravalle's translation and commentary (`ocr/la/`, 1891) | `texts/la/` |
 | `convert_grc.py` | Musurus's Greek translation (`ocr/grc/`, 1882) | `texts/grc/` |
 
+The scripts keep the misprint marks of `ocr/` ([../README.md](../README.md)) with the help of
+`sic.py`, which joins a marked word at a line-end hyphen and puts the marks into a heading
+written anew; its `fixed()` reads the marks as corrected, for the scripts that read `texts/`
+(the site's `templates/build.py`, `translations/scripts/`, `verse/scripts/`, …).
+
 A script reports what it leaves for review (`convert_la.py`: `HYPHEN` for each line-end
 hyphen it resolved, `NO NUMBER` for the tercets printed without a number).
 `ocr/la/scripts/lemmacheck.py` imports `convert_la.py` for its list of canto pages.

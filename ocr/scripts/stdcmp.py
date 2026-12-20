@@ -32,6 +32,9 @@ from pathlib import Path
 
 import dante_corpus as dc
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "texts" / "scripts"))
+from sic import fixed  # noqa: E402  (the misprints read as fixed)
+
 ROOT = Path(__file__).resolve().parents[2]
 VOLUMES = {"inferno": (0, "en-oelsner"), "purgatorio": (1, "en-purgatorio"),
            "paradiso": (2, "en-paradiso")}
@@ -50,7 +53,7 @@ def plain(w):
 def verses(path):
     """The verse lines of a canto file, each with the scan it is printed on."""
     out, on, scan, prev = [], False, None, ""
-    for line in path.read_text(encoding="utf-8").splitlines():
+    for line in fixed(path.read_text(encoding="utf-8")).splitlines():
         if line.startswith("## Notes"):
             break
         m = MARKER.match(line)

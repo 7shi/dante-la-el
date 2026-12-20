@@ -109,7 +109,7 @@ Ipse apparebat michi a seipso remorsus, idest compunctus remorsu conscientie, et
 
 Quando pedes sui admiserunt festinantiam (supple et redierunt ad primum modum incedendi, planimode supple), que honestatem in omni actu dismagat, idest deturpat, vitiat (quia turpe est sapientem esse festinum et non decet sapientem esse festinum), mens mea, que erat prius restricta, idest ad cantum Caselle, intentum suum, idest speculationem mentalem, intentum, idest intentionem, relargavit, idest ampliavit, tamquam cupida, ad tractandum nova, sicut vaga, idest cupida et avida: et dedi visum meum contra podium, idest converti oculos, ad montem, intellectuales, quod versus celum altius dilatatur, *si disliga*. Nota quod hic auctor ymaginatur montem Purgatorii fore altum quasi usque ad celum lune. Virtus est altissima, que habet radices bassas et amaras, sed fructus sunt amplissimi et dulcissimi, que conducit, scilicet virtus, usque ad celum.
 
-*Sol qui retro me*. *Lo sol che dietro*: hec est secunda pars huius capituli, in qua auctor facit quod Virgilius solvit duas questiones, que tacite queri possunt. Quarum prima est: quare anima, separata a corpore, ad solem non causat umbram? Secunda questio est: anima, separata a corpore, cum incorporea sit, quomodo potest pati ab igne corporeo, vel ab aliqua alia re corporea? Causa autem, quare iste questiones introducuntur, est quia dum, orto sole, Virgilius et Dantes irent per montem versus occidentem, sol erat eis a tergo, et Dantes causabat umbram ante se; Virgilius autem non: et sic intuens Dantes, dubitavit se remansisse solum, quia non videbat umbram Virgilii sicut et suam. Tunc Virgilius narrat Danti, quomodo corpus suum erat Neapolim. Sed iste Virgilius moriebatur in Brundusio, civitate Apulie, et appropinquans morti, reliquit in testamento, quod corpus portaretur Neapolim. Et sic factum fuit; quia diu habitaverat Neapolim et bene steterat ibidem, et ideo voluit corpus suum ibi sepeliri. Sol, qui retro flammescebat rubeus, ruptus michi erat ante ad figuram, que habebat in me de suis radiis oppositionem: idest sol feriebat me retro, et sic faciebam umbram ante me.
+*Sol qui retro me*. *Lo sol che dietro*: hec est secunda pars huius capituli, in qua auctor facit quod Virgilius solvit duas questiones, que tacite queri possunt. Quarum prima est: quare anima, separata a corpore, ad solem non causat umbram? Secunda questio est: anima, separata a corpore, cum incorporea sit, quomodo potest pati ab igne corporeo, vel ab aliqua alia re corporea? Causa autem, quare iste questiones introducuntur, est quia dum, orto sole, Virgilius et Dantes irent per montem versus occidentem, sol erat eis a tergo, et Dantes causabat umbram ante se; Virgilius autem non: et sic intuens Dantes, dubitavit se remansisse solum, quia non videbat umbram Virgilii sicut et suam. Tunc Virgilius narrat Danti, quomodo corpus suum erat Neapolim. Sed iste Virgilius moriebatur in Brundusio, civitate Apulie, et appropinquans morti, reliquit in testamento, quod corpus portaretur Neapolim. Et sic factum fuit; quia diu habitaverat Neapolim et bene steterat ibidem, et ideo voluit corpus suum ibi sepeliri. Sol, qui retro flammescebat rubeus, ruptus michi {{crat|erat}} ante ad figuram, que habebat in me de suis radiis oppositionem: idest sol feriebat me retro, et sic faciebam umbram ante me.
 
 Ego me volvi ad latus, cum pavore derelinqui, quando vidi solum ante me terram obscuram. Et mea confortatio, idest adiutorium meum, magister meus: Quare pur diffidis, dicere michi incepit totus conversus, non credis tu me tecum, et quod ego te ducam? Quasi dicat: Modice fidei, cur diffidis de me? Causa, propter quam tu non vides umbram meam, est quia non habeo hic meum corpus; sed quando moriebar, illud remansit in alio mundo.
 
@@ -253,7 +253,7 @@ Nos devenimus interim ad pedes montis: hic reperuimus rupem tantum altam, quod i
 
 23 Ancor era quel popol di lontano,\
 &emsp;Dico, dopo de' nostri (4) mille passi,\
-&emsp;Quant'un buon gittator trarria con mano,
+&emsp;{{Quant'um|Quant'un}} buon gittator trarria con mano,
 
 23 Adhuc erat ille populus longinquus,\
 &emsp;Ego dico, post nostros per mille passus,\
@@ -261,7 +261,7 @@ Nos devenimus interim ad pedes montis: hic reperuimus rupem tantum altam, quod i
 
 (1) comparatione illius. — (2) al. examinava — (3) al. piglo — (4) passi.
 
-fieri nisi uno modo. Ideo dicit Aristoteles, in secundo Ethicorum, quod ire ad medium non contingit nisi solum uno modo; recedere autem a medio contingit omnifarie. Et quantum erat difficilis accessus super illum montem, per quem oportuit Dantem ascendere cum duce suo Virgilio, ostendit per quamdam comparationem. Ad quam intelligendam nota, quod est una civitas in riparia Ianuensi versus orientem, que vocatur Lerice; est prope Portum Veneris per quinque milliaria ytalica. Alia civitas est in principio Provintie et in fine riparie Ianuensis, versus occidentem: sed civitas Ianue est quasi in medio istarum duorum civitatum, scilicet Lerice et Turpie: et omnes iste sunt in lictore maris Mediterranei, sive Leonis. Iam inter istas civitates est ita mala via et cum ascensu tam terribili, quod equi non possunt ascendere nec descendere propter mirabiles descensus et ascensus; sed sunt pexime. Adhuc dicit quod ista via, per quam erant ascensuri, erat peior, et magis aspera, et magis montuosa: ymo peior via, que est inter illas duas civitates, esset una scala aperta et agilis respectu istius.
+fieri nisi uno modo. Ideo dicit Aristoteles, in secundo Ethicorum, quod ire ad medium non contingit nisi solum uno modo; recedere autem a medio contingit omnifarie. Et quantum erat difficilis accessus super illum montem, per quem oportuit Dantem ascendere cum duce suo Virgilio, ostendit per quamdam comparationem. Ad quam intelligendam nota, quod est una civitas in riparia Ianuensi versus orientem, que vocatur Lerice; est prope Portum Veneris per quinque milliaria ytalica. Alia civitas est in principio Provintie et in fine riparie Ianuensis, versus occidentem: sed civitas Ianue est quasi in medio istarum duorum civitatum, scilicet Lerice et Turpie: et omnes iste sunt in lictore maris Mediterranei, sive Leonis. Iam inter istas civitates est ita mala via et cum ascensu tam terribili, quod equi non possunt ascendere nec descendere propter mirabiles descensus et ascensus; sed sunt pexime. Adhuc dicit quod ista via, per quam erant ascensuri, erat {{deior|peior}}, et magis aspera, et magis montuosa: ymo peior via, que est inter illas duas civitates, esset una scala aperta et agilis respectu istius.
 
 Inter Lericem et Turpiam, magis deserta, magis silvestris, via erat una scala respectu illius agilis et aperta.
 
@@ -317,7 +317,7 @@ Adhuc erat ille populus longinquus, ego dico post nostros per mille passus, quan
 &emsp;Adherentes eidem, si illa se firmat,\
 &emsp;Simplices et quiete, et quare id faciant nesciunt;
 
-29 Sì vid'io a venir muover la testa\
+29 {{Si|Sì}} vid'io a venir muover la testa\
 &emsp;Di quella mandria fortunata allotta,\
 &emsp;Pudica in faccia, e nell'andar honesta.
 

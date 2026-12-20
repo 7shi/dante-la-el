@@ -11,6 +11,9 @@ import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
+import sic
+from sic import fixed
+
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "ocr" / "grc"
 DST = ROOT / "texts" / "grc"
@@ -69,14 +72,14 @@ def marker(n):
 
 def plain(s):
     """Letters only, without accents and case, for comparisons."""
-    s = unicodedata.normalize("NFD", s)
+    s = unicodedata.normalize("NFD", fixed(s))
     s = "".join(c for c in s if unicodedata.category(c)[0] == "L")
     return s.lower().replace("ς", "σ")
 
 
 def numeral(s):
     """`Α΄`, `Αʹ`, `Α'`, … -> `Α` (None if not a canto numeral)."""
-    s = re.sub(r"[^Α-Ω]+$", "", s.strip())
+    s = re.sub(r"[^Α-Ω]+$", "", fixed(s).strip())
     return s if s in NUMERALS else None
 
 
@@ -95,18 +98,10 @@ NUMBER_WORD = re.compile(r"\d+|[α-ω]+" + MARK + r"?\.?")
 
 def head_words(s):
     """The words of a running-head line, or None if it is not one."""
-    words = re.sub(r"(\d+)", r" \1 ", s).split()
+    words = re.sub(r"(\d+)", r" \1 ", fixed(s)).split()
     ok = words and len(words) <= 4 and all(HEAD_WORD.fullmatch(w) for w in words)
     return words if ok else None
 
-
-# A misprint marked in ocr/grc, `{{printed|fixed}}`, or a correction from the corrigenda,
-# `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"): the fixed side.
-MISPRINT = re.compile(r"\{\{([^{}|]*)\|(?:([0-9]+(?:&[0-9]+)*)\|)?([^{}|]*)\}\}")
-
-
-def fixed(t):
-    return MISPRINT.sub(r"\3", t)
 
 
 def read_page(n, head=True):
@@ -114,11 +109,12 @@ def read_page(n, head=True):
 
     With head=False, only the page number is removed from the head: on the pages of
     notes, the label is either the running head or the heading of a canto's notes."""
-    text = fixed((SRC / f"{n:03d}.txt").read_text(encoding="utf-8"))
+    # the misprint marks (ocr/PLAN.md, "Decisions") are kept, on one line each
+    text = sic.one_line((SRC / f"{n:03d}.txt").read_text(encoding="utf-8"))
     lines = [l.rstrip() for l in text.strip().split("\n")]
     lines = [l for l in lines if l.strip() not in STAMPS.get(n, [])]
     if not head:
-        k = next((k for k, l in enumerate(lines[:3]) if re.search(r"\d", l)), None)
+        k = next((k for k, l in enumerate(lines[:3]) if re.search(r"\d", fixed(l))), None)
         if k is not None and head_words(lines[k]):
             lines[k] = re.sub(r"\s*\d+\s*", " ", lines[k]).strip()
     elif page_no(n) and not page_no(n).startswith("[") and n != 5:
@@ -134,7 +130,7 @@ def read_page(n, head=True):
         if lines and lines[0].strip() == "Σελ.":
             lines.pop(0)
     # page number or printer's signature mark (`Β΄ 2`, `C. 2`, `G`) at the foot
-    while lines and (re.fullmatch(r"\d+", lines[-1].strip()) and n >= 21
+    while lines and (re.fullmatch(r"\d+", fixed(lines[-1]).strip()) and n >= 21
                      or SIGNATURE.fullmatch(lines[-1].strip()) and n >= 21):
         lines.pop()
         while lines and not lines[-1].strip():
@@ -184,6 +180,12 @@ HYPHEN_FIXED = {
 
 
 def join_hyphen(head, tail, where):
+    """Join `head` ending in '-' with `tail`; a misprint mark is widened over the word
+    (sic.join)."""
+    return sic.join(head, tail, lambda h, t: join_plain(h, t, where))
+
+
+def join_plain(head, tail, where):
     m1 = re.search(r"(" + WORD + r")-$", head)
     m2 = re.match(r"\W*?(" + WORD + r")", tail)
     if not m1 or not m2:
@@ -207,18 +209,28 @@ def join_lines(lines, where):
     """Join the printed lines of a paragraph into one line."""
     text = lines[0]
     for l in lines[1:]:
-        if re.search(WORD + "-$", text):
+        if re.search(WORD + "-$", fixed(text)):
             text = join_hyphen(text, l, where)
-        elif text.endswith("—") or l.startswith("—"):
+        elif fixed(text).endswith("—") or fixed(l).startswith("—"):
             text += l
         else:
             text += " " + l
     return text
 
 
+def heading(source, out, n):
+    """A heading written anew (`out`), with the misprint marks of its printed form."""
+    out, left = sic.transfer(source, out)
+    if left:
+        sys.exit(f"{n:03d}: marks not carried into the heading {out!r}: {left}")
+    return out
+
+
 def esc(line):
     """Keep a line from being read as Markdown list or heading syntax."""
     line = re.sub(r"^(\d+)\. ", r"\1\\. ", line)
+    # a mark at the start: its fixed side as above (`{{38|38\.}} `, `{{133. …|2|133\. …}}`)
+    line = re.sub(r"^(\{\{[^{}|]*\|(?:[0-9&]+\|)?\d+)\.(\}\} | )", r"\1\\.\2", line)
     return re.sub(r"^([-+*#>]) ", r"\\\1 ", line)
 
 
@@ -232,13 +244,13 @@ def read_toc():
                   ("ΠΙΝΑΞ ΤΩΝ ΕΝ ΕΚΑΣΤΗι ΩΔΗι", "ΠΕΡΙΕΧΟΜΕΝΩΝ.")]
     entries = []
     for l in lines:
-        if l.startswith("ΩΔΗ"):
+        if fixed(l).startswith("ΩΔΗ"):
             entries.append([])
         if entries:
             entries[-1].append(l.strip())
     toc = {}
     for e in entries:
-        text = join_lines(e, "toc")
+        text = fixed(join_lines(e, "toc"))
         m = re.fullmatch(r"ΩΔΗ ([Α-Ω]+)[^\s—]*\s*—\s*(.*?)[\s.]*?(\d+)", text)
         if not m:
             sys.exit(f"TOC entry: {text}")
@@ -265,27 +277,27 @@ def convert_canto(c, first, last, errors):
         parts.append(marker(n))
         if n == first:
             head = lines.pop(0)
-            m = re.fullmatch(r"ΩΔΗ (\S+)", head.strip())
+            m = re.fullmatch(r"ΩΔΗ (\S+)", fixed(head).strip())
             if not m or numeral(m.group(1)) != NUMERALS[c - 1]:
-                errors.append(f"{n:03d}: heading {head!r}")
-            parts.append(f"# ᾨδὴ {NUMERALS[c - 1]}{KERAIA}")
+                errors.append(f"{n:03d}: heading {fixed(head)!r}")
+            parts.append(heading(head, f"# ᾨδὴ {NUMERALS[c - 1]}{KERAIA}", n))
             arg, lines = split_argument(c, n, lines, errors)
             parts.append(arg)
         out = []
         tail = []
         for k, l in enumerate(lines):
             s = l.strip()
-            letter = re.search(r"[^\W\d_]", s)
+            letter = re.search(r"[^\W\d_]", fixed(s))
             if out and letter and letter.group().islower() and len(s) < 20:
                 # a turnover line: the end of a long verse, set on the next line (`069`)
-                TURNOVER.append(f"{n:03d}: {out[-1][1][-30:]} | {s}")
+                TURNOVER.append(f"{n:03d}: {fixed(out[-1][1])[-30:]} | {fixed(s)}")
                 out[-1] = (out[-1][0], join_lines([out[-1][1], s], f"{n:03d}"))
                 continue
             if verse >= total:
                 tail = lines[k:]
                 break
-            if ORNAMENT.fullmatch(s):
-                errors.append(f"{n:03d}: ornament in the verse: {s}")
+            if ORNAMENT.fullmatch(fixed(s)):
+                errors.append(f"{n:03d}: ornament in the verse: {fixed(s)}")
                 continue
             m = re.match(r"(\d+)\s*(.*)", s)
             num = None
@@ -303,7 +315,7 @@ def convert_canto(c, first, last, errors):
         for p in paragraphs(tail):
             parts.append(join_lines(p, f"{n:03d}"))
             if not (n == CANTO_END and p == ["ΤΕΛΟΣ."]):
-                errors.append(f"{n:03d}: text after the last verse: {p[0][:40]}")
+                errors.append(f"{n:03d}: text after the last verse: {fixed(p[0])[:40]}")
     if verse != total:
         errors.append(f"canto {c}: {verse} verses, expected {total}")
     PRINTED.extend((c, n, num, pos) for n, num, pos in printed)
@@ -324,17 +336,17 @@ def split_argument(c, n, lines, errors):
     want = len(plain(toc_text))
     arg = []
     k = 0
-    while k < len(lines) and ORNAMENT.fullmatch(lines[k].strip()):
+    while k < len(lines) and ORNAMENT.fullmatch(fixed(lines[k]).strip()):
         k += 1
     while k < len(lines) and len(plain(" ".join(arg))) < want - 3:
         arg.append(lines[k].strip())
         k += 1
-    while k < len(lines) and ORNAMENT.fullmatch(lines[k].strip()):
+    while k < len(lines) and ORNAMENT.fullmatch(fixed(lines[k]).strip()):
         k += 1
     text = join_lines(arg, f"{n:03d}")
     ratio = SequenceMatcher(None, plain(text), plain(toc_text)).ratio()
     if ratio < 1 and c not in ARG_CHECKED:
-        ARG_CHECK.append(f"{n:03d} canto {c} ({ratio:.3f}):\n    page: {text}\n    toc:  {toc_text}")
+        ARG_CHECK.append(f"{n:03d} canto {c} ({ratio:.3f}):\n    page: {fixed(text)}\n    toc:  {toc_text}")
     if ratio < 0.9:
         errors.append(f"{n:03d}: argument differs from the TOC ({ratio:.2f})")
     if TOC[c][1] != n - 20:
@@ -347,7 +359,6 @@ def split_argument(c, n, lines, errors):
 NOTE_START = re.compile(r"(\d+(?:\s?[-–,]\s?\d+)*)\.\s")
 NOTE_HEAD = re.compile(r"Εἰς [ᾨᾠὨ]δὴν (\S+)")
 HEAD_CHECK = []
-HEAD_MISPRINTED = {298, 299}  # the running head says Ε΄ over the notes to canto 6
 CONTINUED_CHECK = []  # a paragraph continued from the previous page after a blank line
 NUMBER_IN_NOTE = []  # lines starting with a number that cannot start a note
 NUMBER_CHECKED = {"318"}  # a year at the start of a line inside a note (`1300. Ὁ Γ. Βιλλάνης`)
@@ -397,12 +408,12 @@ def convert_notes(errors):
         where = f"{n:03d}"
         lines = read_page(n, head=False)
         # the label at the top is the running head unless it opens the next canto
-        top = next((k for k, l in enumerate(lines[:3]) if NOTE_HEAD.fullmatch(l.strip())), None)
+        top = next((k for k, l in enumerate(lines[:3]) if NOTE_HEAD.fullmatch(fixed(l).strip())), None)
         if top is not None:
-            c = numeral(NOTE_HEAD.fullmatch(lines[top].strip()).group(1))
+            c = numeral(NOTE_HEAD.fullmatch(fixed(lines[top]).strip()).group(1))
             if canto == 34 or c != NUMERALS[canto]:
-                if c != NUMERALS[canto - 1] and n not in HEAD_MISPRINTED:
-                    HEAD_CHECK.append(f"{where}: running head {lines[top].strip()}"
+                if c != NUMERALS[canto - 1]:
+                    HEAD_CHECK.append(f"{where}: running head {fixed(lines[top]).strip()}"
                                       f" in the notes to canto {canto}")
                 del lines[top]
         parts.append(marker(n))
@@ -424,10 +435,11 @@ def convert_notes(errors):
         verse = 0  # lines of verse still to come
         for l in lines:
             s = l.strip()
+            f = fixed(s)  # read for the decisions; s, with the marks, is written
             if not s:
                 blank = not first  # not the space left by the running head
                 continue
-            v = next((k for k in NOTE_VERSE if s.startswith(k)), None)
+            v = next((k for k in NOTE_VERSE if f.startswith(k)), None)
             if v or verse:
                 # verse belongs to the note it is quoted in, across a blank line
                 verse = NOTE_VERSE[v] if v else verse
@@ -435,29 +447,29 @@ def convert_notes(errors):
                 cur[1].append(VERSE + s)
                 blank = first = False
                 continue
-            m = NOTE_HEAD.fullmatch(s)
-            start = NOTE_START.match(s)
+            m = NOTE_HEAD.fullmatch(f)
+            start = NOTE_START.match(f)
             if start:
                 nums = [int(x) for x in re.findall(r"\d+", start.group(1))]
                 fits = canto and last_num < nums[0] and nums[-1] <= VERSES[canto - 1]
                 if not fits and not blank and not first:
                     if where not in NUMBER_CHECKED:
-                        NUMBER_IN_NOTE.append(f"{where}: {s[:50]}")
+                        NUMBER_IN_NOTE.append(f"{where}: {f[:50]}")
                     start = None
-            if s in HEADINGS:
+            if f in HEADINGS:
                 flush()
-                parts.append(f"# {HEADINGS[s]}")
+                parts.append(f"# {HEADINGS[f]}")
                 cur = None
             elif m:
                 flush()
                 c = NUMERALS.index(numeral(m.group(1))) + 1 if numeral(m.group(1)) else None
                 if c != canto + 1:
-                    NOTE_ERRORS.append(f"{where}: heading {s} after canto {canto}")
+                    NOTE_ERRORS.append(f"{where}: heading {f} after canto {canto}")
                 canto = c or canto + 1
                 last_num = 0
-                parts.append(f"## Εἰς ᾨδὴν {NUMERALS[canto - 1]}{KERAIA}")
+                parts.append(heading(s, f"## Εἰς ᾨδὴν {NUMERALS[canto - 1]}{KERAIA}", n))
                 cur = None
-            elif start or blank or cur is None or s == "ΤΕΛΟΣ ΤΩΝ ΣΗΜΕΙΩΣΕΩΝ.":
+            elif start or blank or cur is None or f == "ΤΕΛΟΣ ΤΩΝ ΣΗΜΕΙΩΣΕΩΝ.":
                 if start:
                     if not fits:
                         NOTE_ERRORS.append(f"{where}: note {start.group(1)} in canto {canto}"
@@ -466,12 +478,12 @@ def convert_notes(errors):
                 elif first and cur is not None:
                     # a paragraph continued from the previous page
                     if blank:
-                        CONTINUED_CHECK.append(f"{where}: {s[:50]}")
+                        CONTINUED_CHECK.append(f"{where}: {f[:50]}")
                     cur[1].append(s)
                     blank = first = False
                     continue
-                elif s != "ΤΕΛΟΣ ΤΩΝ ΣΗΜΕΙΩΣΕΩΝ." and not any(s.startswith(k) for k in NOTE_UNNUMBERED):
-                    UNNUMBERED.append(f"{where}: {s[:50]}")
+                elif f != "ΤΕΛΟΣ ΤΩΝ ΣΗΜΕΙΩΣΕΩΝ." and not any(f.startswith(k) for k in NOTE_UNNUMBERED):
+                    UNNUMBERED.append(f"{where}: {f[:50]}")
                 flush()
                 parts.append(None)
                 cur = [len(parts) - 1, [s], where]
@@ -527,7 +539,7 @@ def convert_toc_page(n, lines, parts):
             parts.append(f"# {HEADINGS['ΠΙΝΑΞ ΤΩΝ ΕΝ ΕΚΑΣΤΗι ΩΔΗι ΠΕΡΙΕΧΟΜΕΝΩΝ.']}")
             continue
         entry.append(s)
-        if re.search(r"\d+$", s):
+        if re.search(r"\d+$", fixed(s)):
             text = join_lines(entry, f"{n:03d}")
             text = re.sub(r"\s*(?:\. ?)*\.?\s*(\d+)$", r" . . . \1", text)
             out.append(text)

@@ -111,7 +111,7 @@ Cursores vidi per terram nostram, o Aretini, idest territori[um]; et vidi ire gu
 
 10 Sì stavan d'ogni parte e peccatori:\
 &emsp;Ma come s'appressava Barbariccia,\
-&emsp;Così si ritrahen sotto e bollori.
+&emsp;Così si {{ritrhaen|ritrahen}} sotto e bollori.
 
 10 Sic stabant ex omni parte peccatores:\
 &emsp;Sed statim quod appropinquabat Barbaricia,\

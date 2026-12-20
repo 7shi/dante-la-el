@@ -16,6 +16,8 @@ import re
 import sys
 from pathlib import Path
 
+from sic import fixed, join as sic_join
+
 ROOT = Path(__file__).resolve().parents[2]
 
 # ================================================================ the Inferno (1903)
@@ -120,17 +122,9 @@ HEAD = re.compile(r"[\dIlO ]*(INFERNO|PURGATORIO|PARADISO|CANTO [IVXL1 ]+|([IVX]
 
 
 def is_head(line):
-    s = line.replace("*", "").strip()
+    s = fixed(line).replace("*", "").strip()
     return bool(s) and HEAD.fullmatch(s) is not None
 
-
-# A misprint marked in ocr/en-oelsner, `{{printed|fixed}}`, or a correction from a
-# corrigenda list, `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"): the fixed side.
-MISPRINT = re.compile(r"\{\{([^{}|]*)\|(?:([0-9]+(?:&[0-9]+)*)\|)?([^{}|]*)\}\}")
-
-
-def fixed(t):
-    return MISPRINT.sub(r"\3", t)
 
 
 FIGURE_LINES = {}  # page -> the lines of the figure below its notes (FIGURE_FROM)
@@ -139,7 +133,9 @@ FIGURE_LINES_BETWEEN = {}  # page -> the labels of the figure between notes (FIG
 
 def read_page(n):
     """Lines of a page without running head, page number, and handwritten notes."""
-    text = fixed((SRC / f"{n:03d}.txt").read_text(encoding="utf-8"))
+    # a misprint mark `{{printed|fixed}}`, or a correction from a corrigenda list,
+    # `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"), is kept (sic.py)
+    text = (SRC / f"{n:03d}.txt").read_text(encoding="utf-8")
     text = re.sub(r" *\(handwritten:[^)]*\)", "", text)
     lines = [l.rstrip() for l in text.strip().split("\n")]
     if n in FIGURE_FROM:
@@ -223,6 +219,12 @@ INFERNO["HYPHEN_FIXED"] = {
 
 
 def join_hyphen(head, tail, where):
+    """Join `head` ending in '-' with `tail`; a misprint mark is widened over the word
+    (ocr/PLAN.md, "Decisions"; sic.join)."""
+    return sic_join(head, tail, lambda h, t: join_plain(h, t, where))
+
+
+def join_plain(head, tail, where):
     m1 = re.search(r"([A-Za-zÀ-ÿ’']+)-$", head)
     m2 = re.match(r"\*?([A-Za-zÀ-ÿ’']+)", tail)
     if not m1 or not m2:
@@ -256,11 +258,11 @@ def join_lines(lines, where):
             # an italic span closed at the line end and opened again on the next line:
             # one span, across a line-end hyphen too (`*com-*` / `*pare*`)
             text, l = text[:-1], l[1:]
-            if re.search(r"[A-Za-zÀ-ÿ’']-$", text):
+            if re.search(r"[A-Za-zÀ-ÿ’']-$", fixed(text)):
                 text = join_hyphen(text, l, where)
             else:
                 text += " " + l
-        elif re.search(r"[A-Za-zÀ-ÿ’']-$", text):
+        elif re.search(r"[A-Za-zÀ-ÿ’']-$", fixed(text)):
             text = join_hyphen(text, l, where)
         elif text.endswith("]-") and l[:1].islower():
             # a word hyphenated after an editor's bracket (`[down]-` / `wards`)
@@ -324,7 +326,7 @@ class Canto:
         for k, l in enumerate(lines):
             if not l.strip() or re.fullmatch(r"\s*\d+\s*", l):
                 continue
-            if self.verse >= self.total or NOTE_START.match(l.strip()):
+            if self.verse >= self.total or NOTE_START.match(fixed(l).strip()):
                 rest = lines[k:]
                 break
             self.verse += 1
@@ -340,8 +342,8 @@ class Canto:
                 labels.append(m.group(1).strip())
                 text = text[m.end():]
             line = text if i % 3 == 1 else "&emsp;" + text
-            if i % 3 == 1 and i > 1:
-                line += f" {i}"
+            if i % 3 == 1 and i > 1 and not fixed(line).endswith(f" {i}"):
+                line += f" {i}"  # (a misprinted number is kept as marked)
             line += label_comments(labels)
             out.append(line)
         return "\\\n".join(out)
@@ -409,13 +411,13 @@ def convert_canto(c, first, last, errors):
             parts.append(marker(en_n, "text") if arg else marker(en_n))
             parts.extend(join_prose(p, f"{en_n:03d}") for p in eng)
             for p in eng:
-                if NOTE_START.match(p[0]):
+                if NOTE_START.match(fixed(p[0])):
                     errors.append(f"{en_n:03d}: note in the English tercets: {p[0][:40]}")
         else:
             en_rest = []
             errors.append(f"{n:03d}: no facing English page")
-        if en_rest and not NOTE_START.match(en_rest[0][0]):
-            NOTE_START_CHECK.append(f"{en_n:03d}: {en_rest[0][0][:50]}")
+        if en_rest and not NOTE_START.match(fixed(en_rest[0][0])):
+            NOTE_START_CHECK.append(f"{en_n:03d}: {fixed(en_rest[0][0])[:50]}")
         it_notes = paragraphs(it_rest)
         if it_notes and en_lines is not None and not en_rest \
                 and not re.search(r"[.!?”\"’):*\]]$", it_notes[-1][-1]):
@@ -447,15 +449,15 @@ def canto_notes(canto, n, paras, band=""):
     for k, p in enumerate(paras):
         text = join_lines(p, where)
         prev = canto.last_note if getattr(canto, "last_note", None) else None
-        if k == 0 and prev is not None and not NOTE_START.match(text) and n not in NOTE_NEW:
+        if k == 0 and prev is not None and not NOTE_START.match(fixed(text)) and n not in NOTE_NEW:
             # a paragraph continued from the previous page
             i, prev_text = prev
-            if not re.search(r"[.!?”\"):]$", prev_text) or text[:1].islower() \
+            if not re.search(r"[.!?”\"):]$", fixed(prev_text)) or fixed(text)[:1].islower() \
                     or n in NOTE_CONTINUED:
                 if ITALIC_JOIN and re.search(r"[^*]\*$", prev_text) \
                         and re.match(r"\*[^*]", text):
                     joined = join_lines([prev_text, text], f"{where} (note)")
-                elif re.search(r"[A-Za-z]-$", prev_text):
+                elif re.search(r"[A-Za-z]-$", fixed(prev_text)):
                     joined = join_hyphen(prev_text, text, f"{where} (note)")
                 elif prev_text.endswith("—") or range_split(prev_text, text):
                     joined = prev_text + text
@@ -466,7 +468,7 @@ def canto_notes(canto, n, paras, band=""):
                 continue
             CONTINUED_CHECK.append(f"{where}: {text[:50]}")
         if prev is not None and parts[-1] != marker(n, band) \
-                and not re.search(r"[.!?”\"’):*\]]$", prev[1]):
+                and not re.search(r"[.!?”\"’):*\]]$", fixed(prev[1])):
             BREAK_CHECK.append(f"{where}: …{prev[1][-30:]} | {text[:30]}")
         parts.append(esc(text))
         canto.last_note = (len(parts) - 1, text)
@@ -504,6 +506,8 @@ BREAK_CHECK = []  # a note paragraph after one that does not end a sentence
 def esc(line):
     """Keep a line from being read as Markdown list or heading syntax."""
     line = re.sub(r"^(\d+)\. ", r"\1\\. ", line)
+    # a mark at the start: its fixed side as above (`{{38|38\.}} `)
+    line = re.sub(r"^(\{\{[^{}|]*\|(?:[0-9&]+\|)?\d+)\.(\}\} | )", r"\1\\.\2", line)
     return re.sub(r"^([-+*#>]) ", r"\\\1 ", line)
 
 

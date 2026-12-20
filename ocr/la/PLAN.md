@@ -71,8 +71,9 @@ texts and are in [ocr/PLAN.md](../PLAN.md) ("Read-through"). What is particular 
 ## Misprint marks
 
 Decided with the user (2026-11-08): the misprints are corrected in `texts/la`, while
-`ocr/la` keeps the print with the correction beside it. A misprint found later is marked in
-its page and gets its row in `misprints.tsv` at once.
+`ocr/la` keeps the print with the correction beside it. Since 2026-12-20 `texts/la` keeps the
+marks too, read as corrected ([texts/README.md](../../texts/README.md)). A misprint found
+later is marked in its page and gets its row in `misprints.tsv` at once.
 
 - **The mark**: `{{printed|fixed}}` in the page, the printed text on the left, so that
   every mark resolved to its left side gives the print back. A mark stays within one line
@@ -85,7 +86,8 @@ its page and gets its row in `misprints.tsv` at once.
   `lostcheck.py`, `lemmacheck.py` and `survey.py` (and so `lines.py`, `lexcheck.py`,
   `italicmark.py`) resolves the marks before it removes the italic marks, and `findline.py`
   does the same; `wordcrop.py` reads Tesseract's words only. `texts/scripts/convert_la.py`
-  takes the right side (`fixed()`), the vocabulary of its hyphen joins included.
+  carries the marks into `texts/la` and decides on the right side (`fixed()`), the
+  vocabulary of its hyphen joins included.
 - **The list**: `ocr/la/misprints.tsv` replaces the table "Suspected misprints", one row per
   mark: `page line printed fixed applied source note`.
   - `applied`: `yes`, the mark is in the page; `no`, listed only (the fixed form is not

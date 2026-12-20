@@ -8,6 +8,8 @@ import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 
+from sic import fixed  # the misprints read as fixed
+
 ROOT = Path(__file__).resolve().parent.parent.parent
 TEXTS_EN = ROOT / "texts" / "en"
 INDEX_FILE = TEXTS_EN / "041-index-of-proper-names.md"
@@ -147,7 +149,7 @@ def parse_refs(ref_str: str) -> list[Ref]:
 def parse_index(path: Path) -> list[IndexEntry]:
     entries: list[IndexEntry] = []
     prev_base = ""
-    for line_no, raw_line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+    for line_no, raw_line in enumerate(fixed(path.read_text(encoding="utf-8")).splitlines(), 1):
         line = raw_line.strip()
         if (
             not line
@@ -197,7 +199,7 @@ def is_verse_block(block: str) -> bool:
 
 
 def parse_canto_file(path: Path, canto: int) -> list[Segment]:
-    text = path.read_text(encoding="utf-8")
+    text = fixed(path.read_text(encoding="utf-8"))
     blocks = re.split(r"\n\n+", text.strip())
     segments: list[Segment] = []
     page = "0"

@@ -122,6 +122,8 @@ def joins(head, tail):
 
 
 def find(page, phrase):
+    # a phrase copied with its misprint marks: read as printed, as the page files are
+    phrase = re.sub(r"\{\{([^{}|\\]*)(?:\\?\|(?:[0-9]+(?:&[0-9]+)*\\?\|)?[^{}|]*)?\}\}", r"\1", phrase)
     ph = [k for k in map(key, phrase.split()) if k]
     if not ph:
         return None

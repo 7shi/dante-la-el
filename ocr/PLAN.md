@@ -131,7 +131,7 @@ stay as printed, and the list itself is not converted:
 
 - Each applied entry is marked in its page `{{printed|LIST|fixed}}`: LIST is the list that
   gives it, numbered in the order of the book (`1`, `2`; `1&2` for an entry of both). The
-  convert script writes the fixed side, as for a misprint mark; a misprint the corrigenda
+  convert script carries the mark into `texts/`, as a misprint mark; a misprint the corrigenda
   list is marked so, not `{{printed|fixed}}`.
 - Every entry, applied or not, is a row of `ocr/DIR/corrigenda.tsv` (`list entry page line
   printed fixed applied note`; `entry` the place as the list gives it, `I 69`, `p. 277, l.

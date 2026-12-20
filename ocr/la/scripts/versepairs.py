@@ -14,6 +14,8 @@ import argparse, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "texts" / "scripts"))
+from sic import fixed  # noqa: E402  (the misprints read as fixed)
 TEXTS = ROOT / "texts" / "la"
 PAGE = re.compile(r"<!-- p\. .*\((\d+)\) -->")
 HEAD = re.compile(r"^(\d+) (.*)$")
@@ -29,7 +31,7 @@ def clean(s):
 def blocks(path):
     """(scan page, tercet number, lines) for every verse block of a canto file."""
     page, cur, out = None, None, []
-    for line in path.read_text(encoding="utf-8").split("\n"):
+    for line in fixed(path.read_text(encoding="utf-8")).split("\n"):
         m = PAGE.match(line)
         if m:
             page = m.group(1)

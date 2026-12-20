@@ -8,10 +8,11 @@
 {% endfor %}
 {% endif %}
 {% endblock %}
+{% block footer %}{% if has_sic %}<p>{{ ui.sic_footer|safe }}</p>{% endif %}{% endblock %}
 {% block content %}
 <header class="page-header">
     <p class="eyebrow"><a href="{{ ui.home }}">{{ volume.names[lang] }}</a>{% if text.part %} · {{ parts_ja.get(text.part, text.part) if lang == "ja" else text.part }}{% endif %} · pp. {{ text.printed }}</p>
-    <h1>{{ title }}</h1>
+    <h1>{% if not variant and text.heading_html %}{{ text.heading_html|safe }}{% else %}{{ title }}{% endif %}</h1>
     {% if volume.variants|length > 1 %}
     <nav class="variant-tabs" aria-label="{{ ui.language }}">
         {% for v in volume.variants %}

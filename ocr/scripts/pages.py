@@ -12,6 +12,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "texts" / "scripts"))
+from sic import fixed  # noqa: E402  (the misprints read as fixed)
+
 MARK = re.compile(r"^<!-- p\. .*\((\d+)\) -->$")
 
 ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
@@ -25,7 +28,7 @@ out, keep, seen = [], False, []
 for f in sorted(a.textdir.glob("*.md")):
     if f.name == "README.md":
         continue
-    for line in f.read_text(encoding="utf-8").split("\n"):
+    for line in fixed(f.read_text(encoding="utf-8")).split("\n"):
         m = MARK.match(line)
         if m:
             keep = a.first <= int(m[1]) <= a.last

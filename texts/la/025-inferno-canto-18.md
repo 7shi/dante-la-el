@@ -513,7 +513,7 @@ dove col suo maestro era stato scosso dalla schiena di Gerione, confermano quel 
 > Verso il Castello, e vanno a Santo Pietro,\
 > Dall'altra sponda vanno verso il monte.
 
-Chi eran costoro? E per quale reità così puniti? Erano i seduttori di donne, nè il Poeta nomina alcuna persona di Chiesa. E primo, tra gli altri, l'Alighieri vede Venedico Caccianimici da Bologna, reo dell'infamia, che il Serravalle, come la storia, spiega abbastanza. Il secondo è un nobile di Lucca, Alessio Interminelli che grida,
+Chi eran costoro? E per quale reità così puniti? Erano i seduttori di donne, nè il Poeta nomina alcuna persona di Chiesa. E primo, tra gli altri, l'Alighieri vede Venedico {{Çaccianimici|Caccianimici}} da Bologna, reo dell'infamia, che il Serravalle, come la storia, spiega abbastanza. Il secondo è un nobile di Lucca, Alessio Interminelli che grida,
 
 > . . . . . battendosi la zucca:\
 > Quaggiù m'hanno sommerso le lusinghe,\

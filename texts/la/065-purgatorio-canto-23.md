@@ -122,7 +122,7 @@ Modo ponitur pena, effectus [peccati] gulosorum. Nam ipsi videntur semimortui fa
 &emsp;Per digiunar quando più n'ebbe tema (1).
 
 9 Non credo quod sic ad pellem extremam\
-&emsp;Erisiton esset factus siccus,\
+&emsp;{{Crisiton|Erisiton}} esset factus siccus,\
 &emsp;Propter ieiunium, quando de illo magis timebat.
 
 10 Io dicea fra me stesso pensando: Eccho\
@@ -221,7 +221,7 @@ Quis crederet quod odor unius pomi, sic gubernaret, idest
 
 19 Facies tua, quam ego fui lacrymatus iam mortuam,\
 &emsp;Michi dat plangendi nunc non minorem dolorem,\
-&emsp;Respondi ego ad eum, videndo ipsam ita tortam
+&emsp;Respondi ego ad eum, videndo ipsam ita {{tor tam|tortam}}
 
 (1) per la concavità degli ochi — (2) al. riconosciuta in viso — (3) predecta — (4) ralluminò — (5) raffigurai.
 
@@ -329,7 +329,7 @@ Et non solum semel istud, idest istum locum, circumeundo, fit recens nostra pena
 
 Quia illa voluntas ad arborem nos ducit, que duxit Christum letum ad dicendum Hely, considerans quod mors sua erat liberatio humani generis.
 
-*Et ego ad eum*. *Et io a lui*: hec est tertia pars huius capituli, in qua auctor movet questionem unam isti spiritui, que talis est. Vix sunt quinque anni, quod tu moriebaris, et tu tardasti penitentiam usque ad mortem, et fuisti negligens penitere te peccatorum tuorum; quare tu deberes esse inferius, ubi puniuntur illi qui tardaverunt penitentiam, et ubi oportet quod restauretur tempus perditum et puniatur. Quomodo, ergo, es tu hic, et quomodo venisti tam cito ad istam purgationem?
+*Et ego ad eum*. *Et io a lui*: hec est tertia pars huius capituli, in qua auctor movet questionem unam isti spiritui, que talis est. Vix sunt quinque anni, quod tu moriebaris, et tu tardasti penitentiam usque ad mortem, et fuisti negligens penitere te peccatorum tuorum; quare tu deberes esse inferius, ubi {{poniuntur|puniuntur}} illi qui tardaverunt penitentiam, et ubi oportet quod restauretur tempus perditum et puniatur. Quomodo, ergo, es tu hic, et quomodo venisti tam cito ad istam purgationem?
 
 Et iste respondet, quod orationes et elemosina et bona que operatur uxor sua pro eo, liberaverunt eum de circulis inferioribus, et conduxerunt eum huc. Quia uxor sua erat valde solicita pro eo, et sic vidua, faciens tantum bonum, erat plurimum accepta Deo.
 
@@ -361,7 +361,7 @@ Et ego ad eum: Foresis (nomen proprium), ab illo die. In quo mutasti mundum ad m
 &emsp;Viduella mea, quam tantum amavi,\
 &emsp;Quanto in bonum operandum·est magis sola;
 
-32 Chè la Barbagia di Sardigna assai\
+32 Chè la {{Bardaggia|Barbagia}} di Sardigna assai\
 &emsp;Ne le femine sue è più pudica,\
 &emsp;Chè la Bardaggia dov' io la lassai.
 
@@ -389,13 +389,13 @@ Et ego ad eum: Foresis (nomen proprium), ab illo die. In quo mutasti mundum ad m
 
 prius fuit posse in te finitum peccandi, priusquam subveniret hora boni doloris, qui Deo nos remaritat, idest reconiungit (quasi dicat, tu fuisti peccator gulosus, et valde vitiosus, nec penituit te vitiorum tuorum, nisi circa horam mortis: ideo miror quomodo tu sis hic ita altus), qualiter ad istam partem venisti tu? Adhuc ego credebam te reperire ibi infra, ubi tempus pro tempore restauratur. Uxor istius vocata fuit Nella: fuit una bona domina, honesta et sobria valde; quod est mirum, ipsam tam fuisse sobriam cum viro tam ebrioso. Certe ex hoc est valde laudanda, et post mortem mariti satis iuverat eum cum orationibus. Vixit semper in viduitate, sobria et virtuosa, continue faciendo bona pro anima viri sui. Hec vidua laudatur hic multum: et ex hoc procedit ad diffamandum mores mulierum florentinarum, que multum inhoneste vadunt indute, portando scolaturas ita magnas, ut appareant mammille et pectora ipsarum; quod est valde inhonestum quid.
 
-Unde ipse ad me: Ita cito me conduxit ad bibendum dulce absintium, idest ad portandum istam dulcem penam, martyriorum, Nella mea (uxor sua, sic vocata) cum suo planctu dirupto, idest continuato.
+Unde ipse ad me: Ita cito me conduxit ad bibendum dulce absintium, idest ad portandum istam dulcem penam, martyriorum, Nella mea (uxor sua, sic vocata) cum suo planctu {{diructo|dirupto}}, idest continuato.
 
 Ipse Foresis moriebatur millesimo ducentesimo septuagesimo sexto, et tunc Dantes erat undecim annorum, et fuit socius suus in pueritia, cum quo sepe pueriliter egit, ut patebit infra, et multa puerilia egit.
 
 Cum suis precibus devotis et cum suspiriis traxit [me de costa ubi expectatur, et liberabit me de aliis gyronibus, idest circulis. Tanto est Deo magis cara et magis dilecta vidua mea, quam tantum amavi, quantum in bono operando est magis sola, idest solitaria. Quasi dicens: In Florentia sunt pauce vidue bone et mulieres: quasi dicat auctor Barbagiam, pronomen.
 
-Notandum est quod Sardinia insula fuit habitata per Saracenos et infideles, et Saraceni ibi dominabantur: tamen Ianuenses expugnabant Saracenos, et acquisierunt eamdem Sardiniam, expellentes inde gentem barbaram. In aliqua tamen parte Sardinie, in Barbagia scilicet, remanserunt gentes barbare et impudice; quarum mulieres incedunt inhonestissime, portando pectora discooperta, ostendentes mammillas. Et quia mulieres in Florentia vadunt etiam et incedunt inhoneste, monstrantes etiam pectus et mammillas, auctor vocat et nominat Florentiam Barbagiam, adhuc inhonestiorem quam sit illa Barbagia, que est in Sardinia. Sed auguratur auctor multa mala in futurum ipsis mulieribus florentinis: quia, antequam fiant pili in barbis puerorum infantium qui sunt in cunabulis modo, celo disponente et influente, ipse male stabunt; et quod erunt tristes et ululabunt, plorando propter mala que supervenient; et cito veniret tempus in quo publice in pulpito et ambone predicabitur contra ipsas inhoneste euntes, et dicetur: Nec Saracene nec barbare mulieres irent ita discooperte et inhoneste propter decipere homines, sicut faciunt Florentine, quibus deberet interdici per curiam spiritualem vel temporalem: quia oportuit quod Florentie fieret edictum per Potestatem et Capitaneum, et per Episcopum, ut non irent ita inhoneste ac incederent. Quia Barbagia Sardinie, satis, idest multo, in mulieribus est plus pudica quam Barbagia (idest Florentia, quam Barbagie nomine vult significare, propter impudicitiam mulierum), ubi ego eam dimisi.
+Notandum est quod Sardinia insula fuit habitata per Saracenos et infideles, et Saraceni ibi dominabantur: tamen Ianuenses expugnabant Saracenos, et acquisierunt eamdem Sardiniam, expellentes inde gentem barbaram. In aliqua tamen parte Sardinie, in Barbagia scilicet, remanserunt gentes barbare et impudice; quarum mulieres incedunt inhonestissime, portando pectora discooperta, ostendentes mammillas. Et quia mulieres in Florentia vadunt etiam et incedunt inhoneste, monstrantes etiam pectus et mammillas, auctor vocat et nominat Florentiam Barbagiam, adhuc inhonestiorem quam sit illa Barbagia, que est in Sardinia. Sed auguratur auctor multa mala in futurum ipsis mulieribus florentinis: quia, antequam fiant pili in barbis puerorum infantium qui sunt in cunabulis modo, celo disponente et influente, ipse male stabunt; et quod erunt tristes et ululabunt, plorando propter mala que supervenient; et cito veniret tempus in quo publice in {{pulpitu e|pulpito et}} ambone predicabitur contra ipsas inhoneste euntes, et dicetur: Nec Saracene nec barbare mulieres irent ita discooperte et inhoneste propter decipere homines, sicut faciunt Florentine, quibus deberet interdici per curiam spiritualem vel temporalem: quia oportuit quod Florentie fieret edictum per Potestatem et Capitaneum, et per Episcopum, ut non irent ita inhoneste ac incederent. Quia Barbagia Sardinie, satis, idest multo, in mulieribus est plus pudica quam Barbagia (idest Florentia, quam Barbagie nomine vult significare, propter impudicitiam mulierum), ubi ego eam dimisi.
 
 O dulcis frater, quid vis tu quod ego dicam? tempus futurum michi est in conspectu, cui non erit ista hora multum antiqua, idest non multum distabit, non erit longinqua, in quo, scilicet tempore, erit in pulpito interdictum
 
@@ -517,14 +517,14 @@ Virgilius est iste, qui michi sic dicit. Et digito eum ostendi. Et illa alia est
 
 # La pietà verso gli estinti, specialmente nella vera donna cristiana
 
-Due cose specialmente ci hanno sempre fermato in questo canto: la pietà, con cui Dante ci fa sapere di aver pianto l'amico suo Forese quando fu morto, e che ora sente non meno viva verso di lui; e la cara figura di Nella, così buona, così pietosa, e così fedele all'amore del suo sposo diletto pur dopo di averlo perduto, che non solamente non ne smesse mai l'amoroso pensiero, ma con preghiere continue e caldi sospiri lo ha avvicinato al cielo. Il Poeta, avvenutosi nell'amico suo, tutto contraffatto dalle pene che soffriva, e da lui pregato che non lo abborrisse per quella contraffazione, tutto commosso gli risponde:
+Due cose specialmente ci hanno sempre fermato in questo canto: la pietà, con cui Dante ci fa sapere di aver pianto l'amico suo Forese quando fu morto, e che ora sente non meno viva verso di lui; e la cara figura di Nella, {{cosi|così}} buona, così pietosa, e così fedele all'amore del suo sposo diletto pur dopo di averlo perduto, che non solamente non ne smesse mai l'amoroso pensiero, ma con preghiere continue e caldi sospiri lo ha avvicinato al cielo. Il Poeta, avvenutosi nell'amico suo, tutto contraffatto dalle pene che soffriva, e da lui pregato che non lo abborrisse per quella contraffazione, tutto commosso gli risponde:
 
 > La faccia tua, ch'io lagrimai già morta,\
 > Mi dà di pianger mo non minor doglia.
 
-Ecco pe' credenti la perennità degli affetti, che, cominciando su questa terra, non si rompono per la morte, nè se ne arresta la vicendevole communicazione, anzi in quella separazione momentanea si rafforzano maggiormente: negli uni per la fede e la pietà che a'già dipartiti li fa compassionevoli; in questi per il puro amore, come lo chiama Caterina da Genova, di cui già divampano nel Purgatorio, rapidamente avanzando verso il bene sommo, dove sta il compimento della nostra vita, e dove pertanto un dì tutti ci raggiungeremo in un amplesso ineffabile, fatti, spirito e corpo, una immensa società celeste. Cara dottrina, per la quale quelli che già son di là, ricevono il suffragio del nostro amore, e se ne allevia e accorcia la prova, e che a noi che tuttavia restiamo, è d'immenso conforto per le benedizioni che ci attira e la sicurezza che ci dà di rivederci tutti nel cielo.
+Ecco pe' credenti la perennità degli affetti, che, cominciando su questa terra, non si rompono per la morte, nè se ne arresta la vicendevole communicazione, anzi in quella separazione momentanea si rafforzano maggiormente: negli uni per la fede e la pietà che a'già dipartiti li fa compassionevoli; in questi per il puro amore, come lo chiama Caterina da Genova, di cui già divampano nel Purgatorio, rapidamente avanzando verso il bene sommo, dove sta il compimento della nostra vita, e dove pertanto un dì tutti ci raggiungeremo in un amplesso ineffabile, fatti, spirito e corpo, una immensa società celeste. Cara dottrina, per la quale quelli che già son di là, ricevono il suffragio del nostro amore, e se ne allevia e accorcia la prova, e che a noi che tuttavia restiamo, è d'immenso conforto per le benedizioni che ci attira e la sicurezza che ci {{da|dà}} di rivederci tutti nel cielo.
 
-La Nella poi, a Dio sì cara e sì diletta, per aver
+La Nella poi, a Dio {{si|sì}} cara e {{si|sì}} diletta, per aver
 
 > Con suoi prieghi devoti e con sospiri
 

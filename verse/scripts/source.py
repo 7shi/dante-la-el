@@ -46,10 +46,14 @@ renders them):
 """
 
 import re
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
 from dante_corpus import ref
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "texts" / "scripts"))
+from sic import fixed  # noqa: E402  (the misprints read as fixed)
 
 TEXTS_DIR = Path(__file__).resolve().parents[2] / "texts"
 GRC_DIR = TEXTS_DIR / "grc"
@@ -162,7 +166,7 @@ def grc_lines(canto: int, folder: Path = GRC_DIR) -> list[Line]:
     (path,) = folder.glob(f"*-canto-{canto:02d}.md")
     lines: list[Line] = []
     heading = argument = False
-    for raw in path.read_text().splitlines():
+    for raw in fixed(path.read_text()).splitlines():
         text = raw.rstrip("\\").strip()
         if not text or text.startswith("<!--"):
             continue
@@ -210,7 +214,7 @@ def la_tercets(canticle: str, canto: int, language: str, marks: bool = False) ->
     lines: list[Line] = []
     seen: dict[int, int] = {}  # how many times each tercet number was printed
     tercets = 0  # the tercets of the language read so far
-    for paragraph in re.split(r"\n\s*\n", path.read_text()):
+    for paragraph in re.split(r"\n\s*\n", fixed(path.read_text())):
         rows = [row for row in paragraph.strip("\n").splitlines()
                 if row.strip() and not row.startswith("<!--")]
         if not rows or not (match := TERCET_RE.match(rows[0])):
@@ -337,7 +341,7 @@ def carlyle_passages(canto: int) -> list[Passage]:
     path = text_path("en", canto)
     pages: dict[int, tuple[list[Line], list[str]]] = {}
     lines: list[Line] = []
-    for page, _, paragraph in paragraphs(path.read_text()):
+    for page, _, paragraph in paragraphs(fixed(path.read_text())):
         verse, prose = pages.setdefault(page, ([], []))
         if texts := verse_block(paragraph):
             for text in texts:
@@ -447,7 +451,7 @@ def read_oelsner(canto: int, source: str = "en-oelsner"):
     """The verse lines of a canto of a Temple Classics volume (texts/<source>),
     the verse lines of each page, and the English paragraphs of each odd page."""
     path = text_path(source, canto)
-    text = path.read_text().split("\n## Notes\n")[0]
+    text = fixed(path.read_text()).split("\n## Notes\n")[0]
     italian: dict[int, list[Line]] = {}
     english_pages: dict[int, list[str]] = {}
     lines: list[Line] = []

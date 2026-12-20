@@ -9,6 +9,8 @@ import re
 import sys
 from pathlib import Path
 
+from sic import fixed
+
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "ocr" / "en"
 DST = ROOT / "texts" / "en"
@@ -91,17 +93,10 @@ def marker(n):
     return f"<!-- p. {label} ({n:03d}) -->" if label else f"<!-- ({n:03d}) -->"
 
 
-# A misprint mark `{{printed|fixed}}`, or a correction from the corrigenda, `{{printed|LIST|fixed}}`
-# (ocr/PLAN.md, "Decisions"): the text keeps the fix.
-MISPRINT = re.compile(r"\{\{([^{}|]*)\|(?:([0-9]+(?:&[0-9]+)*)\|)?([^{}|]*)\}\}")
-
-
-def fixed(t):
-    return MISPRINT.sub(r"\3", t)
-
-
 def read_page(n):
-    text = fixed((SRC / f"{n:03d}.txt").read_text(encoding="utf-8")).strip()
+    # a misprint mark `{{printed|fixed}}`, or a correction from the corrigenda,
+    # `{{printed|LIST|fixed}}` (ocr/PLAN.md, "Decisions"), is kept (sic.py)
+    text = (SRC / f"{n:03d}.txt").read_text(encoding="utf-8").strip()
     if n in ADDED_MARKERS:
         old, new = ADDED_MARKERS[n]
         assert text.count(old) == 1, n
