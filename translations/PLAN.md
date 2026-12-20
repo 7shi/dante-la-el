@@ -64,7 +64,8 @@ handling follow [`GUIDE.md`](GUIDE.md). Project-specific decisions:
   `第一質料`, `黄道十二宮`, `もう一つ`, `誰一人`, `一度も`).
 - **Speech**: plain form (常体) for all speakers (except Dante’s speeches to Virgil in
   `en`, which use polite form 敬語). `thou` / respectful `you` (`voi`) is あなた (never
-  お前); plural `ye`/`you` is あなたがた.
+  お前); plural `ye`/`you` is あなたがた. `verse/ja/` and `grammar/ja/` follow the same rule (see
+  [verse/PLAN.md](../verse/PLAN.md) and [grammar/PLAN.md](../grammar/PLAN.md)).
 - **Virgil and titles**: `"Master"` in speech is 師よ (`"My Master"` is 我が師よ; never
   先生); `"Master"` in narration is 師 (`"my Master"` is 我が師); `"Guide"` is 導き手;
   `"Escort"` is 案内人; `"Leader"` is 先導者.
