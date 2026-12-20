@@ -2,8 +2,8 @@
 
 Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site follows
-the design of ilias-latina, with the contents in a sidebar on the left,
-and is built in stages.  At present it publishes the transcriptions of
+the design of ilias-latina, with the contents in a sidebar on the left.
+It publishes the transcriptions of
 [../texts/](../texts/README.md), and from
 [../translations/](../translations/README.md) the English and Japanese
 translations of Musurus's Greek and Serravalle's Latin and the Japanese
