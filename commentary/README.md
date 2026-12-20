@@ -15,6 +15,8 @@ The plan is in [PLAN.md](PLAN.md), and what is done in [DONE.md](DONE.md).
 
 For each canto, `<code>/<canticle>/<NN>.md` (`<code>` is `el`, `eo`, or `en`): headings per scene or theme, each quoting the key lines as `> N original` followed by `> (translation)`, then discussing their allegory and background; it ends with a closing section (`## Επίλογος — ...` in `el`). The translation quoted is line N of `verse/<code>/it/<canticle>/<NN>.txt`. The files hold each quote block as a reference to its lines, one comment line (`<!-- quote it 1-3 verse=el/it -->`; see `quote_refs.py` in [verse/README.md](../verse/README.md#scriptsquote_refspy)); `make expand` writes them with the quote blocks put in, into `build/<code>/` (not committed).
 
+Under each heading but the closing one, a comment gives the lines the section covers (`<!-- lines 13-18 -->`); the ranges tile the canto, and the site sets the canto by them (see [templates/README.md](../templates/README.md)). They were added after the commentaries were generated, by rule: the quotes of each section ascend section by section, leaving out as few as possible (a quote of lines discussed in another section), and a section starts at the first tercet after the last line quoted by the section before it (or at its own first quote, if no tercet starts in between). `generate.py` does not write them.
+
 ## Usage
 
 The scripts and the Makefile are run from this directory. The translation is made first, in [`verse/`](../verse/):
