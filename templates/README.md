@@ -194,10 +194,19 @@ Run in the root of the repository ([../Makefile](../Makefile)):
 
 ```bash
 make build       # build the pages into dist/
+make build-home  # only the landing page and the contents pages
+make build-grc   # only a book (build-en, build-temple, build-grc, build-la)
 make serve       # serve dist/ at http://localhost:8000
 make deploy      # build, then push dist/ to the gh-pages branch
 make clean-dist  # remove dist/
 ```
+
+`make build` empties dist/ and builds the whole site, which takes some
+minutes (most of it the text pages, the grammar commentaries above all).
+The `build-*` targets write only their part over the dist/ there is
+(`build.py home grc` takes several parts), to check a change quickly;
+the sidebar of the pages not built stays as it was, so a change that
+shows on every page needs `make build`.
 
 `deploy.sh` checks out the `gh-pages` branch into `.gh-pages-worktree/`
 via `git worktree`, replaces its contents with `dist/`, and commits and

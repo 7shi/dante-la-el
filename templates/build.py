@@ -38,6 +38,13 @@ Contents tables list the files, and generates:
   dist/texts/temple/VOLUME/...           volumes are pages like a book
 - dist/assets/                           static assets (style.css)
 
+A build can be limited to parts of the site, given as arguments: `home`
+(the landing page and the contents pages of the books and the volumes) or
+the key of a book (`en`, `temple`, `grc`, `la`: its contents pages and its
+text pages).  Without arguments the whole site is built into an emptied
+dist/; with them, only those pages are written over the dist/ there is
+(assets/ is always copied).
+
 Links in the Markdown that point to a file published on the site are
 rewritten to its page; links to any other file of the repository point to
 it on GitHub on the landing page and are dropped elsewhere.
@@ -45,6 +52,7 @@ it on GitHub on the landing page and are dropped elsewhere.
 
 from __future__ import annotations
 
+import argparse
 import os
 import re
 import shutil
@@ -1334,7 +1342,9 @@ def tab_label(name: str) -> Markup:
 # --- build --------------------------------------------------------------
 
 
-def main() -> None:
+def main(parts: set[str] | None = None) -> None:
+    """Build the site, or with `parts` only those parts of it (see the
+    docstring of the module)."""
     env = Environment(
         loader=FileSystemLoader(TEMPLATES_DIR),
         autoescape=select_autoescape(["html"]),
@@ -1349,19 +1359,24 @@ def main() -> None:
         book.names = {"en": book.name, "ja": BOOK_NAMES_JA.get(key) or volumes[0].names["ja"]}
         books.append(book)
 
-    if DIST_DIR.exists():
+    def wanted(part: str) -> bool:
+        return parts is None or part in parts
+
+    if parts is None and DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
-    (DIST_DIR / "assets").mkdir(parents=True)
+    (DIST_DIR / "assets").mkdir(parents=True, exist_ok=True)
     for f in STATIC_DIR.iterdir():
         shutil.copy(f, DIST_DIR / "assets" / f.name)
 
     # Render the text pages first: their page lists go into the sidebar.
     rendered: dict[str, str] = {}
     for book in books:
+        if not wanted(book.key):
+            continue
         for vol in book.volumes:
             images = TEXTS_DIR / vol.key / "images"
             if images.is_dir():
-                shutil.copytree(images, DIST_DIR / vol.out_dir / "images")
+                shutil.copytree(images, DIST_DIR / vol.out_dir / "images", dirs_exist_ok=True)
             for tf in vol.files:
                 for variant in tf.variants:
                     rendered[tf.outs(variant)] = render_text(tf, book.lang, variant)
@@ -1385,7 +1400,7 @@ def main() -> None:
     def alternates(page) -> list[dict]:
         return [{"lang": lang, "href": page(lang)} for lang in UI]
 
-    for lang in UI:
+    for lang in UI if wanted("home") else ():
         src, _, intro = landing(lang)
         out = UI[lang]["home"]
         write(
@@ -1399,6 +1414,8 @@ def main() -> None:
     for lang in UI:
         root, sources = root_sources(lang)
         for book in books:
+            if not (wanted("home") or wanted(book.key)):
+                continue
             if not book.single:
                 out = book.index(lang)
                 write(
@@ -1432,6 +1449,8 @@ def main() -> None:
                 )
 
     for book in books:
+        if not wanted(book.key):
+            continue
         for vol in book.volumes:
             for tf in vol.files:
                 for variant in tf.variants:
@@ -1468,8 +1487,17 @@ def main() -> None:
                         current_volume=vol.key,
                         current_file=tf.stem,
                     )
-    print(f"Built {DIST_DIR.relative_to(ROOT)}/")
+    done = "" if parts is None else f" ({', '.join(sorted(parts))})"
+    print(f"Built {DIST_DIR.relative_to(ROOT)}/{done}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Build the static site into dist/.")
+    parser.add_argument(
+        "parts",
+        nargs="*",
+        choices=["home", *(key for key, *_ in BOOKS)],
+        help="build only these parts (default: the whole site)",
+    )
+    args = parser.parse_args()
+    main(set(args.parts) or None)
