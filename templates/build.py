@@ -1170,6 +1170,16 @@ def render_grammar(tf: TextFile, variant: str) -> str:
     return html
 
 
+# The superscript figures of the genealogical tables of the Temple Classics
+# (`Alberto,¹`, and below the table `¹ Purg. xviii. 121.`), kept in texts/.
+SUPERSCRIPT_RE = re.compile("[⁰¹²³⁴⁵⁶⁷⁸⁹]+")
+
+
+def superscript(m: re.Match) -> str:
+    digits = m.group().translate(str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789"))
+    return f'<sup class="sup-mark">{digits}</sup>'
+
+
 def render_text(tf: TextFile, lang: str, variant: str = "") -> str:
     if variant in GRAMMARS:
         return render_grammar(tf, variant)
@@ -1178,6 +1188,8 @@ def render_text(tf: TextFile, lang: str, variant: str = "") -> str:
     tf.pages[variant] = []
     body = preprocess(src.read_text(), tf, lang, stash, variant)
     html = postprocess(render(body, src, out), stash)
+    if tf.volume.startswith("en-"):  # the Temple Classics
+        html = SUPERSCRIPT_RE.sub(superscript, html)
     if variant == "ja" and lang == "en":  # the Italian verse on a Japanese page
         html = html.replace('<p class="verse">', '<p class="verse" lang="it">')
     for key in stash:
