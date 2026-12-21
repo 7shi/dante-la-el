@@ -6,6 +6,9 @@ dist/
 wheels/
 *.egg-info
 
+# The finished tables of the glossary
+!/glossary/build/
+
 # Virtual environments
 .venv
 

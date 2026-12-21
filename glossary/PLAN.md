@@ -139,8 +139,8 @@ The build produces three deterministic, tab-separated files matching the exact
 
 1. **`dante-corpus` text is authoritative on edition variants**:
    - Where Oelsner's or Carlyle's Italian reads a different word from
-     `dante-corpus` (e.g. *tremesse* "quake" vs. `dante-corpus` *temesse*
-     "fear" at *Inf.* 1:48, or *colpo* vs. *colpa*; see
+     `dante-corpus` (e.g. *temesse* "fear" vs. `dante-corpus` *tremesse*
+     "quake" at *Inf.* 1:48, or *colpo* vs. *colpa*; see
      [`../editions/judge-it.txt`](../editions/judge-it.txt) and run the same
      comparison over *Purgatorio* and *Paradiso* against Oelsner's Italian),
      **gloss the `dante-corpus` lemma**, never the variant word from the
