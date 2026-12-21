@@ -703,6 +703,21 @@ def fn_ref(label: str, anchor: bool = True) -> str:
     )
 
 
+# A gloss mark of Serravalle's Italian, `(1)`, outside any tag (a misprinted
+# one is in a span of sic(), the printed form in its title).
+GLOSS_MARK_RE = re.compile(r"(<[^>]*>)|\((\d+)\)")
+GLOSS_SPACE_RE = re.compile(r'\s+((?:<span class="sic"[^>]*>)?<sup class="gloss-mark">)')
+
+
+def gloss_marks(line: str) -> str:
+    """Set the gloss marks of a line of Serravalle's Italian superscript,
+    without the space printed before them; the glosses below the verse
+    (`(1) via — (2) v'eran`) are left as printed."""
+    line = GLOSS_MARK_RE.sub(
+        lambda m: m.group(1) or f'<sup class="gloss-mark">({m.group(2)})</sup>', line)
+    return GLOSS_SPACE_RE.sub(r"\1", line)
+
+
 def number_verses(body: str, tf: TextFile, lang: str) -> str:
     """Set the printed verse numbers of a canto in the margin, each with
     the anchor of its verse at its first occurrence (Serravalle prints the
@@ -744,7 +759,9 @@ def number_verses(body: str, tf: TextFile, lang: str) -> str:
             if lang == "la":
                 m = VNUM_LEAD_RE.match(line)
                 if m:
-                    lines[k] = anchor(m.group(1), "vnum-lead") + line[m.end():]
+                    lines[k] = anchor(m.group(1), "vnum-lead") + gloss_marks(line[m.end():])
+                else:
+                    lines[k] = gloss_marks(line)
                 continue
             m = VNUM_END_RE.match(line)
             if m:
@@ -867,7 +884,8 @@ def verse_pairs(body: str, tf: TextFile, variant: str, stash: dict[str, str]) ->
             for lang in ("it", "la"):
                 for k, line in enumerate(tercets[lang][n - 1]):
                     indent = "&emsp;" if k else ""
-                    rows_html.append(row("" if k else str(n), "t", indent + line.text,
+                    text = gloss_marks(line.text) if lang == "it" else line.text
+                    rows_html.append(row("" if k else str(n), "t", indent + text,
                                          indent + texts[lang][line.no - 1],
                                          "" if k else ' class="tercet"', lang, lang == "it"))
         key = f"VERSE{len(stash)}X"
