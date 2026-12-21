@@ -306,6 +306,10 @@ a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
 /* Footnotes, kept at the foot of their page. */
 .fnref { font-family: var(--font-ui); font-size: 0.6875rem; line-height: 0; }
 .fnref a { text-decoration: none; padding: 0 0.1em; }
+/* The gloss marks of Serravalle's Italian, `(1)`: the glosses are below the verse. */
+.gloss-mark { font-size: 0.6875rem; line-height: 0; }
+/* The superscript figures of the Temple Classics tables and of Serravalle. */
+.sup-mark { font-size: 0.6875rem; line-height: 0; }
 .footnote {
     display: flex;
     gap: 0.5rem;
