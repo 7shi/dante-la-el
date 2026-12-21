@@ -797,7 +797,8 @@ PARADISO["TABLES"] = set()
 # The scheme of the heavens below the text of 423; the index on 429.
 PARADISO["LINES_FROM"] = {423: "Empyrean"}
 PARADISO["INDEX_ENTRIES"] = {429}
-PARADISO["FOOTNOTES"] = {420: ("*Essays on Dante*¹", "*Essays on Dante.*")}
+PARADISO["FOOTNOTES"] = {420: ("*Essays on Dante*¹", "*Essays on Dante.*"),
+                         428: ("*Dante Dictionary*¹", "¹ *A Dictionary of Proper")}
 PARADISO["FIGURES"] = ()
 
 VOLUMES = {"inferno": INFERNO, "purgatorio": PURGATORIO, "paradiso": PARADISO}
