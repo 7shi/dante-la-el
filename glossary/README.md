@@ -37,6 +37,8 @@ uv run python scripts/build_lexicon.py draft -m MODEL -o FILE.jsonl
 uv run python scripts/build_entities.py draft -m MODEL -o FILE.jsonl
 ```
 
+`--max-tokens N` makes no more calls once the run has used more than N tokens, input and output together, for a model with a quota; N may be written as `9.5m` or `10k`. The calls that are running are finished, so the total can be over N by one call for each of `-w`; every run counts from zero.
+
 An accepted answer is saved at once, so an interrupted run goes on where it stopped. `show` instead of `draft` prints the first prompt, and the number and size of the batches, without calling a model. Both scripts also have `list`, which prints what is left of the old draft with its verses, and `import`, which takes entries written outside the script into it through the same checks.
 
 ### Trial

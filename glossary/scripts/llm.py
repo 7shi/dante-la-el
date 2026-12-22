@@ -16,6 +16,7 @@ The usage file of llm7shi, which all projects share, gets only the GPT models of
 OpenAI and ChatGPT: it is for their quotas.
 """
 
+import argparse
 import json
 import os
 import re
@@ -65,6 +66,11 @@ def total_usage(model: str):
         os._exit(130)
 
 
+def spent() -> int:
+    """The input and output tokens of the calls since total_usage() was entered."""
+    return sum((usage.input_tokens or 0) + (usage.output_tokens or 0) for usage in USAGES)
+
+
 def read_draft(path: Path) -> dict[tuple, dict]:
     """The accepted answers by key; a later line replaces an earlier one."""
     if not path.exists():
@@ -73,12 +79,23 @@ def read_draft(path: Path) -> dict[tuple, dict]:
     return {tuple(record["key"]): record for record in records}
 
 
+def token_count(text: str) -> int:
+    """A number of tokens, as 9500000, 9.5m, or 10k."""
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)([km]?)", text.lower())
+    if not match:
+        raise argparse.ArgumentTypeError(f"not a number of tokens, as 9500000, 9.5m, or 10k: {text!r}")
+    return round(float(match[1]) * {"": 1, "k": 1_000, "m": 1_000_000}[match[2]])
+
+
 def add_arguments(parser) -> None:
     parser.add_argument("-m", "--model", required=True,
                         help="model with a vendor prefix (e.g. ollama:NAME, openrouter:VENDOR/NAME)")
     parser.add_argument("-w", "--workers", type=int, default=1, help="calls at a time (default: 1)")
     parser.add_argument("-t", "--tries", type=int, default=3, help="answers per item (default: 3)")
     parser.add_argument("-n", "--limit", type=int, help="stop after this many batches")
+    parser.add_argument("--max-tokens", type=token_count, metavar="N",
+                        help="make no more calls once this run has used more than N tokens, "
+                             "input and output (e.g. 9.5m, 10k)")
     thinking = parser.add_mutually_exclusive_group()
     thinking.add_argument("-e", "--effort", default="low", help="reasoning effort (default: low)")
     thinking.add_argument("--no-think", action="store_true",
@@ -115,9 +132,14 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
 
     prompt(keys, notes): the messages for the keys, with notes[key] the problems
     of the last answer. schema: a model with `items`, each with `n`, the number
-    of the key in the prompt from 1. problems(key, answer): what is wrong."""
+    of the key in the prompt from 1. problems(key, answer): what is wrong.
+    Ends the program if --max-tokens leaves batches that were not asked."""
     lock, screen = threading.Lock(), threading.Lock()  # screen: held by the call that is shown
-    failed, stopped = [], threading.Event()
+    failed, unasked, stopped = [], 0, threading.Event()
+
+    def ended() -> bool:
+        return stopped.is_set() or args.max_tokens is not None and spent() > args.max_tokens
+
     calls = path.with_name(path.name.removesuffix(".jsonl") + ".calls.jsonl")
 
     def log(**record):
@@ -152,9 +174,12 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
                 if 1 <= item.n <= len(keys)}
 
     def run(keys):
+        """What is wrong with the keys that are left; None if they were not asked."""
+        if ended():
+            return None
         notes: dict[tuple, list[str]] = {}
         for attempt in range(1, args.tries + 1):
-            if stopped.is_set():
+            if ended():
                 break
             call, start = {"attempt": attempt, "asked": len(keys)}, time.monotonic()
             try:
@@ -190,6 +215,9 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
         futures = [pool.submit(run, batch) for batch in batches]
         for count, future in enumerate(as_completed(futures), 1):
             left = future.result()
+            if left is None:
+                unasked += 1
+                continue
             failed += left.items()
             print(f"{count}/{len(batches)}" + "".join(f"\n  left {k}: {'; '.join(v)}"
                                                      for k, v in left.items()), flush=True)
@@ -201,4 +229,7 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     finally:
         stopped.set()  # on another error, no more calls
         pool.shutdown(wait=False, cancel_futures=True)
+    if unasked:
+        sys.exit(f"stopped after {spent():,} tokens (--max-tokens {args.max_tokens:,}); "
+                 f"{unasked} batches not asked; the same command goes on with them")
     return len(failed)
