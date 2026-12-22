@@ -3,9 +3,6 @@ name = "dante-la-el"
 version = "0.1.0"
 description = "Textualization of the translations of Dante's Divine Comedy in Latin, Greek, and other languages, with AI analysis and translation"
 readme = "README.md"
-authors = [
-    { name = "7shi", email = "7shi@live.jp" }
-]
 requires-python = ">=3.13"
 dependencies = [
     "dante-corpus",
