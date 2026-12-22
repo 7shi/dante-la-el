@@ -12,13 +12,16 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: the [trial of open models](#next-the-trial)**, about 100 words. It is
-  not designed in detail, and it waits for the [answers](#open-questions) below.
+- **Next: prepare the [trial of open models](#next-the-trial)**, from step 1.
+  Nothing of it has been started. Steps 1 to 4 call no model. Step 5 needs the
+  [answer](#open-question) of the user.
 - The tables in `build/` are a draft by commercial models. They are for
   reference only and will not be used as they are. dante-corpus has no glossary.
-- The scripts (harvest, prompts, checks, build) work and can be reused.
+- The scripts (harvest, prompts, checks, build) are from the draft. They can be
+  reused after the changes in steps 1 and 4.
 - The annotations of dante-corpus were corrected at length after the draft was
-  made. That work is finished, as of its commit `518fcb0`.
+  made. That work is finished. The glossary schema there lost its Japanese
+  column in `6752f8d`; use that commit or a later one.
 
 What has to be covered now, against the draft:
 
@@ -34,10 +37,9 @@ Many lemmas were changed to the modern headword or merged (`Federigo` →
 `Federico`), and participles used as adjectives have lemmas of their own.
 3,114 words occur once, 1,841 two to four times, 1,591 five times or more.
 
-**`make` stops at present**: `corrections/lexicon.tsv` has rows for
-`scontrarsi` and `torgere`, which are no longer lemmas. `evidence/` and
-`build/` are also from before the corrections, so `make check` fails too.
-`build/entities.tsv` also still has the Japanese column that was dropped.
+**Do not run `make` before step 1.** `scripts/build_entities.py` still writes
+the Japanese, so its rows would have one cell more than the header. `evidence/`
+and `build/` are from before the corrections, and `make check` fails.
 
 ## Settled
 
@@ -91,11 +93,10 @@ Do not bend the gloss to fit.
 
 ## Next: the trial
 
-1. **Refresh the evidence** without a model: agree on removing the two stale
-   rows, and take the Japanese out of `scripts/build_entities.py` (join, prompt,
-   checks, import, build, `entity_evidence.tsv`) and
-   `corrections/entities.tsv`. Then run `make`. It should report 408 words left, and `make check`
-   should report only those as missing.
+1. **Take out the Japanese and refresh the evidence.** Change
+   `scripts/build_entities.py` (join, prompt, checks, import, build,
+   `entity_evidence.tsv`) and `corrections/entities.tsv`, then run `make`. The
+   check should report 408 words without a row and nothing else.
 2. **Check the differences between the editions.** `judge-temple.txt`, from
    which `variants.tsv` and the warnings are made, is a model's judgment and is
    incomplete. It lacks *Inf.* 23:63 (*Clugnì*, Cluny, where the English has
@@ -108,12 +109,13 @@ Do not bend the gloss to fit.
    words. Cover the parts of speech, words that occur once, frequent words with
    several senses, words whose modern sense misleads, words in `variants.tsv`,
    and some of the 408 words without a draft. A few entities may be added.
-4. **Adapt the scripts.** Take the commentaries (`bullets`) out of
-   `scripts/sources.py` and `scripts/build_lexicon.py`, and give the analysis
-   of the word in each verse from dante-corpus instead. `draft` can neither take a list of words nor write
-   elsewhere: it always appends to `evidence/lexicon-draft.jsonl` and skips
-   what is already there. The trial needs an option for each, with one output
-   file per model.
+4. **Adapt the scripts.**
+   - Take the commentaries (`bullets`) out of `scripts/sources.py` and
+     `scripts/build_lexicon.py`, and give the analysis of the word in each
+     verse from dante-corpus instead.
+   - Let `draft` take a list of words and an output file, one for each model.
+     Now it always appends to `evidence/lexicon-draft.jsonl` and skips the
+     words that are already there.
 5. **Get approval** for the models and the number of calls. With the present
    batches (12 frequent or 30 rare words a call), 100 words take about 6 calls
    per model, and up to three times that if answers are rejected. A prompt has
@@ -136,26 +138,21 @@ Do not bend the gloss to fit.
 3. `make check` with nothing missing, then update README.md and DONE.md.
 4. After confirmation, copy the tables and run `make check` in dante-corpus.
 
-## Open questions
+## Open question
 
-For the user:
-
-1. Which open models are candidates, and do they run locally or through an API?
-   `llm.py` calls them through llm7shi, whose prefixes include `ollama:`,
-   `llama.cpp:`, and `openrouter:`.
-2. May the rows for `scontrarsi` and `torgere` be removed from
-   `corrections/lexicon.tsv`?
+Which open models are candidates, and do they run locally or through an API?
+`llm.py` calls them through llm7shi, whose prefixes include `ollama:`,
+`llama.cpp:`, and `openrouter:`. The answer is needed before step 5.
 
 ## Starting a session
 
 ```bash
 git switch glossary
 uv sync
-cd glossary
-uv run python scripts/harvest.py all           # refreshes evidence/, no model
-uv run python scripts/build_lexicon.py show    # the first prompt still to be asked
 ```
 
-`draft` is the only mode that calls a model. The evidence for each verse is
-collected in `scripts/sources.py`; the rules for the glosses are in `SYSTEM` of
-`scripts/build_lexicon.py`.
+Read this file, then [README.md](README.md) for the files and conventions of
+the draft; where they differ, this file holds. The evidence for each verse is
+collected in `scripts/sources.py`; the rules for the glosses are in `SYSTEM` of `scripts/build_lexicon.py`.
+`build_lexicon.py show` prints a prompt without calling a model; `draft` is the
+only mode that calls one. Commit when the user asks for it.
