@@ -49,12 +49,21 @@ uv run python scripts/trial.py compare         # set the answers side by side
 
 `MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `tmp/glossary-trial/` of the repository, which git ignores, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. The usage file that llm7shi shares between projects gets only the GPT models of OpenAI and ChatGPT.
 
-`compare` writes `compare.md`, where the models are only letters, and `key.tsv` with their names. `--draft` adds the old draft for reference.
+`compare` writes `compare.md`, the figures and the answers of all models. `--draft` adds the old draft for reference.
 
 - `-w` is the number of calls at a time (default: 1). Raise it for a model behind an API. The stream of the answer is shown as it arrives; of several calls, only one at a time is shown.
 - `--no-think` turns the reasoning off, if the model and its server can do so; a warning tells when there was some all the same. The output goes to a directory of its own, with `_no-think` at the end, so a model can be compared with and without reasoning.
 - `--sizes` (words, frequent and rare) and `--size` (entities) make the batches smaller for a small context window.
 - `scripts/sample.py` draws the sample again. Do not do so between the models.
+
+### Review against a reference
+
+```bash
+uv run python scripts/review.py sheets    # write the sheets for the reviewer
+uv run python scripts/review.py collect   # after the answers: evidence/redo-*.tsv
+```
+
+`sheets` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes sheets of 200 entries (`--size`) to `tmp/glossary-review/`, without the entries where both say the same. The reviewer lists the wrong entries of each sheet in a table beside it. The reference only tells which entries to draft again; its text does not go into the tables.
 
 ## Files
 

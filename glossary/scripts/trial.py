@@ -8,12 +8,11 @@ after another, and set the results side by side.
   <model>_no-think/, to be compared as a model of its own. A run that was
   interrupted or has entries left goes on when it is started again
 - status: what every model has answered so far
-- compare: writes compare.md, every entry with the answers of all models under
-  the letters A, B, …, and key.tsv, which says what model a letter is
+- compare: writes compare.md, the figures of all models and every entry with
+  their answers
 """
 
 import argparse
-import hashlib
 import json
 import re
 import sys
@@ -23,7 +22,7 @@ from pathlib import Path
 import build_entities
 import build_lexicon
 import llm
-from sources import EVIDENCE, GLOSSARY, ROOT, cite, page, read_tsv, warnings, write_tsv
+from sources import EVIDENCE, GLOSSARY, ROOT, cite, page, read_tsv, warnings
 
 OUTPUT = ROOT / "tmp" / "glossary-trial"
 SAMPLE = GLOSSARY / "trial"
@@ -69,11 +68,11 @@ def read_calls(path: Path) -> list[dict]:
 
 
 def models() -> list[tuple[str, Path]]:
-    """(model, directory), in an order that does not follow the names."""
+    """(model, directory), by name."""
     found = [(p.read_text().strip(), p.parent) for p in OUTPUT.glob("*/model.txt")]
     if not found:
         sys.exit(f"no results in {OUTPUT}")
-    return sorted(found, key=lambda m: hashlib.sha256(m[0].encode()).hexdigest())
+    return sorted(found)
 
 
 def statistics(path: Path) -> dict[str, object]:
@@ -118,23 +117,20 @@ def shown(kind: str, answer: dict | None) -> list[str]:
 
 def compare(with_draft: bool) -> None:
     found = models()
-    if len(found) > 26:
-        sys.exit("more than 26 models")
-    letters = [chr(ord("A") + i) for i in range(len(found))]
-    write_tsv(OUTPUT / "key.tsv", ("letter", "model"), [(a, model) for a, (model, _) in zip(letters, found)])
+    names = [model for model, _ in found]
     figures = [statistics(path) for _, path in found]
-    out = ["# Trial of the glossary", "", "| | " + " | ".join(letters) + " |",
-           "|---|" + "---:|" * len(letters)]
+    out = ["# Trial of the glossary", "", "| | " + " | ".join(names) + " |",
+           "|---|" + "---:|" * len(names)]
     out += [f"| {name} | " + " | ".join(str(f[name]) for f in figures) + " |" for name in figures[0]]
     out += ["", "## Reasons of rejection", ""]
-    for letter, (_, path) in zip(letters, found):
+    for name, path in found:
         reasons = Counter(reason(problem) for kind in KINDS for call in read_calls(path / f"{kind}.calls.jsonl")
                           for item in call.get("rejected", []) for problem in item["problems"])
-        out.append(f"- {letter}: " + ("; ".join(f"{r} ×{n}" for r, n in reasons.most_common()) or "none"))
+        out.append(f"- {name}: " + ("; ".join(f"{r} ×{n}" for r, n in reasons.most_common()) or "none"))
     for kind, module, draft in (("words", build_lexicon, build_lexicon.DRAFT),
                                 ("entities", build_entities, build_entities.DRAFT)):
         entries = module.load()
-        answers = [(letter, llm.read_draft(path / f"{kind}.jsonl")) for letter, (_, path) in zip(letters, found)]
+        answers = [(name, llm.read_draft(path / f"{kind}.jsonl")) for name, path in found]
         if with_draft:
             answers.append(("old draft", llm.read_draft(draft)))
         out += ["", f"## {kind.capitalize()}"]
@@ -145,13 +141,13 @@ def compare(with_draft: bool) -> None:
                 out.append(f"- {cite(place)} *{page(*place[:2]).lines[place[2]]}*"
                            + "".join(f" [{w}]" for w in warnings().get(place, [])))
             out.append("")
-            for letter, answer in answers:
+            for name, answer in answers:
                 glosses = shown(kind, answer.get(key))
-                out.append(f"- **{letter}** " + (glosses[0] if len(glosses) == 1 else
+                out.append(f"- **{name}** " + (glosses[0] if len(glosses) == 1 else
                                                  " ".join(f"({n}) {g}" for n, g in enumerate(glosses, 1))))
     path = OUTPUT / "compare.md"
     path.write_text("\n".join(out) + "\n")
-    print(f"{path}: {len(found)} models; their names are in key.tsv")
+    print(f"{path}: {len(found)} models")
 
 
 def main():

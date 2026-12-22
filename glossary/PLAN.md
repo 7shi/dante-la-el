@@ -91,7 +91,7 @@ dante-corpus learned that a model should not be asked for what rules can settle
 If a word seems to have the wrong lemma, report it and correct dante-corpus.
 Do not bend the gloss to fit.
 
-## Next: the trial
+## The trial (done)
 
 1. **Take out the Japanese and refresh the evidence.** Done on 2026-12-23. The
    Japanese is left only in `evidence/entities-draft.jsonl`, the record of the
@@ -120,24 +120,36 @@ Do not bend the gloss to fit.
    split senses, wrong flags, tokens and time. Set the results side by side
    without the names of the models. The draft may serve as a reference but is
    not the correct answer, and it is never shown to the models.
-7. **The user chooses the model.**
+7. **The user chooses the model.** Done on 2026-12-23, after five models:
+   `openrouter:meta/muse-glimmer-1.5` for the text, and
+   `openrouter:mistralai/mistral-5-nano` for what it gets wrong. The first is
+   concise and rarely wrong, but hardly gives `archaic` and never
+   `false_friend`; the second is the most exact, at about twelve times the
+   output tokens, and gives `archaic` too often.
 
-## After the trial
+## Next: the whole glossary
 
-1. Gloss all words with the chosen model, about 300 calls with the present
-   batches, then the entities and the foreign passages. `foreign.tsv` and
-   `corrections/` were also written by a commercial model and are to be
-   replaced. Keep the old draft out of the new build.
-2. Review. Give priority to `false_friend`, `realm_term`, words in
-   `variants.tsv`, and homographs such as `Sesto` (person and place).
-3. `make check` with nothing missing, then update README.md and DONE.md.
-4. After confirmation, copy the tables and run `make check` in dante-corpus.
-
-## Open question
-
-Which open models are candidates, and do they run locally or through an API?
-`llm.py` calls them through llm7shi, whose prefixes include `ollama:`,
-`llama.cpp:`, and `openrouter:`. The answer is needed before step 5.
+1. **Draft everything twice**, about 300 calls for the words and 84 for the
+   entities each: with muse-glimmer into `evidence/lexicon-open.jsonl` and
+   `evidence/entities-open.jsonl`, and with `chatgpt:gpt-6.3-astra` into
+   `evidence/lexicon-reference.jsonl` and `evidence/entities-reference.jsonl`.
+   The user runs the models. The old drafts are outdated and do not serve as
+   the reference.
+2. **Find what is wrong.** `scripts/review.py sheets` sets the two side by side;
+   another agent takes the reference as correct and names the wrong entries of
+   the open draft; `scripts/review.py collect` makes `evidence/redo-words.tsv`
+   and `evidence/redo-entities.tsv` of them. Only the names of the entries go
+   on from here: no text of the reference, or of the reviewer, goes into the
+   tables or into a prompt.
+3. **Draft those again** with mistral-5-nano (`draft --words evidence/redo-*.tsv`)
+   into `evidence/lexicon-redo.jsonl` and `evidence/entities-redo.jsonl`.
+4. **Build from the open drafts only**: the redone entries before the others.
+   Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
+   commercial model.
+5. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
+   such as `Sesto` (person and place).
+6. `make check` with nothing missing, then update README.md and DONE.md.
+7. After confirmation, copy the tables and run `make check` in dante-corpus.
 
 ## Starting a session
 
