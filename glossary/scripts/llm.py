@@ -118,8 +118,7 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
             if shown:
                 print(f"--- {len(keys)} entries, attempt {call['attempt']}", flush=True)
             response = generate_with_schema(messages, schema, model=args.model, reasoning_effort=args.effort,
-                                            show_params=False, markdown=False,
-                                            file=sys.stdout if shown else None)
+                                            show_params=False, **({} if shown else {"file": None}))
         finally:
             if shown:
                 screen.release()
