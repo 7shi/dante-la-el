@@ -4,11 +4,19 @@ Drafting in batches with a model, several calls at a time.
 Every accepted item is appended at once to the output, a JSONL file, one for each
 model, as {"key": …, "model": …, **answer}, so an interrupted run goes on with
 the items that are not in it yet. Every call is recorded beside it in
-`<output>.calls.jsonl`: seconds, tokens, and the answers rejected with the reasons. An item whose answer has problems is asked again, alone
-with its problems, up to `tries` times; the good ones of its batch are kept.
+`<output>.calls.jsonl`: seconds, tokens, and the answers rejected with the
+reasons. An item whose answer has problems is asked again, alone with its
+problems, up to `tries` times; the good ones of its batch are kept.
+
+The stream of a call is shown as it arrives; of several calls at a time, only one
+is shown, so that they do not mix.
+
+The usage file of llm7shi, which all projects share, gets only the GPT models of
+OpenAI and ChatGPT: it is for their quotas.
 """
 
 import json
+import re
 import sys
 import threading
 import time
@@ -19,6 +27,11 @@ from llm7shi.compat import generate_with_schema
 from llm7shi.usage import append_usage, find_usage_file
 
 from sources import read_tsv
+
+
+def shares_quota(model: str) -> bool:
+    """Whether it is a GPT model of OpenAI or ChatGPT, not one of another server."""
+    return re.match(r"chatgpt:|(openai:)?gpt-", model) is not None and "@" not in model
 
 
 def read_draft(path: Path) -> dict[tuple, dict]:
@@ -69,7 +82,7 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     prompt(keys, notes): the messages for the keys, with notes[key] the problems
     of the last answer. schema: a model with `items`, each with `n`, the number
     of the key in the prompt from 1. problems(key, answer): what is wrong."""
-    lock = threading.Lock()
+    lock, screen = threading.Lock(), threading.Lock()  # screen: held by the call that is shown
     usages, failed = [], []
     calls = path.with_name(path.name.removesuffix(".jsonl") + ".calls.jsonl")
 
@@ -79,10 +92,18 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
 
     def ask(keys, notes, call):
         messages = prompt(keys, notes)
-        response = generate_with_schema(messages, schema, model=args.model,
-                                        reasoning_effort=args.effort, show_params=False, file=None)
+        shown = screen.acquire(blocking=False)
+        try:
+            if shown:
+                print(f"--- {len(keys)} entries, attempt {call['attempt']}", flush=True)
+            response = generate_with_schema(messages, schema, model=args.model, reasoning_effort=args.effort,
+                                            show_params=False, markdown=False,
+                                            file=sys.stdout if shown else None)
+        finally:
+            if shown:
+                screen.release()
         if response.usage is not None:
-            call |= {"input_tokens": response.usage.input_tokens, "output_tokens": response.usage.output_tokens}
+            call |= response.usage.to_dict()
             with lock:
                 usages.append(response.usage)
             size = sum(map(len, messages))
@@ -136,6 +157,6 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     finally:
         if usages:
             print(sum(usages))
-            if (usage_file := find_usage_file()) is not None:
-                append_usage(sum(usages), args.model, usage_file)
+            if shares_quota(args.model):
+                append_usage(sum(usages), args.model, find_usage_file())
     return len(failed)

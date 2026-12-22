@@ -47,11 +47,11 @@ uv run python scripts/trial.py status          # what every model has answered
 uv run python scripts/trial.py compare         # set the answers side by side
 ```
 
-`MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `tmp/glossary-trial/` of the repository, which git ignores, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons.
+`MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `tmp/glossary-trial/` of the repository, which git ignores, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. The usage file that llm7shi shares between projects gets only the GPT models of OpenAI and ChatGPT.
 
 `compare` writes `compare.md`, where the models are only letters, and `key.tsv` with their names. `--draft` adds the old draft for reference.
 
-- `-w` is the number of calls at a time (default: 1). Raise it for a model behind an API.
+- `-w` is the number of calls at a time (default: 1). Raise it for a model behind an API. The stream of the answer is shown as it arrives; of several calls, only one at a time is shown.
 - `--sizes` (words, frequent and rare) and `--size` (entities) make the batches smaller for a small context window.
 - `scripts/sample.py` draws the sample again. Do not do so between the models.
 
