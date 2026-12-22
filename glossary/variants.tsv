@@ -23,7 +23,7 @@ inferno	5	83	carlyle	alzate	aperte	alzare (verb)	con l'ali alzate e ferme al dol
 inferno	5	84	carlyle	vegnon | aere	volan | aer	venire (verb), aere (noun)	vegnon per l'aere, dal voler portate;	Volan per l’ aer dal voler portate:
 inferno	5	126	carlyle	diro	faro	dire (verb)	dirò come colui che piange e dice.	Farò come colui che piange e dice.
 inferno	5	126	oelsner	diro	faro	dire (verb)	dirò come colui che piange e dice.	farò come colui che piange e dice.
-inferno	6	72	oelsner	o | n aonti	e | ne adonti	aumentare (verb)	come che di ciò pianga o che n'aonti.	come che di ciò pianga, e che ne adonti.
+inferno	6	72	oelsner	o | n aonti	e | ne adonti	aontare (verb)	come che di ciò pianga o che n'aonti.	come che di ciò pianga, e che ne adonti.
 inferno	6	88	carlyle	quando | sarai	se | torni mai	essere (verb)	Ma quando tu sarai nel dolce mondo,	Ma se tu torni mai nel dolce mondo,
 inferno	6	97	carlyle	rivedera	ritrovera	rivedere (verb)	ciascun rivederà la trista tomba,	Ciascun ritroverà la trista tomba,
 inferno	6	97	oelsner	rivedera	ritrovera	rivedere (verb)	ciascun rivederà la trista tomba,	ciascun ritroverà la trista tomba,
@@ -61,7 +61,7 @@ inferno	11	90	oelsner	vendetta li	giustizia gli	vendetta (noun)	la divina vendet
 inferno	11	94	oelsner	in dietro | -	- | indietro	dietro (adverb)	Ancora in dietro un poco ti rivolvi»,	Ancora un poco indietro ti rivolvi,”
 inferno	11	97	oelsner	la ntende	l attende	intendere (verb)	«Filosofia», mi disse, «a chi la 'ntende,	“Filosofia,” mi disse, “a chi l’ attende,
 inferno	12	49	oelsner	oh | ira	o | ria e	ira (noun)	Oh cieca cupidigia e ira folle,	O cieca cupidigia, e ria e folle,
-inferno	12	125	carlyle	cocea	copria	cocere (verb)	quel sangue, sì che cocea pur li piedi;	Quel sangue sì, che copria pur li piedi:
+inferno	12	125	carlyle	cocea	copria	cuocere (verb)	quel sangue, sì che cocea pur li piedi;	Quel sangue sì, che copria pur li piedi:
 inferno	13	21	carlyle	torrien	daran	togliere (verb)	cose che torrien fede al mio sermone».	Cose, che daran fede al mio sermone.
 inferno	13	35	carlyle	dir	gridar	dire (verb)	ricominciò a dir: «Perché mi scerpi?	Ricominciò a gridar: Perchè mi scerpi?
 inferno	13	35	oelsner	dir	gridar	dire (verb)	ricominciò a dir: «Perché mi scerpi?	ricominciò a gridar: “Perchè mi scerpi?
@@ -70,7 +70,7 @@ inferno	13	144	carlyle	muto	cangio	mutare (verb)	mutò 'l primo padrone; ond' ei
 inferno	13	144	oelsner	padrone	patrono	padrone (noun)	mutò 'l primo padrone; ond' ei per questo	mutò ’l primo patrono: ond’ ei per questo
 inferno	14	3	carlyle	fioco	roco	fioco (adjective)	e rende'le a colui, ch'era già fioco.	E rende’ le a colui, ch’ era già roco.
 inferno	14	12	carlyle	passi	piedi	passo (noun)	quivi fermammo i passi a randa a randa.	Quivi fermammo i piedi a randa a randa.
-inferno	14	48	oelsner	l marturi	il maturi	marturire (verb)	sì che la pioggia non par che 'l marturi?».	sì che la pioggia non par che il maturi?”
+inferno	14	48	oelsner	l marturi	il maturi	martoriare (verb)	sì che la pioggia non par che 'l marturi?».	sì che la pioggia non par che il maturi?”
 inferno	14	57	carlyle	chiamando	gridando	chiamare (verb)	chiamando “Buon Vulcano, aiuta, aiuta!”,	Gridando: Buon Vulcano, aiuta, aiuta,
 inferno	14	75	carlyle	tien li piedi	gli ritieni	tenere (verb), piede (noun)	ma sempre al bosco tien li piedi stretti».	Ma sempre al bosco gli ritieni stretti.
 inferno	14	75	oelsner	tien | piedi	- | ritieni	tenere (verb), piede (noun)	ma sempre al bosco tien li piedi stretti».	ma sempre al bosco li ritieni stretti.”
@@ -79,15 +79,15 @@ inferno	15	29	carlyle	mano a la	mia alla	mano (noun)	e chinando la mano a la sua
 inferno	15	29	oelsner	mano a la	mia alla	mano (noun)	e chinando la mano a la sua faccia,	e chinando la mia alla sua faccia,
 inferno	16	30	carlyle	l tinto	il tristo	tinto (adjective)	cominciò l'uno, «e 'l tinto aspetto e brollo,	Cominciò l’ uno, e il tristo aspetto e brollo;
 inferno	16	65	carlyle	rispuose quelli ancora	rispose quegli allora	rispondere (verb), ancora (adverb)	le membra tue», rispuose quelli ancora,	Le membra tue, rispose quegli allora,
-inferno	16	78	carlyle	guardar | com	guatar | come	guardare (verb), come (adverb)	guardar l'un l'altro com' al ver si guata.	Guatar l’ un l’ altro, come al ver si guata.
-inferno	16	78	oelsner	guardar | com	guatar | come	guardare (verb), come (adverb)	guardar l'un l'altro com' al ver si guata.	guatar l'un l'altro, come al ver si guata.
+inferno	16	78	carlyle	guardar | com	guatar | come	guardare (verb)	guardar l'un l'altro com' al ver si guata.	Guatar l’ un l’ altro, come al ver si guata.
+inferno	16	78	oelsner	guardar | com	guatar | come	guardare (verb)	guardar l'un l'altro com' al ver si guata.	guatar l'un l'altro, come al ver si guata.
 inferno	16	134	carlyle	talora	talvolta	talora (adverb)	talora a solver l'àncora ch'aggrappa	Talvolta a solver l’ áncora, ch’ aggrappa
 inferno	17	95	carlyle	forse | i	forte | io	forse (adverb)	ad altro forse, tosto ch'i' montai	Ad altro forte, tosto ch’ io montai,
 inferno	17	119	oelsner	scroscio	stroscio	scroscio (noun)	far sotto noi un orribile scroscio,	far sotto noi un orribile stroscio;
 inferno	17	121	oelsner	a lo stoscio	allo scoscio	stoscio (noun)	Allor fu' io più timido a lo stoscio,	Allor fu’ io più timido allo scoscio :
 inferno	18	6	carlyle	loco dicero	luogo contera	luogo (noun), dire (verb)	di cui suo loco dicerò l'ordigno.	Di cui suo luogo conterà l’ ordigno.
 inferno	18	19	oelsner	luogo de la	loco dalla	luogo (noun)	In questo luogo, de la schiena scossi	In questo loco, dalla schiena scossi
-inferno	18	30	carlyle	colto	tolto	colto (adjective)	hanno a passar la gente modo colto,	Hanno a passar la gente modo tolto;
+inferno	18	30	carlyle	colto	tolto	cogliere (verb)	hanno a passar la gente modo colto,	Hanno a passar la gente modo tolto;
 inferno	18	104	carlyle	ne l | scuffa	nell | sbuffa	scuffare (verb)	ne l'altra bolgia e che col muso scuffa,	Nell’ altra bolgia, e che col muso sbuffa,
 inferno	18	104	oelsner	ne l | scuffa	nell | isbuffa	scuffare (verb)	ne l'altra bolgia e che col muso scuffa,	nell' altra bolgia e che col muso isbuffa,
 inferno	18	118	oelsner	gordo	ingordo	gordo (adjective)	Quei mi sgridò: «Perché se' tu sì gordo	Quei mi sgridò: “Perchè se’ tu sì ingordo
@@ -154,14 +154,14 @@ inferno	34	136	oelsner	su el | e	suso ei | ed	su (adverb)	salimmo sù, el primo 
 purgatorio	1	15	oelsner	del mezzo	dell aer	mezzo (noun)	del mezzo, puro infino al primo giro,	dell' aer puro infino al primo giro,
 purgatorio	1	98	oelsner	dinanzi	davanti	dinanzi (adverb)	d'alcuna nebbia, andar dinanzi al primo	d' alcuna nebbia andar davanti al primo
 purgatorio	1	136	oelsner	l avelse	la svelse	avellere (verb)	subitamente là onde l'avelse.	subitamente là onde la svelse.
-purgatorio	2	13	oelsner	sorpreso dal	sul presso del	sorpreso (adjective)	Ed ecco, qual, sorpreso dal mattino,	ed ecco, qual sul presso del mattino
+purgatorio	2	13	oelsner	sorpreso dal	sul presso del	sorprendere (verb)	Ed ecco, qual, sorpreso dal mattino,	ed ecco, qual sul presso del mattino
 purgatorio	2	44	oelsner	faria | pur descripto	parea | per iscritto	fare (verb), pure (adverb), descritto (adjective)	tal che faria beato pur descripto;	tal che parea beato per iscritto;
-purgatorio	2	76	oelsner	trarresi avante	trarsi davante	trarre (verb), avante (adverb)	Io vidi una di lor trarresi avante	Io vidi una di lor trarsi davante
+purgatorio	2	76	oelsner	trarresi avante	trarsi davante	trarre (verb), avanti (adverb)	Io vidi una di lor trarresi avante	Io vidi una di lor trarsi davante
 purgatorio	2	104	oelsner	ricoglie	raccoglie	ricogliere (verb)	però che sempre quivi si ricoglie	però che sempre quivi si raccoglie
 purgatorio	2	108	oelsner	doglie	voglie	doglia (noun)	che mi solea quetar tutte mie doglie,	che mi solea quetar tutte mie voglie,
 purgatorio	2	131	oelsner	fuggir	gire in	fuggire (verb)	lasciar lo canto, e fuggir ver' la costa,	lasciar lo canto, e gire in ver la costa,
-purgatorio	3	28	oelsner	aombra	adombra	aombrarsi (verb)	Ora, se innanzi a me nulla s'aombra,	Ora, se innanzi a me nulla s' adombra,
-purgatorio	3	50	oelsner	rotta ruina	romita via	rotto (adjective), ruina (noun)	la più rotta ruina è una scala,	la più romita via è una scala,
+purgatorio	3	28	oelsner	aombra	adombra	aombrare (verb)	Ora, se innanzi a me nulla s'aombra,	Ora, se innanzi a me nulla s' adombra,
+purgatorio	3	50	oelsner	rotta ruina	romita via	rotto (adjective), rovina (noun)	la più rotta ruina è una scala,	la più romita via è una scala,
 purgatorio	3	56	oelsner	essaminava	esaminando	esaminare (verb)	essaminava del cammin la mente,	esaminando del cammin la mente,
 purgatorio	3	64	oelsner	allora	a loro	allora (adverb)	Guardò allora, e con libero piglio	Guardò a loro, e con libero piglio
 purgatorio	4	114	oelsner	- | su	su | -	su (adverb)	e disse: «Or va tu sù, che se' valente!».	e disse: “Or va su tu, che se' valente.”
@@ -174,9 +174,9 @@ purgatorio	7	4	oelsner	anzi	prima	anzi (adverb)	«Anzi che a questo monte fosser
 purgatorio	7	69	oelsner	la | novo	quivi | nuovo	là (adverb), nuovo (adjective)	e là il novo giorno attenderemo».	e quivi il nuovo giorno attenderemo.”
 purgatorio	8	117	oelsner	dillo	dilla	dire (verb)	sai, dillo a me, che già grande là era.	sai, dilla a me, che già grande là era.
 purgatorio	8	118	oelsner	- | chiamato currado	chiamato | corrado	chiamare (verb)	Fui chiamato Currado Malaspina;	Chiamato fui Corrado Malaspina:
-purgatorio	9	28	oelsner	poi rotata	roteata	poi (adverb), rotare (verb)	Poi mi parea che, poi rotata un poco,	Poi mi parea che, roteata un poco,
+purgatorio	9	28	oelsner	poi rotata	roteata	poi (adverb), ruotare (verb)	Poi mi parea che, poi rotata un poco,	Poi mi parea che, roteata un poco,
 purgatorio	9	52	oelsner	ne l | procede	nell | precede	procedere (verb)	Dianzi, ne l'alba che procede al giorno,	Dianzi, nell' alba che precede al giorno,
-purgatorio	9	54	oelsner	sovra | ond | la giu addorno	sopra | onde laggiu | adorno	là (adverb), giù (adverb), addorno (adjective)	sovra li fiori ond' è là giù addorno	sopra li fiori, onde laggiù è adorno,
+purgatorio	9	54	oelsner	sovra | ond | la giu addorno	sopra | onde laggiu | adorno	là (adverb), giù (adverb), adorno (adjective)	sovra li fiori ond' è là giù addorno	sopra li fiori, onde laggiù è adorno,
 purgatorio	9	58	oelsner	genti	gentil	gente (noun)	Sordel rimase e l'altre genti forme;	Sordel rimase, e l' altre gentil forme.
 purgatorio	9	111	oelsner	tre volte | pria	pria | tre fiate	volta (noun), prima (adverb)	ma tre volte nel petto pria mi diedi.	ma pria nel petto tre fiate mi diedi.
 purgatorio	10	103	oelsner	li | mirare | contenti	gli | mirar | intenti	mirare (verb), contento (adjective)	Li occhi miei, ch'a mirare eran contenti	Gli occhi miei ch' a mirar eran intenti,
@@ -200,18 +200,18 @@ purgatorio	19	85	oelsner	li | a li occhi | segnor	gli | allora | signor	occhio (
 purgatorio	19	109	oelsner	s acquetava	si quetava	acquetare (verb)	Vidi che lì non s'acquetava il core,	Vidi che lì non si quetava il core,
 purgatorio	20	51	oelsner	- | francia	francia | -	Francia (noun)	per cui novellamente è Francia retta.	per cui novellamente Francia è retta.
 purgatorio	20	100	oelsner	tanto | risposto	tant | risposta	tanto (adverb), rispondere (verb)	tanto è risposto a tutte nostre prece	tant' è risposta a tutte nostre prece,
-purgatorio	20	101	oelsner	l | com el	il | quand e	come (adverb)	quanto 'l dì dura; ma com' el s'annotta,	quanto il dì dura; ma, quand' e' s' annotta,
-purgatorio	20	107	oelsner	a la | dimanda gorda	alla | domanda ingorda	dimanda (noun), gordo (adjective)	che seguì a la sua dimanda gorda,	che seguì alla sua domanda ingorda,
+purgatorio	20	101	oelsner	l | com el	il | quand e		quanto 'l dì dura; ma com' el s'annotta,	quanto il dì dura; ma, quand' e' s' annotta,
+purgatorio	20	107	oelsner	a la | dimanda gorda	alla | domanda ingorda	domanda (noun), gordo (adjective)	che seguì a la sua dimanda gorda,	che seguì alla sua domanda ingorda,
 purgatorio	20	117	oelsner	dilci | l	dicci | il	dire (verb)	dilci, che 'l sai: di che sapore è l'oro?”.	dicci, chè il sai, di che sapore è l' oro?’
 purgatorio	20	139	oelsner	no istavamo	noi ci restammo	stare (verb)	No' istavamo immobili e sospesi	Noi ci restammo immobili e sospesi,
 purgatorio	21	113	oelsner	- | faccia	faccia | -	faccia (noun)	disse, «perché la tua faccia testeso	disse, “perchè la faccia tua testeso
 purgatorio	21	126	oelsner	forte | de li | d i	forza | degli | de	forte (adjective)	forte a cantar de li uomini e d'i dèi.	forza a cantar degli uomini e de' Dei.
-purgatorio	21	130	oelsner	s inchinava	si chinava	inchinarsi (verb)	Già s'inchinava ad abbracciar li piedi	Già si chinava ad abbracciar li piedi
+purgatorio	21	130	oelsner	s inchinava	si chinava	inchinare (verb)	Già s'inchinava ad abbracciar li piedi	Già si chinava ad abbracciar li piedi
 purgatorio	22	38	oelsner	chiame	esclame	chiamare (verb)	quand' io intesi là dove tu chiame,	quand' io intesi là dove tu esclame,
 purgatorio	22	66	oelsner	prima	poi	prima (adverb)	e prima appresso Dio m'alluminasti.	e poi appresso Dio m' alluminasti.
 purgatorio	22	72	oelsner	scende da | nova	discende dal | nuova	scendere (verb), nuovo (adjective)	e progenïe scende da ciel nova’.	e progenie discende dal ciel nuova.’
 purgatorio	22	140	oelsner	e	ed		e una voce per entro le fronde	ed una voce per entro le fronde
-purgatorio	23	47	oelsner	a la cangiata	alla cambiata	cangiare (adjective)	mia conoscenza a la cangiata labbia,	mia conoscenza alla cambiata labbia,
+purgatorio	23	47	oelsner	a la cangiata	alla cambiata	cangiato (adjective)	mia conoscenza a la cangiata labbia,	mia conoscenza alla cambiata labbia,
 purgatorio	23	80	oelsner	sovvenisse	sorvenisse	sovvenire (verb)	di peccar più, che sovvenisse l'ora	di peccar più, che sorvenisse l' ora
 purgatorio	24	55	oelsner	vegg io diss elli	veggio disse	vedere (verb), dire (verb)	«O frate, issa vegg' io», diss' elli, «il nodo	“O frate, issa veggio,” disse, “il nodo
 purgatorio	24	61	oelsner	gradire	guardar	gradire (verb)	e qual più a gradire oltre si mette,	E qual più a guardar oltre si mette,
@@ -237,32 +237,32 @@ purgatorio	28	145	oelsner	rivolsi n dietro	volsi di retro	rivolgere (verb), diet
 purgatorio	29	21	oelsner	pensier	pensar	pensiero (noun)	nel mio pensier dicea: ‘Che cosa è questa?’.	nel mio pensar dicea: “Che cosa è questa?”
 purgatorio	29	62	oelsner	ne l affetto de le	nell aspetto delle	affetto (noun)	sì ne l'affetto de le vive luci,	sì nell' aspetto delle vive luci,
 purgatorio	29	67	oelsner	imprendea	splendeva	imprendere (verb)	L'acqua imprendëa dal sinistro fianco,	L' acqua splendeva dal sinistro fianco,
-purgatorio	30	60	oelsner	li | e | l incora	gli | ed | la incuora	incoraggiare (verb)	per li altri legni, e a ben far l'incora;	per gli altri legni, ed a ben far la incuora,
+purgatorio	30	60	oelsner	li | e | l incora	gli | ed | la incuora	incorare (verb)	per li altri legni, e a ben far l'incora;	per gli altri legni, ed a ben far la incuora,
 purgatorio	30	63	oelsner	registra	regista	registrare (verb)	che di necessità qui si registra,	che di necessità qui si regista,
 purgatorio	30	72	oelsner	l | dietro reserva	il | di retro serva	dietro (adverb), riservare (verb)	e 'l più caldo parlar dietro reserva:	e il più caldo parlar di retro serva:
 purgatorio	30	95	oelsner	par	piu	parere (verb)	lor compatire a me, par che se detto	lor compatire a me, più che se detto
 purgatorio	31	60	oelsner	novita	vanita	novità (noun)	o altra novità con sì breve uso.	o altra vanità con sì breve uso.
 purgatorio	31	91	oelsner	virtu | -	- | virtu	virtù (noun)	Poi, quando il cor virtù di fuor rendemmi,	Poi, quando il cor di fuor virtù rendemmi,
 purgatorio	31	96	oelsner	sovresso | scola	sopr esso | spola	scuola (noun)	sovresso l'acqua lieve come scola.	sopr' esso l' acqua, lieve come spola.
-purgatorio	31	114	oelsner	- | volta	volta | -	volgere (adjective)	ove Beatrice stava volta a noi.	ove Beatrice volta stava a noi.
+purgatorio	31	114	oelsner	- | volta	volta | -	volto (adjective)	ove Beatrice stava volta a noi.	ove Beatrice volta stava a noi.
 purgatorio	31	123	oelsner	altri	uni	altro (adjective)	or con altri, or con altri reggimenti.	or con uni, or con altri reggimenti.
 purgatorio	32	23	oelsner	procedeva	precedeva	procedere (verb)	che procedeva, tutta trapassonne	che precedeva, tutta trapassonne
 purgatorio	32	39	oelsner	foglie	fiori	foglia (noun)	di foglie e d'altra fronda in ciascun ramo.	di fiori e d' altra fronda in ciascun ramo.
 purgatorio	32	66	oelsner	li | pur	gli | piu	pure (adverb)	li occhi a cui pur vegghiar costò sì caro;	gli occhi a cui più vegghiar costò sì caro:
 purgatorio	32	153	oelsner	basciavansi	baciavansi	baciare (verb)	e basciavansi insieme alcuna volta.	e baciavansi insieme alcuna volta;
-purgatorio	33	74	oelsner	e impetrato	ed impietrato	impetrare (adjective)	fatto di pietra e, impetrato, tinto,	fatto di pietra ed, impietrato, tinto
+purgatorio	33	74	oelsner	e impetrato	ed impietrato	impetrato (adjective)	fatto di pietra e, impetrato, tinto,	fatto di pietra ed, impietrato, tinto
 paradiso	1	25	oelsner	- | pie del	venir | -	piede (noun)	vedra'mi al piè del tuo diletto legno	venir vedra' mi al tuo diletto legno,
 paradiso	1	26	oelsner	venire | de le	- | allor di quelle	venire (verb)	venire, e coronarmi de le foglie	e coronarmi allor di quelle foglie,
 paradiso	1	44	oelsner	- | quasi	quasi | -	quasi (adverb)	tal foce, e quasi tutto era là bianco	tal foce quasi, e tutto era là bianco
-paradiso	1	60	oelsner	com	qual	come (adverb)	com' ferro che bogliente esce del foco;	qual ferro che bogliente esce del foco.
+paradiso	1	60	oelsner	com	qual		com' ferro che bogliente esce del foco;	qual ferro che bogliente esce del foco.
 paradiso	1	135	oelsner	l atterra	a terra e	atterrare (verb)	l'atterra torto da falso piacere.	a terra è torto da falso piacere.
 paradiso	2	27	oelsner	cura	opra	cura (noun)	cui non potea mia cura essere ascosa,	cui non potea mia opra essere ascosa,
-paradiso	2	47	oelsner	com	quant	come (adverb)	com' esser posso più, ringrazio lui	quant' esser posso più, ringrazio lui
-paradiso	2	117	oelsner	distratte	distinte	distrarre (adjective)	da lui distratte e da lui contenute.	da lui distinte e da lui contenute;
+paradiso	2	47	oelsner	com	quant		com' esser posso più, ringrazio lui	quant' esser posso più, ringrazio lui
+paradiso	2	117	oelsner	distratte	distinte	distratto (adjective)	da lui distratte e da lui contenute.	da lui distinte e da lui contenute;
 paradiso	3	15	oelsner	forte a le	tosto alle	forte (adjective)	non vien men forte a le nostre pupille;	non vien men tosto alle nostre pupille;
-paradiso	3	54	oelsner	suo | formati	su | informati	suo (adjective), formare (adjective)	letizian del suo ordine formati.	letizian del su' ordine informati.
+paradiso	3	54	oelsner	suo | formati	su | informati	suo (adjective), formato (adjective)	letizian del suo ordine formati.	letizian del su' ordine informati.
 paradiso	3	84	oelsner	com | lo re che n | nvoglia	come allo re ch | - | invoglia	re (noun), invogliare (verb)	com' a lo re che 'n suo voler ne 'nvoglia.	come allo re ch' a suo voler ne invoglia;
-paradiso	3	93	oelsner	chere	chiede	cercare (verb)	che quel si chere e di quel si ringrazia,	che quel si chiede, e di quel si ringrazia;
+paradiso	3	93	oelsner	chere	chiede	chiedere (verb)	che quel si chere e di quel si ringrazia,	che quel si chiede, e di quel si ringrazia;
 paradiso	4	81	oelsner	rifuggir nel	ritornare al	rifuggire (verb)	possendo rifuggir nel santo loco.	possendo ritornare al santo loco.
 paradiso	5	3	oelsner	del viso tuo	degli occhi tuoi	viso (noun), tuo (adjective)	sì che del viso tuo vinco il valore,	sì che degli occhi tuoi vinco il valore,
 paradiso	5	49	oelsner	necessitato | a li	necessita | agli	necessitare (verb)	però necessitato fu a li Ebrei	però necessità fu agli Ebrei
@@ -281,7 +281,7 @@ paradiso	8	21	oelsner	interne	eterne	interno (adjective)	al modo, credo, di lor 
 paradiso	8	93	oelsner	com esser	come uscir	come (adverb), essere (verb)	com' esser può, di dolce seme, amaro».	come uscir può di dolce seme amaro.”
 paradiso	9	4	oelsner	muover li	volger gli	muovere (verb)	ma disse: «Taci e lascia muover li anni»;	ma disse: “Taci, e lascia volger gli anni”;
 paradiso	9	68	oelsner	per cara	preclara	caro (adjective)	per cara cosa, mi si fece in vista	preclara cosa, mi si fece in vista
-paradiso	9	78	oelsner	facen la coculla	fannosi cuculla	fare (verb), coculla (noun)	che di sei ali facen la coculla,	che di sei ali fannosi cuculla,
+paradiso	9	78	oelsner	facen la coculla	fannosi cuculla	fare (verb), cocolla (noun)	che di sei ali facen la coculla,	che di sei ali fannosi cuculla,
 paradiso	9	90	oelsner	parte | -	- | parte	partire (verb)	parte lo Genovese dal Toscano.	lo Genovese parte dal Toscano.
 paradiso	9	107	oelsner	affetto | l	effetto | il	affetto (noun)	cotanto affetto, e discernesi 'l bene	cotanto effetto, e discernesi il bene
 paradiso	10	99	oelsner	e | cologna e	fu | colonia ed	essere (verb)	è di Cologna, e io Thomas d'Aquino.	fu di Colonia, ed io Thomas d'Aquino.
@@ -302,7 +302,7 @@ paradiso	15	71	oelsner	e arrisemi	ed arrosemi	arridere (verb)	pria ch'io parlass
 paradiso	15	101	oelsner	gonne	donne	gonna (noun)	non gonne contigiate, non cintura	non donne contigiate, non cintura
 paradiso	15	114	oelsner	sanza l viso	senza il volto	viso (noun)	la donna sua sanza 'l viso dipinto;	la donna sua senza il volto dipinto;
 paradiso	16	69	oelsner	vostro	corpo	vostro (adjective)	come del vostro il cibo che s'appone;	come del corpo il cibo che s' appone.
-paradiso	16	131	oelsner	avvegna | con | rauni	avvenga | col | raduni	avvenire (verb), riunire (verb)	avvegna che con popol si rauni	avvenga che col popol si raduni
+paradiso	16	131	oelsner	avvegna | con | rauni	avvenga | col | raduni	avvenire (verb), raunare (verb)	avvegna che con popol si rauni	avvenga che col popol si raduni
 paradiso	16	138	oelsner	puose	posto	porre (verb)	e puose fine al vostro viver lieto,	e posto fine al vostro viver lieto,
 paradiso	17	42	oelsner	torrente	corrente	torrente (noun)	nave che per torrente giù discende.	nave che per corrente giù discende.
 paradiso	17	82	oelsner	l | arrigo	il | enrico	Arrigo (noun)	ma pria che 'l Guasco l'alto Arrigo inganni,	Ma pria che il Guasco l' alto Enrico inganni,
@@ -332,7 +332,7 @@ paradiso	24	63	oelsner	- | roma	roma | -	Roma (noun)	che mise teco Roma nel buon
 paradiso	25	3	oelsner	molti	piu	molto (adjective)	sì che m'ha fatto per molti anni macro,	sì che m' ha fatto per più anni macro,
 paradiso	25	32	oelsner	fiate	volte	fiata (noun)	tu sai, che tante fiate la figuri,	tu sai, che tante volte la figuri,
 paradiso	25	33	oelsner	quante iesu | carezza	quanto jesu | chiarezza	quanto (adjective), Gesù (noun), carezza (noun)	quante Iesù ai tre fé più carezza».	quanto Jesù ai tre fe' più chiarezza.”
-paradiso	25	107	oelsner	a | volgieno | nota	ai | volgeano | rota	volgersi (verb), nota (noun)	venire a' due che si volgieno a nota	venire ai due, che si volgeano a rota,
+paradiso	25	107	oelsner	a | volgieno | nota	ai | volgeano | rota	volgere (verb), nota (noun)	venire a' due che si volgieno a nota	venire ai due, che si volgeano a rota,
 paradiso	25	109	oelsner	ne la rota	nella nota	ruota (noun)	Misesi lì nel canto e ne la rota;	Misesi lì nel canto e nella nota;
 paradiso	26	17	oelsner	e o	ed omega	omega (noun)	Alfa e O è di quanta scrittura	Alfa ed Omega è di quanta scrittura
 paradiso	26	75	oelsner	la stimativa non	l estimativa nol	stimativa (noun), non (adverb)	fin che la stimativa non soccorre;	fin che l' estimativa nol soccorre;
@@ -341,7 +341,7 @@ paradiso	26	125	oelsner	che a l ovra inconsummabile	assai ch all opra inconsumab
 paradiso	27	144	oelsner	raggeran	ruggiran	raggiare (verb)	raggeran sì questi cerchi superni,	ruggiran sì questi cerchi superni
 paradiso	28	55	oelsner	convienmi | come | essemplo	conviemmi | perche | esemplo	convenire (verb), esempio (noun)	udir convienmi ancor come l'essemplo	udir conviemmi ancor perchè l'esemplo
 paradiso	28	101	oelsner	somigliarsi	simigliarsi	somigliare (verb)	per somigliarsi al punto quanto ponno;	per simigliarsi al punto quanto ponno,
-paradiso	28	118	oelsner	perpetualemente | sberna	perpetualmente | sverna	perpetualmente (adverb), sbernare (verb)	perpetüalemente ‘Osanna’ sberna	perpetualmente Osanna sverna
+paradiso	28	118	oelsner	perpetualemente | sberna	perpetualmente | sverna	perpetualmente (adverb), svernare (verb)	perpetüalemente ‘Osanna’ sberna	perpetualmente Osanna sverna
 paradiso	28	121	oelsner	gerarcia | l altre	gerarchia | le tre	gerarchia (noun), altro (adjective)	In essa gerarcia son l'altre dee:	In essa gerarchia son le tre dee:
 paradiso	28	127	oelsner	s ammirano	rimirano	ammirare (verb)	Questi ordini di sù tutti s'ammirano,	Questi ordini di su tutti rimirano,
 paradiso	29	47	oelsner	creati	eletti	creare (verb)	furon creati e come: sì che spenti	furon eletti, e come; sì che spenti
@@ -351,8 +351,8 @@ paradiso	29	100	oelsner	e mente	ed altri	mente (noun)	e mente, ché la luce si n
 paradiso	29	123	oelsner	ogne promession | correrebbe	ogni promission | converrebbe	ogni (adjective), promessione (noun), correre (verb)	ad ogne promession si correrebbe.	ad ogni promission si converrebbe.
 paradiso	29	140	oelsner	amar	amor	amare (verb)	segue l'affetto, d'amar la dolcezza	segue l'affetto, d'amor la dolcezza
 paradiso	30	12	oelsner	elli nchiude	egl inchiude	inchiudere (verb)	parendo inchiuso da quel ch'elli 'nchiude,	parendo inchiuso da quel ch' egl' inchiude,
-paradiso	30	13	oelsner	stinse	estinse	stingere (verb)	a poco a poco al mio veder si stinse:	a poco a poco al mio veder si estinse;
-paradiso	30	78	oelsner	umbriferi prefazi	ombriferi prefazii	umbrifer (adjective), prefazio (noun)	son di lor vero umbriferi prefazi.	son di lor vero ombriferi prefazii.
+paradiso	30	13	oelsner	stinse	estinse	stinguere (verb)	a poco a poco al mio veder si stinse:	a poco a poco al mio veder si estinse;
+paradiso	30	78	oelsner	umbriferi prefazi	ombriferi prefazii	umbrifero (adjective), prefazio (noun)	son di lor vero umbriferi prefazi.	son di lor vero ombriferi prefazii.
 paradiso	30	111	oelsner	nel verde | ne	nell erbe | nei	verde (noun)	quando è nel verde e ne' fioretti opimo,	quando è nell'erbe e nei fioretti opimo,
 paradiso	30	125	oelsner	- | dilata e	dilata | -	dilatare (verb)	che si digrada e dilata e redole	che si dilata, digrada e redole
 paradiso	30	132	oelsner	piu	omai	più (adverb)	che poca gente più ci si disira.	che poca gente omai ci si disira.
@@ -364,7 +364,7 @@ paradiso	31	105	oelsner	fame | sen	fama | si	fame (noun)	che per l'antica fame n
 paradiso	31	120	oelsner	soverchia | l	soperchian | il	soverchiare (verb)	soverchia quella dove 'l sol declina,	soperchian quella dove il sol declina,
 paradiso	31	126	oelsner	si fa	e fatto	fare (verb)	e quinci e quindi il lume si fa scemo,	e quinci e quindi il lume è fatto scemo;
 paradiso	32	36	oelsner	e | fin qua giu	ed | sin quaggiu	qua (adverb), giù (adverb)	e altri fin qua giù di giro in giro.	ed altri sin quaggiù di giro in giro.
-paradiso	32	44	oelsner	ascolti	assolti	asciogliere (adjective)	ché tutti questi son spiriti ascolti	chè tutti questi son spiriti assolti
+paradiso	32	44	oelsner	ascolti	assolti	assolto (adjective)	ché tutti questi son spiriti ascolti	chè tutti questi son spiriti assolti
 paradiso	32	50	oelsner	disciogliero l	ti solvero il	disciogliere (verb)	ma io discioglierò 'l forte legame	ma io ti solverò il forte legame,
 paradiso	33	56	oelsner	l | mostra	il | nostro	mostrare (verb)	che 'l parlar mostra, ch'a tal vista cede,	che il parlar nostro ch' a tal vista cede,
 paradiso	33	58	oelsner	sognando	somniando	sognare (verb)	Qual è colüi che sognando vede,	Qual è colui che somniando vede,

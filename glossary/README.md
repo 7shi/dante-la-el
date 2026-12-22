@@ -13,8 +13,8 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 
 | File | Rows | Columns |
 |---|---|---|
-| [build/entities.tsv](build/entities.tsv) | 1,253 entities | `canonical`, `category`, `en`, `ja`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 8,804 senses of 7,170 (lemma, part of speech) pairs | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/entities.tsv](build/entities.tsv) | 1,253 entities | `canonical`, `category`, `en`, `gloss` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 7,684 senses of 6,138 (lemma, part of speech) pairs; 408 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
 | [build/foreign.tsv](build/foreign.tsv) | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
@@ -45,14 +45,14 @@ An accepted answer is saved at once, so an interrupted run goes on where it stop
 - `foreign.tsv`: the glosses of the foreign passages, written by claude-opus-5-6, with the source of each.
 - `evidence/entities.tsv`, `evidence/lexicon.tsv`: every entry with its places and forms in the poem.
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
-- `evidence/*-draft.jsonl`: the drafts, each with the model that wrote it. Drafts of entries that dante-corpus no longer has stay here but do not go into the tables.
+- `evidence/*-draft.jsonl`: the drafts, each with the model that wrote it. Drafts of entries that dante-corpus no longer has stay here but do not go into the tables, nor do the Japanese names in the draft of the entities.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.
-- `corrections/`: what the review changed. For an entity an empty cell keeps the draft, and `-` clears its departure; for a word the rows replace all its senses.
-- `entity_evidence.tsv`: every Japanese name against the names in the tables, with the reason where it departs from them.
+- `corrections/`: what the review changed. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
+- `entity_evidence.tsv`: every English name against the names in the tables.
 
 ## Conventions
 
-- Japanese names follow `../translations/ja/en-*/PROPER_NAMES.tsv` and [../translations/PLAN.md](../translations/PLAN.md), extended where the entity is more definite than the name in the text (シャルル2世・ダンジュー for シャルル). A name the tables use only for something else in the same verse is not taken over.
+- English names follow `../texts/en-*/PROPER_NAMES.tsv` in modern spelling, extended where the entity is more definite than the name in the text (Charles I of Anjou for Charles). A name the tables use only for something else in the same verse is not taken over. The glossary has no Japanese names.
 - `false_friend:` gives the modern Italian sense that would mislead.
 - A verb has exactly one `verb:` class for each sense.
 

@@ -12,13 +12,13 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: prepare the [trial of open models](#next-the-trial)**, from step 1.
-  Nothing of it has been started. Steps 1 to 4 call no model. Step 5 needs the
+- **Next: prepare the [trial of open models](#next-the-trial)**, from step 2.
+  Step 1 is done. Steps 2 to 4 call no model. Step 5 needs the
   [answer](#open-question) of the user.
 - The tables in `build/` are a draft by commercial models. They are for
   reference only and will not be used as they are. dante-corpus has no glossary.
 - The scripts (harvest, prompts, checks, build) are from the draft. They can be
-  reused after the changes in steps 1 and 4.
+  reused after the changes in step 4.
 - The annotations of dante-corpus were corrected at length after the draft was
   made. That work is finished. The glossary schema there lost its Japanese
   column in `6752f8d`; use that commit or a later one.
@@ -32,14 +32,14 @@ What has to be covered now, against the draft:
 | `FOREIGN` tokens | 68 | 68 |
 
 Of the 6,546 words (3,343 nouns, 1,664 verbs, 1,294 adjectives, 245 adverbs),
-6,138 have a draft and 408 do not; 1,032 words of the tables no longer exist.
+6,138 have a draft and 408 do not; the 1,032 words of the draft that no longer
+exist are not in the tables.
 Many lemmas were changed to the modern headword or merged (`Federigo` →
 `Federico`), and participles used as adjectives have lemmas of their own.
 3,114 words occur once, 1,841 two to four times, 1,591 five times or more.
 
-**Do not run `make` before step 1.** `scripts/build_entities.py` still writes
-the Japanese, so its rows would have one cell more than the header. `evidence/`
-and `build/` are from before the corrections, and `make check` fails.
+`evidence/` and `build/` are up to date with dante-corpus `4342920`. `make check`
+gives 0 errors and reports the 408 words without a row as pending.
 
 ## Settled
 
@@ -93,10 +93,9 @@ Do not bend the gloss to fit.
 
 ## Next: the trial
 
-1. **Take out the Japanese and refresh the evidence.** Change
-   `scripts/build_entities.py` (join, prompt, checks, import, build,
-   `entity_evidence.tsv`) and `corrections/entities.tsv`, then run `make`. The
-   check should report 408 words without a row and nothing else.
+1. **Take out the Japanese and refresh the evidence.** Done on 2026-12-23. The
+   Japanese is left only in `evidence/entities-draft.jsonl`, the record of the
+   draft, and is not read.
 2. **Check the differences between the editions.** `judge-temple.txt`, from
    which `variants.tsv` and the warnings are made, is a model's judgment and is
    incomplete. It lacks *Inf.* 23:63 (*Clugnì*, Cluny, where the English has
