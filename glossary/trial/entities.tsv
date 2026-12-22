@@ -1,11 +1,11 @@
 canonical	category	count	group
-Euripilo	PERSON	2	person
-Mar Rosso	PLACE	2	other
-Purgatorio	PLACE	11	homograph
-Polenta	PLACE	1	variant
-Monte Cacume	PLACE	1	variant
-Cimabue	PERSON	1	person
-Spirito Santo	DEITY	12	other
-Eolo	DEITY	1	other
-Greci (famiglia fiorentina)	GROUP	1	homograph
-Candida rosa	PLACE	4	other
+Lucrezia	PERSON	2	person
+Marte	DEITY	7	homograph
+Tebaldo	PERSON	1	variant
+Maiorca	PLACE	1	other
+Cloto	DEITY	1	other
+Nella	PERSON	1	person
+Eufrate	PLACE	1	other
+Mercurio	ASTRONOMY	3	homograph
+Colonia	PLACE	1	variant
+Boemia	PLACE	2	other

@@ -28,18 +28,18 @@ What has to be covered now, against the draft:
 | | Now | In the draft |
 |---|---:|---:|
 | Entities `(canonical, category)` | 1,253 | 1,253, the same keys |
-| Content words `(lemma, pos)` | 6,546 | 7,170 |
+| Content words `(lemma, pos)` | 6,547 | 7,170 |
 | `FOREIGN` tokens | 68 | 68 |
 
-Of the 6,546 words (3,343 nouns, 1,664 verbs, 1,294 adjectives, 245 adverbs),
-6,138 have a draft and 408 do not; the 1,032 words of the draft that no longer
+Of the 6,547 words (3,345 nouns, 1,664 verbs, 1,293 adjectives, 245 adverbs),
+6,135 have a draft and 412 do not; the 1,035 words of the draft that no longer
 exist are not in the tables.
 Many lemmas were changed to the modern headword or merged (`Federigo` →
 `Federico`), and participles used as adjectives have lemmas of their own.
-3,114 words occur once, 1,841 two to four times, 1,591 five times or more.
+3,115 words occur once, 1,842 two to four times, 1,590 five times or more.
 
-`evidence/` and `build/` are up to date with dante-corpus `4342920`. `make check`
-gives 0 errors and reports the 408 words without a row as pending.
+`evidence/` and `build/` are up to date with dante-corpus `10d0d75`. `make check`
+gives 0 errors and reports the 412 words without a row as pending.
 
 ## Settled
 
@@ -112,8 +112,8 @@ Do not bend the gloss to fit.
 5. **Get approval** for the models and the number of calls. With the present
    batches (12 frequent or 30 rare words a call) the sample takes 6 calls per
    model for the words and 1 for the entities, and up to three times that if
-   answers are rejected. The prompts have about 49,000 characters for
-   frequent words, up to 30,000 for rare ones, and 14,000 for the entities; for a
+   answers are rejected. The prompts have up to 51,000 characters for
+   frequent words, 30,000 for rare ones, and 13,000 for the entities; for a
    small context window, `--sizes` makes the batches smaller.
 6. **Run and compare**: answers rejected by the checks and why, invented or
    split senses, wrong flags, tokens and time. Set the results side by side

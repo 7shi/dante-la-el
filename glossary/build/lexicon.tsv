@@ -962,7 +962,6 @@ antico	noun	1	ancient, person of old times, forefather
 antico	noun	2	antiquity (in “ab antico”, from of old)	
 antivedere	noun	1	foreseeing, foresight	
 antivedere	verb	1	to foresee	verb:perception
-antomata	adjective	1	insect	archaic,latinism
 anzi	adverb	1	before, earlier	archaic,false_friend:rather
 anzi	adverb	2	rather, on the contrary, indeed	
 anziano	noun	1	elder (a municipal magistrate)	archaic,false_friend:elderly person
@@ -3512,7 +3511,6 @@ imbarcare	verb	1	to take on board, gather	verb:possession
 imbiancare	verb	1	to whiten, grow white, brighten	verb:light
 imbiancare	verb	2	to become clear (figurative)	poetic,verb:cognition
 imboccare	verb	1	to take in, absorb (figurative)	archaic,verb:cognition
-imbolire	verb	1	to steal away, vanish	archaic,verb:motion
 imborsare	verb	1	to pocket, store up (figurative)	verb:possession
 imbrunare	verb	1	to grow dark, ripen	verb:change
 immaginare	noun	1	imagining, imagination	
@@ -7651,7 +7649,6 @@ volgere	verb	1	to turn, direct	verb:motion
 volgere	verb	2	to rotate, revolve	verb:motion
 volgere	verb	3	to twist (ropes)	verb:motion
 volitare	verb	1	to fly about, flutter	latinism,verb:motion
-voller	verb	1	to wish, want (Old Occitan)	verb:modal
 volo	noun	1	flight	
 volontà	noun	1	will, wish	
 volpe	noun	1	fox	

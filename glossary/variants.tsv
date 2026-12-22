@@ -14,8 +14,8 @@ inferno	3	31	oelsner	e | error	ed | orror	errore (noun)	yes	E io ch'avea d'error
 inferno	3	56	oelsner	i | averei	io | avrei mai	avere (verb)	yes	di gente, ch'i' non averei creduto	di gente, ch’io non avrei mai creduto,
 inferno	3	59	carlyle	- | e conobbi	guardai e | -	conoscere (verb)		vidi e conobbi l'ombra di colui	Guardai, e vidi l’ ombra di colui
 inferno	3	74	oelsner	- | parer	parer | -	parere (verb)	yes	le fa di trapassar parer sì pronte,	le fa parer di trapassar sì pronte,
-inferno	4	9	carlyle	ntrono	tuono			che 'ntrono accoglie d'infiniti guai.	Che tuono accoglie d’ infiniti guai.
-inferno	4	9	oelsner	ntrono	tuono		yes	che 'ntrono accoglie d'infiniti guai.	che tuono accoglie d' infiniti guai.
+inferno	4	9	carlyle	ntrono	tuono	introno (noun)		che 'ntrono accoglie d'infiniti guai.	Che tuono accoglie d’ infiniti guai.
+inferno	4	9	oelsner	ntrono	tuono	introno (noun)	yes	che 'ntrono accoglie d'infiniti guai.	che tuono accoglie d' infiniti guai.
 inferno	4	12	carlyle	alcuna	veruna	alcuno (adjective)		io non vi discernea alcuna cosa.	Io non vi discernea veruna cosa.
 inferno	4	68	carlyle	sonno	sommo	sonno (noun)		di qua dal sonno, quand' io vidi un foco	Di qua dal sommo, quand’ io vidi un foco,
 inferno	4	73	oelsner	ch | scienzia e	che | ogni scienza ed	scienza (noun)	yes	«O tu ch'onori scïenzïa e arte,	“O tu, che onori ogni scienza ed arte,
@@ -264,7 +264,7 @@ purgatorio	26	23	oelsner	pur | -	- | se	pure (adverb)	yes	al sol, pur come tu no
 purgatorio	26	36	oelsner	a spiar	ad espiar	spiare (verb)	yes	forse a spïar lor via e lor fortuna.	forse ad espiar lor via e lor fortuna.
 purgatorio	26	75	oelsner	morir | imbarche	viver | inbarche	morire (verb), imbarcare (verb)	yes	«per morir meglio, esperïenza imbarche!	“per viver meglio, esperienza inbarche!
 purgatorio	26	115	oelsner	cerno	scerno	cernere (verb)	yes	«O frate», disse, «questi ch'io ti cerno	“O frate,” disse, “questi ch' io ti scerno
-purgatorio	26	141	oelsner	me | voill	m | m vueil	voller (verb)	yes	qu'ieu no me puesc ni voill a vos cobrire.	*qu' ieu no-m puesc, ni-m vueil a vos cobrire.*
+purgatorio	26	141	oelsner	me | voill	m | m vueil	voler (verb)	yes	qu'ieu no me puesc ni voill a vos cobrire.	*qu' ieu no-m puesc, ni-m vueil a vos cobrire.*
 purgatorio	26	144	oelsner	joi	jorn	joi (noun)	yes	e vei jausen lo joi qu'esper, denan.	*e vei jausen lo jorn, qu' esper, denan.*
 purgatorio	27	32	oelsner	entra	oltre	entrare (verb)	yes	volgiti in qua e vieni: entra sicuro!».	volgiti in qua, e vieni oltre sicuro.”
 purgatorio	27	43	oelsner	fronte	testa	fronte (noun)	yes	Ond' ei crollò la fronte e disse: «Come!	Ond' ei crollò la testa e disse: “Come?
