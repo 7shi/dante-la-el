@@ -32,7 +32,7 @@ def read_draft(path: Path) -> dict[tuple, dict]:
 def add_arguments(parser) -> None:
     parser.add_argument("-m", "--model", required=True,
                         help="model with a vendor prefix (e.g. ollama:NAME, openrouter:VENDOR/NAME)")
-    parser.add_argument("-w", "--workers", type=int, default=8, help="calls at a time (default: 8)")
+    parser.add_argument("-w", "--workers", type=int, default=1, help="calls at a time (default: 1)")
     parser.add_argument("-t", "--tries", type=int, default=3, help="answers per item (default: 3)")
     parser.add_argument("-n", "--limit", type=int, help="stop after this many batches")
     parser.add_argument("-e", "--effort", default="low", help="reasoning effort (default: low)")

@@ -51,7 +51,7 @@ uv run python scripts/trial.py compare         # set the answers side by side
 
 `compare` writes `compare.md`, where the models are only letters, and `key.tsv` with their names. `--draft` adds the old draft for reference.
 
-- `-w` is the number of calls at a time (default: 8; use 1 for a model that runs locally).
+- `-w` is the number of calls at a time (default: 1). Raise it for a model behind an API.
 - `--sizes` (words, frequent and rare) and `--size` (entities) make the batches smaller for a small context window.
 - `scripts/sample.py` draws the sample again. Do not do so between the models.
 
