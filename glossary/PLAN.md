@@ -54,6 +54,10 @@ Many lemmas were changed to the modern headword or merged (`Federigo` →
 - The text and lemmas of dante-corpus decide. Where a printed edition has
   another word (`variants.tsv`), gloss the word of dante-corpus: *tremesse* at
   *Inf.* 1:48, not Oelsner's *temesse*.
+- **The printed English of the Temple Classics may be shown**, since it is in
+  the public domain. It translates another Italian text than dante-corpus, so
+  the differences at a verse must be checked before its English is used, and the
+  prompt must warn of them.
 - **The commentaries of `../grammar/en/` are not shown to the model.** The
   annotations of dante-corpus cover the grammar, and what the prompts took from
   the commentaries were word-for-word glosses by a commercial model. The
@@ -92,26 +96,34 @@ Do not bend the gloss to fit.
    checks, import, build, `entity_evidence.tsv`) and
    `corrections/entities.tsv`. Then run `make`. It should report 408 words left, and `make check`
    should report only those as missing.
-2. **Draw the sample** by program and save it, so that all models get the same
+2. **Check the differences between the editions.** `judge-temple.txt`, from
+   which `variants.tsv` and the warnings are made, is a model's judgment and is
+   incomplete. It lacks *Inf.* 23:63 (*Clugnì*, Cluny, where the English has
+   Cologne) and *Inf.* 27:21 (*istra*, Oelsner *issa*). Go again through the
+   output of `harvest.py differences`, names and adverbs included, and add what
+   changes the meaning. Also give the warnings to the prompt for entities,
+   which has none now. This has to be complete at least for the verses of the
+   sample before the trial, and for all verses before the full run.
+3. **Draw the sample** by program and save it, so that all models get the same
    words. Cover the parts of speech, words that occur once, frequent words with
    several senses, words whose modern sense misleads, words in `variants.tsv`,
    and some of the 408 words without a draft. A few entities may be added.
-3. **Adapt the scripts.** Take the commentaries (`bullets`) out of
+4. **Adapt the scripts.** Take the commentaries (`bullets`) out of
    `scripts/sources.py` and `scripts/build_lexicon.py`, and give the analysis
    of the word in each verse from dante-corpus instead. `draft` can neither take a list of words nor write
    elsewhere: it always appends to `evidence/lexicon-draft.jsonl` and skips
    what is already there. The trial needs an option for each, with one output
    file per model.
-4. **Get approval** for the models and the number of calls. With the present
+5. **Get approval** for the models and the number of calls. With the present
    batches (12 frequent or 30 rare words a call), 100 words take about 6 calls
    per model, and up to three times that if answers are rejected. A prompt has
    about 25,000 characters for rare words and 47,000 for frequent ones, so a
    small context window needs smaller batches.
-5. **Run and compare**: answers rejected by the checks and why, invented or
+6. **Run and compare**: answers rejected by the checks and why, invented or
    split senses, wrong flags, tokens and time. Set the results side by side
    without the names of the models. The draft may serve as a reference but is
    not the correct answer, and it is never shown to the models.
-6. **The user chooses the model.**
+7. **The user chooses the model.**
 
 ## After the trial
 
