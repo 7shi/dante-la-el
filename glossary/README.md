@@ -42,12 +42,18 @@ An accepted answer is saved at once, so an interrupted run goes on where it stop
 ### Trial
 
 ```bash
-uv run python scripts/sample.py    # draw the sample again
-uv run python scripts/build_lexicon.py draft -m MODEL --words trial/words.tsv -o trial/NAME-words.jsonl
-uv run python scripts/build_entities.py draft -m MODEL --words trial/entities.tsv -o trial/NAME-entities.jsonl
+uv run python scripts/trial.py run -m MODEL    # one model; again to go on
+uv run python scripts/trial.py status          # what every model has answered
+uv run python scripts/trial.py compare         # set the answers side by side
 ```
 
-Beside each output, `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. `--sizes` (words) and `--size` (entities) change the number of entries in a batch.
+`MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `tmp/glossary-trial/` of the repository, which git ignores, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons.
+
+`compare` writes `compare.md`, where the models are only letters, and `key.tsv` with their names. `--draft` adds the old draft for reference.
+
+- `-w` is the number of calls at a time (default: 8; use 1 for a model that runs locally).
+- `--sizes` (words, frequent and rare) and `--size` (entities) make the batches smaller for a small context window.
+- `scripts/sample.py` draws the sample again. Do not do so between the models.
 
 ## Files
 

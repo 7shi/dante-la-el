@@ -31,7 +31,7 @@ def read_draft(path: Path) -> dict[tuple, dict]:
 
 def add_arguments(parser) -> None:
     parser.add_argument("-m", "--model", required=True,
-                        help="model with a vendor prefix (e.g. chatgpt:gpt-6.3-astra)")
+                        help="model with a vendor prefix (e.g. ollama:NAME, openrouter:VENDOR/NAME)")
     parser.add_argument("-w", "--workers", type=int, default=8, help="calls at a time (default: 8)")
     parser.add_argument("-t", "--tries", type=int, default=3, help="answers per item (default: 3)")
     parser.add_argument("-n", "--limit", type=int, help="stop after this many batches")
@@ -78,12 +78,17 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
             out.write(json.dumps({"model": args.model, **record}, ensure_ascii=False) + "\n")
 
     def ask(keys, notes, call):
-        response = generate_with_schema(prompt(keys, notes), schema, model=args.model,
+        messages = prompt(keys, notes)
+        response = generate_with_schema(messages, schema, model=args.model,
                                         reasoning_effort=args.effort, show_params=False, file=None)
         if response.usage is not None:
             call |= {"input_tokens": response.usage.input_tokens, "output_tokens": response.usage.output_tokens}
             with lock:
                 usages.append(response.usage)
+            size = sum(map(len, messages))
+            if response.usage.input_tokens and response.usage.input_tokens * 8 < size:
+                print(f"  only {response.usage.input_tokens} tokens read of a prompt of {size} characters: "
+                      "is the context of the model too small?", file=sys.stderr)
         return {keys[item.n - 1]: item.model_dump(exclude={"n"})
                 for item in schema.model_validate_json(response.text).items
                 if 1 <= item.n <= len(keys)}

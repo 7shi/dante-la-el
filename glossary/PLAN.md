@@ -108,7 +108,8 @@ Do not bend the gloss to fit.
 4. **Adapt the scripts.** Done. The commentaries are out of the prompts, and the
    analysis of dante-corpus is in: form, features, relation to the head, and the
    main dependents of a verb. `draft` takes `--words` and an output file, and
-   records the calls for the comparison (see [README.md](README.md#trial)).
+   records the calls for the comparison. `scripts/trial.py` runs the sample with one
+   model and compares the results (see [README.md](README.md#trial)).
 5. **Get approval** for the models and the number of calls. With the present
    batches (12 frequent or 30 rare words a call) the sample takes 6 calls per
    model for the words and 1 for the entities, and up to three times that if
