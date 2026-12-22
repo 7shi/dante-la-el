@@ -21,17 +21,38 @@ import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import contextmanager
 from pathlib import Path
 
 from llm7shi.compat import generate_with_schema
-from llm7shi.usage import append_usage, find_usage_file
+from llm7shi.usage import Usage, append_usage, find_usage_file, print_today_totals
 
 from sources import read_tsv
+
+USAGES: list[Usage] = []  # of every call since total_usage() was entered
 
 
 def shares_quota(model: str) -> bool:
     """Whether it is a GPT model of OpenAI or ChatGPT, not one of another server."""
     return re.match(r"chatgpt:|(openai:)?gpt-", model) is not None and "@" not in model
+
+
+@contextmanager
+def total_usage(model: str):
+    """At the end, also of an interrupted run: print the usage of all the calls
+    made in the block, as one sum, and add it to the shared file."""
+    USAGES.clear()
+    try:
+        yield
+    finally:
+        if USAGES:
+            total = sum(USAGES)
+            print(f"\n--- Total Usage ---\n{total}")
+            if shares_quota(model):
+                path = find_usage_file()
+                append_usage(total, model, path)
+                print()
+                print_today_totals(path, models=[model])
 
 
 def read_draft(path: Path) -> dict[tuple, dict]:
@@ -83,7 +104,7 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     of the last answer. schema: a model with `items`, each with `n`, the number
     of the key in the prompt from 1. problems(key, answer): what is wrong."""
     lock, screen = threading.Lock(), threading.Lock()  # screen: held by the call that is shown
-    usages, failed = [], []
+    failed, stopped = [], threading.Event()
     calls = path.with_name(path.name.removesuffix(".jsonl") + ".calls.jsonl")
 
     def log(**record):
@@ -105,7 +126,7 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
         if response.usage is not None:
             call |= response.usage.to_dict()
             with lock:
-                usages.append(response.usage)
+                USAGES.append(response.usage)
             size = sum(map(len, messages))
             if response.usage.input_tokens and response.usage.input_tokens * 8 < size:
                 print(f"  only {response.usage.input_tokens} tokens read of a prompt of {size} characters: "
@@ -117,6 +138,8 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     def run(keys):
         notes: dict[tuple, list[str]] = {}
         for attempt in range(1, args.tries + 1):
+            if stopped.is_set():
+                break
             call, start = {"attempt": attempt, "asked": len(keys)}, time.monotonic()
             try:
                 answers = ask(keys, notes, call)
@@ -146,17 +169,17 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
 
     batches = batches[: args.limit]
     path.parent.mkdir(parents=True, exist_ok=True)
-    try:
-        with ThreadPoolExecutor(args.workers) as pool:
-            futures = [pool.submit(run, batch) for batch in batches]
+    with ThreadPoolExecutor(args.workers) as pool:
+        futures = [pool.submit(run, batch) for batch in batches]
+        try:
             for count, future in enumerate(as_completed(futures), 1):
                 left = future.result()
                 failed += left.items()
                 print(f"{count}/{len(batches)}" + "".join(f"\n  left {k}: {'; '.join(v)}"
                                                          for k, v in left.items()), flush=True)
-    finally:
-        if usages:
-            print(sum(usages))
-            if shares_quota(args.model):
-                append_usage(sum(usages), args.model, find_usage_file())
+        except BaseException:  # interrupted: wait for the calls that are running, make no more
+            stopped.set()
+            pool.shutdown(wait=False, cancel_futures=True)
+            print("\nstopping after the calls that are running", file=sys.stderr)
+            raise
     return len(failed)

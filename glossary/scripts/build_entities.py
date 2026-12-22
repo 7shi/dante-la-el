@@ -282,7 +282,9 @@ def main():
     prompt = make_prompt(entities, names)
     if args.mode == "show":
         return llm.show(todo, prompt)
-    if llm.draft(todo, prompt, Answer, problems, args.output, args):
+    with llm.total_usage(args.model):
+        left = llm.draft(todo, prompt, Answer, problems, args.output, args)
+    if left:
         sys.exit("some entities are left; run draft again")
 
 

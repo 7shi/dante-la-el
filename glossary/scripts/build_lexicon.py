@@ -323,7 +323,9 @@ def main():
     prompt = make_prompt(entries)
     if args.mode == "show":
         return llm.show(todo, prompt)
-    if llm.draft(todo, prompt, Answer, make_problems(entries), args.output, args):
+    with llm.total_usage(args.model):
+        left = llm.draft(todo, prompt, Answer, make_problems(entries), args.output, args)
+    if left:
         sys.exit("some lemmas are left; run draft again")
 
 

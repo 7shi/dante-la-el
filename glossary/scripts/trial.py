@@ -164,7 +164,8 @@ def main():
     comparing.add_argument("--draft", action="store_true", help="add the old draft for reference")
     args = parser.parse_args()
     if args.mode == "run":
-        return run(args)
+        with llm.total_usage(args.model):
+            return run(args)
     return status() if args.mode == "status" else compare(args.draft)
 
 
