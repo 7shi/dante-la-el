@@ -30,7 +30,7 @@ from pydantic import BaseModel, Field
 
 import llm
 from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, ROOT, TEMPLE, attested, cite,
-                     page, parse_cite, read_tsv, write_tsv)
+                     page, parse_cite, read_tsv, warnings, write_tsv)
 from build_lexicon import COMMENTARY_RE, sample
 from compare_editions import plain  # noqa: E402  (editions/scripts)
 
@@ -113,7 +113,7 @@ For each entry give:
 - `en`: the standard English name of exactly this entity, enough to identify it as the canonical name does ("Charles I of Anjou", not "Charles"; "Sextus Pompey"). Keep the English name of the TABLE as the base where it names this entity, but in its usual modern spelling (Aeneid, not Æneid); the TABLE may also have the name of another entity that stands in the same verses, which is not to be used. For a group, the usual plural ("the Florentines" is given as "Florentines"). For an entry with a descriptive canonical name, the plain English equivalent ("Gate of Purgatory"). If the canonical name has a disambiguator in parentheses, keep one.
 - `gloss`: one line in English that says who, where, or what it is, in historical, geographical, mythological, biblical, or astronomical terms, with the dates of historical persons where they are certain ("king of France 1285–1314, son of Philip III"). For a character or place of the otherworld, say what it is in the poem's fiction ("ferryman of the Acheron, who carries the damned"). Neutral and objective: never what the entity stands for, no moral, political, or allegorical interpretation, even if the notes give one. No final period, no citations of verses, at most 25 words. Do not merely repeat the name. Heavenly bodies as in Ptolemaic astronomy.
 
-Beware of homonyms: the category and the verses decide who is meant. If the printed notes contradict what is established, follow what is established. If an identification is uncertain, say "probably"."""
+Beware of homonyms: the category and the verses decide who is meant. If the printed notes contradict what is established, follow what is established. WARNING lines mark a verse where the printed English follows another Italian reading: then the Italian given here decides, also against the TABLE. If an identification is uncertain, say "probably"."""
 
 
 def names_of(row: dict) -> list[str]:
@@ -154,7 +154,9 @@ def make_prompt(entities, names):
             last = len(p.lines) if first + 3 >= len(p.lines) else first + 2
             blocks.append(f"[{cite((canticle, canto, first))}-{last}]\n"
                           + "\n".join(p.lines[no] for no in range(first, last + 1))
-                          + f"\nEnglish: {p.english[first][:900]}")
+                          + f"\nEnglish: {p.english[first][:900]}"
+                          + "".join(f"\nWARNING, verse {no}: {w}" for no in range(first, last + 1)
+                                    for w in warnings().get((canticle, canto, no), [])))
         remarks = [f"[{cite((canticle, canto, 0)).split(':')[0]}] {note[:900]}"
                    for canticle, canto, note in printed]
         return [SYSTEM, "Passages:\n\n" + "\n\n".join(blocks),
@@ -186,7 +188,8 @@ def list_left(entities, names, left) -> None:
             name for c, k, line in chosen for name in nearby[(c, k, line - (line - 1) % 3)]))
         print(f"{n} {key[0]} ({key[1]}) ×{entity['count']} [{entity['surfaces'][:90]}] {{{table}}}")
         for place in chosen:
-            print(f"   {cite(place)} {page(*place[:2]).lines[place[2]]}")
+            print(f"   {cite(place)} {page(*place[:2]).lines[place[2]]}"
+                  + "".join(f" [VARIANT {w}]" for w in warnings().get(place, [])))
 
 
 def import_draft(path, model: str, entities, names) -> None:

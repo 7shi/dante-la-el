@@ -19,6 +19,7 @@ are those of dante_corpus.glossary.content_lemmas.
 
 import re
 import sys
+from collections import defaultdict
 from dataclasses import dataclass, field
 from functools import cache
 from pathlib import Path
@@ -170,6 +171,25 @@ def read_tsv(path: Path) -> list[dict[str, str]]:
     header, *rows = path.read_text().removesuffix("\n").split("\n")
     names = header.split("\t")
     return [dict(zip(names, row.split("\t"), strict=True)) for row in rows]
+
+
+
+@cache
+def warnings() -> dict[Place, list[str]]:
+    """For the prompts: the verses whose printed English may render another
+    Italian word than that of dante-corpus (variants.tsv)."""
+    result = defaultdict(list)
+    for v in read_tsv(GLOSSARY / "variants.tsv"):
+        if v["english"]:
+            pairs = list(zip(v["corpus_words"].split(" | "), v["witness_words"].split(" | "), strict=True))
+            moved = {a for a, b in pairs if b == "-"} & {b for a, b in pairs if a == "-"}
+            changes = [f"adds “{b}”" if a == "-" else f"lacks “{a}”" if b == "-" else f"has “{b}” for “{a}”"
+                       for a, b in pairs if not (moved & {a, b} and "-" in (a, b))]
+            warning = "the Italian the English follows " + ", ".join(changes)
+            place = (v["canticle"], int(v["canto"]), int(v["line"]))
+            if changes and warning not in result[place]:
+                result[place].append(warning)
+    return dict(result)
 
 
 def write_tsv(path: Path, columns, rows) -> None:

@@ -24,7 +24,7 @@ from pydantic import BaseModel, Field
 
 import llm
 from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, attested, cite, page,
-                     parse_cite, read_tsv, write_tsv)
+                     parse_cite, read_tsv, warnings, write_tsv)
 
 DRAFT = EVIDENCE / "lexicon-draft.jsonl"
 CORRECTIONS = GLOSSARY / "corrections" / "lexicon.tsv"
@@ -111,21 +111,15 @@ def sample(places: list, size: int) -> list:
 
 
 def load():
-    entries = {(e["lemma"], e["pos"]): e | {"list": [parse_cite(p) for p in e["places"].split(", ")]}
-               for e in read_tsv(EVIDENCE / "lexicon.tsv")}
-    warnings = defaultdict(list)
-    for v in read_tsv(GLOSSARY / "variants.tsv"):
-        if v["witness"] == "oelsner":
-            warnings[(v["canticle"], int(v["canto"]), int(v["line"]))].append(
-                f"“{v['corpus_words']}” is “{v['witness_words']}” in the Italian the English follows")
-    return entries, warnings
+    return {(e["lemma"], e["pos"]): e | {"list": [parse_cite(p) for p in e["places"].split(", ")]}
+            for e in read_tsv(EVIDENCE / "lexicon.tsv")}
 
 
 def evidence_size(count: int) -> int:
     return count if count <= 6 else 8 if count < 20 else 12
 
 
-def make_prompt(entries, warnings):
+def make_prompt(entries):
     def prompt(keys, notes):
         passages: dict[tuple, dict] = {}
         rows = []
@@ -161,7 +155,7 @@ def make_prompt(entries, warnings):
             block += [f"Note: {b}" for b in extra["notes"]]
             block += [f"Latin {no}: {text}" for no, text in sorted(extra["latin"].items())]
             block += [f"WARNING, verse {no}: {w}" for no in range(first, last + 1)
-                      for w in warnings.get((canticle, canto, no), [])]
+                      for w in warnings().get((canticle, canto, no), [])]
             blocks.append("\n".join(block))
         return [SYSTEM, "Passages:\n\n" + "\n\n".join(blocks), "Entries:\n\n" + "\n".join(rows)
                 + f"\n\nGive the senses of all {len(keys)} entries."]
@@ -213,7 +207,7 @@ POS = {"n": "noun", "v": "verb", "a": "adjective", "d": "adverb"}
 LETTERS = {"A": "archaic", "L": "latinism", "P": "poetic", "G": "gallicism", "R": "realm_term"}
 
 
-def list_left(entries, warnings, keys) -> None:
+def list_left(entries, keys) -> None:
     """The verses in the order of the poem, each with the lemmas that first occur
     in it (`lemma.n`), their other verses, and the grammar's word-for-word gloss."""
     letters = {pos: letter for letter, pos in POS.items()}
@@ -226,8 +220,8 @@ def list_left(entries, warnings, keys) -> None:
         for place in chosen:
             p = page(*place[:2])
             text = f"{cite(place)} {p.lines[place[2]]}"
-            if place in warnings:
-                text += f" [VARIANT {'; '.join(warnings[place])}]"
+            if place in warnings():
+                text += f" [VARIANT {'; '.join(warnings()[place])}]"
             lines.append(text)
             for bullet in p.bullets_on(place[2]) if not gloss else ():
                 italian, _, rest = bullet.partition(" ‘")
@@ -297,7 +291,7 @@ def build() -> None:
             rows.append((lemma, pos, number, gloss.replace("’", "'"), ",".join(flags)))
     write_tsv(BUILD / "lexicon.tsv", LEXICON_COLUMNS, rows)
     # a gloss that names its form was written for a word that the lemma does not fit
-    evidence = load()[0]
+    evidence = load()
     write_tsv(EVIDENCE / "lemma_doubts.tsv", ("lemma", "pos", "gloss_en", "places", "forms"),
               [(lemma, pos, gloss, evidence[(lemma, pos)]["places"], evidence[(lemma, pos)]["forms"])
                for lemma, pos, _, gloss, _ in rows if re.search(r"\bforms? (“|of “)", gloss)])
@@ -323,13 +317,13 @@ def main():
     args = parser.parse_args()
     if args.mode == "build":
         return build()
-    entries, warnings = load()
+    entries = load()
     if args.mode == "import":
         return import_draft(args.file, args.model, entries)
     todo = batches(entries, llm.read_draft(DRAFT), getattr(args, "only", None))
     if args.mode == "list":
-        return list_left(entries, warnings, [key for batch in todo for key in batch][: args.limit])
-    prompt = make_prompt(entries, warnings)
+        return list_left(entries, [key for batch in todo for key in batch][: args.limit])
+    prompt = make_prompt(entries)
     if args.mode == "show":
         print("\n\n".join(prompt(todo[0], {})) if todo else "nothing left")
         return

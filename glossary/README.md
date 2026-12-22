@@ -41,7 +41,7 @@ An accepted answer is saved at once, so an interrupted run goes on where it stop
 
 ## Files
 
-- `variants.tsv`: the 340 verses where Oelsner's or Carlyle's Italian has another word than dante-corpus. The gloss always follows dante-corpus, although the English facing the verse translates the other word. Made from [../editions/judge-it.txt](../editions/judge-it.txt) for the *Inferno* and `judge-temple.txt` for the other canticles.
+- `variants.tsv`: the 388 verses where Oelsner's or Carlyle's Italian has another word than dante-corpus. The gloss always follows dante-corpus, although the English facing the verse translates the other word. Where `english` is `yes`, the prompts for words and entities warn of the difference: at all the verses of Oelsner's, and at the few of Carlyle's whose word the revised English of the *Inferno* has kept. Made from [../editions/judge-it.txt](../editions/judge-it.txt) for the *Inferno* for Carlyle's and `judge-temple.txt` for Oelsner's; `harvest.py differences` prints all the differences from Oelsner's.
 - `foreign.tsv`: the glosses of the foreign passages, written by claude-opus-5-6, with the source of each.
 - `evidence/entities.tsv`, `evidence/lexicon.tsv`: every entry with its places and forms in the poem.
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
