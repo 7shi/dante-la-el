@@ -3,7 +3,8 @@ Drafting in batches with a model, several calls at a time.
 
 Every accepted item is appended at once to the output, a JSONL file, one for each
 model, as {"key": …, "model": …, **answer}, so an interrupted run goes on with
-the items that are not in it yet. Every call is recorded beside it in
+the items that are not in it yet. Ctrl+C ends the program at once, without waiting
+for the calls that are running; their answers and usage are lost. Every call is recorded beside it in
 `<output>.calls.jsonl`: seconds, tokens, and the answers rejected with the
 reasons. An item whose answer has problems is asked again, alone with its
 problems, up to `tries` times; the good ones of its batch are kept.
@@ -16,6 +17,7 @@ OpenAI and ChatGPT: it is for their quotas.
 """
 
 import json
+import os
 import re
 import sys
 import threading
@@ -40,10 +42,14 @@ def shares_quota(model: str) -> bool:
 @contextmanager
 def total_usage(model: str):
     """At the end, also of an interrupted run: print the usage of all the calls
-    made in the block, as one sum, and add it to the shared file."""
+    made in the block, as one sum, and add it to the shared file. On Ctrl+C the
+    program ends here, as Python would wait for the threads of the calls."""
     USAGES.clear()
+    interrupted = False
     try:
         yield
+    except KeyboardInterrupt:
+        interrupted = True
     finally:
         if USAGES:
             total = sum(USAGES)
@@ -53,6 +59,10 @@ def total_usage(model: str):
                 append_usage(total, model, path)
                 print()
                 print_today_totals(path, models=[model])
+    if interrupted:
+        sys.stdout.flush()
+        sys.stderr.flush()
+        os._exit(130)
 
 
 def read_draft(path: Path) -> dict[tuple, dict]:
@@ -168,17 +178,20 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
 
     batches = batches[: args.limit]
     path.parent.mkdir(parents=True, exist_ok=True)
-    with ThreadPoolExecutor(args.workers) as pool:
+    pool = ThreadPoolExecutor(args.workers)
+    try:
         futures = [pool.submit(run, batch) for batch in batches]
-        try:
-            for count, future in enumerate(as_completed(futures), 1):
-                left = future.result()
-                failed += left.items()
-                print(f"{count}/{len(batches)}" + "".join(f"\n  left {k}: {'; '.join(v)}"
-                                                         for k, v in left.items()), flush=True)
-        except BaseException:  # interrupted: wait for the calls that are running, make no more
-            stopped.set()
-            pool.shutdown(wait=False, cancel_futures=True)
-            print("\nstopping after the calls that are running", file=sys.stderr)
-            raise
+        for count, future in enumerate(as_completed(futures), 1):
+            left = future.result()
+            failed += left.items()
+            print(f"{count}/{len(batches)}" + "".join(f"\n  left {k}: {'; '.join(v)}"
+                                                     for k, v in left.items()), flush=True)
+    except KeyboardInterrupt:
+        stopped.set()
+        lock.acquire()  # and keep it: no thread is writing a line when total_usage() ends the program
+        print("\ninterrupted", file=sys.stderr)
+        raise
+    finally:
+        stopped.set()  # on another error, no more calls
+        pool.shutdown(wait=False, cancel_futures=True)
     return len(failed)
