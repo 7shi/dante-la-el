@@ -8,9 +8,9 @@ this repository.
   tercet facing the Italian. On the few spreads where the paragraphs are not as
   many as the tercets, every tercet gets the English of the whole spread.
 - notes: the paragraphs of the canto's `## Notes`, by the verses they cite
-- bullets: the bullets of grammar/en/en-*/ on the verses, `*Italian* ‘literal’
-  → “printed”`
 - latin: the line of Serravalle's Latin verse
+
+analysis() gives what dante-corpus annotates on a word in one verse.
 
 The population is never counted here on its own: attested() is
 dante_corpus.glossary.Attested over all the cantos, and the lemmas of a token
@@ -25,7 +25,7 @@ from functools import cache
 from pathlib import Path
 
 import dante_corpus as dc
-from dante_corpus.glossary import Attested
+from dante_corpus.glossary import Attested, content_lemmas
 
 ROOT = Path(__file__).resolve().parents[2]
 GLOSSARY = ROOT / "glossary"
@@ -64,19 +64,14 @@ class Page:
     temple: dict[int, str]                      # Oelsner's Italian
     english: dict[int, str] = field(default_factory=dict)
     notes: list[tuple[int, int, str]] = field(default_factory=list)
-    bullets: list[tuple[int, int, str]] = field(default_factory=list)
     latin: dict[int, str] = field(default_factory=dict)
 
     def notes_on(self, line: int) -> list[str]:
         return [text for start, end, text in self.notes if start <= line <= end]
 
-    def bullets_on(self, line: int) -> list[str]:
-        return [text for start, end, text in self.bullets if start <= line <= end]
-
 
 # The verses a note opens with: `38-40.`, `13, 14.`, `28-30, 40-42.`, `58 *sqq.*`, `17\.`
 NOTE_RE = re.compile(r"^\(?(\d+(?:\s*[-–,&]\s*\d+)*)(\s*\*?sqq?)?")
-QUOTE_RE = re.compile(r"^<!-- quote \S+ (\d+)(?:-(\d+))?.*-->$")
 
 
 def note_ranges(opening: re.Match) -> list[tuple[int, int]]:
@@ -109,20 +104,6 @@ def read_notes(path: Path) -> list[tuple[int, int, str]]:
     return notes
 
 
-def read_bullets(path: Path) -> list[tuple[int, int, str]]:
-    bullets = []
-    start = end = 0
-    for row in path.read_text().splitlines():
-        if match := QUOTE_RE.match(row):
-            start = int(match.group(1))
-            end = int(match.group(2) or start)
-        elif row.startswith("## "):
-            start = end = 0
-        elif start and row.startswith("- ") and row != "- Literal.":
-            bullets.append((start, end, row[2:]))
-    return bullets
-
-
 def read_english(canto: int, temple: str, last: int) -> dict[int, str]:
     lines, italian, english_pages = source.read_oelsner(canto, temple)
     closing = lines[-1].no
@@ -148,7 +129,6 @@ def page(canticle: str, number: int) -> Page:
         temple={line.no: line.text for line in source.oelsner_lines(number, temple)},
         english=read_english(number, temple, len(lines)),
         notes=read_notes(path),
-        bullets=read_bullets(ROOT / "grammar" / "en" / temple / path.name),
         latin={line.no: line.text for line in source.la_lines(canticle, number, "la")},
     )
 
@@ -165,6 +145,36 @@ def attested() -> Attested:
     for p in pages():
         result.add(p.canto)
     return result
+
+
+
+# Dependents that show how a verb is used: whom, to whom, reflexive
+VERB_DEPENDENTS = ("nsubj", "nsubj:pass", "obj", "iobj", "expl", "xcomp", "ccomp", "obl")
+
+
+def analysis(place: Place, key: tuple[str, str]) -> list[str]:
+    """For every token of the verse with the lemma and part of speech: its form,
+    features, relation to its head, and, for a verb, its main dependents."""
+    canticle, number, line = place
+    canto = page(canticle, number).canto
+    morph, dep = canto.morph(), canto.dep()
+    rows = []
+    for index, row in enumerate(morph[line]):
+        if key not in content_lemmas(row):
+            continue
+        parts = [row.pos if row.lemma == key[0] else f"{row.pos} ({row.lemma})"]
+        parts += [value for value in (row.gender, row.number, row.person and f"person {row.person}",
+                                      row.tense, row.mood, row.note) if value]
+        node = dep[line][index]
+        if node.head_line:
+            parts.append(f"{node.deprel} of “{morph[node.head_line][node.head_token - 1].word}”")
+        if key[1] == "verb":
+            parts += [f"{other.deprel} “{other.word}”"
+                      for no in range(max(1, line - 3), min(len(dep), line + 3) + 1) for other in dep[no]
+                      if (other.head_line, other.head_token) == (line, node.token)
+                      and other.deprel in VERB_DEPENDENTS]
+        rows.append(f"{row.word}: {', '.join(parts)}")
+    return rows
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:

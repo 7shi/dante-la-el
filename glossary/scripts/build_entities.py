@@ -5,10 +5,11 @@ Build build/entities.tsv, the English name and a one-line gloss of every
 - join: writes evidence/entity_names.tsv: for every entity the names of the
   proper-name tables (texts/en-*/PROPER_NAMES.tsv) that stand at its verses and
   resemble it, without a model. `settled` when one name is left
-- draft: asks a model for the entities that are not in
-  evidence/entities-draft.jsonl yet, with the names joined, the verses, the
-  facing English, and the notes of the Temple Classics
-- show: prints the prompt of the first batch
+- draft: asks a model for the entities that are not in the output file yet, with
+  the names joined, the verses, the facing English, and the notes of the Temple
+  Classics. `--words` limits it to the entities of a table, as trial/entities.tsv
+- show: prints the prompt of the first batch, and the number of batches and their
+  size on the standard error
 - list: prints the entities left, numbered by their row in evidence/entities.tsv,
   with their names in the tables and their verses, to be written by hand
 - import: takes rows `number<TAB>en<TAB>gloss` into the draft after the same
@@ -256,8 +257,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
     modes = parser.add_subparsers(dest="mode", required=True)
     modes.add_parser("join")
-    llm.add_arguments(modes.add_parser("draft"))
-    modes.add_parser("show")
+    drafting = modes.add_parser("draft")
+    llm.add_arguments(drafting)
+    for mode in (drafting, modes.add_parser("show")):
+        llm.add_selection(mode, mode is drafting)
+        mode.add_argument("--size", type=int, default=15, help="entities in a batch (default: 15)")
     modes.add_parser("list")
     importer = modes.add_parser("import")
     importer.add_argument("file", type=Path)
@@ -268,19 +272,19 @@ def main():
         return {"join": join, "build": build}[args.mode]()
     entities = load()
     names = {(r["canonical"], r["category"]): r for r in read_tsv(NAMES)}
-    done = llm.read_draft(DRAFT)
-    left = [key for key in entities if key not in done]
     if args.mode == "list":
-        return list_left(entities, names, set(left))
+        return list_left(entities, names, set(entities) - set(llm.read_draft(DRAFT)))
     if args.mode == "import":
         return import_draft(args.file, args.model, entities, names)
-    todo = [left[i:i + 15] for i in range(0, len(left), 15)]
+    done = llm.read_draft(args.output) if args.output else {}
+    left = [key for key in llm.selected(entities, args.words, ("canonical", "category")) if key not in done]
+    todo = [left[i:i + args.size] for i in range(0, len(left), args.size)]
     prompt = make_prompt(entities, names)
     if args.mode == "show":
-        print("\n\n".join(prompt(todo[0], {})) if todo else "nothing left")
-        return
-    if llm.draft(todo, prompt, Answer, problems, DRAFT, args):
+        return llm.show(todo, prompt)
+    if llm.draft(todo, prompt, Answer, problems, args.output, args):
         sys.exit("some entities are left; run draft again")
+
 
 
 if __name__ == "__main__":

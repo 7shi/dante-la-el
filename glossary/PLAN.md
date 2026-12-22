@@ -12,13 +12,13 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: prepare the [trial of open models](#next-the-trial)**, from step 2.
-  Step 1 is done. Steps 2 to 4 call no model. Step 5 needs the
+- **Next: prepare the [trial of open models](#next-the-trial)**, from step 5.
+  Steps 1 to 4 are done and called no model. Step 5 needs the
   [answer](#open-question) of the user.
 - The tables in `build/` are a draft by commercial models. They are for
   reference only and will not be used as they are. dante-corpus has no glossary.
-- The scripts (harvest, prompts, checks, build) are from the draft. They can be
-  reused after the changes in step 4.
+- The scripts (harvest, prompts, checks, build) are from the draft and were
+  adapted to the trial. `build` still makes the tables from the old draft.
 - The annotations of dante-corpus were corrected at length after the draft was
   made. That work is finished. The glossary schema there lost its Japanese
   column in `6752f8d`; use that commit or a later one.
@@ -96,30 +96,25 @@ Do not bend the gloss to fit.
 1. **Take out the Japanese and refresh the evidence.** Done on 2026-12-23. The
    Japanese is left only in `evidence/entities-draft.jsonl`, the record of the
    draft, and is not read.
-2. **Check the differences between the editions.** `judge-temple.txt`, from
-   which `variants.tsv` and the warnings are made, is a model's judgment and is
-   incomplete. It lacks *Inf.* 23:63 (*Clugnì*, Cluny, where the English has
-   Cologne) and *Inf.* 27:21 (*istra*, Oelsner *issa*). Go again through the
-   output of `harvest.py differences`, names and adverbs included, and add what
-   changes the meaning. Also give the warnings to the prompt for entities,
-   which has none now. This has to be complete at least for the verses of the
-   sample before the trial, and for all verses before the full run.
-3. **Draw the sample** by program and save it, so that all models get the same
-   words. Cover the parts of speech, words that occur once, frequent words with
-   several senses, words whose modern sense misleads, words in `variants.tsv`,
-   and some of the 408 words without a draft. A few entities may be added.
-4. **Adapt the scripts.**
-   - Take the commentaries (`bullets`) out of `scripts/sources.py` and
-     `scripts/build_lexicon.py`, and give the analysis of the word in each
-     verse from dante-corpus instead.
-   - Let `draft` take a list of words and an output file, one for each model.
-     Now it always appends to `evidence/lexicon-draft.jsonl` and skips the
-     words that are already there.
+2. **Check the differences between the editions.** Done on 2026-12-23 for all
+   verses, by claude-opus-5-6 on the output of `harvest.py differences`, now
+   with the words that differ only in division or accent (*Par.* 16:10 *a Roma
+   s'offerie*, Oelsner *Roma sofferie*). `judge-temple.txt` has 54 verses more,
+   and 8 where the English still follows Carlyle's Italian (*Inf.* 26:57 "run",
+   *corron*). The prompts for words and for entities give the warnings.
+3. **Draw the sample.** Done: `scripts/sample.py` writes `trial/words.tsv` (100
+   words) and `trial/entities.tsv` (10 entities), each with the group it was
+   drawn for.
+4. **Adapt the scripts.** Done. The commentaries are out of the prompts, and the
+   analysis of dante-corpus is in: form, features, relation to the head, and the
+   main dependents of a verb. `draft` takes `--words` and an output file, and
+   records the calls for the comparison (see [README.md](README.md#trial)).
 5. **Get approval** for the models and the number of calls. With the present
-   batches (12 frequent or 30 rare words a call), 100 words take about 6 calls
-   per model, and up to three times that if answers are rejected. A prompt has
-   about 25,000 characters for rare words and 47,000 for frequent ones, so a
-   small context window needs smaller batches.
+   batches (12 frequent or 30 rare words a call) the sample takes 6 calls per
+   model for the words and 1 for the entities, and up to three times that if
+   answers are rejected. The prompts have about 49,000 characters for
+   frequent words, up to 30,000 for rare ones, and 14,000 for the entities; for a
+   small context window, `--sizes` makes the batches smaller.
 6. **Run and compare**: answers rejected by the checks and why, invented or
    split senses, wrong flags, tokens and time. Set the results side by side
    without the names of the models. The draft may serve as a reference but is

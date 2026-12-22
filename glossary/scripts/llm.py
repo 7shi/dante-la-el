@@ -1,20 +1,24 @@
 """
 Drafting in batches with a model, several calls at a time.
 
-Every accepted item is appended at once to a JSONL file of evidence/ as
-{"key": …, "model": …, **answer}, so an interrupted run goes on with the items
-that are not in it yet. An item whose answer has problems is asked again, alone
+Every accepted item is appended at once to the output, a JSONL file, one for each
+model, as {"key": …, "model": …, **answer}, so an interrupted run goes on with
+the items that are not in it yet. Every call is recorded beside it in
+`<output>.calls.jsonl`: seconds, tokens, and the answers rejected with the reasons. An item whose answer has problems is asked again, alone
 with its problems, up to `tries` times; the good ones of its batch are kept.
 """
 
 import json
 import sys
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from llm7shi.compat import generate_with_schema
 from llm7shi.usage import append_usage, find_usage_file
+
+from sources import read_tsv
 
 
 def read_draft(path: Path) -> dict[tuple, dict]:
@@ -34,6 +38,31 @@ def add_arguments(parser) -> None:
     parser.add_argument("-e", "--effort", default="low", help="reasoning effort (default: low)")
 
 
+def add_selection(parser, drafting: bool) -> None:
+    parser.add_argument("--words", type=Path, metavar="TSV", help="only the entries of this table")
+    parser.add_argument("-o", "--output", type=Path, required=drafting,
+                        help="JSONL file of the answers; what is in it is not asked again")
+
+
+def selected(entries: dict, path: Path | None, columns: tuple[str, str]) -> list[tuple]:
+    """The keys of `entries`, or those named in the table, in the order of `entries`."""
+    if path is None:
+        return list(entries)
+    wanted = {tuple(row[c] for c in columns) for row in read_tsv(path)}
+    if unknown := wanted - set(entries):
+        sys.exit(f"{path}: not in the corpus: {sorted(unknown)}")
+    return [key for key in entries if key in wanted]
+
+
+def show(batches: list[list[tuple]], prompt) -> None:
+    if not batches:
+        return print("nothing left")
+    prompts = ["\n\n".join(prompt(batch, {})) for batch in batches]
+    print(prompts[0])
+    print(f"{len(batches)} batches; entries: {', '.join(str(len(b)) for b in batches)}; "
+          f"characters: {', '.join(str(len(p)) for p in prompts)}", file=sys.stderr)
+
+
 def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args) -> int:
     """Ask for every key of `batches`; the number left without a good answer.
 
@@ -42,25 +71,36 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
     of the key in the prompt from 1. problems(key, answer): what is wrong."""
     lock = threading.Lock()
     usages, failed = [], []
+    calls = path.with_name(path.name.removesuffix(".jsonl") + ".calls.jsonl")
 
-    def ask(keys, notes):
+    def log(**record):
+        with lock, calls.open("a") as out:
+            out.write(json.dumps({"model": args.model, **record}, ensure_ascii=False) + "\n")
+
+    def ask(keys, notes, call):
         response = generate_with_schema(prompt(keys, notes), schema, model=args.model,
                                         reasoning_effort=args.effort, show_params=False, file=None)
-        with lock:
-            usages.append(response.usage)
+        if response.usage is not None:
+            call |= {"input_tokens": response.usage.input_tokens, "output_tokens": response.usage.output_tokens}
+            with lock:
+                usages.append(response.usage)
         return {keys[item.n - 1]: item.model_dump(exclude={"n"})
                 for item in schema.model_validate_json(response.text).items
                 if 1 <= item.n <= len(keys)}
 
     def run(keys):
         notes: dict[tuple, list[str]] = {}
-        for _ in range(args.tries):
+        for attempt in range(1, args.tries + 1):
+            call, start = {"attempt": attempt, "asked": len(keys)}, time.monotonic()
             try:
-                answers = ask(keys, notes)
+                answers = ask(keys, notes, call)
             except Exception as error:  # a broken answer or call: the whole batch again
+                log(**call, seconds=round(time.monotonic() - start, 1),
+                    error=f"{type(error).__name__}: {str(error)[:500]}")
                 notes = {key: [] for key in keys}
                 print(f"  {type(error).__name__}: {str(error)[:200]}", file=sys.stderr)
                 continue
+            call["seconds"] = round(time.monotonic() - start, 1)
             left = {}
             for key in keys:
                 found = problems(key, answers[key]) if key in answers else ["no answer"]
@@ -71,13 +111,15 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
                                     ensure_ascii=False)
                 with lock, path.open("a") as out:
                     out.write(record + "\n")
+            log(**call, rejected=[{"key": list(key), "problems": found, "answer": answers.get(key)}
+                                  for key, found in left.items()])
             keys, notes = list(left), left
             if not keys:
                 break
         return notes
 
     batches = batches[: args.limit]
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     try:
         with ThreadPoolExecutor(args.workers) as pool:
             futures = [pool.submit(run, batch) for batch in batches]

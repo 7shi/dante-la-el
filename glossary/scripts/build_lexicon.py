@@ -1,11 +1,13 @@
 """
 Build build/lexicon.tsv, the numbered senses of every content (lemma, pos).
 
-- draft: asks a model for the lemmas that are not in evidence/lexicon-draft.jsonl
-  yet, with the verses they stand in, the facing English of the Temple Classics,
-  the bullets of grammar/ on the word, Serravalle's Latin (rare lemmas), and a
-  warning where the English follows another Italian reading (variants.tsv)
-- show: prints the prompt of the first batch
+- draft: asks a model for the lemmas that are not in the output file yet, with
+  the verses they stand in, the facing English of the Temple Classics, the
+  analysis of the word in dante-corpus, Serravalle's Latin (rare lemmas), and a
+  warning where the English follows another Italian reading (variants.tsv).
+  `--words` limits it to the words of a table, as trial/words.tsv
+- show: prints the prompt of the first batch, and the number of batches and their
+  size on the standard error
 - list: prints the lemmas left with their verses in a compact form, to be glossed
   without the API, by hand or by a model that reads the repository
 - import: takes such glosses into the draft, through the same checks
@@ -23,7 +25,7 @@ from dante_corpus.glossary import LEXICON_COLUMNS, flag_issues
 from pydantic import BaseModel, Field
 
 import llm
-from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, attested, cite, page,
+from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, analysis, attested, cite, page,
                      parse_cite, read_tsv, warnings, write_tsv)
 
 DRAFT = EVIDENCE / "lexicon-draft.jsonl"
@@ -70,7 +72,7 @@ class Answer(BaseModel):
     items: list[Entry]
 
 
-SYSTEM = """You are a lexicographer of fourteenth-century Tuscan compiling a small Italian-English glossary of Dante's Comedy. You are given numbered entries (lemma, part of speech) with places where they occur, and the passages: the Italian of the edition the glossary belongs to, the printed literal English facing it (Temple Classics), and, where helpful, notes on the word and the medieval Latin version by Serravalle.
+SYSTEM = """You are a lexicographer of fourteenth-century Tuscan compiling a small Italian-English glossary of Dante's Comedy. You are given numbered entries (lemma, part of speech) with places where they occur, and the passages: the Italian of the edition the glossary belongs to, the printed literal English facing it (Temple Classics), the grammatical analysis of the words to be glossed (features, and relations in the terms of Universal Dependencies), and, where helpful, the medieval Latin version by Serravalle.
 
 Rules for `gloss_en`:
 - Gloss the Italian lemma, in the sense or senses it has in the poem, not in modern Italian. Ground every sense in the passages. The facing English is literal but may be free or archaic: write plain modern English.
@@ -89,10 +91,6 @@ Rules for `flags`, for each sense, only from this list, only where clearly true:
 - realm_term: a structural term of Dante's Hell, Purgatory, or Paradise (bolgia, girone, cornice), not any word for a place
 - verb:<class>: on every sense of every verb exactly one, on nothing else. The classes: """ + \
     "; ".join(f"{name} ({what})" for name, what in VERB_CLASSES.items()) + "."
-
-
-def plain(text: str) -> str:
-    return re.sub(r"[^a-zà-öø-ÿ]+", " ", text.lower())
 
 
 def sample(places: list, size: int) -> list:
@@ -126,15 +124,12 @@ def make_prompt(entries):
         for n, key in enumerate(keys, 1):
             entry = entries[key]
             chosen = sample(entry["list"], evidence_size(len(entry["list"])))
-            forms = [plain(f).strip() for f in entry["forms"].split(", ")]
             for canticle, canto, line in chosen:
                 p = page(canticle, canto)
                 first = min(line - (line - 1) % 3, len(p.lines) - 3)
-                passage = passages.setdefault((canticle, canto, first), {"notes": {}, "latin": {}})
-                for bullet in p.bullets_on(line):
-                    italian = f" {plain(bullet.split(' ‘')[0])} "
-                    if any(f" {form} " in italian for form in forms if form):
-                        passage["notes"][bullet] = None
+                passage = passages.setdefault((canticle, canto, first), {"analysis": {}, "latin": {}})
+                for found in analysis((canticle, canto, line), key):
+                    passage["analysis"][(line, found)] = None
                 if len(entry["list"]) <= 4:
                     passage["latin"][line] = p.latin[line]
             row = (f"{n}. {key[0]} ({key[1]}): {entry['count']} time(s), as {entry['forms'][:80]}: "
@@ -152,7 +147,7 @@ def make_prompt(entries):
             block += [f"{no}: {p.lines[no]}" for no in range(first, last + 1)]
             english = p.english[first]
             block.append(f"English: {english if len(english) < 900 else english[:900] + ' …'}")
-            block += [f"Note: {b}" for b in extra["notes"]]
+            block += [f"Analysis {no}: {found}" for no, found in sorted(extra["analysis"])]
             block += [f"Latin {no}: {text}" for no, text in sorted(extra["latin"].items())]
             block += [f"WARNING, verse {no}: {w}" for no in range(first, last + 1)
                       for w in warnings().get((canticle, canto, no), [])]
@@ -191,16 +186,16 @@ def make_problems(entries):
     return problems
 
 
-def batches(entries, done, only: str | None = None) -> list[list[tuple]]:
+def batches(entries, left: list[tuple], only: str | None = None, sizes=(12, 30)) -> list[list[tuple]]:
     """The rare lemmas (under 5 times) in the order of the poem, so that a batch
-    shares its passages; the frequent ones in smaller batches."""
-    left = [key for key in entries if key not in done]
+    shares its passages; the frequent ones in smaller batches. sizes: the
+    lemmas in a batch of frequent and of rare ones."""
     rare = [k for k in left if int(entries[k]["count"]) < 5]
     frequent = [k for k in left if int(entries[k]["count"]) >= 5]
     if only:
         rare, frequent = (rare, []) if only == "rare" else ([], frequent)
-    return ([frequent[i:i + 12] for i in range(0, len(frequent), 12)]
-            + [rare[i:i + 30] for i in range(0, len(rare), 30)])
+    return [keys[i:i + size] for keys, size in zip((frequent, rare), sizes)
+            for i in range(0, len(keys), size)]
 
 
 POS = {"n": "noun", "v": "verb", "a": "adjective", "d": "adverb"}
@@ -209,30 +204,24 @@ LETTERS = {"A": "archaic", "L": "latinism", "P": "poetic", "G": "gallicism", "R"
 
 def list_left(entries, keys) -> None:
     """The verses in the order of the poem, each with the lemmas that first occur
-    in it (`lemma.n`), their other verses, and the grammar's word-for-word gloss."""
+    in it (`lemma.n`) and their other verses."""
     letters = {pos: letter for letter, pos in POS.items()}
     shown = None
     for key in keys:
         entry = entries[key]
         chosen = sample(entry["list"], 4)
-        forms = {plain(f).strip() for f in entry["forms"].split(", ")}
-        lines, gloss = [], ""
+        lines = []
         for place in chosen:
             p = page(*place[:2])
             text = f"{cite(place)} {p.lines[place[2]]}"
             if place in warnings():
                 text += f" [VARIANT {'; '.join(warnings()[place])}]"
             lines.append(text)
-            for bullet in p.bullets_on(place[2]) if not gloss else ():
-                italian, _, rest = bullet.partition(" ‘")
-                literal = rest.partition("’ →")[0]
-                if len(literal) < 45 and any(f" {f} " in f" {plain(italian)} " for f in forms):
-                    gloss = f" ‘{literal}’"
         if lines[0] != shown:
             shown = lines[0]
             print(shown)
         count = f" ×{entry['count']}" if int(entry["count"]) > 1 else ""
-        print(f" > {key[0]}.{letters[key[1]]}{count}{gloss}" + "".join(f" | {line}" for line in lines[1:]))
+        print(f" > {key[0]}.{letters[key[1]]}{count}" + "".join(f" | {line}" for line in lines[1:]))
 
 
 SENSE_RE = re.compile(r"^(.*?)(?: \{([^}]*)\})?$")
@@ -304,9 +293,13 @@ def main():
     modes = parser.add_subparsers(dest="mode", required=True)
     drafting = modes.add_parser("draft")
     llm.add_arguments(drafting)
-    drafting.add_argument("--only", choices=["frequent", "rare"],
+    showing = modes.add_parser("show")
+    for mode in (drafting, showing):
+        llm.add_selection(mode, mode is drafting)
+        mode.add_argument("--only", choices=["frequent", "rare"],
                           help="only the lemmas that occur 5 times or more, or only the others")
-    modes.add_parser("show")
+        mode.add_argument("--sizes", type=int, nargs=2, default=(12, 30), metavar=("FREQUENT", "RARE"),
+                          help="lemmas in a batch (default: 12 30)")
     listing = modes.add_parser("list")
     listing.add_argument("--only", choices=["frequent", "rare"])
     listing.add_argument("-n", "--limit", type=int, help="at most this many lemmas")
@@ -320,15 +313,19 @@ def main():
     entries = load()
     if args.mode == "import":
         return import_draft(args.file, args.model, entries)
-    todo = batches(entries, llm.read_draft(DRAFT), getattr(args, "only", None))
     if args.mode == "list":
+        done = llm.read_draft(DRAFT)
+        todo = batches(entries, [key for key in entries if key not in done], args.only)
         return list_left(entries, [key for batch in todo for key in batch][: args.limit])
+    done = llm.read_draft(args.output) if args.output else {}
+    left = [key for key in llm.selected(entries, args.words, ("lemma", "pos")) if key not in done]
+    todo = batches(entries, left, args.only, args.sizes)
     prompt = make_prompt(entries)
     if args.mode == "show":
-        print("\n\n".join(prompt(todo[0], {})) if todo else "nothing left")
-        return
-    if llm.draft(todo, prompt, Answer, make_problems(entries), DRAFT, args):
+        return llm.show(todo, prompt)
+    if llm.draft(todo, prompt, Answer, make_problems(entries), args.output, args):
         sys.exit("some lemmas are left; run draft again")
+
 
 
 if __name__ == "__main__":

@@ -33,11 +33,21 @@ This needs no model: it goes from the saved drafts and the corrections. The resu
 Entries are drafted by a model, which is called only with approval:
 
 ```bash
-uv run python scripts/build_lexicon.py draft -m MODEL
-uv run python scripts/build_entities.py draft -m MODEL
+uv run python scripts/build_lexicon.py draft -m MODEL -o FILE.jsonl
+uv run python scripts/build_entities.py draft -m MODEL -o FILE.jsonl
 ```
 
-An accepted answer is saved at once, so an interrupted run goes on where it stopped. Both scripts also have `list`, which prints what is left with its verses, and `import`, which takes entries written outside the script through the same checks.
+An accepted answer is saved at once, so an interrupted run goes on where it stopped. `show` instead of `draft` prints the first prompt, and the number and size of the batches, without calling a model. Both scripts also have `list`, which prints what is left of the old draft with its verses, and `import`, which takes entries written outside the script into it through the same checks.
+
+### Trial
+
+```bash
+uv run python scripts/sample.py    # draw the sample again
+uv run python scripts/build_lexicon.py draft -m MODEL --words trial/words.tsv -o trial/NAME-words.jsonl
+uv run python scripts/build_entities.py draft -m MODEL --words trial/entities.tsv -o trial/NAME-entities.jsonl
+```
+
+Beside each output, `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. `--sizes` (words) and `--size` (entities) change the number of entries in a batch.
 
 ## Files
 
@@ -47,6 +57,7 @@ An accepted answer is saved at once, so an interrupted run goes on where it stop
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
 - `evidence/*-draft.jsonl`: the drafts, each with the model that wrote it. Drafts of entries that dante-corpus no longer has stay here but do not go into the tables, nor do the Japanese names in the draft of the entities.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.
+- `trial/words.tsv`, `trial/entities.tsv`: the sample of the trial, with the group each entry was drawn for.
 - `corrections/`: what the review changed. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
 - `entity_evidence.tsv`: every English name against the names in the tables.
 
