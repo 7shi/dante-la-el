@@ -137,7 +137,8 @@ Do not bend the gloss to fit.
    the reference.
 2. **Find what is wrong.** `scripts/review.py sheets` sets the two side by side;
    another agent takes the reference as correct and names the wrong entries of
-   the open draft; `scripts/review.py collect` makes `evidence/redo-words.tsv`
+   the open draft. A `false_friend` that only the reference has also makes an
+   entry wrong, without the agent. `scripts/review.py collect` makes `evidence/redo-words.tsv`
    and `evidence/redo-entities.tsv` of them. Only the names of the entries go
    on from here: no text of the reference, or of the reviewer, goes into the
    tables or into a prompt.
