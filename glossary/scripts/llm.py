@@ -102,15 +102,6 @@ def add_arguments(parser) -> None:
                           help="turn the reasoning off, if the model and its server can do so")
 
 
-def reasoning(args) -> dict:
-    """The arguments of generate_with_schema() for --effort or --no-think."""
-    if args.no_think:
-        return {"include_thoughts": False}
-    if args.model.startswith("openrouter:"):  # llm7shi drops reasoning_effort there
-        return {"extra_body": {"reasoning": {"effort": args.effort}}}
-    return {"reasoning_effort": args.effort}
-
-
 def add_selection(parser, drafting: bool) -> None:
     parser.add_argument("--words", type=Path, metavar="TSV", help="only the entries of this table")
     parser.add_argument("-o", "--output", type=Path, required=drafting,
@@ -162,7 +153,8 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
             if shown:
                 print(f"--- {len(keys)} entries, attempt {call['attempt']}", flush=True)
             response = generate_with_schema(messages, schema, model=args.model,
-                                            **reasoning(args),
+                                            include_thoughts=not args.no_think,
+                                            reasoning_effort=None if args.no_think else args.effort,
                                             show_params=False, **({} if shown else {"file": None}))
         finally:
             if shown:
