@@ -6,7 +6,7 @@ dist/
 wheels/
 *.egg-info
 
-# The finished tables of the glossary
+# The tables of the glossary (a draft)
 !/glossary/build/
 
 # Virtual environments

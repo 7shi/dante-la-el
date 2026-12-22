@@ -281,7 +281,7 @@ def build() -> None:
     """The draft with the corrections: every row of a corrected (lemma, pos)
     replaces all the senses of the draft."""
     senses = {key: [(s["gloss_en"], s["flags"]) for s in record["senses"]]
-              for key, record in llm.read_draft(DRAFT).items()}
+              for key, record in llm.read_draft(DRAFT).items() if key in attested().lemmas}
     corrected = defaultdict(list)
     if CORRECTIONS.exists():
         for row in read_tsv(CORRECTIONS):

@@ -7204,3 +7204,33 @@
 {"key": ["circunspetto", "adjective"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "looked round upon, surveyed", "flags": ["latinism"]}]}
 {"key": ["indigere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to have need of", "flags": ["latinism", "verb:modal"]}]}
 {"key": ["indovare", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to be in its place there", "flags": ["archaic", "verb:position"]}]}
+{"key": ["incingere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to conceive, become pregnant", "flags": ["archaic", "verb:body"]}]}
+{"key": ["lici", "adverb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "there, in that place", "flags": ["archaic", "poetic"]}]}
+{"key": ["striglia", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "currycomb", "flags": []}]}
+{"key": ["Archiano", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "Archiano, stream of the Casentino", "flags": []}]}
+{"key": ["inchiedere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to inquire of, question", "flags": ["archaic", "verb:speech"]}]}
+{"key": ["eletta", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "choice, selection", "flags": ["archaic"]}]}
+{"key": ["rimendare", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to mend, make good", "flags": ["archaic", "verb:creation"]}]}
+{"key": ["camo", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "bit, curb", "flags": ["archaic", "latinism"]}]}
+{"key": ["linci", "adverb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "thence, from there", "flags": ["archaic"]}]}
+{"key": ["diretro", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "back, hind part", "flags": ["archaic"]}]}
+{"key": ["assenzio", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "wormwood", "flags": []}]}
+{"key": ["laci", "adverb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "there, thither", "flags": ["archaic"]}]}
+{"key": ["strenna", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "gift, present", "flags": []}]}
+{"key": ["aulire", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to be fragrant", "flags": ["archaic", "poetic", "verb:being"]}]}
+{"key": ["respitto", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "trust, looking for comfort", "flags": ["archaic"]}]}
+{"key": ["cunta", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "delay", "flags": ["archaic", "latinism"]}]}
+{"key": ["deiforme", "adjective"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "godlike in form", "flags": ["archaic", "latinism"]}]}
+{"key": ["repere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to enter, slip in", "flags": ["archaic", "latinism", "verb:motion"]}]}
+{"key": ["culto", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "worship, rite", "flags": []}]}
+{"key": ["intuarsi", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to enter into thee, become one with thee", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["raccorgersi", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to see one's error, come to one's right mind again", "flags": ["archaic", "verb:cognition"]}]}
+{"key": ["cognazione", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "family name, kindred", "flags": ["archaic", "latinism"]}]}
+{"key": ["promere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to bring out, draw forth", "flags": ["archaic", "latinism", "verb:motion"]}]}
+{"key": ["inventrare", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to be enclosed as in a womb", "flags": ["archaic", "verb:position"]}]}
+{"key": ["donneare", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to court, pay loving homage", "flags": ["archaic", "gallicism", "verb:emotion"]}, {"gloss_en": "to hold loving converse (with)", "flags": ["archaic", "gallicism", "verb:social"]}]}
+{"key": ["teodia", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "song in praise of God", "flags": ["archaic"]}]}
+{"key": ["sceda", "noun"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "jest, buffoonery", "flags": ["archaic"]}]}
+{"key": ["immegliare", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to grow better", "flags": ["archaic", "verb:change"]}]}
+{"key": ["redolere", "verb"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "to give off fragrance", "flags": ["latinism", "verb:being"]}]}
+{"key": ["asciogliere", "adjective"], "model": "claude-opus-5-6", "senses": [{"gloss_en": "released, set free", "flags": ["archaic"]}]}

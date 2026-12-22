@@ -50,6 +50,19 @@ Read before writing scripts:
 
 ---
 
+## Model
+
+- The glossary is written by an **open model**. Commercial models put
+  restrictions on the use of their output, which does not go with CC0.
+- **Trial first**: several models each gloss the same sample of about 100 words,
+  and the model is chosen from the results.
+- Models are called only with approval, given the model, the number of calls,
+  and the purpose.
+- The tables now in `build/` were written by commercial models. They are for
+  reference and are not exported (see [DONE.md](DONE.md)).
+
+---
+
 ## Source hierarchy in `dante-la-el`
 
 Every generated gloss or name mapping should draw on the repository's verified
@@ -99,7 +112,7 @@ sources in priority order rather than ungrounded model memory:
 The build produces three deterministic, tab-separated files matching the exact
 `../dante-corpus/PLAN.md` Phase-1B contract:
 
-1. **`build/entities.tsv`** — **1,254 rows**, keyed by `(canonical, category)`
+1. **`build/entities.tsv`** — **1,253 rows**, keyed by `(canonical, category)`
    from `dante_corpus` `c.entities()` across all 100 cantos:
    - Columns: `canonical`, `category`, `en`, `ja`, `gloss`
    - Resolves surface homographs by `(canonical, category)` (e.g.
@@ -107,14 +120,14 @@ The build produces three deterministic, tab-separated files matching the exact
      28:74; `("Argo", "CREATURE")` in *Purg.* 29:95 vs.
      `("Argo (nave)", "OTHER")` in *Par.* 33:96; `("Beatrice", "PERSON")` vs.
      `("Beatrice di Provenza", "PERSON")`).
-2. **`build/lexicon.tsv`** — all **7,206 content `(lemma, pos)` pairs**
+2. **`build/lexicon.tsv`** — all **7,170 content `(lemma, pos)` pairs**
    (`noun` 3,514, `verb` 1,890, `adjective` 1,520, `adverb` 282) from
    `dante_corpus` `c.morph()`, decomposed by component via
    `dante_corpus.glossary.content_lemmas(row)` (so fused forms like
    `rispondere+mi` contribute `("rispondere", "verb")`, and content lemmas on
    `FOREIGN` tokens are included; unsplit rows would yield only 7,185):
    - Columns: `lemma`, `pos`, `sense_id`, `gloss_en`, `flags`
-   - `sense_id`: `1`, `2`, … (monosemous lemmas—including most of the 3,717
+   - `sense_id`: `1`, `2`, … (monosemous lemmas—including most of the 3,678
      hapax legomena—carry a single row `sense_id = 1`; genuinely distinct
      Dantean senses carry numbered rows, concise and non-overlapping).
    - `flags`: comma-separated closed tags (`archaic`, `latinism`, `poetic`,
@@ -170,11 +183,11 @@ The build produces three deterministic, tab-separated files matching the exact
 ### Step 1 — Edition-variant & inventory harvest (pure code, no LLM)
 
 - Write `glossary/scripts/harvest.py`:
-  - Enumerate all 1,254 `(canonical, category)` entity entries with their
+  - Enumerate all 1,253 `(canonical, category)` entity entries with their
     attested locations, surfaces, Temple Classics facing tercet prose, matching
     canto `## Notes` paragraphs (by cited line number), and candidate matches
     from `PROPER_NAMES.tsv` (EN/JA) + `tmp/italian_review/translations.tsv`.
-  - Enumerate all 7,206 content `(lemma, pos)` pairs and all `FOREIGN` token
+  - Enumerate all 7,170 content `(lemma, pos)` pairs and all `FOREIGN` token
     runs directly via `dante_corpus.glossary.Attested` / `content_lemmas()` so
     component decomposition matches `dante-corpus check` 1-to-1, together with
     occurrence counts, attested `(canticle, canto, line)` citations, aligned
@@ -184,7 +197,12 @@ The build produces three deterministic, tab-separated files matching the exact
     cantos where `dante-corpus` Italian differs in content words from Oelsner's
     printed Italian.
 
-### Step 2 — Entity glossary (`G1`: 1,254 `(canonical, category)` entries)
+### Step 1b — Trial of models
+
+- Draw about 100 words from the harvest and have each candidate model gloss
+  them from the same evidence, then choose the model (see [Model](#model)).
+
+### Step 2 — Entity glossary (`G1`: 1,253 `(canonical, category)` entries)
 
 - Write `glossary/scripts/build_entities.py`:
   - Deterministically join unambiguous `(canonical, category)` entries where
@@ -192,17 +210,17 @@ The build produces three deterministic, tab-separated files matching the exact
     `canto:line`.
   - Send residual / multi-candidate / periphrasis-only entities (e.g.
     `Agamennone`, `Porta del Purgatorio`, `Dèi pagani`) and one-line `gloss`
-    drafting through `llm7shi` in small batches, grounded in the harvested
+    drafting through `llm7shi` with the chosen model in small batches, grounded in the harvested
     Temple Classics tercets and canto notes.
   - Validate 100% key equality with `dante-corpus`, non-empty `en`/`ja`/`gloss`,
     no duplicate `(canonical, category)`, and review homograph pairs by hand.
 
-### Step 3 — Foreign spans & content-lemma lexicon (`G2`: 68 `FOREIGN` tokens + 7,206 lemmas)
+### Step 3 — Foreign spans & content-lemma lexicon (`G2`: 68 `FOREIGN` tokens + 7,170 lemmas)
 
 - **3a. `build/foreign.tsv`**: Extract the ~15–25 contiguous `FOREIGN` spans
   (68 tokens), pair each with Temple Classics + Serravalle renderings, verify
   language tag (`la`, `pro`, `he`/`x-art`), and check exact token coverage.
-- **3b. Monosemous & hapax lemmas (3,717 hapaxes + single-sense regulars)**:
+- **3b. Monosemous & hapax lemmas (3,678 hapaxes + single-sense regulars)**:
   Batch lemmas with their attested verse(s), Temple Classics English,
   `grammar/en/en-*` literal glosses, and `variants.tsv` warnings; emit
   `sense_id = 1`, `gloss_en`, and `flags` (`archaic`, `latinism`,

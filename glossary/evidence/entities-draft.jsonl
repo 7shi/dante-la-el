@@ -1252,3 +1252,9 @@
 {"key": ["Anna", "PERSON"], "model": "claude-opus-5-6", "en": "Saint Anne", "ja": "聖アンナ", "gloss": "mother of the Virgin Mary", "departure": ""}
 {"key": ["Sibilla", "PERSON"], "model": "claude-opus-5-6", "en": "Sibyl of Cumae", "ja": "シビュラ（クマエの）", "gloss": "prophetess who wrote her oracles on leaves that the wind scattered, guide of Aeneas in the underworld", "departure": ""}
 {"key": ["Argo (nave)", "OTHER"], "model": "claude-opus-5-6", "en": "Argo (ship)", "ja": "アルゴー船", "gloss": "ship of the Argonauts, held to be the first ship to sail the sea", "departure": ""}
+{"key": ["Venedico Caccianemico", "PERSON"], "model": "claude-opus-5-6", "en": "Venedico Caccianemico", "ja": "ヴェネディーコ・カッチャニーミコ", "gloss": "Thirteenth-century Bolognese Guelf leader, supporter of the Este family and brother of Ghisolabella", "departure": ""}
+{"key": ["Filippi (re di Francia)", "GROUP"], "model": "claude-opus-5-6", "en": "Philips of France", "ja": "フィリップ（フランス王）", "gloss": "Kings of France named Philip, descendants of Hugh Capet", "departure": ""}
+{"key": ["Bonifazio dei Fieschi", "PERSON"], "model": "claude-opus-5-6", "en": "Bonifazio dei Fieschi", "ja": "ボニファーチョ・デイ・フィエスキ", "gloss": "Probably the archbishop of Ravenna of that name, in office from 1274 to 1295, of the Fieschi family of Genoa", "departure": ""}
+{"key": ["Eliseo (fratello di Cacciaguida)", "PERSON"], "model": "claude-opus-5-6", "en": "Eliseo", "ja": "エリゼーオ", "gloss": "Brother of Cacciaguida and of Moronto", "departure": ""}
+{"key": ["Filippi (famiglia fiorentina)", "GROUP"], "model": "claude-opus-5-6", "en": "Filippi", "ja": "フィリッピ家", "gloss": "Old noble family of Florence", "departure": ""}
+{"key": ["Greci (famiglia fiorentina)", "GROUP"], "model": "claude-opus-5-6", "en": "Greci", "ja": "グレーチ家", "gloss": "Old noble family of Florence", "departure": ""}

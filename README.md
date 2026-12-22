@@ -86,7 +86,7 @@ converted, so that the whole *Comedy* in this translation can be read and used a
 
 ## Glossary
 
-[glossary/](glossary/) holds the glossary of the *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): the English and Japanese names and an identification of every person, place, and work, the senses of every content word, and the passages that are not in Italian, drawn from the editions and tables above. See [glossary/README.md](glossary/README.md).
+[glossary/](glossary/) holds a draft of the glossary of the *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): the English and Japanese names and an identification of every person, place, and work, the senses of every content word, and the passages that are not in Italian, drawn from the editions and tables above. See [glossary/README.md](glossary/README.md).
 
 ## Website
 

@@ -227,9 +227,10 @@ def import_draft(path, model: str, entities, names) -> None:
 
 
 def build() -> None:
-    """The draft with the corrections, in which an empty cell keeps the draft's."""
+    """The draft with the corrections, in which an empty cell keeps the draft's
+    and "-" clears its departure."""
     entries = {key: {c: record[c] for c in ("en", "ja", "gloss")} | {"departure": record["departure"]}
-               for key, record in llm.read_draft(DRAFT).items()}
+               for key, record in llm.read_draft(DRAFT).items() if key in attested().entities}
     corrected = {}
     if CORRECTIONS.exists():
         for row in read_tsv(CORRECTIONS):
@@ -239,6 +240,8 @@ def build() -> None:
             corrected[key] = row
             entries.setdefault(key, dict.fromkeys(("en", "ja", "gloss", "departure"), ""))
             entries[key] |= {c: row[c] for c in ("en", "ja", "gloss") if row[c]}
+            if row["departure"]:
+                entries[key]["departure"] = row["departure"].strip("-")
     for entry in entries.values():
         gloss = re.sub(r'"([^"]*)"', r"“\1”", entry["gloss"]).replace("’", "'")
         entry["gloss"] = gloss[0].upper() + gloss[1:]
