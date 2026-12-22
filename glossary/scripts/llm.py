@@ -79,7 +79,10 @@ def add_arguments(parser) -> None:
     parser.add_argument("-w", "--workers", type=int, default=1, help="calls at a time (default: 1)")
     parser.add_argument("-t", "--tries", type=int, default=3, help="answers per item (default: 3)")
     parser.add_argument("-n", "--limit", type=int, help="stop after this many batches")
-    parser.add_argument("-e", "--effort", default="low", help="reasoning effort (default: low)")
+    thinking = parser.add_mutually_exclusive_group()
+    thinking.add_argument("-e", "--effort", default="low", help="reasoning effort (default: low)")
+    thinking.add_argument("--no-think", action="store_true",
+                          help="turn the reasoning off, if the model and its server can do so")
 
 
 def add_selection(parser, drafting: bool) -> None:
@@ -127,7 +130,9 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
         try:
             if shown:
                 print(f"--- {len(keys)} entries, attempt {call['attempt']}", flush=True)
-            response = generate_with_schema(messages, schema, model=args.model, reasoning_effort=args.effort,
+            response = generate_with_schema(messages, schema, model=args.model,
+                                            include_thoughts=not args.no_think,
+                                            reasoning_effort=None if args.no_think else args.effort,
                                             show_params=False, **({} if shown else {"file": None}))
         finally:
             if shown:
@@ -136,6 +141,8 @@ def draft(batches: list[list[tuple]], prompt, schema, problems, path: Path, args
             call |= response.usage.to_dict()
             with lock:
                 USAGES.append(response.usage)
+            if args.no_think and call.get("reasoning_tokens"):
+                print(f"  {call['reasoning_tokens']} tokens of reasoning in spite of --no-think", file=sys.stderr)
             size = sum(map(len, messages))
             if response.usage.input_tokens and response.usage.input_tokens * 8 < size:
                 print(f"  only {response.usage.input_tokens} tokens read of a prompt of {size} characters: "

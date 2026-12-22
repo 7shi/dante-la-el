@@ -4,7 +4,8 @@ after another, and set the results side by side.
 
 - run: asks one model for the words and the entities. The answers and the record
   of the calls go to tmp/glossary-trial/<model>/, with every character of the
-  model name but letters, digits, `.`, `-` turned into `_`. A run that was
+  model name but letters, digits, `.`, `-` turned into `_`; with --no-think to
+  <model>_no-think/, to be compared as a model of its own. A run that was
   interrupted or has entries left goes on when it is started again
 - status: what every model has answered so far
 - compare: writes compare.md, every entry with the answers of all models under
@@ -34,12 +35,14 @@ def directory(model: str) -> Path:
 
 
 def run(args) -> None:
-    out = directory(args.model)
+    out, label = directory(args.model), args.model
+    if args.no_think:
+        out, label = out.with_name(out.name + "_no-think"), label + " --no-think"
     out.mkdir(parents=True, exist_ok=True)
     name = out / "model.txt"
-    if name.exists() and name.read_text().strip() != args.model:
+    if name.exists() and name.read_text().strip() != label:
         sys.exit(f"{out} holds the answers of {name.read_text().strip()}")
-    name.write_text(args.model + "\n")
+    name.write_text(label + "\n")
     print(f"output: {out}")
 
     words = build_lexicon.load()

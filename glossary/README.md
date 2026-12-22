@@ -52,6 +52,7 @@ uv run python scripts/trial.py compare         # set the answers side by side
 `compare` writes `compare.md`, where the models are only letters, and `key.tsv` with their names. `--draft` adds the old draft for reference.
 
 - `-w` is the number of calls at a time (default: 1). Raise it for a model behind an API. The stream of the answer is shown as it arrives; of several calls, only one at a time is shown.
+- `--no-think` turns the reasoning off, if the model and its server can do so; a warning tells when there was some all the same. The output goes to a directory of its own, with `_no-think` at the end, so a model can be compared with and without reasoning.
 - `--sizes` (words, frequent and rare) and `--size` (entities) make the batches smaller for a small context window.
 - `scripts/sample.py` draws the sample again. Do not do so between the models.
 
