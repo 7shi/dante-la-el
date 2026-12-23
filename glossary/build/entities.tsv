@@ -34,12 +34,14 @@ Alcmeone	PERSON	Alcmaeon	Son of Amphiaraus and Eriphyle, who killed his mother E
 Alessandria	PLACE	Alessandria	City in Piedmont, founded in 1168 by the Lombard League
 Alessandro Magno	PERSON	Alexander the Great	King of Macedon 336–323 BC, conqueror of Persia and founder of an empire across Asia
 Alessandro da Romena	PERSON	Alessandro da Romena	Count of Romena and brother of Guido II da Romena
+Alessio Interminei	PERSON	Alessio Interminei	Lucchese nobleman of the Interminelli family, damned for flattery
 Aletto	CREATURE	Alecto	One of the three Furies, classical Greek mythological avenging spirits of the underworld
 Alfonso III d'Aragona	PERSON	Alfonso III of Aragon	King of Aragon 1285–1291, eldest son of Peter III
 Alichino	CREATURE	Alichino	One of the ten demons who torment the fraudsters in the boiling pitch of Inferno 21-22
 Alighiero	PERSON	Alighiero Alighieri	Florentine ancestor of Dante and supposed source of the Alighieri surname
 Alpi	PLACE	Alps	Mountain system forming the northern boundary of Italy
 Alì	PERSON	Ali	Fourth caliph, 656–661, son-in-law of Mahomet, assassinated in 661
+Amiclate	PERSON	Amyclas	Fisherman in Lucan, secure in his poverty when roused by Caesar
 Amor che ne la mente mi ragiona	WORK	Amor che ne la mente mi ragiona	Lyric poem by Dante, quoted by Casella in Purgatory in the poem's fiction
 Amore	DEITY	Love	Personified Love as a divine force that moves human beings, invoked as a deity in the poem
 Anagni	PLACE	Anagni	Town in Lazio, Italy, birthplace of Pope Boniface VIII
@@ -54,16 +56,20 @@ Angeli	GROUP	Angels	Lowest order of angels in the Christian celestial hierarchy
 Angeli neutrali	GROUP	Neutral angels	Angels who neither rebelled nor remained faithful to God, in the poem's fiction
 Angelo	CREATURE	Angel	Divine spirit in the poem's fiction that guides the pilgrims upward in Purgatory without being asked
 Angelo dell'umiltà	CREATURE	Angel of Humility	Angel who guides Dante up the mountain of Purgatory
+Angelo della misericordia	CREATURE	Angel of Mercy	Angel who opens the gate to the third circle of Purgatory
+Angelo nocchiero	CREATURE	Angel pilot	Angel who pilots the boat carrying souls to Purgatory
 Angelo portiere	CREATURE	Gatekeeper Angel	Angel who guards the gates and terraces of Purgatory and admits souls to ascend
 Angiolello	PERSON	Angiolello	Angiolello da Carignano, leading citizen of Fano, treacherously drowned in 1314
 Anna	PERSON	Anna	Mother of the Virgin Mary and grandmother of Jesus in Christian tradition
 Annibale	PERSON	Hannibal	Carthaginian general, invaded Italy in 218 BC and was defeated at Zama in 202 BC
 Anselmo	PERSON	Anselm	Anselm of Canterbury, archbishop of Canterbury 1093–1109, theologian 1033–1109
+Anselmuccio	PERSON	Anselmuccio	Young descendant of Count Ugolino della Gherardesca, imprisoned with him in Pisa
 Antandro	PLACE	Antandros	Ancient city in Mysia on the Aegean coast of northwestern Asia Minor
 Antenora	PLACE	Antenora	Ring of the Inferno for traitors against their country, named for Antenor of Troy
 Antenori (Padovani)	GROUP	Antenori	The Padovans, inhabitants of Padua, named from its reputed founder Antenor
 Anteo	CREATURE	Antæus	Giant of Libya, son of Poseidon and Gaia, invulnerable while touching the earth
 Antico Testamento	WORK	Old Testament	First part of the Christian Bible, comprising the Hebrew Scriptures
+Antifonte	PERSON	Antiphon	Greek tragic poet
 Antigone	PERSON	Antigone	Daughter of Oedipus and Jocasta and sister of Ismene, Eteocles and Polynices in Greek myth
 Antipurgatorio	PLACE	Antipurgatorio	Lowest terrace of Purgatory, where souls wait before ascending to the terraces
 Apollo	DEITY	Apollo	Greek god of the sun, prophecy, poetry and music, son of Zeus and Leto
@@ -131,6 +137,7 @@ Bacchiglione	PLACE	Bacchiglione	River in the Veneto flowing into the Adriatic ne
 Bacco	DEITY	Bacchus	Roman god of wine, theatre and ecstatic religious rites
 Bagnacavallo	PLACE	Bagnacavallo	Town in Romagna, in present-day Emilia-Romagna
 Bagnoregio	PLACE	Bagnoregio	Town in Lazio, Italy, birthplace of Bonaventure, Franciscan theologian and minister general 1256–1274
+Barbagia	PLACE	Barbagia	Mountainous district in Sardinia
 Barbari	GROUP	Barbarians	Peoples of the far north, from the region daily covered by the Great Bear constellation
 Barbariccia	CREATURE	Barbariccia	Leader of the ten demons who torment the fraudsters in the boiling pitch of Inferno 21-22
 Bari	PLACE	Bari	City and port on the Adriatic coast of Apulia, southeastern Italy
@@ -144,15 +151,19 @@ Beatrice	PERSON	Beatrice Portinari	Dante's beloved, 1266–1290, who guides him 
 Beatrice di Provenza	PERSON	Beatrice of Provence	Countess of Provence, first wife of Charles I of Anjou, died 1266
 Beccheria	GROUP	Beccheria family	Pavian family to which Tesauro de' Beccheria belonged
 Beda	PERSON	Bede the Venerable	English monk of Jarrow and historian, author of the Ecclesiastical History, 673-735
+Belacqua	PERSON	Belacqua	Florentine nobleman among the indolent in Purgatory
 Belisario	PERSON	Belisarius	Byzantine general, c. 505–565, who reconquered much of the western Roman Empire for Justinian
+Bellincion Berti	PERSON	Bellincion Berti	Florentine knight, father of Gualdrada
 Belo	PERSON	Belus	King of Tyre in Greek and Roman myth, father of Dido and Pygmalion
 Benevento	PLACE	Benevento	City in Campania, southern Italy
 Bergamaschi	GROUP	Bergamese	Inhabitants of Bergamo, city in Lombardy, northern Italy
+Bernardin di Fosco	PERSON	Bernardin di Fosco	Son of a field labourer, distinguished in the siege of Faenza against Frederick II in 1240
 Bernardo di Quintavalle	PERSON	Bernard of Quintavalle	Nobleman of Assisi converted by Saint Francis and an early follower of the Franciscans, died 1248
 Berta	PERSON	Bertha	A woman's name used by Dante as a generic example of an ordinary person
 Bertinoro	PLACE	Bertinoro	Town in Romagna, in present-day Emilia-Romagna
 Bertran de Born	PERSON	Bertran de Born	Provençal troubadour and lord of Hautefort, about 1140-1215
 Bilancia	ASTRONOMY	Libra	Seventh sign of the zodiac, following Virgo and preceding Scorpio in Ptolemaic astronomy
+Bindi	GROUP	Bindos	Men of Florence bearing the name Bindo
 Bisenzio	PLACE	Bisenzio	River in Tuscany rising near Vernia and flowing into the Arno near Florence
 Bocca	PERSON	Bocca degli Abati	Florentine Ghibelline who cut off a Florentine standard-bearer's hand at Montaperti in 1260
 Boemia	PLACE	Bohemia	Kingdom in Central Europe, centred on Prague
@@ -167,6 +178,7 @@ Bonturo	PERSON	Bonturo Dati	Lucchese politician, leader of the popular party, no
 Borea	DEITY	Boreas	Greek god of the cold north wind
 Borgo Santi Apostoli	PLACE	Borgo Santi Apostoli	Quarter of Florence near the church of the Holy Apostles
 Bostichi	GROUP	Bostichi	Florentine noble family, among the ancient houses enumerated in the poem
+Botteniga (Cagnano)	PLACE	Cagnano	Stream in the Veneto region of northeastern Italy, joining the Sile near Treviso
 Brabante	PLACE	Brabant	Duchy in the Low Countries, in present-day Belgium and the Netherlands
 Branca Doria	PERSON	Branca Doria	Genoese nobleman who murdered his father-in-law Michel Zanche at a banquet he had invited him to
 Brenno	PERSON	Brennus	Gallic king who led the invasion that sacked Rome in 390 BC
@@ -186,8 +198,10 @@ Buondelmonti	GROUP	Buondelmonti	Prominent Florentine noble family, leaders of th
 Buoso	PERSON	Buoso	Probably Buoso degli Abati, Florentine, one of the spirits in the seventh ditch of Hell
 Buoso Donati	PERSON	Buoso Donati	Florentine nobleman whose death Gianni Schicchi exploited by impersonating him to forge a will
 Caccia d'Ascian	PERSON	Caccia of Asciano	Sienese member of the Spendthrift Brigade who squandered his vineyard and great wood
+Cacciaguida	PERSON	Cacciaguida	Dante's great-great-grandfather, a Florentine knight who died on crusade in the Holy Land
 Caco	CREATURE	Cacus	Mythical fire-breathing giant who stole Hercules' cattle and was killed by Hercules on Mount Aventine
 Cadice	PLACE	Cadiz	Port city in southwestern Spain on the Atlantic coast
+Cadmo	PERSON	Cadmus	Mythical Phoenician prince and founder of Thebes, transformed into a serpent
 Cagnazzo	CREATURE	Cagnazzo	One of the ten demons who torment the fraudsters in the boiling pitch of Inferno 21-22
 Cahors	PLACE	Cahors	City in southwestern France on the Lot, notorious in the Middle Ages for its money-lenders
 Caifa	PERSON	Caiaphas	Jewish high priest in Jerusalem under Pontius Pilate, who urged Jesus's death
@@ -245,6 +259,7 @@ Catalogna	PLACE	Catalonia	Region in north-eastern Iberia, now an autonomous comm
 Catellini	GROUP	Catellini	Prominent Florentine patrician family, among the ancient houses of the city
 Catona	PLACE	Catona	Town in Calabria, now a district of Reggio Calabria
 Catone	PERSON	Cato of Utica	Roman statesman (95–46 BCE), husband of Marcia and guardian of Purgatory
+Cattolica	PLACE	Cattolica	Seaport on the Adriatic between Fano and Rimini
 Cattolici	GROUP	Catholics	Adherents of the Roman Catholic Church
 Cecilio	PERSON	Caecilius	Roman comic poet, died 168 BC, author of plays in the Menander tradition in Latin
 Cecina	PLACE	Cecina	River in coastal Tuscany flowing into the Tyrrhenian Sea near Cecina
@@ -272,6 +287,7 @@ Cianghella	PERSON	Cianghella	Florentine woman of the Tosa family, proverbially q
 Cicerone	PERSON	Cicero	Roman orator, statesman and philosopher, 106–43 BC
 Cimabue	PERSON	Cimabue	Florentine painter, c. 1240–c. 1302, predecessor of Giotto
 Cincinnato	PERSON	Cincinnatus	Roman farmer-statesman appointed dictator in 458 BC
+Ciotto	PERSON	Charles II of Anjou	King of Naples 1285–1309 and titular king of Jerusalem, called Charles the Lame
 Cipro	PLACE	Cyprus	Large island in the eastern Mediterranean, south of Asia Minor
 Circe	PERSON	Circe	Sorceress of the Odyssey who detained Ulysses and turned his men into beasts
 Ciriatto	CREATURE	Ciriatto	Tusked demon, one of the ten tormenting the fraudsters in the boiling pitch of Inferno 21-22
@@ -282,6 +298,7 @@ Classe (Ravenna)	PLACE	Chiassi (Ravenna)	Harbour and naval station near Ravenna 
 Claudio Tolomeo	PERSON	Claudius Ptolemy	Egyptian astronomer, geographer and mathematician, 2nd century AD
 Clemente IV	PERSON	Clement IV	Pope 1265–1268, French cardinal Guy Foulques
 Clemente V	PERSON	Pope Clement V	Pope 1305–1314, born Bertrand de Got; moved the papal residence to Avignon
+Clemenza	PERSON	Clemence	Daughter of the Emperor Rudolph and wife of Charles Martel
 Cleopatra	PERSON	Cleopatra	Queen of Egypt 51–30 BC, mistress successively of Julius Caesar and Mark Antony
 Cleto	PERSON	Pope Cletus	Early bishop of Rome, traditionally regarded as a pope and martyr
 Climenè	PERSON	Clymene	Mother of Phaeton by Helios in Greek myth
@@ -297,10 +314,12 @@ Commedia	WORK	The Divine Comedy	Dante Alighieri's poem in three parts, Inferno, 
 Conti Guidi	GROUP	Conti Guidi	Noble counts of the Guidi family, rulers of lordships in Romagna and northern Tuscany
 Cornelia	PERSON	Cornelia	Daughter of Scipio Africanus the Elder and wife of Tiberius Sempronius Gracchus, mother of the Gracchi
 Corneto (Tarquinia)	PLACE	Corneto (Tarquinia)	Town in Lazio, Italy, ancient Tarquinii and called Corneto until 1922
+Coro (vento)	DEITY	Caurus	Roman personification of the northwest wind
 Corpus iuris civilis	WORK	Corpus iuris civilis	Body of Roman law compiled under Justinian, including the Code, Digest, Institutes and Novels
 Corradino di Svevia	PERSON	Conradin of Swabia	Last Hohenstaufen king of Sicily and Jerusalem (1252–1268), executed at Naples
 Corrado III	PERSON	Conrad III	King of Germany 1138–1152, died 1152
 Corsi	GROUP	Corsicans	Inhabitants of Corsica, the island in the western Mediterranean
+Corso Donati	PERSON	Corso Donati	Florentine Black leader, Podestà of Bologna in 1283 and 1288 and of Pistoia in 1289
 Cosenza	PLACE	Cosenza	City in Calabria, southern Italy
 Costantino	PERSON	Constantine	Roman emperor 306–337, first emperor to favour Christianity
 Costanza d'Altavilla	PERSON	Constance of Hauteville	Queen of Sicily 1194–1198, daughter of Roger II, wife of Henry VI, mother of Frederick II
@@ -331,12 +350,14 @@ Deidamia	PERSON	Deidamia	Princess of Scyros, daughter of King Lycomedes, mother 
 Deifile	PERSON	Deiphyle	Daughter of Adrastus, king of Argos, and mother of Diomed in Greek myth
 Delectasti (Salmo 91)	WORK	Delectasti (Psalm 91)	Psalm beginning “Delectasti me, Domine” in the Vulgate numbering, Psalm 92 in modern numbering
 Delfi	PLACE	Delphi	Ancient Greek sanctuary of Apollo in central Greece, site of the Delphic oracle
+Della Pressa	GROUP	Della Pressa	Old noble Florentine family named by Cacciaguida among Florence's distinguished houses
 Della Sannella	GROUP	Sannella family	Florentine noble family associated with the house called della Sannella
 Delo	PLACE	Delos	Greek island in the Aegean, birthplace of Apollo and Artemis in myth
 Democrito	PERSON	Democritus	Greek philosopher of Abdera, proponent of atomism, c. 460–c. 370 BC
 Demofoonte	PERSON	Demophoon	Son of Theseus and Phaedra in Greek myth, king of Athens
 Demoni	GROUP	Demons	Fallen angels expelled from heaven, in the poem's fiction
 Diana	DEITY	Diana	Roman goddess of the hunt and the moon, daughter of Latona and Jupiter
+Diana (fiume sotterraneo)	PLACE	Diana	Legendary stream supposed to flow beneath Siena and sought by its citizens
 Didone	PERSON	Dido	Queen and founder of Carthage, who killed herself after Aeneas abandoned her
 Dio	DEITY	God	The Christian God, creator and supreme ruler of the universe
 Dio Padre	DEITY	God the Father	First person of the Trinity in Christian theology
@@ -353,6 +374,7 @@ Dominazioni	DEITY	Dominations	Fourth order of angels in the traditional ninefold
 Domiziano	PERSON	Domitian	Roman emperor 81–96, son of Vespasian
 Don (Tanai)	PLACE	Don (Tanai)	Major river of eastern Europe flowing south to the Sea of Azov, called Tanais in antiquity
 Donato	PERSON	Donatus	Donatus, fourth-century grammarian, author of the widely used Ars minor and Ars maior
+Donne ch'avete intelletto d'amore	WORK	Donne ch'avete intelletto d'amore	Canzone opening Dante's Vita Nuova, addressed to ladies who understand love
 Douai	PLACE	Douai	Town in northern France in the historic region of Flanders
 Draghignazzo	CREATURE	Draghignazzo	One of the ten demons who torment the fraudsters in the boiling pitch of Inferno 21-22
 Duera	GROUP	Da Duera family	Cremonese noble family to which Buoso da Duera belonged
@@ -375,6 +397,7 @@ Eliodoro	PERSON	Heliodorus	Treasurer of King Seleucus IV who attempted to seize 
 Eliseo	PERSON	Elisha	Hebrew prophet and successor of Elijah, whose attackers were killed by bears
 Eliseo (fratello di Cacciaguida)	PERSON	Eliseo (brother of Cacciaguida)	Brother of Cacciaguida, traditionally connected with the noble Florentine Elisei family
 Ellesponto	PLACE	Hellespont	Strait between Europe and Asia Minor, now the Dardanelles, separating Thrace from Asia
+Elsa	PLACE	Elsa	Tuscan stream near Colle di Val d'Elsa, said in the poem to turn objects to stone
 Ema	PLACE	River Ema	Stream in Florence in which Buondelmonte's body was thrown after his murder
 Emisfero boreale	PLACE	Northern Hemisphere	Northern half of the Earth above the equator
 Empedocle	PERSON	Empedocles	Greek pre-Socratic philosopher and poet of Acragas, c. 490–c. 430 BC
@@ -383,6 +406,7 @@ Enea	PERSON	Aeneas	Trojan hero, son of Anchises, who fled Troy and founded Lavin
 Eneide	WORK	Aeneid	Epic poem in twelve books by Virgil, narrating Aeneas and the founding of Rome
 Enrico I di Navarra	PERSON	Henry I of Navarre	King of Navarre (1270–1274) and count of Champagne, father of Joan I of Navarre
 Enrico VI	PERSON	Henry VI	Holy Roman emperor and king of Sicily, 1191–1197, son of Frederick Barbarossa
+Enrico VII	PERSON	Henry VII	King of Germany 1308–1313 and Holy Roman Emperor 1312–1313, of the house of Luxembourg
 Enrico di Susa (Ostiense)	PERSON	Henry of Susa	Theologian and cardinal bishop of Ostia from 1261, died 1271
 Enrico il Giovane	PERSON	Henry the Young King	Son of Henry II of England, crowned in his father's lifetime, died 1183
 Eolo	DEITY	Aeolus	King of the winds in Greek myth, keeper of the winds in the Odyssey and Aeneid
@@ -413,6 +437,7 @@ Euripide	PERSON	Euripides	Greek tragic poet (about 480–406 BC)
 Euripilo	PERSON	Eurypylus	Mythological Greek augur and seer consulted with Calchas before the Trojan War
 Euro	DEITY	Eurus	God or personification of the east to south-east wind
 Europa	PLACE	Europe	Continent in the northern hemisphere, west of Asia and north of the Mediterranean Sea
+Europa (figlia di Agenore)	PERSON	Europa	Phoenician princess whom Zeus in bull form carried from Phoenicia to Crete
 Eva	PERSON	Eve	First woman in Genesis, created from Adam's rib, mother of Cain and Abel
 Ezechia	PERSON	Hezekiah	King of Judah, reigned about 715–687 BC, remembered in the Hebrew Bible for religious reforms
 Ezechiele	PERSON	Ezekiel	Hebrew prophet, author of the Book of Ezekiel, exiled in Babylon in the sixth century BCE
@@ -447,6 +472,7 @@ Figline Valdarno	PLACE	Figline Valdarno	Town in Tuscany on the Arno
 Filippeschi	GROUP	Filippeschi	Family of Orvieto in feud with the Monaldi, cited as an example of Italian civic strife
 Filippi (famiglia fiorentina)	GROUP	Filippi (Florentine family)	Noble house of Florence, including members who held civic and political offices
 Filippi (re di Francia)	GROUP	Philips	Kings of France named Philip, from Philip I to Philip IV, 1060–1314
+Filippo Argenti	PERSON	Filippo Argenti	Florentine of the Cavicciuli branch of the Adimari, damned in the circle of wrath
 Filippo IV di Francia	PERSON	Philip IV of France	King of France 1285–1314, son of Philip III, called the Fair
 Fiorentini	GROUP	Florentines	Inhabitants of Florence, the Tuscan city on the Arno
 Firenze	PLACE	Florence	Tuscan city on the Arno, Dante's native city
@@ -463,6 +489,7 @@ Forese	PERSON	Forese	Florentine friend of Dante, brother of Piccarda Donati, who
 Forlì	PLACE	Forlì	City in Romagna, north-east Italy
 Fortuna	DEITY	Fortune	Goddess who distributes earthly goods and honours, turning them away by her wheel
 Fossa quinta	PLACE	Fifth ditch	Fifth circular ditch of the Malebolge in the eighth circle of Hell, for barrators
+Fotin	PERSON	Photinus	Deacon of Thessalonica who promoted the Acacian heresy at the court of Emperor Anastasius I
 Fra Dolcino	PERSON	Fra Dolcino	Leader of the Apostolic Brothers, executed at Vercelli in 1307
 Francesca da Rimini	PERSON	Francesca da Rimini	Daughter of Guido da Polenta of Ravenna, murdered about 1285 by her husband Gianciotto Malatesta
 Francescani	GROUP	Franciscans	Members of the mendicant religious order founded by Saint Francis of Assisi in 1209
@@ -480,6 +507,7 @@ Gaddo	PERSON	Gaddo	Son of Ugolino della Gherardesca, imprisoned and starved with
 Gaeta	PLACE	Gaeta	Town in southern Italy on the Tyrrhenian coast, north of Naples
 Gaia	PERSON	Gaia	Daughter of Gherardo da Cammino, captain-general of Treviso, who died in 1311
 Galeotto	PERSON	Galeotto	Arthurian character who procured the meeting of Lancelot and Guinevere, used as a term for a pander
+Galigai	GROUP	Galigai	Florentine noble family whose swords had gilt hilt and pommel
 Galizia	PLACE	Galicia	Historic region and autonomous community in northwestern Spain, on the Atlantic coast
 Galli	GROUP	Galli	Florentine family, one of the old families of Florence in the Paradiso's catalogue of Florentine houses
 Gallura	PLACE	Gallura	Judicial district in north-eastern Sardinia, under Pisan rule in the late thirteenth century
@@ -511,10 +539,12 @@ Ghisolabella	PERSON	Ghisolabella	Sister of Venedico de' Caccianemici of Bologna,
 Giacobbe	PERSON	Jacob	Patriarch of the Hebrew Bible, son of Isaac, father of the twelve tribes of Israel, also called Israel
 Giacomo II d'Aragona	PERSON	James II of Aragon	King of Sicily 1285–1296 and king of Aragon 1291–1327, son of Peter III
 Giacomo da Lentini	PERSON	Jacopo da Lentini	Sicilian poet and notary at the court of Frederick II
+Gianni Buiamonte	PERSON	Gianni Buiamonte	Florentine usurer of the Bicci family punished in Dante's Hell
 Gianni Schicchi	PERSON	Gianni Schicchi	Florentine who impersonated the dead Buoso Donati to dictate a false will in his own favour
 Gianni de' Soldanier	PERSON	Gianni de' Soldanier	Florentine Ghibelline who became leader of the Guelf commons after the defeat of Manfred at Benevento in 1266
 Giano	DEITY	Janus	Roman god of beginnings, transitions, and doorways, depicted with two faces
 Giasone	PERSON	Jason	Greek mythological hero who led the Argonauts to Colchis in search of the Golden Fleece
+Giasone (sommo sacerdote)	PERSON	Jason (high priest)	Jewish high priest who bribed Antiochus IV Epiphanes to obtain his office
 Gigante	CREATURE	Giant	Giant lover of the harlot in Purgatory, who scourges her when she turns her eye toward Dante
 Giganti	GROUP	Giants	Race of earth-born giants who warred against the Olympian gods in Greek myth
 Ginevra	PERSON	Guinevere	Queen consort of King Arthur in medieval romance
@@ -526,12 +556,14 @@ Giovacchino	PERSON	Joachim	Joachim of Fiore, Calabrian abbot c. 1130–1202, aut
 Giovanna (moglie di Bonconte)	PERSON	Giovanna	Wife of Buonconte of Montefeltro
 Giovanna Visconti	PERSON	Giovanna Visconti	Daughter of Nino Visconti and Beatrice of Este
 Giovanna d'Aza	PERSON	Joanna of Aza	Mother of Saint Dominic of Caleruega
+Giovanni	PERSON	John	The Baptist or the Evangelist, whichever one chooses
 Giovanni Evangelista	PERSON	John the Evangelist	Apostle and traditional author of the Gospel of John, identified with John son of Zebedee
 Giove	ASTRONOMY	Jupiter	Sixth Ptolemaic heaven and planet, between Mars and Saturn, temperate in heat and cold
 Giove	DEITY	Jove	Supreme Roman god and king of the gods, identified with the Greek god Zeus
 Giovenale	PERSON	Juvenal	Roman satirist, author of sixteen Satires
 Giuda Iscariota	PERSON	Judas Iscariot	Apostle who betrayed Jesus to the authorities for thirty pieces of silver
 Giuda Maccabeo	PERSON	Judas Maccabee	Jewish leader of the Maccabean revolt against Antiochus IV
+Giudecca	PLACE	Judecca	The frozen lake of Cocytus in the lowest circle of the Inferno
 Giudei	GROUP	Jews	The Jewish people, followers of Judaism, as a religious and ethnic group in the ancient and medieval world
 Giudi	GROUP	Giudi	Florentine family, described as already good citizens in the Paradiso's catalogue
 Giuditta	PERSON	Judith	Biblical heroine who, according to the Book of Judith, beheaded the Assyrian general Holofernes
@@ -556,7 +588,9 @@ Greci (famiglia fiorentina)	GROUP	Greci (Florentine family)	Ancient noble house 
 Grecia	PLACE	Greece	Country in south-eastern Europe, homeland of the Greeks in the Trojan War
 Gregorio	PERSON	Gregory I	Pope 590–604, who interceded for Trajan in the poem's legend
 Grifone	CREATURE	Griffin	Mythical creature with the head and forequarters of an eagle and the body of a lion, guardian of the chariot in the Earthly Paradise
+Gualandi	GROUP	Gualandi	Noble family of Pisa
 Gualdo Tadino	PLACE	Gualdo Tadino	Town in Umbria east of Perugia
+Gualdrada	PERSON	Gualdrada	Florentine noblewoman, daughter of Bellincione Berti and wife of Guido Guerra IV
 Gualterotti	GROUP	Gualterotti	Florentine family, neighbours of the Buondelmonti
 Guascogna	PLACE	Gascony	Former province in southwestern France, on the Atlantic coast
 Guasconi	GROUP	Gascons	People of Gascony in southwestern France
@@ -564,20 +598,27 @@ Gubbio	PLACE	Gubbio	Town in Umbria, birthplace of the illuminator Oderisi
 Guelfi	GROUP	Guelfs	Italian supporters of the papacy against the Holy Roman Emperor, opponents of the Ghibellines
 Guelfi Bianchi	GROUP	White Guelfs	Florentine Guelf faction known as the Whites, opposed to the Black Guelfs
 Guelfi Neri	GROUP	Black Guelfs	Faction of the Guelf party in Florence, supporters of the Blacks in the Guelf civil conflict
+Guglielmo II di Sicilia	PERSON	William II of Sicily	King of Sicily 1166–1189, called William the Good
 Guglielmo VII di Monferrato	PERSON	William VII of Montferrat	Marquis of Montferrat 1254–1292, captured and imprisoned by Alessandria
 Guglielmo d'Orange	PERSON	William of Orange	Hero of the French Charlemagne romances, distinct from the later Dutch prince
 Guido Bonatti	PERSON	Guido Bonatti	Astrologer from Forlì, author of works on astrology, active around 1270
 Guido Cavalcanti	PERSON	Guido Cavalcanti	Italian lyric poet, c. 1258–1300, contemporary of Dante
 Guido Guerra	PERSON	Guido Guerra	Guelph lord of the Casentino, died 1272
+Guido Guerra il Vecchio	PERSON	Guido Guerra the Elder	Count descended from the Ravignani
 Guido Guinizzelli	PERSON	Guido Guinizelli	Bolognese lyric poet, c. 1230–c. 1276, founder of the stil novo
 Guido II da Romena	PERSON	Guido II da Romena	Count of Romena who employed Master Adam to counterfeit Florentine florins
+Guido da Castel	PERSON	Guido da Castel	Lombard gentleman famed for his bounty and hospitality
+Guido da Polenta	PERSON	Guido da Polenta	Lord of Ravenna and Cervia, of the Polenta family
 Guido da Prata	PERSON	Guido da Prata	Ghibelline lord of Prata in Romagna
 Guido del Cassero	PERSON	Guido del Cassero	Leading citizen of Fano, treacherously drowned by Malatestino of Rimini in 1314
+Guido del Duca	PERSON	Guido del Duca	Noble of Bertinoro and poet, whose shade Dante meets in Purgatory
 Guido di Carpigna	PERSON	Guido di Carpigna	Nobleman of Carpegna in the Montefeltro district, renowned for his liberality
 Guiglielmo Aldobrandesco	PERSON	Guglielmo Aldobrandeschi	Father of Omberto, a Tuscan lord of the Aldobrandeschi family
 Guiglielmo Borsiere	PERSON	Guglielmo Borsiere	Probably a Florentine purse-maker who exchanged his trade for social pleasure
 Guittone	PERSON	Guittone d'Arezzo	Italian lyric poet of Arezzo, c. 1235–1294, leader of the philosophical school of Tuscan poetry before the dolce stil novo
 Hautefort	PLACE	Hautefort	Castle and lordship in Périgord, France, held by Bertran de Born
+Iacopo Rusticucci	PERSON	Jacopo Rusticucci	Florentine of lowly origin with a savage-tempered wife
+Iacopo da Santo Andrea	PERSON	Jacopo da Santo Andrea	Paduan notorious for wasting his own and other people's substance, put to death in 1239
 Iarba	PERSON	Iarbas	King of Libya in Virgil's Aeneid, a suitor of Dido rejected by her
 Icaro	PERSON	Icarus	Son of Daedalus who fell into the sea when the sun melted the wax of his wings
 Iefte	PERSON	Jephthah	Israelite judge who vowed to sacrifice the first person to meet him on his return
@@ -616,8 +657,10 @@ Lago di Bolsena	PLACE	Lake Bolsena	Volcanic lake in Lazio, Italy, north of Viter
 Lago di Garda (Benaco)	PLACE	Lake Garda	Large lake in northern Italy at the foot of the Alps
 Lamone	PLACE	Lamone	River in Romagna flowing through Faenza into the Adriatic Sea
 Lancillotto	PERSON	Lancelot	Knight of the Round Table in Arthurian romance, lover of Queen Guinevere
+Lanfranchi	GROUP	Lanfranchi	Noble family of Pisa
 Langia	PLACE	Langia	Fountain shown by Hypsipyle to the Argive heroes before their expedition against Thebes
 Lano	PERSON	Lano	Sienese spendthrift who sought death at Pieve del Toppo in 1288
+Lapi	GROUP	Lapos	Men of Florence bearing the name Lapo
 Lapo Salterello	PERSON	Lapo Salterello	Florentine Guelph exile who opposed imperial power
 Laterano	PLACE	Lateran	Palatial complex in Rome, papal residence in Dante's time
 Latini	GROUP	Latins	People of Italy, Dante's fellow countrymen speaking Romance languages
@@ -637,8 +680,10 @@ Lia	PERSON	Leah	Daughter of Laban and first wife of Jacob in the Hebrew Bible, m
 Libano	PLACE	Lebanon	Mountain range in present-day Lebanon, east of the Mediterranean Sea
 Libia	PLACE	Libya	Ancient North African region west of Egypt, in present-day Libya and neighbouring territories
 Libicocco	CREATURE	Libicocco	One of the ten demons who torment the fraudsters in the boiling pitch of Inferno 21-22
+Licurgo	PERSON	Lycurgus	King who had entrusted his son, Archemorus, to Hypsipyle
 Lilla	PLACE	Lille	City in northern France, capital of French Flanders
 Limbo	PLACE	Limbo	First circle of Hell, abode of virtuous unbaptised souls in the poem's fiction
+Limosino	PLACE	Limousin	Historical province of west-central France, whose capital is Limoges
 Lino	PERSON	Linus	Mythical Greek singer and poet, said to be a son of Apollo
 Liri (Verde)	PLACE	Liri (Verde)	River in Lazio and Campania, called Verde in its lower course before joining the Garigliano
 Lizio	PERSON	Lizio	Guelf nobleman of Bertinoro, follower of Rinieri da Calboli, died between 1279 and 1300
@@ -661,6 +706,7 @@ Luni	PLACE	Luni	Ancient Roman city in Tuscany on the Macra river, later destroye
 Lupa	CREATURE	She-wolf	The she-wolf, one of the three beasts that drive Dante back toward Hell in the Dark Wood
 Lérida (Ilerda)	PLACE	Ilerda (Lérida)	Ancient city in Catalonia, modern Lleida, besieged by Julius Caesar in 49 BC
 Maccabei	GROUP	Maccabees	Jewish family of rebels against Seleucid rule in the 2nd century BCE, subject of the Books of Maccabees
+Maccario	PERSON	Macarius	Probably Macarius the Egyptian, fourth-century hermit monk and saint
 Madian	PLACE	Midian	Biblical region east of the Jordan, inhabited by the Midianites
 Madonna Povertà	DEITY	Lady Poverty	Personification of Poverty espoused by Saint Francis of Assisi
 Maestro Adamo	PERSON	Master Adam	Master Adam of Brescia, counterfeiter of Florentine florins, burnt for the offence in 1281
@@ -689,6 +735,7 @@ Marco	PERSON	Mark	A Lombard soul in Purgatory who speaks on the ordering of soci
 Marco Giunio Bruto	PERSON	Brutus	Roman senator and conspirator who assassinated Julius Caesar in 44 BC, died 42 BC
 Mardoceo	PERSON	Mordecai	Persian Jew, cousin and guardian of Esther, who exposed Haman's plot against the Jews in the Bible
 Maremma	PLACE	Maremma	Low-lying coastal region of southwestern Tuscany, Italy, historically marshy and unhealthy
+Margherita	PERSON	Margaret of Burgundy	Second wife of Charles I of Anjou
 Maria Vergine	DEITY	Mary	Mother of Jesus, venerated as the Virgin Mary in Christianity
 Maria di Brabante	PERSON	Mary of Brabant	Queen consort of France (1274–1285), second wife of Philip III and mother of Philip IV
 Marocco	PLACE	Morocco	Country in northwestern Africa on the Mediterranean and Atlantic coasts
@@ -874,6 +921,7 @@ Plauto	PERSON	Plautus	Roman comic poet, 254–184 BC, author of Latin comedies a
 Pluto	DEITY	Plutus	God of wealth, here ruler of the fourth circle of Hell
 Po	PLACE	Po	Longest river of Italy, rising in the western Alps and flowing east to the Adriatic
 Pola	PLACE	Pola	Roman and later city on the western Istrian peninsula, now Pula in Croatia
+Polenta	PLACE	Polenta	Town in Romagna from which the Polenta family took its name
 Policleto	PERSON	Polycletus	Greek sculptor of Argos, active about 450–420 BC, known for the Doryphoros and the Canon of proportions
 Polidoro	PERSON	Polydorus	Son of Priam, sent to Thrace with gold and murdered there by Polymnestor
 Polimnestore	PERSON	Polymnestor	King of Thrace who murdered Polydorus, son of Priam, and took his gold
@@ -926,11 +974,14 @@ Reginaldo degli Scrovegni	PERSON	Rinaldo degli Scrovegni	Paduan usurer punished 
 Regno di Napoli	PLACE	Kingdom of Naples	Italian kingdom centred on Naples, ruled by the Angevins in Dante's time
 Regnum Caelorum	WORK	Regnum Caelorum	Latin phrase meaning the kingdom of heaven, quoted from the Gospel of Matthew
 Reno	PLACE	Reno	River in northern Italy rising in the Apennines, flowing through Bologna to the Adriatic Sea
+Reno (Germania)	PLACE	Rhine	Major river of central Europe, rising in the Alps and flowing north-west to the North Sea
 Rialto (Venezia)	PLACE	Rialto (Venice)	Historic central district and market area of Venice, site of the Rialto Bridge over the Grand Canal
 Riccardo	PERSON	Richard of St Victor	Augustinian theologian and mystic, author of De Contemplatione, died 1173
 Rifeo	PERSON	Ripheus	Trojan in Virgil's Aeneid, described as the most just and law-abiding of the Trojans
 Rinier Pazzo	PERSON	Rinier Pazzo	Probably a highway robber, damned for violence against travellers
 Rinier da Corneto	PERSON	Rinier of Corneto	Probably a highway robber from Corneto, damned for violence against travellers
+Rinieri da Calboli	PERSON	Rinieri da Calboli	Guelph nobleman of Romagna and head of the Calboli family
+Rinoardo	PERSON	Rinoardo	Hero of romance, companion of William of Orange
 Roberto il Guiscardo	PERSON	Robert Guiscard	Norman conqueror of southern Italy and Sicily, died 1085
 Roboamo	PERSON	Rehoboam	King of Judah after the division of Israel, reigned c. 931–912 BC, son of Solomon
 Rodano	PLACE	Rhone	Major river rising in Switzerland and flowing through France into the Mediterranean
@@ -999,6 +1050,7 @@ Sassol Mascheroni	PERSON	Sassol Mascheroni	Florentine who killed his nephew, or 
 Saturno	ASTRONOMY	Saturn	Outermost planet in Ptolemaic astronomy, associated with cold and frigid influence
 Saturno	DEITY	Saturn	Roman god of agriculture and time, ruler of the Golden Age in classical poetry
 Saul	PERSON	Saul	First king of Israel, who fell on his sword after defeat at Mount Gilboa
+Savena	PLACE	Savena	River near Bologna
 Savio (fiume)	PLACE	Savio	River in Romagna flowing through Cesena into the Adriatic Sea
 Scarmiglione	CREATURE	Scarmiglione	One of the Malebranche demons guarding the boiling pitch
 Scipione l'Africano	PERSON	Scipio Africanus	Roman general, defeated Hannibal at Zama in 202 BC and ended the Second Punic War
@@ -1006,6 +1058,7 @@ Sciro	PLACE	Scyros	Greek island in the Aegean where Achilles was hidden among wo
 Scirocco	DEITY	Sirocco	Hot south-east wind blowing from North Africa across the Mediterranean, personified as a wind
 Scorpione	ASTRONOMY	Scorpio	Eighth sign of the zodiac, the Scorpion, opposite Taurus and ruled by Mars in Ptolemaic astronomy
 Scotto	PERSON	Robert the Bruce	Probably the Scottish ruler in the Scottish–English conflict; king of Scotland from 1306 to 1329
+Secondo cerchio	PLACE	Second circle	Circle of fraud in general, that breaks only the common bond of love
 Secondo girone	PLACE	Second round	Second ring of the seventh circle of Hell, where the violent against themselves and their property are punished
 Selva oscura	PLACE	Dark Wood	Wood where Dante loses his way at the start of his journey
 Semele	PERSON	Semele	Daughter of Cadmus, king of Thebes, and mother of Bacchus by Jupiter
@@ -1019,9 +1072,11 @@ Sennaar	PLACE	Shinar	Biblical name for a plain and region in Mesopotamia, site o
 Sennacherib	PERSON	Sennacherib	King of Assyria 705–681 BC, slain by his sons Adrammelech and Sharezer
 Serafini	DEITY	Seraphim	Highest order of angels in Christian angelology, depicted with six wings
 Serchio	PLACE	Serchio	River in Tuscany flowing a few miles north of Lucca
+Serpente	CREATURE	Serpent	A reptile seen in Purgatory, creeping through the grass and flowers
 Serse	PERSON	Xerxes	King of Persia 486–465 BC, son of Darius I, who invaded Greece in 480 BC
 Sesto	PERSON	Sextus Pompey	Son of Pompey the Great, Roman naval commander, died 35 BC
 Sesto	PLACE	Sestos	Ancient city on the European side of the Hellespont, opposite Abydos in Asia Minor
+Sesto giro	PLACE	Sixth Circle of Purgatory	Terrace where the gluttonous are punished
 Sestri Levante	PLACE	Sestri Levante	Coastal town in Liguria, Italy, on the Gulf of Genoa
 Settima bolgia	PLACE	Seventh Bolgia	Seventh ditch of the eighth circle of Hell
 Settimo cerchio	PLACE	Seventh circle of Hell	Circle of Hell punishing the violent, divided into three rings
@@ -1033,6 +1088,8 @@ Sicilia	PLACE	Sicily	Largest island in the Mediterranean Sea, south of Italy, tr
 Siciliani	GROUP	Sicilians	Inhabitants of Sicily, the island south of Italy
 Siena	PLACE	Siena	City in Tuscany, Italy
 Sigieri	PERSON	Siger of Brabant	Philosopher and theologian at the University of Paris, died probably about 1283
+Signa	PLACE	Signa	Town in Tuscany, west of Florence
+Sile	PLACE	Sile	River in the Veneto region of northeastern Italy, flowing into the Venetian Lagoon near Venice
 Silvestro I	PERSON	Sylvester I	Pope 314–335, associated in legend with Constantine's conversion and baptism
 Silvïo	PERSON	Sylvius	Son of Aeneas, legendary king of Alba Longa
 Simoenta	PLACE	Simois	River in the Troad, flowing past ancient Troy
@@ -1041,6 +1098,7 @@ Simonide	PERSON	Simonides	Greek lyric poet, c. 556–467 BC, author of epinicia 
 Sinone	PERSON	Sinon	Greek who deceived the Trojans into admitting the wooden horse into Troy
 Sirena	CREATURE	Siren	Mythical creature with a woman's head and a bird's body, luring sailors to destruction with its song
 Siringa	CREATURE	Syrinx	Nymph in classical mythology who was turned into a reed when pursued by Pan
+Sismondi	GROUP	Sismondi	Noble family of Pisa
 Sisto	PERSON	Pope Sixtus I	Second-century pope of Rome and martyr
 Siviglia	PLACE	Seville	City in southwestern Spain, used in the poem as the western limit of the known world
 Sizii	GROUP	Sizii	Florentine family, already holding curule office in the Paradiso's catalogue
@@ -1073,6 +1131,7 @@ Tagliamento	PLACE	Tagliamento	River in north-eastern Italy rising in the Carnic 
 Taide	PERSON	Thais	Courtesan in Terence's Eunuchus, known from the anecdote about exaggerated thanks
 Talamone	PLACE	Talamone	Small port on the Tyrrhenian coast southwest of Siena
 Talete	PERSON	Thales	Greek philosopher and astronomer of Miletus, c. 624–c. 546 BC
+Tambura (Tambernicchi)	PLACE	Tambernic	Mountain, named beside Pietrapana
 Tamigi	PLACE	River Thames	River flowing through London and southern England into the North Sea
 Tamiri	PERSON	Tomyris	Queen of the Massagetae, who defeated and killed Cyrus the Great in revenge for her son
 Tarquino	PERSON	Tarquinius Superbus	Tarquinius Superbus, last king of Rome, deposed by Brutus in 509 BC
@@ -1081,11 +1140,13 @@ Taumante	PERSON	Thaumas	Titan, father of Iris and the Harpies by Electra
 Te Deum	WORK	Te Deum	Latin hymn of praise beginning Te Deum laudamus, sung in Christian liturgy for thanksgiving and solemn occasions
 Te lucis ante terminum	WORK	Te lucis ante terminum	Ambrosian hymn sung at Compline, the last office of the day
 Tebaldello	PERSON	Tebaldello	Faentine of the Zambrasi who opened Faenza's gates to the Geremei, destroying the Lambertazzi in 1280
+Tebaldo	PERSON	Theobald II of Navarre	King of Navarre 1253–1270 and count of Champagne
 Tebani	GROUP	Thebans	Inhabitants of Thebes in Boeotia, Greece in classical antiquity
 Tebe	PLACE	Thebes	Ancient city in Boeotia, Greece, besieged by the Seven in myth
 Tedeschi	GROUP	Germans	People of the German-speaking lands of central Europe
 Tegghiaio Aldobrandi	PERSON	Tegghiaio Aldobrandi	Florentine Guelf noble of the Adimari family
 Temi	DEITY	Themis	Greek goddess of justice, order and prophecy, associated with the oracle at Delphi
+Tempio	PLACE	Order of the Templars	Order persecuted by Philip the Fair from the year 1307
 Terenzio	PERSON	Terence	Roman comic playwright, 195–159 BC
 Terra	ASTRONOMY	Earth	Central, innermost sphere of the Ptolemaic universe, the inhabited world
 Terra Santa	PLACE	Holy Land	Region in the Near East centred on ancient Palestine, including Jerusalem
@@ -1108,6 +1169,7 @@ Tito Livio	PERSON	Livy	Titus Livy, Roman historian of the first century BC
 Titone	PERSON	Tithonus	Trojan prince and lover of the dawn goddess Aurora, granted immortality but not eternal youth
 Tizio	CREATURE	Tityos	Giant punished in Tartarus, with vultures eternally feeding on his liver
 Tobia	PERSON	Tobit	Blind patriarch of Nineveh in the Book of Tobit, healed by Raphael
+Tolomea	PLACE	Ptolemaea	Hell's zone for traitors to guests, where souls arrive before their appointed death
 Tolomeo XIII	PERSON	Ptolemy XIII	King of Egypt 51–47 BC, son of Ptolemy XII, joint ruler with Cleopatra VII
 Tolosani	GROUP	Toulousians	Inhabitants of Toulouse in southern France
 Tommaso d'Aquino	PERSON	Thomas Aquinas	Dominican theologian and philosopher, c. 1225–1274, author of the Summa Theologiae
@@ -1138,10 +1200,12 @@ Turno	PERSON	Turnus	King of the Rutulians, rival of Aeneas for Lavinia in the Ae
 Tutti i santi	GROUP	All Saints	All canonized saints, invoked collectively in the litany
 Ubaldin da la Pila	PERSON	Ubaldino della Pila	Member of the Tuscan Ghibelline Ubaldini family, brother of Cardinal Ottaviano
 Ubaldo	PERSON	Ubaldo of Gubbio	Bishop of Gubbio, died 1160
+Ubertin Donato	PERSON	Ubertin Donato	Florentine noble of the Donati family, husband of a daughter of Bellincion Berti
 Uccellatoio	PLACE	Uccellatoio	Mountain near Florence, marking a limit of the city's territorial expansion
 Ughi	GROUP	Ughi	Florentine family mentioned among illustrious Florentine houses in decline
 Ugo Capeto	PERSON	Hugh Capet	King of France 987–996, founder of the Capetian dynasty
 Ugo da San Vittore	PERSON	Hugh of St Victor	Canon and theologian at Saint-Victor, Paris, c. 1097–1141, author of theological and philosophical works
+Ugo di Toscana	PERSON	Hugh of Tuscany	Imperial Vicar of Tuscany, died on St Thomas' Day, 1006
 Ugolin d'Azzo	PERSON	Ugolin d'Azzo	Romagnolo noble remembered by Dante among the region's former worthies
 Ugolin de' Fantolin	PERSON	Ugolin de' Fantolin	Member of the Fantolin family, mentioned in the poem for his undegenerate lineage
 Ugolino	PERSON	Count Ugolino della Gherardesca	Pisan Ghibelline count imprisoned and starved with his sons and grandsons by Archbishop Ruggieri in 1289
@@ -1154,13 +1218,16 @@ Urbano	PERSON	Urban	Pope Urban I, reigning c. 222–230
 Urbino	PLACE	Urbino	Town in the Marche region of northern Italy
 Urbisaglia	PLACE	Urbisaglia	Town in the Marche, in the province of Macerata, in central Italy
 Utica	PLACE	Utica	Ancient city in modern Tunisia, where Cato the Younger died in 46 BC
+Vaio	PERSON	Vair column	The Pigli, whose arms are barred with vair
 Val Camonica	PLACE	Val Camonica	Valley in Lombardy, Italy, drained by the Oglio river
 Val di Magra	PLACE	Val di Magra	Valley of the Magra River in northern Tuscany and Liguria, Italy
 Valdichiana	PLACE	Valdichiana	Low plain in Tuscany, between Siena and Arezzo, notorious for unhealthy marsh air
 Valdigreve	PLACE	Val di Greve	Valley of the Greve river in the Chianti hills south of Florence
 Valle di Giosafat	PLACE	Valley of Jehosaphat	Biblical valley near Jerusalem where, according to tradition, the dead will rise
 Vangelo	WORK	Gospel	The four canonical narratives of the life, teaching, death and resurrection of Jesus Christ
+Vanni Fucci	PERSON	Vanni Fucci	Illegitimate son of Messer Fucci de' Lazari of Pistoia, punished as a thief in Dante's Hell
 Varo	PLACE	Var	River in southeastern France, rising in the Alps and entering the Mediterranean near Nice
+Varrone	PERSON	Varro	Roman author of epics and satires, born 82 BC
 Vaticano	PLACE	Vatican	Hill west of the Tiber in Rome, site of St Peter's tomb and later of the papal residence
 Vecchio	PERSON	Vecchio	Probably a Florentine member of the Vecchi family
 Venceslao II di Boemia	PERSON	Wenceslas II of Bohemia	King of Bohemia 1278–1305, son of Ottocar II
@@ -1173,6 +1240,7 @@ Ventiquattro seniori	GROUP	Twenty-four elders	Twenty-four elders seated around t
 Vercelli	PLACE	Vercelli	City in Piedmont on the Sesia river in northwestern Italy
 Verona	PLACE	Verona	City in north-east Italy on the Adige
 Veronesi	GROUP	Veronese	Inhabitants of Verona, city in Veneto, northern Italy
+Veronica	OTHER	Veronica	Roman relic, a cloth said to bear the imprint of Christ's face
 Verucchio	PLACE	Verucchio	Castle town near Rimini in Romagna
 Vescovo di Trento	PERSON	Bishop of Trent	Bishop of Trent, ecclesiastical ruler of the Trentino region
 Vexilla regis prodeunt	WORK	Vexilla regis prodeunt	Latin hymn by Venantius Fortunatus for the feast of the Holy Cross, quoted by its first line
@@ -1180,6 +1248,7 @@ Via Lattea	ASTRONOMY	Milky Way	Broad band of innumerable faint stars crossing th
 Vicenza	PLACE	Vicenza	City in north-eastern Italy in the Veneto region, on the river Bacchiglione
 Virgilio	PERSON	Virgil	Roman poet, author of the Aeneid, born 70 BC and died 19 BC
 Virtù (coro angelico)	DEITY	Virtues (angelic choir)	Fifth order of angels in the traditional ninefold celestial hierarchy
+Vitalïano	PERSON	Vitaliano	Rich Paduan nobleman of the house of the Denti, still living when the poem was composed
 Voi che 'ntendendo il terzo ciel movete	WORK	Voi che 'ntendendo il terzo ciel movete	Probably a lyric quoted by Charles Martel, addressing those who move the third, Venusian, heaven by understanding
 Vulcano	DEITY	Vulcan	Roman god of fire and metalworking, identified with the Greek god Hephaestus
 Wissant	PLACE	Wissant	Commune on the Pas-de-Calais coast of France

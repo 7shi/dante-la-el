@@ -6,9 +6,10 @@ Say which draft of the open models is used for every entry of the glossary.
     is used for each entry, by review/2-redo/ (`open`, `redo`)
   - unsettled-words.tsv and unsettled-entities.tsv, which are to be drafted again:
     those of which no draft will do (`none`), the words of review/faulty-words.tsv,
-    and the entries of dante-corpus without any draft
+    and the entries of dante-corpus without any draft, unless they are in corrections/
   - false-friends.tsv: the senses that need a `false_friend` by review/false-friend/,
-    with the value of an open draft if one has a right value, and
+    with the value of an open draft if one has a right value or one that means the
+    same (review/false-friend/values.tsv), and
     unsettled-false-friends.tsv, the words without one
 
 The verdicts were given with the help of a reference, evidence/*-reference.jsonl, by
@@ -77,10 +78,11 @@ def settle() -> None:
             sys.exit(f"{FAULTY}: not in the corpus: {sorted(gone)}")
         none = {key for key, verdict in verdicts.items() if verdict == "none" and key in entries}
         missing = set(entries) - set(first) - set(redone)
-        write_tsv(EVIDENCE / f"unsettled-{kind}.tsv", columns, sorted(none | lacking | missing))
+        corrected = {tuple(row[c] for c in columns) for row in read_tsv(module.CORRECTIONS)}
+        open_ = (none | lacking | missing) - corrected
+        write_tsv(EVIDENCE / f"unsettled-{kind}.tsv", columns, sorted(open_))
         print(f"{kind}: " + ", ".join(f"{n} {v}" for v, n in Counter(verdicts.values()).most_common())
-              + f"; unsettled: {len(none | lacking | missing)}, with {len(lacking)} with a wrong or missing sense "
-                f"and {len(missing)} without a draft")
+              + f"; {len(corrected)} in corrections/; unsettled: {len(open_)}")
         used = {key: "redo" if verdicts.get(key) == "redo" else "open"
                 for key in entries if key not in none | lacking | missing}
         write_tsv(EVIDENCE / f"settled-{kind}.tsv", (*columns, "draft"),
@@ -89,6 +91,8 @@ def settle() -> None:
             values = false_friend_values(first, redone, used)
             write_tsv(EVIDENCE / "false-friends.tsv", (*columns, "sense_id", "false_friend"), values)
             wanted = {(lemma, pos) for lemma, pos, _, value in values if not value}
+            wanted |= {(row["lemma"], row["pos"]) for row in read_tsv(module.CORRECTIONS)
+                       if "false_friend" in row["flags"].split(",")}
             write_tsv(EVIDENCE / "unsettled-false-friends.tsv", columns, sorted(wanted))
             print(f"settled words with a false friend: {len({v[:2] for v in values})}, "
                   f"without a value: {len(wanted)}")
@@ -99,7 +103,8 @@ def false_friend_values(first: dict, redone: dict, used: dict) -> list[tuple]:
     `false_friend`. The senses that were judged are those of the draft that was
     used then; where it is another now, false-friend/senses.tsv has the numbers."""
     others = {(row["name"], row["class"]): row for row in read_tsv(FALSE_FRIEND / "senses.tsv")}
-    modern = llm.read_draft(modern_senses.DRAFT)
+    modern = [llm.read_draft(path) for path in modern_senses.DRAFTS]
+    same = {(row["name"], row["class"]): row["value"] for row in read_tsv(FALSE_FRIEND / "values.tsv")}
     rows = []
     for row in false_friend_check():
         old = (row["name"], row["class"])
@@ -119,8 +124,10 @@ def false_friend_values(first: dict, redone: dict, used: dict) -> list[tuple]:
         right = {candidates[letter].strip().lower() for _, letter in answers if letter}
         found = [f.partition(":")[2].removeprefix("to ") for draft in (redone, first)
                  for f in false_friends(draft.get(key) or draft.get(old) or {})]
-        found += modern[key]["senses"] if key in modern else []
-        value = next((v for v in found if v.lower() in right), "")
+        found += [v for draft in modern if key in draft for v in draft[key]["senses"]]
+        value = next((v for v in found if v.lower() in right), "") or same.get(key, "")
+        if value and value not in found:
+            sys.exit(f"false-friend/values.tsv: {value!r} for {key} is in no open draft")
         rows += [(*key, sense, FORMS.get(value, value)) for sense in senses]
     return sorted(rows)
 

@@ -216,7 +216,8 @@ FLAG_ORDER = ["archaic", "latinism", "poetic", "gallicism", "realm_term", "false
 
 def build() -> None:
     """The settled drafts with the corrections: every row of a corrected (lemma, pos)
-    replaces all the senses of the draft. A `false_friend` of the draft itself is
+    replaces all the senses of the draft; a flag `false_friend` without a value there
+    says that one is needed. A `false_friend` of the draft itself is
     dropped: evidence/false-friends.tsv has those that were judged right."""
     friends = {(row["lemma"], row["pos"], int(row["sense_id"])): row["false_friend"]
                for row in read_tsv(EVIDENCE / "false-friends.tsv")}
@@ -234,7 +235,7 @@ def build() -> None:
     if CORRECTIONS.exists():
         for row in read_tsv(CORRECTIONS):
             corrected[(row["lemma"], row["pos"])].append(
-                (row["gloss_en"], row["flags"].split(",") if row["flags"] else []))
+                (row["gloss_en"], [f for f in row["flags"].split(",") if f and f != "false_friend"]))
     if unknown := set(corrected) - attested().lemmas:
         sys.exit(f"{CORRECTIONS}: not in the corpus: {sorted(unknown)}")
     senses |= corrected

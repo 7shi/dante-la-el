@@ -9,7 +9,8 @@ The verbatim text of the tokens is taken from dante-corpus.
   Serravalle's Latin
 - show: prints the prompt of the first batch, and the number of batches and their
   size on the standard error
-- build: writes build/foreign.tsv from evidence/foreign-open.jsonl; the gloss of a
+- build: writes build/foreign.tsv from evidence/foreign-nano.jsonl and
+  corrections/foreign.tsv; the gloss of a
   passage without an answer is left empty
 """
 
@@ -26,7 +27,8 @@ from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, attested, cite, page,
                      read_tsv, warnings, write_tsv)
 from witnesses import comments_on, cut, printed_notes
 
-DRAFT = EVIDENCE / "foreign-open.jsonl"
+DRAFT = EVIDENCE / "foreign-nano.jsonl"
+CORRECTIONS = GLOSSARY / "corrections" / "foreign.tsv"
 MAX_GLOSS = 160
 LANGUAGES = {"la": "Latin", "pro": "Old Occitan (Provençal)", "und": "undetermined", "x-art": "invented"}
 
@@ -105,11 +107,13 @@ def problems(key, answer) -> list[str]:
 
 def build() -> None:
     entries, answers = load(), llm.read_draft(DRAFT)
+    corrected = {row["key"]: row["gloss"] for row in read_tsv(CORRECTIONS)}
     rows, covered = [], set()
     for key, entry in entries.items():
         (canticle, canto, line), (start, end) = entry["place"], entry["tokens"]
         covered |= {(canticle, canto, line, i) for i in range(start, end + 1)}
-        gloss = answers[key]["gloss"].replace("’", "'") if key in answers else ""
+        gloss = corrected.get(" ".join(key)) or (answers[key]["gloss"] if key in answers else "")
+        gloss = gloss.replace("’", "'")
         rows.append((canticle, canto, line, start, end, entry["text"], entry["lang"], gloss))
     order = list(CANTICLES.values())
     rows.sort(key=lambda r: (order.index(r[0]), *r[1:4]))
@@ -125,7 +129,7 @@ def main():
     drafting = modes.add_parser("draft")
     llm.add_arguments(drafting)
     drafting.add_argument("-o", "--output", type=llm.Path, default=DRAFT,
-                          help="JSONL file of the answers; what is in it is not asked again (default: evidence/foreign-open.jsonl)")
+                          help="JSONL file of the answers; what is in it is not asked again (default: evidence/foreign-nano.jsonl)")
     showing = modes.add_parser("show")
     for mode in (drafting, showing):
         mode.add_argument("--size", type=int, default=35, help="passages in a batch (default: 35)")

@@ -24,6 +24,7 @@ This has limits of its own:
 |---|---|---:|---:|
 | `*-open.jsonl` | `openrouter:meta/muse-glimmer-1.5` | 6,547 | 1,250 |
 | `*-redo.jsonl` | `openrouter:mistralai/mistral-5-nano`, reasoning effort `high`: what was wrong in the first, or lacked a `false_friend` | 666 | 193 |
+| `*-glimmer.jsonl`, `*-nano.jsonl` | the same two models, for what was still open, with the editions in the prompt | 236 each | 69 each |
 | `*-reference.jsonl` | commercial models, for comparison only | 6,537 | 1,253 |
 
 Each open draft has a `.calls.jsonl` with the tokens, the seconds, and the rejected answers of every call.
@@ -38,10 +39,11 @@ It is one draft made of two: that of gpt-6.3-astra of 2026-12-23, with what the 
 
 ## What is used
 
-`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: 6,311 words and 1,188 entities are settled, 236 words and 69 entities are open.
+`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: 6,543 words and all 1,257 entities are settled, 4 words are open.
 
 - [2-redo/](2-redo/): the verdicts on the 859 entries that mistral-5-nano drafted. `redo` is its draft (374 words, 129 entities), `open` that of muse-glimmer after all (140 words), and `none` neither (152 words, 64 entities).
 - [faulty-words.tsv](faulty-words.tsv): 76 words whose draft in use lacks a sense (58) or is wrong (18), each with the reason. They come from the comparison with the reference, judged by the verses, and from the editions (`scripts/witnesses.py`), which bear out all that the comparison had found. A word found later is added here.
+- [../corrections/](../corrections/): the 236 words and 69 entities for which neither draft would do, or which had none. claude-opus-5-6 set the drafts of both models beside the verse, the Temple Classics, Carlyle, and Serravalle, and took the senses that these bear out, often some from each; where no draft had the sense, it took the words of the printed English. 232 words and all the entities were settled so. Nobody has read this a second time. Some of those English words are old (*pelf*, *caitiff*, *pinfold*).
 - [false-friend/](false-friend/): which senses need a `false_friend`, below.
 
 Of the settled words that occur once, 563 have a gloss that shares no word with the printed English of the verse. All were read beside it, the doubtful ones also with Serravalle; the wrong ones are in `faulty-words.tsv`. The words that occur more often have not been compared with the editions yet.
@@ -64,7 +66,7 @@ That two drafts agree does not make a `false_friend` right. So all 611 words to 
 
 - `words-judged.tsv` has the answers, `words-prompt.md` the instructions in Japanese. `senses.tsv` has the numbers of the senses where another draft is used now than was judged.
 - An old form or spelling of a word that is still in use is judged by the sense of that word today: `strupo`, `labbia`, `noiare`, `dimane`. A value that belongs to another word is not right: "beach" is `spiaggia`, not `piaggia`.
-- For 197 of the words whose senses are settled, no open draft has a right value: `evidence/unsettled-false-friends.tsv`. They need only the main modern sense of the word, not a new draft.
+- Where no draft had a right value, both open models were asked for the present-day sense of the word. An answer that means the same as a value judged right is taken over by `values.tsv`. 48 words still have none: `../evidence/unsettled-false-friends.tsv`.
 
 This does not find the words that no draft marked.
 

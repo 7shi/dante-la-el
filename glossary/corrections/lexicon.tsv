@@ -1,2 +1,356 @@
 lemma	pos	gloss_en	flags	source
+Agnello	noun	Agnello Brunelleschi		muse-glimmer-1.5; Inf. 25:68
+Agostino	noun	Augustine (companion of Francis)		mistral-5-nano; Par. 12:130; Par. 32:35
+Agostino	noun	Augustine of Hippo		mistral-5-nano; Par. 12:130; Par. 32:35
+Andrea	noun	Saint Andrew		mistral-5-nano; Inf. 13:133
+Aquilone	noun	north wind, north	poetic,false_friend:kite	muse-glimmer-1.5; Purg. 4:60
+Archiano	noun	the Archian, a river		names in the verse, words of the open drafts; Purg. 5:125
+Augusto	noun	Roman emperor Augustus		mistral-5-nano; Inf. 13:64-68, note
+Augusto	noun	the Emperor		printed English; Inf. 13:64-68, note
+Bindi	noun	Bindos, men of the name Bindo		printed English; Par. 29:103 (Serravalle: “homines in Florentia qui vocantur Lapi, Bindi”)
+Bologna	noun	the city of Bologna		mistral-5-nano; Inf. 23:142
+Calaroga	noun	Calaroga, where St Dominic was born		printed English; Par. 12:52-57 (Serravalle: “in Galaroga villa, natus est”; Temple has “Calahorra”)
+Carentana	noun	Carinthia		mistral-5-nano; Inf. 15:9
+Costanza	noun	Empress Constance		muse-glimmer-1.5; Purg. 3:143 (Serravalle: “regine Arragonie”)
+Costanza	noun	Queen Constance of Aragon		muse-glimmer-1.5; Purg. 3:143 (Serravalle: “regine Arragonie”)
+Diana	noun	the underground stream		mistral-5-nano; Purg. 13:153, note
+Diana	noun	the Roman goddess of hunting		mistral-5-nano; Purg. 13:153, note
+Eli	noun	my God		muse-glimmer-1.5; Purg. 23:74
+Elice	noun	Callisto, a nymph		muse-glimmer-1.5; Purg. 25:131; Par. 31:32
+Elice	noun	the Great Bear (constellation)		muse-glimmer-1.5; Purg. 25:131; Par. 31:32
+Eliseo	noun	Eliseo, brother of Cacciaguida		printed English; Par. 15:136
+Farfarello	noun	Farfarello, a demon		names in the verse, words of the open drafts; Inf. 21:123
+Gardingo	noun	the Gardingo district of Florence		mistral-5-nano; Inf. 23:108
+Graffiacane	noun	Graffiacane, a demon		names in the verse, words of the open drafts; Inf. 21:122
+Lapi	noun	Lapos, men of the name Lapo		printed English; Par. 29:103 (Serravalle: “homines in Florentia qui vocantur Lapi, Bindi”)
+Magra	noun	the Magra river		mistral-5-nano; Inf. 24:145; Par. 9:89
+Magra	noun	the Magra valley		mistral-5-nano; Inf. 24:145; Par. 9:89
+Malebranche	noun	the Malebranche devils		mistral-5-nano; Inf. 23:23
+Marco	noun	Mark, a Lombard		printed English; Purg. 16:46
+Maria	noun	Mary, mother of Jesus		mistral-5-nano; Purg. 23:30
+Maria	noun	Mary, the mother who ate her child		mistral-5-nano; Purg. 23:30
+Novello	noun	Federigo Novello		printed English; Purg. 6:17
+Raphèl	noun	invented word of no known language		names in the verse, words of the open drafts; Inf. 31:67
+Riniero	noun	Rinier (highwayman)		mistral-5-nano; Inf. 12:137
+Rodopea	noun	Phyllis, the Rhodopeian maid		names in the verse, words of the open drafts; Par. 9:100
+Rubaconte	noun	the Rubaconte bridge		mistral-5-nano; Purg. 12:102, note
+Rubicante	noun	Rubicante, a demon		names in the verse, words of the open drafts; Inf. 21:123
+Siringa	noun	Syrinx, a nymph	poetic	muse-glimmer-1.5; Purg. 32:65
+Tarpëa	noun	Mons Tarpeius, with the Roman treasury		printed English; Purg. 9:136-138, note
+Toppo	noun	Toppo (place near Arezzo)		mistral-5-nano; Inf. 13:121
+Uguiccione	noun	son of Ugolino		muse-glimmer-1.5; Inf. 33:89
+adimare	verb	to flow down	archaic,verb:motion	mistral-5-nano; Purg. 19:100; Par. 27:77
+adimare	verb	to turn one's gaze downwards	archaic,verb:motion	mistral-5-nano; Purg. 19:100; Par. 27:77
+aggueffare	verb	to add, attach	verb:change	muse-glimmer-1.5; Inf. 23:16
+agrume	noun	strong-bitter flavour	false_friend	printed English; Par. 17:117
+allungare	verb	to lengthen, to extend	verb:change	mistral-5-nano; Purg. 7:64
+allungare	verb	to go away, to go off	verb:motion	mistral-5-nano; Purg. 7:64
+amico	noun	friend		mistral-5-nano; Purg. 9:3
+amico	noun	lover, beloved	poetic	mistral-5-nano; Purg. 9:3
+anca	noun	hip, haunch, thigh		muse-glimmer-1.5; Inf. 21:39
+anca	noun	again, for others	archaic	muse-glimmer-1.5; Inf. 21:39
+aontare	verb	to be angry, to take offence	archaic,verb:emotion	mistral-5-nano; Purg. 17:121 (Serravalle: “indignetur”); Inf. 6:72
+aontare	verb	to be ashamed, feel shame	verb:emotion	muse-glimmer-1.5; Purg. 17:121 (Serravalle: “indignetur”); Inf. 6:72
+appuntare	verb	to fix, centre, focus	verb:position,false_friend	muse-glimmer-1.5; Par. 6:28; Par. 9:118
+appuntare	verb	to close, come to a point	verb:aspect	printed English; Par. 6:28; Par. 9:118
+assemprare	verb	to copy, to reproduce	archaic,verb:creation	mistral-5-nano; Inf. 24:4
+asticciuola	noun	javelin, dart		mistral-5-nano; Inf. 12:60
+attendere	noun	waiting, expectation		muse-glimmer-1.5; Inf. 27:110
+attendere	noun	observance, attention	false_friend	muse-glimmer-1.5; Inf. 27:110
+attergare	verb	to turn one's back	archaic,verb:motion	mistral-5-nano; Inf. 20:46 (Serravalle: “terga ad ventrem habet”)
+attraversare	verb	to lie across, to obstruct	verb:position	mistral-5-nano; Inf. 23:118
+attraversare	verb	to cross, to pass across	verb:motion	mistral-5-nano; Inf. 23:118
+ausare	verb	to grow accustomed	verb:change	muse-glimmer-1.5; Inf. 11:11; Purg. 19:23
+ausare	verb	to live, converse with	verb:guidance	muse-glimmer-1.5; Inf. 11:11; Purg. 19:23
+baiulo	noun	marshal		mistral-5-nano; Par. 6:73
+barattare	verb	to barter, bargain	verb:possession	muse-glimmer-1.5; Par. 16:57
+bene	adverb	well, rightly		muse-glimmer-1.5; Par. 20:72
+bene	adverb	indeed, truly	archaic	mistral-5-nano; Par. 20:72
+bene	adverb	albeit (ben che)		printed English; Par. 20:72
+brigare	verb	to strive, to try	verb:aspect,false_friend	muse-glimmer-1.5; Purg. 20:125
+bronco	noun	dry tree, stump	archaic	muse-glimmer-1.5; Inf. 13:26
+brullo	adjective	naked, stripped	archaic	muse-glimmer-1.5; Inf. 34:60
+brutto	noun	ugly, foul creature		muse-glimmer-1.5; Inf. 18:119
+calere	noun	heat, ardour		muse-glimmer-1.5; Par. 31:140
+carezza	noun	beauty, brightness	false_friend:caress	muse-glimmer-1.5 (first draft); Par. 24:19; Par. 25:33 (Serravalle: “claritatis”)
+caso	noun	chance, accident		muse-glimmer-1.5; Par. 14:4
+caso	noun	case, circumstance, occurrence		muse-glimmer-1.5; Par. 14:4
+caso	noun	drop		printed English; Par. 14:4
+cattivo	noun	caitiff	false_friend	printed English; Inf. 3:62
+cennamella	noun	pipe, cornet		muse-glimmer-1.5; Inf. 22:10 (Serravalle: “tybia, cialamella”)
+cerca	noun	begging		muse-glimmer-1.5; Par. 16:63
+cessare	verb	to cease, stop, end	verb:aspect	muse-glimmer-1.5; Inf. 17:33
+cessare	verb	to avoid, escape	verb:motion,false_friend	muse-glimmer-1.5; Inf. 17:33
+cibare	verb	to feed, nourish	verb:body	muse-glimmer-1.5; Inf. 1:103
+cibare	verb	to eat, to feed on	verb:body	mistral-5-nano; Inf. 1:103
+cocco	noun	crimson dye	archaic,false_friend	mistral-5-nano; Purg. 7:73
+confessare	verb	to confess, admit, declare	verb:speech	mistral-5-nano; Inf. 19:49
+confessare	verb	to hear a confession	verb:social	mistral-5-nano; Inf. 19:49
+congiurare	verb	to conjure, summon	verb:speech,false_friend	muse-glimmer-1.5; Inf. 9:23
+copia	noun	swarm, multitude	false_friend	muse-glimmer-1.5; Inf. 24:91
+coppa	noun	nape, back of the head	false_friend:cup	muse-glimmer-1.5; Par. 8:12
+corrente	adjective	swift, fleet	poetic	mistral-5-nano; Par. 13:119
+corrente	adjective	swift-formed	false_friend	printed English; Par. 13:119
+corridore	noun	rider, horseman	false_friend:runner	muse-glimmer-1.5; Inf. 22:4
+crollare	verb	to shake, sway, wave	verb:motion,false_friend:collapse	muse-glimmer-1.5; Purg. 5:14
+disfamare	verb	to satisfy, to sate	archaic,verb:emotion	mistral-5-nano; Purg. 15:76
+dispaiare	verb	to separate, to divide	verb:change	mistral-5-nano; Inf. 30:52
+dispaiare	verb	to disproportion	verb:change	printed English; Inf. 30:52
+distendere	verb	to stretch out, extend, spread	verb:position	muse-glimmer-1.5; Purg. 16:48
+distendere	verb	to unbend (a bow)	verb:change	printed English; Purg. 16:48
+diverso	adjective	different, various		muse-glimmer-1.5; Inf. 6:13; Inf. 22:10
+diverso	adjective	strange, uncouth		printed English; Inf. 6:13; Inf. 22:10
+divisare	verb	to describe, to design	verb:speech	muse-glimmer-1.5; Purg. 29:82
+dotta	noun	fear, dread	archaic	mistral-5-nano; Inf. 31:110
+ducere	verb	to mould	archaic,verb:creation	mistral-5-nano; Par. 13:67
+elitropia	noun	heliotrope, a stone credited with making its wearer invisible		printed English; Inf. 24:93, note (Serravalle: a herb against poison)
+ermafrodito	adjective	hermaphroditic, of both sexes	latinism,false_friend	muse-glimmer-1.5; Purg. 26:82
+esecutore	noun	executioner		printed English; Inf. 31:51
+eterno	noun	eternity	archaic	mistral-5-nano; Purg. 5:106
+eterno	noun	the eternal self (the soul)	archaic	mistral-5-nano; Purg. 5:106
+etico	adjective	hectic	false_friend:ethical	printed English; Inf. 30:56
+fabbro	noun	smith, craftsman		muse-glimmer-1.5; Purg. 14:100 (Serravalle: “nomen proprium”)
+fabbro	noun	member of the Fabbro family		mistral-5-nano; Purg. 14:100 (Serravalle: “nomen proprium”)
+fante	noun	child, infant	archaic,false_friend	mistral-5-nano; Inf. 18:130; Purg. 25:61
+fante	noun	foot soldier	archaic	mistral-5-nano; Inf. 18:130; Purg. 25:61
+fante	noun	female servant	archaic,false_friend	muse-glimmer-1.5; Inf. 18:130; Purg. 25:61
+fante	noun	human being	false_friend	printed English; Inf. 18:130; Purg. 25:61
+fastidioso	adjective	loathsome, disgusting		mistral-5-nano; Inf. 3:69
+fello	noun	wicked person, great sinner	archaic	muse-glimmer-1.5; Inf. 11:88
+feltro	noun	Feltro or Montefeltro		mistral-5-nano; Inf. 1:105, note
+femminetta	noun	little woman	poetic	mistral-5-nano; Purg. 21:2 (Serravalle: “muliercula”)
+fica	noun	fig (obscene hand gesture)	false_friend:vulva	mistral-5-nano; Inf. 25:2
+figurare	verb	to describe, to depict	verb:creation	mistral-5-nano; Inf. 18:43
+figurare	verb	to recognize, to make out	archaic,verb:perception	mistral-5-nano; Inf. 18:43
+figurare	verb	to take shape, to assume form	archaic,verb:change	mistral-5-nano; Inf. 18:43
+focile	noun	steel, striking iron	archaic,false_friend	muse-glimmer-1.5; Inf. 14:39 (Serravalle: “parvum ferrum, cum quo percutitur silex”)
+fortuna	noun	chance, fate, luck		mistral-5-nano; Purg. 19:4; Purg. 32:116
+fortuna	noun	Fortune (goddess)		mistral-5-nano; Purg. 19:4; Purg. 32:116
+fortuna	noun	storm	poetic,false_friend:luck	muse-glimmer-1.5; Purg. 19:4; Purg. 32:116
+fortuna	noun	Fortuna Major (of the geomancers)		printed English; Purg. 19:4; Purg. 32:116
+franchezza	noun	freedom, boldness	false_friend:candour	muse-glimmer-1.5; Inf. 2:123
+franco	adjective	free	archaic	mistral-5-nano; Inf. 2:132; Inf. 27:54
+gioco	noun	game, play		mistral-5-nano; Par. 20:117; Inf. 17:102
+gioco	noun	jest, joking		muse-glimmer-1.5; Par. 20:117; Inf. 17:102
+gioco	noun	delight, mirth, pleasure		muse-glimmer-1.5; Par. 20:117; Inf. 17:102
+gioco	noun	liberty, freedom	archaic	mistral-5-nano; Par. 20:117; Inf. 17:102
+giudice	noun	judge		muse-glimmer-1.5; Purg. 8:47-84, note
+giudice	noun	judge of Gallura in Sardinia		printed English; Purg. 8:47-84, note
+giungere	verb	to arrive, to reach	verb:motion	muse-glimmer-1.5; Inf. 22:126
+giungere	verb	to join, to add	verb:contact	muse-glimmer-1.5; Inf. 22:126
+giungere	verb	to catch	verb:contact	printed English; Inf. 22:126
+gloriare	verb	to boast, to glory	poetic,verb:speech	mistral-5-nano; Par. 24:44
+gloriare	verb	to praise, to glorify	poetic,verb:speech	mistral-5-nano; Par. 24:44
+gradire	verb	to welcome, accept, be pleased with	verb:social	muse-glimmer-1.5; Purg. 1:70; Inf. 16:42
+gradire	verb	to please, to be welcome	verb:emotion	mistral-5-nano; Purg. 1:70; Inf. 16:42
+graffio	noun	drag, clutch	false_friend:scratch	printed English; Inf. 21:50; Inf. 22:40
+greppo	noun	pinfold		printed English; Inf. 30:95 (Serravalle: “locum, vel bolgiam”)
+grifo	noun	upper lip, snout		muse-glimmer-1.5; Inf. 31:126 (Serravalle: “musum”)
+honne	adverb	thereof		printed English; Purg. 33:93
+imprendere	verb	to take up, to begin	verb:aspect	muse-glimmer-1.5; Purg. 25:56; Purg. 29:67 (Serravalle: “representabat”)
+imprendere	verb	to reflect, to represent	verb:perception	muse-glimmer-1.5; Purg. 25:56; Purg. 29:67 (Serravalle: “representabat”)
+inanellato	adjective	betrothed with a ring		muse-glimmer-1.5; Purg. 5:135
+incaricato	noun	laden spirit	false_friend:person in charge	printed English; Inf. 23:147
+incingere	verb	to conceive, bear	verb:creation	muse-glimmer-1.5; Inf. 8:45
+infiorare	verb	to be adorned with flowers or plants	poetic,verb:change	mistral-5-nano; Par. 31:7
+infiorare	verb	to plunge into the flowers	verb:motion	printed English; Par. 31:7
+inluiare	verb	to sink into him	verb:motion	printed English; Par. 9:73
+inmiare	verb	to be in me	verb:position	printed English; Par. 9:81
+intelligenza	noun	intellect		mistral-5-nano; Par. 28:78
+intelligenza	noun	angelic intelligence	latinism	mistral-5-nano; Par. 28:78
+internare	verb	to go in, to be absorbed	verb:motion,false_friend:detaining	muse-glimmer-1.5 (first draft); Par. 19:60; Par. 33:85
+internare	verb	to be contained, to be enclosed	archaic,poetic,verb:position,false_friend:detaining	mistral-5-nano; Par. 19:60; Par. 33:85
+intuare	verb	to be in thee	verb:position	printed English; Par. 9:81
+inveggiare	verb	to emulate	verb:emotion	muse-glimmer-1.5; Par. 12:142
+inveschiare	verb	to entangle oneself, to get caught	verb:contact	mistral-5-nano; Inf. 13:57 (Serravalle: “me invischiem”)
+invoglia	noun	covering		printed English; Par. 26:97-99 (Serravalle: “voluntatem”)
+issa	noun	now	archaic	muse-glimmer-1.5; Inf. 23:7, note
+istanza	noun	argument, plea	false_friend:request	mistral-5-nano; Par. 2:94
+laci	adverb	there, on that side	archaic	muse-glimmer-1.5; Purg. 24:105
+lasca	noun	carp, (sign of) Pisces		muse-glimmer-1.5; Purg. 32:54
+lasso	adjective	weary, tired		muse-glimmer-1.5; Inf. 5:112
+lasso	adjective	alas, woe	archaic	muse-glimmer-1.5; Inf. 5:112
+lazzo	adjective	bitter, tart	archaic	mistral-5-nano; Inf. 15:65
+leggere	verb	to read	verb:cognition	mistral-5-nano; Par. 10:137
+leggere	verb	to lecture	verb:speech	printed English; Par. 10:137
+libito	adjective	willing, at will		muse-glimmer-1.5; Par. 31:42
+litare	verb	to sacrifice	verb:social	printed English; Par. 14:93
+lunare	noun	moon	archaic,poetic	mistral-5-nano; Purg. 22:36
+maggio	noun	May		muse-glimmer-1.5; Purg. 28:36
+maggio	noun	flowering tree, blossom	poetic,false_friend:May	muse-glimmer-1.5; Purg. 28:36
+malta	noun	papal prison	false_friend	mistral-5-nano; Par. 9:54, note
+manco	adverb	lacking, defective	archaic	muse-glimmer-1.5; Par. 8:111
+marca	noun	a region, a borderland	false_friend:mark	muse-glimmer-1.5; Purg. 19:45 (Serravalle: “mundo presenti”); Purg. 26:73
+marca	noun	the mortal world	false_friend:mark	muse-glimmer-1.5; Purg. 19:45 (Serravalle: “mundo presenti”); Purg. 26:73
+meschina	noun	handmaiden, attendant	archaic	mistral-5-nano; Inf. 9:43
+mirare	verb	to look at, gaze	verb:perception	muse-glimmer-1.5; Purg. 25:108
+mirare	verb	to marvel	verb:emotion	printed English; Purg. 25:108
+mobile	adjective	easily moved, responsive		mistral-5-nano; Purg. 18:20
+mobile	adjective	fickle, changeable	poetic	mistral-5-nano; Purg. 18:20
+morire	verb	to die	verb:body	muse-glimmer-1.5; Par. 16:137
+morire	verb	(figurative) to fade away, wither	verb:body	muse-glimmer-1.5; Par. 16:137
+morire	verb	to kill	archaic,verb:conflict	mistral-5-nano; Par. 16:137
+moscone	noun	large fly		muse-glimmer-1.5; Inf. 3:66 (Serravalle: “musconibus”; Temple: “hornets”)
+no	adverb	not, no		muse-glimmer-1.5; Inf. 3:80
+no	adverb	lest, that ... not		muse-glimmer-1.5; Inf. 3:80
+nome	noun	name		mistral-5-nano; Par. 18:92
+nome	noun	reputation, fame		mistral-5-nano; Par. 18:92
+nome	noun	noun (in grammar)		mistral-5-nano; Par. 18:92
+novello	adjective	new, recent	poetic	mistral-5-nano; Par. 17:80
+novello	adjective	young	archaic,poetic	mistral-5-nano; Par. 17:80
+novizia	noun	bride	archaic,false_friend:novice	mistral-5-nano; Par. 25:105 (Serravalle: “novitie, idest sponse”)
+oltraggio	noun	wrong, injury		muse-glimmer-1.5; Par. 33:57
+oltraggio	noun	excess, greatness	false_friend	muse-glimmer-1.5; Par. 33:57
+ombrare	verb	to startle, take a false fright	verb:emotion,false_friend	printed English; Inf. 2:48 (Serravalle: “umbram timet”)
+ora	noun	hour, time		muse-glimmer-1.5; Purg. 1:115
+ora	noun	breath	false_friend	printed English; Purg. 1:115
+orbita	noun	track, orbit, course	latinism	muse-glimmer-1.5; Par. 12:112
+oriafiamma	noun	oriflame, golden standard		printed English; Par. 31:127
+osare	verb	to dare, to venture	archaic,verb:modal	mistral-5-nano; Inf. 15:43
+pagano	noun	member of the Pagani family		mistral-5-nano; Purg. 14:118
+pareggio	noun	arm of the sea, inlet	false_friend:draw	muse-glimmer-1.5; Par. 23:67 (Serravalle: “unum brachium maris”)
+paricida	noun	parricide		mistral-5-nano; Purg. 20:104
+patteggiato	adjective	under treaty, by agreement		muse-glimmer-1.5; Inf. 21:95
+pazzo	adjective	Pazzi (family name)		mistral-5-nano; Inf. 12:137; Inf. 21:123
+pazzo	adjective	mad, furious		mistral-5-nano; Inf. 12:137; Inf. 21:123
+peltro	noun	pelf		printed English; Inf. 1:103
+perdono	noun	pardon, forgiveness		muse-glimmer-1.5; Purg. 13:62
+perdono	noun	indulgence	latinism	muse-glimmer-1.5; Purg. 13:62
+piaggiare	verb	to tack, pretend to be equally well disposed to both parties	verb:social,false_friend	printed English; Inf. 6:69, note
+pieno	noun	fullness, full measure		muse-glimmer-1.5; Inf. 8:32
+pieno	noun	one full of		printed English; Inf. 8:32
+pietà	noun	pity, compassion		mistral-5-nano; Inf. 1:21; Par. 4:105
+pietà	noun	misery, distress	archaic,false_friend	mistral-5-nano; Inf. 1:21; Par. 4:105
+pietà	noun	piety, reverence	false_friend	mistral-5-nano; Inf. 1:21; Par. 4:105
+poggiare	verb	to lean, rest	verb:position	muse-glimmer-1.5; Par. 6:117
+poggiare	verb	to mount upward	verb:motion	printed English; Par. 6:117
+polso	noun	pulse		mistral-5-nano; Inf. 1:90
+poltro	noun	untamed (beast), coward		muse-glimmer-1.5; Purg. 24:135 (Serravalle: “indomite”)
+porto	noun	port, harbor, haven		mistral-5-nano; Inf. 3:91; Par. 1:112
+preciso	adjective	precise, exact	latinism	muse-glimmer-1.5; Par. 30:30
+preciso	adjective	cut off, truncated	latinism,false_friend	muse-glimmer-1.5; Par. 30:30
+procedere	verb	to proceed, advance, go forward	verb:motion	muse-glimmer-1.5; Purg. 9:52; Purg. 16:98
+procedere	verb	to come from, arise	verb:being	muse-glimmer-1.5; Purg. 9:52; Purg. 16:98
+procedere	verb	to precede, lead	verb:motion	printed English; Purg. 9:52; Purg. 16:98
+prova	noun	proof, evidence		mistral-5-nano; Inf. 8:114; Inf. 31:94; Purg. 30:117
+prova	noun	trial, test, contest		mistral-5-nano; Inf. 8:114; Inf. 31:94; Purg. 30:117
+prova	noun	effect, result	archaic	mistral-5-nano; Inf. 8:114; Inf. 31:94; Purg. 30:117
+prova	noun	deed, exploit	archaic	mistral-5-nano; Inf. 8:114; Inf. 31:94; Purg. 30:117
+prova	noun	vying with one another (a prova)		printed English; Inf. 8:114; Inf. 31:94; Purg. 30:117
+provo	adverb	near, at hand	archaic	muse-glimmer-1.5; Inf. 12:93 (Serravalle: “propinqui”)
+pulito	adjective	polished, clean	false_friend	muse-glimmer-1.5; Purg. 9:95
+puntone	noun	point (of a sword)		muse-glimmer-1.5; Purg. 9:113
+quando	adverb	when, whenever		mistral-5-nano; Purg. 25:126
+quando	adverb	from time to time		mistral-5-nano; Purg. 25:126
+quia	noun	that it is	archaic	muse-glimmer-1.5; Purg. 3:37, note
+quiritta	adverb	here, in this place	archaic	muse-glimmer-1.5; Purg. 17:86
+raffigurare	verb	to make out, discern	verb:perception,false_friend	muse-glimmer-1.5; Inf. 31:35; Par. 3:63
+raffigurare	verb	to recognize, recollect	verb:cognition	muse-glimmer-1.5; Inf. 31:35; Par. 3:63
+ragione	noun	reason		mistral-5-nano; Inf. 30:145
+ragione	noun	ground, cause		mistral-5-nano; Inf. 30:145
+ragione	noun	discourse, argument		mistral-5-nano; Inf. 30:145
+ragione	noun	right, justice		muse-glimmer-1.5; Inf. 30:145
+ragione	noun	account, reckoning		mistral-5-nano; Inf. 30:145
+rame	noun	copper, brass		muse-glimmer-1.5; Inf. 14:108
+reggimento	noun	government, rule	archaic,false_friend:regiment	mistral-5-nano; Purg. 31:123 (Serravalle: “actibus et factis”)
+reggimento	noun	conduct, actions	archaic,false_friend:regiment	mistral-5-nano; Purg. 31:123 (Serravalle: “actibus et factis”)
+renduto	adjective	given over, surrendered	latinism	muse-glimmer-1.5; Purg. 20:54
+rio	noun	stream, river		muse-glimmer-1.5; Inf. 22:64
+rio	noun	sin		muse-glimmer-1.5; Inf. 22:64
+rio	noun	sinner, criminal		muse-glimmer-1.5; Inf. 22:64
+riparo	noun	defence, protection		muse-glimmer-1.5; Par. 22:150
+riparo	noun	rampart, bulwark		muse-glimmer-1.5; Par. 22:150
+riparo	noun	place of repair	false_friend:shelter	printed English; Par. 22:150
+ristretto	adjective	restrained, contracted		muse-glimmer-1.5; Purg. 24:119
+ristretto	adjective	close together		muse-glimmer-1.5; Purg. 24:119
+riversato	adjective	reversed, overturned	false_friend:poured out	muse-glimmer-1.5; Inf. 33:93
+rocco	noun	pastoral staff with an ornament shaped like a rook at chess		printed English; Purg. 24:30, note
+rovinare	verb	to rush headlong, fall	verb:motion	muse-glimmer-1.5; Purg. 5:123; Par. 32:138
+saggio	noun	sage, wise man		muse-glimmer-1.5; Purg. 27:67
+saggio	noun	trial, sample	false_friend:essay	muse-glimmer-1.5; Purg. 27:67
+salutevole	adjective	saluting, greeting	archaic	mistral-5-nano; Inf. 4:98
+sarta	noun	rope, cable	false_friend	muse-glimmer-1.5; Inf. 27:81
+savio	noun	wise man, sage		muse-glimmer-1.5; Inf. 27:52
+savio	noun	the Savio river		mistral-5-nano; Inf. 27:52
+sbigottire	verb	to be dismayed, to lose heart	verb:emotion	mistral-5-nano; Inf. 8:122
+scacco	noun	chessboard	archaic	mistral-5-nano; Par. 28:93
+scandalo	noun	scandal		muse-glimmer-1.5; Inf. 28:35
+scempio	noun	slaughter, carnage		muse-glimmer-1.5; Purg. 16:55
+scempio	noun	simple, uncompounded	archaic	muse-glimmer-1.5; Purg. 16:55
+scheggia	noun	splinter, chip, fragment		muse-glimmer-1.5; Inf. 18:71
+scheggia	noun	point, peak, jagged ridge	poetic	muse-glimmer-1.5; Inf. 18:71
+secca	noun	dry land, earth	false_friend:shoal	muse-glimmer-1.5; Inf. 34:113
+secolo	noun	world	false_friend:century	muse-glimmer-1.5; Par. 33:95
+secolo	noun	age, era	false_friend:century	muse-glimmer-1.5; Par. 33:95
+secolo	noun	century, long period of time		muse-glimmer-1.5; Par. 33:95
+sene	noun	old man, elder	archaic	mistral-5-nano; Par. 31:59
+sereno	adjective	clear, serene, calm		muse-glimmer-1.5; Purg. 1:14
+sesto	adjective	sixth		muse-glimmer-1.5; Inf. 4:148
+sesto	adjective	of six		printed English; Inf. 4:148
+sesto	noun	quarter (of Florence)	archaic	mistral-5-nano; Par. 16:41; Par. 19:40
+sesto	noun	compass (drawing instrument)	archaic	mistral-5-nano; Par. 16:41; Par. 19:40
+sfregiare	verb	to deprive, to strip	verb:possession,false_friend	muse-glimmer-1.5; Purg. 8:128
+soffolcere	verb	to rest	verb:position	printed English; Inf. 29:5 (Serravalle: “submergitur, idest inclinatur”); Par. 23:130
+soffolcere	verb	to be packed, crammed	archaic,verb:position	muse-glimmer-1.5; Inf. 29:5 (Serravalle: “submergitur, idest inclinatur”); Par. 23:130
+soggiogare	verb	to dominate, to subdue	verb:conflict	muse-glimmer-1.5; Purg. 12:101
+sorpresa	noun	thing received in exchange	false_friend:surprise	mistral-5-nano; Par. 5:59
+sorte	noun	lot, fate, condition		muse-glimmer-1.5; Inf. 20:93
+sorte	noun	augury, omen		muse-glimmer-1.5; Inf. 20:93
+sospettoso	adjective	fearful	archaic,false_friend:suspicious	mistral-5-nano; Par. 12:39
+sostenere	verb	to endure, to bear	verb:conflict	mistral-5-nano; Inf. 26:72; Inf. 30:42
+sostenere	verb	to support, to hold up	verb:contact	mistral-5-nano; Inf. 26:72; Inf. 30:42
+sostenere	verb	to undertake, to carry on	verb:aspect	mistral-5-nano; Inf. 26:72; Inf. 30:42
+sostenere	verb	to refrain, to restrain oneself	verb:aspect,archaic	mistral-5-nano; Inf. 26:72; Inf. 30:42
+spanna	noun	palm (of the hand)	archaic	mistral-5-nano; Inf. 6:25
+spanna	noun	span (unit of length)		mistral-5-nano; Inf. 6:25
+spazzo	noun	space, plain, ground	archaic	muse-glimmer-1.5; Inf. 14:13
+spingare	verb	to sprawl (with the feet)	verb:motion	printed English; Inf. 19:120
+spoglia	noun	spoils, booty		muse-glimmer-1.5; Inf. 13:103 (Serravalle: “spoliis, idest corporibus”)
+spoglia	noun	body		muse-glimmer-1.5; Inf. 13:103 (Serravalle: “spoliis, idest corporibus”)
+stanziare	verb	to resolve, to decide	archaic,verb:modal	mistral-5-nano; Inf. 25:10; Purg. 6:54
+stanziare	verb	to suppose, to deem	archaic,verb:cognition	mistral-5-nano; Inf. 25:10; Purg. 6:54
+stenebrare	verb	to dispel darkness	archaic,verb:light	mistral-5-nano; Purg. 22:62
+strambo	adjective	made of rushes	false_friend:odd	muse-glimmer-1.5; Inf. 19:27
+strupo	noun	adultery	archaic,false_friend	mistral-5-nano; Inf. 7:12
+succhio	noun	borer, auger, gimlet		printed English; Inf. 27:48, note (Serravalle: “suggimentum”)
+suolo	noun	ground, soil, earth		muse-glimmer-1.5; Purg. 2:15
+suolo	noun	floor, bottom		mistral-5-nano; Purg. 2:15
+svernare	verb	to emerge from winter	archaic,poetic,verb:change,false_friend:spend winter	mistral-5-nano; Par. 27:142; Par. 28:118
+svernare	verb	to sing (figurative)	archaic,poetic,verb:sound,false_friend:spend winter	mistral-5-nano; Par. 27:142; Par. 28:118
+sì	adverb	so, thus		muse-glimmer-1.5; Inf. 19:44; Purg. 21:12
+sì	adverb	till, until		printed English; Inf. 19:44; Purg. 21:12
+tardare	verb	to be slow, to be late, to lag	archaic,verb:aspect	mistral-5-nano; Inf. 9:9; Inf. 21:25
+tardare	verb	to delay, to hold back, to retard	archaic,verb:aspect	mistral-5-nano; Inf. 9:9; Inf. 21:25
+tardare	verb	to long, seem long (impersonal)	verb:emotion	printed English; Inf. 9:9; Inf. 21:25
+tempio	noun	temple		muse-glimmer-1.5; Purg. 20:91-93, note
+tempio	noun	Order of the Templars		printed English; Purg. 20:91-93, note
+tempo	noun	time, period		muse-glimmer-1.5; Inf. 15:58
+tempo	noun	early (per tempo)		printed English; Inf. 15:58
+terragno	adjective	of the land, earthen		mistral-5-nano; Purg. 12:17
+torma	noun	troop, company	archaic	mistral-5-nano; Inf. 30:43 (Serravalle: “equam turme”)
+torma	noun	troop (of horses)		printed English; Inf. 30:43 (Serravalle: “equam turme”)
+tornare	verb	to return, come back	verb:motion	muse-glimmer-1.5; Inf. 26:136; Inf. 13:69
+tornare	verb	to turn	verb:motion	muse-glimmer-1.5; Inf. 26:136; Inf. 13:69
+tornare	verb	to be turned to, be changed to	verb:change	printed English; Inf. 26:136; Inf. 13:69
+tragedia	noun	tragedy		mistral-5-nano; Inf. 20:113
+travolto	adjective	transposed	false_friend:swept away	printed English; Purg. 33:66
+trullare	verb	to utter the vilest sound	verb:body	printed English; Inf. 28:24
+tutto	adverb	wholly, entirely, completely, all		muse-glimmer-1.5; Inf. 14:125
+tutto	adverb	although, even though	poetic	muse-glimmer-1.5; Inf. 14:125
+unghia	noun	fingernail, claw		mistral-5-nano; Purg. 16:99
+unghia	noun	hoof		mistral-5-nano; Purg. 16:99
+unquanche	adverb	ever, at any time	archaic	mistral-5-nano; Inf. 33:140
+usata	noun	habit	archaic	mistral-5-nano; Purg. 22:81
+vapore	noun	vapour, mist, exhalation		muse-glimmer-1.5; Purg. 5:37; Purg. 11:6
+vapore	noun	flame, fire	false_friend	muse-glimmer-1.5; Purg. 5:37; Purg. 11:6
+vapore	noun	effluence (figurative)	poetic	mistral-5-nano; Purg. 5:37; Purg. 11:6
+veramente	adverb	truly, indeed		muse-glimmer-1.5; Par. 1:10; Par. 7:61
+veramente	adverb	nathless, but	false_friend	printed English; Par. 1:10; Par. 7:61
+via	adverb	away, off, onwards		mistral-5-nano; Purg. 8:39
+via	adverb	much, far	archaic	mistral-5-nano; Purg. 8:39
+via	adverb	immediately, at once	archaic	mistral-5-nano; Purg. 8:39
+villano	noun	peasant, rustic	false_friend	muse-glimmer-1.5; Inf. 33:150
+villano	noun	rude, clownish person		muse-glimmer-1.5; Inf. 33:150
+vuoto	noun	vacancy, in vain		printed English; Par. 3:28; Inf. 8:19
+zabì	verb	invented word of no known language	verb:speech	names in the verse, words of the open drafts; Inf. 31:67
 zavorra	noun	ballast, load		Serravalle on Inf. 25:142: sand laid in ships, and the place called by it (ocr/la/0369.txt)

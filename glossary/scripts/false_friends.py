@@ -7,8 +7,8 @@ The present-day sense of the settled words whose `false_friend` has no value yet
 - show: prints the prompt of the first batch, and the number of batches and their
   size on the standard error
 
-`review.py settle` takes over an answer that says the same as a value that was
-judged right, and leaves the word in the table otherwise.
+`review.py settle` takes over an answer that is a value judged right, or that
+review/false-friend/values.tsv names, and leaves the word in the table otherwise.
 """
 
 import argparse
@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field
 import llm
 from sources import EVIDENCE, read_tsv
 
-DRAFT = EVIDENCE / "false-friends-open.jsonl"
+DRAFTS = [EVIDENCE / f"false-friends-{name}.jsonl" for name in ("nano", "glimmer")]
 
 
 class Word(BaseModel):
@@ -61,13 +61,13 @@ def main():
     modes = parser.add_subparsers(dest="mode", required=True)
     drafting = modes.add_parser("draft")
     llm.add_arguments(drafting)
-    drafting.add_argument("-o", "--output", type=llm.Path, default=DRAFT,
-                          help="JSONL file of the answers; what is in it is not asked again (default: evidence/false-friends-open.jsonl)")
+    drafting.add_argument("-o", "--output", type=llm.Path, required=True,
+                          help="JSONL file of the answers; what is in it is not asked again")
     showing = modes.add_parser("show")
     for mode in (drafting, showing):
         mode.add_argument("--size", type=int, default=50, help="words in a batch (default: 50)")
     args = parser.parse_args()
-    done = llm.read_draft(args.output if args.mode == "draft" else DRAFT)
+    done = llm.read_draft(args.output) if args.mode == "draft" else {}
     keys = [(row["lemma"], row["pos"]) for row in read_tsv(EVIDENCE / "unsettled-false-friends.tsv")]
     left = [key for key in keys if key not in done]
     todo = [left[i:i + args.size] for i in range(0, len(left), args.size)]

@@ -1,0 +1,197 @@
+{"key": ["Madonna", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lady", "Virgin Mary", "woman"]}
+{"key": ["accattare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["buy", "beg"]}
+{"key": ["accidente", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["accident", "damn"]}
+{"key": ["acquisto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["purchase", "acquisition"]}
+{"key": ["affiggere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["post", "attach", "pin up"]}
+{"key": ["affollare", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["crowd", "fill up"]}
+{"key": ["aguglia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["needle"]}
+{"key": ["alimento", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["food", "nourishment"]}
+{"key": ["anzi", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["rather", "instead", "even more"]}
+{"key": ["anziano", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["elderly person", "senior"]}
+{"key": ["apprendere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["learn", "understand"]}
+{"key": ["argomentare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["argue", "discuss"]}
+{"key": ["arto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["limb"]}
+{"key": ["aspetto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["appearance", "aspect", "wait"]}
+{"key": ["assolvere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["acquit", "absolve", "fulfill"]}
+{"key": ["assommare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["total", "sum up", "amount to"]}
+{"key": ["atterrare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["land", "knock down", "crash"]}
+{"key": ["augurare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["wish", "hope"]}
+{"key": ["aula", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["classroom", "hall"]}
+{"key": ["avverare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["make true", "realize", "happen"]}
+{"key": ["bando", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["ban", "proclamation", "notice"]}
+{"key": ["barba", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["beard", "barber"]}
+{"key": ["bolgia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["hell circle", "pit"]}
+{"key": ["branca", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["paw", "claw"]}
+{"key": ["brigata", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["brigade", "company", "gang"]}
+{"key": ["brolo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["orchard", "garden"]}
+{"key": ["calla", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["calla lily"]}
+{"key": ["capestro", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["noose"]}
+{"key": ["cappello", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["hat", "cap"]}
+{"key": ["cava", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["quarry", "pit"]}
+{"key": ["cesso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["toilet"]}
+{"key": ["chiappa", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["buttock", "hip"]}
+{"key": ["ciglio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["eyelid", "edge"]}
+{"key": ["circuire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["surround", "go around", "bribe"]}
+{"key": ["clima", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["climate", "weather"]}
+{"key": ["colto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["educated", "cultivated", "learned"]}
+{"key": ["coma", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["coma"]}
+{"key": ["compagna", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["companion", "partner", "comrade"]}
+{"key": ["compito", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["homework", "assignment", "task"]}
+{"key": ["comportare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["behave", "imply", "bring about"]}
+{"key": ["condotto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["duct", "pipe", "aqueduct"]}
+{"key": ["contumacia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["default judgment", "contempt court"]}
+{"key": ["convenire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["suit", "agree", "be fitting"]}
+{"key": ["convento", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["convent", "monastery"]}
+{"key": ["coppo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["pot", "earthenware pot"]}
+{"key": ["cornice", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["frame", "cornice", "border"]}
+{"key": ["cotenna", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["rind", "pork rind"]}
+{"key": ["cruccio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["worry", "grief", "torment"]}
+{"key": ["deludere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["disappoint", "deceive"]}
+{"key": ["difendere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["defend", "protect"]}
+{"key": ["dimettere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["dismiss", "discharge", "resign"]}
+{"key": ["dimora", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["residence", "stay", "dwelling"]}
+{"key": ["disanimato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["discouraged", "lifeless", "disheartened"]}
+{"key": ["disbrigare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["settle", "handle", "dispatch"]}
+{"key": ["discettare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["discuss", "debate"]}
+{"key": ["dischiudere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["open", "reveal", "uncover"]}
+{"key": ["discorrere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["talk", "discuss", "flow"]}
+{"key": ["discorso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["speech", "talk", "conversation"]}
+{"key": ["discreto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["discreet", "moderate", "decent"]}
+{"key": ["disdire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["cancel", "break", "unsay"]}
+{"key": ["disonesto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["dishonest", "corrupt"]}
+{"key": ["dispensa", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["exemption", "pantry", "dispensation"]}
+{"key": ["dispetto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["spite", "prank"]}
+{"key": ["divenire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["become"]}
+{"key": ["dubitare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["doubt"]}
+{"key": ["esempio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["example"]}
+{"key": ["felicitare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["congratulate"]}
+{"key": ["feroce", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["fierce", "cruel"]}
+{"key": ["fesso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["idiot", "fool"]}
+{"key": ["fiordaliso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["cornflower"]}
+{"key": ["fiore", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["flower"]}
+{"key": ["fornire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["supply", "provide", "furnish"]}
+{"key": ["fortunato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lucky", "fortunate"]}
+{"key": ["freddura", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["blunder", "stupid joke"]}
+{"key": ["frusto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["piece", "fragment", "slice"]}
+{"key": ["galeotto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["convict", "jailbird"]}
+{"key": ["gentile", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["gentleman", "lady"]}
+{"key": ["geometra", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["surveyor", "draftsman"]}
+{"key": ["giga", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["gigabyte"]}
+{"key": ["gorgiera", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["ruff", "gorget"]}
+{"key": ["governo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["government", "rule"]}
+{"key": ["grasso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["fat", "greasy"]}
+{"key": ["grazioso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["graceful", "charming", "cute"]}
+{"key": ["grosso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["big", "large", "thick"]}
+{"key": ["grotta", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["cave", "grotto"]}
+{"key": ["illustrare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["illustrate", "explain"]}
+{"key": ["impari", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["odd", "unequal", "uneven"]}
+{"key": ["impennare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["pitch up", "tilt"]}
+{"key": ["impetrare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["obtain", "get"]}
+{"key": ["ingiuria", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["insult", "injury"]}
+{"key": ["intenzione", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["intention", "purpose"]}
+{"key": ["intoppo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["obstacle", "hitch", "snag"]}
+{"key": ["involuto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["convoluted", "complex"]}
+{"key": ["labbia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lip"]}
+{"key": ["lacca", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lacquer", "varnish"]}
+{"key": ["lanciare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["throw", "launch"]}
+{"key": ["lapillo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["pebble"]}
+{"key": ["larghezza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["width", "breadth"]}
+{"key": ["leggermente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lightly", "slightly"]}
+{"key": ["legista", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["legal expert", "lawyer"]}
+{"key": ["lezione", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lesson"]}
+{"key": ["lista", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["list"]}
+{"key": ["lonza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["loin", "lynx"]}
+{"key": ["mancia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["tip"]}
+{"key": ["margarita", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["daisy"]}
+{"key": ["masnada", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["gang"]}
+{"key": ["minuzia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["detail", "trifle"]}
+{"key": ["mobile", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["furniture"]}
+{"key": ["mora", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["blackberry", "mulberry"]}
+{"key": ["nicchiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["hide"]}
+{"key": ["noiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["bore"]}
+{"key": ["occhiaia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["eye socket"]}
+{"key": ["onesto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["honest"]}
+{"key": ["ospizio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["hospice", "shelter"]}
+{"key": ["ostello", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["hostel"]}
+{"key": ["parecchio", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["quite", "a lot"]}
+{"key": ["parente", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["relative"]}
+{"key": ["partire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["leave", "depart"]}
+{"key": ["partito", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["decided"]}
+{"key": ["podestà", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["magistrate", "mayor"]}
+{"key": ["posta", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["mail", "post office"]}
+{"key": ["prevenire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["prevent"]}
+{"key": ["processo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["trial", "process"]}
+{"key": ["pullulare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["swarm", "teem"]}
+{"key": ["quindi", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["therefore"]}
+{"key": ["quisquilia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["trifle", "rubbish"]}
+{"key": ["rabbuffare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["scold", "rebuke"]}
+{"key": ["rancio", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["rancid"]}
+{"key": ["randa", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sail"]}
+{"key": ["rapina", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["robbery"]}
+{"key": ["rassegnare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["resign", "submit"]}
+{"key": ["rattezza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["speed"]}
+{"key": ["ratto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["swift", "rapid"]}
+{"key": ["recluso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["imprisoned", "recluse"]}
+{"key": ["religione", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["religion"]}
+{"key": ["rene", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["kidney"]}
+{"key": ["revocare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["revoke", "repeal"]}
+{"key": ["ricettare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["receive"]}
+{"key": ["ridurre", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["reduce"]}
+{"key": ["rifratto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["refracted"]}
+{"key": ["rilegato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["bound"]}
+{"key": ["riprovare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["retry", "try again"]}
+{"key": ["risentire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["feel again", "hear again"]}
+{"key": ["risiedere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["reside"]}
+{"key": ["ristoro", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["refreshment", "rest"]}
+{"key": ["rotta", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["route", "breakage"]}
+{"key": ["sale", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["salt"]}
+{"key": ["scaglione", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["batch", "cohort"]}
+{"key": ["scandere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["scan"]}
+{"key": ["scoglio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["rock", "reef"]}
+{"key": ["sconoscente", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["ungrateful"]}
+{"key": ["scorgere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["notice", "spot", "glimpse"]}
+{"key": ["scorto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["accompanied", "escorted"]}
+{"key": ["scuola", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["school"]}
+{"key": ["selvaggio", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["wild", "savage"]}
+{"key": ["sensibile", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sensitive", "perceptive"]}
+{"key": ["sentenza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sentence", "verdict", "judgment"]}
+{"key": ["sette", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sect", "cult"]}
+{"key": ["sicuramente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["surely", "certainly"]}
+{"key": ["smagato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["bewildered", "dazed", "lost"]}
+{"key": ["smalto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["enamel", "nail polish", "gloss"]}
+{"key": ["snello", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["slim", "slender"]}
+{"key": ["soffrire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["suffer"]}
+{"key": ["sopprimere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["suppress", "kill"]}
+{"key": ["sortire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["emerge", "take effect"]}
+{"key": ["sospettare", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["suspect"]}
+{"key": ["spiacente", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sorry", "regretful"]}
+{"key": ["spirare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["expire", "die"]}
+{"key": ["stallo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["deadlock", "stall"]}
+{"key": ["stemperare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["dilute", "temper", "soften"]}
+{"key": ["studiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["study"]}
+{"key": ["succinto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["concise", "brief"]}
+{"key": ["suscitare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["arouse", "provoke", "raise"]}
+{"key": ["temprato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["tempered", "hardened"]}
+{"key": ["tentare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["try", "attempt"]}
+{"key": ["terra", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["earth", "land", "ground"]}
+{"key": ["testo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["text"]}
+{"key": ["tosto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["soon", "quick"]}
+{"key": ["travolgere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["overwhelm", "sweep away"]}
+{"key": ["trescare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["frolic", "play"]}
+{"key": ["tripudio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["triumph", "rejoicing"]}
+{"key": ["tristizia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["sadness"]}
+{"key": ["ultimamente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["lately", "recently"]}
+{"key": ["umore", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["mood", "humor"]}
+{"key": ["vaghezza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["vagueness", "charm"]}
+{"key": ["vagina", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["vagina", "sheath"]}
+{"key": ["vaneggiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["rave", "fantasize", "daydream"]}
+{"key": ["vanità", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["vanity"]}
+{"key": ["verdura", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["vegetable", "greens"]}
+{"key": ["vice", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["deputy", "vice"]}
+{"key": ["vicenda", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["event", "incident", "story"]}
+{"key": ["vigilia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["eve", "vigil"]}
+{"key": ["villana", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["peasant woman", "rustic"]}
+{"key": ["viso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["face"]}
+{"key": ["viziato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["spoiled", "pampered", "corrupt"]}
+{"key": ["vizzo", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["fat"]}
+{"key": ["zona", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": ["zone", "area"]}

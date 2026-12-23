@@ -1,0 +1,2 @@
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 35, "input_tokens": 12715, "output_tokens": 1237, "reasoning_tokens": 495, "cached_tokens": 0, "total_tokens": 13952, "seconds": 4.9, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 34, "input_tokens": 11318, "output_tokens": 906, "reasoning_tokens": 163, "cached_tokens": 0, "total_tokens": 12224, "seconds": 3.8, "rejected": []}

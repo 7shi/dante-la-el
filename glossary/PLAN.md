@@ -26,9 +26,9 @@ What has to be covered now, against the settled drafts:
 
 | | Now | Settled |
 |---|---:|---:|
-| Entities `(canonical, category)` | 1,257 | 1,188 |
-| Content words `(lemma, pos)` | 6,547 | 6,311 |
-| Foreign passages | 69 | 0 |
+| Entities `(canonical, category)` | 1,257 | 1,257 |
+| Content words `(lemma, pos)` | 6,547 | 6,543 |
+| Foreign passages | 69 | 69 |
 
 Of the 6,547 words, 3,347 are nouns, 1,666 verbs, 1,288 adjectives, and 246
 adverbs; 3,116 occur once.
@@ -98,19 +98,13 @@ mistral-5-nano. They were compared with a reference and with the verse
 ([review/README.md](review/README.md)). The editions of this repository, the reason
 why the glossary is made here, were hardly used for that. From here on they decide.
 
-1. **Draft the open entries again, with the editions in the prompt**: 236 words and
-   69 entities, by muse-glimmer and by mistral-5-nano. The prompt has Serravalle's
-   commentary and the printed notes now, up to 20 places of a word instead of 12,
-   and the rule that the senses have to cover every place. The user runs the models
-   ([README.md](README.md#the-drafts-with-the-editions)): 26 calls for each.
-   Together with it the 69 foreign passages (2 calls) and the present-day sense of
-   197 words for `false_friend` (4 calls), which the editions cannot give.
-2. **Choose between the two drafts by the editions** (`scripts/witnesses.py word LEMMA
-   POS`). If neither is right, the words of the printed English, which is in the
-   public domain, go into `corrections/` with their source. No gloss is written by
-   hand in other words, since a commercial model does this work; what Serravalle
-   says in Latin decides which gloss is right, and is not translated into one.
-   `review.py settle` has to read the new drafts and the verdicts then.
+1. **Settle the last four words.** `gesta` (Serravalle has a company of warriors, but
+   no English does), `rompere` (*Inf.* 5:55, given over to a vice), and `fonda` and
+   `ibornio`, where Oelsner has another word (`variants.tsv`), need an English gloss
+   that the editions bear out.
+2. **Find the value of 48 `false_friend`s** (`evidence/unsettled-false-friends.tsv`).
+   For some both open models were asked and gave no right one; the others, in
+   `corrections/`, have not been asked yet (`scripts/false_friends.py draft`).
 3. **Check the settled entries by the editions.** Done for the words that occur once
    and whose gloss shares no word with the printed English: of 563, 9 were wrong,
    and the others were synonyms. Not done: the words that occur more often, of
