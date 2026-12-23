@@ -105,11 +105,16 @@ why the glossary is made here, were hardly used for that. From here on they deci
 2. **Find the value of 48 `false_friend`s** (`evidence/unsettled-false-friends.tsv`).
    For some both open models were asked and gave no right one; the others, in
    `corrections/`, have not been asked yet (`scripts/false_friends.py draft`).
-3. **Check the settled entries by the editions.** Done for the words that occur once
-   and whose gloss shares no word with the printed English: of 563, 9 were wrong,
-   and the others were synonyms. Not done: the words that occur more often, of
-   which 1,912 have a verse where the gloss and the English share no word.
-4. Review `realm_term` and the other flags, words in `variants.tsv`, and homographs
+3. **Check the settled entries by the editions.** Done where the gloss shares no
+   word with the printed English. Of the 563 words that occur once, 9 were wrong,
+   and the others were synonyms. Of the words that occur more often, 50 lacked a
+   sense, which `corrections/` now has from the printed English. For these the
+   English word that answers to the Italian one was estimated from all the verses.
+   Not found this way: a sense missing in a verse whose English has a word of the
+   gloss by chance. Not looked at closely: the most frequent verbs (`essere`,
+   `avere`).
+4. Review `realm_term` and the other flags (also `false_friend` for the senses added
+   in step 3), words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).
 5. `make check` with nothing missing, then update README.md.
 6. After confirmation, copy the tables and run `make check` in dante-corpus.

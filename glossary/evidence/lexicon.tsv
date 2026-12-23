@@ -112,7 +112,7 @@ quasi	adverb	52	Inf. 1:31, Inf. 5:72, Inf. 7:36, Inf. 10:41, Inf. 11:105, Inf. 1
 cominciare	noun	9	Inf. 1:31, Inf. 2:39, Inf. 2:42, Inf. 3:24, Inf. 9:11, Purg. 4:89, Purg. 30:22, Par. 14:9, Par. 21:35	cominciar
 erta	noun	2	Inf. 1:31, Inf. 8:128	erta
 lonza	noun	2	Inf. 1:32, Inf. 16:108	lonza
-leggero	adjective	10	Inf. 1:32, Inf. 5:75, Inf. 21:33, Inf. 30:82, Purg. 2:41, Purg. 4:92, Purg. 8:21, Purg. 12:12, Purg. 17:7, Purg. 24:69	leggero, leggera, leggeri
+leggero	adjective	11	Inf. 1:32, Inf. 5:75, Inf. 21:33, Inf. 30:82, Purg. 2:41, Purg. 4:92, Purg. 8:21, Purg. 11:19, Purg. 12:12, Purg. 17:7, Purg. 24:69	leggero, leggera, leggeri, legger
 presto	adjective	14	Inf. 1:32, Inf. 15:93, Inf. 25:133, Inf. 30:110, Inf. 31:108, Purg. 6:79, Purg. 19:26, Purg. 26:31, Purg. 28:83, Purg. 30:14, Par. 8:32, Par. 21:67, Par. 24:50, Par. 29:60	presta, presto, presti
 molto	adverb	29	Inf. 1:32, Inf. 3:45, Inf. 3:65, Inf. 8:52, Inf. 9:128, Inf. 14:125, Inf. 20:79, Inf. 23:36, Inf. 31:103, Purg. 1:60, Purg. 3:145, Purg. 12:94, Purg. 14:21, Purg. 20:70, Purg. 23:92, Purg. 23:99, Purg. 24:88, Purg. 24:104, Purg. 25:84, Par. 1:58, Par. 7:62, Par. 9:28, Par. 11:55, Par. 12:49, Par. 16:81, Par. 19:57, Par. 19:135, Par. 21:107, Par. 30:84	molto, molt
 pelo	noun	14	Inf. 1:33, Inf. 3:83, Inf. 12:109, Inf. 23:19, Inf. 25:119, Inf. 32:42, Inf. 34:75, Inf. 34:80, Inf. 34:108, Inf. 34:119, Purg. 1:34, Purg. 2:36, Purg. 16:6, Par. 9:99	pel, pelo, peli
@@ -963,7 +963,7 @@ licito	adjective	5	Inf. 5:56, Purg. 6:118, Purg. 7:41, Purg. 26:128, Par. 1:55	l
 biasimo	noun	5	Inf. 5:57, Inf. 7:93, Inf. 11:84, Purg. 18:60, Par. 4:59	biasmo, biasimo
 condurre	verb	23	Inf. 5:57, Inf. 5:106, Inf. 7:74, Inf. 16:64, Inf. 18:56, Inf. 27:50, Inf. 32:6, Purg. 1:69, Purg. 4:63, Purg. 5:6, Purg. 7:71, Purg. 11:138, Purg. 13:17, Purg. 13:18, Purg. 13:139, Purg. 20:33, Purg. 22:88, Purg. 23:85, Purg. 30:140, Purg. 32:76, Par. 2:8, Par. 10:86, Par. 26:11	conduce, condusse, condotto, conduca, condotta, condussi, conduco, conducerlo, conduci, condur, condurre, conducessi, condotti, conducemi
 Semiramis	noun	1	Inf. 5:58	semiramìs
-leggere	verb	19	Inf. 5:58, Inf. 5:127, Inf. 5:133, Inf. 5:138, Inf. 10:65, Inf. 14:17, Inf. 19:85, Inf. 22:118, Purg. 3:126, Purg. 11:19, Purg. 23:32, Purg. 26:85, Purg. 29:100, Par. 10:137, Par. 12:123, Par. 15:50, Par. 19:72, Par. 26:18, Par. 29:71	legge, leggemmo, leggi, leggendo, leggiavamo, letto, letta, legger, leggerebbe, legga
+leggere	verb	18	Inf. 5:58, Inf. 5:127, Inf. 5:133, Inf. 5:138, Inf. 10:65, Inf. 14:17, Inf. 19:85, Inf. 22:118, Purg. 3:126, Purg. 23:32, Purg. 26:85, Purg. 29:100, Par. 10:137, Par. 12:123, Par. 15:50, Par. 19:72, Par. 26:18, Par. 29:71	legge, leggemmo, leggi, leggendo, leggiavamo, letto, letta, leggerebbe, legga
 succedere	verb	3	Inf. 5:59, Par. 6:114, Par. 32:17	succedette, succeda, succedono
 Nino	noun	1	Inf. 5:59	nino
 sposa	noun	15	Inf. 5:59, Inf. 19:3, Purg. 17:29, Purg. 20:97, Purg. 29:60, Purg. 30:11, Par. 10:140, Par. 11:32, Par. 11:84, Par. 12:43, Par. 25:111, Par. 26:93, Par. 27:40, Par. 31:3, Par. 32:128	sposa, spose, sponsa
@@ -1097,7 +1097,7 @@ forse	adverb	65	Inf. 6:44, Inf. 8:110, Inf. 9:15, Inf. 10:27, Inf. 10:63, Inf. 1
 tirare	verb	22	Inf. 6:44, Inf. 12:63, Inf. 24:113, Inf. 30:29, Purg. 4:46, Purg. 14:146, Purg. 17:130, Purg. 19:66, Purg. 25:73, Purg. 29:108, Purg. 31:95, Purg. 32:49, Par. 4:16, Par. 7:140, Par. 10:142, Par. 15:6, Par. 19:89, Par. 22:123, Par. 23:98, Par. 26:50, Par. 28:129	tira, tirato, tiro, tirando, tirandosi, tirarti, tirati, tirano
 traboccare	verb	1	Inf. 6:50	trabocca
 sacco	noun	3	Inf. 6:50, Inf. 28:26, Par. 22:78	sacco, sacca
-sereno	adjective	9	Inf. 6:51, Inf. 15:49, Purg. 1:14, Purg. 7:74, Par. 6:56, Par. 12:8, Par. 23:25, Par. 28:79, Par. 32:99	sereno, serena, serene, sereni
+sereno	adjective	8	Inf. 6:51, Inf. 15:49, Purg. 1:14, Purg. 7:74, Par. 6:56, Par. 23:25, Par. 28:79, Par. 32:99	sereno, serena, sereni
 cittadino	noun	10	Inf. 6:52, Inf. 6:61, Inf. 8:69, Inf. 13:148, Inf. 26:5, Purg. 6:81, Purg. 13:115, Par. 15:131, Par. 16:90, Par. 16:123	cittadin, cittadini, cittadino
 Ciacco	noun	1	Inf. 6:52	ciacco
 dannoso	adjective	2	Inf. 6:53, Inf. 11:36	dannosa, dannose
@@ -4520,7 +4520,7 @@ balbo	adjective	1	Purg. 19:7	balba
 scialbo	adjective	1	Purg. 19:9	scialba
 scorto	adjective	1	Purg. 19:12	scorta
 colorare	verb	2	Purg. 19:15, Purg. 22:75	colorava, colorare
-serena	noun	2	Purg. 19:19, Purg. 31:45	serena, serene
+serena	noun	3	Purg. 19:19, Purg. 31:45, Par. 12:8	serene, serena
 svegliare	verb	3	Purg. 19:33, Purg. 32:70, Par. 30:83	svegliò, svegliai, svegli
 marca	noun	2	Purg. 19:45, Purg. 26:73	marca, marche
 cigno	noun	1	Purg. 19:46	cigno

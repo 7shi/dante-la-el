@@ -14,7 +14,7 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 | File | Rows | Columns |
 |---|---|---|
 | [build/entities.tsv](build/entities.tsv) | 1,257 entities | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 7,193 senses of 6,543 (lemma, part of speech) pairs; 4 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 7,247 senses of 6,543 (lemma, part of speech) pairs; 4 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
 | [build/foreign.tsv](build/foreign.tsv) | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
