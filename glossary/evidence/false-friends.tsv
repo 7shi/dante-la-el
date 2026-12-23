@@ -11,7 +11,6 @@ affiggere	verb	1	post
 affollare	noun	1	crowd
 aggiustare	verb	1	repair
 agosto	adjective	1	August
-aguglia	noun	1	
 aiuola	noun	1	flower bed
 albergo	noun	1	hotel
 alimento	noun	2	food
@@ -52,7 +51,6 @@ basilica	noun	1	church
 benda	noun	1	bandage
 bisogna	noun	2	need
 bizzarro	adjective	1	odd
-bolgia	noun	1	
 bozza	noun	1	draft
 branca	noun	1	branch
 branca	noun	2	branch
@@ -71,7 +69,6 @@ cesto	noun	1	basket
 chiappa	noun	1	buttock
 ciglio	noun	1	eyelash
 circospetto	adjective	1	circumspect
-circuire	verb	1	
 classe	noun	1	class
 clima	noun	1	climate
 colare	verb	1	strain
@@ -80,7 +77,7 @@ coma	noun	1	coma
 comico	noun	1	funny
 compagna	noun	1	girlfriend
 compilare	verb	1	compile
-compito	adjective	1	
+compito	adjective	1	task
 comportare	verb	1	entail
 comportare	verb	2	entail
 condotta	noun	1	conduct
@@ -148,7 +145,7 @@ fata	noun	1	fairy
 fattura	noun	1	invoice
 fazione	noun	1	faction
 felicitare	verb	1	congratulate
-feroce	adjective	2	
+feroce	adjective	2	fierce
 fesso	adjective	1	fool
 fesso	noun	1	fool
 festino	adjective	1	party
@@ -170,7 +167,7 @@ gentile	adjective	1	polite
 gentile	noun	1	kind
 gentile	noun	2	kind
 geometra	noun	1	surveyor
-giga	noun	1	
+giga	noun	1	gigabyte
 gioviale	adjective	1	cheerful
 giunta	noun	1	committee
 giunta	noun	2	committee
@@ -188,7 +185,7 @@ idolo	noun	1	idol
 illustrare	verb	1	illustrate
 impari	adjective	1	unequal
 impennare	verb	1	pitch up
-impetrare	verb	2	
+impetrare	verb	2	obtain
 impetrato	adjective	1	obtained
 incarico	noun	1	task
 informare	verb	1	inform
@@ -209,7 +206,7 @@ lacca	noun	1	lacquer
 lacuna	noun	1	gap
 lama	noun	1	blade
 lanciare	verb	2	throw
-lapillo	noun	1	
+lapillo	noun	1	pebble
 larghezza	noun	1	width
 larva	noun	1	insect larva
 lascivo	adjective	1	lustful
@@ -248,7 +245,6 @@ mora	noun	1	blackberry
 mostra	noun	1	exhibition
 nazione	noun	2	nation
 negozio	noun	1	shop
-nicchiare	verb	1	
 noce	noun	1	walnut
 noia	noun	1	boredom
 noiare	verb	1	bore
@@ -269,7 +265,7 @@ parente	noun	1	relative
 parlamento	noun	1	parliament
 partire	verb	2	leave
 partita	noun	1	match
-partito	adjective	1	
+partito	adjective	1	political party
 pedone	noun	1	pedestrian
 pennello	noun	2	brush
 perso	adjective	1	lost
@@ -293,15 +289,13 @@ putto	adjective	1	cherub
 putto	adjective	2	cherub
 quindi	adverb	1	therefore
 quisquilia	noun	1	trifle
-rabbuffare	verb	1	
+rabbuffare	verb	1	scold
 raffrontare	verb	1	compare
 ragionare	verb	1	reason
-rancio	adjective	1	
 randa	noun	1	sail
 rapina	noun	2	robbery
 rassegnare	verb	1	resign
 rattezza	noun	1	speed
-ratto	adjective	1	
 recluso	adjective	1	confined
 reggia	noun	1	palace
 religione	noun	1	religion
@@ -310,7 +304,6 @@ rene	noun	1	kidney
 revocare	verb	1	revoke
 revocare	verb	2	revoke
 ribrezzo	noun	1	disgust
-ricettare	verb	1	
 riconoscenza	noun	1	gratitude
 ricoverare	verb	1	shelter
 ridurre	verb	1	reduce
@@ -340,7 +333,7 @@ scoglio	noun	2	rock
 scommettere	verb	1	bet
 sconoscente	adjective	1	ungrateful
 scorgere	verb	2	notice
-scorto	adjective	1	
+scorto	adjective	1	noticed
 scuola	noun	2	school
 selvaggio	adjective	2	wild
 sensato	adjective	1	wise
@@ -353,7 +346,6 @@ sermone	noun	1	sermon
 sette	noun	1	seven
 sicuramente	adverb	1	certainly
 sincero	adjective	1	sincere
-smagato	adjective	1	
 smalto	noun	2	enamel
 snelletto	adjective	1	slim
 snello	adjective	1	slender
@@ -400,14 +392,11 @@ terra	noun	4	land
 testare	verb	1	test
 testo	noun	2	text
 tortura	noun	1	torment
-tosto	adjective	1	
 traccia	noun	2	track
 travagliare	verb	2	tormenting
 travolgere	verb	1	overwhelm
 tresca	noun	1	intrigue
-trescare	verb	1	
 tripudio	noun	1	rejoicing
-tristizia	noun	1	
 tumore	noun	1	tumour
 tuttavia	adverb	1	however
 ultimamente	adverb	1	recently
@@ -435,5 +424,4 @@ villana	noun	1	rude
 virtualmente	adverb	1	virtually
 viso	noun	2	face
 viziato	adjective	1	spoiled
-vizzo	adjective	1	
 zona	noun	1	area

@@ -126,6 +126,8 @@ def false_friend_values(first: dict, redone: dict, used: dict) -> list[tuple]:
                  for f in false_friends(draft.get(key) or draft.get(old) or {})]
         found += [v for draft in modern if key in draft for v in draft[key]["senses"]]
         value = next((v for v in found if v.lower() in right), "") or same.get(key, "")
+        if not value and key in same:  # given up: no open model knew the sense of today
+            continue
         if value and value not in found:
             sys.exit(f"false-friend/values.tsv: {value!r} for {key} is in no open draft")
         rows += [(*key, sense, FORMS.get(value, value)) for sense in senses]

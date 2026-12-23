@@ -71,7 +71,7 @@ That two drafts agree does not make a `false_friend` right. So all 611 words to 
 
 - `words-judged.tsv` has the answers, `words-prompt.md` the instructions in Japanese. `senses.tsv` has the numbers of the senses where another draft is used now than was judged.
 - An old form or spelling of a word that is still in use is judged by the sense of that word today: `strupo`, `labbia`, `noiare`, `dimane`. A value that belongs to another word is not right: "beach" is `spiaggia`, not `piaggia`.
-- Where no draft had a right value, both open models were asked for the present-day sense of the word. An answer that means the same as a value judged right is taken over by `values.tsv`. 48 words still have none: `../evidence/unsettled-false-friends.tsv`.
+- Where no draft had a right value, both open models were asked for the present-day sense of the word. An answer that means the same as a value judged right is taken over by `values.tsv`. An empty value there gives the flag up: neither model knew the sense of today (12 words, such as *tosto* and *vizzo*). 73 words of `../corrections/` have not been asked yet: `../evidence/unsettled-false-friends.tsv`.
 
 This does not find the words that no draft marked.
 

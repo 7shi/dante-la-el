@@ -112,6 +112,19 @@ def load():
             for e in read_tsv(EVIDENCE / "lexicon.tsv")}
 
 
+def open_entries(entries: dict) -> dict:
+    """The words of review/open-words.tsv, each at the one verse whose sense is
+    open, with the evidence chosen for it in place of what is found by itself."""
+    result = {}
+    for row in read_tsv(OPEN_WORDS):
+        key, place = (row["lemma"], row["pos"]), parse_cite(row["verse"])
+        if place not in entries[key]["list"]:
+            sys.exit(f"{OPEN_WORDS}: {key} is not in {row['verse']}")
+        forms = ", ".join(dict.fromkeys(found.split(":")[0] for found in analysis(place, key)))
+        result[key] = entries[key] | {"count": "1", "forms": forms, "list": [place], "evidence": row["evidence"]}
+    return result
+
+
 def evidence_size(count: int) -> int:
     return min(count, 20)
 
@@ -129,6 +142,10 @@ def make_prompt(entries):
                 passage = passages.setdefault((canticle, canto, first), {"analysis": {}, "latin": {}, "comments": {}})
                 for found in analysis((canticle, canto, line), key):
                     passage["analysis"][(line, found)] = None
+                if "evidence" in entry:
+                    if entry["evidence"]:
+                        passage["comments"][f"Decisive for “{key[0]}”, against the English: {entry['evidence']}"] = None
+                    continue
                 word = found.split(":")[0]
                 rare = len(entry["list"]) <= 4
                 for comment in comments_on(canticle, canto, line, 2 if rare else 1, word)[:3 if rare else 1]:
@@ -212,6 +229,7 @@ NAMES_RE = re.compile(r"\b(abel|aquarius|athamas|byzantine|cain|christians?|daed
                       r"paradise|persians?|purgatory|romans?|saint(?= thomas)|sardinians?|sicilians?|siena|sienese|"
                       r"syrinx|thebans?|thebes|thomas|trojans?|tuscans?|ursa)\b")
 FLAGS = GLOSSARY / "review" / "flags.tsv"
+OPEN_WORDS = GLOSSARY / "review" / "open-words.tsv"
 FLAG_ORDER = ["archaic", "latinism", "poetic", "gallicism", "realm_term", "false_friend", "verb"]
 
 
@@ -282,6 +300,8 @@ def main():
     showing = modes.add_parser("show")
     for mode in (drafting, showing):
         llm.add_selection(mode, mode is drafting)
+        mode.add_argument("--open", action="store_true",
+                          help="ask review/open-words.tsv: one sense at one verse, with the evidence given there")
         mode.add_argument("--only", choices=["frequent", "rare"],
                           help="only the lemmas that occur 5 times or more, or only the others")
         mode.add_argument("--sizes", type=int, nargs=2, default=(12, 30), metavar=("FREQUENT", "RARE"),
@@ -290,7 +310,7 @@ def main():
     args = parser.parse_args()
     if args.mode == "build":
         return build()
-    entries = load()
+    entries = open_entries(load()) if args.open else load()
     done = llm.read_draft(args.output) if args.output else {}
     left = [key for key in llm.selected(entries, args.words, ("lemma", "pos")) if key not in done]
     todo = batches(entries, left, args.only, args.sizes)
