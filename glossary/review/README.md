@@ -41,7 +41,7 @@ It is one draft made of two: that of gpt-6.3-astra of 2026-12-23, with what the 
 
 ## What is used
 
-`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: all 5,996 words and all 1,257 entities are settled.
+`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: all 5,995 words and all 1,257 entities are settled.
 
 - [2-redo/](2-redo/): the verdicts on the 859 entries that mistral-5-nano drafted. `redo` is its draft (374 words, 129 entities), `open` that of muse-glimmer after all (140 words), and `none` neither (152 words, 64 entities).
 - [faulty-words.tsv](faulty-words.tsv): 68 words whose draft in use lacks a sense (51) or is wrong (17), each with the reason. They come from the comparison with the reference, judged by the verses, and from the editions (`scripts/witnesses.py`), which bear out all that the comparison had found. A word found later is added here.

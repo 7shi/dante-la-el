@@ -678,7 +678,7 @@ appresso	adverb	24	Inf. 3:113, Inf. 6:67, Inf. 10:133, Inf. 16:40, Inf. 22:98, I
 ramo	noun	18	Inf. 3:113, Inf. 9:70, Inf. 13:5, Purg. 7:121, Purg. 7:132, Purg. 22:134, Purg. 24:103, Purg. 27:115, Purg. 28:19, Purg. 29:35, Purg. 32:39, Purg. 32:60, Purg. 33:110, Par. 24:115, Par. 26:138	ramo, rami, ramora
 spoglia	noun	4	Inf. 3:114, Inf. 13:103, Inf. 28:11, Purg. 20:110	spoglie
 similmente	adverb	7	Inf. 3:115, Inf. 7:77, Inf. 13:112, Inf. 18:81, Purg. 10:61, Par. 13:77, Par. 26:100	similemente, similmente
-malo	adjective	41	Inf. 3:115, Inf. 5:42, Inf. 7:93, Inf. 10:100, Inf. 17:111, Inf. 19:11, Inf. 22:58, Inf. 22:75, Inf. 22:79, Inf. 23:16, Inf. 23:123, Inf. 25:12, Inf. 27:47, Inf. 28:108, Inf. 28:135, Inf. 31:56, Inf. 31:77, Inf. 33:16, Inf. 33:26, Inf. 33:119, Inf. 34:99, Purg. 1:88, Purg. 5:112, Purg. 8:100, Purg. 8:132, Purg. 10:2, Purg. 12:72, Purg. 14:39, Purg. 16:103, Purg. 17:69, Purg. 17:87, Purg. 17:95, Purg. 17:99, Purg. 20:43, Purg. 30:119, Par. 5:79, Par. 8:73, Par. 8:141, Par. 12:119, Par. 18:126, Par. 20:56	mal, mala, malo, mali, male, ma, mai
+malo	adjective	42	Inf. 3:115, Inf. 5:42, Inf. 7:93, Inf. 10:100, Inf. 17:111, Inf. 19:11, Inf. 22:58, Inf. 22:75, Inf. 22:79, Inf. 23:16, Inf. 23:123, Inf. 25:12, Inf. 27:47, Inf. 28:108, Inf. 28:135, Inf. 31:56, Inf. 31:77, Inf. 33:16, Inf. 33:26, Inf. 33:119, Inf. 34:99, Purg. 1:88, Purg. 5:112, Purg. 8:100, Purg. 8:132, Purg. 10:2, Purg. 12:72, Purg. 14:39, Purg. 16:103, Purg. 17:69, Purg. 17:87, Purg. 17:95, Purg. 17:99, Purg. 18:124, Purg. 20:43, Purg. 30:119, Par. 5:79, Par. 8:73, Par. 8:141, Par. 12:119, Par. 18:126, Par. 20:56	mal, mala, malo, mali, male, ma, mai
 gettare	verb	21	Inf. 3:116, Inf. 6:27, Inf. 11:5, Inf. 16:47, Inf. 16:114, Inf. 18:48, Inf. 22:108, Inf. 26:90, Inf. 27:102, Inf. 28:79, Inf. 30:99, Inf. 33:68, Purg. 2:50, Purg. 6:51, Purg. 9:109, Purg. 12:52, Purg. 27:50, Purg. 28:12, Purg. 28:69, Purg. 30:20, Par. 12:117	gittò, gitta, gittato, gittansi, gette, gittarsi, getti, gittati, gittan, gittar, getta, gittai, gittaro, gittando
 lito	noun	13	Inf. 3:116, Inf. 26:103, Purg. 1:130, Purg. 2:33, Purg. 4:55, Purg. 28:20, Par. 2:4, Par. 6:79, Par. 9:85, Par. 16:83, Par. 21:106, Par. 21:123, Par. 27:83	lito, liti
 cenno	noun	15	Inf. 3:117, Inf. 4:98, Inf. 8:5, Inf. 16:116, Inf. 21:138, Inf. 22:8, Purg. 1:50, Purg. 6:141, Purg. 12:129, Purg. 19:86, Purg. 21:15, Purg. 22:27, Purg. 27:139, Par. 15:71, Par. 22:101	cenno, cenni
@@ -4161,7 +4161,6 @@ rilucere	verb	3	Purg. 18:110, Purg. 27:133, Par. 22:43	riluca, riluce, relusse
 villania	noun	1	Purg. 18:117	villania
 abate	noun	3	Purg. 18:118, Purg. 26:129, Par. 12:140	abate
 monastero	noun	1	Purg. 18:122	monastero
-male	adjective	1	Purg. 18:124	mal
 accidia	noun	1	Purg. 18:132	accidïa
 pensamento	noun	1	Purg. 18:145	pensamento
 calore	noun	4	Purg. 19:1, Purg. 25:77, Purg. 28:99, Par. 19:19	calor
