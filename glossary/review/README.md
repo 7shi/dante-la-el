@@ -27,6 +27,8 @@ This has limits of its own:
 | `*-glimmer.jsonl`, `*-nano.jsonl` | the same two models, for what was still open, with the editions in the prompt | 236 each | 69 each |
 | `*-reference.jsonl` | commercial models, for comparison only | 6,537 | 1,253 |
 
+The drafts and verdicts also have 563 names that were nouns in dante-corpus until 2026-12-24; `settle` passes over them.
+
 Each open draft has a `.calls.jsonl` with the tokens, the seconds, and the rejected answers of every call.
 
 **The reference is not the glossary.** Nothing of it, and nothing that the reviewer wrote, goes into the tables or into the prompt of a model that writes for them; only the names of the entries to be drafted again go on.
@@ -39,12 +41,12 @@ It is one draft made of two: that of gpt-6.3-astra of 2026-12-23, with what the 
 
 ## What is used
 
-`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: all 6,547 words and all 1,257 entities are settled.
+`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: all 5,996 words and all 1,257 entities are settled.
 
 - [2-redo/](2-redo/): the verdicts on the 859 entries that mistral-5-nano drafted. `redo` is its draft (374 words, 129 entities), `open` that of muse-glimmer after all (140 words), and `none` neither (152 words, 64 entities).
 - [faulty-words.tsv](faulty-words.tsv): 76 words whose draft in use lacks a sense (58) or is wrong (18), each with the reason. They come from the comparison with the reference, judged by the verses, and from the editions (`scripts/witnesses.py`), which bear out all that the comparison had found. A word found later is added here.
 - [../corrections/](../corrections/): the 236 words and 69 entities for which neither draft would do, or which had none. claude-opus-5-6 set the drafts of both models beside the verse, the Temple Classics, Carlyle, and Serravalle, and took the senses that these bear out, often some from each; where no draft had the sense, it took the words of the printed English. 232 words and all the entities were settled so. Nobody has read this a second time. Some of those English words are old (*pelf*, *caitiff*, *pinfold*). Later the table got 50 settled words that lacked a sense in some verse: they keep the senses of the draft, and the missing one is in the words of the printed English.
-- [flags.tsv](flags.tsv): 970 flags to drop and 107 to add, judged once by claude-opus-5-6. The first draft of muse-glimmer-1.5 gave `archaic`, `poetic`, and `latinism` to many plain words of today (*pioggia*, *bosco*, *materia*). The rules:
+- [flags.tsv](flags.tsv): 944 flags to drop and 100 to add, judged once by claude-opus-5-6. The first draft of muse-glimmer-1.5 gave `archaic`, `poetic`, and `latinism` to many plain words of today (*pioggia*, *bosco*, *materia*). The rules:
   - `archaic`, only for a word or sense that is out of use today, and `poetic`, only for the language of literature: a flag on which the commercial draft agrees was kept without a closer look; the others were judged one by one, and so were 86 words without `archaic` where another open draft and the commercial one have it.
   - `latinism`: Latin itself, learned words that are not in everyday use, and Latin senses (*agosto*, venerable). Not a common word that merely comes from Latin.
   - `realm_term`: the structure of the three realms and the names of their parts and rivers; not the orders of angels, nor any word for a place.

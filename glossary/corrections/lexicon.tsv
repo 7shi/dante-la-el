@@ -1,44 +1,5 @@
 lemma	pos	gloss_en	flags	source
-Agnello	noun	Agnello Brunelleschi		muse-glimmer-1.5; Inf. 25:68
-Agostino	noun	Augustine (companion of Francis)		mistral-5-nano; Par. 12:130; Par. 32:35
-Agostino	noun	Augustine of Hippo		mistral-5-nano; Par. 12:130; Par. 32:35
-Andrea	noun	Saint Andrew		mistral-5-nano; Inf. 13:133
-Aquilone	noun	north wind, north	poetic,false_friend:kite	muse-glimmer-1.5; Purg. 4:60
-Archiano	noun	the Archian, a river		names in the verse, words of the open drafts; Purg. 5:125
-Augusto	noun	Roman emperor Augustus		mistral-5-nano; Inf. 13:64-68, note
-Augusto	noun	the Emperor		printed English; Inf. 13:64-68, note
-Bindi	noun	Bindos, men of the name Bindo		printed English; Par. 29:103 (Serravalle: “homines in Florentia qui vocantur Lapi, Bindi”)
-Bologna	noun	the city of Bologna		mistral-5-nano; Inf. 23:142
-Calaroga	noun	Calaroga, where St Dominic was born		printed English; Par. 12:52-57 (Serravalle: “in Galaroga villa, natus est”; Temple has “Calahorra”)
-Carentana	noun	Carinthia		mistral-5-nano; Inf. 15:9
-Costanza	noun	Empress Constance		muse-glimmer-1.5; Purg. 3:143 (Serravalle: “regine Arragonie”)
-Costanza	noun	Queen Constance of Aragon		muse-glimmer-1.5; Purg. 3:143 (Serravalle: “regine Arragonie”)
-Diana	noun	the underground stream		mistral-5-nano; Purg. 13:153, note
-Diana	noun	the Roman goddess of hunting		mistral-5-nano; Purg. 13:153, note
-Eli	noun	my God		muse-glimmer-1.5; Purg. 23:74
-Elice	noun	Callisto, a nymph		muse-glimmer-1.5; Purg. 25:131; Par. 31:32
-Elice	noun	the Great Bear (constellation)		muse-glimmer-1.5; Purg. 25:131; Par. 31:32
-Eliseo	noun	Eliseo, brother of Cacciaguida		printed English; Par. 15:136
-Farfarello	noun	Farfarello, a demon		names in the verse, words of the open drafts; Inf. 21:123
-Gardingo	noun	the Gardingo district of Florence		mistral-5-nano; Inf. 23:108
-Graffiacane	noun	Graffiacane, a demon		names in the verse, words of the open drafts; Inf. 21:122
-Lapi	noun	Lapos, men of the name Lapo		printed English; Par. 29:103 (Serravalle: “homines in Florentia qui vocantur Lapi, Bindi”)
-Magra	noun	the Magra river		mistral-5-nano; Inf. 24:145; Par. 9:89
-Magra	noun	the Magra valley		mistral-5-nano; Inf. 24:145; Par. 9:89
-Malebranche	noun	the Malebranche devils		mistral-5-nano; Inf. 23:23
-Marco	noun	Mark, a Lombard		printed English; Purg. 16:46
-Maria	noun	Mary, mother of Jesus		mistral-5-nano; Purg. 23:30
-Maria	noun	Mary, the mother who ate her child		mistral-5-nano; Purg. 23:30
-Novello	noun	Federigo Novello		printed English; Purg. 6:17
 Raphèl	noun	invented word of no known language		names in the verse, words of the open drafts; Inf. 31:67
-Riniero	noun	Rinier (highwayman)		mistral-5-nano; Inf. 12:137
-Rodopea	noun	Phyllis, the Rhodopeian maid		names in the verse, words of the open drafts; Par. 9:100
-Rubaconte	noun	the Rubaconte bridge		mistral-5-nano; Purg. 12:102, note
-Rubicante	noun	Rubicante, a demon		names in the verse, words of the open drafts; Inf. 21:123
-Siringa	noun	Syrinx, a nymph	poetic	muse-glimmer-1.5; Purg. 32:65
-Tarpëa	noun	Mons Tarpeius, with the Roman treasury		printed English; Purg. 9:136-138, note
-Toppo	noun	Toppo (place near Arezzo)		mistral-5-nano; Inf. 13:121
-Uguiccione	noun	son of Ugolino		muse-glimmer-1.5; Inf. 33:89
 acuto	adjective	sharp, keen, pointed		muse-glimmer-1.5 (first draft)
 acuto	adjective	eager		printed English; Inf. 26:121
 adimare	verb	to flow down	archaic,verb:motion	mistral-5-nano; Purg. 19:100; Par. 27:77
@@ -54,6 +15,7 @@ anca	noun	again, for others	archaic,false_friend:hip	muse-glimmer-1.5; Inf. 21:3
 ancora	adverb	still, yet		muse-glimmer-1.5 (first draft)
 ancora	adverb	again		muse-glimmer-1.5 (first draft)
 ancora	adverb	also, besides		printed English; Inf. 9:60; Inf. 4:100
+antenore	noun	inhabitants of Padua		open draft of the entity Antenori (Padovani); Purg. 5:75
 aontare	verb	to be angry, to take offence	archaic,verb:emotion	mistral-5-nano; Purg. 17:121 (Serravalle: “indignetur”); Inf. 6:72
 aontare	verb	to be ashamed, feel shame	verb:emotion	muse-glimmer-1.5; Purg. 17:121 (Serravalle: “indignetur”); Inf. 6:72
 appuntare	verb	to fix, centre, focus	verb:position,false_friend:note down	muse-glimmer-1.5; Par. 6:28; Par. 9:118
@@ -81,7 +43,9 @@ calere	noun	heat, ardour		muse-glimmer-1.5; Par. 31:140
 campo	noun	field, battlefield		muse-glimmer-1.5 (first draft)
 campo	noun	market-place, square		muse-glimmer-1.5 (first draft)
 campo	noun	camp		printed English; Inf. 22:1
+caorsino	noun	people of Cahors		open draft of the entity Caorsini; Par. 27:58
 carezza	noun	intimacy, favour	false_friend:caress	muse-glimmer-1.5; Par. 24:19; Par. 25:33 (“beauty, brightness” renders the variants bellezza, chiarezza)
+carrarese	noun	inhabitant of Carrara		muse-glimmer-1.5 (first draft, under Carrarese)
 caso	noun	chance, accident		muse-glimmer-1.5; Par. 14:4
 caso	noun	case, circumstance, occurrence		muse-glimmer-1.5; Par. 14:4
 caso	noun	drop	false_friend:case	printed English; Par. 14:4
@@ -93,6 +57,7 @@ cessare	verb	to avoid, escape	verb:motion,false_friend:stop	muse-glimmer-1.5; In
 cibare	verb	to feed, nourish	verb:body	muse-glimmer-1.5; Inf. 1:103
 cibare	verb	to eat, to feed on	verb:body	mistral-5-nano; Inf. 1:103
 cocco	noun	crimson dye	archaic,false_friend:coconut	mistral-5-nano; Purg. 7:73
+colco	noun	Colchians		open draft of the entity Colchi; Inf. 18:87
 confessare	verb	to confess, admit, declare	verb:speech	mistral-5-nano; Inf. 19:49
 confessare	verb	to hear a confession	verb:social	mistral-5-nano; Inf. 19:49
 congiurare	verb	to conjure, summon	verb:speech,false_friend:conspire	muse-glimmer-1.5; Inf. 9:23
@@ -136,6 +101,7 @@ fante	noun	female servant	archaic,false_friend:infantryman	muse-glimmer-1.5; Inf
 fante	noun	human being	false_friend:infantryman	printed English; Inf. 18:130; Purg. 25:61
 fare	verb	to make, do, cause	verb:creation	muse-glimmer-1.5 (first draft)
 fare	verb	to become (farsi)	verb:change	printed English; Inf. 8:35
+fariseo	noun	Pharisee		muse-glimmer-1.5 (first draft, under Fariseo)
 fastidioso	adjective	loathsome, disgusting	false_friend:annoying	mistral-5-nano; Inf. 3:69
 fello	adjective	cruel, wicked	archaic	muse-glimmer-1.5 (first draft)
 fello	adjective	sullen		printed English; Inf. 17:132
@@ -153,6 +119,7 @@ fortuna	noun	chance, fate, luck		mistral-5-nano; Purg. 19:4; Purg. 32:116
 fortuna	noun	Fortune (goddess)		mistral-5-nano; Purg. 19:4; Purg. 32:116
 fortuna	noun	storm	poetic,false_friend:luck	muse-glimmer-1.5; Purg. 19:4; Purg. 32:116
 fortuna	noun	Fortuna Major (of the geomancers)		printed English; Purg. 19:4; Purg. 32:116
+francesco	noun	French people	archaic	muse-glimmer-1.5 (first draft, under Francesco)
 franchezza	noun	freedom, boldness	false_friend:candour	muse-glimmer-1.5; Inf. 2:123
 franco	adjective	free	archaic,false_friend:frank	mistral-5-nano; Inf. 2:132; Inf. 27:54
 fuori	adverb	out, outside, forth		muse-glimmer-1.5 (first draft)
@@ -216,6 +183,7 @@ leggiadro	adjective	gallant		printed English; Purg. 11:61 (Serravalle: “proba 
 libito	adjective	willing, at will		muse-glimmer-1.5; Par. 31:42
 litare	verb	to sacrifice	verb:social	printed English; Par. 14:93
 lunare	noun	moon	archaic,poetic	mistral-5-nano; Purg. 22:36
+madonna	noun	lady, my lady	false_friend:Virgin Mary	muse-glimmer-1.5 (first draft, under Madonna)
 maggio	noun	May		muse-glimmer-1.5; Purg. 28:36
 maggio	noun	flowering tree, blossom	poetic,false_friend:May	muse-glimmer-1.5; Purg. 28:36
 malta	noun	papal prison	false_friend:mortar	mistral-5-nano; Par. 9:54, note
@@ -223,6 +191,7 @@ manco	adverb	lacking, defective	archaic	muse-glimmer-1.5; Par. 8:111
 marca	noun	a region, a borderland	false_friend:mark	muse-glimmer-1.5; Purg. 19:45 (Serravalle: “mundo presenti”); Purg. 26:73
 marca	noun	the mortal world	false_friend:mark	muse-glimmer-1.5; Purg. 19:45 (Serravalle: “mundo presenti”); Purg. 26:73
 meschina	noun	handmaiden, attendant	archaic,false_friend:petty	mistral-5-nano; Inf. 9:43
+milanese	noun	Milanese		open draft of the entity Milanesi; Purg. 8:80
 milizia	noun	soldiery, army		muse-glimmer-1.5 (first draft)
 milizia	noun	knighthood		printed English; Par. 15:140
 milizia	noun	warfare		printed English; Par. 5:117
@@ -241,6 +210,7 @@ morire	verb	to die	verb:body	muse-glimmer-1.5; Par. 16:137
 morire	verb	(figurative) to fade away, wither	verb:body	muse-glimmer-1.5; Par. 16:137
 morire	verb	to kill	archaic,verb:conflict,false_friend:die	mistral-5-nano; Par. 16:137
 moscone	noun	large fly		muse-glimmer-1.5; Inf. 3:66 (Serravalle: “musconibus”; Temple: “hornets”)
+nero	noun	Black Guelfs		open draft of the entity Guelfi Neri; Inf. 24:143
 nipote	noun	grandson, granddaughter		muse-glimmer-1.5 (first draft)
 nipote	noun	niece		printed English; Purg. 19:142
 no	adverb	not, no		muse-glimmer-1.5; Inf. 3:80
@@ -359,12 +329,15 @@ ristretto	adjective	restrained, contracted		muse-glimmer-1.5; Purg. 24:119
 ristretto	adjective	close together		muse-glimmer-1.5; Purg. 24:119
 riversato	adjective	reversed, overturned	false_friend:poured out	muse-glimmer-1.5; Inf. 33:93
 rocco	noun	pastoral staff with an ornament shaped like a rook at chess		printed English; Purg. 24:30, note
+rodopeo	noun	Phyllis, the Rhodopeian maid		names in the verse, words of the open drafts; Par. 9:100
 rompere	verb	to break, shatter, break up	verb:change	muse-glimmer-1.5 (first draft)
 rompere	verb	to give oneself over, to devote oneself	archaic,false_friend:break,verb:change	muse-glimmer-1.5; Inf. 5:55 (Serravalle: “dedita”)
 rovinare	verb	to rush headlong, fall	verb:motion,false_friend:ruin	muse-glimmer-1.5; Purg. 5:123; Par. 32:138
+sabino	noun	Sabine		muse-glimmer-1.5 (first draft, under Sabino)
 saggio	noun	sage, wise man		muse-glimmer-1.5; Purg. 27:67
 saggio	noun	trial, sample	false_friend:essay	muse-glimmer-1.5; Purg. 27:67
 salutevole	adjective	saluting, greeting	archaic	mistral-5-nano; Inf. 4:98
+sanese	noun	Sienese		open draft of the entity Senesi; Inf. 29:134
 sarta	noun	rope, cable	false_friend:seamstress	muse-glimmer-1.5; Inf. 27:81
 savio	noun	wise man, sage		muse-glimmer-1.5; Inf. 27:52
 savio	noun	the Savio river		mistral-5-nano; Inf. 27:52

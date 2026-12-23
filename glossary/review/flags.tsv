@@ -1,39 +1,6 @@
 lemma	pos	sense_id	gloss_en	flag	change
-Acheronte	noun	1	Acheron, river of the underworld	realm_term	add
-Atropo	noun	1	Atropos	poetic	drop
-Aurora	noun	1	Aurora, dawn	poetic	drop
-Austro	noun	1	south wind, south	archaic	drop
-Caina	noun	1	Caina (region of Hell)	realm_term	add
-Calliope	noun	1	Calliope, muse of epic poetry	poetic	drop
-Capricorno	noun	1	Capricorn	latinism	drop
-Castore	noun	1	Castor	latinism	drop
-Castore	noun	1	Castor	poetic	drop
-Cocito	noun	1	Cocytus (river of Hell)	realm_term	add
-Delia	noun	1	Diana, moon goddess	poetic	drop
-Elicona	noun	1	Helicon, mountain of the Muses	poetic	drop
-Equatore	noun	1	equator	latinism	drop
-Equatore	noun	1	equator	poetic	drop
-Flegetonte	noun	1	river of fire	poetic	drop
-Flegetonte	noun	1	river of fire	realm_term	add
-Gemelli	noun	1	Gemini	poetic	drop
-Genesi	noun	1	Genesis	latinism	drop
-Gesù	noun	1	Jesus	archaic	drop
-Iulio	noun	1	Julius Caesar	latinism	drop
-Lete	noun	1	river Lethe	realm_term	add
-Libano	noun	1	Lebanon	latinism	drop
-Peana	noun	1	Paean	latinism	drop
-Peana	noun	1	Paean	poetic	drop
-Poluce	noun	1	Pollux	latinism	drop
-Poluce	noun	1	Pollux	poetic	drop
 Rife	adjective	1	Rhipean	poetic	drop
 Sipa	noun	1	yes	gallicism	drop
-Siringa	noun	1	Syrinx, a nymph	poetic	drop
-Stige	noun	1	Styx	poetic	drop
-Stige	noun	1	Styx	realm_term	add
-Tiralli	noun	1	the Tyrol	archaic	drop
-Tolomea	noun	1	Ptolemaea	realm_term	add
-Urania	noun	1	Urania, muse of astronomy	poetic	drop
-Zefiro	noun	1	Zephyrus, the west wind	poetic	drop
 abate	noun	1	abbot	latinism	drop
 abbarbaglio	noun	1	dazzlement, blinding flash	poetic	drop
 abbondante	adjective	1	abundant, plentiful	latinism	drop

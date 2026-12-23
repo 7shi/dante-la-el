@@ -89,7 +89,7 @@ inferno	16	30	carlyle	l tinto	il tristo	tinto (adjective)		cominciò l'uno, «e 
 inferno	16	65	carlyle	rispuose quelli ancora	rispose quegli allora	rispondere (verb), ancora (adverb)		le membra tue», rispuose quelli ancora,	Le membra tue, rispose quegli allora,
 inferno	16	78	carlyle	guardar | com	guatar | come	guardare (verb)		guardar l'un l'altro com' al ver si guata.	Guatar l’ un l’ altro, come al ver si guata.
 inferno	16	78	oelsner	guardar | com	guatar | come	guardare (verb)	yes	guardar l'un l'altro com' al ver si guata.	guatar l'un l'altro, come al ver si guata.
-inferno	16	95	oelsner	dal | viso nver	da | veso in ver	Viso (noun)	yes	prima dal Monte Viso 'nver' levante,	prima da Monte Veso in ver levante
+inferno	16	95	oelsner	dal | viso nver	da | veso in ver		yes	prima dal Monte Viso 'nver' levante,	prima da Monte Veso in ver levante
 inferno	16	134	carlyle	talora	talvolta	talora (adverb)		talora a solver l'àncora ch'aggrappa	Talvolta a solver l’ áncora, ch’ aggrappa
 inferno	17	95	carlyle	forse | i	forte | io	forse (adverb)	yes	ad altro forse, tosto ch'i' montai	Ad altro forte, tosto ch’ io montai,
 inferno	17	119	oelsner	scroscio	stroscio	scroscio (noun)	yes	far sotto noi un orribile scroscio,	far sotto noi un orribile stroscio;
@@ -97,7 +97,7 @@ inferno	17	121	oelsner	a lo stoscio	allo scoscio	stoscio (noun)	yes	Allor fu' io
 inferno	18	6	carlyle	loco dicero	luogo contera	luogo (noun), dire (verb)		di cui suo loco dicerò l'ordigno.	Di cui suo luogo conterà l’ ordigno.
 inferno	18	19	oelsner	luogo de la	loco dalla	luogo (noun)	yes	In questo luogo, de la schiena scossi	In questo loco, dalla schiena scossi
 inferno	18	30	carlyle	colto	tolto	cogliere (verb)	yes	hanno a passar la gente modo colto,	Hanno a passar la gente modo tolto;
-inferno	18	55	oelsner	i | ghisolabella	io | ghisola bella	Ghisolabella (noun)	yes	I' fui colui che la Ghisolabella	Io fui colui, che la Ghisola bella
+inferno	18	55	oelsner	i | ghisolabella	io | ghisola bella		yes	I' fui colui che la Ghisolabella	Io fui colui, che la Ghisola bella
 inferno	18	104	carlyle	ne l | scuffa	nell | sbuffa	scuffare (verb)		ne l'altra bolgia e che col muso scuffa,	Nell’ altra bolgia, e che col muso sbuffa,
 inferno	18	104	oelsner	ne l | scuffa	nell | isbuffa	scuffare (verb)	yes	ne l'altra bolgia e che col muso scuffa,	nell' altra bolgia e che col muso isbuffa,
 inferno	18	118	oelsner	gordo	ingordo	gordo (adjective)	yes	Quei mi sgridò: «Perché se' tu sì gordo	Quei mi sgridò: “Perchè se’ tu sì ingordo
@@ -108,10 +108,10 @@ inferno	19	94	oelsner	li | tolsero | matia	gli | chiesero | mattia	togliere (ver
 inferno	19	120	oelsner	spingava	springava	spingare (verb)	yes	forte spingava con ambo le piote.	forte springava con ambo le piote.
 inferno	20	30	oelsner	passion comporta	compassion porta	passione (noun), comportare (verb)	yes	che al giudicio divin passion comporta?	che al giudicio divin compassion porta?
 inferno	20	65	oelsner	e pennino	apennino		yes	tra Garda e Val Camonica e Pennino	tra Garda e Val Camonica, Apennino
-inferno	20	78	oelsner	governol	governo	Governolo (noun)	yes	fino a Governol, dove cade in Po.	fino a Governo, dove cade in Po.
+inferno	20	78	oelsner	governol	governo		yes	fino a Governol, dove cade in Po.	fino a Governo, dove cade in Po.
 inferno	21	74	oelsner	avante l un	avanti alcun	avanti (adverb)	yes	traggasi avante l'un di voi che m'oda,	traggasi avanti alcun di voi che m'oda,
 inferno	22	52	oelsner	famiglia	famiglio	famiglia (noun)	yes	Poi fui famiglia del buon re Tebaldo;	Poi fui famiglio del buon re Tebaldo;
-inferno	22	100	oelsner	stieno i malebranche	stien le male branche	stare (verb), Malebranche (noun)	yes	ma stieno i Malebranche un poco in cesso,	Ma stien le male branche un poco in cesso,
+inferno	22	100	oelsner	stieno i malebranche	stien le male branche	stare (verb)	yes	ma stieno i Malebranche un poco in cesso,	Ma stien le male branche un poco in cesso,
 inferno	22	116	carlyle	l collo	il colle	collo (noun)		Lascisi 'l collo, e sia la ripa scudo,	Lascisi il colle, e sia la ripa scudo,
 inferno	22	116	oelsner	l collo	il colle	collo (noun)	yes	Lascisi 'l collo, e sia la ripa scudo,	lascisi il colle, e sia la ripa scudo
 inferno	22	124	carlyle	colpa	colpo	colpa (noun)		Di che ciascun di colpa fu compunto,	Di che ciascun di colpo fu compunto,
@@ -232,7 +232,7 @@ purgatorio	18	111	oelsner	ond	ov	onde (adverb)	yes	però ne dite ond' è presso 
 purgatorio	19	34	oelsner	li | l | maestro	gli | il | virgilio	maestro (noun)	yes	Io mossi li occhi, e 'l buon maestro: «Almen tre	Io mossi gli occhi, e il buon Virgilio: “Almen tre
 purgatorio	19	85	oelsner	li | a li occhi | segnor	gli | allora | signor	occhio (noun), signore (noun)	yes	e volsi li occhi a li occhi al segnor mio:	e volsi gli occhi allora al signor mio:
 purgatorio	19	109	oelsner	s acquetava	si quetava	acquetare (verb)	yes	Vidi che lì non s'acquetava il core,	Vidi che lì non si quetava il core,
-purgatorio	20	51	oelsner	- | francia	francia | -	Francia (noun)	yes	per cui novellamente è Francia retta.	per cui novellamente Francia è retta.
+purgatorio	20	51	oelsner	- | francia	francia | -		yes	per cui novellamente è Francia retta.	per cui novellamente Francia è retta.
 purgatorio	20	100	oelsner	tanto | risposto	tant | risposta	tanto (adverb), rispondere (verb)	yes	tanto è risposto a tutte nostre prece	tant' è risposta a tutte nostre prece,
 purgatorio	20	101	oelsner	l | com el	il | quand e		yes	quanto 'l dì dura; ma com' el s'annotta,	quanto il dì dura; ma, quand' e' s' annotta,
 purgatorio	20	107	oelsner	a la | dimanda gorda	alla | domanda ingorda	domanda (noun), gordo (adjective)	yes	che seguì a la sua dimanda gorda,	che seguì alla sua domanda ingorda,
@@ -314,7 +314,7 @@ paradiso	5	51	oelsner	sì | saver	si | saper	sì (adverb), sapere (verb)	yes	sì
 paradiso	5	76	oelsner	novo | l vecchio	vecchio | il nuovo	nuovo (adjective), vecchio (adjective)	yes	Avete il novo e 'l vecchio Testamento,	Avete il vecchio e il nuovo testamento,
 paradiso	5	126	oelsner	e corusca	ei corruscan	coruscare (verb)	yes	perch' e' corusca sì come tu ridi;	perch' ei corruscan, sì come tu ridi;
 paradiso	6	23	oelsner	di spirarmi	d inspirarmi	spirare (verb)	yes	a Dio per grazia piacque di spirarmi	a Dio per grazia piacque d' inspirarmi
-paradiso	6	69	oelsner	tolomeo poscia | scosse	tolommeo poi | riscosse	Tolomeo (noun), poscia (adverb), scuotere (verb)	yes	e mal per Tolomeo poscia si scosse.	e mal per Tolommeo poi si riscosse:
+paradiso	6	69	oelsner	tolomeo poscia | scosse	tolommeo poi | riscosse	poscia (adverb), scuotere (verb)	yes	e mal per Tolomeo poscia si scosse.	e mal per Tolommeo poi si riscosse:
 paradiso	6	71	oelsner	onde	poscia		yes	onde si volse nel vostro occidente,	poscia si volse nel vostro occidente,
 paradiso	6	75	oelsner	fu	fe	essere (verb)	yes	e Modena e Perugia fu dolente.	e Modena e Perugia fe' dolente.
 paradiso	6	124	oelsner	fanno	fan giu	fare (verb)	yes	Diverse voci fanno dolci note;	Diverse voci fan giù dolci note;
@@ -353,7 +353,7 @@ paradiso	16	69	oelsner	vostro	corpo	vostro (adjective)	yes	come del vostro il ci
 paradiso	16	131	oelsner	avvegna | con | rauni	avvenga | col | raduni	avvenire (verb), raunare (verb)	yes	avvegna che con popol si rauni	avvenga che col popol si raduni
 paradiso	16	138	oelsner	puose	posto	porre (verb)	yes	e puose fine al vostro viver lieto,	e posto fine al vostro viver lieto,
 paradiso	17	42	oelsner	torrente	corrente	torrente (noun)	yes	nave che per torrente giù discende.	nave che per corrente giù discende.
-paradiso	17	82	oelsner	l | arrigo	il | enrico	Arrigo (noun)	yes	ma pria che 'l Guasco l'alto Arrigo inganni,	Ma pria che il Guasco l' alto Enrico inganni,
+paradiso	17	82	oelsner	l | arrigo	il | enrico		yes	ma pria che 'l Guasco l'alto Arrigo inganni,	Ma pria che il Guasco l' alto Enrico inganni,
 paradiso	17	119	oelsner	viver	vita	vivere (verb)	yes	temo di perder viver tra coloro	temo di perder vita tra coloro
 paradiso	17	135	oelsner	fa	fia	fare (verb)	yes	e ciò non fa d'onor poco argomento.	e ciò non fia d' onor poco argomento.
 paradiso	17	141	oelsner	ascosa	nascosa	ascoso (adjective)	yes	la sua radice incognita e ascosa,	la sua radice incognita e nascosa,
@@ -379,11 +379,11 @@ paradiso	24	12	oelsner	a volte	forte	volta (noun)	yes	fiammando, a volte, a guis
 paradiso	24	19	oelsner	carezza	bellezza	carezza (noun)	yes	Di quella ch'io notai di più carezza	Di quella ch' io notai di più bellezza
 paradiso	24	45	oelsner	ben	buon	bene (adverb)	yes	di lei parlare è ben ch'a lui arrivi».	di lei parlare è buon ch' a lui arrivi.”
 paradiso	24	60	oelsner	bene	esser	bene (adverb)	yes	faccia li miei concetti bene espressi».	faccia li miei concetti esser espressi.”
-paradiso	24	63	oelsner	- | roma	roma | -	Roma (noun)	yes	che mise teco Roma nel buon filo,	che mise Roma teco nel buon filo,
+paradiso	24	63	oelsner	- | roma	roma | -		yes	che mise teco Roma nel buon filo,	che mise Roma teco nel buon filo,
 paradiso	24	143	oelsner	mo la	nella	mo (adverb)	yes	ch'io tocco mo, la mente mi sigilla	ch' io tocco, nella mente mi sigilla
 paradiso	25	3	oelsner	molti	piu	molto (adjective)	yes	sì che m'ha fatto per molti anni macro,	sì che m' ha fatto per più anni macro,
 paradiso	25	32	oelsner	fiate	volte	fiata (noun)	yes	tu sai, che tante fiate la figuri,	tu sai, che tante volte la figuri,
-paradiso	25	33	oelsner	quante iesu | carezza	quanto jesu | chiarezza	quanto (adjective), Gesù (noun), carezza (noun)	yes	quante Iesù ai tre fé più carezza».	quanto Jesù ai tre fe' più chiarezza.”
+paradiso	25	33	oelsner	quante iesu | carezza	quanto jesu | chiarezza	quanto (adjective), carezza (noun)	yes	quante Iesù ai tre fé più carezza».	quanto Jesù ai tre fe' più chiarezza.”
 paradiso	25	107	oelsner	a | volgieno | nota	ai | volgeano | rota	volgere (verb), nota (noun)	yes	venire a' due che si volgieno a nota	venire ai due, che si volgeano a rota,
 paradiso	25	109	oelsner	ne la rota	nella nota	ruota (noun)	yes	Misesi lì nel canto e ne la rota;	Misesi lì nel canto e nella nota;
 paradiso	26	17	oelsner	e o	ed omega	omega (noun)	yes	Alfa e O è di quanta scrittura	Alfa ed Omega è di quanta scrittura
@@ -408,7 +408,7 @@ paradiso	30	78	oelsner	umbriferi prefazi	ombriferi prefazii	umbrifero (adjective
 paradiso	30	111	oelsner	nel verde | ne	nell erbe | nei	verde (noun)	yes	quando è nel verde e ne' fioretti opimo,	quando è nell'erbe e nei fioretti opimo,
 paradiso	30	125	oelsner	- | dilata e	dilata | -	dilatare (verb)	yes	che si digrada e dilata e redole	che si dilata, digrada e redole
 paradiso	30	132	oelsner	piu	omai	più (adverb)	yes	che poca gente più ci si disira.	che poca gente omai ci si disira.
-paradiso	30	148	oelsner	alagna intrar	anagna esser	Alagna (noun), entrare (verb)	yes	e farà quel d'Alagna intrar più giuso».	e farà quel d'Anagna esser più giuso.”
+paradiso	30	148	oelsner	alagna intrar	anagna esser	entrare (verb)	yes	e farà quel d'Alagna intrar più giuso».	e farà quel d'Anagna esser più giuso.”
 paradiso	31	20	oelsner	moltitudine	plenitudine	moltitudine (noun)	yes	di tanta moltitudine volante	di tanta plenitudine volante
 paradiso	31	46	oelsner	su	si	su (adverb)	yes	su per la viva luce passeggiando,	sì per la viva luce passeggiando,
 paradiso	31	49	oelsner	- | a carita	di carita | -	carità (noun)	yes	Vedëa visi a carità süadi,	Vedea di carità visi suadi,

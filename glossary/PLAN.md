@@ -28,13 +28,14 @@ What has to be covered now, against the settled drafts:
 | | Now | Settled |
 |---|---:|---:|
 | Entities `(canonical, category)` | 1,257 | 1,257 |
-| Content words `(lemma, pos)` | 6,547 | 6,547 |
+| Content words `(lemma, pos)` | 5,996 | 5,996 |
 | Foreign passages | 69 | 69 |
 
-Of the 6,547 words, 3,347 are nouns, 1,666 verbs, 1,288 adjectives, and 246
-adverbs; 3,116 occur once.
+Of the 5,996 words, 2,796 are nouns, 1,666 verbs, 1,288 adjectives, and 246
+adverbs; 2,676 occur once. Names are not among them: they are proper nouns in
+dante-corpus, and have their gloss as entities.
 
-`evidence/` and `build/` are up to date with dante-corpus `a4ca6f8`.
+`evidence/` and `build/` are up to date with dante-corpus `50d419e`.
 `make check` gives 0 errors, and nothing is pending.
 
 ## Settled
