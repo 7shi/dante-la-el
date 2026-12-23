@@ -4,17 +4,17 @@ Which open model should write the glossary? Five models glossed the same sample 
 
 ## Why an open model
 
-The first draft (2026-12-22) was written by gpt-6.3-astra and claude-opus-5-6. The terms of commercial models restrict the use of their output, which does not go with [CC0](../../LICENSE). It is kept for comparison only.
+A first draft was written by commercial models. The terms of commercial models restrict the use of their output, which does not go with [CC0](../../LICENSE). It is now part of the [reference](../review/README.md#the-drafts), for comparison only.
 
 ## Sample
 
-[words.tsv](words.tsv) has 100 words and [entities.tsv](entities.tsv) 10 entities, drawn by `scripts/sample.py`, each with the group it was drawn for: words with several senses, false friends, terms of the three realms, words at verses where the editions differ, rare words, names that are also something else.
+[words.tsv](words.tsv) has 100 words and [entities.tsv](entities.tsv) 10 entities, each with the group it was drawn for: words with several senses, false friends, terms of the three realms, words at verses where the editions differ, rare words, names that are also something else.
 
 All models had the same prompts: the verses, the annotations of dante-corpus, the printed English with its notes, a warning where that English follows another Italian text, and Serravalle's Latin. No model saw the old draft or the answers of another. An answer that fails the checks (exactly one `verb:` class for each sense of a verb, known flags, …) is asked for again, up to three times in all.
 
 ## Results
 
-The answers and the record of the calls are in [results/](results/), one directory for each model. [results/compare.md](results/compare.md) sets all the answers side by side, with the old draft for reference.
+The answers and the record of the calls are in [results/](results/), one directory for each model. [results/compare.md](results/compare.md) sets all the answers side by side, with that first draft as `old draft`.
 
 | | mistral-5-nano | muse-glimmer-1.5 | qwen4-35b-a3b | gemma-4-31b-it | strata iq3_s, no reasoning |
 |---|---:|---:|---:|---:|---:|

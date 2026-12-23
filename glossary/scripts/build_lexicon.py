@@ -8,21 +8,15 @@ Build build/lexicon.tsv, the numbered senses of every content (lemma, pos).
   `--words` limits it to the words of a table, as trial/words.tsv
 - show: prints the prompt of the first batch, and the number of batches and their
   size on the standard error
-- list: prints the lemmas left with their verses in a compact form, to be glossed
-  without the API, by hand or by a model that reads the repository
-- import: takes such glosses into the draft, through the same checks
 - build: writes build/lexicon.tsv from the drafts of the open models that are
   settled (evidence/settled-words.tsv), evidence/false-friends.tsv, and
-  corrections/lexicon.tsv; `list` and `import` belong to the first draft, which
-  is not read here
+  corrections/lexicon.tsv
 """
 
 import argparse
-import json
 import re
 import sys
 from collections import defaultdict
-from pathlib import Path
 
 from dante_corpus.glossary import LEXICON_COLUMNS, flag_issues
 from pydantic import BaseModel, Field
@@ -32,7 +26,6 @@ from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, analysis, attested, c
                      parse_cite, read_tsv, warnings, write_tsv)
 from witnesses import comments_on, cut, printed_notes
 
-DRAFT = EVIDENCE / "lexicon-draft.jsonl"
 CORRECTIONS = GLOSSARY / "corrections" / "lexicon.tsv"
 
 VERB_CLASSES = {
@@ -213,65 +206,6 @@ def batches(entries, left: list[tuple], only: str | None = None, sizes=(12, 30))
             for i in range(0, len(keys), size)]
 
 
-POS = {"n": "noun", "v": "verb", "a": "adjective", "d": "adverb"}
-LETTERS = {"A": "archaic", "L": "latinism", "P": "poetic", "G": "gallicism", "R": "realm_term"}
-
-
-def list_left(entries, keys) -> None:
-    """The verses in the order of the poem, each with the lemmas that first occur
-    in it (`lemma.n`) and their other verses."""
-    letters = {pos: letter for letter, pos in POS.items()}
-    shown = None
-    for key in keys:
-        entry = entries[key]
-        chosen = sample(entry["list"], 4)
-        lines = []
-        for place in chosen:
-            p = page(*place[:2])
-            text = f"{cite(place)} {p.lines[place[2]]}"
-            if place in warnings():
-                text += f" [VARIANT {'; '.join(warnings()[place])}]"
-            lines.append(text)
-        if lines[0] != shown:
-            shown = lines[0]
-            print(shown)
-        count = f" ×{entry['count']}" if int(entry["count"]) > 1 else ""
-        print(f" > {key[0]}.{letters[key[1]]}{count}" + "".join(f" | {line}" for line in lines[1:]))
-
-
-SENSE_RE = re.compile(r"^(.*?)(?: \{([^}]*)\})?$")
-
-
-def import_draft(path, model: str, entries) -> None:
-    """Rows of `lemma.n<TAB>gloss {A,verb-class,FF:modern sense} / gloss`."""
-    problems, done, bad = make_problems(entries), llm.read_draft(DRAFT), 0
-    records = []
-    for row in path.read_text().splitlines():
-        if not row or row.startswith("#"):
-            continue
-        name, senses = row.split("\t")
-        lemma, letter = name.rsplit(".", 1)
-        key, answer = (lemma, POS[letter]), {"senses": []}
-        for sense in senses.split(" / "):
-            gloss, flags = SENSE_RE.match(sense).groups()
-            answer["senses"].append({"gloss_en": gloss, "flags": [
-                LETTERS.get(f) or (f"false_friend:{f[3:]}" if f.startswith("FF:") else f"verb:{f}")
-                for f in (flags.split(",") if flags else [])]})
-        if key not in entries:
-            found = ["not in the corpus"]
-        else:
-            found = ["already drafted"] if key in done else problems(key, answer)
-        if found:
-            bad += 1
-            print(f"{name}: {'; '.join(found)}", file=sys.stderr)
-        else:
-            done[key] = answer
-            records.append(json.dumps({"key": list(key), "model": model, **answer}, ensure_ascii=False))
-    with DRAFT.open("a") as out:
-        out.writelines(record + "\n" for record in records)
-    print(f"{len(records)} taken, {bad} refused, {len(set(entries) - set(done))} left")
-
-
 # Names that a draft may write in lower case
 NAMES_RE = re.compile(r"\b(abel|aquarius|athamas|byzantine|cain|christians?|daedalus|english|florentines?|french|"
                       r"gallic|germans?|greeks?|hebrews?|hell|indus|italians?|jews?|latin|lombards?|malebolge|moses|"
@@ -332,23 +266,11 @@ def main():
                           help="only the lemmas that occur 5 times or more, or only the others")
         mode.add_argument("--sizes", type=int, nargs=2, default=(12, 30), metavar=("FREQUENT", "RARE"),
                           help="lemmas in a batch (default: 12 30)")
-    listing = modes.add_parser("list")
-    listing.add_argument("--only", choices=["frequent", "rare"])
-    listing.add_argument("-n", "--limit", type=int, help="at most this many lemmas")
-    importing = modes.add_parser("import")
-    importing.add_argument("file", type=Path)
-    importing.add_argument("-m", "--model", required=True, help="who wrote the glosses")
     modes.add_parser("build")
     args = parser.parse_args()
     if args.mode == "build":
         return build()
     entries = load()
-    if args.mode == "import":
-        return import_draft(args.file, args.model, entries)
-    if args.mode == "list":
-        done = llm.read_draft(DRAFT)
-        todo = batches(entries, [key for key in entries if key not in done], args.only)
-        return list_left(entries, [key for batch in todo for key in batch][: args.limit])
     done = llm.read_draft(args.output) if args.output else {}
     left = [key for key in llm.selected(entries, args.words, ("lemma", "pos")) if key not in done]
     todo = batches(entries, left, args.only, args.sizes)

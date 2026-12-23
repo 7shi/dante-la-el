@@ -161,8 +161,8 @@
 {"key": ["Fisica (Aristotele)", "WORK"], "model": "chatgpt:gpt-6.3-astra", "en": "Physics (Aristotle)", "gloss": "Aristotle’s treatise in eight books on the principles of nature, motion, change, space and time"}
 {"key": ["Genesi", "WORK"], "model": "chatgpt:gpt-6.3-astra", "en": "Genesis", "gloss": "First book of the Bible, recounting the creation of the world and the early history of humanity and the Hebrew patriarchs"}
 {"key": ["Pesci", "ASTRONOMY"], "model": "chatgpt:gpt-6.3-astra", "en": "Pisces", "gloss": "Zodiacal constellation of the Fishes and twelfth sign of the zodiac, between Aquarius and Aries"}
-{"key": ["Coro (vento)", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Caurus (wind)", "gloss": "Roman personification of the northwest wind, corresponding to the Greek Sciron"}
 {"key": ["Carro (Orsa Maggiore)", "ASTRONOMY"], "model": "chatgpt:gpt-6.3-astra", "en": "Wain (Ursa Major)", "gloss": "Seven principal stars of the northern constellation of the Great Bear"}
+{"key": ["Coro (vento)", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Caurus (wind)", "gloss": "Roman personification of the northwest wind, corresponding to the Greek Sciron"}
 {"key": ["Trento", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Trent", "gloss": "City on the Adige in northern Italy, north of Verona"}
 {"key": ["Adige", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Adige", "gloss": "River of northern Italy flowing from the Alps through Trent and Verona into the Adriatic Sea"}
 {"key": ["Minotauro", "CREATURE"], "model": "chatgpt:gpt-6.3-astra", "en": "Minotaur", "gloss": "Half-human, half-bull offspring of Pasiphaë and a bull, slain by Theseus; guardian of the descent into Hell’s seventh circle"}
@@ -714,7 +714,6 @@
 {"key": ["Colle di Val d'Elsa", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Colle di Val d'Elsa", "gloss": "Tuscan town on the Elsa, near which the Florentines defeated the Sienese in 1269"}
 {"key": ["Pier Pettinaio", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Peter the Combseller", "gloss": "Franciscan tertiary and comb seller from Chianti who settled in Siena and died in 1289"}
 {"key": ["Talamone", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Talamone", "gloss": "Small Tyrrhenian port in the Tuscan Maremma, purchased by Siena in 1303"}
-{"key": ["Diana", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Diana", "gloss": "Roman goddess of the hunt and the moon, daughter of Jupiter and Latona and twin sister of Apollo"}
 {"key": ["Monte Falterona", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Mount Falterona", "gloss": "Mountain in the Tuscan-Romagnol Apennines on whose slopes the Arno rises"}
 {"key": ["Capo Peloro", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Cape Pelorus", "gloss": "Northeastern promontory of Sicily, overlooking the Strait of Messina opposite Calabria"}
 {"key": ["Guido del Duca", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Guido del Duca", "gloss": "Thirteenth-century nobleman and judge from Ravenna, of the Onesti family, who held judicial offices in Romagna"}
@@ -862,9 +861,10 @@
 {"key": ["Toro", "ASTRONOMY"], "model": "chatgpt:gpt-6.3-astra", "en": "Taurus", "gloss": "The Bull, second sign of the zodiac, between Aries and Gemini"}
 {"key": ["Meleagro", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Meleager", "gloss": "Son of Oeneus and Althaea, slayer of the Calydonian boar, whose life depended on the preservation of a firebrand"}
 {"key": ["Summae Deus clementiae", "WORK"], "model": "chatgpt:gpt-6.3-astra", "en": "Summae Deus clementiae", "gloss": "Medieval Latin hymn for Saturday Matins, sung by the penitents on the seventh terrace of Purgatory"}
+{"key": ["Diana", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Diana", "gloss": "Roman goddess of the hunt and the moon, daughter of Jupiter and Latona and twin sister of Apollo"}
 {"key": ["Elice (Orsa Maggiore)", "ASTRONOMY"], "model": "chatgpt:gpt-6.3-astra", "en": "Helice (Great Bear)", "gloss": "Northern constellation Ursa Major, identified with the nymph Callisto, whom Jupiter placed among the stars after her transformation into a bear"}
 {"key": ["Venere", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Venus", "gloss": "Roman goddess of love and beauty, identified with the Greek Aphrodite, mother of Cupid and especially worshipped in Cyprus"}
-{"key": ["Indo", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Indus", "gloss": "River rising in Tibet and flowing through northwestern India and Pakistan into the Arabian Sea"}
+{"key": ["Indiani", "GROUP"], "model": "chatgpt:gpt-6.3-astra", "en": "Indians", "gloss": "Inhabitants of India, at the eastern extremity of the medieval inhabited world"}
 {"key": ["Etiopi", "GROUP"], "model": "chatgpt:gpt-6.3-astra", "en": "Ethiopians", "gloss": "Inhabitants of Ethiopia, a geographical term in ancient and medieval usage encompassing regions of Africa south of Egypt"}
 {"key": ["Gomorra", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Gomorrah", "gloss": "Biblical city of the plain near the Dead Sea, destroyed with Sodom by fire and brimstone"}
 {"key": ["Pasifae", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Pasiphaë", "gloss": "Daughter of Helios and wife of Minos, king of Crete, who bore the Minotaur after mating with a bull"}
@@ -903,7 +903,6 @@
 {"key": ["Matelda", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Matilda", "gloss": "Woman Dante encounters gathering flowers in the Earthly Paradise, who immerses him in Lethe and leads him to Eunoe"}
 {"key": ["Asperges me", "WORK"], "model": "chatgpt:gpt-6.3-astra", "en": "Asperges me", "gloss": "Liturgical antiphon drawn from Psalm 51, sung during the sprinkling of holy water"}
 {"key": ["Grifone", "CREATURE"], "model": "chatgpt:gpt-6.3-astra", "en": "Griffin", "gloss": "Creature part eagle and part lion that draws the chariot in the procession through the Earthly Paradise"}
-{"key": ["Indiani", "GROUP"], "model": "chatgpt:gpt-6.3-astra", "en": "Indians", "gloss": "Inhabitants of India, at the eastern extremity of the medieval inhabited world"}
 {"key": ["Siringa", "CREATURE"], "model": "chatgpt:gpt-6.3-astra", "en": "Syrinx", "gloss": "Arcadian nymph transformed into reeds while fleeing the pursuit of Pan"}
 {"key": ["San Giacomo", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Saint James the Greater", "gloss": "Apostle, son of Zebedee and brother of John, who witnessed the Transfiguration and was executed under Herod Agrippa I in AD 44"}
 {"key": ["Austro", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Auster", "gloss": "Roman god of the south wind, counterpart of the Greek Notus"}
@@ -1173,6 +1172,8 @@
 {"key": ["Goffredo di Buglione", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Godfrey of Bouillon", "gloss": "Duke of Lower Lorraine, leader of the First Crusade and first Latin ruler of Jerusalem, 1099–1100"}
 {"key": ["Giove", "ASTRONOMY"], "model": "chatgpt:gpt-6.3-astra", "en": "Jupiter", "gloss": "Planet of the sixth celestial sphere, intermediate in temperament between hot Mars and cold Saturn"}
 {"key": ["Musa (Pegasea)", "DEITY"], "model": "chatgpt:gpt-6.3-astra", "en": "Muse (Pegasean)", "gloss": "Goddess of poetic inspiration associated with Hippocrene, the spring on Mount Helicon struck by the hoof of Pegasus"}
+{"key": ["Aquila", "CREATURE"], "model": "chatgpt:gpt-6.3-astra", "en": "Eagle", "gloss": "Eagle formed by the souls of the blessed in the heaven of Jupiter, which speaks to Dante with a single voice"}
+{"key": ["Indo", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Indus", "gloss": "River rising in Tibet and flowing through northwestern India and Pakistan into the Arabian Sea"}
 {"key": ["Persiani", "GROUP"], "model": "chatgpt:gpt-6.3-astra", "en": "Persians", "gloss": "People of Persia, in southwestern Asia, centred on the Iranian plateau"}
 {"key": ["Boemia", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Bohemia", "gloss": "Medieval kingdom within the Holy Roman Empire, occupying the western part of the present-day Czech Republic"}
 {"key": ["Praga", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Prague", "gloss": "Capital of the kingdom of Bohemia, on the Vltava River"}
@@ -1182,7 +1183,6 @@
 {"key": ["Portogallo", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Portugal", "gloss": "Kingdom on the Atlantic coast of the western Iberian Peninsula"}
 {"key": ["Norvegia", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Norway", "gloss": "Kingdom occupying the western part of the Scandinavian Peninsula"}
 {"key": ["Rascia (Serbia)", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Rascia (Serbia)", "gloss": "Medieval Serbian region around Ras, whose name was also applied to the kingdom of Serbia"}
-{"key": ["Aquila", "CREATURE"], "model": "chatgpt:gpt-6.3-astra", "en": "Eagle", "gloss": "Eagle formed by the souls of the blessed in the heaven of Jupiter, which speaks to Dante with a single voice"}
 {"key": ["Venezia", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Venice", "gloss": "City on the Adriatic lagoon in northeastern Italy, capital of the medieval Venetian Republic"}
 {"key": ["Ungheria", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Hungary", "gloss": "Medieval kingdom in central Europe, occupying much of the Carpathian Basin"}
 {"key": ["Pirenei", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Pyrenees", "gloss": "Mountain range separating the Iberian Peninsula from France and forming the northern boundary of medieval Navarre"}
@@ -1242,7 +1242,7 @@
 {"key": ["Barbari", "GROUP"], "model": "chatgpt:gpt-6.3-astra", "en": "Barbarians", "gloss": "Peoples of northern Europe beyond the frontiers of ancient Rome"}
 {"key": ["San Bernardo", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "St Bernard of Clairvaux", "gloss": "French Cistercian abbot and theologian (1090–1153), founder of Clairvaux Abbey and Dante’s final guide in the Empyrean"}
 {"key": ["Croazia", "PLACE"], "model": "chatgpt:gpt-6.3-astra", "en": "Croatia", "gloss": "Region of southeastern Europe on the eastern Adriatic, united with the kingdom of Hungary in Dante’s time"}
-{"key": ["Veronica", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "St Veronica", "gloss": "Woman who, according to Christian tradition, offered Christ a cloth on his way to Calvary that retained the image of his face"}
+{"key": ["Veronica", "OTHER"], "model": "claude-opus-5-6", "en": "Veronica", "gloss": "cloth kept in Saint Peter's at Rome, believed to bear the true image of the face of Christ"}
 {"key": ["Sara", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Sarah", "gloss": "Biblical matriarch, wife of Abraham and mother of Isaac"}
 {"key": ["Rebecca", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Rebecca", "gloss": "Biblical matriarch, wife of Isaac and mother of Jacob and Esau"}
 {"key": ["Giuditta", "PERSON"], "model": "chatgpt:gpt-6.3-astra", "en": "Judith", "gloss": "Jewish widow who saved the city of Bethulia by beheading the Assyrian general Holofernes"}

@@ -10,23 +10,16 @@ Build build/entities.tsv, the English name and a one-line gloss of every
   Classics. `--words` limits it to the entities of a table, as trial/entities.tsv
 - show: prints the prompt of the first batch, and the number of batches and their
   size on the standard error
-- list: prints the entities left, numbered by their row in evidence/entities.tsv,
-  with their names in the tables and their verses, to be written by hand
-- import: takes rows `number<TAB>en<TAB>gloss` into the draft after the same
-  checks
 - build: writes build/entities.tsv from the drafts of the open models that are
   settled (evidence/settled-entities.tsv) and corrections/entities.tsv, and
-  entity_evidence.tsv, which sets every name against the tables; `list` and
-  `import` belong to the first draft, which is not read here
+  entity_evidence.tsv, which sets every name against the tables
 """
 
 import argparse
-import json
 import re
 import sys
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
-from pathlib import Path
 
 from dante_corpus.glossary import ENTITY_COLUMNS
 from pydantic import BaseModel, Field
@@ -38,7 +31,6 @@ from witnesses import comments_on, cut, printed_notes
 from build_lexicon import COMMENTARY_RE, sample
 from compare_editions import plain  # noqa: E402  (editions/scripts)
 
-DRAFT = EVIDENCE / "entities-draft.jsonl"
 NAMES = EVIDENCE / "entity_names.tsv"
 CORRECTIONS = GLOSSARY / "corrections" / "entities.tsv"
 MAX_GLOSS = 160
@@ -185,41 +177,6 @@ def problems(key, answer) -> list[str]:
     return found
 
 
-def list_left(entities, names, left) -> None:
-    nearby = name_table()
-    for n, (key, entity) in enumerate(entities.items(), 1):
-        if key not in left:
-            continue
-        chosen = sample(entity["list"], 2)
-        table = "; ".join(names_of(names[key])) or "? " + "; ".join(dict.fromkeys(
-            name for c, k, line in chosen for name in nearby[(c, k, line - (line - 1) % 3)]))
-        print(f"{n} {key[0]} ({key[1]}) ×{entity['count']} [{entity['surfaces'][:90]}] {{{table}}}")
-        for place in chosen:
-            print(f"   {cite(place)} {page(*place[:2]).lines[place[2]]}"
-                  + "".join(f" [VARIANT {w}]" for w in warnings().get(place, [])))
-
-
-def import_draft(path, model: str, entities, names) -> None:
-    keys, done = list(entities), llm.read_draft(DRAFT)
-    records, bad = [], 0
-    for row in path.read_text().splitlines():
-        if not row or row.startswith("#"):
-            continue
-        number, en, gloss = row.split("\t")
-        key = keys[int(number) - 1]
-        answer = {"en": en, "gloss": gloss}
-        found = ["already drafted"] if key in done else problems(key, answer)
-        if found:
-            bad += 1
-            print(f"{number} {key[0]}: {'; '.join(found)} {names[key]['names']}", file=sys.stderr)
-        else:
-            done[key] = answer
-            records.append(json.dumps({"key": list(key), "model": model, **answer}, ensure_ascii=False))
-    with DRAFT.open("a") as out:
-        out.writelines(record + "\n" for record in records)
-    print(f"{len(records)} taken, {bad} refused, {len(set(entities) - set(done))} left")
-
-
 def build() -> None:
     """The settled drafts with the corrections, in which an empty cell keeps the draft's."""
     entries = {key: {c: record[c] for c in ("en", "gloss")}
@@ -269,20 +226,12 @@ def main():
     for mode in (drafting, modes.add_parser("show")):
         llm.add_selection(mode, mode is drafting)
         mode.add_argument("--size", type=int, default=15, help="entities in a batch (default: 15)")
-    modes.add_parser("list")
-    importer = modes.add_parser("import")
-    importer.add_argument("file", type=Path)
-    importer.add_argument("-m", "--model", required=True, help="who wrote the rows")
     modes.add_parser("build")
     args = parser.parse_args()
     if args.mode in ("join", "build"):
         return {"join": join, "build": build}[args.mode]()
     entities = load()
     names = {(r["canonical"], r["category"]): r for r in read_tsv(NAMES)}
-    if args.mode == "list":
-        return list_left(entities, names, set(entities) - set(llm.read_draft(DRAFT)))
-    if args.mode == "import":
-        return import_draft(args.file, args.model, entities, names)
     done = llm.read_draft(args.output) if args.output else {}
     left = [key for key in llm.selected(entities, args.words, ("canonical", "category")) if key not in done]
     todo = [left[i:i + args.size] for i in range(0, len(left), args.size)]

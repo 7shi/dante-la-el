@@ -115,7 +115,7 @@ def shown(kind: str, answer: dict | None) -> list[str]:
     return [f"{s['gloss_en']}" + (f" `{', '.join(s['flags'])}`" if s["flags"] else "") for s in answer["senses"]]
 
 
-def compare(with_draft: bool) -> None:
+def compare(with_reference: bool) -> None:
     found = models()
     names = [model for model, _ in found]
     figures = [statistics(path) for _, path in found]
@@ -127,12 +127,12 @@ def compare(with_draft: bool) -> None:
         reasons = Counter(reason(problem) for kind in KINDS for call in read_calls(path / f"{kind}.calls.jsonl")
                           for item in call.get("rejected", []) for problem in item["problems"])
         out.append(f"- {name}: " + ("; ".join(f"{r} ×{n}" for r, n in reasons.most_common()) or "none"))
-    for kind, module, draft in (("words", build_lexicon, build_lexicon.DRAFT),
-                                ("entities", build_entities, build_entities.DRAFT)):
+    for kind, module, reference in (("words", build_lexicon, EVIDENCE / "lexicon-reference.jsonl"),
+                                ("entities", build_entities, EVIDENCE / "entities-reference.jsonl")):
         entries = module.load()
         answers = [(name, llm.read_draft(path / f"{kind}.jsonl")) for name, path in found]
-        if with_draft:
-            answers.append(("old draft", llm.read_draft(draft)))
+        if with_reference:
+            answers.append(("reference", llm.read_draft(reference)))
         out += ["", f"## {kind.capitalize()}"]
         for row in read_tsv(SAMPLE / f"{kind}.tsv"):
             key = tuple(row.values())[:2]
@@ -160,12 +160,12 @@ def main():
     running.add_argument("--size", type=int, default=15, help="entities in a batch (default: 15)")
     modes.add_parser("status")
     comparing = modes.add_parser("compare")
-    comparing.add_argument("--draft", action="store_true", help="add the old draft for reference")
+    comparing.add_argument("--reference", action="store_true", help="add the reference")
     args = parser.parse_args()
     if args.mode == "run":
         with llm.total_usage(args.model):
             return run(args)
-    return status() if args.mode == "status" else compare(args.draft)
+    return status() if args.mode == "status" else compare(args.reference)
 
 
 if __name__ == "__main__":
