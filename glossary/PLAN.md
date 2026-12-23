@@ -32,10 +32,10 @@ What has to be covered now, against the settled drafts:
 | Foreign passages | 69 | 69 |
 
 Of the 5,996 words, 2,796 are nouns, 1,666 verbs, 1,288 adjectives, and 246
-adverbs; 2,676 occur once. Names are not among them: they are proper nouns in
+adverbs; 2,675 occur once. Names are not among them: they are proper nouns in
 dante-corpus, and have their gloss as entities.
 
-`evidence/` and `build/` are up to date with dante-corpus `50d419e`.
+`evidence/` and `build/` are up to date with dante-corpus `c5b9ed6`.
 `make check` gives 0 errors, and nothing is pending.
 
 ## Settled
