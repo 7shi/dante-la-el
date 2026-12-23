@@ -40,7 +40,6 @@ Antonio	noun	1	Saint Anthony
 Apennino	noun	1	Apennine mountain range	
 Apollo	noun	1	Apollo, god of poetry	
 Aquario	noun	1	Aquarius	
-Aquilone	noun	1	north wind	poetic,false_friend:kite
 Aragne	noun	1	Arachne	
 Arezzo	noun	1	the city of Arezzo	
 Argenti	noun	1	Argenti	
@@ -59,7 +58,6 @@ Atamante	noun	1	Athamas, king of the Thebans
 Atene	noun	1	Athens	
 Atropo	noun	1	Atropos	poetic
 Attila	noun	1	Attila, king of the Huns	
-Augusto	noun	1	Augustus	latinism
 Aurora	noun	1	Aurora, dawn	poetic
 Ausonia	noun	1	Ausonia, Italy	poetic
 Austro	noun	1	south wind, south	archaic
@@ -189,9 +187,7 @@ Efigenia	noun	1	Iphigenia
 Egitto	noun	1	Egypt	
 Elena	noun	1	Helen of Troy	
 Elettra	noun	1	Electra	
-Eli	noun	1	Eli	
 Elia	noun	1	Elias	
-Elice	noun	1	Helice, the Great Bear	
 Elicona	noun	1	Helicon, mountain of the Muses	poetic
 Elios	noun	1	God	
 Ema	noun	1	Ema (river)	
@@ -348,7 +344,6 @@ Marcabò	noun	1	Marcabò
 Marcel	noun	1	Marcellus	
 Mardoceo	noun	1	Mordecai	
 Maremma	noun	1	a marshy coastal region	
-Maria	noun	1	Mary, mother of Jesus	
 Marocco	noun	1	Morocco	
 Marsia	noun	1	Marsyas, a satyr	
 Marsilia	noun	1	Marseilles	
@@ -447,12 +442,10 @@ Rea	noun	1	Rhea, mother of Jupiter
 Reno	noun	1	Reno river	
 Reno	noun	2	Rhine	
 Rife	adjective	1	Rhipean	poetic
-Riniero	noun	1	Rinier, a Florentine robber	
 Rinoardo	noun	1	Rainald	
 Roberto	noun	1	Robert	
 Rodano	noun	1	Rhone	
 Rodolfo	noun	1	Rudolph	
-Rodopea	noun	1	Rhodope	
 Roma	noun	1	Rome	
 Romagna	noun	1	Romagna	
 Romoaldo	noun	1	Romuald	
@@ -491,7 +484,6 @@ Simonide	noun	1	Greek lyric poet
 Sinigaglia	noun	1	Senigallia (town)	
 Sinon	noun	1	Sinon	
 Sipa	noun	1	yes	gallicism
-Siringa	noun	1	Syrinx	
 Siviglia	noun	1	Seville	
 Soave	noun	1	Swabia	
 Sordello	noun	1	Sordello, a Mantuan poet	
@@ -783,7 +775,6 @@ allotta	adverb	1	then, at that time	archaic
 allumare	verb	1	to kindle, light, illuminate	verb:light
 alluminare	noun	1	illuminating, manuscript illumination	latinism
 alluminare	verb	1	to illuminate, enlighten	verb:light
-allungare	verb	1	to lengthen, extend, stretch	verb:change
 almeno	adverb	1	at least	
 almo	adjective	1	nourishing, generous	latinism,poetic
 alo	noun	1	halo, ring of light	latinism,poetic
@@ -828,7 +819,6 @@ ambrosia	noun	1	ambrosia	poetic
 amen	noun	1	amen	latinism
 amica	noun	1	lover, mistress	archaic,false_friend:friend
 amico	adjective	1	friendly, loving	
-amico	noun	1	friend	
 ammaestrato	adjective	1	instructed, taught	
 ammalato	noun	1	sick person	
 ammaliare	verb	1	to bewitch, enchant	verb:change
@@ -954,7 +944,6 @@ appropinquare	verb	1	to draw near, to approach	verb:motion
 appropriare	verb	1	to appropriate, to annex to oneself	verb:possession
 approvare	verb	1	to approve, to sanction	verb:cognition
 appulcrare	verb	1	to adorn, embellish	archaic,verb:creation
-appuntare	verb	1	to focus, to be centred	verb:position
 appuzzare	verb	1	to stink, pollute	verb:change
 aprire	verb	1	to open	verb:change
 aquila	noun	1	eagle	
@@ -1114,7 +1103,6 @@ atto	noun	2	gesture, attitude, bearing
 attorcere	verb	1	to twist, wind round	verb:motion
 attorto	adjective	1	twisted, intertwined	
 attoscare	verb	1	to poison, to empoison	verb:conflict
-attraversare	verb	1	to cross, traverse	verb:motion
 attribuire	verb	1	to attribute, assign	verb:possession
 attristare	verb	1	to grieve, sadden	verb:emotion
 attuffare	verb	1	to plunge, to dip, to submerge	verb:motion
@@ -1254,7 +1242,6 @@ bello	adjective	1	beautiful, fair
 bello	adjective	2	good, proper, fitting	
 belva	noun	1	beast, wild animal	
 benda	noun	1	wimple, veil	archaic,false_friend:bandage
-bene	adverb	1	well, rightly	
 bene	noun	1	good, good thing	
 bene	noun	2	goods, property	
 benedetto	adjective	1	blessed, holy	
@@ -1612,7 +1599,6 @@ chiuso	noun	1	pen, enclosure
 ché	adverb	1	why	archaic
 ciancia	noun	1	trifle, nonsense	
 ciascuno	adjective	1	each, every	
-cibare	verb	1	to feed, nourish	verb:body
 cibo	noun	1	food	
 cicogna	noun	1	stork	
 cicognino	noun	1	young stork, little stork	
@@ -1795,7 +1781,6 @@ conducitrice	noun	1	guide, leader
 condurre	verb	1	to lead, guide, conduct	verb:guidance
 confare	verb	1	to suit, to fit	verb:being
 conferire	verb	1	to contribute, add	verb:creation
-confessare	verb	1	to confess, acknowledge	verb:speech
 confessione	noun	1	confession	latinism
 confesso	adjective	1	confessed	
 confidare	verb	1	to trust, to rely on	archaic,verb:cognition
@@ -2315,7 +2300,6 @@ disobbedire	verb	1	to disobey	verb:social
 disonesto	adjective	1	dishonourable, shameful	
 disonnare	verb	1	to wake, wake up	archaic,verb:body
 disopra	noun	1	upper part, above	
-dispaiare	verb	1	to separate, divide	verb:change
 dispari	adjective	1	unlike, different	
 disparire	verb	1	to disappear, vanish	verb:change
 disparmente	adverb	1	unequally, differently	
@@ -2351,7 +2335,6 @@ dissolvere	verb	1	to dissolve, loosen	verb:change
 distante	adjective	1	distant, remote	
 distanza	noun	1	distance	
 distare	verb	1	to be distant, to be far	verb:position
-distendere	verb	1	to stretch out, extend, spread	verb:change
 disteso	adjective	1	extended, spread out	
 distillare	verb	1	to distil, drip, flow	verb:motion
 distinguere	verb	1	to distinguish, separate, mark out	verb:cognition
@@ -2388,7 +2371,6 @@ divenire	verb	1	to become, turn into	verb:change
 divenire	verb	2	to go, come	archaic,verb:motion
 diventare	verb	1	to become, turn into	verb:change
 diversamente	adverb	1	differently, variously	
-dividere	verb	1	to divide, separate, part	verb:change
 divieto	noun	1	ban, prohibition	
 divimare	verb	1	to untwist, unweave	archaic,verb:change
 divino	adjective	1	divine, godly	latinism
@@ -2496,7 +2478,6 @@ eletta	noun	1	choice
 eletto	adjective	1	chosen, selected	
 eletto	noun	1	elect, chosen one	
 elezione	noun	1	election, choice	
-elitropia	noun	1	heliotrope	latinism,poetic
 elsa	noun	1	hilt	
 emergere	verb	1	to emerge, to come forth	verb:motion
 emisfero	noun	1	hemisphere	latinism
@@ -2568,7 +2549,6 @@ esurire	verb	1	to hunger	verb:body
 etere	noun	1	ether	archaic,poetic
 eternità	noun	1	eternity	latinism
 eterno	adjective	1	eternal, everlasting	
-eterno	noun	1	eternity	archaic
 etica	noun	1	the Ethics	latinism
 etiope	noun	1	Ethiopian	
 etternalmente	adverb	1	eternally, forever	archaic
@@ -2658,7 +2638,6 @@ fello	adjective	1	cruel, wicked	archaic
 fello	noun	1	wicked ones	archaic
 fellonia	noun	1	treachery, felony	latinism
 femmina	noun	1	woman, female	
-femminetta	noun	1	little woman, girl	
 femminile	adjective	1	feminine, womanly	archaic
 fendere	verb	1	to split, cleave, rend	verb:change
 fenice	noun	1	phoenix	poetic
@@ -2731,8 +2710,6 @@ figlio	noun	1	son, child
 figliuola	noun	1	child, daughter	
 figliuolo	noun	1	son, child	
 figura	noun	1	shape, form	
-figurare	verb	1	to depict, represent	verb:creation
-figurare	verb	2	to take shape, be formed	verb:change
 figurato	adjective	1	figured, represented	
 filare	verb	1	to spin	verb:creation
 filo	noun	1	thread, wire	
@@ -3016,7 +2993,6 @@ giubileo	noun	1	jubilee	latinism
 giudeo	noun	1	Jew	
 giudicante	adjective	1	judging, adjudicating	
 giudicare	verb	1	to judge	verb:cognition
-giudice	noun	1	judge	latinism
 giudizio	noun	1	judgment, decision	
 giuggiare	verb	1	to judge	archaic,verb:cognition
 giunco	noun	1	rush	poetic
@@ -3037,7 +3013,6 @@ già	adverb	2	formerly, once
 giù	adverb	1	down, below	
 globo	noun	1	globe, sphere	
 gloria	noun	1	glory, fame, honour	
-gloriare	verb	1	to glory in, boast of	verb:social
 gloriosamente	adverb	1	gloriously	
 glorioso	adjective	1	glorious, illustrious	
 goccia	noun	1	drop	
@@ -3330,8 +3305,6 @@ infimo	adjective	1	lowest, bottommost
 infingere	verb	1	to feign, pretend	verb:speech
 infinito	adjective	1	infinite, endless	
 infino	adverb	1	until, up to	archaic
-infiorare	verb	1	to flower, blossom	verb:change
-infiorare	verb	2	(figurative) to be adorned, to blossom	verb:change
 influenza	noun	1	influence	
 infondere	verb	1	to pour in, infuse	verb:change
 inforcare	verb	1	to straddle, bestride	verb:position
@@ -3414,7 +3387,6 @@ intelletto	adjective	1	understood
 intelletto	noun	1	intellect, understanding, mind	latinism
 intellettuale	adjective	1	intellectual	latinism
 intelligente	adjective	1	intelligent, understanding	
-intelligenza	noun	1	intelligence, understanding	latinism
 intendente	adjective	1	understanding	
 intendere	verb	1	to understand, comprehend	verb:cognition
 intendere	verb	2	to hear	verb:perception
@@ -3550,7 +3522,6 @@ lasciare	verb	1	to leave, depart	verb:motion
 lasciare	verb	2	to let, allow, permit	verb:aspect
 lascivo	adjective	1	frisky, playful	archaic,false_friend:lustful
 lasco	adjective	1	carp	poetic
-lasso	adjective	1	weary, tired	archaic
 latebra	noun	1	hiding place, retreat	latinism
 latente	adjective	1	hidden, latent	latinism
 latino	adjective	1	Italian	archaic,false_friend:Latin
@@ -3656,7 +3627,6 @@ lira	noun	1	lyre	poetic
 lisciare	verb	1	to smooth oneself, sleek oneself	verb:change
 lista	noun	1	strip, band, line, riband	
 listare	verb	1	to streak, to stripe	verb:change
-litare	verb	1	to make a libation, to pray	archaic,verb:social
 lite	noun	1	lawsuit, strife, dispute	
 lito	noun	1	shore, bank	
 litorano	adjective	1	of the shore, coastal	poetic
@@ -3954,7 +3924,6 @@ mirabile	adjective	1	wondrous, marvellous	poetic
 mirabilmente	adverb	1	wondrously, marvellously	poetic
 miracolo	noun	1	miracle	latinism
 miraglio	noun	1	mirror	
-mirare	verb	1	to look at, to gaze	verb:perception
 miro	adjective	1	wondrous, marvellous	poetic
 mirra	noun	1	myrrh	latinism
 mirrare	verb	1	to embalm	verb:creation
@@ -3979,7 +3948,6 @@ mite	adjective	1	mild, gentle
 mitriare	verb	1	to mitre, crown with a mitre	verb:social
 mo	adverb	1	now, just now	archaic
 mo	noun	1	now	archaic
-mobile	adjective	1	changeable, fickle	
 mobile	noun	1	celestial sphere	archaic,latinism
 moderno	adjective	1	modern, present-day	
 modesto	adjective	1	modest, humble	
@@ -4027,7 +3995,6 @@ moralmente	adverb	1	morally	latinism
 mordere	noun	1	biting	
 mordere	verb	1	to bite, gnaw	verb:contact
 morire	noun	1	death	archaic
-morire	verb	1	to die	verb:body
 mormorare	noun	1	murmuring, muttering	
 mormorare	verb	1	to murmur, to mutter	verb:sound
 morso	noun	1	bite, sting	
@@ -4154,7 +4121,6 @@ nodo	noun	2	(figurative) knot, difficulty, entanglement	poetic
 nodoso	adjective	1	gnarled, knotty	
 noia	noun	1	trouble, pain, annoyance	false_friend:boredom
 noiare	verb	1	to vex, to hurt	verb:conflict
-nome	noun	1	name	
 nominanza	noun	1	renown, reputation, fame	archaic
 nominare	noun	1	naming	
 nominare	verb	1	to name, call	verb:speech
@@ -4180,7 +4146,6 @@ notte	noun	1	night
 notturno	adjective	1	nocturnal, of the night	
 novella	noun	1	news, tidings, account	archaic,false_friend:short story
 novellamente	adverb	1	newly, anew	
-novello	adjective	1	new, novel, recent	
 novembre	noun	1	November	
 noverca	noun	1	stepmother	
 novissimo	adjective	1	last, final	false_friend:most recent
@@ -4304,7 +4269,6 @@ organo	noun	1	organ, musical instrument
 organo	noun	2	organ, bodily part or faculty	
 orgoglio	noun	1	pride, arrogance	
 orgoglioso	adjective	1	proud, arrogant	
-oriafiamma	noun	1	golden flame	
 orientale	adjective	1	eastern, of the east	poetic
 oriente	noun	1	east	latinism
 originare	verb	1	to originate, to derive	verb:being
@@ -4414,7 +4378,6 @@ pargoleggiare	verb	1	to play like a child, sport	verb:body
 pargoletta	noun	1	little girl, young girl	
 pargolo	noun	1	child, infant	
 pari	adjective	1	equal, alike, abreast	
-paricida	noun	1	parricide, father-killer	latinism
 parlamento	noun	1	parley, conference	archaic,false_friend:parliament
 parlare	noun	1	speech, talk, discourse	
 parlare	verb	1	to speak, to talk	verb:speech
@@ -4466,7 +4429,6 @@ patria	noun	1	homeland, native land
 patriarca	noun	1	patriarch	
 patrizio	noun	1	nobleman, patrician	latinism
 patteggiare	verb	1	to bargain, to haggle	verb:social
-patteggiato	adjective	1	under treaty, allied by treaty	
 patto	noun	1	pact, compact, treaty	
 pauper	noun	1	poor person	latinism
 paura	noun	1	fear	
@@ -4541,7 +4503,6 @@ percuotere	verb	1	to strike, hit, smite	verb:contact
 perdere	verb	1	to lose	verb:possession
 perdonanza	noun	1	pardon, indulgence	
 perdonare	verb	1	to forgive, pardon	verb:social
-perdono	noun	1	pardon, forgiveness	latinism
 perduto	adjective	1	lost	
 perduto	noun	1	lost person	
 perfettamente	adverb	1	perfectly, completely	
@@ -4630,7 +4591,6 @@ piegare	noun	1	inclination, bending
 piegare	verb	1	to bend, incline	verb:motion
 pienamente	adverb	1	fully, completely	
 pieno	adjective	1	full, filled	
-pieno	noun	1	fullness, completeness	
 pietosamente	adverb	1	piteously	
 pietoso	adjective	1	compassionate, merciful, pitying	
 pietra	noun	1	stone, rock	
@@ -4701,7 +4661,6 @@ pola	noun	1	daw	poetic
 polmone	noun	1	lung	
 polo	noun	1	pole	poetic
 polpa	noun	1	flesh	
-polso	noun	1	pulse, wrist	
 polvere	noun	1	dust, powder	
 polveroso	adjective	1	dusty	
 pomo	noun	1	fruit	
@@ -4932,8 +4891,6 @@ punire	verb	1	to punish	verb:social
 punito	adjective	1	punished	
 punta	noun	1	point, tip, end	
 puntare	verb	1	to press, urge, weigh	verb:contact
-punto	adverb	1	a moment	
-punto	adverb	2	at all, in any way	
 punto	noun	1	point, place, centre	
 punto	noun	2	moment, instant	
 puntura	noun	1	prick, sting	
@@ -4964,7 +4921,6 @@ quale	adjective	1	which, what
 quale	adverb	1	as, like	
 qualità	noun	1	quality, nature	
 qualunque	adjective	1	any, every, whatever	
-quando	adverb	1	when, at what time	
 quando	noun	1	when	latinism
 quantità	noun	1	quantity, amount, measure	archaic,latinism
 quanto	adjective	1	how much, how many	
@@ -4984,7 +4940,6 @@ querente	noun	1	questioner, examiner
 questione	noun	1	question	latinism
 questo	adjective	1	this	
 qui	adverb	1	here	
-quia	noun	1	because, why	archaic,latinism
 quici	adverb	1	here	archaic
 quiditate	noun	1	essence, quiddity	latinism
 quietare	verb	1	calm, still, quiet	verb:change
@@ -5038,7 +4993,6 @@ raggiornare	verb	1	to dawn again, break dawn	verb:light
 raggiungere	verb	1	to reach, join, rejoin	verb:motion
 ragionamento	noun	1	reasoning, argument, discourse	
 ragionare	verb	1	to talk, to discourse	false_friend:reason,verb:speech
-ragione	noun	1	reason, reasoning	
 ragna	noun	1	spider	
 ragna	noun	2	net	
 raiare	verb	1	to ray, to shine, to beam	verb:light
@@ -5300,8 +5254,6 @@ rintoppo	noun	1	hindrance, obstacle	archaic
 rinverdare	verb	1	to renew, to revive	verb:change
 rinvertire	verb	1	to turn back, to bend back	verb:motion
 rio	adjective	1	evil, wicked, foul	archaic,false_friend:stream
-rio	noun	1	stream, river	
-rio	noun	2	sin, crime	
 ripa	noun	1	bank, shore, cliff	
 riparare	verb	1	to repair, restore	verb:change
 riparare	verb	2	to defend, protect	verb:conflict
@@ -5355,7 +5307,6 @@ ristare	verb	1	to stop, stay, pause	verb:position
 ristoppare	verb	1	to plug, to caulk	verb:change
 ristorare	verb	1	to restore, renew, replenish	verb:change
 ristoro	noun	1	restoration, recompense	latinism
-ristretto	adjective	1	confined, restrained	
 risuonare	verb	1	to resound, ring	verb:sound
 ritegno	noun	1	resistance, restraint	
 ritendere	verb	1	to draw back, to pull back	verb:motion
@@ -5401,7 +5352,6 @@ rocca	noun	1	fortress, rock
 rocca	noun	2	distaff, spindle	
 rocchio	noun	1	rock, boulder	
 roccia	noun	1	rock, cliff	
-rocco	noun	1	rook (chess piece)	
 roco	adjective	1	hoarse, rough	
 rodere	verb	1	to gnaw, eat away	verb:body
 roffia	noun	1	film, haze	archaic
@@ -5413,7 +5363,6 @@ romano	noun	1	Roman
 romanzo	noun	1	romance	archaic,gallicism,false_friend:novel
 rombo	noun	1	hum, buzz	
 romito	adjective	1	living alone, solitary	
-rompere	verb	1	to break, shatter, break up	verb:change
 roncare	verb	1	to hoe	verb:change
 ronchione	noun	1	rough rock, block	archaic
 ronchioso	adjective	1	rough, rugged	archaic
@@ -5437,8 +5386,6 @@ rotto	noun	1	cleft, opening
 rottura	noun	1	break, fracture	
 rovente	adjective	1	glowing, burning hot	poetic
 rovina	noun	1	ruin, destruction	
-rovinare	verb	1	to rush down, plunge	verb:motion
-rovinare	verb	2	to ruin, destroy	verb:change
 rozzo	adjective	1	rough, crude, uncultivated	
 rubare	verb	1	to snatch, to rob, to steal	verb:possession
 rubecchio	adjective	1	reddish, glowing	poetic
@@ -5693,8 +5640,6 @@ secchezza	noun	1	dryness, thirst
 secchio	noun	1	bucket, pail	
 secco	adjective	1	dry	
 secco	adjective	2	withered, dried up	
-secolo	noun	1	age, era	false_friend:century
-secolo	noun	2	world	archaic,false_friend:century
 seconda	noun	1	downstream current, favourable current	poetic
 secondamente	adverb	1	a second time	
 secondare	verb	1	to follow, to support	verb:guidance
@@ -5728,7 +5673,6 @@ sella	noun	1	saddle
 selva	noun	1	wood, forest	
 selvaggio	adjective	1	wild, savage	
 selvaggio	adjective	2	strange, unfamiliar	archaic
-sembiante	adjective	1	like, resembling	
 sembiante	noun	1	appearance, look, expression	
 sembianza	noun	1	appearance, semblance	
 sembrare	verb	1	to seem, appear	verb:being
@@ -5800,7 +5744,6 @@ servigio	noun	1	service	archaic
 servire	verb	1	to serve, attend	verb:social
 servo	adjective	1	slave, enslaved	latinism
 servo	noun	1	servant, slave	
-sesto	adjective	1	sixth	
 seta	noun	1	silk	
 sete	noun	1	thirst	
 sete	noun	2	(figurative) longing, desire	
@@ -5972,7 +5915,6 @@ sorpreso	adjective	1	obscured, covered	false_friend:surprised
 sorridere	verb	1	to smile	verb:emotion
 sorriso	adjective	1	smiling	archaic
 sorriso	noun	1	smile	
-sorte	noun	1	lot, fate, destiny	
 sorteggiare	verb	1	to assign by lot, to allot	verb:possession
 sortire	verb	1	to allot, assign, ordain	verb:possession
 sorto	adjective	1	risen, arisen	archaic
@@ -5995,7 +5937,6 @@ sostanza	noun	1	substance, essence	latinism
 sostanziale	adjective	1	substantial	latinism,poetic
 sostare	verb	1	to stay, stop	verb:position
 sostegno	noun	1	support, prop	
-sostenere	verb	1	to bear, to endure, to sustain	verb:being
 sostentare	verb	1	to support, sustain	verb:position
 sottile	adjective	1	thin, fine	
 sottile	adjective	2	subtle	
@@ -6024,7 +5965,6 @@ spaldo	noun	1	battlement, parapet
 spalla	noun	1	shoulder	
 spallaccia	noun	1	shoulder	
 spandere	verb	1	to pour out, to spread, to shed	verb:change
-spanna	noun	1	span	
 spargere	verb	1	scatter, shed, spill	verb:change
 sparire	verb	1	to disappear, vanish	verb:change
 sparso	adjective	1	scattered, spread, suffused	
@@ -6145,7 +6085,6 @@ stanco	adjective	1	weary, tired
 stanco	adjective	2	left (of a hand)	archaic,false_friend:tired
 stante	adjective	1	standing	
 stanza	noun	1	stay, sojourn	archaic,false_friend:room
-stanziare	verb	1	to deem, to think	archaic,verb:cognition
 stare	noun	1	tarrying, delay	archaic
 stare	verb	1	to stand, to stay, to remain	verb:position
 statera	noun	1	balance, scale	latinism
@@ -6308,7 +6247,6 @@ tanto	adjective	1	so much, so many, such
 tanto	adverb	1	so, so much	
 tantosto	adverb	1	immediately, at once	archaic
 tapino	noun	1	poor wretch, miserable one	
-tardare	verb	1	to be slow, delay, lag	verb:aspect
 tardato	adjective	1	delayed, slackened	
 tardi	adverb	1	late	
 tardi	adverb	2	slowly	
@@ -6340,7 +6278,6 @@ temperare	verb	2	to tune, regulate	verb:change
 temperato	adjective	1	temperate, moderate, calm	
 tempesta	noun	1	storm, tempest	
 tempia	noun	1	temple	
-tempio	noun	1	temple	latinism
 temporale	adjective	1	temporal, earthly, worldly	
 tempra	noun	1	harmony, tuning	poetic
 temprato	adjective	1	temperate, tempered	
@@ -6414,7 +6351,6 @@ titolo	noun	1	title, name
 toccare	verb	1	to touch	verb:contact
 toccare	verb	2	to concern, affect	verb:cognition
 toccato	adjective	1	mentioned, referred to	latinism
-tocco	noun	1	touch, contact	archaic
 togliere	verb	1	to take, take away	verb:possession
 tolletta	noun	1	extortion, seizure	archaic
 tolosano	adjective	1	of Toulouse	
@@ -6429,7 +6365,6 @@ toppa	noun	1	lock
 torbido	adjective	1	turbid, muddy	
 torcere	verb	1	to twist, turn	verb:motion
 torello	noun	1	young bull	
-torma	noun	1	troop, company	
 tormentare	verb	1	to torment, to torture	verb:conflict
 tormentato	noun	1	tormented person, sufferer	
 tormento	noun	1	torment, suffering, punishment	
@@ -6586,7 +6521,6 @@ turpe	adjective	1	foul, base, shameful
 tuttavia	adverb	1	meanwhile, all the while	false_friend:however
 tuttavia	adverb	2	nevertheless, however	
 tutto	adjective	1	all, whole, every	
-tutto	adverb	1	wholly, entirely, all	
 tutto	noun	1	whole, all, entire	
 tuttora	adverb	1	all the time, continually	archaic
 tuus	adjective	1	your, thy	latinism
@@ -6618,7 +6552,6 @@ umore	noun	1	humour, fluid	archaic
 uncinare	verb	1	to hook, to snare	verb:contact
 uncino	noun	1	hook	
 ungere	verb	1	to anoint	verb:contact
-unghia	noun	1	nail, claw	
 unghiato	adjective	1	clawed, with claws	
 unghione	noun	1	claw, talon	
 unico	adjective	1	only, single, unique	
@@ -6793,8 +6726,6 @@ vetta	noun	1	summit, peak
 vetusto	adjective	1	ancient, old	archaic,latinism
 vexillum	noun	1	banner, standard	latinism
 vi	adverb	1	there	
-via	adverb	1	away, off	
-via	adverb	2	far, much	archaic
 via	noun	1	way, road, path	
 viaggio	noun	1	journey, road, voyage	
 vibrare	verb	1	to shoot forth, send out	verb:light

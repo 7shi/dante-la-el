@@ -249,11 +249,16 @@ def settle() -> None:
         if kind == "words":
             lacking |= {(row["name"], row["class"]) for row in read_tsv(REDO / "added-words.tsv")}
         entries = module.load()
+        if kind == "words":
+            found = judged(SENSES / "words.tsv", SENSES_COLUMNS, REFERENCE_VERDICTS["words"])
+            faulty = {key for key, verdict in found.items() if verdict != "ok"}
+            faulty |= {(row["name"], row["class"]) for row in read_tsv(SENSES / "editions.tsv")}
+            lacking |= faulty & set(entries)
         none = {key for key, verdict in verdicts.items() if verdict == "none" and key in entries}
         missing = set(entries) - set(first) - set(redone)
         write_tsv(EVIDENCE / f"unsettled-{kind}.tsv", columns, sorted(none | lacking | missing))
         print(f"{kind}: " + ", ".join(f"{n} {v}" for v, n in Counter(verdicts.values()).most_common())
-              + f"; unsettled: {len(none | lacking | missing)}, with {len(lacking)} that lack a sense "
+              + f"; unsettled: {len(none | lacking | missing)}, with {len(lacking)} with a wrong or missing sense "
                 f"and {len(missing)} without a draft")
         used = {key: "redo" if verdicts.get(key) == "redo" else "open"
                 for key in entries if key not in none | lacking | missing}

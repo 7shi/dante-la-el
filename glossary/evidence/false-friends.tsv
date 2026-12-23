@@ -1,5 +1,4 @@
 lemma	pos	sense_id	false_friend
-Aquilone	noun	1	kite
 Madonna	noun	1	
 abbellire	verb	2	beautify
 abituato	adjective	1	accustomed
@@ -25,7 +24,6 @@ anzi	adverb	1
 anziano	noun	1	
 apprendere	verb	3	
 approdare	verb	1	dock
-appuntare	verb	1	
 arduo	adjective	2	difficult
 argomentare	verb	3	
 argomento	noun	2	subject
@@ -347,8 +345,6 @@ sconoscente	adjective	1
 scorgere	verb	2	
 scorto	adjective	1	
 scuola	noun	2	
-secolo	noun	1	century
-secolo	noun	2	century
 selvaggio	adjective	2	
 sensato	adjective	1	wise
 sensibile	adjective	1	

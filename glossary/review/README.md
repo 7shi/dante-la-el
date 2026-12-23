@@ -125,14 +125,18 @@ The counts in this file are those before the corrections. After them there are 6
 - `words-judged-original.tsv`: the answers of claude-opus-5-6 on Claude Duet. `words-judged.tsv`: the same after claude-opus-5-6 read all the rows again. It changed one: `mora` keeps only "blackberry", since "delay" is a legal term.
 - An old form or spelling of a word that is still in use is judged by the sense of that word today: `strupo`, `labbia`, `noiare`, `dimane`. A value that belongs to another word is not right: "beach" is `spiaggia`, not `piaggia`.
 - Of the 268 words where both commercial drafts have one, 13 did not need it by the answers of the reviewer.
-- For 200 of the words whose senses are settled, no open draft has a right value: `evidence/unsettled-false-friends.tsv`. They need only the main modern sense of the word, not a new draft.
+- For 197 of the words whose senses are settled, no open draft has a right value: `evidence/unsettled-false-friends.tsv`. They need only the main modern sense of the word, not a new draft.
 
 This does not find the words that no draft marked.
 
 ## The other words against both drafts
 
-[senses/](senses/): not judged yet. The filter that chose the 682 words for the [check of the reference](#the-reference-against-the-first-draft) lets too much through: of the 5,453 words that it left out, 1,834 are said the same way in both drafts, but in 333 of the others the number of senses differs, and in 74 the first draft has more. Since stage 1 measured muse-glimmer by the reference only, a sense that the reference lacks went unnoticed there too.
+[senses/](senses/). The filter that chose the 682 words for the [check of the reference](#the-reference-against-the-first-draft) lets too much through: of the 5,453 words that it left out, 1,834 are said the same way in both drafts, but in 333 of the others the number of senses differs, and in 74 the first draft has more. Since stage 1 measured muse-glimmer by the reference only, a sense that the reference lacks went unnoticed there too.
 
 So the remaining words are judged once more, and this time the verdict is on the open draft that is used. `words.tsv` has the 3,524 words that are settled so far and that the two commercial drafts say differently: `entry` is the open draft, `other1` the reference, and `other2` the first draft, all without their names. The verdicts are `ok`, `wrong`, and `lacks`, as before. `false_friend` and the other flags are not shown.
 
 The 412 words that the first draft does not have are not in it: they were only compared with the reference.
+
+Result, in `words-judged.tsv`: 3,466 ok, 49 lack a sense, 9 wrong. The reviewer read about 1,000 rows twice (names, rows where another entry has a further sense, doubtful ones); the other 2,500 or so were read once. It had the verses only.
+
+The 58 entries were then compared with the editions (`scripts/witnesses.py`), which bear out every one: *rotta* at *Inf.* 5:55 is "dedita aperte" for Serravalle, and *la sorte* at *Inf.* 20:93 "augurium". Of the 20 rows that the reviewer passed with doubts, 4 do not hold against the editions; they are in `editions.tsv`, each with its reason. `review.py settle` lists all 62 as open.

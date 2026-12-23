@@ -1,6 +1,6 @@
 # Glossary
 
-**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 163 words, 69 entities, all the foreign passages, and the `false_friend` of 198 words are missing. The first draft was by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output; nothing of it is in the tables.
+**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 225 words, 69 entities, all the foreign passages, and the `false_friend` of 197 words are missing. The first draft was by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output; nothing of it is in the tables.
 
 No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
@@ -14,7 +14,7 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 | File | Rows | Columns |
 |---|---|---|
 | [build/entities.tsv](build/entities.tsv) | 1,188 entities; 69 more have no row yet | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 6,920 senses of 6,384 (lemma, part of speech) pairs; 163 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 6,851 senses of 6,322 (lemma, part of speech) pairs; 225 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
 | [build/foreign.tsv](build/foreign.tsv) | 69 passages, without `gloss_en` yet | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
@@ -77,6 +77,8 @@ uv run python scripts/review.py false-friend-table  # whether each false_friend 
 uv run python scripts/review.py false-friend-check  # after the answers: check and count them
 uv run python scripts/review.py senses-table      # the open draft against both others, for the words not judged so far
 uv run python scripts/review.py senses-check      # after the answers: check and count them
+uv run python scripts/witnesses.py word lazzo adjective  # what the editions say on every verse of a word
+uv run python scripts/witnesses.py show "Purg. 31:96"    # the same for a verse
 ```
 
 `tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `review/1-open/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.

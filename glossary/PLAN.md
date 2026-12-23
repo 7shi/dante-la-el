@@ -26,7 +26,7 @@ What has to be covered now, against the settled drafts:
 | | Now | Settled |
 |---|---:|---:|
 | Entities `(canonical, category)` | 1,257 | 1,188 |
-| Content words `(lemma, pos)` | 6,547 | 6,384 |
+| Content words `(lemma, pos)` | 6,547 | 6,322 |
 | Foreign passages | 69 | 0 |
 
 Of the 6,547 words, 3,345 are nouns, 1,665 verbs, 1,291 adjectives, and 246
@@ -60,7 +60,10 @@ pending.
   annotations of dante-corpus cover the grammar, and what the prompts took from
   the commentaries were word-for-word glosses by a commercial model. The
   evidence is the verse, its annotations, the printed English and its notes,
-  and Serravalle's Latin.
+  and Serravalle's Latin verse and commentary.
+- **The editions of this repository settle the interpretation**, not the agreement
+  of drafts. Where they differ, give the sense that fits the text of dante-corpus,
+  or both.
 - Glosses are lexical and identify; they give no moral or political allegory.
 - **No Japanese names in the glossary.** dante-corpus interprets the original,
   and English is there only as the language of description. A column for one
@@ -157,23 +160,44 @@ Do not bend the gloss to fit.
    result replaces the rule of step 4. Done: 476 need one and have a right value,
    3 need one without; for 200 settled words an open model has to give the value
    (`evidence/unsettled-false-friends.tsv`).
-   Not done yet: 3,524 words where the reference and the first draft differ in
-   ways that step 4 had left out, judged on the open draft
-   (`scripts/review.py senses-table`).
-6. **Draft the open entries again**, after that and with another open model, chosen by the user.
-   What is still wrong then is corrected by hand from the poem, without the
-   text of the reference.
-7. **Build from the open drafts only**: the redone entries before the others.
-   `review/2-redo/` says which draft is used, and `review/false-friend/` which
-   senses have a `false_friend`. `corrections/` was emptied and the glosses of
-   `foreign.tsv` were taken out, as they were also written by a commercial model.
-   The scripts are done. Still to be drafted by an open model: the 69 foreign
-   passages (`build_foreign.py draft`, 2 calls) and the values of `false_friend`
-   (`false_friends.py draft`, 4 calls).
-8. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
+   Then 3,524 words where the reference and the first draft differ in ways that
+   step 4 had left out, judged on the open draft by the verses
+   (`scripts/review.py senses-table`). Done: 49 lack a sense and 9 are wrong, and
+   the editions bear out all 58; 4 more are from the editions
+   (`review/senses/editions.tsv`).
+
+Until here the drafts were compared with one another and with the verse. The
+editions of this repository, the reason why the glossary is made here, were hardly
+used: Serravalle's commentary was in no prompt, and the tables for the reviewer had
+the verse only. From here on they decide.
+
+6. **Settle the open entries by the editions**: 225 words and 69 entities.
+   `scripts/witnesses.py word LEMMA POS` shows, for every verse, the English and
+   the notes of the Temple Classics and of Carlyle, and Serravalle's Latin and his
+   commentary (with `--greek`, Musurus). For each entry, in this order:
+   - an open draft that the editions bear out is taken as it is;
+   - else the words of the printed English, which is in the public domain, go into
+     `corrections/` with their source;
+   - else the entry is drafted again by an open model, with the commentary in the
+     prompt.
+
+   No gloss is written by hand in other words, since a commercial model does this
+   work; what Serravalle says in Latin decides which gloss is right, and is not
+   translated into one.
+7. **Check the settled entries by the editions**, starting with those whose gloss
+   shares no word with the printed English of a verse: 563 of the 3,026 words that
+   occur once. Most of them are synonyms. The reviewer of a table gets the witnesses in it.
+8. **Draft what is left** with an open model chosen by the user: the entries left by
+   step 6, the 69 foreign passages (`build_foreign.py draft`, 2 calls), and
+   the present-day sense of 197 words for `false_friend` (`false_friends.py
+   draft`, 4 calls), which the editions cannot give.
+9. Review `realm_term` and the other flags, words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).
-9. `make check` with nothing missing, then update README.md and DONE.md.
-10. After confirmation, copy the tables and run `make check` in dante-corpus.
+10. `make check` with nothing missing, then update README.md and DONE.md.
+11. After confirmation, copy the tables and run `make check` in dante-corpus.
+
+`build` makes the tables from the settled open drafts, `evidence/false-friends.tsv`,
+and `corrections/`; nothing of a commercial model goes in.
 
 ## Starting a session
 

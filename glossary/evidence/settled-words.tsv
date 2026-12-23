@@ -40,7 +40,6 @@ Antonio	noun	open
 Apennino	noun	open
 Apollo	noun	open
 Aquario	noun	open
-Aquilone	noun	redo
 Aragne	noun	open
 Arezzo	noun	redo
 Argenti	noun	open
@@ -59,7 +58,6 @@ Atamante	noun	open
 Atene	noun	open
 Atropo	noun	open
 Attila	noun	open
-Augusto	noun	open
 Aurora	noun	open
 Ausonia	noun	open
 Austro	noun	open
@@ -188,9 +186,7 @@ Efigenia	noun	open
 Egitto	noun	open
 Elena	noun	open
 Elettra	noun	redo
-Eli	noun	open
 Elia	noun	open
-Elice	noun	open
 Elicona	noun	open
 Elios	noun	open
 Ema	noun	redo
@@ -344,7 +340,6 @@ Marcabò	noun	redo
 Marcel	noun	open
 Mardoceo	noun	open
 Maremma	noun	open
-Maria	noun	open
 Marocco	noun	open
 Marsia	noun	open
 Marsilia	noun	open
@@ -441,12 +436,10 @@ Ravignani	noun	redo
 Rea	noun	open
 Reno	noun	redo
 Rife	adjective	open
-Riniero	noun	open
 Rinoardo	noun	open
 Roberto	noun	open
 Rodano	noun	open
 Rodolfo	noun	open
-Rodopea	noun	open
 Roma	noun	open
 Romagna	noun	open
 Romoaldo	noun	open
@@ -485,7 +478,6 @@ Simonide	noun	open
 Sinigaglia	noun	redo
 Sinon	noun	open
 Sipa	noun	redo
-Siringa	noun	open
 Siviglia	noun	redo
 Soave	noun	open
 Sordello	noun	open
@@ -763,7 +755,6 @@ allotta	adverb	open
 allumare	verb	open
 alluminare	noun	open
 alluminare	verb	open
-allungare	verb	open
 almeno	adverb	open
 almo	adjective	open
 alo	noun	open
@@ -805,7 +796,6 @@ ambrosia	noun	open
 amen	noun	open
 amica	noun	redo
 amico	adjective	open
-amico	noun	open
 ammaestrato	adjective	open
 ammalato	noun	open
 ammaliare	verb	open
@@ -921,7 +911,6 @@ appropinquare	verb	open
 appropriare	verb	open
 approvare	verb	open
 appulcrare	verb	open
-appuntare	verb	open
 appuzzare	verb	open
 aprire	verb	open
 aquila	noun	open
@@ -1061,7 +1050,6 @@ atto	noun	open
 attorcere	verb	open
 attorto	adjective	open
 attoscare	verb	open
-attraversare	verb	open
 attribuire	verb	open
 attristare	verb	open
 attuffare	verb	open
@@ -1191,7 +1179,6 @@ bellezza	noun	open
 bello	adjective	open
 belva	noun	open
 benda	noun	open
-bene	adverb	open
 bene	noun	open
 benedetto	adjective	open
 benedicere	verb	open
@@ -1521,7 +1508,6 @@ chiuso	noun	open
 ché	adverb	open
 ciancia	noun	open
 ciascuno	adjective	open
-cibare	verb	open
 cibo	noun	open
 cicogna	noun	open
 cicognino	noun	open
@@ -1693,7 +1679,6 @@ conducitrice	noun	open
 condurre	verb	open
 confare	verb	open
 conferire	verb	open
-confessare	verb	open
 confessione	noun	open
 confesso	adjective	open
 confidare	verb	open
@@ -2170,7 +2155,6 @@ disobbedire	verb	open
 disonesto	adjective	redo
 disonnare	verb	open
 disopra	noun	open
-dispaiare	verb	open
 dispari	adjective	open
 disparire	verb	open
 disparmente	adverb	open
@@ -2202,7 +2186,6 @@ dissolvere	verb	open
 distante	adjective	open
 distanza	noun	open
 distare	verb	open
-distendere	verb	open
 disteso	adjective	open
 distillare	verb	open
 distinguere	verb	open
@@ -2237,7 +2220,6 @@ divellere	verb	open
 divenire	verb	redo
 diventare	verb	open
 diversamente	adverb	open
-dividere	verb	open
 divieto	noun	open
 divimare	verb	open
 divino	adjective	open
@@ -2340,7 +2322,6 @@ eletta	noun	open
 eletto	adjective	open
 eletto	noun	open
 elezione	noun	open
-elitropia	noun	open
 elsa	noun	open
 emergere	verb	open
 emisfero	noun	open
@@ -2407,7 +2388,6 @@ esurire	verb	open
 etere	noun	open
 eternità	noun	open
 eterno	adjective	open
-eterno	noun	open
 etica	noun	open
 etiope	noun	open
 etternalmente	adverb	open
@@ -2491,7 +2471,6 @@ fello	adjective	open
 fello	noun	redo
 fellonia	noun	open
 femmina	noun	open
-femminetta	noun	open
 femminile	adjective	open
 fendere	verb	open
 fenice	noun	open
@@ -2558,7 +2537,6 @@ figlio	noun	open
 figliuola	noun	redo
 figliuolo	noun	open
 figura	noun	open
-figurare	verb	open
 figurato	adjective	open
 filare	verb	open
 filo	noun	open
@@ -2811,7 +2789,6 @@ giubileo	noun	open
 giudeo	noun	open
 giudicante	adjective	open
 giudicare	verb	open
-giudice	noun	open
 giudizio	noun	open
 giuggiare	verb	open
 giunco	noun	open
@@ -2827,7 +2804,6 @@ già	adverb	open
 giù	adverb	open
 globo	noun	open
 gloria	noun	open
-gloriare	verb	open
 gloriosamente	adverb	open
 glorioso	adjective	open
 goccia	noun	open
@@ -3096,7 +3072,6 @@ infimo	adjective	open
 infingere	verb	open
 infinito	adjective	open
 infino	adverb	open
-infiorare	verb	open
 influenza	noun	open
 infondere	verb	open
 inforcare	verb	open
@@ -3174,7 +3149,6 @@ intelletto	adjective	open
 intelletto	noun	open
 intellettuale	adjective	open
 intelligente	adjective	open
-intelligenza	noun	open
 intendente	adjective	open
 intendere	verb	open
 intendimento	noun	open
@@ -3298,7 +3272,6 @@ larva	noun	redo
 lasciare	verb	open
 lascivo	adjective	redo
 lasco	adjective	open
-lasso	adjective	open
 latebra	noun	open
 latente	adjective	open
 latino	adjective	redo
@@ -3392,7 +3365,6 @@ lira	noun	open
 lisciare	verb	open
 lista	noun	open
 listare	verb	open
-litare	verb	redo
 lite	noun	open
 lito	noun	open
 litorano	adjective	open
@@ -3669,7 +3641,6 @@ mirabile	adjective	open
 mirabilmente	adverb	open
 miracolo	noun	open
 miraglio	noun	open
-mirare	verb	open
 miro	adjective	open
 mirra	noun	open
 mirrare	verb	open
@@ -3694,7 +3665,6 @@ mite	adjective	open
 mitriare	verb	open
 mo	adverb	open
 mo	noun	open
-mobile	adjective	open
 mobile	noun	redo
 moderno	adjective	open
 modesto	adjective	open
@@ -3736,7 +3706,6 @@ moralmente	adverb	open
 mordere	noun	open
 mordere	verb	open
 morire	noun	open
-morire	verb	open
 mormorare	noun	open
 mormorare	verb	open
 morso	noun	open
@@ -3857,7 +3826,6 @@ nodo	noun	open
 nodoso	adjective	open
 noia	noun	open
 noiare	verb	redo
-nome	noun	open
 nominanza	noun	open
 nominare	noun	open
 nominare	verb	open
@@ -3879,7 +3847,6 @@ notte	noun	open
 notturno	adjective	open
 novella	noun	redo
 novellamente	adverb	open
-novello	adjective	open
 novembre	noun	open
 noverca	noun	open
 novissimo	adjective	redo
@@ -3994,7 +3961,6 @@ organare	verb	open
 organo	noun	open
 orgoglio	noun	open
 orgoglioso	adjective	open
-oriafiamma	noun	open
 orientale	adjective	open
 oriente	noun	open
 originare	verb	open
@@ -4092,7 +4058,6 @@ pargoleggiare	verb	open
 pargoletta	noun	open
 pargolo	noun	open
 pari	adjective	open
-paricida	noun	open
 parlamento	noun	redo
 parlare	noun	open
 parlare	verb	open
@@ -4139,7 +4104,6 @@ patria	noun	open
 patriarca	noun	open
 patrizio	noun	open
 patteggiare	verb	open
-patteggiato	adjective	open
 patto	noun	open
 pauper	noun	open
 paura	noun	open
@@ -4209,7 +4173,6 @@ percuotere	verb	open
 perdere	verb	open
 perdonanza	noun	open
 perdonare	verb	open
-perdono	noun	open
 perduto	adjective	open
 perduto	noun	open
 perfettamente	adverb	open
@@ -4290,7 +4253,6 @@ piegare	noun	open
 piegare	verb	open
 pienamente	adverb	open
 pieno	adjective	open
-pieno	noun	open
 pietosamente	adverb	open
 pietoso	adjective	open
 pietra	noun	open
@@ -4354,7 +4316,6 @@ pola	noun	open
 polmone	noun	open
 polo	noun	open
 polpa	noun	open
-polso	noun	open
 polvere	noun	open
 polveroso	adjective	open
 pomo	noun	redo
@@ -4564,7 +4525,6 @@ punire	verb	open
 punito	adjective	open
 punta	noun	open
 puntare	verb	open
-punto	adverb	open
 punto	noun	open
 puntura	noun	open
 punzello	noun	open
@@ -4592,7 +4552,6 @@ quale	adjective	open
 quale	adverb	open
 qualità	noun	open
 qualunque	adjective	open
-quando	adverb	open
 quando	noun	open
 quantità	noun	open
 quanto	adjective	open
@@ -4609,7 +4568,6 @@ querente	noun	open
 questione	noun	open
 questo	adjective	open
 qui	adverb	open
-quia	noun	open
 quici	adverb	open
 quiditate	noun	open
 quietare	verb	open
@@ -4660,7 +4618,6 @@ raggiornare	verb	open
 raggiungere	verb	open
 ragionamento	noun	open
 ragionare	verb	redo
-ragione	noun	open
 ragna	noun	open
 raiare	verb	open
 rallargare	verb	open
@@ -4902,7 +4859,6 @@ rintoppo	noun	open
 rinverdare	verb	open
 rinvertire	verb	open
 rio	adjective	open
-rio	noun	open
 ripa	noun	open
 riparare	verb	open
 ripassare	verb	open
@@ -4953,7 +4909,6 @@ ristare	verb	open
 ristoppare	verb	open
 ristorare	verb	open
 ristoro	noun	open
-ristretto	adjective	open
 risuonare	verb	open
 ritegno	noun	open
 ritendere	verb	open
@@ -4992,7 +4947,6 @@ robusto	adjective	open
 rocca	noun	open
 rocchio	noun	open
 roccia	noun	open
-rocco	noun	redo
 roco	adjective	open
 rodere	verb	open
 roffia	noun	open
@@ -5004,7 +4958,6 @@ romano	noun	open
 romanzo	noun	redo
 rombo	noun	open
 romito	adjective	open
-rompere	verb	open
 roncare	verb	open
 ronchione	noun	open
 ronchioso	adjective	open
@@ -5027,7 +4980,6 @@ rotto	noun	open
 rottura	noun	open
 rovente	adjective	open
 rovina	noun	open
-rovinare	verb	open
 rozzo	adjective	open
 rubare	verb	open
 rubecchio	adjective	open
@@ -5257,7 +5209,6 @@ seccare	verb	open
 secchezza	noun	open
 secchio	noun	open
 secco	adjective	open
-secolo	noun	redo
 seconda	noun	open
 secondamente	adverb	open
 secondare	verb	open
@@ -5287,7 +5238,6 @@ sei	noun	open
 sella	noun	open
 selva	noun	open
 selvaggio	adjective	redo
-sembiante	adjective	open
 sembiante	noun	open
 sembianza	noun	open
 sembrare	verb	open
@@ -5349,7 +5299,6 @@ servigio	noun	open
 servire	verb	open
 servo	adjective	open
 servo	noun	open
-sesto	adjective	open
 seta	noun	open
 sete	noun	open
 setta	noun	open
@@ -5509,7 +5458,6 @@ sorpreso	adjective	redo
 sorridere	verb	open
 sorriso	adjective	open
 sorriso	noun	open
-sorte	noun	open
 sorteggiare	verb	open
 sortire	verb	open
 sorto	adjective	open
@@ -5529,7 +5477,6 @@ sostanza	noun	open
 sostanziale	adjective	open
 sostare	verb	open
 sostegno	noun	open
-sostenere	verb	open
 sostentare	verb	open
 sottile	adjective	open
 sottilmente	adverb	open
@@ -5555,7 +5502,6 @@ spaldo	noun	open
 spalla	noun	open
 spallaccia	noun	open
 spandere	verb	open
-spanna	noun	open
 spargere	verb	open
 sparire	verb	open
 sparso	adjective	open
@@ -5666,7 +5612,6 @@ stancato	adjective	open
 stanco	adjective	redo
 stante	adjective	open
 stanza	noun	redo
-stanziare	verb	open
 stare	noun	open
 stare	verb	open
 statera	noun	open
@@ -5823,7 +5768,6 @@ tanto	adjective	open
 tanto	adverb	open
 tantosto	adverb	open
 tapino	noun	open
-tardare	verb	open
 tardato	adjective	open
 tardi	adverb	open
 tardo	adjective	open
@@ -5851,7 +5795,6 @@ temperare	verb	open
 temperato	adjective	open
 tempesta	noun	open
 tempia	noun	open
-tempio	noun	open
 temporale	adjective	open
 tempra	noun	open
 temprato	adjective	open
@@ -5914,7 +5857,6 @@ tirare	verb	open
 titolo	noun	open
 toccare	verb	open
 toccato	adjective	open
-tocco	noun	redo
 togliere	verb	open
 tolletta	noun	open
 tolosano	adjective	open
@@ -5929,7 +5871,6 @@ toppa	noun	open
 torbido	adjective	open
 torcere	verb	open
 torello	noun	open
-torma	noun	open
 tormentare	verb	open
 tormentato	noun	open
 tormento	noun	open
@@ -6071,7 +6012,6 @@ turgido	adjective	open
 turpe	adjective	open
 tuttavia	adverb	redo
 tutto	adjective	open
-tutto	adverb	open
 tutto	noun	open
 tuttora	adverb	redo
 tuus	adjective	open
@@ -6103,7 +6043,6 @@ umore	noun	open
 uncinare	verb	open
 uncino	noun	open
 ungere	verb	open
-unghia	noun	open
 unghiato	adjective	open
 unghione	noun	open
 unico	adjective	open
@@ -6267,7 +6206,6 @@ vetta	noun	open
 vetusto	adjective	open
 vexillum	noun	open
 vi	adverb	open
-via	adverb	open
 via	noun	open
 viaggio	noun	open
 vibrare	verb	open
