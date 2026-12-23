@@ -8,13 +8,17 @@ drafted again by another open model, which does not see it either.
 A word also counts as wrong if the reference gives it a `false_friend` and the
 open draft does not. That needs no reviewer.
 
-- sheets: writes the entries as numbered sheets for a reviewer, each with
-  verses, the open draft (DRAFT) and the reference (REFERENCE), and leaves out
-  the entries where both say the same and those without their false friend. The reviewer answers sheet NNN.md with
-  NNN.tsv beside it, the columns `n` and `reason`, one row for every wrong entry
-- collect: checks the answers, adds the words without their false friend, and writes evidence/redo-words.tsv and
-  evidence/redo-entities.tsv, the tables for `draft --words`; the reasons stay
-  in the sheets' directory, as they may quote the reference
+- tables: writes tmp/glossary-review/words.tsv and entities.tsv for a reviewer,
+  one row per entry with verses, the open draft and the reference, and leaves
+  out the entries where both say the same and those without their false friend.
+  The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason`
+  for the wrong ones; the results come back as words-judged.tsv and
+  entities-judged.tsv in the same directory
+- collect: checks that nothing else was changed, adds the words without their
+  false friend and the entries that the open draft lacks, and writes
+  evidence/redo-words.tsv and evidence/redo-entities.tsv (only the kinds that
+  are judged already), the tables for
+  `draft --words`; the reasons stay where they are, as they may quote the reference
 """
 
 import argparse
@@ -31,16 +35,7 @@ KINDS = {
     "words": (build_lexicon, "lexicon", ("lemma", "pos")),
     "entities": (build_entities, "entities", ("canonical", "category")),
 }
-TASK = """# Sheet {name}
-
-Each entry has verses of the Comedy, a DRAFT, and a REFERENCE. Take the REFERENCE as correct and find the entries whose DRAFT is wrong: {wrong}. Another wording of the same meaning, fewer or more synonyms, and a different division into senses are not wrong.
-
-Write the file `{name}.tsv` beside this one: tab-separated, the header `n` and `reason`, and one row for every wrong entry, with its number and the reason in a few words. If none is wrong, write the header only. Change no other file.
-"""
-WRONG = {
-    "words": "a sense that the word does not have, or a sense missing that the REFERENCE has and the verses need",
-    "entities": "another person, place, or thing, or a false statement about it (dates, family, position)",
-}
+COLUMNS = ("id", "name", "class", "verses", "draft", "reference", "verdict", "reason")
 
 
 def shown(kind: str, answer: dict) -> str:
@@ -67,11 +62,10 @@ def same(kind: str, one: dict, other: dict) -> bool:
     return parts(one) == parts(other)
 
 
-def sheets(args) -> None:
-    if any(OUTPUT.glob("*")):
-        sys.exit(f"{OUTPUT} is not empty")
+def tables() -> None:
+    if found := [path.name for kind in KINDS if (path := OUTPUT / f"{kind}.tsv").exists()]:
+        sys.exit(f"already in {OUTPUT}: {', '.join(found)}")
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    index = []
     for kind, (module, stem, _) in KINDS.items():
         entries = module.load()
         draft, reference = drafts(stem)
@@ -79,57 +73,62 @@ def sheets(args) -> None:
             if missing := len(set(entries) - set(found)):
                 print(f"{stem}-{name}.jsonl: {missing} entries missing", file=sys.stderr)
         both = [key for key in entries if key in draft and key in reference]
-        lacking = [key for key in both if lacks_false_friend(draft[key], reference[key])]
-        rest = [key for key in both if key not in set(lacking)]
+        lacking = {key for key in both if lacks_false_friend(draft[key], reference[key])}
+        rest = [key for key in both if key not in lacking]
         keys = [key for key in rest if not same(kind, draft[key], reference[key])]
-        for start in range(0, len(keys), args.size):
-            name = f"{len({row[0] for row in index}) + 1:03}"
-            out = [TASK.format(name=name, wrong=WRONG[kind])]
-            for n, key in enumerate(keys[start:start + args.size], 1):
-                index.append((name, n, kind, *key))
-                out.append(f"## {n}. {key[0]} ({key[1]})\n")
-                for place in build_lexicon.sample(entries[key]["list"], 4):
-                    out.append(f"- {cite(place)} *{page(*place[:2]).lines[place[2]]}*"
-                               + "".join(f" [{w}]" for w in warnings().get(place, [])))
-                out.append(f"- DRAFT: {shown(kind, draft[key])}\n- REFERENCE: {shown(kind, reference[key])}\n")
-            (OUTPUT / f"{name}.md").write_text("\n".join(out))
+        rows = []
+        for n, key in enumerate(keys, 1):
+            verses = [f"{cite(place)} {page(*place[:2]).lines[place[2]]}"
+                      + "".join(f" [{w}]" for w in warnings().get(place, []))
+                      for place in build_lexicon.sample(entries[key]["list"], 4)]
+            rows.append((n, *key, " / ".join(verses), shown(kind, draft[key]),
+                         shown(kind, reference[key]), "", ""))
+        write_tsv(OUTPUT / f"{kind}.tsv", COLUMNS, rows)
         print(f"{kind}: {len(both)} in both drafts, {len(lacking)} without their false friend, "
               f"{len(rest) - len(keys)} the same, {len(keys)} to review")
-    write_tsv(OUTPUT / "index.tsv", ("sheet", "n", "kind", "name", "class"), index)
-    print(f"{OUTPUT}: {len({row[0] for row in index})} sheets")
+
+
+def judged(kind: str) -> set[tuple]:
+    """The wrong entries, if the reviewer has judged every row and changed nothing else."""
+    path = OUTPUT / f"{kind}-judged.tsv"
+    asked, rows = read_tsv(OUTPUT / f"{kind}.tsv"), read_tsv(path)
+    if len(asked) != len(rows):
+        sys.exit(f"{path}: {len(rows)} rows, not {len(asked)}")
+    bad = []
+    for before, after in zip(asked, rows):
+        if [before[c] for c in COLUMNS[:6]] != [after.get(c) for c in COLUMNS[:6]]:
+            bad.append(f"{path.name} {before['id']}: changed")
+        elif after["verdict"] not in ("ok", "wrong") or (after["verdict"] == "wrong") != bool(after["reason"]):
+            bad.append(f"{path.name} {before['id']}: {after['verdict']!r}, {after['reason']!r}")
+    if bad:
+        sys.exit("\n".join(bad))
+    return {(row["name"], row["class"]) for row in rows if row["verdict"] == "wrong"}
 
 
 def collect() -> None:
-    index = {(row["sheet"], row["n"]): row for row in read_tsv(OUTPUT / "index.tsv")}
-    names = sorted({sheet for sheet, _ in index})
-    if left := [name for name in names if not (OUTPUT / f"{name}.tsv").exists()]:
-        sys.exit(f"no answer to {len(left)} of {len(names)} sheets: {', '.join(left)}")
-    wrong, bad = {kind: set() for kind in KINDS}, []
-    for name in names:
-        for row in read_tsv(OUTPUT / f"{name}.tsv"):
-            entry = index.get((name, row.get("n")))
-            if entry is None or not row.get("reason"):
-                bad.append(f"{name}.tsv: {row}")
-                continue
-            wrong[entry["kind"]].add((entry["name"], entry["class"]))
-    if bad:
-        sys.exit("\n".join(bad))
-    for kind, (module, stem, columns) in KINDS.items():
+    done = [kind for kind in KINDS if (OUTPUT / f"{kind}-judged.tsv").exists()]
+    if left := [kind for kind in KINDS if kind not in done]:
+        print(f"not judged yet: {', '.join(left)}", file=sys.stderr)
+    wrong = {kind: judged(kind) for kind in done}
+    for kind in done:
+        module, stem, columns = KINDS[kind]
         draft, reference = drafts(stem)
-        lacking = {key for key in module.load() if key in draft and key in reference
+        entries = module.load()
+        missing = set(entries) - set(draft)
+        lacking = {key for key in entries if key in draft and key in reference
                    and lacks_false_friend(draft[key], reference[key])}
-        write_tsv(EVIDENCE / f"redo-{kind}.tsv", columns, sorted(wrong[kind] | lacking))
-        print(f"redo-{kind}.tsv: {len(wrong[kind] | lacking)}, {len(lacking)} of them without their false friend")
+        redo = wrong[kind] | lacking | missing
+        write_tsv(EVIDENCE / f"redo-{kind}.tsv", columns, sorted(redo))
+        print(f"redo-{kind}.tsv: {len(redo)}: {len(wrong[kind])} wrong, "
+              f"{len(lacking)} without their false friend, {len(missing)} not in the open draft")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
     modes = parser.add_subparsers(dest="mode", required=True)
-    writing = modes.add_parser("sheets")
-    writing.add_argument("--size", type=int, default=200, help="entries in a sheet (default: 200)")
+    modes.add_parser("tables")
     modes.add_parser("collect")
-    args = parser.parse_args()
-    return sheets(args) if args.mode == "sheets" else collect()
+    return {"tables": tables, "collect": collect}[parser.parse_args().mode]()
 
 
 if __name__ == "__main__":

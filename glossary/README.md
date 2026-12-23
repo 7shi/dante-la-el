@@ -61,11 +61,11 @@ uv run python scripts/trial.py compare         # set the answers side by side
 ### Review against a reference
 
 ```bash
-uv run python scripts/review.py sheets    # write the sheets for the reviewer
+uv run python scripts/review.py tables    # write the tables for the reviewer
 uv run python scripts/review.py collect   # after the answers: evidence/redo-*.tsv
 ```
 
-`sheets` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes sheets of 200 entries (`--size`) to `tmp/glossary-review/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer lists the wrong entries of each sheet in a table beside it. The reference only tells which entries to draft again; its text does not go into the tables.
+`tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `tmp/glossary-review/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.
 
 ## Files
 

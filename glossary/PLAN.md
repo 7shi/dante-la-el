@@ -135,7 +135,7 @@ Do not bend the gloss to fit.
    `evidence/lexicon-reference.jsonl` and `evidence/entities-reference.jsonl`.
    The user runs the models. The old drafts are outdated and do not serve as
    the reference.
-2. **Find what is wrong.** `scripts/review.py sheets` sets the two side by side;
+2. **Find what is wrong.** `scripts/review.py tables` sets the two side by side;
    another agent takes the reference as correct and names the wrong entries of
    the open draft. A `false_friend` that only the reference has also makes an
    entry wrong, without the agent. `scripts/review.py collect` makes `evidence/redo-words.tsv`
