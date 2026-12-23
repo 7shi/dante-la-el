@@ -96,7 +96,7 @@ uv run python scripts/review.py senses-check      # after the answers: check and
 - `review/`: what the reviewers were given and what they answered.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.
 - `trial/words.tsv`, `trial/entities.tsv`: the sample of the trial, with the group each entry was drawn for; `trial/results/`: the answers of the five models.
-- `corrections/`: changes made by hand; none at present. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
+- `corrections/`: changes made by hand to the drafts of the open models, each with its `source`, an edition of this repository in the public domain. No text of a commercial model goes in. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
 - `entity_evidence.tsv`: every English name against the names in the tables.
 
 ## Conventions
