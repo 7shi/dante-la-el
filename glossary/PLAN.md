@@ -120,6 +120,11 @@ why the glossary is made here, were hardly used for that. From here on they deci
 5. `make check` with nothing missing, then update README.md.
 6. After confirmation, copy the tables and run `make check` in dante-corpus.
 
+Open question: whether to record the source (verse and edition) of a settled sense
+too, not only of what was wrong. For every word it would be too much; the proposal
+is to do it for the words that the editions decided and those on which they differ
+([why the editions decide](review/README.md#why-the-editions-decide)).
+
 `build` makes the tables from the settled open drafts, `evidence/false-friends.tsv`,
 and `corrections/`; nothing of a commercial model goes in.
 

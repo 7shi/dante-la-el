@@ -4,6 +4,20 @@ Which draft of the open models is used for each entry, and which entries are sti
 
 No person has reviewed the glosses. All verdicts are by claude-opus-5-6.
 
+## Why the editions decide
+
+The work began with the expectation that writing down what a language model understands of the poem would give a mostly correct glossary. Mostly it does, but not reliably: a model interprets ad hoc, and even the same model wavers from one answer to the next. So the interpretation has to be settled by philology, from the editions of this repository.
+
+- **Agreement of drafts proves nothing.** The models draw on similar knowledge and overlook the same things: "early" for *per tempo* and "joy" for *gioco* (*Par.* 20:117) were in none of the first drafts, open or commercial. More models show where the answers waver, not what all of them miss.
+- **The errors are plausible.** For *gesta* (*Inf.* 31:17) muse-glimmer has "deed", which is natural for the word by itself. That it is a company of warriors here is what Serravalle says: "brigatam paladinorum".
+- **The drafts are still of use.** Of 563 glosses of words that occur once and share no word with the printed English, 9 were wrong. The models draft widely and show the doubtful places; the editions decide those.
+
+This has limits of its own:
+
+- **The editions differ too.** *Elitropia* is a stone for the Temple Classics and Carlyle, a herb for Serravalle. There it matters more to say which one is followed than to declare one correct.
+- **The one who reads the editions is a model as well**, and can misread them. But a verdict that names its verse and its edition can be checked by a person later. That is the main gain: a wavering interpretation becomes a claim that can be verified.
+- **Not everything has been compared**: see [What is used](#what-is-used).
+
 ## The drafts
 
 | Files in `../evidence/` | Model | Words | Entities |
