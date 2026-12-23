@@ -34,6 +34,7 @@ from pydantic import BaseModel, Field
 import llm
 from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, ROOT, TEMPLE, attested, cite,
                      page, parse_cite, read_tsv, warnings, write_tsv)
+from witnesses import comments_on, cut, printed_notes
 from build_lexicon import COMMENTARY_RE, sample
 from compare_editions import plain  # noqa: E402  (editions/scripts)
 
@@ -110,13 +111,13 @@ class Answer(BaseModel):
     items: list[Entity]
 
 
-SYSTEM = """You compile a glossary of the persons, places, groups, gods, creatures, heavenly bodies, and works named in Dante's Comedy. You are given numbered entries: a canonical Italian name with its category, the expressions of the poem that refer to it, and the names that the printed English translation (Temple Classics) uses there (TABLE). Then the passages: the Italian, the facing English, and the printed notes.
+SYSTEM = """You compile a glossary of the persons, places, groups, gods, creatures, heavenly bodies, and works named in Dante's Comedy. You are given numbered entries: a canonical Italian name with its category, the expressions of the poem that refer to it, and the names that the printed English translation (Temple Classics) uses there (TABLE). Then the passages: the Italian, the facing English, the printed notes, and what Serravalle says there in his Latin commentary of 1416 (Comment).
 
 For each entry give:
 - `en`: the standard English name of exactly this entity, enough to identify it as the canonical name does ("Charles I of Anjou", not "Charles"; "Sextus Pompey"). Keep the English name of the TABLE as the base where it names this entity, but in its usual modern spelling (Aeneid, not Æneid); the TABLE may also have the name of another entity that stands in the same verses, which is not to be used. For a group, the usual plural ("the Florentines" is given as "Florentines"). For an entry with a descriptive canonical name, the plain English equivalent ("Gate of Purgatory"). If the canonical name has a disambiguator in parentheses, keep one.
 - `gloss`: one line in English that says who, where, or what it is, in historical, geographical, mythological, biblical, or astronomical terms, with the dates of historical persons where they are certain ("king of France 1285–1314, son of Philip III"). For a character or place of the otherworld, say what it is in the poem's fiction ("ferryman of the Acheron, who carries the damned"). Neutral and objective: never what the entity stands for, no moral, political, or allegorical interpretation, even if the notes give one. No final period, no citations of verses, at most 25 words. Do not merely repeat the name. Heavenly bodies as in Ptolemaic astronomy.
 
-Beware of homonyms: the category and the verses decide who is meant. If the printed notes contradict what is established, follow what is established. WARNING lines mark a verse where the printed English follows another Italian reading: then the Italian given here decides, also against the TABLE. If an identification is uncertain, say "probably"."""
+Beware of homonyms: the category and the verses decide who is meant. The notes and Serravalle tell who is meant in the verse. If they contradict what is established in history, follow what is established. WARNING lines mark a verse where the printed English follows another Italian reading: then the Italian given here decides, also against the TABLE. If an identification is uncertain, say "probably"."""
 
 
 def names_of(row: dict) -> list[str]:
@@ -146,10 +147,13 @@ def make_prompt(entities, names):
                 p = page(canticle, canto)
                 first = min(line - (line - 1) % 3, len(p.lines) - 3)
                 passages[(canticle, canto, first)] = None
-                for note in p.notes_on(line):
-                    # the notes a name stands in, and in any case the first
-                    if entity["names"] & words(note) or len(p.notes_on(line)) == 1:
-                        printed[(canticle, canto, note)] = None
+                # the notes a name stands in, and in any case the only one
+                only = len(p.notes_on(line)) == 1
+                for note in printed_notes((canticle, canto, line), lambda note: entity["names"] & words(note)
+                                          or only and note in p.notes_on(line), 900):
+                    printed[(canticle, canto, note)] = None
+                for comment in comments_on(canticle, canto, line, 2)[:3]:
+                    printed[(canticle, canto, f"Comment on verse {line}: {cut(comment, 500)}")] = None
         order = list(CANTICLES.values())
         blocks = []
         for canticle, canto, first in sorted(passages, key=lambda k: (order.index(k[0]), *k[1:])):
@@ -160,10 +164,10 @@ def make_prompt(entities, names):
                           + f"\nEnglish: {p.english[first][:900]}"
                           + "".join(f"\nWARNING, verse {no}: {w}" for no in range(first, last + 1)
                                     for w in warnings().get((canticle, canto, no), [])))
-        remarks = [f"[{cite((canticle, canto, 0)).split(':')[0]}] {note[:900]}"
+        remarks = [f"[{cite((canticle, canto, 0)).split(':')[0]}] {note}"
                    for canticle, canto, note in printed]
         return [SYSTEM, "Passages:\n\n" + "\n\n".join(blocks),
-                "Printed notes:\n\n" + ("\n\n".join(remarks) or "none"),
+                "Printed notes and comments:\n\n" + ("\n\n".join(remarks) or "none"),
                 "Entries:\n\n" + "\n".join(rows) + f"\n\nGive all {len(keys)} entries."]
     return prompt
 

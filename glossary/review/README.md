@@ -82,9 +82,18 @@ More were found in stage 2 and with the `false_friend` words, and corrected:
 | *Inf.* 15:65 *lazzi sorbi* | `lazzo`, noun | `lazzo`, adjective |
 | *Par.* 3:61 *festino* | `festino`, noun | `festino`, adjective |
 | *Purg.* 14:113 *gita se n'è* | `gita`, noun | `gire`, verb |
+| *Purg.* 29:82 *diviso* | `dividere` | `divisare` |
+| *Purg.* 13:53 *punto* | `punto`, adverb | `pungere`, verb |
+| *Purg.* 4:137 *tocco* | `tocco`, noun | `toccare`, verb |
+| *Purg.* 9:113 *punton* | `punto` | `puntone` |
+| *Inf.* 32:24 *sembiante* | adjective | noun |
+| *Purg.* 22:36 *lunari* | adjective | noun |
+| *Purg.* 22:81 *usata* | `usato`, adjective | `usata`, noun |
+| *Purg.* 32:54 *lasca* | `lasco`, adjective | `lasca`, noun |
+| *incontro a*, 9 places | noun | adverb |
 | *Inf.* 5:1, 7:41, 25:76, *Purg.* 9:94, 14:66, 29:145, *Par.* 26:100 *primaio*, *primaia* | `primario` | `primaio` |
 
-The counts in this file are those before the corrections. After them there are 6,547 words and 1,257 entities. The words `sene`, `provo`, `meschina`, `ausare`, `dotta`, and `lazzo` as an adjective, the four new entities, and `Veronica` have no usable draft and are to be drafted too; the adjectives `sospetto` and `meschino`, the nouns `lazzo`, `festino`, and `gita`, and `primario` are gone.
+The counts in this file are those before the corrections. After them there are 6,547 words and 1,257 entities. The words `sene`, `provo`, `meschina`, `ausare`, `dotta`, and `lazzo` as an adjective, `divisare`, `puntone`, `lunare`, `usata`, and `lasca` as nouns, the four new entities, and `Veronica` have no usable draft and are to be drafted too; the adjectives `sospetto` and `meschino`, the nouns `lazzo`, `festino`, and `gita`, and `primario` are gone.
 
 `false_friend` differs widely between the two: 270 words have it in both, 279 in only one. It was first required only where both give it; now each is judged by itself ([below](#whether-a-false_friend-is-right)).
 
@@ -139,4 +148,6 @@ The 412 words that the first draft does not have are not in it: they were only c
 
 Result, in `words-judged.tsv`: 3,466 ok, 49 lack a sense, 9 wrong. The reviewer read about 1,000 rows twice (names, rows where another entry has a further sense, doubtful ones); the other 2,500 or so were read once. It had the verses only.
 
-The 58 entries were then compared with the editions (`scripts/witnesses.py`), which bear out every one: *rotta* at *Inf.* 5:55 is "dedita aperte" for Serravalle, and *la sorte* at *Inf.* 20:93 "augurium". Of the 20 rows that the reviewer passed with doubts, 4 do not hold against the editions; they are in `editions.tsv`, each with its reason. `review.py settle` lists all 62 as open.
+The 58 entries were then compared with the editions (`scripts/witnesses.py`), which bear out every one: *rotta* at *Inf.* 5:55 is "dedita aperte" for Serravalle, and *la sorte* at *Inf.* 20:93 "augurium". Of the 20 rows that the reviewer passed with doubts, 4 do not hold against the editions; they are in `editions.tsv`, each with its reason. The verdicts on `dividere` and `punto` came from wrong lemmas in dante-corpus, which are corrected.
+
+Of the settled words that occur once, 563 have a gloss that shares no word with the printed English of the verse. They were read beside it, the doubtful ones also with Serravalle: 9 are wrong (*gesta* at *Inf.* 31:17 is "brigata paladinorum", not a deed), and a sense of `osare` belongs to `ausare`. These are in `editions.tsv` too, and `review.py settle` lists all of them as open.

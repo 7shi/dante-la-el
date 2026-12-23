@@ -26,11 +26,11 @@ What has to be covered now, against the settled drafts:
 | | Now | Settled |
 |---|---:|---:|
 | Entities `(canonical, category)` | 1,257 | 1,188 |
-| Content words `(lemma, pos)` | 6,547 | 6,322 |
+| Content words `(lemma, pos)` | 6,547 | 6,311 |
 | Foreign passages | 69 | 0 |
 
-Of the 6,547 words, 3,345 are nouns, 1,665 verbs, 1,291 adjectives, and 246
-adverbs; 3,115 occur once.
+Of the 6,547 words, 3,347 are nouns, 1,666 verbs, 1,288 adjectives, and 246
+adverbs; 3,116 occur once.
 
 `evidence/` and `build/` are up to date with dante-corpus `10d0d75` and the
 corrections listed in [review/README.md](review/README.md), which are not
@@ -163,34 +163,31 @@ Do not bend the gloss to fit.
    Then 3,524 words where the reference and the first draft differ in ways that
    step 4 had left out, judged on the open draft by the verses
    (`scripts/review.py senses-table`). Done: 49 lack a sense and 9 are wrong, and
-   the editions bear out all 58; 4 more are from the editions
-   (`review/senses/editions.tsv`).
+   the editions bear out all 58; 4 of the rows passed with doubts
+   fail by the editions (`review/senses/editions.tsv`, where step 8 adds others).
 
 Until here the drafts were compared with one another and with the verse. The
 editions of this repository, the reason why the glossary is made here, were hardly
 used: Serravalle's commentary was in no prompt, and the tables for the reviewer had
 the verse only. From here on they decide.
 
-6. **Settle the open entries by the editions**: 225 words and 69 entities.
-   `scripts/witnesses.py word LEMMA POS` shows, for every verse, the English and
-   the notes of the Temple Classics and of Carlyle, and Serravalle's Latin and his
-   commentary (with `--greek`, Musurus). For each entry, in this order:
-   - an open draft that the editions bear out is taken as it is;
-   - else the words of the printed English, which is in the public domain, go into
-     `corrections/` with their source;
-   - else the entry is drafted again by an open model, with the commentary in the
-     prompt.
-
-   No gloss is written by hand in other words, since a commercial model does this
-   work; what Serravalle says in Latin decides which gloss is right, and is not
-   translated into one.
-7. **Check the settled entries by the editions**, starting with those whose gloss
-   shares no word with the printed English of a verse: 563 of the 3,026 words that
-   occur once. Most of them are synonyms. The reviewer of a table gets the witnesses in it.
-8. **Draft what is left** with an open model chosen by the user: the entries left by
-   step 6, the 69 foreign passages (`build_foreign.py draft`, 2 calls), and
-   the present-day sense of 197 words for `false_friend` (`false_friends.py
-   draft`, 4 calls), which the editions cannot give.
+6. **Draft the open entries again, with the editions in the prompt**: 236 words and
+   69 entities, by muse-glimmer and by mistral-5-nano. The prompt has Serravalle's
+   commentary and the printed notes now, up to 20 places of a word instead of 12,
+   and the rule that the senses have to cover every place. The user runs the models
+   ([README.md](README.md#the-drafts-with-the-editions)): 26 calls for each.
+   Together with it the 69 foreign passages (2 calls) and the present-day sense of
+   197 words for `false_friend` (4 calls), which the editions cannot give.
+7. **Choose between the two drafts by the editions** (`scripts/witnesses.py word LEMMA
+   POS`). If neither is right, the words of the printed English, which is in the
+   public domain, go into `corrections/` with their source. No gloss is written by
+   hand in other words, since a commercial model does this work; what Serravalle
+   says in Latin decides which gloss is right, and is not translated into one.
+   `review.py settle` has to read the new drafts and the verdicts then.
+8. **Check the settled entries by the editions.** Done for the words that occur once
+   and whose gloss shares no word with the printed English: of 563, 9 were wrong,
+   and the others were synonyms. Not done: the words that occur more often, of
+   which 1,912 have a verse where the gloss and the English share no word.
 9. Review `realm_term` and the other flags, words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).
 10. `make check` with nothing missing, then update README.md and DONE.md.

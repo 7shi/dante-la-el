@@ -721,7 +721,6 @@ aggroppato	adjective	1	coiled, tangled, knotted
 agguagliare	verb	1	to equal, to match	verb:change
 agguatare	verb	1	to look closely, watch	archaic,verb:perception
 agguato	noun	1	ambush, hiding place	
-aggueffare	verb	1	to cling to, to fasten on	verb:contact
 agio	noun	1	leisure, ease	archaic
 agnello	noun	1	lamb	
 agnello	noun	2	the Lamb of God	
@@ -1051,7 +1050,6 @@ assalto	noun	1	attack, assault
 assannare	verb	1	to attack, devour	verb:conflict
 assedere	verb	1	to sit down	verb:position
 assegnare	verb	1	to assign, to give	verb:possession
-assemprare	verb	1	to resemble, to imitate	verb:cognition
 assennare	verb	1	to advise, to warn, to charge	verb:speech
 assenso	noun	1	assent, consent	latinism
 assentire	noun	1	assent, agreement	archaic
@@ -2371,6 +2369,7 @@ divenire	verb	1	to become, turn into	verb:change
 divenire	verb	2	to go, come	archaic,verb:motion
 diventare	verb	1	to become, turn into	verb:change
 diversamente	adverb	1	differently, variously	
+dividere	verb	1	to divide, separate, part	verb:change
 divieto	noun	1	ban, prohibition	
 divimare	verb	1	to untwist, unweave	archaic,verb:change
 divino	adjective	1	divine, godly	latinism
@@ -2635,7 +2634,6 @@ felicità	noun	1	happiness, blessedness
 felix	adjective	1	blessed, happy	latinism
 felle	noun	1	gall, bitterness	archaic,poetic
 fello	adjective	1	cruel, wicked	archaic
-fello	noun	1	wicked ones	archaic
 fellonia	noun	1	treachery, felony	latinism
 femmina	noun	1	woman, female	
 femminile	adjective	1	feminine, womanly	archaic
@@ -2942,7 +2940,6 @@ geometra	noun	1	geometer, mathematician
 gerarchia	noun	1	hierarchy	
 germinare	verb	1	to sprout, to grow	verb:change
 germogliare	verb	1	to sprout, germinate	verb:change
-gesta	noun	1	deed, exploit	latinism,poetic
 gettare	verb	1	to throw, cast, fling	verb:motion
 gettare	verb	2	to emit, give off	verb:creation
 ghermire	verb	1	to clutch, to seize	archaic,verb:contact
@@ -3047,7 +3044,6 @@ grado	noun	2	favour, esteem, grace
 graffiare	noun	1	tearing, scratching	
 graffiare	verb	1	to scratch, claw	verb:contact
 graffiato	adjective	1	scratched, clawed	
-graffio	noun	1	hooks	archaic,false_friend:scratch
 gramigna	noun	1	grass, weed	archaic
 gramo	adjective	1	wretched, miserable, grievous	archaic
 grande	adjective	1	great, large	
@@ -3226,10 +3222,8 @@ imprimere	verb	1	to stamp, to impress	verb:contact
 improntare	verb	1	to seek, borrow	verb:possession
 imprunare	verb	1	to hedge up, to fence	verb:change
 impugnare	verb	1	to fight against, to contest	verb:conflict
-inanellato	adjective	1	wearing a ring	poetic
 incappellare	verb	1	to crown, garland	verb:contact
 incarcerato	adjective	1	imprisoned, incarcerated	
-incaricato	noun	1	burdened ones	archaic,false_friend:appointed
 incarico	noun	1	burden, load	archaic,false_friend:task
 incarnare	verb	1	to become flesh, take flesh	verb:change
 incendere	verb	1	to burn, set on fire	verb:light
@@ -3256,8 +3250,6 @@ incontenenza	noun	1	incontinence, lack of self-control	latinism
 incontrare	verb	1	to meet, to encounter	verb:motion
 incontrare	verb	2	to happen, to occur	verb:being
 incontro	adverb	1	against, opposite	
-incontro	noun	1	meeting, encounter	
-incontro	noun	2	against, towards	
 incorare	verb	1	to hearten, encourage	archaic,verb:emotion
 incostro	noun	1	ink	
 incredibile	adjective	1	incredible, unbelievable	
@@ -3344,7 +3336,6 @@ iniziare	verb	1	to begin, originate	verb:aspect
 inizio	noun	1	beginning, start	
 inleiare	verb	1	to go in, to enter	archaic,verb:motion
 inlibrare	verb	1	to balance, to poise	verb:position
-inmiare	verb	1	to enter into, be in	archaic,verb:position
 inmillare	verb	1	to run to thousands, to number in thousands	archaic,verb:change
 innalzare	verb	1	to raise, lift, exalt	verb:motion
 innamorare	verb	1	to enamour, to inspire love	verb:emotion
@@ -3430,7 +3421,6 @@ inventrare	verb	1	to enter into, to penetrate	archaic,verb:motion
 invenzione	noun	1	invention, device	latinism
 inverare	verb	1	to make true, to verify	latinism,verb:cognition
 inverno	noun	1	winter	
-inveschiare	verb	1	to bait, lure	verb:guidance
 invetriato	adjective	1	glazed, glassy	poetic
 inviare	verb	1	to send, direct	verb:guidance
 invidia	noun	1	envy	
@@ -3521,7 +3511,6 @@ larva	noun	1	mask, disguise	archaic,false_friend:insect larva
 lasciare	verb	1	to leave, depart	verb:motion
 lasciare	verb	2	to let, allow, permit	verb:aspect
 lascivo	adjective	1	frisky, playful	archaic,false_friend:lustful
-lasco	adjective	1	carp	poetic
 latebra	noun	1	hiding place, retreat	latinism
 latente	adjective	1	hidden, latent	latinism
 latino	adjective	1	Italian	archaic,false_friend:Latin
@@ -3678,7 +3667,6 @@ lumera	noun	1	light	archaic
 luminoso	adjective	1	luminous, bright	
 luna	noun	1	moon	
 luna	noun	2	month	archaic
-lunare	adjective	1	lunar, of the moon	latinism
 lungamente	adverb	1	for a long time, long	
 lunghezza	noun	1	length	
 lungi	adverb	1	far, at a distance	
@@ -4296,8 +4284,6 @@ ortolano	noun	1	gardener
 orza	noun	1	port, larboard	archaic
 osanna	noun	1	hosanna	latinism
 osannare	verb	1	to sing hosanna	verb:sound
-osare	verb	1	to dare	verb:modal
-osare	verb	2	to be wont, to be accustomed	false_friend:dare,verb:modal
 oscuro	adjective	1	dark	
 oscuro	adjective	2	obscure, unclear	
 oso	adjective	1	bold, daring	
@@ -4891,6 +4877,8 @@ punire	verb	1	to punish	verb:social
 punito	adjective	1	punished	
 punta	noun	1	point, tip, end	
 puntare	verb	1	to press, urge, weigh	verb:contact
+punto	adverb	1	a moment	
+punto	adverb	2	at all, in any way	
 punto	noun	1	point, place, centre	
 punto	noun	2	moment, instant	
 puntura	noun	1	prick, sting	

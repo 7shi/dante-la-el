@@ -1,6 +1,6 @@
 # Glossary
 
-**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 225 words, 69 entities, all the foreign passages, and the `false_friend` of 197 words are missing. The first draft was by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output; nothing of it is in the tables.
+**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 236 words, 69 entities, all the foreign passages, and the `false_friend` of 197 words are missing. The first draft was by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output; nothing of it is in the tables.
 
 No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
@@ -14,7 +14,7 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 | File | Rows | Columns |
 |---|---|---|
 | [build/entities.tsv](build/entities.tsv) | 1,188 entities; 69 more have no row yet | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 6,851 senses of 6,322 (lemma, part of speech) pairs; 225 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 6,839 senses of 6,311 (lemma, part of speech) pairs; 236 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
 | [build/foreign.tsv](build/foreign.tsv) | 69 passages, without `gloss_en` yet | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
@@ -42,6 +42,25 @@ uv run python scripts/false_friends.py draft -m MODEL    # the modern sense of t
 `--max-tokens N` makes no more calls once the run has used more than N tokens, input and output together, for a model with a quota; N may be written as `9.5m` or `10k`. The calls that are running are finished, so the total can be over N by one call for each of `-w`; every run counts from zero.
 
 An accepted answer is saved at once, so an interrupted run goes on where it stopped. `show` instead of `draft` prints the first prompt, and the number and size of the batches, without calling a model. The first two scripts also have `list`, which prints what is left of the old draft with its verses, and `import`, which takes entries written outside the script into it through the same checks.
+
+### The drafts with the editions
+
+The open entries are drafted by both open models with Serravalle's commentary and the printed notes in the prompt; `witnesses.py` then shows which answer is right.
+
+```bash
+glimmer="-m openrouter:meta/muse-glimmer-1.5"
+nano="-m openrouter:mistralai/mistral-5-nano -e high"
+words="--words evidence/unsettled-words.tsv --sizes 5 20"
+entities="--words evidence/unsettled-entities.tsv"
+uv run python scripts/build_lexicon.py draft $glimmer $words -o evidence/lexicon-glimmer.jsonl
+uv run python scripts/build_entities.py draft $glimmer $entities -o evidence/entities-glimmer.jsonl
+uv run python scripts/build_foreign.py draft $glimmer -o evidence/foreign-glimmer.jsonl
+uv run python scripts/false_friends.py draft $glimmer -o evidence/false-friends-glimmer.jsonl
+uv run python scripts/build_lexicon.py draft $nano $words -o evidence/lexicon-nano.jsonl
+uv run python scripts/build_entities.py draft $nano $entities -o evidence/entities-nano.jsonl
+uv run python scripts/build_foreign.py draft $nano -o evidence/foreign-nano.jsonl
+uv run python scripts/false_friends.py draft $nano -o evidence/false-friends-nano.jsonl
+```
 
 ### Trial
 

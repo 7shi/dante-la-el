@@ -705,7 +705,6 @@ aggroppato	adjective	open
 agguagliare	verb	open
 agguatare	verb	open
 agguato	noun	open
-aggueffare	verb	open
 agio	noun	open
 agnello	noun	open
 agnus	noun	open
@@ -1003,7 +1002,6 @@ assalto	noun	open
 assannare	verb	open
 assedere	verb	open
 assegnare	verb	open
-assemprare	verb	open
 assennare	verb	open
 assenso	noun	open
 assentire	noun	open
@@ -2220,6 +2218,7 @@ divellere	verb	open
 divenire	verb	redo
 diventare	verb	open
 diversamente	adverb	open
+dividere	verb	open
 divieto	noun	open
 divimare	verb	open
 divino	adjective	open
@@ -2468,7 +2467,6 @@ felicità	noun	open
 felix	adjective	open
 felle	noun	open
 fello	adjective	open
-fello	noun	redo
 fellonia	noun	open
 femmina	noun	open
 femminile	adjective	open
@@ -2744,7 +2742,6 @@ geometra	noun	open
 gerarchia	noun	open
 germinare	verb	open
 germogliare	verb	open
-gesta	noun	open
 gettare	verb	open
 ghermire	verb	open
 ghiaccia	noun	open
@@ -2834,7 +2831,6 @@ grado	noun	open
 graffiare	noun	open
 graffiare	verb	open
 graffiato	adjective	open
-graffio	noun	redo
 gramigna	noun	open
 gramo	adjective	open
 grande	adjective	open
@@ -2997,10 +2993,8 @@ imprimere	verb	open
 improntare	verb	open
 imprunare	verb	open
 impugnare	verb	open
-inanellato	adjective	open
 incappellare	verb	open
 incarcerato	adjective	open
-incaricato	noun	redo
 incarico	noun	redo
 incarnare	verb	open
 incendere	verb	open
@@ -3026,7 +3020,6 @@ incontanente	adjective	open
 incontenenza	noun	open
 incontrare	verb	open
 incontro	adverb	open
-incontro	noun	open
 incorare	verb	open
 incostro	noun	open
 incredibile	adjective	open
@@ -3110,7 +3103,6 @@ iniziare	verb	open
 inizio	noun	open
 inleiare	verb	open
 inlibrare	verb	redo
-inmiare	verb	open
 inmillare	verb	open
 innalzare	verb	open
 innamorare	verb	open
@@ -3185,7 +3177,6 @@ inventrare	verb	open
 invenzione	noun	open
 inverare	verb	open
 inverno	noun	open
-inveschiare	verb	open
 invetriato	adjective	open
 inviare	verb	open
 invidia	noun	open
@@ -3271,7 +3262,6 @@ largo	adjective	open
 larva	noun	redo
 lasciare	verb	open
 lascivo	adjective	redo
-lasco	adjective	open
 latebra	noun	open
 latente	adjective	open
 latino	adjective	redo
@@ -3413,7 +3403,6 @@ lume	noun	open
 lumera	noun	open
 luminoso	adjective	open
 luna	noun	open
-lunare	adjective	open
 lungamente	adverb	open
 lunghezza	noun	open
 lungi	adverb	open
@@ -3985,7 +3974,6 @@ ortolano	noun	open
 orza	noun	open
 osanna	noun	open
 osannare	verb	open
-osare	verb	open
 oscuro	adjective	open
 oso	adjective	open
 ospizio	noun	redo
@@ -4525,6 +4513,7 @@ punire	verb	open
 punito	adjective	open
 punta	noun	open
 puntare	verb	open
+punto	adverb	open
 punto	noun	open
 puntura	noun	open
 punzello	noun	open

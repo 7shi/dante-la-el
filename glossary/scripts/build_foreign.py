@@ -24,6 +24,7 @@ from pydantic import BaseModel, Field
 import llm
 from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, attested, cite, page, parse_cite,
                      read_tsv, warnings, write_tsv)
+from witnesses import comments_on, cut, printed_notes
 
 DRAFT = EVIDENCE / "foreign-open.jsonl"
 MAX_GLOSS = 160
@@ -39,7 +40,7 @@ class Answer(BaseModel):
     items: list[Passage]
 
 
-SYSTEM = """You translate the passages of Dante's Comedy that are not Italian: Latin quotations, the Provençal verses of Arnaut Daniel, and words of no known language. You are given numbered entries, each a run of words within one verse, with the tercet it stands in, the printed English facing it (Temple Classics), the printed notes, and a medieval Latin version by Serravalle.
+SYSTEM = """You translate the passages of Dante's Comedy that are not Italian: Latin quotations, the Provençal verses of Arnaut Daniel, and words of no known language. You are given numbered entries, each a run of words within one verse, with the tercet it stands in, the printed English facing it (Temple Classics), the printed notes, and the medieval Latin version by Serravalle with his commentary of 1416 (Comment).
 
 Rules for `gloss`:
 - A plain, literal translation into modern English of exactly the words of the entry, not of the rest of the verse. If a sentence runs over several entries, translate the part that stands in this one, so that the parts can be read one after the other.
@@ -70,7 +71,9 @@ def make_prompt(entries):
             canticle, canto, line = entry["place"]
             p = page(canticle, canto)
             passages[(canticle, canto, min(line - (line - 1) % 3, len(p.lines) - 3))] = None
-            printed |= dict.fromkeys((canticle, canto, note) for note in p.notes_on(line))
+            printed |= dict.fromkeys((canticle, canto, note) for note in printed_notes(entry["place"], lambda _: True, 900))
+            printed |= dict.fromkeys((canticle, canto, f"Comment on verse {line}: {cut(comment, 500)}")
+                                     for comment in comments_on(canticle, canto, line, 2)[:3])
             row = f"{n}. {key[0]} ({LANGUAGES[entry['lang']]}): {entry['text']}"
             if notes.get(key):
                 row += f"\n   Your last answer was rejected: {'; '.join(notes[key])}"
@@ -83,9 +86,9 @@ def make_prompt(entries):
                 [f"[{cite((canticle, canto, first))}-{verses[-1]}]", *(f"{no}: {p.lines[no]}" for no in verses),
                  f"English: {p.english[first][:900]}", *(f"Latin {no}: {p.latin[no]}" for no in verses),
                  *(f"WARNING, verse {no}: {w}" for no in verses for w in warnings().get((canticle, canto, no), []))]))
-        remarks = [f"[{cite((canticle, canto, 0)).split(':')[0]}] {note[:900]}" for canticle, canto, note in printed]
+        remarks = [f"[{cite((canticle, canto, 0)).split(':')[0]}] {note}" for canticle, canto, note in printed]
         return [SYSTEM, "Passages:\n\n" + "\n\n".join(blocks),
-                "Printed notes:\n\n" + ("\n\n".join(remarks) or "none"),
+                "Printed notes and comments:\n\n" + ("\n\n".join(remarks) or "none"),
                 "Entries:\n\n" + "\n".join(rows) + f"\n\nTranslate all {len(keys)} entries."]
     return prompt
 

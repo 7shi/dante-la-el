@@ -3,8 +3,8 @@ Build build/lexicon.tsv, the numbered senses of every content (lemma, pos).
 
 - draft: asks a model for the lemmas that are not in the output file yet, with
   the verses they stand in, the facing English of the Temple Classics, the
-  analysis of the word in dante-corpus, Serravalle's Latin (rare lemmas), and a
-  warning where the English follows another Italian reading (variants.tsv).
+  analysis of the word in dante-corpus, Serravalle's commentary, his Latin verse
+  and the printed notes (rare lemmas), and a warning where the English follows another Italian reading (variants.tsv).
   `--words` limits it to the words of a table, as trial/words.tsv
 - show: prints the prompt of the first batch, and the number of batches and their
   size on the standard error
@@ -30,6 +30,7 @@ from pydantic import BaseModel, Field
 import llm
 from sources import (BUILD, CANTICLES, EVIDENCE, GLOSSARY, analysis, attested, cite, page,
                      parse_cite, read_tsv, warnings, write_tsv)
+from witnesses import comments_on, cut, printed_notes
 
 DRAFT = EVIDENCE / "lexicon-draft.jsonl"
 CORRECTIONS = GLOSSARY / "corrections" / "lexicon.tsv"
@@ -75,7 +76,7 @@ class Answer(BaseModel):
     items: list[Entry]
 
 
-SYSTEM = """You are a lexicographer of fourteenth-century Tuscan compiling a small Italian-English glossary of Dante's Comedy. You are given numbered entries (lemma, part of speech) with places where they occur, and the passages: the Italian of the edition the glossary belongs to, the printed literal English facing it (Temple Classics), the grammatical analysis of the words to be glossed (features, and relations in the terms of Universal Dependencies), and, where helpful, the medieval Latin version by Serravalle.
+SYSTEM = """You are a lexicographer of fourteenth-century Tuscan compiling a small Italian-English glossary of Dante's Comedy. You are given numbered entries (lemma, part of speech) with places where they occur, and the passages: the Italian of the edition the glossary belongs to, the printed literal English facing it (Temple Classics), the grammatical analysis of the words to be glossed (features, and relations in the terms of Universal Dependencies), and, where helpful, the medieval Latin version by Serravalle, his Latin commentary of 1416 (Comment; “idest” and “scilicet” introduce what a word means), and printed notes (Note).
 
 Rules for `gloss_en`:
 - Gloss the Italian lemma, in the sense or senses it has in the poem, not in modern Italian. Ground every sense in the passages. The facing English is literal but may be free or archaic: write plain modern English.
@@ -83,6 +84,8 @@ Rules for `gloss_en`:
 - Give what the word means, never what it stands for: no moral, political, or allegorical interpretation, no commentary on the passage. A figurative sense is given only if the word itself has it, as "(figurative)".
 - One sense by default. Number separate senses only if they are clearly distinct and both occur in the poem ("ground, earth" / "city"); never split near-synonyms, literary shades, or uses that differ only in English translation. An entry that occurs once has exactly one sense. Common words rarely need more than four.
 - Gloss the entry in its part of speech, even if the word would be classed differently in another dictionary. A noun that is a proper name is glossed by what it names. A word in Latin or Provençal is glossed as a word of that language.
+- The English, Serravalle and the notes decide what the word means in a verse, before your own knowledge of modern Italian. Take from them the meaning of the word only, not their allegories. A Comment may be about another word of the passage. Where they differ, choose what fits the Italian given here.
+- Before you answer, go through all the places of the entry: every one of them must be covered by one of the senses, also those in a fixed phrase.
 - WARNING lines mark a verse where the printed English follows another Italian reading. Then disregard the English for that word and gloss the word of the Italian given here.
 
 Rules for `flags`, for each sense, only from this list, only where clearly true:
@@ -117,7 +120,7 @@ def load():
 
 
 def evidence_size(count: int) -> int:
-    return count if count <= 6 else 8 if count < 20 else 12
+    return min(count, 20)
 
 
 def make_prompt(entries):
@@ -130,9 +133,17 @@ def make_prompt(entries):
             for canticle, canto, line in chosen:
                 p = page(canticle, canto)
                 first = min(line - (line - 1) % 3, len(p.lines) - 3)
-                passage = passages.setdefault((canticle, canto, first), {"analysis": {}, "latin": {}})
+                passage = passages.setdefault((canticle, canto, first), {"analysis": {}, "latin": {}, "comments": {}})
                 for found in analysis((canticle, canto, line), key):
                     passage["analysis"][(line, found)] = None
+                word = found.split(":")[0]
+                rare = len(entry["list"]) <= 4
+                for comment in comments_on(canticle, canto, line, 2 if rare else 1, word)[:3 if rare else 1]:
+                    passage["comments"][f"Comment: {cut(comment, 450 if rare else 250)}"] = None
+                if rare:
+                    about = re.compile(rf"\b({re.escape(word)}|{re.escape(key[0])})\b", re.I)
+                    for note in printed_notes((canticle, canto, line), lambda note: len(note) < 300 or about.search(note)):
+                        passage["comments"][f"Note: {note}"] = None
                 if len(entry["list"]) <= 4:
                     passage["latin"][line] = p.latin[line]
             row = (f"{n}. {key[0]} ({key[1]}): {entry['count']} time(s), as {entry['forms'][:80]}: "
@@ -152,6 +163,7 @@ def make_prompt(entries):
             block.append(f"English: {english if len(english) < 900 else english[:900] + ' …'}")
             block += [f"Analysis {no}: {found}" for no, found in sorted(extra["analysis"])]
             block += [f"Latin {no}: {text}" for no, text in sorted(extra["latin"].items())]
+            block += extra["comments"]
             block += [f"WARNING, verse {no}: {w}" for no in range(first, last + 1)
                       for w in warnings().get((canticle, canto, no), [])]
             blocks.append("\n".join(block))

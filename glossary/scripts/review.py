@@ -251,8 +251,9 @@ def settle() -> None:
         entries = module.load()
         if kind == "words":
             found = judged(SENSES / "words.tsv", SENSES_COLUMNS, REFERENCE_VERDICTS["words"])
+            # what the editions show goes before the verdict of the reviewer
+            found |= {(row["name"], row["class"]): row["verdict"] for row in read_tsv(SENSES / "editions.tsv")}
             faulty = {key for key, verdict in found.items() if verdict != "ok"}
-            faulty |= {(row["name"], row["class"]) for row in read_tsv(SENSES / "editions.tsv")}
             lacking |= faulty & set(entries)
         none = {key for key, verdict in verdicts.items() if verdict == "none" and key in entries}
         missing = set(entries) - set(first) - set(redone)

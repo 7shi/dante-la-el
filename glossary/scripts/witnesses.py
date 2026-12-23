@@ -60,13 +60,18 @@ def commentary(canticle: str, canto: int) -> list[tuple[int, int, list[str]]]:
     return groups
 
 
-def comments_on(canticle: str, canto: int, line: int, size: int = 3) -> list[str]:
+def comments_on(canticle: str, canto: int, line: int, size: int = 3, word: str = "") -> list[str]:
+    """The passages of Serravalle that are nearest to the verse, first those that
+    have `word` itself."""
     p = page(canticle, canto)
     wanted = stems(f"{p.latin.get(line, '')} {p.lines[line]}")
     for first, last, passages in commentary(canticle, canto):
         if first <= line <= last:
             known = Counter(stem for passage in passages for stem in stems(passage))
             scores = [sum(1 / known[stem] for stem in stems(passage) & wanted) for passage in passages]
+            if word:
+                scores = [score + 2 * bool(re.search(rf"\b{re.escape(word)}\b", passage, re.I))
+                          for score, passage in zip(scores, passages)]
             if not size:
                 return passages
             best = sorted(range(len(passages)), key=lambda n: -scores[n])[:size]
@@ -89,6 +94,20 @@ def carlyle(canto: int) -> tuple[list, dict[int, list[str]]]:
         for line in passage.lines:
             lines[line.no] = notes.get(number, [])
     return source.carlyle_blocks(canto), lines
+
+
+def cut(text: str, size: int) -> str:
+    return text if len(text) <= size else text[:size].rsplit(" ", 1)[0] + " …"
+
+
+def printed_notes(place, wanted, size: int = 600) -> list[str]:
+    """The notes of the Temple Classics on the verse and those of Carlyle on its
+    page for which wanted(note) is true."""
+    canticle, canto, line = place
+    notes = [note for note in page(canticle, canto).notes_on(line) if not note.startswith("![") and wanted(note)]
+    if canticle == "inferno":
+        notes += [note.partition(": ")[2] for note in carlyle(canto)[1].get(line, []) if wanted(note)]
+    return [cut(note, size) for note in dict.fromkeys(notes)]
 
 
 def verse_pages(text: str) -> list[int]:
