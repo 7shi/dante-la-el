@@ -1,70 +1,70 @@
 canticle	canto	line	start_token	end_token	text	lang	gloss_en
-inferno	1	65	1	1	Miserere	la	have mercy (Psalm 51:1)
-inferno	1	70	2	3	sub Iulio	la	under Julius (Caesar)
-inferno	7	1	1	5	Pape Satàn, pape Satàn aleppe	und	unintelligible cry of Plutus; the language is unknown and no translation is agreed on (only “Satan” is recognizable)
-inferno	31	67	1	5	Raphèl maì amècche zabì almi	x-art	unintelligible words of Nimrod in a language known to no one (Inf. 31:81); not translatable
-inferno	34	1	1	4	Vexilla regis prodeunt inferni	la	the banners of the king of hell go forth (opening of the hymn “Vexilla regis prodeunt” with “inferni” added)
-purgatorio	2	46	1	5	In exitu Isräel de Aegypto	la	when Israel went out of Egypt (Psalm 114:1)
-purgatorio	5	24	2	2	Miserere	la	have mercy (Psalm 51:1)
-purgatorio	7	82	1	2	Salve, Regina	la	hail, Queen (opening of the Marian antiphon)
-purgatorio	8	13	1	3	Te lucis ante	la	to thee before the (end of the) light (opening of the compline hymn “Te lucis ante terminum”)
-purgatorio	9	140	2	4	Te Deum laudamus	la	we praise thee, O God (opening of the hymn)
-purgatorio	10	40	7	7	Ave	la	hail (Luke 1:28)
-purgatorio	10	44	1	3	Ecce ancilla Deï	la	behold the handmaid of God (from Luke 1:38)
-purgatorio	12	110	1	3	Beati pauperes spiritu	la	blessed are the poor in spirit (Matthew 5:3)
-purgatorio	13	29	1	3	Vinum non habent	la	they have no wine (John 2:3)
-purgatorio	15	38	2	3	Beati misericordes	la	blessed are the merciful (Matthew 5:7)
-purgatorio	16	19	2	3	Agnus Dei	la	Lamb of God (John 1:29, and the prayer of the Mass)
-purgatorio	17	68	7	7	Beati	la	blessed (are) (Matthew 5:9; the quotation goes on in the next line)
-purgatorio	17	69	1	1	pacifici	la	the peacemakers (Matthew 5:9)
-purgatorio	19	50	1	2	Qui lugent	la	who mourn (Matthew 5:4)
-purgatorio	19	73	1	4	Adhaesit pavimento anima mea	la	my soul has cleaved to the floor (Psalm 119:25)
-purgatorio	19	99	1	6	scias quod ego fui successor Petri	la	know that I was a successor of Peter
-purgatorio	19	137	3	4	Neque nubent	la	neither do they marry (Matthew 22:30)
-purgatorio	20	136	1	3	Glorïa in excelsis	la	glory in the highest (Luke 2:14; the hymn is completed by “Deo”, “to God”)
-purgatorio	20	136	5	5	Deo	la	to God (completes “Gloria in excelsis”, Luke 2:14)
-purgatorio	22	6	2	2	sitiunt	la	they thirst (Matthew 5:6)
-purgatorio	23	11	1	3	Labïa mëa, Domine	la	my lips, O Lord (Psalm 51:15)
-purgatorio	25	121	1	3	Summae Deus clementïae	la	God of supreme clemency (opening of a matins hymn)
-purgatorio	25	128	3	5	Virum non cognosco	la	I know not a man (Luke 1:34)
-purgatorio	26	140	1	6	Tan m'abellis vostre cortes deman	pro	so much does your courteous request please me
-purgatorio	26	141	1	10	qu'ieu no me puesc ni voill a vos cobrire	pro	that I neither can nor will hide myself from you
-purgatorio	26	142	1	8	Ieu sui Arnaut, que plor e vau cantan	pro	I am Arnaut, who weep and go singing
-purgatorio	26	143	1	5	consiros vei la passada folor	pro	grieving, I see my past folly
-purgatorio	26	144	1	8	e vei jausen lo joi qu'esper, denan	pro	and rejoicing I see ahead the joy that I hope for
-purgatorio	26	145	1	6	Ara vos prec, per aquella valor	pro	now I pray you, by that power
-purgatorio	26	146	1	8	que vos guida al som de l'escalina	pro	which guides you to the summit of the stairway
-purgatorio	26	147	1	7	sovenha vos a temps de ma dolor	pro	be mindful in due time of my pain
-purgatorio	27	8	3	5	Beati mundo corde	la	blessed are the pure in heart (Matthew 5:8)
-purgatorio	27	58	1	4	Venite, benedicti Patris mei	la	come, ye blessed of my Father (Matthew 25:34)
-purgatorio	28	80	6	6	Delectasti	la	thou hast made (me) glad (Psalm 92:4)
-purgatorio	29	3	1	5	Beati quorum tecta sunt peccata	la	blessed are they whose sins are covered (Psalm 32:1)
-purgatorio	30	11	1	4	Veni, sponsa, de Libano	la	come, bride, from Lebanon (Song of Songs 4:8)
-purgatorio	30	19	3	5	Benedictus qui venis	la	blessed art thou that comest (from Matthew 21:9)
-purgatorio	30	21	1	5	Manibus, oh, date lilïa plenis	la	give lilies with full hands (Aeneid 6.883; “oh” is Dante's addition)
-purgatorio	30	83	3	6	In te, Domine, speravi	la	in thee, O Lord, have I hoped (Psalm 31:1)
-purgatorio	30	84	3	4	pedes meos	la	my feet (Psalm 31:8)
-purgatorio	31	98	1	2	Asperges me	la	thou shalt sprinkle me (Psalm 51:7)
-purgatorio	33	1	1	3	Deus, venerunt gentes	la	O God, the heathen are come (Psalm 79:1)
-purgatorio	33	10	1	5	Modicum, et non videbitis me	la	a little while, and ye shall not see me (John 16:16)
-purgatorio	33	11	1	2	et iterum	la	and again (John 16:16)
-purgatorio	33	12	1	5	modicum, et vos videbitis me	la	a little while, and ye shall see me (John 16:16)
-paradiso	3	121	6	6	Ave	la	hail (opening of “Ave Maria”, Luke 1:28)
-paradiso	7	1	1	4	Osanna, sanctus Deus sabaòth	la	hosanna, holy God of hosts (“osanna” and “sabaoth” are Hebrew words of the Latin liturgy)
-paradiso	7	2	1	3	superillustrans claritate tua	la	illuminating from above with thy brightness
-paradiso	7	3	1	4	felices ignes horum malacòth	la	the happy fires of these kingdoms (“malacoth” is Hebrew)
-paradiso	12	93	2	6	decimas, quae sunt pauperum Dei	la	the tithes which belong to the poor of God
-paradiso	14	125	6	6	Resurgi	la	rise again
-paradiso	14	125	8	8	Vinci	la	conquer
-paradiso	15	28	1	5	O sanguis meus, o superinfusa	la	O blood of mine, O (grace of God) poured from above
-paradiso	15	29	1	5	gratïa Deï, sicut tibi cui	la	grace of God, as to thee, to whom
-paradiso	15	30	1	5	bis unquam celi ianüa reclusa	la	was the gate of heaven ever opened twice?
-paradiso	18	91	1	2	DILIGITE IUSTITIAM	la	love justice (Wisdom 1:1)
-paradiso	18	93	1	3	QUI IUDICATIS TERRAM	la	ye who judge the earth (Wisdom 1:1)
-paradiso	20	94	1	2	Regnum celorum	la	the kingdom of heaven (Matthew 11:12)
-paradiso	23	128	1	2	Regina celi	la	Queen of heaven (opening of the Easter antiphon)
-paradiso	25	98	1	3	Sperent in te	la	let them hope in thee (Psalm 9:10)
-paradiso	29	15	4	4	Subsisto	la	I subsist
-paradiso	32	12	4	5	Miserere mei	la	have mercy on me (Psalm 51:1)
-paradiso	32	59	6	7	sine causa	la	without cause
-paradiso	32	95	2	5	Ave, Maria, gratïa plena	la	hail Mary, full of grace (Luke 1:28)
+inferno	1	65	1	1	Miserere	la	
+inferno	1	70	2	3	sub Iulio	la	
+inferno	7	1	1	5	Pape Satàn, pape Satàn aleppe	und	
+inferno	31	67	1	5	Raphèl maì amècche zabì almi	x-art	
+inferno	34	1	1	4	Vexilla regis prodeunt inferni	la	
+purgatorio	2	46	1	5	In exitu Isräel de Aegypto	la	
+purgatorio	5	24	2	2	Miserere	la	
+purgatorio	7	82	1	2	Salve, Regina	la	
+purgatorio	8	13	1	3	Te lucis ante	la	
+purgatorio	9	140	2	4	Te Deum laudamus	la	
+purgatorio	10	40	7	7	Ave	la	
+purgatorio	10	44	1	3	Ecce ancilla Deï	la	
+purgatorio	12	110	1	3	Beati pauperes spiritu	la	
+purgatorio	13	29	1	3	Vinum non habent	la	
+purgatorio	15	38	2	3	Beati misericordes	la	
+purgatorio	16	19	2	3	Agnus Dei	la	
+purgatorio	17	68	7	7	Beati	la	
+purgatorio	17	69	1	1	pacifici	la	
+purgatorio	19	50	1	2	Qui lugent	la	
+purgatorio	19	73	1	4	Adhaesit pavimento anima mea	la	
+purgatorio	19	99	1	6	scias quod ego fui successor Petri	la	
+purgatorio	19	137	3	4	Neque nubent	la	
+purgatorio	20	136	1	3	Glorïa in excelsis	la	
+purgatorio	20	136	5	5	Deo	la	
+purgatorio	22	6	2	2	sitiunt	la	
+purgatorio	23	11	1	3	Labïa mëa, Domine	la	
+purgatorio	25	121	1	3	Summae Deus clementïae	la	
+purgatorio	25	128	3	5	Virum non cognosco	la	
+purgatorio	26	140	1	6	Tan m'abellis vostre cortes deman	pro	
+purgatorio	26	141	1	10	qu'ieu no me puesc ni voill a vos cobrire	pro	
+purgatorio	26	142	1	8	Ieu sui Arnaut, que plor e vau cantan	pro	
+purgatorio	26	143	1	5	consiros vei la passada folor	pro	
+purgatorio	26	144	1	8	e vei jausen lo joi qu'esper, denan	pro	
+purgatorio	26	145	1	6	Ara vos prec, per aquella valor	pro	
+purgatorio	26	146	1	8	que vos guida al som de l'escalina	pro	
+purgatorio	26	147	1	7	sovenha vos a temps de ma dolor	pro	
+purgatorio	27	8	3	5	Beati mundo corde	la	
+purgatorio	27	58	1	4	Venite, benedicti Patris mei	la	
+purgatorio	28	80	6	6	Delectasti	la	
+purgatorio	29	3	1	5	Beati quorum tecta sunt peccata	la	
+purgatorio	30	11	1	4	Veni, sponsa, de Libano	la	
+purgatorio	30	19	3	5	Benedictus qui venis	la	
+purgatorio	30	21	1	5	Manibus, oh, date lilïa plenis	la	
+purgatorio	30	83	3	6	In te, Domine, speravi	la	
+purgatorio	30	84	3	4	pedes meos	la	
+purgatorio	31	98	1	2	Asperges me	la	
+purgatorio	33	1	1	3	Deus, venerunt gentes	la	
+purgatorio	33	10	1	5	Modicum, et non videbitis me	la	
+purgatorio	33	11	1	2	et iterum	la	
+purgatorio	33	12	1	5	modicum, et vos videbitis me	la	
+paradiso	3	121	6	6	Ave	la	
+paradiso	7	1	1	4	Osanna, sanctus Deus sabaòth	la	
+paradiso	7	2	1	3	superillustrans claritate tua	la	
+paradiso	7	3	1	4	felices ignes horum malacòth	la	
+paradiso	12	93	2	6	decimas, quae sunt pauperum Dei	la	
+paradiso	14	125	6	6	Resurgi	la	
+paradiso	14	125	8	8	Vinci	la	
+paradiso	15	28	1	5	O sanguis meus, o superinfusa	la	
+paradiso	15	29	1	5	gratïa Deï, sicut tibi cui	la	
+paradiso	15	30	1	5	bis unquam celi ianüa reclusa	la	
+paradiso	18	91	1	2	DILIGITE IUSTITIAM	la	
+paradiso	18	93	1	3	QUI IUDICATIS TERRAM	la	
+paradiso	20	94	1	2	Regnum celorum	la	
+paradiso	23	128	1	2	Regina celi	la	
+paradiso	25	98	1	3	Sperent in te	la	
+paradiso	29	15	4	4	Subsisto	la	
+paradiso	32	12	4	5	Miserere mei	la	
+paradiso	32	59	6	7	sine causa	la	
+paradiso	32	95	2	5	Ave, Maria, gratïa plena	la	

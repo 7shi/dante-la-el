@@ -11,7 +11,10 @@ Build build/lexicon.tsv, the numbered senses of every content (lemma, pos).
 - list: prints the lemmas left with their verses in a compact form, to be glossed
   without the API, by hand or by a model that reads the repository
 - import: takes such glosses into the draft, through the same checks
-- build: writes build/lexicon.tsv from the draft and corrections/lexicon.tsv
+- build: writes build/lexicon.tsv from the drafts of the open models that are
+  settled (evidence/settled-words.tsv), evidence/false-friends.tsv, and
+  corrections/lexicon.tsv; `list` and `import` belong to the first draft, which
+  is not read here
 """
 
 import argparse
@@ -257,14 +260,30 @@ def import_draft(path, model: str, entries) -> None:
     print(f"{len(records)} taken, {bad} refused, {len(set(entries) - set(done))} left")
 
 
+# Names that a draft may write in lower case
+NAMES_RE = re.compile(r"\b(abel|aquarius|athamas|byzantine|cain|christians?|daedalus|english|florentines?|french|"
+                      r"gallic|germans?|greeks?|hebrews?|hell|indus|italians?|jews?|latin|lombards?|malebolge|moses|"
+                      r"paradise|persians?|purgatory|romans?|saint(?= thomas)|sardinians?|sicilians?|siena|sienese|"
+                      r"syrinx|thebans?|thebes|thomas|trojans?|tuscans?|ursa)\b")
 FLAG_ORDER = ["archaic", "latinism", "poetic", "gallicism", "realm_term", "false_friend", "verb"]
 
 
 def build() -> None:
-    """The draft with the corrections: every row of a corrected (lemma, pos)
-    replaces all the senses of the draft."""
-    senses = {key: [(s["gloss_en"], s["flags"]) for s in record["senses"]]
-              for key, record in llm.read_draft(DRAFT).items() if key in attested().lemmas}
+    """The settled drafts with the corrections: every row of a corrected (lemma, pos)
+    replaces all the senses of the draft. A `false_friend` of the draft itself is
+    dropped: evidence/false-friends.tsv has those that were judged right."""
+    friends = {(row["lemma"], row["pos"], int(row["sense_id"])): row["false_friend"]
+               for row in read_tsv(EVIDENCE / "false-friends.tsv")}
+    senses = {}
+    for key, record in llm.settled_drafts("words", "lexicon").items():
+        if key not in attested().lemmas:
+            continue
+        senses[key] = []
+        for number, sense in enumerate(record["senses"], 1):
+            flags = [f for f in sense["flags"] if not f.startswith("false_friend:")]
+            if value := friends.get((*key, number)):
+                flags.append(f"false_friend:{value}")
+            senses[key].append((sense["gloss_en"], flags))
     corrected = defaultdict(list)
     if CORRECTIONS.exists():
         for row in read_tsv(CORRECTIONS):
@@ -277,7 +296,8 @@ def build() -> None:
     for (lemma, pos), items in sorted(senses.items()):
         for number, (gloss, flags) in enumerate(items, 1):
             flags = sorted(set(flags), key=lambda f: (FLAG_ORDER.index(f.partition(":")[0]), f))
-            rows.append((lemma, pos, number, gloss.replace("’", "'"), ",".join(flags)))
+            gloss = NAMES_RE.sub(lambda m: m[0].capitalize(), gloss.replace("’", "'"))
+            rows.append((lemma, pos, number, gloss, ",".join(flags)))
     write_tsv(BUILD / "lexicon.tsv", LEXICON_COLUMNS, rows)
     # a gloss that names its form was written for a word that the lemma does not fit
     evidence = load()

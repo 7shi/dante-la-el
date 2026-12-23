@@ -14,8 +14,10 @@ Build build/entities.tsv, the English name and a one-line gloss of every
   with their names in the tables and their verses, to be written by hand
 - import: takes rows `number<TAB>en<TAB>gloss` into the draft after the same
   checks
-- build: writes build/entities.tsv from the draft and corrections/entities.tsv,
-  and entity_evidence.tsv, which sets every name against the tables
+- build: writes build/entities.tsv from the drafts of the open models that are
+  settled (evidence/settled-entities.tsv) and corrections/entities.tsv, and
+  entity_evidence.tsv, which sets every name against the tables; `list` and
+  `import` belong to the first draft, which is not read here
 """
 
 import argparse
@@ -215,9 +217,9 @@ def import_draft(path, model: str, entities, names) -> None:
 
 
 def build() -> None:
-    """The draft with the corrections, in which an empty cell keeps the draft's."""
+    """The settled drafts with the corrections, in which an empty cell keeps the draft's."""
     entries = {key: {c: record[c] for c in ("en", "gloss")}
-               for key, record in llm.read_draft(DRAFT).items() if key in attested().entities}
+               for key, record in llm.settled_drafts("entities", "entities").items() if key in attested().entities}
     corrected = {}
     if CORRECTIONS.exists():
         for row in read_tsv(CORRECTIONS):
@@ -230,7 +232,8 @@ def build() -> None:
     for entry in entries.values():
         gloss = re.sub(r'"([^"]*)"', r"“\1”", entry["gloss"]).replace("’", "'")
         entry["gloss"] = gloss[0].upper() + gloss[1:]
-        entry["en"] = entry["en"].replace("’", "'")
+        en = entry["en"].replace("’", "'")
+        entry["en"] = en[0].upper() + en[1:]
     write_tsv(BUILD / "entities.tsv", ENTITY_COLUMNS,
               [(*key, e["en"], e["gloss"]) for key, e in sorted(entries.items())])
     names = {(r["canonical"], r["category"]): r for r in read_tsv(NAMES)}

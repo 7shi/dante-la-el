@@ -128,3 +128,11 @@ The counts in this file are those before the corrections. After them there are 6
 - For 200 of the words whose senses are settled, no open draft has a right value: `evidence/unsettled-false-friends.tsv`. They need only the main modern sense of the word, not a new draft.
 
 This does not find the words that no draft marked.
+
+## The other words against both drafts
+
+[senses/](senses/): not judged yet. The filter that chose the 682 words for the [check of the reference](#the-reference-against-the-first-draft) lets too much through: of the 5,453 words that it left out, 1,834 are said the same way in both drafts, but in 333 of the others the number of senses differs, and in 74 the first draft has more. Since stage 1 measured muse-glimmer by the reference only, a sense that the reference lacks went unnoticed there too.
+
+So the remaining words are judged once more, and this time the verdict is on the open draft that is used. `words.tsv` has the 3,524 words that are settled so far and that the two commercial drafts say differently: `entry` is the open draft, `other1` the reference, and `other2` the first draft, all without their names. The verdicts are `ok`, `wrong`, and `lacks`, as before. `false_friend` and the other flags are not shown.
+
+The 412 words that the first draft does not have are not in it: they were only compared with the reference.

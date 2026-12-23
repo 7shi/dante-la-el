@@ -30,7 +30,7 @@ from pathlib import Path
 from llm7shi.compat import generate_with_schema
 from llm7shi.usage import Usage, append_usage, find_usage_file, print_today_totals
 
-from sources import read_tsv
+from sources import EVIDENCE, read_tsv
 
 USAGES: list[Usage] = []  # of every call since total_usage() was entered
 
@@ -77,6 +77,18 @@ def read_draft(path: Path) -> dict[tuple, dict]:
         return {}
     records = (json.loads(row) for row in path.read_text().splitlines() if row)
     return {tuple(record["key"]): record for record in records}
+
+
+def settled_drafts(kind: str, stem: str) -> dict[tuple, dict]:
+    """The answer that is used for every settled entry, by evidence/settled-*.tsv
+    (written by `review.py settle`)."""
+    drafts, used = {}, {}
+    for row in read_tsv(EVIDENCE / f"settled-{kind}.tsv"):
+        *key, name = row.values()
+        if name not in drafts:
+            drafts[name] = read_draft(EVIDENCE / f"{stem}-{name}.jsonl")
+        used[tuple(key)] = drafts[name][tuple(key)]
+    return used
 
 
 def token_count(text: str) -> int:

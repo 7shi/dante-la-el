@@ -1,11 +1,11 @@
 # Glossary
 
-**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. The glosses, including `foreign.tsv` and `corrections/`, were written by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output. The glossary proper is written by open models, chosen in a [trial](trial/README.md); their drafts are under [review](review/README.md) and not in the tables yet.
+**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 163 words, 69 entities, all the foreign passages, and the `false_friend` of 198 words are missing. The first draft was by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output; nothing of it is in the tables.
 
 No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
-- Read a second time, by a model only: all entities, the senses with `false_friend` or `realm_term`, the rare words in the verses of `variants.tsv`, and 110 rare words drawn at random.
-- Not read a second time: most of the other senses. The dates of persons have not been looked up in a reference work.
+- Compared by a model with the drafts of the commercial models: see the [review](review/README.md).
+- Not reviewed yet: the flags other than `false_friend`. The dates of persons have not been looked up in a reference work.
 
 A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): names, senses of words, and foreign passages, drawn from the editions and tables of this repository. The tables of the glossary proper will be static files to be copied to `resources/glossary/` of dante-corpus, which does not depend on this repository. The plan is in [PLAN.md](PLAN.md), the record of the work in [DONE.md](DONE.md).
 
@@ -13,9 +13,9 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 
 | File | Rows | Columns |
 |---|---|---|
-| [build/entities.tsv](build/entities.tsv) | 1,253 entities | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 7,681 senses of 6,135 (lemma, part of speech) pairs; 412 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
-| [build/foreign.tsv](build/foreign.tsv) | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
+| [build/entities.tsv](build/entities.tsv) | 1,188 entities; 69 more have no row yet | `canonical`, `category`, `en`, `gloss` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 6,920 senses of 6,384 (lemma, part of speech) pairs; 163 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/foreign.tsv](build/foreign.tsv) | 69 passages, without `gloss_en` yet | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
 
@@ -28,18 +28,20 @@ make         # build the tables and check them
 make check   # check them with dante-corpus only
 ```
 
-This needs no model: it goes from the saved drafts and the corrections. The result is the same on every run. To change an entry, edit `corrections/` and run `make`.
+This needs no model: it goes from the drafts that `review.py settle` has listed as settled, `evidence/false-friends.tsv`, and the corrections. The result is the same on every run. To change an entry, edit `corrections/` and run `make`.
 
 Entries are drafted by a model, which is called only with approval:
 
 ```bash
 uv run python scripts/build_lexicon.py draft -m MODEL -o FILE.jsonl
 uv run python scripts/build_entities.py draft -m MODEL -o FILE.jsonl
+uv run python scripts/build_foreign.py draft -m MODEL    # the passages that are not Italian
+uv run python scripts/false_friends.py draft -m MODEL    # the modern sense of the words that lack it
 ```
 
 `--max-tokens N` makes no more calls once the run has used more than N tokens, input and output together, for a model with a quota; N may be written as `9.5m` or `10k`. The calls that are running are finished, so the total can be over N by one call for each of `-w`; every run counts from zero.
 
-An accepted answer is saved at once, so an interrupted run goes on where it stopped. `show` instead of `draft` prints the first prompt, and the number and size of the batches, without calling a model. Both scripts also have `list`, which prints what is left of the old draft with its verses, and `import`, which takes entries written outside the script into it through the same checks.
+An accepted answer is saved at once, so an interrupted run goes on where it stopped. `show` instead of `draft` prints the first prompt, and the number and size of the batches, without calling a model. The first two scripts also have `list`, which prints what is left of the old draft with its verses, and `import`, which takes entries written outside the script into it through the same checks.
 
 ### Trial
 
@@ -73,6 +75,8 @@ uv run python scripts/review.py redo-tables       # what was drafted again, for 
 uv run python scripts/review.py settle            # after the answers: evidence/unsettled-*.tsv
 uv run python scripts/review.py false-friend-table  # whether each false_friend is right
 uv run python scripts/review.py false-friend-check  # after the answers: check and count them
+uv run python scripts/review.py senses-table      # the open draft against both others, for the words not judged so far
+uv run python scripts/review.py senses-check      # after the answers: check and count them
 ```
 
 `tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `review/1-open/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.
@@ -82,16 +86,17 @@ uv run python scripts/review.py false-friend-check  # after the answers: check a
 ## Files
 
 - `variants.tsv`: the 388 verses where Oelsner's or Carlyle's Italian has another word than dante-corpus. The gloss always follows dante-corpus, although the English facing the verse translates the other word. Where `english` is `yes`, the prompts for words and entities warn of the difference: at all the verses of Oelsner's, and at the few of Carlyle's whose word the revised English of the *Inferno* has kept. Made from [../editions/judge-it.txt](../editions/judge-it.txt) for the *Inferno* for Carlyle's and `judge-temple.txt` for Oelsner's; `harvest.py differences` prints all the differences from Oelsner's.
-- `foreign.tsv`: the glosses of the foreign passages, written by claude-opus-5-6, with the source of each.
+- `foreign.tsv`: the foreign passages, by verse and tokens, with their language. Their glosses will be in `evidence/foreign-open.jsonl`; `evidence/foreign-draft.tsv` has those of the first draft, by claude-opus-5-6, for comparison only.
 - `evidence/entities.tsv`, `evidence/lexicon.tsv`: every entry with its places and forms in the poem.
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
-- `evidence/*-draft.jsonl`: the drafts, each with the model that wrote it. Drafts of entries that dante-corpus no longer has stay here but do not go into the tables, nor do the Japanese names in the draft of the entities.
+- `evidence/*-draft.jsonl`: the first draft, for comparison only.
 - `evidence/*-open.jsonl`, `*-reference.jsonl`, `*-redo.jsonl`: the drafts of 2026-12-23, by muse-glimmer-1.5, gpt-6.3-astra, and mistral-5-nano; `*.calls.jsonl` records their calls. The reference is for comparison only.
 - `evidence/redo-*.tsv`: the entries that were drafted again.
+- `evidence/settled-*.tsv`: the draft that is used for each entry. `evidence/false-friends.tsv`: the senses that need a `false_friend`, with its value if an open draft has a right one. `evidence/unsettled-*.tsv`: what is still to be drafted. All written by `review.py settle`.
 - `review/`: what the reviewers were given and what they answered.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.
 - `trial/words.tsv`, `trial/entities.tsv`: the sample of the trial, with the group each entry was drawn for; `trial/results/`: the answers of the five models.
-- `corrections/`: what the review changed. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
+- `corrections/`: changes made by hand; none at present. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
 - `entity_evidence.tsv`: every English name against the names in the tables.
 
 ## Conventions

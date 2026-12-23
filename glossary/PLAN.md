@@ -15,30 +15,27 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 - **Next: [the whole glossary](#next-the-whole-glossary)**, from step 6. The
   trial is done ([trial/README.md](trial/README.md)), and so are the three
   drafts; [review/README.md](review/README.md) has the stages of the review.
-- The tables in `build/` are a draft by commercial models. They are for
-  reference only and will not be used as they are. dante-corpus has no glossary.
-- `build` still makes the tables from the old draft.
+- The tables in `build/` are made from the settled drafts of the open models only.
+  What is not settled is missing in them. dante-corpus has no glossary.
 - The annotations of dante-corpus were corrected at length after the draft was
   made. That work is finished. The glossary schema there lost its Japanese
   column in `6752f8d`; use that commit or a later one.
 
-What has to be covered now, against the draft:
+What has to be covered now, against the settled drafts:
 
-| | Now | In the draft |
+| | Now | Settled |
 |---|---:|---:|
-| Entities `(canonical, category)` | 1,253 | 1,253, the same keys |
-| Content words `(lemma, pos)` | 6,547 | 7,170 |
-| `FOREIGN` tokens | 68 | 68 |
+| Entities `(canonical, category)` | 1,257 | 1,188 |
+| Content words `(lemma, pos)` | 6,547 | 6,384 |
+| Foreign passages | 69 | 0 |
 
-Of the 6,547 words (3,345 nouns, 1,664 verbs, 1,293 adjectives, 245 adverbs),
-6,135 have a draft and 412 do not; the 1,035 words of the draft that no longer
-exist are not in the tables.
-Many lemmas were changed to the modern headword or merged (`Federigo` →
-`Federico`), and participles used as adjectives have lemmas of their own.
-3,115 words occur once, 1,842 two to four times, 1,590 five times or more.
+Of the 6,547 words, 3,345 are nouns, 1,665 verbs, 1,291 adjectives, and 246
+adverbs; 3,115 occur once.
 
-`evidence/` and `build/` are up to date with dante-corpus `10d0d75`. `make check`
-gives 0 errors and reports the 412 words without a row as pending.
+`evidence/` and `build/` are up to date with dante-corpus `10d0d75` and the
+corrections listed in [review/README.md](review/README.md), which are not
+committed there yet. `make check` gives 0 errors and reports what is missing as
+pending.
 
 ## Settled
 
@@ -152,21 +149,27 @@ Do not bend the gloss to fit.
 5. **Judge what was drafted again**, all 859 entries, against the reference as
    corrected, and list what is settled and what is still open. Done: 643 are
    settled; `scripts/review.py settle` lists the open ones in
-   `evidence/unsettled-words.tsv` (160) and `evidence/unsettled-entities.tsv` (64).
+   `evidence/unsettled-words.tsv` (163) and `evidence/unsettled-entities.tsv` (69),
+   with the entries that the corrections of dante-corpus added.
    A `false_friend` is not right because two drafts agree on it, so the 611 words
    with one in any draft are judged by themselves
    ([review/README.md](review/README.md#whether-a-false_friend-is-right)); the
    result replaces the rule of step 4. Done: 476 need one and have a right value,
    3 need one without; for 200 settled words an open model has to give the value
    (`evidence/unsettled-false-friends.tsv`).
-6. **Draft the open entries again**, after `make harvest` and `settle` with the
-   corrected annotations, with another open model, chosen by the user.
+   Not done yet: 3,524 words where the reference and the first draft differ in
+   ways that step 4 had left out, judged on the open draft
+   (`scripts/review.py senses-table`).
+6. **Draft the open entries again**, after that and with another open model, chosen by the user.
    What is still wrong then is corrected by hand from the poem, without the
    text of the reference.
 7. **Build from the open drafts only**: the redone entries before the others.
    `review/2-redo/` says which draft is used, and `review/false-friend/` which
-   senses have a `false_friend`. Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
-   commercial model.
+   senses have a `false_friend`. `corrections/` was emptied and the glosses of
+   `foreign.tsv` were taken out, as they were also written by a commercial model.
+   The scripts are done. Still to be drafted by an open model: the 69 foreign
+   passages (`build_foreign.py draft`, 2 calls) and the values of `false_friend`
+   (`false_friends.py draft`, 4 calls).
 8. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).
 9. `make check` with nothing missing, then update README.md and DONE.md.

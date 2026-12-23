@@ -259,7 +259,7 @@ Bolognesi	GROUP	several	Bologna (2) | Franco Bolognese (1)
 Savena	PLACE	settled	Savena (1)
 Reno	PLACE	settled	Reno (2)
 Bologna	PLACE	settled	Bologna (2)
-Giasone	PERSON	settled	Jason (3)
+Giasone	PERSON	settled	Jason (2)
 Colchi	GROUP	settled	Colchians (1)
 Lemno	PLACE	settled	Lemnos (1)
 Isifile	PERSON	none	
@@ -274,6 +274,7 @@ Chiesa	GROUP	settled	Christ (3)
 Niccolò III	PERSON	none	
 Orsini	GROUP	none	
 Clemente V	PERSON	none	
+Giasone (sommo sacerdote)	PERSON	settled	Jason (1)
 Maccabei	GROUP	settled	Maccabees (1)
 Filippo IV di Francia	PERSON	settled	France (2)
 Francia	PLACE	settled	France (5)
@@ -660,7 +661,7 @@ Milanesi	GROUP	settled	Milan (1)
 Eva	PERSON	settled	Eve (4)
 Serpente	CREATURE	none	
 Paradiso terrestre	PLACE	none	
-Europa	PLACE	several	Europe (3) | Europa (1)
+Europa	PLACE	settled	Europe (3)
 Ariete	ASTRONOMY	none	
 Titone	PERSON	settled	Tithonus (1)
 Scorpione	ASTRONOMY	none	
@@ -715,7 +716,7 @@ Sapìa	PERSON	settled	Sapia (1)
 Colle di Val d'Elsa	PLACE	settled	Colle (1)
 Pier Pettinaio	PERSON	settled	Peter (1)
 Talamone	PLACE	settled	Talamone (1)
-Diana	DEITY	several	Diana (2) | Delia (1) | Trivia (1)
+Diana (fiume sotterraneo)	PLACE	settled	Diana (1)
 Monte Falterona	PLACE	settled	Falterona (1)
 Capo Peloro	PLACE	settled	Pelorus (2)
 Guido del Duca	PERSON	settled	Guido del Duca (1)
@@ -863,9 +864,10 @@ Madian	PLACE	settled	Midian (1)
 Toro	ASTRONOMY	none	
 Meleagro	PERSON	settled	Meleager (1)
 Summae Deus clementiae	WORK	none	
+Diana	DEITY	several	Delia (1) | Diana (1) | Trivia (1)
 Elice (Orsa Maggiore)	ASTRONOMY	settled	Helice (2)
 Venere	DEITY	settled	Cyprian (1)
-Indo	PLACE	settled	India (2)
+Indiani	GROUP	settled	India (3)
 Etiopi	GROUP	settled	Ethiop (2)
 Gomorra	PLACE	settled	Gomorrah (1)
 Pasifae	PERSON	settled	Pasiphaë (1)
@@ -904,7 +906,6 @@ Iarba	PERSON	settled	Iarbas (1)
 Matelda	PERSON	settled	Matilda (1)
 Asperges me	WORK	none	
 Grifone	CREATURE	none	
-Indiani	GROUP	settled	India (2)
 Siringa	CREATURE	settled	Syrinx (1)
 San Giacomo	PERSON	none	
 Austro	DEITY	none	
@@ -958,6 +959,7 @@ Fabi	GROUP	settled	Fabii (1)
 Arabi	GROUP	settled	Arabs (1)
 Pompeo	PERSON	settled	Pompey (2)
 Varo	PLACE	settled	Var (1)
+Reno (Germania)	PLACE	none	
 Isère	PLACE	several	Arar (1) | Isère (1) | Seine (1)
 Loira (Era)	PLACE	none	
 Senna	PLACE	settled	Seine (2)
@@ -1175,6 +1177,7 @@ Goffredo di Buglione	PERSON	settled	Godfrey (1)
 Giove	ASTRONOMY	settled	Jove (4)
 Musa (Pegasea)	DEITY	settled	Pegasus (1)
 Aquila	CREATURE	none	
+Indo	PLACE	settled	India (1)
 Persiani	GROUP	settled	Persians (1)
 Boemia	PLACE	settled	Bohemia (1)
 Praga	PLACE	settled	Prague (1)
@@ -1225,6 +1228,7 @@ Calisto	PERSON	settled	Calixtus (1)
 Urbano	PERSON	settled	Urban (1)
 Caorsini	GROUP	settled	Cahorsines (1)
 Cadice	PLACE	settled	Cadiz (1)
+Europa (figlia di Agenore)	PERSON	settled	Europa (1)
 Leda	PERSON	settled	Leda (1)
 Borea	DEITY	settled	Boreas (1)
 Cherubini	DEITY	none	
@@ -1243,7 +1247,7 @@ Candida rosa	PLACE	none
 Barbari	GROUP	none	
 San Bernardo	PERSON	settled	Bernard (3)
 Croazia	PLACE	settled	Croatia (1)
-Veronica	PERSON	settled	Veronica (1)
+Veronica	OTHER	settled	Veronica (1)
 Sara	PERSON	settled	Sarah (1)
 Rebecca	PERSON	settled	Rebecca (1)
 Giuditta	PERSON	settled	Judith (1)
