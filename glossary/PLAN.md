@@ -35,7 +35,7 @@ Of the 5,995 words, 2,796 are nouns, 1,666 verbs, 1,287 adjectives, and 246
 adverbs; 2,674 occur once. Names are not among them: they are proper nouns in
 dante-corpus, and have their gloss as entities.
 
-`evidence/` and `build/` are up to date with dante-corpus `8f8d72c`.
+`evidence/` and `build/` are up to date with dante-corpus `6c5d0c2`.
 `make check` gives 0 errors, and nothing is pending.
 
 ## Settled
