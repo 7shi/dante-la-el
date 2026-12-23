@@ -1,7 +1,7 @@
 # Plan: glossary of the *Comedy* for dante-corpus
 
-This is the starting point for a new session. It gives the state on 2026-12-23,
-what is settled, and what comes next. [README.md](README.md) describes the files
+This is the starting point for a new session. It gives the state on 2026-12-24
+and what is settled. [README.md](README.md) describes the files
 and commands. The files keep only the state that holds now; what is superseded is
 taken out and stays in the history of the repository.
 
@@ -13,11 +13,12 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: [the whole glossary](#next-the-whole-glossary)**, from step 1. The
-  trial is done ([trial/README.md](trial/README.md)), and so are the first
-  drafts; [review/README.md](review/README.md) says which are used.
+- **[The whole glossary](#the-whole-glossary) is done**, and its tables are in
+  dante-corpus. What is left is a review by a person. The models were chosen in a
+  [trial](trial/README.md); [review/README.md](review/README.md) says which drafts
+  are used.
 - The tables in `build/` are made from the settled drafts of the open models only.
-  What is not settled is missing in them. dante-corpus has no glossary.
+  Nothing is missing in them.
 - The annotations of dante-corpus were corrected at length after the draft was
   made. That work is finished. The glossary schema there lost its Japanese
   column in `6752f8d`; use that commit or a later one.
@@ -27,16 +28,14 @@ What has to be covered now, against the settled drafts:
 | | Now | Settled |
 |---|---:|---:|
 | Entities `(canonical, category)` | 1,257 | 1,257 |
-| Content words `(lemma, pos)` | 6,547 | 6,543 |
+| Content words `(lemma, pos)` | 6,547 | 6,547 |
 | Foreign passages | 69 | 69 |
 
 Of the 6,547 words, 3,347 are nouns, 1,666 verbs, 1,288 adjectives, and 246
 adverbs; 3,116 occur once.
 
-`evidence/` and `build/` are up to date with dante-corpus `10d0d75` and the
-corrections listed in [review/README.md](review/README.md), which are not
-committed there yet. `make check` gives 0 errors and reports what is missing as
-pending.
+`evidence/` and `build/` are up to date with dante-corpus `a4ca6f8`.
+`make check` gives 0 errors, and nothing is pending.
 
 ## Settled
 
@@ -46,9 +45,7 @@ pending.
   words, and the model is chosen from the results.
 - **No model or external API is called without approval.** Ask first, with the
   model, the number of calls, and the purpose.
-- Work stays on the branch `glossary`. Whether to merge it is decided when the
-  glossary is complete. The tables are copied to dante-corpus only after
-  confirmation.
+- The tables are copied to dante-corpus only after confirmation.
 - dante-corpus must not depend on this repository. It only receives the files.
 - The text and lemmas of dante-corpus decide. Where a printed edition has
   another word (`variants.tsv`), gloss the word of dante-corpus: *tremesse* at
@@ -91,7 +88,7 @@ dante-corpus learned that a model should not be asked for what rules can settle
 If a word seems to have the wrong lemma, report it and correct dante-corpus.
 Do not bend the gloss to fit.
 
-## Next: the whole glossary
+## The whole glossary
 
 Every entry has a draft of muse-glimmer, and what was wrong in it one of
 mistral-5-nano. They were compared with a reference and with the verse
@@ -129,7 +126,6 @@ and `corrections/`; nothing of a commercial model goes in.
 ## Starting a session
 
 ```bash
-git switch glossary
 uv sync
 ```
 
