@@ -27,6 +27,15 @@ open draft does not. That needs no reviewer.
   draft: the names are neutral so that the reviewer goes by the verses. The
   verdict is on `entry`: `ok`, `wrong`, or `lacks` for a sense that is missing
 - reference-check: checks the answers as `collect` does and counts the verdicts
+- redo-tables: what was drafted again (evidence/*-redo.jsonl), for the last
+  verdict. Writes review/2-redo/words.tsv and entities.tsv with the verses, the
+  open draft, the redone one, and the reference, each with its `false_friend`.
+  `required` is `yes` if both the reference and the old draft have one. The
+  verdict names the draft that is used: `redo`, `open` for the first one, or
+  `none`, with a reason, if neither will do
+- settle: checks the answers and writes evidence/unsettled-words.tsv and
+  unsettled-entities.tsv: `none`, the words of which the reference lacks a
+  sense, and the entries of dante-corpus without any draft
 """
 
 import argparse
@@ -48,6 +57,8 @@ KINDS = {
 }
 COLUMNS = ("id", "name", "class", "verses", "draft", "reference", "verdict", "reason")
 REFERENCE_COLUMNS = ("id", "name", "class", "verses", "entry", "other", "verdict", "reason")
+REDO = GLOSSARY / "review" / "2-redo"
+REDO_COLUMNS = ("id", "name", "class", "verses", "open", "redo", "reference", "required", "verdict", "reason")
 REFERENCE_VERDICTS = {"words": ("wrong", "lacks"), "entities": ("wrong",)}
 # Words of a gloss that say nothing about its meaning
 EMPTY = set("to of the a an in and or be by from for with on who as his at is one".split())
@@ -72,9 +83,7 @@ def quoted(places: list, size: int) -> str:
 
 
 def lacks_false_friend(draft: dict, reference: dict) -> bool:
-    def has(answer):
-        return any(f.startswith("false_friend:") for s in answer.get("senses", []) for f in s["flags"])
-    return has(reference) and not has(draft)
+    return bool(false_friends(reference)) and not false_friends(draft)
 
 
 def same(kind: str, one: dict, other: dict) -> bool:
@@ -104,7 +113,7 @@ def tables() -> None:
               f"{len(rest) - len(keys)} the same, {len(keys)} to review")
 
 
-def judged(path: Path, columns=COLUMNS, faults=("wrong",)) -> dict[tuple, str]:
+def judged(path: Path, columns=COLUMNS, faults=("wrong",), passed=("ok",)) -> dict[tuple, str]:
     """The verdicts beside `path`, if the reviewer has judged every row and changed nothing else."""
     answers = path.with_name(f"{path.stem}-judged.tsv")
     asked, rows = read_tsv(path), read_tsv(answers)
@@ -112,9 +121,9 @@ def judged(path: Path, columns=COLUMNS, faults=("wrong",)) -> dict[tuple, str]:
         sys.exit(f"{answers}: {len(rows)} rows, not {len(asked)}")
     bad = []
     for before, after in zip(asked, rows):
-        if [before[c] for c in columns[:6]] != [after.get(c) for c in columns[:6]]:
+        if [before[c] for c in columns[:-2]] != [after.get(c) for c in columns[:-2]]:
             bad.append(f"{answers.name} {before['id']}: changed")
-        elif after["verdict"] not in ("ok", *faults) or (after["verdict"] in faults) != bool(after["reason"]):
+        elif after["verdict"] not in (*passed, *faults) or (after["verdict"] in faults) != bool(after["reason"]):
             bad.append(f"{answers.name} {before['id']}: {after['verdict']!r}, {after['reason']!r}")
     if bad:
         sys.exit("\n".join(bad))
@@ -174,11 +183,53 @@ def reference_check() -> None:
             print(f"{kind}: not judged yet")
 
 
+def false_friends(answer: dict) -> list[str]:
+    return [f for s in answer.get("senses", []) for f in s["flags"] if f.startswith("false_friend:")]
+
+
+def redo_tables() -> None:
+    if found := [path.name for kind in KINDS if (path := REDO / f"{kind}.tsv").exists()]:
+        sys.exit(f"already in {REDO}: {', '.join(found)}")
+    for kind, (module, stem, _) in KINDS.items():
+        entries = module.load()
+        first, redone, reference, old = drafts(stem, ("open", "redo", "reference", "draft"))
+
+        def cell(answer):
+            return "; ".join([shown(kind, answer), *false_friends(answer)]) if answer else "-"
+        rows = []
+        for key in entries:
+            if key in redone:
+                required = false_friends(reference[key]) and key in old and false_friends(old[key])
+                rows.append((len(rows) + 1, *key, quoted(entries[key]["list"], 4), cell(first.get(key)),
+                             cell(redone[key]), cell(reference[key]), "yes" if required else "", "", ""))
+        write_tsv(REDO / f"{kind}.tsv", REDO_COLUMNS, rows)
+        print(f"{kind}: {len(rows)}")
+
+
+def settle() -> None:
+    for kind, (module, stem, columns) in KINDS.items():
+        verdicts = judged(REDO / f"{kind}.tsv", REDO_COLUMNS, ("none",), ("redo", "open"))
+        first, redone = drafts(stem, ("open", "redo"))
+        if bad := [key for key, verdict in verdicts.items() if verdict == "open" and key not in first]:
+            sys.exit(f"{kind}: no open draft: {bad}")
+        lacking = {key for key, verdict in
+                   judged(REFERENCE / f"{kind}.tsv", REFERENCE_COLUMNS, REFERENCE_VERDICTS[kind]).items()
+                   if verdict == "lacks"}
+        entries = module.load()
+        none = {key for key, verdict in verdicts.items() if verdict == "none" and key in entries}
+        missing = set(entries) - set(first) - set(redone)
+        write_tsv(EVIDENCE / f"unsettled-{kind}.tsv", columns, sorted(none | lacking | missing))
+        print(f"{kind}: " + ", ".join(f"{n} {v}" for v, n in Counter(verdicts.values()).most_common())
+              + f"; unsettled: {len(none | lacking | missing)}, with {len(lacking)} that lack a sense "
+                f"and {len(missing)} without a draft")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
     modes = parser.add_subparsers(dest="mode", required=True)
     commands = {"tables": tables, "collect": collect,
-                "reference-tables": reference_tables, "reference-check": reference_check}
+                "reference-tables": reference_tables, "reference-check": reference_check,
+                "redo-tables": redo_tables, "settle": settle}
     for name in commands:
         modes.add_parser(name)
     return commands[parser.parse_args().mode]()

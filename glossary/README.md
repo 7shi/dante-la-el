@@ -69,6 +69,8 @@ uv run python scripts/review.py tables            # write the tables for the rev
 uv run python scripts/review.py collect           # after the answers: evidence/redo-*.tsv
 uv run python scripts/review.py reference-tables  # the reference against the first draft
 uv run python scripts/review.py reference-check   # after the answers: check and count them
+uv run python scripts/review.py redo-tables       # what was drafted again, for the last verdict
+uv run python scripts/review.py settle            # after the answers: evidence/unsettled-*.tsv
 ```
 
 `tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `review/1-open/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.

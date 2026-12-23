@@ -12,7 +12,7 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: [the whole glossary](#next-the-whole-glossary)**, from step 4. The
+- **Next: [the whole glossary](#next-the-whole-glossary)**, from step 6. The
   trial is done ([trial/README.md](trial/README.md)), and so are the three
   drafts; [review/README.md](review/README.md) has the stages of the review.
 - The tables in `build/` are a draft by commercial models. They are for
@@ -147,10 +147,14 @@ Do not bend the gloss to fit.
 4. **Check the reference itself** against the first draft
    (`scripts/review.py reference-tables`): 682 words and 1,212 entities, judged
    by the verses without taking either as correct. A `false_friend` is required
-   only where both drafts give it.
+   only where both drafts give it. Done: 7 words lack a sense, and 6 entities
+   were wrong in dante-corpus, which was corrected.
 5. **Judge what was drafted again**, all 859 entries, against the reference as
-   corrected, and list what is settled and what is still open.
-6. **Draft the open entries again** with another open model, chosen by the user.
+   corrected, and list what is settled and what is still open. Done: 572 are
+   settled; `scripts/review.py settle` lists the open ones in
+   `evidence/unsettled-words.tsv` (230) and `evidence/unsettled-entities.tsv` (64).
+6. **Draft the open entries again**, after `make harvest` and `settle` with the
+   corrected annotations, with another open model, chosen by the user.
    What is still wrong then is corrected by hand from the poem, without the
    text of the reference.
 7. **Build from the open drafts only**: the redone entries before the others.
