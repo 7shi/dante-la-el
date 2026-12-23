@@ -1,0 +1,100 @@
+{"key": ["selvaggio", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "wild, savage", "flags": []}, {"gloss_en": "barbarous", "flags": []}]}
+{"key": ["certo", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "veritable, sure", "flags": []}, {"gloss_en": "certain, definite", "flags": []}, {"gloss_en": "distinct", "flags": []}]}
+{"key": ["nascere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to be born", "flags": ["verb:body"]}, {"gloss_en": "to spring, arise", "flags": ["verb:creation"]}]}
+{"key": ["cercare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to search", "flags": ["verb:cognition"]}, {"gloss_en": "to seek", "flags": ["verb:motion"]}]}
+{"key": ["seguire", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to follow", "flags": ["verb:guidance"]}, {"gloss_en": "to happen", "flags": ["verb:being"]}]}
+{"key": ["padre", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "father", "flags": []}]}
+{"key": ["concedere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to grant, permit", "flags": ["verb:possession"]}, {"gloss_en": "to lend", "flags": ["verb:possession"]}]}
+{"key": ["onesto", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "noble, decorous", "flags": []}, {"gloss_en": "modest", "flags": []}]}
+{"key": ["restare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to stop, pause", "flags": ["verb:position"]}, {"gloss_en": "to stay, remain", "flags": ["verb:position"]}]}
+{"key": ["diverso", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "diverse, various", "flags": []}, {"gloss_en": "different, strange", "flags": []}]}
+{"key": ["oltre", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "farther, beyond", "flags": []}, {"gloss_en": "more", "flags": []}]}
+{"key": ["altezza", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "height, loftiness", "flags": []}, {"gloss_en": "pride, exaltation (figurative)", "flags": []}]}
+{"key": ["anche", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "also, too", "flags": []}]}
+{"key": ["finire", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to end, finish", "flags": ["verb:change"]}]}
+{"key": ["grazia", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "grace, favour", "flags": []}, {"gloss_en": "thanks", "flags": []}]}
+{"key": ["fatto", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "deed, reality, fact", "flags": []}, {"gloss_en": "feat", "flags": []}]}
+{"key": ["male", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "badly, ill", "flags": []}]}
+{"key": ["pure", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "only, just", "flags": []}, {"gloss_en": "still, yet", "flags": []}]}
+{"key": ["rovina", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "ruin, destruction", "flags": []}, {"gloss_en": "fallen mass, debris", "flags": []}]}
+{"key": ["radice", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "root", "flags": []}]}
+{"key": ["pianta", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "plant", "flags": []}, {"gloss_en": "sole (of the foot)", "flags": []}]}
+{"key": ["acceso", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "kindled, glowing-hot, flaming", "flags": []}]}
+{"key": ["soverchio", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "excess, superfluity", "flags": []}, {"gloss_en": "covering", "flags": []}]}
+{"key": ["dispetto", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "contempt, scorn", "flags": []}, {"gloss_en": "anger, spite", "flags": []}]}
+{"key": ["rotto", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "broken, fractured", "flags": []}]}
+{"key": ["procedere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to proceed, advance", "flags": ["verb:motion"]}, {"gloss_en": "to arise, result", "flags": ["verb:being"]}]}
+{"key": ["balzo", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "ledge, cliff", "flags": []}, {"gloss_en": "terrace, rampart", "flags": ["realm_term"]}]}
+{"key": ["tentare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to touch", "flags": ["verb:contact"]}, {"gloss_en": "to try, test", "flags": ["verb:cognition"]}, {"gloss_en": "to tempt", "flags": ["verb:emotion"]}]}
+{"key": ["sortire", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to allot, assign", "flags": ["verb:possession"]}, {"gloss_en": "to choose", "flags": ["verb:social"]}]}
+{"key": ["quindi", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "thence, from there", "flags": []}, {"gloss_en": "thereon, in that place", "flags": []}]}
+{"key": ["fante", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "foot soldier", "flags": []}, {"gloss_en": "servant, strumpet", "flags": []}, {"gloss_en": "human being", "flags": []}, {"gloss_en": "infant", "flags": []}]}
+{"key": ["soverchiare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to cover, overhang", "flags": ["verb:position"]}, {"gloss_en": "to surmount, overcome", "flags": ["verb:conflict"]}]}
+{"key": ["consorte", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "companion, fellow", "flags": []}, {"gloss_en": "partner, associate", "flags": []}]}
+{"key": ["temperare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to soften, temper", "flags": ["verb:change"]}, {"gloss_en": "to tune, adjust", "flags": ["verb:creation"]}, {"gloss_en": "to modulate, give measure to", "flags": ["verb:creation"]}]}
+{"key": ["credere", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "belief, thought", "flags": []}]}
+{"key": ["paradiso", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "paradise", "flags": ["realm_term"]}]}
+{"key": ["empireo", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "empyreal", "flags": ["latinism", "poetic"]}]}
+{"key": ["tosto", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "quick, rapid", "flags": []}, {"gloss_en": "rash", "flags": []}, {"gloss_en": "quickest", "flags": ["archaic"]}]}
+{"key": ["raccomandare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to commend", "flags": ["verb:social"]}]}
+{"key": ["tuttavia", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "meanwhile, all the while", "flags": []}, {"gloss_en": "howbeit", "flags": []}]}
+{"key": ["satiro", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "satirist", "flags": ["latinism"]}]}
+{"key": ["esaltare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to glory", "flags": ["verb:emotion"]}, {"gloss_en": "to exalt, uplift", "flags": ["verb:motion"]}]}
+{"key": ["ringhiare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to grin, snarl", "flags": ["verb:sound"]}]}
+{"key": ["galeotto", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "steersman, pilot", "flags": []}]}
+{"key": ["passare", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "passing, passage", "flags": []}]}
+{"key": ["inchinare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to bow, stoop", "flags": ["verb:position"]}]}
+{"key": ["avaccio", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "quickly, soon", "flags": ["archaic"]}]}
+{"key": ["nocchio", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "knot", "flags": []}]}
+{"key": ["sorprendere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to surprise", "flags": ["verb:cognition"]}, {"gloss_en": "to fill, seize", "flags": ["verb:possession"]}]}
+{"key": ["recente", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "recent", "flags": ["latinism"]}]}
+{"key": ["corcare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to couch, lie down", "flags": ["verb:position"]}, {"gloss_en": "to set, go down (of the sun)", "flags": ["verb:motion"]}]}
+{"key": ["bassare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to lower", "flags": ["verb:motion"]}]}
+{"key": ["brutto", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "ugly person, nasty thing", "flags": []}]}
+{"key": ["veneziano", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "Venetian", "flags": []}]}
+{"key": ["scampo", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "escape", "flags": []}]}
+{"key": ["contro", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "opposite, across from", "flags": []}, {"gloss_en": "against", "flags": ["archaic"]}]}
+{"key": ["crosciare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to shower", "flags": ["verb:motion"]}]}
+{"key": ["avvolgere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to coil, wrap", "flags": ["verb:contact"]}, {"gloss_en": "to wind, follow a tortuous course", "flags": ["verb:motion"]}, {"gloss_en": "to gather, whirl up", "flags": ["verb:motion"]}]}
+{"key": ["armento", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "herd", "flags": []}]}
+{"key": ["istra", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "hence, away", "flags": ["archaic"]}]}
+{"key": ["somiglianza", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "resemblance, illustration", "flags": []}]}
+{"key": ["registrare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to register, record", "flags": ["verb:speech"]}]}
+{"key": ["fonda", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "forest, estate", "flags": []}]}
+{"key": ["invetriato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "glazen, glassy", "flags": ["poetic"]}]}
+{"key": ["racchiudere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to shut up, enclose", "flags": ["verb:position"]}]}
+{"key": ["vispistrello", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "bat", "flags": []}]}
+{"key": ["descritto", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "described, writ", "flags": ["poetic"]}]}
+{"key": ["timidetto", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "timid, shy", "flags": []}]}
+{"key": ["rivelare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to reveal", "flags": ["verb:speech"]}]}
+{"key": ["sovraggiungere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to surprise, overtake", "flags": ["verb:motion"]}]}
+{"key": ["caverna", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "ruin, tomb", "flags": []}]}
+{"key": ["semente", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "seed, sowing", "flags": []}]}
+{"key": ["debilemente", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "feebly", "flags": []}]}
+{"key": ["decidere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to cut off, separate", "flags": ["verb:change"]}]}
+{"key": ["tuttora", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "entirely, completely", "flags": []}]}
+{"key": ["pietosamente", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "piteously", "flags": []}]}
+{"key": ["promuovere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to promote, move forward", "flags": ["verb:motion"]}]}
+{"key": ["scalappiare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to break through", "flags": ["verb:motion"]}]}
+{"key": ["spendere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to spend", "flags": ["verb:possession"]}]}
+{"key": ["toccato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "mentioned, touched on", "flags": []}]}
+{"key": ["interdire", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to forbid", "flags": ["verb:social"]}]}
+{"key": ["formato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "formed, shaped", "flags": []}]}
+{"key": ["virtualmente", "adverb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "potentially, by means of virtue", "flags": ["latinism"]}]}
+{"key": ["promessione", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "promise", "flags": []}]}
+{"key": ["familiare", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "familiar, close associate", "flags": []}]}
+{"key": ["rosato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "rosy red", "flags": []}]}
+{"key": ["riservare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to hold back, reserve", "flags": ["verb:possession"]}]}
+{"key": ["impetrato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "stonelike", "flags": []}]}
+{"key": ["condiscendere", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to condescend", "flags": ["verb:social"]}]}
+{"key": ["mirrare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to embalm, cherish", "flags": ["verb:emotion"]}]}
+{"key": ["sabaoth", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "armies", "flags": []}]}
+{"key": ["mola", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "millstone", "flags": []}]}
+{"key": ["torrente", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "torrent, stream", "flags": []}]}
+{"key": ["force", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "shears", "flags": ["archaic"]}]}
+{"key": ["rubinetto", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "ruby", "flags": []}]}
+{"key": ["inleiare", "verb"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "to enter, wend into", "flags": ["verb:motion"]}]}
+{"key": ["plenilunio", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "full moon", "flags": ["latinism"]}]}
+{"key": ["stimativa", "noun"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "faculty of estimation, reflective judgment", "flags": ["latinism"]}]}
+{"key": ["trasmutato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "transmuted, altered", "flags": ["poetic"]}]}
+{"key": ["festinato", "adjective"], "model": "google:gemma-4-31b-it", "senses": [{"gloss_en": "swift-sped, hurried", "flags": ["poetic"]}]}

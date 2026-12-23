@@ -1,0 +1,6 @@
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 12, "input_tokens": 15769, "output_tokens": 38488, "reasoning_tokens": 37729, "cached_tokens": 15488, "total_tokens": 54257, "seconds": 143.2, "rejected": []}
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 12, "input_tokens": 13710, "output_tokens": 42058, "reasoning_tokens": 41286, "cached_tokens": 12672, "total_tokens": 55768, "seconds": 170.6, "rejected": []}
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 12, "input_tokens": 12360, "output_tokens": 36110, "reasoning_tokens": 35153, "cached_tokens": 11264, "total_tokens": 48470, "seconds": 125.9, "rejected": []}
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 30, "input_tokens": 9506, "output_tokens": 23838, "reasoning_tokens": 22428, "cached_tokens": 8448, "total_tokens": 33344, "seconds": 134.0, "rejected": []}
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 30, "input_tokens": 7717, "output_tokens": 34071, "reasoning_tokens": 32643, "cached_tokens": 7040, "total_tokens": 41788, "seconds": 119.7, "rejected": []}
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 4, "input_tokens": 1706, "output_tokens": 6651, "reasoning_tokens": 6454, "cached_tokens": 0, "total_tokens": 8357, "seconds": 27.7, "rejected": []}

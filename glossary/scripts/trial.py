@@ -3,7 +3,7 @@ Run the sample of the trial (trial/words.tsv, trial/entities.tsv) with one model
 after another, and set the results side by side.
 
 - run: asks one model for the words and the entities. The answers and the record
-  of the calls go to tmp/glossary-trial/<model>/, with every character of the
+  of the calls go to trial/results/<model>/, with every character of the
   model name but letters, digits, `.`, `-` turned into `_`; with --no-think to
   <model>_no-think/, to be compared as a model of its own. A run that was
   interrupted or has entries left goes on when it is started again
@@ -22,9 +22,9 @@ from pathlib import Path
 import build_entities
 import build_lexicon
 import llm
-from sources import EVIDENCE, GLOSSARY, ROOT, cite, page, read_tsv, warnings
+from sources import EVIDENCE, GLOSSARY, cite, page, read_tsv, warnings
 
-OUTPUT = ROOT / "tmp" / "glossary-trial"
+OUTPUT = GLOSSARY / "trial" / "results"
 SAMPLE = GLOSSARY / "trial"
 KINDS = ("words", "entities")
 

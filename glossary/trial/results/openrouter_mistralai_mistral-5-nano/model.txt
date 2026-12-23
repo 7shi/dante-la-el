@@ -1,0 +1,1 @@
+openrouter:mistralai/mistral-5-nano

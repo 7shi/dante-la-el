@@ -1,0 +1,7 @@
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 12, "input_tokens": 17400, "output_tokens": 539, "total_tokens": 17939, "seconds": 20.3, "rejected": [{"key": ["altezza", "noun"], "problems": ["unknown flag '(figurative)'"], "answer": {"senses": [{"gloss_en": "height, altitude", "flags": []}, {"gloss_en": "pride", "flags": ["(figurative)"]}, {"gloss_en": "exaltation", "flags": []}]}}]}
+{"model": "google:gemma-4-31b-it", "attempt": 2, "asked": 1, "input_tokens": 2020, "output_tokens": 50, "total_tokens": 2070, "seconds": 68.0, "rejected": []}
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 12, "input_tokens": 15275, "output_tokens": 775, "total_tokens": 16050, "seconds": 23.4, "rejected": []}
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 12, "input_tokens": 13496, "output_tokens": 568, "total_tokens": 14064, "seconds": 51.0, "rejected": []}
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 30, "input_tokens": 10316, "output_tokens": 1942, "total_tokens": 12258, "seconds": 99.3, "rejected": []}
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 30, "input_tokens": 8327, "output_tokens": 837, "total_tokens": 9164, "seconds": 24.3, "rejected": []}
+{"model": "google:gemma-4-31b-it", "attempt": 1, "asked": 4, "input_tokens": 1541, "output_tokens": 245, "total_tokens": 1786, "seconds": 7.6, "rejected": []}
