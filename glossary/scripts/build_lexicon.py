@@ -211,7 +211,24 @@ NAMES_RE = re.compile(r"\b(abel|aquarius|athamas|byzantine|cain|christians?|daed
                       r"gallic|germans?|greeks?|hebrews?|hell|indus|italians?|jews?|latin|lombards?|malebolge|moses|"
                       r"paradise|persians?|purgatory|romans?|saint(?= thomas)|sardinians?|sicilians?|siena|sienese|"
                       r"syrinx|thebans?|thebes|thomas|trojans?|tuscans?|ursa)\b")
+FLAGS = GLOSSARY / "review" / "flags.tsv"
 FLAG_ORDER = ["archaic", "latinism", "poetic", "gallicism", "realm_term", "false_friend", "verb"]
+
+
+def review_flags(rows: list[tuple]) -> None:
+    """Drops and adds the flags of review/flags.tsv, which names a sense with its gloss:
+    a row that does not fit the table any more has to be judged again."""
+    senses = {(lemma, pos, number, gloss): flags for lemma, pos, number, gloss, flags in rows}
+    for row in read_tsv(FLAGS):
+        key = (row["lemma"], row["pos"], int(row["sense_id"]), row["gloss_en"])
+        flags = senses.get(key)
+        if flags is None or (row["flag"] in flags) != (row["change"] == "drop"):
+            sys.exit(f"{FLAGS}: does not fit the table: {tuple(row.values())}")
+        if row["change"] == "drop":
+            flags.remove(row["flag"])
+        else:
+            flags.append(row["flag"])
+            flags.sort(key=lambda f: (FLAG_ORDER.index(f.partition(":")[0]), f))
 
 
 def build() -> None:
@@ -244,7 +261,9 @@ def build() -> None:
         for number, (gloss, flags) in enumerate(items, 1):
             flags = sorted(set(flags), key=lambda f: (FLAG_ORDER.index(f.partition(":")[0]), f))
             gloss = NAMES_RE.sub(lambda m: m[0].capitalize(), gloss.replace("’", "'"))
-            rows.append((lemma, pos, number, gloss, ",".join(flags)))
+            rows.append((lemma, pos, number, gloss, flags))
+    review_flags(rows)
+    rows = [(*row[:4], ",".join(row[4])) for row in rows]
     write_tsv(BUILD / "lexicon.tsv", LEXICON_COLUMNS, rows)
     # a gloss that names its form was written for a word that the lemma does not fit
     evidence = load()

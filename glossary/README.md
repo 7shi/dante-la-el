@@ -79,6 +79,7 @@ What the verdicts are and where they stand is in [review/README.md](review/READM
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
 - `evidence/*-open.jsonl`, `*-reference.jsonl`, `*-redo.jsonl`: the drafts of muse-glimmer-1.5, of commercial models (for comparison only), and of mistral-5-nano; `*.calls.jsonl` records their calls.
 - `evidence/*-glimmer.jsonl`, `*-nano.jsonl`: the drafts of the same two open models for the entries that were open, with the editions in the prompt.
+- `review/flags.tsv`: the flags to drop from or add to a sense, which `build` applies ([why](review/README.md)). A row names the sense with its gloss: when the gloss changes, `build` stops until the row is judged again.
 - `evidence/settled-*.tsv`: the draft that is used for each entry. `evidence/false-friends.tsv`: the senses that need a `false_friend`, with its value if an open draft has a right one. `evidence/unsettled-*.tsv`: what is still to be drafted. All written by `review.py settle`.
 - `review/`: the verdicts that `review.py settle` reads.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.

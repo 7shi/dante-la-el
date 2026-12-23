@@ -67,6 +67,7 @@ attraversare	verb	to lie across, to obstruct	verb:position	mistral-5-nano; Inf. 
 attraversare	verb	to cross, to pass across	verb:motion	mistral-5-nano; Inf. 23:118
 ausare	verb	to grow accustomed	verb:change	muse-glimmer-1.5; Inf. 11:11; Purg. 19:23
 ausare	verb	to live, converse with	verb:guidance	muse-glimmer-1.5; Inf. 11:11; Purg. 19:23
+avvallare	verb	to lower, sink, descend	verb:motion	muse-glimmer-1.5 (first draft), “to” added
 baiulo	noun	marshal		mistral-5-nano; Par. 6:73
 barattare	verb	to barter, bargain	verb:possession	muse-glimmer-1.5; Par. 16:57
 bene	adverb	well, rightly		muse-glimmer-1.5; Par. 20:72
@@ -314,6 +315,7 @@ punta	noun	point, tip, end		muse-glimmer-1.5 (first draft)
 punta	noun	stab		printed English; Purg. 3:119
 punta	noun	prick		printed English; Par. 22:26
 puntone	noun	point (of a sword)		muse-glimmer-1.5; Purg. 9:113
+purgare	verb	to purge, cleanse	verb:change	muse-glimmer-1.5 (first draft), “to” added
 quaderno	noun	sheet, page	archaic	muse-glimmer-1.5 (first draft)
 quaderno	noun	records		printed English; Purg. 12:105
 quale	adjective	which, what		muse-glimmer-1.5 (first draft)
@@ -322,6 +324,7 @@ quale	adjective	whoever		printed English; Inf. 15:12
 quando	adverb	when, whenever		mistral-5-nano; Purg. 25:126
 quando	adverb	from time to time		mistral-5-nano; Purg. 25:126
 quia	noun	that it is	archaic	muse-glimmer-1.5; Purg. 3:37, note
+quietare	verb	to calm, still, quiet	verb:change	muse-glimmer-1.5 (first draft), “to” added
 quinci	adverb	hence, from here	archaic	muse-glimmer-1.5 (first draft)
 quinci	adverb	on this side		printed English; Purg. 25:117
 quindi	adverb	there, thence, from there	false_friend:therefore	muse-glimmer-1.5 (first draft)
@@ -399,6 +402,7 @@ sostenere	verb	to undertake, to carry on	verb:aspect	mistral-5-nano; Inf. 26:72;
 sostenere	verb	to refrain, to restrain oneself	verb:aspect,archaic	mistral-5-nano; Inf. 26:72; Inf. 30:42
 spanna	noun	palm (of the hand)	archaic	mistral-5-nano; Inf. 6:25
 spanna	noun	span (unit of length)		mistral-5-nano; Inf. 6:25
+spargere	verb	to scatter, shed, spill	verb:change	muse-glimmer-1.5 (first draft), “to” added
 spazzo	noun	space, plain, ground	archaic	muse-glimmer-1.5; Inf. 14:13
 spingare	verb	to sprawl (with the feet)	verb:motion	printed English; Inf. 19:120
 spoglia	noun	spoils, booty		muse-glimmer-1.5; Inf. 13:103 (Serravalle: “spoliis, idest corporibus”)

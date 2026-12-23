@@ -113,9 +113,10 @@ why the glossary is made here, were hardly used for that. From here on they deci
    Not found this way: a sense missing in a verse whose English has a word of the
    gloss by chance. Not looked at closely: the most frequent verbs (`essere`,
    `avere`).
-4. Review `realm_term` and the other flags (also `false_friend` for the senses added
-   in step 3), words in `variants.tsv`, and homographs
-   such as `Sesto` (person and place).
+4. **Review the flags, variants, and homographs.** `archaic`, `poetic`, `latinism`,
+   and `realm_term` are done (`review/flags.tsv`). Not done: `false_friend` for the
+   senses added in step 3, `gallicism`, words in `variants.tsv`, and homographs such
+   as `Sesto` (person and place).
 5. `make check` with nothing missing, then update README.md.
 6. After confirmation, copy the tables and run `make check` in dante-corpus.
 
