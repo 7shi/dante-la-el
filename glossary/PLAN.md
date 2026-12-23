@@ -116,11 +116,11 @@ why the glossary is made here, were hardly used for that. From here on they deci
    several persons or places share are told apart, or their gloss names none).
    `false_friend` was added to 61 senses.
 5. `make check` with nothing missing, then update README.md. Done.
-6. After confirmation, copy the tables and run `make check` in dante-corpus.
+6. Copy the tables to `resources/glossary/` of dante-corpus and check them there.
+   Done; when a table changes here, copy it again.
 
-Open question: whether to record the source (verse and edition) of a settled sense
-too, not only of what was wrong. For every word it would be too much; the proposal
-is to do it for the words that the editions decided and those on which they differ
+The source (verse and edition) is recorded only for the entries in `corrections/`,
+which the editions decided, not for every settled sense: that would be too much
 ([why the editions decide](review/README.md#why-the-editions-decide)).
 
 `build` makes the tables from the settled open drafts, `evidence/false-friends.tsv`,
