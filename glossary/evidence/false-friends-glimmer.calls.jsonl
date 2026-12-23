@@ -1,0 +1,6 @@
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 50, "input_tokens": 700, "output_tokens": 1698, "reasoning_tokens": 716, "cached_tokens": 0, "total_tokens": 2398, "seconds": 9.7, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 50, "input_tokens": 725, "output_tokens": 1574, "reasoning_tokens": 607, "cached_tokens": 0, "total_tokens": 2299, "seconds": 4.3, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 50, "input_tokens": 851, "output_tokens": 1598, "reasoning_tokens": 778, "cached_tokens": 0, "total_tokens": 2449, "seconds": 5.8, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 47, "input_tokens": 693, "output_tokens": 1662, "reasoning_tokens": 780, "cached_tokens": 0, "total_tokens": 2355, "seconds": 4.0, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 50, "input_tokens": 704, "output_tokens": 1686, "reasoning_tokens": 791, "cached_tokens": 128, "total_tokens": 2390, "seconds": 5.0, "rejected": []}
+{"model": "openrouter:meta/muse-glimmer-1.5", "attempt": 1, "asked": 23, "input_tokens": 648, "output_tokens": 1017, "reasoning_tokens": 534, "cached_tokens": 0, "total_tokens": 1665, "seconds": 4.1, "rejected": []}

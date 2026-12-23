@@ -92,7 +92,8 @@ later is marked in its page and gets its row in `misprints.tsv` at once.
   mark: `page line printed fixed applied source note`.
   - `applied`: `yes`, the mark is in the page; `no`, listed only (the fixed form is not
     certain, as two readings equally possible), with the reason in `note`: 0138
-    `morirer` (perhaps the manuscript's spelling).
+    `morirer` (perhaps the manuscript's spelling) and 1166 `caritatem` (perhaps
+    Serravalle's word for `carezza`).
   - `source`, where the fixed form comes from, in this order: `page`, the Latin, the verse
     or the commentary of the same page; `edition`, the edition elsewhere, its spelling or
     plainly the word meant (a turned letter, a missing accent); `dante`, Dante's text, only

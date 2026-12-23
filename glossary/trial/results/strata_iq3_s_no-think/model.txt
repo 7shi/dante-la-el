@@ -1,0 +1,1 @@
+strata:iq3_s --no-think

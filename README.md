@@ -84,6 +84,10 @@ converted, so that the whole *Comedy* in this translation can be read and used a
 
 [editions/](editions/) holds reports comparing the Italian and the English of Carlyle's edition, dante-corpus, and Oelsner's edition, on which the commentaries of `grammar/en/en/` and `grammar/en/en-oelsner/` rest. See [editions/README.md](editions/README.md).
 
+## Glossary
+
+[glossary/](glossary/) holds a draft of the glossary of the *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): the English name and an identification of every person, place, and work, the senses of every content word, and the passages that are not in Italian, drawn from the editions and tables above. See [glossary/README.md](glossary/README.md).
+
 ## Website
 
 [templates/](templates/README.md) builds the static [website](https://7shi.github.io/dante-la-el/) for GitHub Pages: the transcriptions of `texts/` as four books (Carlyle's *Inferno*, the three volumes of the Temple Classics, Musurus's Greek *Inferno* and Serravalle's edition), each with the description and the contents from its README, with the translations of `translations/` and the grammar commentaries of `grammar/` beside the text, and the commentaries of `commentary/` as an appendix. `make build` in this directory builds it into `dist/`, `make serve` shows it locally and `make deploy` publishes it to the `gh-pages` branch.

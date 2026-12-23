@@ -1,0 +1,137 @@
+# Plan: glossary of the *Comedy* for dante-corpus
+
+This is the starting point for a new session. It gives the state on 2026-12-24
+and what is settled. [README.md](README.md) describes the files
+and commands. The files keep only the state that holds now; what is superseded is
+taken out and stays in the history of the repository.
+
+## Goal
+
+Three static tables that say in English what the words, names, and foreign
+passages of the poem mean, to be copied to `resources/glossary/` of
+[dante-corpus](https://github.com/7shi/dante-corpus) under [CC0](../LICENSE).
+
+## State
+
+- **[The whole glossary](#the-whole-glossary) is done**, and its tables are in
+  dante-corpus. The models were chosen in a
+  [trial](trial/README.md); [review/README.md](review/README.md) says which drafts
+  are used.
+- The tables in `build/` are made from the settled drafts of the open models only.
+  Nothing is missing in them.
+- The annotations of dante-corpus were corrected at length after the draft was
+  made. That work is finished. The glossary schema there lost its Japanese
+  column in `6752f8d`; use that commit or a later one.
+
+What has to be covered now, against the settled drafts:
+
+| | Now | Settled |
+|---|---:|---:|
+| Entities `(canonical, category)` | 1,257 | 1,257 |
+| Content words `(lemma, pos)` | 5,995 | 5,995 |
+| Foreign passages | 69 | 69 |
+
+Of the 5,995 words, 2,796 are nouns, 1,666 verbs, 1,287 adjectives, and 246
+adverbs; 2,674 occur once. Names are not among them: they are proper nouns in
+dante-corpus, and have their gloss as entities.
+
+`evidence/` and `build/` are up to date with dante-corpus `6c5d0c2`.
+`make check` gives 0 errors, and nothing is pending.
+
+## Settled
+
+- **An open model writes the glossary.** The terms of commercial models
+  restrict the use of their output, which does not go with CC0.
+- **A trial comes first.** Several models gloss the same sample of about 100
+  words, and the model is chosen from the results.
+- **No model or external API is called without approval.** Ask first, with the
+  model, the number of calls, and the purpose.
+- The tables are copied to dante-corpus only after confirmation.
+- dante-corpus must not depend on this repository. It only receives the files.
+- The text and lemmas of dante-corpus decide. Where a printed edition has
+  another word (`variants.tsv`), gloss the word of dante-corpus: *tremesse* at
+  *Inf.* 1:48, not Oelsner's *temesse*.
+- **The printed English of the Temple Classics may be shown**, since it is in
+  the public domain. It translates another Italian text than dante-corpus, so
+  the differences at a verse must be checked before its English is used, and the
+  prompt must warn of them.
+- **The commentaries of `../grammar/en/` are not shown to the model.** The
+  annotations of dante-corpus cover the grammar, and what the prompts took from
+  the commentaries were word-for-word glosses by a commercial model. The
+  evidence is the verse, its annotations, the printed English and its notes,
+  and Serravalle's Latin verse and commentary.
+- **The editions of this repository settle the interpretation**, not the agreement
+  of drafts. Where they differ, give the sense that fits the text of dante-corpus,
+  or both.
+- Glosses are lexical and identify; they give no moral or political allegory.
+- **No Japanese names in the glossary.** dante-corpus interprets the original,
+  and English is there only as the language of description. A column for one
+  target language would raise the question why the others are missing. Japanese
+  names stay in this repository, with the translations. `entities.tsv` has the
+  columns `canonical`, `category`, `en`, `gloss`.
+
+The columns, flags, and coverage are defined and checked by
+`dante_corpus.glossary` (`TABLES`, `flag_issues`, `check_tables`), and described
+in "Phase 1B" of the PLAN.md of dante-corpus.
+
+## Division of work (proposed)
+
+dante-corpus learned that a model should not be asked for what rules can settle
+(`docs/RULES_BEFORE_MODELS.md` there). For the glossary this means:
+
+| By program | By the model |
+|---|---|
+| The list of words and names, their places and forms | The senses that occur, and their glosses |
+| The passages to show, and warnings on variants | Flags that need judgment (`archaic`, `false_friend`, …) |
+| Names that the tables settle | Names the tables leave open, and the identification |
+| Format, coverage, and the limit of one sense for a word that occurs once | |
+
+If a word seems to have the wrong lemma, report it and correct dante-corpus.
+Do not bend the gloss to fit.
+
+## The whole glossary
+
+Every entry has a draft of muse-glimmer, and what was wrong in it one of
+mistral-5-nano. They were compared with a reference and with the verse
+([review/README.md](review/README.md)). The editions of this repository, the reason
+why the glossary is made here, were hardly used for that. From here on they decide.
+
+1. **Settle the last words.** Done: no word is open (`review/open-words.tsv` has the
+   evidence given for the last five). Two are weak: `ibornio` “ivory” rests on the
+   etymology only, since the editions all read *borni*, and `carezza` “intimacy,
+   favour” fits *Par.* 25:33, less 24:19.
+2. **Find the missing values of `false_friend`.** Done: none is missing.
+3. **Check the settled entries by the editions.** Done where the gloss shares no
+   word with the printed English. Of the 563 words that occur once, 9 were wrong,
+   and the others were synonyms. Of the words that occur more often, 50 lacked a
+   sense, which `corrections/` now has from the printed English. For these the
+   English word that answers to the Italian one was estimated from all the verses.
+   Not found this way: a sense missing in a verse whose English has a word of the
+   gloss by chance. Not looked at closely: the most frequent verbs (`essere`,
+   `avere`).
+4. **Review the flags, variants, and homographs.** Done (`review/flags.tsv`; three
+   words of `variants.tsv` had a gloss of the variant or lacked a sense; names that
+   several persons or places share are told apart, or their gloss names none).
+   `false_friend` was added to 61 senses.
+5. `make check` with nothing missing, then update README.md. Done.
+6. Copy the tables to `resources/glossary/` of dante-corpus and check them there.
+   Done; when a table changes here, copy it again.
+
+The source (verse and edition) is recorded only for the entries in `corrections/`,
+which the editions decided, not for every settled sense: that would be too much
+([why the editions decide](review/README.md#why-the-editions-decide)).
+
+`build` makes the tables from the settled open drafts, `evidence/false-friends.tsv`,
+and `corrections/`; nothing of a commercial model goes in.
+
+## Starting a session
+
+```bash
+uv sync
+```
+
+Read this file, then [README.md](README.md) for the files and conventions of
+the draft; where they differ, this file holds. The evidence for each verse is
+collected in `scripts/sources.py`; the rules for the glosses are in `SYSTEM` of `scripts/build_lexicon.py`.
+`build_lexicon.py show` prints a prompt without calling a model; `draft` is the
+only mode that calls one. Commit when the user asks for it.

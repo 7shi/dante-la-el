@@ -1,0 +1,100 @@
+{"key": ["selvaggio", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "wild, uncultivated (of woods, wastes, ways)", "flags": []}, {"gloss_en": "savage, untamed, fierce", "flags": []}]}
+{"key": ["altezza", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "height, altitude, lofty region", "flags": []}, {"gloss_en": "(figurative) loftiness, sublimity", "flags": []}]}
+{"key": ["certo", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "certain, sure, definite", "flags": []}, {"gloss_en": "certain, some", "flags": []}]}
+{"key": ["nascere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to be born", "flags": ["verb:body"]}, {"gloss_en": "to spring up, arise, come of", "flags": ["verb:being"]}]}
+{"key": ["cercare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to seek, look for, search out", "flags": ["verb:cognition"]}]}
+{"key": ["seguire", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to follow (behind or after, in one's steps)", "flags": ["verb:guidance"]}, {"gloss_en": "to pursue, keep to (a course, an office, an art)", "flags": ["verb:guidance"]}, {"gloss_en": "to ensue, follow afterwards", "flags": ["verb:being"]}]}
+{"key": ["padre", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "father", "flags": []}]}
+{"key": ["concedere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to grant, give", "flags": ["verb:possession"]}, {"gloss_en": "to permit, allow", "flags": ["verb:aspect"]}]}
+{"key": ["onesto", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "honourable, seemly, reverend", "flags": []}, {"gloss_en": "modest, chaste", "flags": ["false_friend:honest"]}]}
+{"key": ["restare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to stop, halt, cease", "flags": ["verb:aspect"]}, {"gloss_en": "to stay, remain, be left behind", "flags": ["verb:position"]}]}
+{"key": ["diverso", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "different, diverse, various", "flags": []}]}
+{"key": ["oltre", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "farther, further, beyond", "flags": []}, {"gloss_en": "more, over and above", "flags": []}]}
+{"key": ["anche", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "also, too, moreover", "flags": []}]}
+{"key": ["finire", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to end, finish, come to an end", "flags": ["verb:aspect"]}]}
+{"key": ["grazia", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "grace, divine favour", "flags": []}, {"gloss_en": "thanks (in the plural)", "flags": []}]}
+{"key": ["fatto", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "deed, act, fact, thing done", "flags": []}]}
+{"key": ["male", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "badly, ill, amiss", "flags": []}]}
+{"key": ["pure", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "only, merely", "flags": []}, {"gloss_en": "just, exactly (in pur come)", "flags": []}, {"gloss_en": "still, yet, nevertheless", "flags": []}]}
+{"key": ["rovina", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "ruin, destruction, overthrow", "flags": []}, {"gloss_en": "ruins, fallen mass of a broken wall or building", "flags": []}]}
+{"key": ["radice", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "root, source, origin", "flags": []}]}
+{"key": ["pianta", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "plant, tree", "flags": []}, {"gloss_en": "sole of the foot", "flags": []}]}
+{"key": ["acceso", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "kindled, lighted, burning, inflamed", "flags": []}]}
+{"key": ["soverchio", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "excess, over-much, superfluity", "flags": []}]}
+{"key": ["dispetto", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "scorn, contempt, despite", "flags": []}, {"gloss_en": "spite, anger, ill-will", "flags": []}]}
+{"key": ["rotto", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "broken, cracked, fissured", "flags": []}]}
+{"key": ["balzo", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "ledge, terrace, ledge-like shelf", "flags": []}]}
+{"key": ["quindi", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "from there, from that place, from that point", "flags": []}, {"gloss_en": "there, in that place, on that side", "flags": []}]}
+{"key": ["fante", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "child, infant", "flags": []}, {"gloss_en": "foot soldier", "flags": []}, {"gloss_en": "woman, female", "flags": ["archaic"]}]}
+{"key": ["consorte", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "companion, fellow, comrade", "flags": []}]}
+{"key": ["credere", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "belief, faith, trusting, what is believed", "flags": []}]}
+{"key": ["paradiso", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "Paradise, heaven, the heavenly paradise", "flags": []}]}
+{"key": ["procedere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to go forward, advance, move on", "flags": ["verb:motion"]}, {"gloss_en": "to proceed from, arise (out of)", "flags": ["verb:motion"]}]}
+{"key": ["tentare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to test, try, examine", "flags": ["verb:cognition"]}, {"gloss_en": "to touch", "flags": ["verb:contact", "archaic"]}]}
+{"key": ["sortire", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to allot, assign (by lot), appoint", "flags": ["verb:possession", "archaic"]}]}
+{"key": ["soverchiare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to prevail over, surpass, overcome", "flags": ["verb:conflict"]}, {"gloss_en": "to overtop, rise above, project over", "flags": ["verb:position"]}]}
+{"key": ["temperare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to temper, regulate, adjust, attune (keep within due measure)", "flags": ["verb:change"]}, {"gloss_en": "to mix, blend", "flags": ["verb:change"]}]}
+{"key": ["empireo", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "empyreal", "flags": ["poetic", "latinism"]}]}
+{"key": ["tosto", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "quick, fast, hasty", "flags": ["archaic", "poetic"]}]}
+{"key": ["raccomandare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to commend, to entrust", "flags": ["verb:possession"]}]}
+{"key": ["tuttavia", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "all the while, steady", "flags": []}, {"gloss_en": "nevertheless", "flags": []}]}
+{"key": ["satiro", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "satirist", "flags": ["latinism"]}]}
+{"key": ["esaltare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to exalt, to raise on high (figurative)", "flags": ["verb:change"]}, {"gloss_en": "to exult, to rejoice", "flags": ["verb:emotion"]}]}
+{"key": ["ringhiare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to grunt, to growl", "flags": ["verb:sound"]}]}
+{"key": ["galeotto", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "galley-slave, galley-steersman", "flags": []}]}
+{"key": ["inchinare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to bow, to bend down", "flags": ["verb:position"]}]}
+{"key": ["avaccio", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "quickly, at once", "flags": ["archaic"]}]}
+{"key": ["nocchio", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "knot (in wood)", "flags": []}]}
+{"key": ["sorprendere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to surprise, to seize unawares", "flags": ["verb:contact"]}, {"gloss_en": "to seize, to take hold of", "flags": ["verb:contact"]}]}
+{"key": ["recente", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "recent, fresh", "flags": ["latinism"]}]}
+{"key": ["corcare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to lie down, to couch", "flags": ["verb:position", "poetic"]}, {"gloss_en": "to set, to go down (of the sun)", "flags": ["verb:position", "poetic"]}]}
+{"key": ["bassare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to lower, to bend down", "flags": ["verb:position", "archaic"]}]}
+{"key": ["brutto", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "nasty, foul one (as noun)", "flags": []}]}
+{"key": ["veneziano", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "Venetian", "flags": []}]}
+{"key": ["scampo", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "escape, safety", "flags": ["archaic", "poetic"]}]}
+{"key": ["contro", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "opposite, across", "flags": ["archaic"]}, {"gloss_en": "against, toward", "flags": ["archaic"]}]}
+{"key": ["crosciare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to rain down, to shower (blows)", "flags": ["verb:conflict", "poetic", "archaic"]}]}
+{"key": ["avvolgere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to wind, to coil around", "flags": ["verb:contact"]}, {"gloss_en": "to wind, to take a winding course", "flags": ["verb:motion"]}, {"gloss_en": "to wrap, to gather up", "flags": ["verb:contact"]}]}
+{"key": ["armento", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "herd", "flags": ["archaic", "latinism"]}]}
+{"key": ["istra", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "away, gone", "flags": ["archaic"]}]}
+{"key": ["somiglianza", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "likeness, resemblance", "flags": []}, {"gloss_en": "simile, comparison", "flags": []}]}
+{"key": ["fonda", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "estate, manor", "flags": ["latinism"]}]}
+{"key": ["invetriato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "glassy, transparent", "flags": ["poetic"]}]}
+{"key": ["racchiudere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to shut up, to enclose", "flags": ["verb:contact"]}]}
+{"key": ["vispistrello", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "bat (the animal)", "flags": []}]}
+{"key": ["passare", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "passing, going past (of going onward)", "flags": []}]}
+{"key": ["registrare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to record, register (in a register or list)", "flags": ["verb:speech"]}]}
+{"key": ["descritto", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "written, inscribed", "flags": ["archaic", "poetic"]}]}
+{"key": ["timidetto", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "timid, fearful", "flags": ["archaic"]}]}
+{"key": ["caverna", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "cave, cavern; (by extension) tomb", "flags": ["poetic"]}]}
+{"key": ["semente", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "seed", "flags": ["latinism", "poetic"]}]}
+{"key": ["debilemente", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "feebly, weakly", "flags": ["archaic"]}]}
+{"key": ["tuttora", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "entirely, completely, wholly", "flags": ["archaic", "poetic"]}]}
+{"key": ["pietosamente", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "pitiably, pitifully", "flags": []}]}
+{"key": ["toccato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "spoken of, mentioned, just cited", "flags": ["archaic"]}]}
+{"key": ["formato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "formed, shaped, made", "flags": []}]}
+{"key": ["virtualmente", "adverb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "potentially, in potential", "flags": ["latinism"]}, {"gloss_en": "by virtue of its own power (or virtue)", "flags": ["latinism"]}]}
+{"key": ["promessione", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "promise", "flags": ["archaic"]}]}
+{"key": ["familiare", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "companion, associate, familiar (spirit)", "flags": ["archaic", "poetic"]}]}
+{"key": ["rosato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "rosy", "flags": []}]}
+{"key": ["impetrato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "turned to stone, stony", "flags": ["archaic"]}]}
+{"key": ["sabaoth", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "Sabbaths (Hebrew, epithet of God)", "flags": ["latinism"]}]}
+{"key": ["mola", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "millstone", "flags": ["latinism"]}]}
+{"key": ["torrente", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "stream, torrent", "flags": ["latinism"]}]}
+{"key": ["force", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "shears, pincers", "flags": ["archaic", "false_friend:force"]}]}
+{"key": ["rubinetto", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "ruby", "flags": ["poetic"]}]}
+{"key": ["rivelare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to reveal, make known, disclose", "flags": ["verb:speech"]}]}
+{"key": ["sovraggiungere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to overtake, come upon suddenly", "flags": ["verb:motion", "archaic"]}]}
+{"key": ["decidere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to cut off, sever", "flags": ["verb:change", "archaic", "false_friend:decision"]}]}
+{"key": ["promuovere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to promote, raise (to office or honour)", "flags": ["verb:position"]}]}
+{"key": ["scalappiare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to escape, slip away", "flags": ["verb:motion", "archaic"]}]}
+{"key": ["spendere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to spend, waste", "flags": ["verb:possession"]}]}
+{"key": ["interdire", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to forbid, prohibit", "flags": ["verb:speech"]}]}
+{"key": ["riservare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to keep back, reserve", "flags": ["verb:possession"]}]}
+{"key": ["condiscendere", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to condescend, stoop to accommodate", "flags": ["verb:social"]}]}
+{"key": ["mirrare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to gaze at, behold", "flags": ["verb:perception", "archaic", "false_friend:aiming"]}]}
+{"key": ["inleiare", "verb"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "to enter, go further into", "flags": ["verb:motion", "archaic"]}]}
+{"key": ["plenilunio", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "full moon", "flags": []}]}
+{"key": ["stimativa", "noun"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "estimative faculty (the soul's instinctive power of apprehending and judging what it perceives)", "flags": ["latinism"]}]}
+{"key": ["trasmutato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "transformed, altered", "flags": []}]}
+{"key": ["festinato", "adjective"], "model": "openrouter:qwen/qwen4-35b-a3b", "senses": [{"gloss_en": "hasty, hurrying", "flags": []}]}

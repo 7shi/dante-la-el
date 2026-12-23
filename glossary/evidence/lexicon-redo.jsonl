@@ -1,0 +1,666 @@
+{"key": ["viso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "face, countenance", "flags": ["poetic"]}, {"gloss_en": "eye, sight, gaze", "flags": ["archaic"]}]}
+{"key": ["angoscia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "anguish, torment, distress", "flags": []}]}
+{"key": ["scuola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "school, group of followers", "flags": []}, {"gloss_en": "shuttle, bobbin", "flags": ["archaic"]}]}
+{"key": ["canto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "song, singing", "flags": []}, {"gloss_en": "side, direction, quarter", "flags": []}]}
+{"key": ["difendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to defend, protect", "flags": ["verb:conflict"]}, {"gloss_en": "to hinder, prevent", "flags": ["archaic", "verb:conflict"]}]}
+{"key": ["ciglio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eyelid, eye", "flags": []}, {"gloss_en": "eyebrow, brow", "flags": ["poetic"]}]}
+{"key": ["primario", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "first, former, original", "flags": ["archaic", "false_friend:chief"]}]}
+{"key": ["novella", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "news, tidings, account", "flags": ["archaic", "false_friend:short story"]}]}
+{"key": ["leggere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to read, study", "flags": ["verb:cognition"]}, {"gloss_en": "to understand, interpret", "flags": ["verb:cognition"]}]}
+{"key": ["dottore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "teacher, master", "flags": ["archaic", "false_friend:physician"]}]}
+{"key": ["grazioso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "gracious, pleasing", "flags": []}]}
+{"key": ["apprendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to learn", "flags": ["verb:cognition"]}, {"gloss_en": "to understand, comprehend", "flags": ["verb:cognition"]}, {"gloss_en": "to catch, seize", "flags": ["poetic", "verb:contact"]}]}
+{"key": ["ragionare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to talk, to discourse", "flags": ["verb:speech", "false_friend:to reason"]}]}
+{"key": ["tema", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fear, dread", "flags": ["archaic", "false_friend:theme"]}, {"gloss_en": "subject, matter (of discourse)", "flags": []}]}
+{"key": ["gentile", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "noble, high-born", "flags": ["archaic", "false_friend:polite"]}]}
+{"key": ["onesto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "honourable, decent, modest", "flags": []}]}
+{"key": ["stanco", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "weary, tired", "flags": []}, {"gloss_en": "left (of a hand)", "flags": ["archaic", "false_friend:tired"]}]}
+{"key": ["duca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "guide, leader", "flags": ["poetic", "false_friend:duke"]}, {"gloss_en": "duke", "flags": []}]}
+{"key": ["sospetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "doubt, suspicion, mistrust", "flags": []}, {"gloss_en": "fear, dread, terror", "flags": ["archaic", "false_friend:suspicion"]}]}
+{"key": ["guaio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wailing, lament", "flags": ["archaic", "false_friend:trouble"]}, {"gloss_en": "woe, misfortune", "flags": []}]}
+{"key": ["spirare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to breathe, to blow, to emit", "flags": ["verb:body"]}, {"gloss_en": "to inspire (figurative)", "flags": ["verb:body", "poetic"]}]}
+{"key": ["riviera", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "river, stream", "flags": ["archaic", "false_friend:coast"]}, {"gloss_en": "bank, shore", "flags": ["archaic"]}]}
+{"key": ["porto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "harbour, haven", "flags": []}, {"gloss_en": "projection, protrusion", "flags": ["archaic", "false_friend:harbour"]}]}
+{"key": ["proda", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shore, bank, edge", "flags": ["archaic", "false_friend:prow"]}, {"gloss_en": "prow", "flags": ["archaic"]}]}
+{"key": ["selvaggio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wild, savage", "flags": []}, {"gloss_en": "strange, unfamiliar", "flags": ["archaic"]}]}
+{"key": ["scorgere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to discern, to catch sight of", "flags": ["verb:perception"]}, {"gloss_en": "to escort, to guide", "flags": ["archaic", "verb:guidance"]}]}
+{"key": ["giungere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to reach, to arrive", "flags": ["verb:motion"]}, {"gloss_en": "to join, to connect", "flags": ["verb:contact"]}]}
+{"key": ["pietà", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pity, compassion", "flags": ["false_friend:piety"]}, {"gloss_en": "piety, devotion", "flags": []}, {"gloss_en": "prayer, supplication", "flags": ["archaic"]}]}
+{"key": ["ora", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hour, time", "flags": []}]}
+{"key": ["alto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "high, lofty", "flags": []}, {"gloss_en": "deep, profound", "flags": ["archaic"]}]}
+{"key": ["parente", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "parent, ancestor", "flags": ["archaic"]}, {"gloss_en": "relative, kinsman", "flags": []}]}
+{"key": ["saggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wise man, sage", "flags": ["archaic", "false_friend:essay"]}]}
+{"key": ["terra", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "earth, ground, soil", "flags": []}, {"gloss_en": "land, country, region", "flags": []}, {"gloss_en": "world, planet Earth", "flags": []}, {"gloss_en": "city", "flags": ["archaic"]}]}
+{"key": ["salute", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "welfare, well-being", "flags": ["false_friend:health"]}, {"gloss_en": "salvation, deliverance", "flags": ["false_friend:health"]}]}
+{"key": ["villa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "city, town", "flags": ["archaic", "false_friend:mansion"]}, {"gloss_en": "village", "flags": ["archaic", "false_friend:mansion"]}, {"gloss_en": "farm, estate", "flags": []}]}
+{"key": ["secolo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "age, era", "flags": []}, {"gloss_en": "world", "flags": ["archaic", "false_friend:century"]}]}
+{"key": ["tristizia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sadness, sorrow", "flags": ["archaic", "poetic"]}]}
+{"key": ["grosso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "large, great", "flags": []}, {"gloss_en": "thick, dense", "flags": []}, {"gloss_en": "pregnant", "flags": ["archaic"]}, {"gloss_en": "coarse, rude", "flags": []}]}
+{"key": ["barba", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "beard", "flags": []}, {"gloss_en": "uncle (paternal)", "flags": ["archaic"]}]}
+{"key": ["lato", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "side, direction", "flags": []}, {"gloss_en": "page", "flags": []}]}
+{"key": ["sereno", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "clear, bright, calm", "flags": []}, {"gloss_en": "Siren", "flags": ["archaic", "poetic"]}]}
+{"key": ["sentenza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "judgment, verdict, pronouncement", "flags": ["latinism"]}, {"gloss_en": "opinion, meaning, doctrine", "flags": ["latinism"]}]}
+{"key": ["labbia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "face, features, expression", "flags": ["archaic", "poetic"]}]}
+{"key": ["cotesto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "this, that", "flags": ["archaic", "poetic"]}]}
+{"key": ["fortuna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "chance, fate, lot", "flags": []}, {"gloss_en": "Fortune (goddess)", "flags": []}, {"gloss_en": "storm, tempest", "flags": ["archaic", "false_friend:luck"]}, {"gloss_en": "planet (Jupiter)", "flags": []}]}
+{"key": ["vago", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eager, desiring, willing", "flags": ["archaic", "poetic", "false_friend:vague"]}, {"gloss_en": "wandering, roaming", "flags": ["archaic", "poetic", "false_friend:vague"]}]}
+{"key": ["prova", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "proof, evidence", "flags": []}, {"gloss_en": "attempt, trial", "flags": []}, {"gloss_en": "command, authority", "flags": ["archaic"]}, {"gloss_en": "increase, growth", "flags": ["archaic"]}]}
+{"key": ["feroce", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fierce, savage", "flags": []}, {"gloss_en": "brave, courageous", "flags": ["poetic"]}]}
+{"key": ["giovare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to profit, benefit", "flags": ["verb:possession"]}, {"gloss_en": "to delight, please", "flags": ["archaic", "verb:emotion"]}]}
+{"key": ["dispetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "contempt, scorn", "flags": []}, {"gloss_en": "insult, affront", "flags": []}, {"gloss_en": "anger, vexation", "flags": []}]}
+{"key": ["dimora", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stay, sojourn, residence", "flags": []}, {"gloss_en": "delay, hesitation", "flags": ["archaic"]}]}
+{"key": ["aspetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "appearance, countenance, look", "flags": []}]}
+{"key": ["riedere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to return, go back", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["riguardo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "regard, attention, heed", "flags": []}, {"gloss_en": "glance, gaze", "flags": ["archaic"]}, {"gloss_en": "mark, sign, landmark", "flags": ["archaic"]}]}
+{"key": ["notare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to note, observe, notice", "flags": ["verb:perception"]}, {"gloss_en": "to point out, indicate", "flags": ["verb:perception"]}, {"gloss_en": "to write, record", "flags": ["verb:speech"]}]}
+{"key": ["balzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "terrace, ledge, rampart", "flags": ["archaic", "false_friend:jump", "realm_term"]}, {"gloss_en": "steep slope, cliff", "flags": ["archaic", "false_friend:jump"]}]}
+{"key": ["piano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "plain, level ground", "flags": []}, {"gloss_en": "smoothness, gentleness", "flags": ["archaic"]}]}
+{"key": ["spietato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pitiless, merciless, cruel", "flags": []}, {"gloss_en": "impious", "flags": ["archaic"]}]}
+{"key": ["quindi", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "thence, from that place", "flags": ["archaic"]}, {"gloss_en": "therefore, consequently", "flags": []}]}
+{"key": ["pomo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fruit", "flags": []}, {"gloss_en": "pommel (of a sword)", "flags": []}]}
+{"key": ["latino", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Italian", "flags": ["archaic", "false_friend:Latin"]}, {"gloss_en": "articulate, clear", "flags": ["archaic", "false_friend:Latin"]}]}
+{"key": ["crollare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to shake, to tremble", "flags": ["archaic", "false_friend:collapse", "verb:motion"]}, {"gloss_en": "to frown", "flags": ["archaic", "false_friend:collapse", "verb:emotion"]}]}
+{"key": ["noiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to vex, to hurt", "flags": ["verb:conflict"]}]}
+{"key": ["verbo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "word, discourse", "flags": ["archaic", "latinism", "false_friend:verb"]}, {"gloss_en": "verb (grammar)", "flags": []}]}
+{"key": ["attendere", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "waiting, expectation", "flags": ["archaic"]}, {"gloss_en": "attention, gaze", "flags": ["archaic"]}]}
+{"key": ["aguglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eagle", "flags": ["archaic", "poetic"]}]}
+{"key": ["fortunato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lucky, happy", "flags": []}]}
+{"key": ["poggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lean, to incline", "flags": ["verb:position"]}]}
+{"key": ["latino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "discourse, speech", "flags": ["archaic", "false_friend:Latin"]}, {"gloss_en": "Italian", "flags": ["archaic", "false_friend:Latin"]}]}
+{"key": ["orto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "garden, orchard", "flags": []}, {"gloss_en": "rising, sunrise", "flags": ["archaic", "false_friend:garden"]}]}
+{"key": ["frugare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to search, to probe", "flags": ["verb:perception"]}, {"gloss_en": "to goad, to stir up", "flags": ["archaic", "false_friend:searching", "verb:guidance"]}, {"gloss_en": "to torment, to trouble", "flags": ["archaic", "false_friend:searching", "verb:conflict"]}]}
+{"key": ["velo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "veil, covering", "flags": []}, {"gloss_en": "sail", "flags": ["archaic", "false_friend:veil"]}]}
+{"key": ["sermone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "speech, discourse", "flags": ["false_friend:sermon"]}]}
+{"key": ["scheggia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fragment, splinter", "flags": []}]}
+{"key": ["spiegare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to unfold, disentangle", "flags": ["archaic", "false_friend:explain", "verb:change"]}]}
+{"key": ["suolo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ground, soil", "flags": []}]}
+{"key": ["vapore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "vapour, mist", "flags": []}]}
+{"key": ["fabbro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "smith, craftsman", "flags": []}, {"gloss_en": "Smith (surname)", "flags": []}]}
+{"key": ["divenire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to become, turn into", "flags": ["verb:change"]}, {"gloss_en": "to go, come", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["grotta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cave, cavern", "flags": []}, {"gloss_en": "rock face, cliff", "flags": []}]}
+{"key": ["contare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to tell, relate", "flags": ["false_friend:count", "verb:speech"]}, {"gloss_en": "to count, reckon", "flags": ["verb:cognition"]}]}
+{"key": ["villano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "peasant, rustic", "flags": ["archaic", "false_friend:villain"]}, {"gloss_en": "rude, ill-bred person", "flags": ["false_friend:villain"]}]}
+{"key": ["Francesco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Francis (personal name)", "flags": []}, {"gloss_en": "French people", "flags": ["archaic"]}]}
+{"key": ["avvisare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to observe, notice", "flags": ["archaic", "false_friend:notify", "verb:perception"]}, {"gloss_en": "to think, judge", "flags": ["archaic", "false_friend:notify", "verb:cognition"]}]}
+{"key": ["scoglio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "rock, cliff, reef", "flags": []}, {"gloss_en": "skin, hide (figurative)", "flags": ["archaic", "poetic"]}]}
+{"key": ["cessare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to stop, cease", "flags": ["verb:aspect"]}]}
+{"key": ["omero", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shoulder", "flags": ["archaic", "poetic", "false_friend:humerus"]}]}
+{"key": ["vaneggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to wander, stray, err", "flags": ["verb:motion", "poetic"]}, {"gloss_en": "to gape, yawn open", "flags": ["verb:change", "poetic"]}]}
+{"key": ["bolgia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "chasm, pit (of Hell)", "flags": ["realm_term", "poetic"]}]}
+{"key": ["fante", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "child, boy", "flags": ["archaic", "false_friend:pawn"]}, {"gloss_en": "woman, girl", "flags": ["archaic", "false_friend:pawn"]}, {"gloss_en": "foot soldier, infantryman", "flags": ["archaic", "false_friend:pawn"]}, {"gloss_en": "man, person", "flags": ["archaic", "false_friend:pawn"]}]}
+{"key": ["consorte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "companion, fellow, associate", "flags": ["archaic", "false_friend:spouse"]}, {"gloss_en": "partner (legal or business)", "flags": ["latinism"]}]}
+{"key": ["anca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hip, haunch", "flags": []}, {"gloss_en": "other person", "flags": ["archaic"]}]}
+{"key": ["frate", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "friar, monk", "flags": []}, {"gloss_en": "brother (as form of address)", "flags": ["archaic", "false_friend:friar"]}]}
+{"key": ["veramente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "truly, indeed", "flags": []}]}
+{"key": ["argomento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "argument, reason, proof", "flags": ["latinism"]}, {"gloss_en": "means, instrument, resource", "flags": ["latinism", "archaic", "false_friend:subject"]}]}
+{"key": ["argomentare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to argue, reason", "flags": ["verb:cognition"]}, {"gloss_en": "to infer, conclude", "flags": ["verb:cognition"]}, {"gloss_en": "to prepare, get ready", "flags": ["verb:creation", "archaic"]}, {"gloss_en": "to mean, signify", "flags": ["verb:speech", "archaic"]}]}
+{"key": ["dubbio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "doubt, uncertainty, perplexity", "flags": []}]}
+{"key": ["dubitare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to doubt, to question, to be uncertain", "flags": ["verb:cognition"]}, {"gloss_en": "to fear, to be anxious", "flags": ["archaic", "verb:emotion"]}]}
+{"key": ["ammirare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to marvel, to wonder", "flags": ["false_friend:admiration", "verb:emotion"]}]}
+{"key": ["vocabolo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "name", "flags": ["archaic"]}, {"gloss_en": "word", "flags": []}]}
+{"key": ["ostello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dwelling, abode", "flags": ["archaic"]}, {"gloss_en": "inn, lodging", "flags": ["archaic"]}]}
+{"key": ["intenzione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "intention, purpose", "flags": []}, {"gloss_en": "meaning, purport", "flags": ["latinism"]}, {"gloss_en": "impression, mental image", "flags": ["latinism"]}]}
+{"key": ["dischiudere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to open, to unfasten", "flags": ["verb:change"]}, {"gloss_en": "to reveal, to disclose (figurative)", "flags": ["verb:perception"]}, {"gloss_en": "to shut off, to exclude", "flags": ["archaic", "latinism", "verb:change"]}]}
+{"key": ["esempio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "example, model, pattern", "flags": []}, {"gloss_en": "copy", "flags": ["archaic"]}]}
+{"key": ["ammirazione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wonder, amazement, astonishment", "flags": ["false_friend:admiration"]}]}
+{"key": ["suora", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sister", "flags": ["archaic", "false_friend:nun"]}]}
+{"key": ["sincero", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pure, unalloyed, unmixed", "flags": ["false_friend:sincere"]}]}
+{"key": ["mero", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pure, clear, bright", "flags": ["false_friend:mere"]}]}
+{"key": ["verdura", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "greenery", "flags": []}]}
+{"key": ["Elettra", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Electra", "flags": []}]}
+{"key": ["caso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "chance, fortune", "flags": []}, {"gloss_en": "situation, circumstance", "flags": []}, {"gloss_en": "thought, consideration", "flags": ["archaic"]}]}
+{"key": ["Avicenna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Avicenna", "flags": []}]}
+{"key": ["ospizio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dwelling, lodging", "flags": ["archaic", "false_friend:hospice"]}]}
+{"key": ["rapina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "violent seizure, plunder", "flags": []}]}
+{"key": ["correggere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to govern, rule", "flags": ["archaic", "false_friend:correct", "verb:social"]}, {"gloss_en": "to restrain, check", "flags": ["verb:contact"]}]}
+{"key": ["perso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dark, dusky", "flags": ["archaic", "false_friend:lost"]}]}
+{"key": ["Caina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Caina (region of Hell)", "flags": []}]}
+{"key": ["più", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "more, several", "flags": []}]}
+{"key": ["vanità", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "emptiness, nothingness", "flags": []}]}
+{"key": ["partito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "divided, separated", "flags": []}]}
+{"key": ["piaggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to pitch, roll", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["aontare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to be ashamed", "flags": ["archaic", "verb:emotion"]}]}
+{"key": ["doglienza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pain, sorrow", "flags": []}]}
+{"key": ["Plutone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Plutus", "flags": []}]}
+{"key": ["strupo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "adultery", "flags": ["archaic"]}]}
+{"key": ["lacca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hollow, concavity", "flags": ["archaic", "realm_term"]}]}
+{"key": ["burlare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to throw away, discard", "flags": ["archaic", "false_friend:mocking", "verb:possession"]}]}
+{"key": ["sconoscente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "unknown, unrecognized", "flags": ["archaic"]}]}
+{"key": ["perseguire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to maintain, continue", "flags": ["verb:social"]}, {"gloss_en": "to persecute, pursue", "flags": ["verb:conflict"]}]}
+{"key": ["pullulare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to bubble, seethe", "flags": ["archaic", "false_friend:sprouting", "verb:motion"]}]}
+{"key": ["galeotto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "steersman, pilot", "flags": ["archaic", "false_friend:go-between"]}]}
+{"key": ["vuoto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "emptiness (in vain)", "flags": ["archaic"]}, {"gloss_en": "vow", "flags": []}]}
+{"key": ["loto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mud, mire", "flags": ["archaic", "false_friend:lotus"]}]}
+{"key": ["incingere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to gird, encircle", "flags": ["verb:contact"]}]}
+{"key": ["intento", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "attentive, intent", "flags": []}, {"gloss_en": "dark, overcast", "flags": ["archaic", "false_friend:intent"]}]}
+{"key": ["sbarrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to open wide, stretch out", "flags": ["verb:change"]}]}
+{"key": ["sbigottire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to dismay, frighten", "flags": ["verb:emotion"]}]}
+{"key": ["congiurare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to conjure, summon", "flags": ["false_friend:conjugate", "verb:speech"]}]}
+{"key": ["lonza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "leopard", "flags": ["archaic", "poetic"]}]}
+{"key": ["mattino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "morning, dawn", "flags": []}, {"gloss_en": "east", "flags": ["archaic", "poetic"]}]}
+{"key": ["gaetto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mottled, spotted", "flags": ["archaic"]}]}
+{"key": ["vergognoso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ashamed, bashful", "flags": ["false_friend:shameful"]}]}
+{"key": ["peltro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "money, wealth", "flags": ["archaic"]}]}
+{"key": ["nazione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "native land, homeland", "flags": []}, {"gloss_en": "family, lineage", "flags": ["archaic", "false_friend:nation"]}]}
+{"key": ["feltro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Feltro", "flags": []}]}
+{"key": ["sensibilmente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bodily, in the flesh", "flags": ["false_friend:noticeably"]}]}
+{"key": ["indegno", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "unworthy", "flags": []}]}
+{"key": ["proposta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "purpose, intention", "flags": ["false_friend:proposal"]}]}
+{"key": ["ombrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to shadow, to darken", "flags": ["verb:light"]}]}
+{"key": ["talento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wish, desire", "flags": ["false_friend:talent"]}]}
+{"key": ["Lucia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Lucia", "flags": []}]}
+{"key": ["Rachele", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Rachel", "flags": []}]}
+{"key": ["volgare", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "common, ordinary", "flags": []}]}
+{"key": ["allettare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lodge, to nest", "flags": ["verb:position", "false_friend:entice"]}]}
+{"key": ["franchezza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "frankness, freedom", "flags": []}]}
+{"key": ["franco", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "free", "flags": []}]}
+{"key": ["cattivo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wretched, miserable", "flags": ["false_friend:bad"]}, {"gloss_en": "captive", "flags": ["archaic", "false_friend:bad"]}]}
+{"key": ["invidioso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "envious", "flags": []}, {"gloss_en": "hateful, odious", "flags": ["false_friend:envious"]}]}
+{"key": ["cattivo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wretches, sinners", "flags": []}]}
+{"key": ["spiacente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "displeasing, disagreeable", "flags": []}]}
+{"key": ["stimolato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "goaded, stung", "flags": ["false_friend:stimulated"]}]}
+{"key": ["moscone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hornet", "flags": []}]}
+{"key": ["fastidioso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "loathsome, disgusting", "flags": ["false_friend:fastidious"]}]}
+{"key": ["spoglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "spoils, plunder, booty", "flags": []}]}
+{"key": ["sentimento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sense, sensation", "flags": ["false_friend:emotion"]}]}
+{"key": ["legista", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lawgiver, legislator", "flags": ["false_friend:lawyer"]}]}
+{"key": ["tuttavia", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "meanwhile, all the while", "flags": ["false_friend:however"]}, {"gloss_en": "nevertheless, however", "flags": []}]}
+{"key": ["salutevole", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "friendly, salutary", "flags": ["false_friend:healthful"]}]}
+{"key": ["brutto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ugly creature", "flags": ["archaic"]}]}
+{"key": ["stucco", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sated", "flags": ["archaic"]}]}
+{"key": ["giunta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "joint", "flags": ["archaic", "false_friend:committee"]}, {"gloss_en": "arrival", "flags": ["archaic", "false_friend:committee"]}, {"gloss_en": "addition", "flags": ["archaic", "false_friend:committee"]}]}
+{"key": ["strambo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crooked", "flags": ["archaic", "false_friend:odd"]}]}
+{"key": ["parecchio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "several", "flags": []}, {"gloss_en": "similar", "flags": ["archaic"]}]}
+{"key": ["piatto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "flat", "flags": []}]}
+{"key": ["spingare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to push", "flags": ["verb:contact"]}]}
+{"key": ["travolgere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to twist, distort", "flags": ["archaic", "verb:change"]}]}
+{"key": ["lezione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "reading", "flags": ["archaic"]}]}
+{"key": ["comportare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to bear, endure", "flags": ["archaic", "verb:possession"]}, {"gloss_en": "to grant, concede", "flags": ["archaic", "verb:possession"]}]}
+{"key": ["ritroso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "backward", "flags": []}, {"gloss_en": "mutinous (figurative)", "flags": ["archaic"]}]}
+{"key": ["attergare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to wipe", "flags": ["archaic", "verb:contact"]}]}
+{"key": ["arnese", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fortress", "flags": ["archaic", "false_friend:tool"]}, {"gloss_en": "pageant", "flags": ["archaic", "false_friend:tool"]}]}
+{"key": ["lama", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "flat ground", "flags": ["archaic", "false_friend:blade"]}]}
+{"key": ["Euripilo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Eurypylus", "flags": []}]}
+{"key": ["tragedia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "tragedy", "flags": []}]}
+{"key": ["Siviglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Seville", "flags": []}]}
+{"key": ["sarta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ropes", "flags": ["archaic", "false_friend:stitch"]}]}
+{"key": ["risiedere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to subside", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["anziano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "elder", "flags": []}]}
+{"key": ["graffio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hooks", "flags": ["archaic", "false_friend:scratch"]}]}
+{"key": ["vassallo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "vassal", "flags": []}]}
+{"key": ["approdare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to benefit", "flags": ["archaic", "false_friend:dock", "verb:social"]}]}
+{"key": ["Alichino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Alichino", "flags": []}]}
+{"key": ["Calcabrina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Calcabrina", "flags": []}]}
+{"key": ["Cagnazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Cagnazzo", "flags": []}]}
+{"key": ["Barbariccia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Barbariccia", "flags": []}]}
+{"key": ["Libicocco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Libicocco", "flags": []}]}
+{"key": ["Draghignazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Draghignazzo", "flags": []}]}
+{"key": ["Ciriatto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon Ciriatto", "flags": []}]}
+{"key": ["meschino", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "poor, wretched", "flags": ["archaic", "false_friend:miserly"]}]}
+{"key": ["strano", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "strange, foreign", "flags": []}]}
+{"key": ["grasso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "thick, dense", "flags": []}, {"gloss_en": "fat, well-fed", "flags": []}]}
+{"key": ["fata", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the Fates", "flags": ["archaic", "false_friend:fairy"]}]}
+{"key": ["veruno", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "any", "flags": ["archaic"]}]}
+{"key": ["riporre", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to put away, place", "flags": ["verb:position"]}]}
+{"key": ["sospettare", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "suspicion, expectation", "flags": ["archaic"]}]}
+{"key": ["scempio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "massacre, slaughter", "flags": []}, {"gloss_en": "simplicity", "flags": ["archaic", "false_friend:disfigurement"]}]}
+{"key": ["osare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to become accustomed", "flags": ["archaic", "false_friend:to dare", "verb:change"]}, {"gloss_en": "to dare", "flags": ["verb:modal"]}, {"gloss_en": "to dwell, remain", "flags": ["archaic", "false_friend:to dare", "verb:position"]}]}
+{"key": ["ingiuria", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "injury, wrong", "flags": []}]}
+{"key": ["facoltà", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wealth, resources", "flags": ["archaic", "false_friend:ability"]}, {"gloss_en": "ability, capacity", "flags": []}]}
+{"key": ["baratto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "swindlers, cheats", "flags": ["archaic", "false_friend:barter"]}]}
+{"key": ["fello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wicked ones", "flags": ["archaic"]}]}
+{"key": ["traccia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "track, way", "flags": []}, {"gloss_en": "company, train", "flags": ["archaic", "false_friend:track"]}]}
+{"key": ["asticciuola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "javelin, dart", "flags": ["archaic"]}]}
+{"key": ["consorte", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sharing, united", "flags": ["archaic", "false_friend:spouse"]}]}
+{"key": ["fuio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "thievish, thieving", "flags": ["archaic"]}, {"gloss_en": "stolen", "flags": ["archaic"]}]}
+{"key": ["colare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to venerate, honour", "flags": ["archaic", "false_friend:to strain", "verb:social"]}, {"gloss_en": "to flow, trickle", "flags": ["verb:motion"]}]}
+{"key": ["Corneto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Tarquinia", "flags": []}]}
+{"key": ["pazzo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mad, crazy", "flags": []}]}
+{"key": ["bronco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "tree stump, trunk", "flags": ["archaic", "false_friend:wild horse"]}]}
+{"key": ["pruno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "thorn bush, thorn tree", "flags": ["archaic"]}]}
+{"key": ["putto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lewd, adulterous", "flags": ["archaic", "false_friend:cherub"]}, {"gloss_en": "degraded, debased", "flags": ["archaic", "false_friend:whore"]}]}
+{"key": ["rumore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "noise, sound", "flags": []}, {"gloss_en": "fame, reputation", "flags": ["archaic", "false_friend:noise"]}]}
+{"key": ["Toppo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "a man named Toppo", "flags": []}]}
+{"key": ["corrente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "running, swift", "flags": []}, {"gloss_en": "current, prevalent", "flags": []}]}
+{"key": ["Andrea", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Saint Andrew", "flags": []}]}
+{"key": ["disonesto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dishonourable, shameful", "flags": []}]}
+{"key": ["padrone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "patron, lord", "flags": []}]}
+{"key": ["randa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "edge, border", "flags": ["archaic"]}]}
+{"key": ["spazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stretch, space", "flags": ["archaic"]}]}
+{"key": ["sopprimere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to trample down, to crush", "flags": ["archaic", "verb:contact"]}]}
+{"key": ["focile", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "flint", "flags": ["archaic"]}]}
+{"key": ["tresca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dance, restless movement", "flags": ["archaic", "false_friend:intrigue"]}]}
+{"key": ["dispettoso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "scornful, disdainful", "flags": ["archaic", "false_friend:spiteful"]}]}
+{"key": ["compito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "complete, full", "flags": ["archaic"]}]}
+{"key": ["lici", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "there, thence", "flags": ["archaic"]}]}
+{"key": ["rame", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "brass", "flags": ["archaic", "false_friend:copper"]}]}
+{"key": ["Carentana", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Chiarentana river", "flags": []}]}
+{"key": ["masnada", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "band, company", "flags": ["archaic"]}]}
+{"key": ["lazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sorb fruit", "flags": ["archaic", "false_friend:snare"]}]}
+{"key": ["testo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "text, passage", "flags": ["latinism"]}]}
+{"key": ["Accorso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Accorso", "flags": []}]}
+{"key": ["brullo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stripped, bare", "flags": ["archaic"]}, {"gloss_en": "scorched, burned", "flags": ["archaic"]}]}
+{"key": ["gradire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to please, to like", "flags": ["verb:emotion"]}]}
+{"key": ["Viso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Monviso mountain", "flags": []}]}
+{"key": ["Alpe", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mountain, mountain range", "flags": ["archaic", "false_friend:alpine pasture"]}]}
+{"key": ["sommesso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "underlying, underlaid", "flags": ["archaic", "false_friend:subdued"]}]}
+{"key": ["tasca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pouch, bag", "flags": ["archaic", "false_friend:pocket"]}]}
+{"key": ["ribrezzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shudder, shivering", "flags": ["archaic", "false_friend:disgust"]}]}
+{"key": ["stoscio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "descent", "flags": ["archaic"]}]}
+{"key": ["ordigno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "structure, arrangement", "flags": ["archaic", "false_friend:device"]}]}
+{"key": ["fazione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "features, countenance", "flags": ["archaic", "false_friend:faction"]}]}
+{"key": ["Sipa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "yes", "flags": ["gallicism"]}]}
+{"key": ["Savena", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Savena river", "flags": []}]}
+{"key": ["Reno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Reno river", "flags": []}, {"gloss_en": "Rhine", "flags": []}]}
+{"key": ["leggermente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "easily", "flags": []}]}
+{"key": ["nicchiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to whine, to whimper", "flags": ["verb:sound"]}]}
+{"key": ["cupo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "deep, profound", "flags": ["false_friend:dark"]}]}
+{"key": ["privato", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "privy, latrine", "flags": ["archaic", "false_friend:private"]}]}
+{"key": ["Graffiacane", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon", "flags": []}]}
+{"key": ["Farfarello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon", "flags": []}]}
+{"key": ["Rubicante", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demon", "flags": []}]}
+{"key": ["stormo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "assault", "flags": ["archaic", "false_friend:flock"]}]}
+{"key": ["mostra", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "muster", "flags": ["archaic", "false_friend:exhibition"]}]}
+{"key": ["corridore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "horse", "flags": ["archaic", "false_friend:runner"]}]}
+{"key": ["gualdana", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "foraging party", "flags": ["archaic"]}]}
+{"key": ["cennamella", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "trumpet", "flags": ["archaic"]}]}
+{"key": ["pedone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "foot soldier", "flags": ["archaic", "false_friend:pedestrian"]}]}
+{"key": ["intesa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "attention", "flags": ["archaic", "false_friend:agreement"]}]}
+{"key": ["partita", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "departure", "flags": ["archaic", "false_friend:match"]}]}
+{"key": ["Malebranche", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "demons", "flags": []}]}
+{"key": ["cesso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "retreat", "flags": ["archaic", "false_friend:cesspool"]}]}
+{"key": ["invaghito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eager", "flags": ["false_friend:infatuated"]}]}
+{"key": ["sghermitore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "releaser", "flags": ["archaic"]}]}
+{"key": ["dopo", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "behind", "flags": []}]}
+{"key": ["issa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "yes", "flags": ["archaic", "latinism"]}]}
+{"key": ["terragno", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "earthly", "flags": ["archaic"]}]}
+{"key": ["sospetto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dangerous", "flags": ["archaic", "false_friend:suspicious"]}]}
+{"key": ["taglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pattern", "flags": ["archaic", "false_friend:size"]}]}
+{"key": ["rancio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "orange", "flags": ["archaic", "false_friend:rancid"]}]}
+{"key": ["Gardingo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "locality", "flags": []}]}
+{"key": ["bisogna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "need, necessity", "flags": []}, {"gloss_en": "situation", "flags": ["archaic", "false_friend:need"]}]}
+{"key": ["Bologna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "city in Italy", "flags": []}]}
+{"key": ["incaricato", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "burdened ones", "flags": ["archaic", "false_friend:appointed"]}]}
+{"key": ["adoperare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to work, operate", "flags": ["archaic", "false_friend:use", "verb:creation"]}]}
+{"key": ["chiappa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "rocky ledge", "flags": ["archaic", "false_friend:cheek"]}]}
+{"key": ["copia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crowd", "flags": ["archaic", "false_friend:abundance"]}]}
+{"key": ["cruccio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "torment", "flags": []}]}
+{"key": ["Magra", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "river in Liguria", "flags": []}]}
+{"key": ["Arezzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the city of Arezzo", "flags": []}]}
+{"key": ["Albero", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Albero of Siena", "flags": ["false_friend:tree"]}]}
+{"key": ["Siena", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the city of Siena", "flags": []}]}
+{"key": ["vaghezza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "desire, inclination", "flags": ["archaic", "false_friend:charm"]}]}
+{"key": ["garofano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "clove (spice)", "flags": ["archaic", "false_friend:carnation"]}]}
+{"key": ["fonda", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "forest, wood", "flags": ["archaic"]}]}
+{"key": ["abbagliato", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the Abbagliato", "flags": ["false_friend:dazzled"]}]}
+{"key": ["amica", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lover, mistress", "flags": ["archaic", "false_friend:friend"]}]}
+{"key": ["testare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to make a will", "flags": ["archaic", "latinism", "false_friend:test", "verb:creation"]}]}
+{"key": ["etico", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "feverish, delirious", "flags": ["archaic", "latinism", "false_friend:ethical"]}]}
+{"key": ["arrabbiato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "enraged, frantic", "flags": []}]}
+{"key": ["oncia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ounce", "flags": []}]}
+{"key": ["greppo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "manger, trough", "flags": []}]}
+{"key": ["mancia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "offering, gift", "flags": ["archaic"]}]}
+{"key": ["raffigurare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to depict, represent", "flags": ["verb:creation"]}]}
+{"key": ["esecutore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "executioner", "flags": ["archaic", "latinism"]}]}
+{"key": ["discreto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "prudent, judicious", "flags": []}]}
+{"key": ["riparo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "protection, defence", "flags": []}, {"gloss_en": "distance, separation", "flags": ["archaic", "false_friend:shelter"]}]}
+{"key": ["pigna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pine cone", "flags": []}]}
+{"key": ["Raphèl", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Raphael", "flags": []}]}
+{"key": ["zabì", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to save, to protect", "flags": ["verb:social"]}]}
+{"key": ["succinto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "girded, with garments tucked up", "flags": ["archaic", "latinism"]}]}
+{"key": ["dotto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "learned, educated", "flags": []}]}
+{"key": ["schifo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "disgust, aversion", "flags": []}]}
+{"key": ["freddura", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cold, coldness", "flags": []}]}
+{"key": ["grifo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lip, upper lip", "flags": ["archaic", "false_friend:hooked nose"]}]}
+{"key": ["sposare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to place, set down", "flags": ["archaic", "false_friend:marry", "verb:position"]}]}
+{"key": ["villana", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "peasant woman, country girl", "flags": ["archaic", "false_friend:villain"]}]}
+{"key": ["Camiscione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Camiscion of the Pazzi", "flags": []}]}
+{"key": ["Pazzi", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the Pazzi family", "flags": []}]}
+{"key": ["involuto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wrapped up, enveloped", "flags": ["archaic", "poetic"]}]}
+{"key": ["fica", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fig", "flags": ["archaic", "false_friend:vulva"]}]}
+{"key": ["crollo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "jolt, tremor", "flags": ["archaic", "false_friend:collapse"]}]}
+{"key": ["Pistoia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Pistoia", "flags": []}]}
+{"key": ["coppa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "head", "flags": ["archaic", "false_friend:cup"]}]}
+{"key": ["papiro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "paper", "flags": ["latinism"]}]}
+{"key": ["Agnello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Christ", "flags": []}]}
+{"key": ["alimento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "food, nourishment", "flags": ["latinism"]}]}
+{"key": ["smagato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dismayed, weakened", "flags": ["archaic", "poetic"]}]}
+{"key": ["ibornio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lame", "flags": ["archaic"]}]}
+{"key": ["spedire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to get along, make progress", "flags": ["archaic", "false_friend:send", "verb:motion"]}]}
+{"key": ["atteso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "attentive, intent", "flags": ["archaic", "false_friend:expected"]}]}
+{"key": ["sottrarre", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to detain, hold back", "flags": ["false_friend:subtract", "verb:possession"]}]}
+{"key": ["compagna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "companion, comrade", "flags": []}, {"gloss_en": "company", "flags": ["archaic"]}]}
+{"key": ["vigilia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "vigil, wakefulness", "flags": []}]}
+{"key": ["Verrucchio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Verrucchio", "flags": []}]}
+{"key": ["Montagna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Montagna", "flags": []}]}
+{"key": ["succhio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sucking", "flags": ["archaic"]}]}
+{"key": ["capestro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "halter, cord", "flags": ["latinism"]}]}
+{"key": ["finora", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "henceforth, from now on", "flags": ["archaic", "false_friend:until now"]}]}
+{"key": ["meschino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "menial, servant", "flags": ["archaic", "false_friend:wretched"]}]}
+{"key": ["scommettere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to sow discord", "flags": ["archaic", "false_friend:bet", "verb:conflict"]}]}
+{"key": ["trullare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to belch", "flags": ["archaic", "verb:body"]}]}
+{"key": ["scandalo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "scandal, offence", "flags": ["latinism"]}]}
+{"key": ["Marcabò", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Marcabò", "flags": []}]}
+{"key": ["parlamento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "parley, conference", "flags": ["archaic", "false_friend:parliament"]}]}
+{"key": ["soffolcere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to sink, submerge", "flags": ["archaic", "verb:motion"]}, {"gloss_en": "to be crammed, heaped up", "flags": ["archaic", "verb:position"]}]}
+{"key": ["cava", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cave, cavern", "flags": []}]}
+{"key": ["impedito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hindered, entangled", "flags": []}]}
+{"key": ["ragazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stable boy", "flags": []}]}
+{"key": ["Carlino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Carlino", "flags": []}]}
+{"key": ["Bocca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Bocca degli Abati", "flags": []}]}
+{"key": ["gorgiera", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "throat", "flags": ["archaic"]}]}
+{"key": ["cappello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hat", "flags": []}]}
+{"key": ["sovrano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "upper one", "flags": ["false_friend:sovereign"]}, {"gloss_en": "sovereign", "flags": []}]}
+{"key": ["Menalippo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Menalippus", "flags": []}]}
+{"key": ["convegno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "condition", "flags": ["false_friend:conference"]}]}
+{"key": ["studioso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "keen, eager", "flags": ["archaic", "false_friend:studious"]}]}
+{"key": ["dimane", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "morning, dawn", "flags": ["archaic", "false_friend:tomorrow"]}]}
+{"key": ["Uguiccione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Uguiccione della Faggiola", "flags": []}]}
+{"key": ["Brigata", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Brigata", "flags": []}]}
+{"key": ["riversato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "overturned, inverted", "flags": ["false_friend:poured out"]}]}
+{"key": ["coppo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eye socket, hollow", "flags": ["false_friend:cup"]}]}
+{"key": ["stallo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "station, place", "flags": ["false_friend:stall"]}]}
+{"key": ["disbrigare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to extricate, to free", "flags": ["verb:social"]}]}
+{"key": ["vernare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to winter", "flags": ["verb:position"]}, {"gloss_en": "to bloom", "flags": ["verb:change"]}]}
+{"key": ["unquanche", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "never, not ever", "flags": ["archaic"]}]}
+{"key": ["velluto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shaggy, hairy", "flags": ["false_friend:velvety"]}]}
+{"key": ["camminata", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hall, passage", "flags": ["false_friend:walk"]}]}
+{"key": ["disagio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lack, want", "flags": ["false_friend:discomfort"]}]}
+{"key": ["secca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dry land", "flags": ["false_friend:drought"]}]}
+{"key": ["pica", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "magpie", "flags": []}]}
+{"key": ["sorpreso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "obscured, covered", "flags": ["false_friend:surprised"]}]}
+{"key": ["snelletto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "swift, nimble", "flags": ["false_friend:slim"]}]}
+{"key": ["oltraggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wrong, offense", "flags": []}, {"gloss_en": "outrage, violence", "flags": []}]}
+{"key": ["onestà", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "honor, decorum", "flags": ["archaic", "false_friend:honesty"]}]}
+{"key": ["intento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "purpose, attention", "flags": []}]}
+{"key": ["disdire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to deny, to disclaim", "flags": ["verb:speech"]}]}
+{"key": ["Costanza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Empress Constance", "flags": []}]}
+{"key": ["mora", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cairn, heap of stones", "flags": ["false_friend:delay"]}]}
+{"key": ["contumacia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "disobedience, contumacy", "flags": ["latinism"]}]}
+{"key": ["calla", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "narrow passage", "flags": ["archaic", "latinism", "false_friend:lily"]}]}
+{"key": ["condotto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "guide, leader", "flags": ["archaic", "latinism"]}]}
+{"key": ["stupido", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "astonished, dazed", "flags": ["archaic", "false_friend:stupid"]}]}
+{"key": ["Aquilone", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "north wind", "flags": ["poetic", "false_friend:kite"]}]}
+{"key": ["settentrione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "north", "flags": ["poetic"]}, {"gloss_en": "the Big Dipper", "flags": ["archaic"]}]}
+{"key": ["avacciare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to hasten, to shorten", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["tocco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "touch, contact", "flags": ["archaic"]}]}
+{"key": ["messaggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "messenger, envoy", "flags": ["archaic", "false_friend:message"]}]}
+{"key": ["Mira", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Mira (a place)", "flags": []}]}
+{"key": ["Orïaco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Oriaco (a place)", "flags": []}]}
+{"key": ["Montefeltro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Montefeltro (a family)", "flags": []}]}
+{"key": ["Bonconte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Bonconte (a man)", "flags": []}]}
+{"key": ["Giovanna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Giovanna (a woman)", "flags": []}]}
+{"key": ["traviare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lead astray, to divert", "flags": ["verb:guidance"]}]}
+{"key": ["Campaldino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Campaldino (a battle)", "flags": []}]}
+{"key": ["Archiano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the Arno", "flags": ["poetic"]}]}
+{"key": ["Pia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Pia (a woman)", "flags": []}]}
+{"key": ["Ghin", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Ghin (a man)", "flags": []}]}
+{"key": ["Tacco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Tacco (a surname)", "flags": []}]}
+{"key": ["Federico", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Federico (a man)", "flags": []}]}
+{"key": ["Novello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Novello (a surname)", "flags": []}]}
+{"key": ["Marzucco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Marzucco (a man)", "flags": []}]}
+{"key": ["predella", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bridle, reins", "flags": ["archaic", "latinism", "false_friend:platform"]}]}
+{"key": ["gentile", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "nobles, noblemen", "flags": ["archaic"]}, {"gloss_en": "gentiles", "flags": []}]}
+{"key": ["incarico", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "burden, load", "flags": ["archaic", "false_friend:task"]}]}
+{"key": ["intrigare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to entangle, to hamper", "flags": ["poetic", "false_friend:intrigue", "verb:contact"]}]}
+{"key": ["cocco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crimson dye", "flags": ["archaic", "latinism", "false_friend:cocoon"]}]}
+{"key": ["uscita", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "issue, offspring", "flags": ["archaic", "false_friend:exit"]}]}
+{"key": ["accampare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to blazon, to display", "flags": ["false_friend:to camp", "verb:perception"]}]}
+{"key": ["striscia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "serpent, snake", "flags": ["archaic", "false_friend:strip"]}]}
+{"key": ["rivolare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to fly back", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["sfregiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to belittle, to dishonour", "flags": ["archaic", "false_friend:rub", "verb:social"]}]}
+{"key": ["pulito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "clean, polished", "flags": []}]}
+{"key": ["spigolo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pivot, pin", "flags": ["archaic", "false_friend:corner"]}]}
+{"key": ["reggia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "gate, portal", "flags": ["archaic", "false_friend:palace"]}]}
+{"key": ["Tarpëa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Tarpeia, traitor of Rome", "flags": []}]}
+{"key": ["soglio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "threshold", "flags": ["archaic", "false_friend:throne"]}]}
+{"key": ["scemo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "diminution, defect", "flags": ["archaic", "false_friend:fool"]}]}
+{"key": ["trescare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to dance, to hop", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["martire", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "torment, suffering", "flags": ["archaic", "latinism", "false_friend:martyr"]}]}
+{"key": ["leggiadro", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "noble, graceful", "flags": []}]}
+{"key": ["artificio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "craftsmanship, skill", "flags": ["archaic", "latinism", "false_friend:trick"]}]}
+{"key": ["telo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bolt, dart", "flags": ["archaic", "false_friend:cloth"]}]}
+{"key": ["Timbreo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Apollo", "flags": []}]}
+{"key": ["pennello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "brush, paintbrush", "flags": []}, {"gloss_en": "pennant, flag", "flags": ["archaic", "false_friend:brush"]}]}
+{"key": ["soggiogare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to subdue, to dominate", "flags": ["verb:conflict"]}]}
+{"key": ["Rubaconte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "village of Rubaconte", "flags": []}]}
+{"key": ["fornire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to provide, to furnish", "flags": ["verb:possession"]}]}
+{"key": ["migliaio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "thousand", "flags": []}, {"gloss_en": "mile", "flags": ["archaic", "false_friend:thousand"]}]}
+{"key": ["altamente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "loudly, aloud", "flags": ["archaic", "false_friend:highly"]}]}
+{"key": ["Diana", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ship named Diana", "flags": []}, {"gloss_en": "goddess of the hunt", "flags": []}]}
+{"key": ["galla", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "acorn", "flags": ["archaic", "false_friend:gall"]}]}
+{"key": ["occupare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to trap, to catch", "flags": ["archaic", "false_friend:occupy", "verb:contact"]}, {"gloss_en": "to occupy, to fill", "flags": ["verb:possession"]}]}
+{"key": ["dedurre", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to condescend, to deign", "flags": ["archaic", "false_friend:deduce", "verb:motion"]}, {"gloss_en": "to reason, to infer", "flags": ["verb:cognition"]}, {"gloss_en": "to lead, to draw out", "flags": ["archaic", "false_friend:deduce", "verb:guidance"]}]}
+{"key": ["livore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lividity, paleness", "flags": ["archaic", "false_friend:envy"]}, {"gloss_en": "envy, spite", "flags": []}]}
+{"key": ["gita", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "departure, going away", "flags": ["archaic", "false_friend:trip"]}]}
+{"key": ["pagano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pagan, heathen", "flags": []}]}
+{"key": ["destro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "right, right side", "flags": ["archaic"]}]}
+{"key": ["meta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "limit, boundary", "flags": ["archaic", "false_friend:goal"]}, {"gloss_en": "starting point", "flags": ["archaic", "false_friend:goal"]}]}
+{"key": ["religione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "religious rule, monastic order", "flags": ["archaic", "latinism"]}]}
+{"key": ["convento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "monastic community, religious order", "flags": []}, {"gloss_en": "gathering, assembly", "flags": ["archaic"]}]}
+{"key": ["prode", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "profitable, useful", "flags": ["archaic", "false_friend:brave"]}]}
+{"key": ["dramma", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "drachm", "flags": ["archaic", "false_friend:drama"]}]}
+{"key": ["rimbeccare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to repel", "flags": ["archaic", "verb:conflict"]}]}
+{"key": ["tastare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to touch", "flags": ["archaic", "false_friend:taste", "verb:contact"]}]}
+{"key": ["stenebrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to darken, to obscure", "flags": ["archaic", "verb:light"]}]}
+{"key": ["vico", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ward, district", "flags": ["archaic", "false_friend:alley"]}]}
+{"key": ["Antifonte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Antiphon", "flags": []}]}
+{"key": ["Deifila", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Deiphyle", "flags": []}]}
+{"key": ["liquore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "liquid, juice", "flags": ["archaic", "latinism", "false_friend:liqueur"]}]}
+{"key": ["figliuola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "child, daughter", "flags": []}]}
+{"key": ["occhiaia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "eye socket", "flags": []}]}
+{"key": ["sprazzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "spray", "flags": []}]}
+{"key": ["dirotto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "copious, abundant", "flags": ["archaic"]}]}
+{"key": ["barbaro", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "North African", "flags": ["archaic", "false_friend:uncivilized"]}]}
+{"key": ["Piccarda", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Piccarda", "flags": []}]}
+{"key": ["rocco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "rook (chess piece)", "flags": []}]}
+{"key": ["dittatore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "one who dictates", "flags": ["archaic", "false_friend:authoritarian ruler"]}]}
+{"key": ["affollare", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "panting, heaving", "flags": ["archaic"]}]}
+{"key": ["intoppo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "encounter, collision", "flags": ["archaic"]}, {"gloss_en": "obstacle, hindrance", "flags": []}]}
+{"key": ["marescalco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "marshal", "flags": ["gallicism"]}]}
+{"key": ["laci", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "around, to the other side", "flags": ["archaic"]}]}
+{"key": ["ricreduto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "disillusioned", "flags": ["archaic"]}]}
+{"key": ["poltro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "coward", "flags": []}]}
+{"key": ["maggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "May", "flags": []}, {"gloss_en": "the greater", "flags": ["archaic", "false_friend:May"]}]}
+{"key": ["storpio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hindered, impeded (figurative)", "flags": ["archaic", "false_friend:crippled"]}]}
+{"key": ["attentare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to dare, to venture", "flags": ["archaic", "false_friend:attack", "verb:modal"]}]}
+{"key": ["vizzo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "easy, light", "flags": ["archaic"]}]}
+{"key": ["informativo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "formative, form-giving", "flags": ["archaic", "latinism", "false_friend:informative"]}]}
+{"key": ["rifratto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "reflected", "flags": []}]}
+{"key": ["prode", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "profit, advantage", "flags": ["archaic", "false_friend:valiant"]}]}
+{"key": ["disfamare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to disgust, to disappoint", "flags": ["archaic", "false_friend:defaming", "verb:emotion"]}]}
+{"key": ["larva", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mask, disguise", "flags": ["archaic", "false_friend:insect larva"]}]}
+{"key": ["disanimato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lifeless, senseless", "flags": ["archaic"]}]}
+{"key": ["Marco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Mark", "flags": []}]}
+{"key": ["spia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "scout, spy", "flags": []}]}
+{"key": ["condotta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "leadership, management", "flags": ["archaic", "false_friend:conduct"]}]}
+{"key": ["reggimento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "government, rule", "flags": ["archaic", "false_friend:regiment"]}]}
+{"key": ["soprannome", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "surname, nickname", "flags": []}]}
+{"key": ["tuba", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "trumpet, trumpet blast", "flags": ["latinism"]}, {"gloss_en": "(figurative) voice, song", "flags": ["poetic"]}]}
+{"key": ["informare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to give form to, to shape", "flags": ["latinism", "false_friend:informing", "verb:creation"]}, {"gloss_en": "to fill, to endow", "flags": ["latinism", "false_friend:informing", "verb:possession"]}]}
+{"key": ["ricettare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to receive", "flags": ["archaic", "latinism", "false_friend:prescribing", "verb:possession"]}]}
+{"key": ["raffrontare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to meet face to face", "flags": ["archaic", "false_friend:comparing", "verb:contact"]}]}
+{"key": ["quiritta", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "quickly, swiftly", "flags": ["archaic", "poetic"]}]}
+{"key": ["fattura", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "creature, handiwork", "flags": ["archaic", "latinism", "false_friend:invoice"]}]}
+{"key": ["decidere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to cut off, to sever", "flags": ["archaic", "false_friend:deciding", "verb:change"]}]}
+{"key": ["avverare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to assert, to affirm", "flags": ["archaic", "verb:speech"]}, {"gloss_en": "to prove, to confirm", "flags": ["archaic", "verb:cognition"]}]}
+{"key": ["tuttora", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "all the time, continually", "flags": ["archaic", "false_friend:as yet"]}]}
+{"key": ["falcare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to hasten, to quicken", "flags": ["archaic", "false_friend:mowing", "verb:motion"]}]}
+{"key": ["intepidire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to warm, to make tepid", "flags": ["poetic", "verb:change"]}]}
+{"key": ["marca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "border, boundary", "flags": ["archaic", "false_friend:mark"]}]}
+{"key": ["adimare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to flow, to run", "flags": ["archaic", "verb:motion"]}, {"gloss_en": "to turn, to direct", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["stanza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stay, sojourn", "flags": ["archaic", "false_friend:room"]}]}
+{"key": ["renduto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "given over, surrendered", "flags": ["archaic"]}]}
+{"key": ["fiordaliso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fleur-de-lis", "flags": ["gallicism", "poetic"]}]}
+{"key": ["ultimamente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lastly, finally", "flags": []}]}
+{"key": ["brigare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to strive, to struggle", "flags": ["archaic", "false_friend:fussing", "verb:conflict"]}]}
+{"key": ["travagliare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to torment, to distress", "flags": ["verb:conflict"]}, {"gloss_en": "to transform, to change", "flags": ["archaic", "false_friend:tormenting", "verb:change"]}]}
+{"key": ["compilare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to wind onto a distaff", "flags": ["archaic", "latinism", "false_friend:compiling", "verb:position"]}]}
+{"key": ["vagina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sheath", "flags": ["archaic", "latinism", "false_friend:anatomical term"]}]}
+{"key": ["peneio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Peneian", "flags": []}]}
+{"key": ["commosso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stirred, agitated", "flags": []}]}
+{"key": ["sale", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "the sea", "flags": ["archaic", "poetic"]}, {"gloss_en": "salt", "flags": []}]}
+{"key": ["noce", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crossbow nut", "flags": ["archaic", "false_friend:walnut"]}]}
+{"key": ["refratto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "refracted", "flags": []}]}
+{"key": ["istanza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "plea, request", "flags": []}]}
+{"key": ["deliberare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to free, to disentangle", "flags": ["verb:change", "archaic", "false_friend:deliberate"]}]}
+{"key": ["distratto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "separated, divided", "flags": ["false_friend:distracted"]}]}
+{"key": ["riprovare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to refute, to disprove", "flags": ["verb:cognition"]}]}
+{"key": ["postilla", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "reflection, faint image", "flags": ["archaic", "false_friend:marginal note"]}]}
+{"key": ["rilegato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bound back, confined", "flags": ["archaic", "false_friend:relegated"]}]}
+{"key": ["festino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "haste, speed", "flags": ["archaic", "false_friend:party"]}]}
+{"key": ["sensato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "perceived by the senses", "flags": ["archaic", "false_friend:wise"]}]}
+{"key": ["spremere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to express, to state", "flags": ["verb:speech", "false_friend:squeeze"]}]}
+{"key": ["letigio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lawsuit, litigation", "flags": []}]}
+{"key": ["preciso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "exact, precise", "flags": []}]}
+{"key": ["sorpresa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "assumption, supposition", "flags": ["archaic", "false_friend:surprise"]}]}
+{"key": ["lascivo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "frisky, playful", "flags": ["archaic", "false_friend:lustful"]}]}
+{"key": ["baiulo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bailiff, marshal", "flags": ["archaic"]}]}
+{"key": ["ricoverare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to recover, to regain", "flags": ["verb:possession", "archaic", "false_friend:shelter"]}]}
+{"key": ["complessione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "mixture, compound", "flags": []}]}
+{"key": ["potenziato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "endowed with power", "flags": []}]}
+{"key": ["scandere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to climb", "flags": ["verb:motion"]}]}
+{"key": ["provveduto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "provided for, foreseen", "flags": []}]}
+{"key": ["manco", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "even less, still less", "flags": []}]}
+{"key": ["certificato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "assured, made certain", "flags": ["archaic", "false_friend:certified"]}]}
+{"key": ["luculento", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shining, bright", "flags": []}]}
+{"key": ["malta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Malta", "flags": []}]}
+{"key": ["inluiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to sink into", "flags": ["verb:motion", "archaic"]}]}
+{"key": ["imprendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to set about, to undertake", "flags": ["verb:aspect"]}, {"gloss_en": "to reflect, to shine back", "flags": ["archaic", "verb:light"]}]}
+{"key": ["virtualmente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "potentially, in potential", "flags": ["latinism", "false_friend:virtually"]}]}
+{"key": ["tortura", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "turning", "flags": ["archaic", "false_friend:torment"]}]}
+{"key": ["sequestrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to keep away, to ward off", "flags": ["archaic", "false_friend:to confiscate", "verb:guidance"]}]}
+{"key": ["ermafrodito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hermaphroditic", "flags": ["latinism"]}]}
+{"key": ["insorgere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to rise", "flags": ["archaic", "false_friend:to rebel", "verb:motion"]}]}
+{"key": ["romanzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "romance", "flags": ["archaic", "gallicism", "false_friend:novel"]}]}
+{"key": ["studiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to hasten, to make haste", "flags": ["archaic", "verb:motion"]}, {"gloss_en": "to study, to apply oneself", "flags": ["verb:cognition"]}]}
+{"key": ["dispensa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dominion, control", "flags": ["archaic", "latinism"]}, {"gloss_en": "digestion", "flags": ["archaic", "latinism"]}]}
+{"key": ["legna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "trees, wood", "flags": ["archaic", "false_friend:firewood"]}]}
+{"key": ["discorso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "discourse, speech", "flags": []}]}
+{"key": ["abituato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "arrayed, dressed", "flags": ["archaic", "false_friend:accustomed"]}]}
+{"key": ["novissimo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "last, final", "flags": ["false_friend:most recent"]}]}
+{"key": ["schiavo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Slavic", "flags": ["archaic", "false_friend:enslaved"]}]}
+{"key": ["stemperare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to upset, to discompose", "flags": ["archaic", "false_friend:to temper", "verb:emotion"]}]}
+{"key": ["revocare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to call back, to summon back", "flags": ["verb:speech"]}, {"gloss_en": "to recall, to bring back to mind", "flags": ["verb:cognition"]}]}
+{"key": ["avanzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "advantage, benefit", "flags": ["archaic", "false_friend:surplus"]}]}
+{"key": ["riconoscenza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "remorse, repentance", "flags": ["archaic", "false_friend:gratitude"]}]}
+{"key": ["idolo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "image, likeness", "flags": ["poetic", "false_friend:idol"]}]}
+{"key": ["orbita", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "orbit, path", "flags": []}]}
+{"key": ["coma", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crown of foliage", "flags": ["poetic", "false_friend:unconsciousness"]}]}
+{"key": ["fingere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to depict, to portray", "flags": ["archaic", "false_friend:to feign", "verb:creation"]}]}
+{"key": ["Madonna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "my lady, lady", "flags": []}]}
+{"key": ["biada", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "grain, corn", "flags": ["archaic"]}]}
+{"key": ["travolto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "turned aside, transposed", "flags": ["archaic", "false_friend:overturned"]}]}
+{"key": ["impetrato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "petrified, stony", "flags": ["archaic", "false_friend:obtained"]}]}
+{"key": ["discordare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to be distant, to stand apart", "flags": ["archaic", "false_friend:to disagree", "verb:position"]}]}
+{"key": ["honne", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "I have", "flags": ["archaic"]}]}
+{"key": ["rude", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "rough, unrefined", "flags": ["false_friend:impolite"]}]}
+{"key": ["constare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to solidify, to become firm", "flags": ["archaic", "latinism", "false_friend:being evident", "verb:change"]}]}
+{"key": ["cerca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "search, quest", "flags": ["archaic"]}]}
+{"key": ["Sinigaglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Senigallia (town)", "flags": []}]}
+{"key": ["Ravignani", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Ravignani family", "flags": []}]}
+{"key": ["Bellincione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Bellincione (Florentine name)", "flags": []}]}
+{"key": ["Pressa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Pressa family", "flags": []}]}
+{"key": ["Galigaio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Galigaio (Florentine noble)", "flags": []}]}
+{"key": ["Gualterotto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Gualterotti family", "flags": []}]}
+{"key": ["Importuno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Importuni family", "flags": []}]}
+{"key": ["Ema", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Ema (river)", "flags": []}]}
+{"key": ["Climenè", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Clymene (mythological figure)", "flags": []}]}
+{"key": ["agrume", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "citrus fruit", "flags": []}]}
+{"key": ["temprato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "moderate, tempered", "flags": []}]}
+{"key": ["gioviale", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "of Jupiter", "flags": ["false_friend:cheerful"]}]}
+{"key": ["congratulare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to rejoice together", "flags": ["archaic", "false_friend:congratulating", "verb:emotion"]}]}
+{"key": ["augurare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to take omens", "flags": ["archaic", "verb:social"]}]}
+{"key": ["rubinetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "small ruby", "flags": ["archaic", "false_friend:faucet"]}]}
+{"key": ["rifrangere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to refract", "flags": ["verb:light"]}]}
+{"key": ["plaudere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to clap", "flags": ["archaic", "verb:contact"]}]}
+{"key": ["internare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to be contained within, to be enclosed", "flags": ["archaic", "false_friend:detaining", "verb:position"]}]}
+{"key": ["cotenna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wild boar", "flags": ["archaic"]}]}
+{"key": ["bozza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cuckold", "flags": ["archaic", "false_friend:draft"]}]}
+{"key": ["lapillo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "precious stone", "flags": ["latinism"]}]}
+{"key": ["cetra", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lyre", "flags": ["latinism"]}]}
+{"key": ["suscitare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to awaken, to raise", "flags": ["verb:motion"]}]}
+{"key": ["millesimo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "a thousand years", "flags": ["archaic", "false_friend:thousandth"]}]}
+{"key": ["sorteggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to allot by lot, to assign by lot", "flags": ["verb:possession"]}]}
+{"key": ["abbellire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to make beautiful", "flags": ["verb:creation"]}, {"gloss_en": "to please", "flags": ["false_friend:beautifying", "verb:emotion"]}]}
+{"key": ["margherita", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "pearl", "flags": ["archaic", "false_friend:daisy"]}]}
+{"key": ["circa", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "around", "flags": []}]}
+{"key": ["aiuola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "threshing floor", "flags": ["archaic", "false_friend:flower bed"]}]}
+{"key": ["pareggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "match, comparison", "flags": ["false_friend:draw"]}]}
+{"key": ["albergo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lodging, dwelling", "flags": ["false_friend:hotel"]}]}
+{"key": ["bobolca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ploughed fields", "flags": ["archaic"]}]}
+{"key": ["carezza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "brightness, radiance", "flags": ["false_friend:caress"]}]}
+{"key": ["professione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "declaration, discourse", "flags": ["false_friend:occupation"]}]}
+{"key": ["intenza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "meaning, intention", "flags": ["archaic"]}]}
+{"key": ["basilica", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "royal court, palace", "flags": ["false_friend:church"]}]}
+{"key": ["novizia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "novice", "flags": []}]}
+{"key": ["aborrire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to hate, to loathe", "flags": ["archaic", "verb:emotion"]}]}
+{"key": ["quisquilia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dross, impurity", "flags": []}]}
+{"key": ["stupendo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "amazed, astounded", "flags": ["false_friend:wonderful"]}]}
+{"key": ["invoglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "desire, inclination", "flags": []}]}
+{"key": ["vice", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "function, office", "flags": ["false_friend:sin"]}, {"gloss_en": "occasion, turn", "flags": ["archaic", "false_friend:sin"]}]}
+{"key": ["puzza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "stench, foul smell", "flags": []}]}
+{"key": ["assolto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "freed, released", "flags": []}, {"gloss_en": "heard, listened to", "flags": []}]}
+{"key": ["clima", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "climatic zone", "flags": ["false_friend:weather"]}]}
+{"key": ["bozzacchione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "deformed fruit", "flags": []}]}
+{"key": ["svernare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to pass through the winter", "flags": ["archaic", "verb:motion"]}, {"gloss_en": "to sing, to cry out", "flags": ["archaic", "verb:sound"]}]}
+{"key": ["classe", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fleet", "flags": ["false_friend:class"]}]}
+{"key": ["locato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "placed, situated", "flags": ["archaic", "false_friend:rented"]}]}
+{"key": ["conseguenza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "correspondence, congruence", "flags": ["false_friend:result"]}]}
+{"key": ["scacco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "chessboard", "flags": ["false_friend:checkmate"]}]}
+{"key": ["inlibrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to balance, to poise", "flags": ["verb:position"]}]}
+{"key": ["dilibrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to unbalance, to upset the equilibrium", "flags": ["verb:change"]}]}
+{"key": ["discorrere", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "outflow, course", "flags": ["false_friend:discourse"]}]}
+{"key": ["Lapi", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "florentine preachers", "flags": []}]}
+{"key": ["Bindi", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "florentine preachers", "flags": []}]}
+{"key": ["comico", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "comic poet", "flags": ["false_friend:funny"]}]}
+{"key": ["arduo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "difficult, laborious", "flags": []}, {"gloss_en": "lofty, mighty", "flags": ["archaic", "false_friend:difficult"]}]}
+{"key": ["discettare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to shatter, to scatter", "flags": ["archaic", "verb:change"]}]}
+{"key": ["intuare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to penetrate (oneself), to understand oneself", "flags": ["archaic", "verb:cognition"]}]}
+{"key": ["deludere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to deceive, to disappoint", "flags": ["verb:conflict"]}]}
+{"key": ["zona", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "girdle, belt", "flags": ["poetic"]}]}
+{"key": ["impennare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to take wing, to fly", "flags": ["verb:motion"]}]}
+{"key": ["tranare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to draw, to pull", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["bara", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bier", "flags": ["archaic", "false_friend:stretcher"]}]}
+{"key": ["salto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "glade, pasture", "flags": ["latinism", "false_friend:jump"]}, {"gloss_en": "leap, jump", "flags": []}]}
+{"key": ["audienza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "listening, hearing", "flags": []}]}
+{"key": ["tripudio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "dance, whirling", "flags": ["archaic"]}]}
+{"key": ["blando", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "gentle, blandishing", "flags": []}, {"gloss_en": "soft, tender", "flags": []}]}
+{"key": ["sospettoso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "suspicious, distrustful", "flags": []}]}
+{"key": ["Calaroga", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Calahorra (Spanish city)", "flags": []}]}
+{"key": ["circuire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to go around, to encircle", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["sedia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "seat, chair", "flags": []}]}
+{"key": ["Agostino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Saint Augustine", "flags": []}]}
+{"key": ["libello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "booklet, pamphlet", "flags": ["false_friend:libel"]}]}
+{"key": ["inveggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to envy, to begrudge", "flags": ["archaic", "verb:emotion"]}]}
+{"key": ["felicitare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to rejoice, to congratulate oneself", "flags": ["verb:emotion"]}]}
+{"key": ["ducere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lead, to guide", "flags": ["archaic", "verb:guidance"]}]}
+{"key": ["dedutto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "moulded, fashioned", "flags": ["archaic", "false_friend:deduced"]}, {"gloss_en": "deduced, inferred", "flags": []}]}
+{"key": ["impari", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "matchless, unequalled, peerless", "flags": ["false_friend:odd"]}]}
+{"key": ["litare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to make a libation, to pray", "flags": ["archaic", "verb:social"]}]}
+{"key": ["minuzia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "tiny particles, motes", "flags": []}]}
+{"key": ["dischiuso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "excluded, shut out", "flags": ["archaic", "false_friend:open"]}]}
+{"key": ["discorrere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to dart, to run, to course", "flags": ["poetic", "verb:motion"]}]}
+{"key": ["recluso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "opened, unlocked", "flags": ["archaic", "false_friend:closed"]}]}
+{"key": ["gonna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "garment, robe, tunic", "flags": ["archaic", "false_friend:skirt"]}]}
+{"key": ["Eliseo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Elisha", "flags": []}]}
+{"key": ["sesto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "sixth part, sixth", "flags": []}, {"gloss_en": "sixth day", "flags": []}]}
+{"key": ["barattare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to barter, to haggle", "flags": ["verb:possession"]}]}
+{"key": ["fantino", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "child", "flags": ["archaic", "false_friend:jockey"]}]}
+{"key": ["mobile", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "celestial sphere", "flags": ["archaic", "latinism", "false_friend:movable"]}]}
+{"key": ["agosto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "august, venerable", "flags": ["archaic", "latinism", "false_friend:August"]}]}
+{"key": ["frequente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "crowded", "flags": ["poetic", "false_friend:frequent"]}]}
+{"key": ["libito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "willing", "flags": ["archaic", "latinism"]}]}
+{"key": ["vigere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to be strong", "flags": ["poetic", "verb:being"]}]}
+{"key": ["acconciare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to fit", "flags": ["verb:change"]}]}
+{"key": ["calere", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "warmth", "flags": []}]}
+{"key": ["discrezione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "division", "flags": ["archaic", "false_friend:discretion"]}]}
+{"key": ["locare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to place", "flags": ["poetic", "false_friend:rent", "verb:position"]}]}
+{"key": ["cantilena", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "song", "flags": ["poetic", "latinism"]}]}
+{"key": ["salma", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "burden", "flags": ["archaic", "false_friend:corpse"]}]}
+{"key": ["aggiustare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to sit beside", "flags": ["archaic", "false_friend:repair", "verb:position"]}]}
+{"key": ["lacuna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "abyss", "flags": ["archaic", "latinism", "false_friend:gap"]}]}
+{"key": ["oratore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "supplicant", "flags": ["archaic", "false_friend:orator"]}]}
+{"key": ["letargo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "lethargy", "flags": ["latinism"]}]}
+{"key": ["circulazione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "circling", "flags": ["archaic", "false_friend:circulation"]}]}
+{"key": ["circospetto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "examined", "flags": ["archaic", "false_friend:circumspect"]}]}

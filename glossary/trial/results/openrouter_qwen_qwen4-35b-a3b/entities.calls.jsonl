@@ -1,0 +1,1 @@
+{"model": "openrouter:qwen/qwen4-35b-a3b", "attempt": 1, "asked": 10, "input_tokens": 4080, "output_tokens": 11867, "reasoning_tokens": 11258, "cached_tokens": 0, "total_tokens": 15947, "seconds": 74.0, "rejected": []}

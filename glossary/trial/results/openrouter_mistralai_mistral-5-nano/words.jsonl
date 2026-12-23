@@ -1,0 +1,100 @@
+{"key": ["selvaggio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "wild, savage", "flags": []}]}
+{"key": ["altezza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "height, altitude", "flags": []}, {"gloss_en": "height, loftiness (figurative)", "flags": []}]}
+{"key": ["certo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "certain, sure, true", "flags": []}, {"gloss_en": "fixed, definite", "flags": []}]}
+{"key": ["nascere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to be born", "flags": ["verb:body"]}, {"gloss_en": "to arise, originate", "flags": ["verb:being"]}]}
+{"key": ["cercare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to seek, search", "flags": ["verb:cognition"]}]}
+{"key": ["seguire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to follow", "flags": ["verb:guidance"]}, {"gloss_en": "to ensue, result", "flags": ["verb:being"]}]}
+{"key": ["padre", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "father", "flags": []}, {"gloss_en": "God", "flags": []}]}
+{"key": ["concedere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to grant, give", "flags": ["verb:possession"]}, {"gloss_en": "to permit, allow", "flags": ["verb:aspect"]}]}
+{"key": ["onesto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "honourable, noble", "flags": ["false_friend:honest"]}, {"gloss_en": "proper, fitting", "flags": []}, {"gloss_en": "modest, chaste", "flags": ["false_friend:honest"]}]}
+{"key": ["restare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to stay, remain", "flags": ["verb:position"]}, {"gloss_en": "to cease, stop", "flags": ["verb:aspect", "archaic"]}]}
+{"key": ["diverso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "different, various", "flags": []}]}
+{"key": ["oltre", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "beyond, farther, onward", "flags": []}, {"gloss_en": "further, more", "flags": ["archaic"]}]}
+{"key": ["anche", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "also, too", "flags": []}]}
+{"key": ["finire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to end, finish", "flags": ["verb:aspect"]}]}
+{"key": ["grazia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "favour, grace", "flags": []}, {"gloss_en": "thanks", "flags": []}]}
+{"key": ["fatto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "fact, reality", "flags": []}, {"gloss_en": "deed, act", "flags": []}, {"gloss_en": "person, man", "flags": ["archaic"]}]}
+{"key": ["male", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "badly, ill", "flags": []}]}
+{"key": ["pure", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "only, merely", "flags": ["poetic"]}, {"gloss_en": "also, even", "flags": ["archaic"]}, {"gloss_en": "just, exactly", "flags": ["poetic"]}, {"gloss_en": "yet, however", "flags": ["archaic"]}]}
+{"key": ["rovina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "destruction, ruin", "flags": []}, {"gloss_en": "ruins, wreckage", "flags": []}]}
+{"key": ["radice", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "source, origin", "flags": []}, {"gloss_en": "root (of a plant)", "flags": []}]}
+{"key": ["pianta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "plant", "flags": []}, {"gloss_en": "foot, sole", "flags": []}, {"gloss_en": "offshoot, offspring", "flags": ["archaic"]}]}
+{"key": ["acceso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "kindled, burning", "flags": []}]}
+{"key": ["soverchio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "excess, surplus", "flags": ["archaic"]}]}
+{"key": ["dispetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "contempt, scorn", "flags": ["archaic", "false_friend:spite"]}, {"gloss_en": "insults, revilings", "flags": ["archaic"]}, {"gloss_en": "anger, resentment", "flags": []}]}
+{"key": ["rotto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "broken, ruined", "flags": []}]}
+{"key": ["procedere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to proceed, advance", "flags": ["verb:motion"]}, {"gloss_en": "to go ahead, lead", "flags": ["verb:guidance"]}, {"gloss_en": "to arise, originate", "flags": ["verb:being"]}]}
+{"key": ["balzo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "terrace, ledge", "flags": ["archaic", "false_friend:jump", "realm_term"]}, {"gloss_en": "steep bank, cliff", "flags": ["archaic", "false_friend:jump"]}]}
+{"key": ["tentare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to try, test", "flags": ["verb:cognition"]}, {"gloss_en": "to touch", "flags": ["archaic", "false_friend:to try", "verb:contact"]}]}
+{"key": ["sortire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to assign, allot, appoint", "flags": ["archaic", "false_friend:to go out", "verb:possession"]}]}
+{"key": ["quindi", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "there, from there, to there", "flags": ["archaic", "false_friend:therefore"]}, {"gloss_en": "therefore, accordingly", "flags": []}]}
+{"key": ["fante", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "child, infant", "flags": ["archaic", "false_friend:infantryman"]}, {"gloss_en": "foot soldier, infantryman", "flags": []}, {"gloss_en": "woman", "flags": ["archaic", "false_friend:infantryman"]}, {"gloss_en": "human being, person", "flags": ["archaic", "false_friend:infantryman"]}]}
+{"key": ["soverchiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to surpass, overcome", "flags": ["verb:conflict"]}, {"gloss_en": "to project, protrude", "flags": ["archaic", "false_friend:to surpass", "verb:position"]}]}
+{"key": ["consorte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "companion, associate, partner", "flags": ["archaic", "false_friend:spouse"]}]}
+{"key": ["temperare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to mix, blend", "flags": ["verb:change"]}, {"gloss_en": "to moderate, adjust", "flags": ["verb:change"]}]}
+{"key": ["credere", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "belief, faith", "flags": ["archaic"]}]}
+{"key": ["paradiso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Paradise", "flags": []}]}
+{"key": ["empireo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "empyrean", "flags": ["poetic"]}]}
+{"key": ["tosto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "quick, swift", "flags": ["poetic", "false_friend:soon"]}]}
+{"key": ["raccomandare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to commend, to entrust", "flags": ["verb:possession"]}]}
+{"key": ["tuttavia", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "meanwhile, all the while", "flags": ["archaic", "false_friend:however"]}, {"gloss_en": "nevertheless", "flags": []}]}
+{"key": ["satiro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "satirist", "flags": ["archaic", "false_friend:satyr"]}]}
+{"key": ["esaltare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lift up, to exalt", "flags": ["verb:motion"]}, {"gloss_en": "to exult, to rejoice", "flags": ["verb:emotion"]}]}
+{"key": ["ringhiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to growl", "flags": ["verb:sound"]}]}
+{"key": ["galeotto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "steersman, pilot", "flags": ["archaic", "false_friend:go-between"]}]}
+{"key": ["passare", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "going, passage", "flags": ["archaic"]}]}
+{"key": ["inchinare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to bow, to bend down", "flags": ["verb:position"]}]}
+{"key": ["avaccio", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "quickly, soon", "flags": ["archaic"]}]}
+{"key": ["nocchio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "knot", "flags": []}]}
+{"key": ["sorprendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to surprise, to catch", "flags": ["verb:possession"]}]}
+{"key": ["recente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "recent, new", "flags": []}]}
+{"key": ["corcare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to set (of the sun)", "flags": ["archaic", "verb:motion"]}, {"gloss_en": "to lie down", "flags": ["archaic", "verb:position"]}]}
+{"key": ["bassare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to lower", "flags": ["verb:position"]}]}
+{"key": ["brutto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ugly ones", "flags": []}]}
+{"key": ["veneziano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "Venetians", "flags": []}]}
+{"key": ["scampo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "escape", "flags": []}]}
+{"key": ["contro", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "opposite, against", "flags": ["archaic"]}]}
+{"key": ["crosciare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to shower down, to rain down", "flags": ["verb:motion"]}]}
+{"key": ["avvolgere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to wind, to wrap, to coil", "flags": ["verb:contact"]}]}
+{"key": ["armento", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "herd, flock", "flags": []}]}
+{"key": ["istra", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "now, straightaway", "flags": ["archaic"]}]}
+{"key": ["somiglianza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "likeness, resemblance", "flags": []}]}
+{"key": ["registrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to record, to register", "flags": ["verb:speech"]}]}
+{"key": ["fonda", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "estate, landed property", "flags": ["archaic"]}]}
+{"key": ["invetriato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "glassy, glazed", "flags": []}]}
+{"key": ["racchiudere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to shut up, to enclose", "flags": ["verb:change"]}]}
+{"key": ["vispistrello", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "bat", "flags": ["archaic"]}]}
+{"key": ["descritto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "described, written", "flags": ["archaic"]}]}
+{"key": ["timidetto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "timid, fearful", "flags": ["archaic"]}]}
+{"key": ["rivelare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to reveal, to disclose, to make known", "flags": ["verb:speech"]}]}
+{"key": ["sovraggiungere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to overtake, to come upon", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["caverna", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "cave, ruin", "flags": []}, {"gloss_en": "tomb, grave", "flags": ["archaic"]}]}
+{"key": ["semente", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "seed, sowing", "flags": []}, {"gloss_en": "origin, source (figurative)", "flags": []}]}
+{"key": ["debilemente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "weakly, feebly", "flags": ["archaic"]}]}
+{"key": ["decidere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to cut off, to sever", "flags": ["archaic", "false_friend:decide", "verb:change"]}]}
+{"key": ["tuttora", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "always, continually", "flags": ["archaic", "false_friend:still"]}]}
+{"key": ["pietosamente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "piteously, compassionately", "flags": []}]}
+{"key": ["promuovere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to promote, to advance", "flags": ["verb:motion"]}]}
+{"key": ["scalappiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to slip through, to escape", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["spendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to spend, to expend", "flags": ["verb:possession"]}]}
+{"key": ["toccato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "touched upon, mentioned", "flags": []}]}
+{"key": ["interdire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to forbid, to prohibit", "flags": ["verb:social"]}]}
+{"key": ["formato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "formed, shaped", "flags": []}]}
+{"key": ["virtualmente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "by virtue, potentially", "flags": ["archaic", "latinism", "false_friend:virtually"]}]}
+{"key": ["promessione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "promise, assurance", "flags": ["archaic"]}]}
+{"key": ["familiare", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "close companion, domestic attendant", "flags": ["archaic", "false_friend:relative"]}]}
+{"key": ["rosato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "rosy, pink", "flags": []}]}
+{"key": ["riservare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to reserve, to keep back", "flags": ["verb:possession"]}]}
+{"key": ["impetrato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "petrified, stone-like", "flags": ["archaic", "false_friend:obtained"]}]}
+{"key": ["condiscendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to accommodate, to adapt", "flags": ["verb:social"]}]}
+{"key": ["mirrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to embalm", "flags": ["archaic", "verb:contact"]}]}
+{"key": ["sabaoth", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hosts, armies", "flags": []}]}
+{"key": ["mola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "millstone", "flags": []}]}
+{"key": ["torrente", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "torrent, stream", "flags": []}]}
+{"key": ["force", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "shears, scissors", "flags": ["archaic"]}]}
+{"key": ["rubinetto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ruby, red gemstone", "flags": ["archaic", "false_friend:tap"]}]}
+{"key": ["inleiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to approach, to draw near", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["plenilunio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "full moon", "flags": ["latinism", "poetic"]}]}
+{"key": ["stimativa", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "power of discernment", "flags": ["archaic", "latinism"]}]}
+{"key": ["trasmutato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "transformed", "flags": []}]}
+{"key": ["festinato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "hurried", "flags": ["poetic"]}]}

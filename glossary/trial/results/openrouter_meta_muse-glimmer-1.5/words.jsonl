@@ -1,0 +1,100 @@
+{"key": ["selvaggio", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "wild, savage", "flags": []}]}
+{"key": ["altezza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "height, eminence", "flags": []}]}
+{"key": ["certo", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "certain, sure", "flags": []}, {"gloss_en": "definite, fixed, specific", "flags": []}]}
+{"key": ["nascere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to be born", "flags": ["verb:body"]}, {"gloss_en": "to arise, spring up", "flags": ["verb:being"]}]}
+{"key": ["cercare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to seek, search", "flags": ["verb:perception"]}]}
+{"key": ["seguire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to follow", "flags": ["verb:guidance"]}, {"gloss_en": "to happen, occur", "flags": ["verb:being"]}]}
+{"key": ["padre", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "father", "flags": []}]}
+{"key": ["concedere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to grant, allow", "flags": ["verb:possession"]}]}
+{"key": ["onesto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "honourable, decorous, modest", "flags": ["latinism"]}]}
+{"key": ["restare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to stay, remain", "flags": ["verb:position"]}]}
+{"key": ["diverso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "different, diverse", "flags": []}]}
+{"key": ["oltre", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "beyond, farther", "flags": []}, {"gloss_en": "more", "flags": []}]}
+{"key": ["anche", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "also, too", "flags": []}]}
+{"key": ["finire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to finish, end", "flags": ["verb:aspect"]}]}
+{"key": ["grazia", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "favour, grace", "flags": []}, {"gloss_en": "thanks", "flags": []}]}
+{"key": ["fatto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "fact, reality", "flags": []}, {"gloss_en": "deed, feat", "flags": []}, {"gloss_en": "made person", "flags": []}]}
+{"key": ["male", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "badly, ill", "flags": []}]}
+{"key": ["pure", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "only, merely", "flags": []}, {"gloss_en": "just, simply", "flags": []}]}
+{"key": ["rovina", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "ruin, destruction", "flags": []}]}
+{"key": ["radice", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "root", "flags": []}, {"gloss_en": "origin, source", "flags": []}]}
+{"key": ["pianta", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "plant, tree", "flags": []}, {"gloss_en": "foot, sole", "flags": ["archaic"]}, {"gloss_en": "planting", "flags": []}]}
+{"key": ["acceso", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "lit, burning", "flags": []}, {"gloss_en": "inflamed, ardent", "flags": []}]}
+{"key": ["soverchio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "excess, superfluity", "flags": []}]}
+{"key": ["dispetto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "contempt, scorn", "flags": []}, {"gloss_en": "anger, insult", "flags": []}]}
+{"key": ["rotto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "broken, shattered, cleft", "flags": []}]}
+{"key": ["procedere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to proceed, go forward", "flags": ["verb:motion"]}, {"gloss_en": "to arise from, come from", "flags": ["verb:being"]}]}
+{"key": ["balzo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "terrace, raised terrace, rampart", "flags": []}, {"gloss_en": "steep, cliff", "flags": []}]}
+{"key": ["tentare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to try, test, attempt", "flags": ["verb:cognition"]}, {"gloss_en": "to touch", "flags": ["verb:contact"]}, {"gloss_en": "to tempt", "flags": ["verb:emotion"]}]}
+{"key": ["sortire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to be allotted, assigned, destined", "flags": ["verb:possession"]}]}
+{"key": ["quindi", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "thence, from there", "flags": []}, {"gloss_en": "then, therefore", "flags": []}]}
+{"key": ["fante", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "child, infant, young person", "flags": []}, {"gloss_en": "footman, soldier", "flags": []}]}
+{"key": ["soverchiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to overcome, surmount, exceed", "flags": ["verb:conflict"]}]}
+{"key": ["consorte", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "fellow, companion, associate", "flags": []}]}
+{"key": ["temperare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to temper, moderate, tune", "flags": ["verb:change"]}]}
+{"key": ["credere", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "belief, faith", "flags": []}]}
+{"key": ["paradiso", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "Paradise, heaven", "flags": []}]}
+{"key": ["empireo", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "empyrean", "flags": ["latinism", "poetic"]}]}
+{"key": ["tosto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "quick, swift, prompt", "flags": []}]}
+{"key": ["raccomandare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to commend, entrust", "flags": ["verb:possession"]}]}
+{"key": ["tuttavia", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "meanwhile, continually", "flags": []}, {"gloss_en": "however, nevertheless", "flags": []}]}
+{"key": ["satiro", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "satirist", "flags": ["poetic"]}]}
+{"key": ["esaltare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to exalt, lift up", "flags": ["verb:motion"]}, {"gloss_en": "to exult, rejoice", "flags": ["verb:emotion"]}]}
+{"key": ["ringhiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to snarl, growl", "flags": ["verb:sound"]}]}
+{"key": ["galeotto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "pilot, steersman", "flags": []}]}
+{"key": ["passare", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "passage, going", "flags": []}]}
+{"key": ["inchinare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to bow, bend down", "flags": ["verb:motion"]}]}
+{"key": ["avaccio", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "soon, quickly", "flags": ["archaic"]}]}
+{"key": ["nocchio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "knot", "flags": []}]}
+{"key": ["sorprendere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to surprise, take by surprise", "flags": ["verb:emotion"]}, {"gloss_en": "to seize, take hold of", "flags": ["verb:contact"]}]}
+{"key": ["recente", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "recent, new", "flags": []}]}
+{"key": ["corcare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to set, of the sun", "flags": ["verb:motion"]}, {"gloss_en": "to lie down, couch", "flags": ["verb:position"]}]}
+{"key": ["bassare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to lower, bring down", "flags": ["verb:motion"]}]}
+{"key": ["brutto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "foul, ugly thing", "flags": []}]}
+{"key": ["veneziano", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "Venetian", "flags": []}]}
+{"key": ["scampo", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "escape", "flags": []}]}
+{"key": ["contro", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "against, opposite", "flags": ["archaic"]}]}
+{"key": ["crosciare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to shower down", "flags": ["archaic", "verb:motion"]}]}
+{"key": ["avvolgere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to wind, coil around", "flags": ["verb:contact"]}]}
+{"key": ["armento", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "herd, flock", "flags": []}]}
+{"key": ["istra", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "now", "flags": ["archaic"]}]}
+{"key": ["somiglianza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "likeness, resemblance", "flags": []}]}
+{"key": ["registrare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to record, register", "flags": ["verb:speech"]}]}
+{"key": ["fonda", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "estate, land", "flags": []}]}
+{"key": ["invetriato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "glassy", "flags": ["poetic"]}]}
+{"key": ["racchiudere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to shut up, enclose", "flags": ["verb:change"]}]}
+{"key": ["vispistrello", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "bat", "flags": []}]}
+{"key": ["descritto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "written, inscribed", "flags": ["latinism"]}]}
+{"key": ["timidetto", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "timid, fearful", "flags": []}]}
+{"key": ["rivelare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to reveal, to disclose", "flags": ["verb:speech"]}]}
+{"key": ["sovraggiungere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to surprise, to overtake", "flags": ["verb:motion"]}]}
+{"key": ["caverna", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "cave, hollow", "flags": []}, {"gloss_en": "tomb", "flags": []}]}
+{"key": ["semente", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "seed, germ", "flags": []}]}
+{"key": ["debilemente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "feebly, weakly", "flags": []}]}
+{"key": ["decidere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to cut off, to separate", "flags": ["verb:change"]}]}
+{"key": ["tuttora", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "always, continually", "flags": []}]}
+{"key": ["pietosamente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "piteously, with pity", "flags": []}]}
+{"key": ["promuovere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to promote, to advance", "flags": ["verb:social"]}]}
+{"key": ["scalappiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to break through, to escape", "flags": ["verb:motion"]}]}
+{"key": ["spendere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to spend", "flags": ["verb:possession"]}]}
+{"key": ["toccato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "mentioned, spoken of", "flags": []}]}
+{"key": ["interdire", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to forbid, to prohibit", "flags": ["verb:social"]}]}
+{"key": ["formato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "formed, shaped", "flags": []}]}
+{"key": ["virtualmente", "adverb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "by virtue, effectively", "flags": ["latinism"]}, {"gloss_en": "potentially", "flags": ["latinism"]}]}
+{"key": ["promessione", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "promise", "flags": ["latinism"]}]}
+{"key": ["familiare", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "familiar, attendant", "flags": []}]}
+{"key": ["rosato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "rosy", "flags": []}]}
+{"key": ["riservare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to hold back, to reserve", "flags": ["verb:possession"]}]}
+{"key": ["impetrato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "stonelike, made of stone", "flags": []}]}
+{"key": ["condiscendere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to condescend, to accommodate oneself", "flags": ["latinism", "verb:social"]}]}
+{"key": ["mirrare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to embalm", "flags": ["latinism", "verb:change"]}]}
+{"key": ["sabaoth", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "hosts, armies", "flags": []}]}
+{"key": ["mola", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "millstone", "flags": []}]}
+{"key": ["torrente", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "torrent, stream", "flags": []}]}
+{"key": ["force", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "shears, tongs", "flags": ["archaic"]}]}
+{"key": ["rubinetto", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "ruby", "flags": []}]}
+{"key": ["inleiare", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to enter, to go into", "flags": ["verb:motion"]}]}
+{"key": ["plenilunio", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "full moon", "flags": ["latinism"]}]}
+{"key": ["stimativa", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "estimative faculty", "flags": ["archaic", "latinism"]}]}
+{"key": ["trasmutato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "changed, altered", "flags": []}]}
+{"key": ["festinato", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "hastened, hurried", "flags": []}]}

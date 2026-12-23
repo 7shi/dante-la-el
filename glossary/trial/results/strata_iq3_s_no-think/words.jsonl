@@ -1,0 +1,85 @@
+{"key": ["selvaggio", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "wild, rough", "flags": []}, {"gloss_en": "strange, foreign", "flags": ["poetic"]}]}
+{"key": ["certo", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "certain, sure", "flags": []}, {"gloss_en": "some, certain ones", "flags": ["latinism"]}]}
+{"key": ["padre", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "father", "flags": []}]}
+{"key": ["onesto", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "honest, decent, modest", "flags": []}]}
+{"key": ["diverso", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "different, diverse", "flags": []}, {"gloss_en": "various, sundry", "flags": []}]}
+{"key": ["oltre", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "beyond, farther", "flags": []}]}
+{"key": ["altezza", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "height, elevation", "flags": []}]}
+{"key": ["nascere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to be born", "flags": ["verb:body"]}]}
+{"key": ["cercare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to seek, search for", "flags": ["verb:cognition"]}]}
+{"key": ["seguire", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to follow", "flags": ["verb:guidance"]}]}
+{"key": ["concedere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to grant, allow", "flags": ["verb:social"]}]}
+{"key": ["restare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to remain, stay, stop", "flags": ["verb:position"]}]}
+{"key": ["anche", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "also, too", "flags": []}]}
+{"key": ["finire", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to finish, end", "flags": ["verb:change"]}]}
+{"key": ["grazia", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "grace, favour", "flags": []}]}
+{"key": ["fatto", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "deed, act, fact", "flags": []}]}
+{"key": ["male", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "badly, ill", "flags": []}]}
+{"key": ["pure", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "only, merely", "flags": []}, {"gloss_en": "even, just", "flags": []}]}
+{"key": ["rovina", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "ruin, collapse, heap of ruins", "flags": []}]}
+{"key": ["radice", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "root", "flags": []}, {"gloss_en": "origin, source (figurative)", "flags": []}]}
+{"key": ["pianta", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "plant", "flags": []}, {"gloss_en": "sole (of the foot)", "flags": []}]}
+{"key": ["acceso", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "kindled, inflamed", "flags": []}]}
+{"key": ["soverchio", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "excess, surplus", "flags": []}, {"gloss_en": "more than enough, too much", "flags": []}]}
+{"key": ["dispetto", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "scorn, contempt", "flags": []}, {"gloss_en": "anger, wrath", "flags": []}]}
+{"key": ["rotto", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "broken", "flags": []}, {"gloss_en": "cracked, cleft", "flags": []}]}
+{"key": ["balzo", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "steep bank, cliff", "flags": []}, {"gloss_en": "ledge, terrace (of a mountain)", "flags": ["realm_term"]}]}
+{"key": ["quindi", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "there, thence, from there", "flags": []}, {"gloss_en": "hither, to there (in 'or quinci or quindi')", "flags": []}]}
+{"key": ["fante", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "servant, foot-soldier", "flags": []}, {"gloss_en": "child, infant", "flags": []}]}
+{"key": ["consorte", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "companion, fellow", "flags": []}, {"gloss_en": "partner, associate", "flags": []}]}
+{"key": ["credere", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "belief", "flags": []}]}
+{"key": ["paradiso", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "Paradise (the realm of the blessed)", "flags": ["realm_term"]}]}
+{"key": ["procedere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to proceed", "flags": ["verb:motion"]}, {"gloss_en": "to be in advance (of)", "flags": ["verb:position"]}]}
+{"key": ["empireo", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "empyrean", "flags": ["latinism"]}]}
+{"key": ["tosto", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "quick, swift", "flags": []}]}
+{"key": ["tuttavia", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "all the while, continuously", "flags": []}]}
+{"key": ["satiro", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "satirist", "flags": []}]}
+{"key": ["galeotto", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "galley-slave, rower", "flags": []}]}
+{"key": ["passare", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "passing, going through", "flags": []}]}
+{"key": ["avaccio", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "quickly, soon", "flags": ["archaic"]}]}
+{"key": ["nocchio", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "knot, joint", "flags": []}]}
+{"key": ["recente", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "recent, fresh", "flags": []}]}
+{"key": ["brutto", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "ugly one, foul spirit", "flags": []}]}
+{"key": ["veneziano", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "Venetian", "flags": []}]}
+{"key": ["scampo", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "escape, evasion", "flags": []}]}
+{"key": ["contro", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "opposite, facing", "flags": ["archaic"]}]}
+{"key": ["armento", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "herd", "flags": []}]}
+{"key": ["istra", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "now, at once", "flags": ["archaic"]}]}
+{"key": ["somiglianza", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "likeness, resemblance", "flags": []}]}
+{"key": ["fonda", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "farm, estate", "flags": []}]}
+{"key": ["invetriato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "glassy, like glass", "flags": []}]}
+{"key": ["vispistrello", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "bat", "flags": []}]}
+{"key": ["raccomandare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to commend, entrust", "flags": ["verb:speech"]}]}
+{"key": ["esaltare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to exalt, lift up", "flags": ["verb:change"]}]}
+{"key": ["ringhiare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to snarl, growl", "flags": ["verb:sound"]}]}
+{"key": ["inchinare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to bow, bend down", "flags": ["verb:motion"]}]}
+{"key": ["sorprendere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to surprise, take by surprise", "flags": ["verb:change"]}]}
+{"key": ["corcare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to set, go down (of the sun); to crouch, lie down", "flags": ["verb:motion"]}]}
+{"key": ["bassare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to lower, bend down", "flags": ["verb:motion"]}]}
+{"key": ["crosciare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to shower, rain down", "flags": ["verb:creation"]}]}
+{"key": ["avvolgere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to coil, wrap around; to wind (of a course)", "flags": ["verb:motion"]}]}
+{"key": ["registrare", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to register, record", "flags": ["verb:speech"]}]}
+{"key": ["racchiudere", "verb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "to shut in, enclose", "flags": ["verb:position"]}]}
+{"key": ["descritto", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "written down", "flags": []}]}
+{"key": ["timidetto", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "timid", "flags": []}]}
+{"key": ["caverna", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "cave, tomb", "flags": []}]}
+{"key": ["semente", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "seed", "flags": []}]}
+{"key": ["debilemente", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "weakly", "flags": ["latinism"]}]}
+{"key": ["tuttora", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "always", "flags": []}]}
+{"key": ["pietosamente", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "pitifully", "flags": []}]}
+{"key": ["toccato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "mentioned", "flags": []}]}
+{"key": ["formato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "formed", "flags": []}]}
+{"key": ["virtualmente", "adverb"], "model": "strata:iq3_s", "senses": [{"gloss_en": "potentially", "flags": ["latinism"]}]}
+{"key": ["promessione", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "promise", "flags": []}]}
+{"key": ["familiare", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "companion, associate", "flags": []}]}
+{"key": ["rosato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "rosy", "flags": []}]}
+{"key": ["impetrato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "turned to stone", "flags": []}]}
+{"key": ["sabaoth", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "hosts", "flags": []}]}
+{"key": ["mola", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "millstone, wheel", "flags": []}]}
+{"key": ["torrente", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "torrent, stream", "flags": []}]}
+{"key": ["force", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "shears", "flags": []}]}
+{"key": ["rubinetto", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "ruby", "flags": []}]}
+{"key": ["plenilunio", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "full moon", "flags": []}]}
+{"key": ["stimativa", "noun"], "model": "strata:iq3_s", "senses": [{"gloss_en": "estimative faculty, judgment", "flags": ["latinism"]}]}
+{"key": ["trasmutato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "changed, altered", "flags": []}]}
+{"key": ["festinato", "adjective"], "model": "strata:iq3_s", "senses": [{"gloss_en": "hastened, swift", "flags": []}]}
