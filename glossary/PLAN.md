@@ -12,13 +12,12 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 
 ## State
 
-- **Next: prepare the [trial of open models](#next-the-trial)**, from step 5.
-  Steps 1 to 4 are done and called no model. Step 5 needs the
-  [answer](#open-question) of the user.
+- **Next: [the whole glossary](#next-the-whole-glossary)**, from step 4. The
+  trial is done ([trial/README.md](trial/README.md)), and so are the three
+  drafts; [review/README.md](review/README.md) has the stages of the review.
 - The tables in `build/` are a draft by commercial models. They are for
   reference only and will not be used as they are. dante-corpus has no glossary.
-- The scripts (harvest, prompts, checks, build) are from the draft and were
-  adapted to the trial. `build` still makes the tables from the old draft.
+- `build` still makes the tables from the old draft.
 - The annotations of dante-corpus were corrected at length after the draft was
   made. That work is finished. The glossary schema there lost its Japanese
   column in `6752f8d`; use that commit or a later one.
@@ -135,22 +134,34 @@ Do not bend the gloss to fit.
    `evidence/lexicon-reference.jsonl` and `evidence/entities-reference.jsonl`.
    The user runs the models. The old drafts are outdated and do not serve as
    the reference.
+   Done.
 2. **Find what is wrong.** `scripts/review.py tables` sets the two side by side;
    another agent takes the reference as correct and names the wrong entries of
    the open draft. A `false_friend` that only the reference has also makes an
    entry wrong, without the agent. `scripts/review.py collect` makes `evidence/redo-words.tsv`
    and `evidence/redo-entities.tsv` of them. Only the names of the entries go
    on from here: no text of the reference, or of the reviewer, goes into the
-   tables or into a prompt.
+   tables or into a prompt. Done: 666 words and 193 entities.
 3. **Draft those again** with mistral-5-nano (`draft --words evidence/redo-*.tsv`)
-   into `evidence/lexicon-redo.jsonl` and `evidence/entities-redo.jsonl`.
-4. **Build from the open drafts only**: the redone entries before the others.
-   Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
+   into `evidence/lexicon-redo.jsonl` and `evidence/entities-redo.jsonl`. Done.
+4. **Check the reference itself** against the first draft
+   (`scripts/review.py reference-tables`): 682 words and 1,212 entities, judged
+   by the verses without taking either as correct. A `false_friend` is required
+   only where both drafts give it.
+5. **Judge what was drafted again**, all 859 entries, against the reference as
+   corrected, and list what is settled and what is still open.
+6. **Draft the open entries again** with another open model, chosen by the user.
+   What is still wrong then is corrected by hand from the poem, without the
+   text of the reference.
+7. **Build from the open drafts only**: the redone entries before the others.
+   A redone word
+   that still has no `false_friend` keeps the senses of muse-glimmer unless these
+   are wrong. Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
    commercial model.
-5. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
+8. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).
-6. `make check` with nothing missing, then update README.md and DONE.md.
-7. After confirmation, copy the tables and run `make check` in dante-corpus.
+9. `make check` with nothing missing, then update README.md and DONE.md.
+10. After confirmation, copy the tables and run `make check` in dante-corpus.
 
 ## Starting a session
 

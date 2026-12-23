@@ -1,6 +1,6 @@
 # Glossary
 
-**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. The glosses, including `foreign.tsv` and `corrections/`, were written by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output. The glossary proper is to be written by an open model, chosen in a trial (see [PLAN.md](PLAN.md)).
+**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. The glosses, including `foreign.tsv` and `corrections/`, were written by commercial models (gpt-6.3-astra and claude-opus-5-6), whose terms restrict the use of their output. The glossary proper is written by open models, chosen in a [trial](trial/README.md); their drafts are under [review](review/README.md) and not in the tables yet.
 
 No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
@@ -43,13 +43,15 @@ An accepted answer is saved at once, so an interrupted run goes on where it stop
 
 ### Trial
 
+The question, the results, and the decision are in [trial/README.md](trial/README.md).
+
 ```bash
 uv run python scripts/trial.py run -m MODEL    # one model; again to go on
 uv run python scripts/trial.py status          # what every model has answered
 uv run python scripts/trial.py compare         # set the answers side by side
 ```
 
-`MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `tmp/glossary-trial/` of the repository, which git ignores, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. The usage file that llm7shi shares between projects gets only the GPT models of OpenAI and ChatGPT.
+`MODEL` has a prefix, as `ollama:`, `llama.cpp:`, or `openrouter:`. The output goes to `trial/results/`, with a directory for each model, named after it with special characters turned into `_`. `words.jsonl` and `entities.jsonl` there are the answers; `*.calls.jsonl` records every call: the seconds, the tokens, and the answers that were rejected with the reasons. The usage file that llm7shi shares between projects gets only the GPT models of OpenAI and ChatGPT.
 
 `compare` writes `compare.md`, the figures and the answers of all models. `--draft` adds the old draft for reference.
 
@@ -60,12 +62,18 @@ uv run python scripts/trial.py compare         # set the answers side by side
 
 ### Review against a reference
 
+The stages, their figures, and what is settled are in [review/README.md](review/README.md).
+
 ```bash
-uv run python scripts/review.py tables    # write the tables for the reviewer
-uv run python scripts/review.py collect   # after the answers: evidence/redo-*.tsv
+uv run python scripts/review.py tables            # write the tables for the reviewer
+uv run python scripts/review.py collect           # after the answers: evidence/redo-*.tsv
+uv run python scripts/review.py reference-tables  # the reference against the first draft
+uv run python scripts/review.py reference-check   # after the answers: check and count them
 ```
 
-`tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `tmp/glossary-review/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.
+`tables` compares `evidence/*-open.jsonl` with `evidence/*-reference.jsonl`, the draft of a commercial model, and writes `words.tsv` and `entities.tsv` to `review/1-open/`, without the entries where both say the same. A word with a `false_friend` in the reference but none in the open draft is drafted again without a review. The reviewer fills in the column `verdict` with `ok` or `wrong`, and `reason` for the wrong ones; the results go beside them as `words-judged.tsv` and `entities-judged.tsv`. Entries missing from the open draft are also drafted again. The reference only tells which entries to draft again; its text does not go into the tables.
+
+`reference-tables` writes the tables for judging the reference itself to `review/reference/`. Neither command overwrites a table that is there.
 
 ## Files
 
@@ -74,8 +82,11 @@ uv run python scripts/review.py collect   # after the answers: evidence/redo-*.t
 - `evidence/entities.tsv`, `evidence/lexicon.tsv`: every entry with its places and forms in the poem.
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
 - `evidence/*-draft.jsonl`: the drafts, each with the model that wrote it. Drafts of entries that dante-corpus no longer has stay here but do not go into the tables, nor do the Japanese names in the draft of the entities.
+- `evidence/*-open.jsonl`, `*-reference.jsonl`, `*-redo.jsonl`: the drafts of 2026-12-23, by muse-glimmer-1.5, gpt-6.3-astra, and mistral-5-nano; `*.calls.jsonl` records their calls. The reference is for comparison only.
+- `evidence/redo-*.tsv`: the entries that were drafted again.
+- `review/`: what the reviewers were given and what they answered.
 - `evidence/lemma_doubts.tsv`: words whose lemma in dante-corpus does not fit them (see below); none at present.
-- `trial/words.tsv`, `trial/entities.tsv`: the sample of the trial, with the group each entry was drawn for.
+- `trial/words.tsv`, `trial/entities.tsv`: the sample of the trial, with the group each entry was drawn for; `trial/results/`: the answers of the five models.
 - `corrections/`: what the review changed. For an entity an empty cell keeps the draft; for a word the rows replace all its senses.
 - `entity_evidence.tsv`: every English name against the names in the tables.
 

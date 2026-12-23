@@ -1,6 +1,6 @@
 # Done
 
-**The result is a draft for reference only.** It was written by commercial models and will not be used as it is; no person has reviewed it (see [Review](#4-review)). The trial of models in the plan has not been done.
+**The result is a draft for reference only.** It was written by commercial models and will not be used as it is; no person has reviewed it (see [Review](#4-review)). What came after it is recorded in [trial/README.md](trial/README.md), the choice of open models, and [review/README.md](review/README.md), their drafts and the review.
 
 The steps of [PLAN.md](PLAN.md), done on 2026-12-22.
 
