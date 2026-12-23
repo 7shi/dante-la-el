@@ -1,11 +1,11 @@
 # Glossary
 
-**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md), which is still going on: 4 words, and the `false_friend` of 48, are missing. The terms of commercial models restrict the use of their output, so nothing of theirs is in the tables.
+**Status: draft, for reference only.** These tables will not be used as they are, and dante-corpus has no glossary yet. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md): nothing is missing, but the tables have not been confirmed yet. The terms of commercial models restrict the use of their output, so nothing of theirs is in the tables.
 
 No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
 - Compared by a model with a reference by commercial models: see the [review](review/README.md).
-- Not reviewed yet: the flags other than `false_friend`. The dates of persons have not been looked up in a reference work.
+- The dates of persons have not been looked up in a reference work.
 
 A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): names, senses of words, and foreign passages, drawn from the editions and tables of this repository. The tables of the glossary proper will be static files to be copied to `resources/glossary/` of dante-corpus, which does not depend on this repository. The plan is in [PLAN.md](PLAN.md).
 
@@ -14,7 +14,7 @@ A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-
 | File | Rows | Columns |
 |---|---|---|
 | [build/entities.tsv](build/entities.tsv) | 1,257 entities | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 7,247 senses of 6,543 (lemma, part of speech) pairs; 4 more have no row yet | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| [build/lexicon.tsv](build/lexicon.tsv) | 7,253 senses of 6,547 (lemma, part of speech) pairs | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
 | [build/foreign.tsv](build/foreign.tsv) | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
@@ -80,7 +80,7 @@ What the verdicts are and where they stand is in [review/README.md](review/READM
 - `evidence/entity_names.tsv`: the names in the `PROPER_NAMES.tsv` tables that stand at the verses of an entity and resemble it.
 - `evidence/*-open.jsonl`, `*-reference.jsonl`, `*-redo.jsonl`: the drafts of muse-glimmer-1.5, of commercial models (for comparison only), and of mistral-5-nano; `*.calls.jsonl` records their calls.
 - `evidence/*-glimmer.jsonl`, `*-nano.jsonl`: the drafts of the same two open models for the entries that were open, with the editions in the prompt.
-- `review/open-words.tsv`: the senses still open, each at one verse, with the words of the editions that decide it. `draft --open` shows only these to the model: the search for comments cuts long ones, and the sentence that explains `scola` was lost so.
+- `review/open-words.tsv`: the senses that stayed open to the end, each at one verse, with the words of the editions that decide it. `draft --open` shows only these to the model: the search for comments cuts long ones, and the sentence that explains `scola` was lost so.
 - `review/flags.tsv`: the flags to drop from or add to a sense, which `build` applies ([why](review/README.md)). A row names the sense with its gloss: when the gloss changes, `build` stops until the row is judged again.
 - `evidence/settled-*.tsv`: the draft that is used for each entry. `evidence/false-friends.tsv`: the senses that need a `false_friend`, with its value if an open draft has a right one. `evidence/unsettled-*.tsv`: what is still to be drafted. All written by `review.py settle`.
 - `review/`: the verdicts that `review.py settle` reads.

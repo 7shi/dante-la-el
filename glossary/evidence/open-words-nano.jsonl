@@ -1,0 +1,5 @@
+{"key": ["carezza", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "caress, affection", "flags": []}]}
+{"key": ["gesta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "deed, enterprise", "flags": ["latinism", "poetic"]}]}
+{"key": ["ibornio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "ivory", "flags": ["archaic", "latinism", "poetic"]}]}
+{"key": ["rompere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "to devote", "flags": ["archaic", "false_friend:breaking", "verb:social"]}]}
+{"key": ["scuola", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": [{"gloss_en": "small boat", "flags": ["archaic", "false_friend:school"]}]}

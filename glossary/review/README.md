@@ -39,7 +39,7 @@ It is one draft made of two: that of gpt-6.3-astra of 2026-12-23, with what the 
 
 ## What is used
 
-`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: 6,543 words and all 1,257 entities are settled, 4 words are open.
+`scripts/review.py settle` reads the following and writes `../evidence/settled-*.tsv`, `unsettled-*.tsv`, and `false-friends.tsv`: all 6,547 words and all 1,257 entities are settled.
 
 - [2-redo/](2-redo/): the verdicts on the 859 entries that mistral-5-nano drafted. `redo` is its draft (374 words, 129 entities), `open` that of muse-glimmer after all (140 words), and `none` neither (152 words, 64 entities).
 - [faulty-words.tsv](faulty-words.tsv): 76 words whose draft in use lacks a sense (58) or is wrong (18), each with the reason. They come from the comparison with the reference, judged by the verses, and from the editions (`scripts/witnesses.py`), which bear out all that the comparison had found. A word found later is added here.
@@ -71,7 +71,8 @@ That two drafts agree does not make a `false_friend` right. So all 611 words to 
 
 - `words-judged.tsv` has the answers, `words-prompt.md` the instructions in Japanese. `senses.tsv` has the numbers of the senses where another draft is used now than was judged.
 - An old form or spelling of a word that is still in use is judged by the sense of that word today: `strupo`, `labbia`, `noiare`, `dimane`. A value that belongs to another word is not right: "beach" is `spiaggia`, not `piaggia`.
-- Where no draft had a right value, both open models were asked for the present-day sense of the word. An answer that means the same as a value judged right is taken over by `values.tsv`. An empty value there gives the flag up: neither model knew the sense of today (12 words, such as *tosto* and *vizzo*). 73 words of `../corrections/` have not been asked yet: `../evidence/unsettled-false-friends.tsv`.
+- Where no draft had a right value, both open models were asked for the present-day sense of the word. An answer that means the same as a value judged right is taken over by `values.tsv`. An empty value there gives the flag up: neither model knew the sense of today (12 words, such as *tosto* and *vizzo*). The words of `../corrections/` were asked in the same way, and the value stands there: 68 have one, and 5 lost the flag, since no answer was right (`brigare`, `strupo`, `villano`) or the sense of today fits too (`pulito`, `ermafrodito`).
+- The value is the sense of today that misleads, not one in the poem: `focile` is the steel that strikes fire, and “shotgun” what a reader of today thinks of.
 
 This does not find the words that no draft marked.
 

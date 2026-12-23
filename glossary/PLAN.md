@@ -98,13 +98,11 @@ mistral-5-nano. They were compared with a reference and with the verse
 ([review/README.md](review/README.md)). The editions of this repository, the reason
 why the glossary is made here, were hardly used for that. From here on they decide.
 
-1. **Settle the last five senses** (`review/open-words.tsv`): `gesta`, `rompere`
-   (*Inf.* 5:55), `ibornio`, `scola` as a light boat (*Purg.* 31:96), and `carezza` in
-   *Par.* 24:19. Both open models are to be asked with `build_lexicon.py draft --open`.
-   For `ibornio` the editions decide nothing, since they all read *borni*; the model is
-   given the Latin *eburneus* as the etymology, which is the judge's knowledge.
-2. **Find the value of 73 `false_friend`s** (`evidence/unsettled-false-friends.tsv`):
-   both open models are to be asked with `scripts/false_friends.py draft`.
+1. **Settle the last words.** Done: no word is open (`review/open-words.tsv` has the
+   evidence given for the last five). Two are weak: `ibornio` “ivory” rests on the
+   etymology only, since the editions all read *borni*, and `carezza` “intimacy,
+   favour” fits *Par.* 25:33, less 24:19.
+2. **Find the missing values of `false_friend`.** Done: none is missing.
 3. **Check the settled entries by the editions.** Done where the gloss shares no
    word with the printed English. Of the 563 words that occur once, 9 were wrong,
    and the others were synonyms. Of the words that occur more often, 50 lacked a
@@ -115,8 +113,9 @@ why the glossary is made here, were hardly used for that. From here on they deci
    `avere`).
 4. **Review the flags, variants, and homographs.** Done (`review/flags.tsv`; three
    words of `variants.tsv` had a gloss of the variant or lacked a sense; names that
-   several persons or places share are told apart, or their gloss names none). `false_friend` was added to 61 senses.
-5. `make check` with nothing missing, then update README.md.
+   several persons or places share are told apart, or their gloss names none).
+   `false_friend` was added to 61 senses.
+5. `make check` with nothing missing, then update README.md. Done.
 6. After confirmation, copy the tables and run `make check` in dante-corpus.
 
 Open question: whether to record the source (verse and edition) of a settled sense

@@ -1,0 +1,5 @@
+{"key": ["carezza", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "affection, tenderness", "flags": []}]}
+{"key": ["gesta", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "band of paladins", "flags": ["archaic"]}]}
+{"key": ["ibornio", "adjective"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "ivory", "flags": ["archaic", "latinism"]}]}
+{"key": ["rompere", "verb"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "to give oneself over, to devote oneself", "flags": ["archaic", "false_friend:breaking", "verb:change"]}]}
+{"key": ["scuola", "noun"], "model": "openrouter:meta/muse-glimmer-1.5", "senses": [{"gloss_en": "small light boat, skiff", "flags": ["archaic"]}]}

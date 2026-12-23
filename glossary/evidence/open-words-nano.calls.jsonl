@@ -1,0 +1,1 @@
+{"model": "openrouter:mistralai/mistral-5-nano", "attempt": 1, "asked": 5, "input_tokens": 2126, "output_tokens": 3633, "reasoning_tokens": 3384, "cached_tokens": 0, "total_tokens": 5759, "seconds": 14.5, "rejected": []}

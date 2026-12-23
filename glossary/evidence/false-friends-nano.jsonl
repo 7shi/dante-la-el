@@ -195,3 +195,76 @@
 {"key": ["viziato", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["spoiled", "corrupt", "depraved"]}
 {"key": ["vizzo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["alive", "lively"]}
 {"key": ["zona", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["zone", "area"]}
+{"key": ["agrume", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["citrus fruit"]}
+{"key": ["anca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["hip"]}
+{"key": ["appuntare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["note down", "write down"]}
+{"key": ["attendere", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["wait"]}
+{"key": ["brigare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["quarrel", "argue", "fight"]}
+{"key": ["caso", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["case", "chance"]}
+{"key": ["cattivo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["bad", "villain"]}
+{"key": ["cerca", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["seeks"]}
+{"key": ["cessare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["stop"]}
+{"key": ["cocco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["coconut"]}
+{"key": ["congiurare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["conspire", "plot"]}
+{"key": ["contendere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["contest", "dispute", "compete"]}
+{"key": ["conto", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["bill", "account", "count"]}
+{"key": ["copia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["copy"]}
+{"key": ["corrente", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["current"]}
+{"key": ["diverso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["different"]}
+{"key": ["dotta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["learned"]}
+{"key": ["ermafrodito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["hermaphroditic"]}
+{"key": ["esecutore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["performer"]}
+{"key": ["famiglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["family"]}
+{"key": ["fante", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["soldier", "infantryman"]}
+{"key": ["fastidioso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["annoying", "tedious"]}
+{"key": ["focile", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["shotgun"]}
+{"key": ["franco", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["free", "frank", "exempt"]}
+{"key": ["gioco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["game"]}
+{"key": ["giungere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["arrive"]}
+{"key": ["invoglia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["urges", "tempts"]}
+{"key": ["lazzo", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["lazy"]}
+{"key": ["malta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["mortar"]}
+{"key": ["meschina", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["mean", "miserable"]}
+{"key": ["mondano", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["worldly", "social"]}
+{"key": ["morire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["die"]}
+{"key": ["oltraggio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["outrage", "insult"]}
+{"key": ["ombrare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["shade", "shadow"]}
+{"key": ["ora", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["now", "hour"]}
+{"key": ["peltro", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["pewter"]}
+{"key": ["perdono", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["forgiveness", "pardon", "sorry"]}
+{"key": ["piaggiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["please"]}
+{"key": ["piano", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["floor", "softly", "flat"]}
+{"key": ["pietà", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["pity", "compassion"]}
+{"key": ["pio", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["pious", "devout"]}
+{"key": ["preciso", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["precise", "exact"]}
+{"key": ["procedere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["proceed", "continue"]}
+{"key": ["prova", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["test", "proof", "attempt"]}
+{"key": ["pulito", "adjective"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["clean"]}
+{"key": ["punta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["tip", "point"]}
+{"key": ["quaderno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["notebook", "exercise book"]}
+{"key": ["raffigurare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["depict", "portray"]}
+{"key": ["ragione", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["reason"]}
+{"key": ["rio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["stream"]}
+{"key": ["rovinare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["ruin", "spoil", "damage"]}
+{"key": ["sarta", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["seamstress", "dressmaker"]}
+{"key": ["scacco", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["checkmate", "defeat", "setback"]}
+{"key": ["scempio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["outrage", "atrocity"]}
+{"key": ["scheggia", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["splinter", "shard", "fragment"]}
+{"key": ["segno", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["sign", "mark"]}
+{"key": ["seguire", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["follow", "continue"]}
+{"key": ["seguitare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["follow", "continue"]}
+{"key": ["sesto", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["one sixth", "sixth"]}
+{"key": ["sfregiare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["disfigure", "damage"]}
+{"key": ["sorte", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["fate", "destiny", "lot"]}
+{"key": ["sostenere", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["support", "maintain", "endure"]}
+{"key": ["stanziare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["allocate", "set aside"]}
+{"key": ["strupo", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["filth", "squalor"]}
+{"key": ["succhio", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["suckling", "infant"]}
+{"key": ["tardare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["delay", "be late"]}
+{"key": ["tornare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["return", "come back"]}
+{"key": ["usare", "verb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["use", "be accustomed"]}
+{"key": ["usata", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["used", "worn"]}
+{"key": ["vapore", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["vapor", "steam"]}
+{"key": ["veramente", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["truly", "really"]}
+{"key": ["via", "adverb"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["away"]}
+{"key": ["villano", "noun"], "model": "openrouter:mistralai/mistral-5-nano", "senses": ["villain", "peasant"]}
