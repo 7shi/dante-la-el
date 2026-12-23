@@ -150,17 +150,22 @@ Do not bend the gloss to fit.
    only where both drafts give it. Done: 7 words lack a sense, and 6 entities
    were wrong in dante-corpus, which was corrected.
 5. **Judge what was drafted again**, all 859 entries, against the reference as
-   corrected, and list what is settled and what is still open. Done: 572 are
+   corrected, and list what is settled and what is still open. Done: 643 are
    settled; `scripts/review.py settle` lists the open ones in
-   `evidence/unsettled-words.tsv` (230) and `evidence/unsettled-entities.tsv` (64).
+   `evidence/unsettled-words.tsv` (160) and `evidence/unsettled-entities.tsv` (64).
+   A `false_friend` is not right because two drafts agree on it, so the 611 words
+   with one in any draft are judged by themselves
+   ([review/README.md](review/README.md#whether-a-false_friend-is-right)); the
+   result replaces the rule of step 4. Done: 476 need one and have a right value,
+   3 need one without; for 200 settled words an open model has to give the value
+   (`evidence/unsettled-false-friends.tsv`).
 6. **Draft the open entries again**, after `make harvest` and `settle` with the
    corrected annotations, with another open model, chosen by the user.
    What is still wrong then is corrected by hand from the poem, without the
    text of the reference.
 7. **Build from the open drafts only**: the redone entries before the others.
-   A redone word
-   that still has no `false_friend` keeps the senses of muse-glimmer unless these
-   are wrong. Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
+   `review/2-redo/` says which draft is used, and `review/false-friend/` which
+   senses have a `false_friend`. Empty `corrections/`, and replace `foreign.tsv`, which were also written by a
    commercial model.
 8. Review `false_friend`, `realm_term`, words in `variants.tsv`, and homographs
    such as `Sesto` (person and place).

@@ -68,9 +68,25 @@ The wrong entities, and four places where the word had the wrong lemma, came fro
 | *Purg.* 26:21 *Indo* | Indo, the river | Indiani |
 | *Par.* 31:104 *la Veronica* | a person | the cloth (category `OTHER`) |
 
-The counts in this file are those before the corrections. After them there are 6,548 words and 1,257 entities. The word `sene`, the four new entities, and `Veronica` have no usable draft and are to be drafted too.
+More were found in stage 2 and with the `false_friend` words, and corrected:
 
-`false_friend` differs widely between the two: 270 words have it in both, 279 in only one. **It is required only where both give it.** The 412 words that the first draft does not have cannot be compared, so it is not required there.
+| Verse | Was | Now |
+|---|---|---|
+| *Purg.* 31:45 *le serene* | `sereno`, adjective | `serena`, noun |
+| *Inf.* 12:93 *a provo* | `prova`, noun | `provo`, adverb |
+| *Par.* 28:77 *di maggio a più* | `maggio`, noun | `maggiore`, adjective |
+| *Inf.* 23:54 *sospetto* | adjective | noun |
+| *Inf.* 9:43 *le meschine* | `meschino`, adjective | `meschina`, noun |
+| *Inf.* 11:11, *Purg.* 19:23, *Par.* 17:11 *ausi*, *ausa* | `osare` | `ausare` |
+| *Inf.* 31:110 *la dotta* | `dotto`, adjective | `dotta`, noun |
+| *Inf.* 15:65 *lazzi sorbi* | `lazzo`, noun | `lazzo`, adjective |
+| *Par.* 3:61 *festino* | `festino`, noun | `festino`, adjective |
+| *Purg.* 14:113 *gita se n'è* | `gita`, noun | `gire`, verb |
+| *Inf.* 5:1, 7:41, 25:76, *Purg.* 9:94, 14:66, 29:145, *Par.* 26:100 *primaio*, *primaia* | `primario` | `primaio` |
+
+The counts in this file are those before the corrections. After them there are 6,547 words and 1,257 entities. The words `sene`, `provo`, `meschina`, `ausare`, `dotta`, and `lazzo` as an adjective, the four new entities, and `Veronica` have no usable draft and are to be drafted too; the adjectives `sospetto` and `meschino`, the nouns `lazzo`, `festino`, and `gita`, and `primario` are gone.
+
+`false_friend` differs widely between the two: 270 words have it in both, 279 in only one. It was first required only where both give it; now each is judged by itself ([below](#whether-a-false_friend-is-right)).
 
 ## Stage 2: what was drafted again
 
@@ -78,14 +94,37 @@ The counts in this file are those before the corrections. After them there are 6
 
 | Verdict | Words that were wrong | Words without `false_friend` | Entities |
 |---|---:|---:|---:|
-| `redo`: the new draft is used | 122 | 228 | 129 |
-| `open`: the draft of muse-glimmer is used after all | 0 | 93 | 0 |
-| `none`: neither will do | 94 | 129 | 64 |
+| `redo`: the new draft is used | 122 | 252 | 129 |
+| `open`: the draft of muse-glimmer is used after all | 0 | 140 | 0 |
+| `none`: neither will do | 94 | 58 | 64 |
 | All | 216 | 450 | 193 |
 
-- `*.tsv`: what was judged, with the verses, both open drafts, and the reference. `required` is `yes` where the reference and the first draft both have a `false_friend`. `*-judged.tsv`: the same with the verdicts, and a reason for each `none`.
-- A word whose `false_friend` is not required and that got none keeps the draft of muse-glimmer, which stage 1 had passed, unless the new one is better.
-- Of the 129 words in the second column, 96 only lack the `false_friend` that is required ("no false friend"); their senses were not judged. In the other 33 a sense is wrong or missing, or the `false_friend` is, for example an English word that looks alike (`bronco` "wild horse").
-- Three of them lack a sense in both drafts that stage 1 had missed: `cessare`, `oltraggio`, `soggiogare`.
+- `*.tsv`: what was judged, with the verses, both open drafts, and the reference. `*-judged.tsv`: the same with the verdicts, and a reason for each `none`. `required`, `yes` where the reference and the first draft both have a `false_friend`, is no longer used (see below).
+- The senses decide, not the `false_friend`. 96 words were first put aside for lacking a required one; their senses were judged after the next stage.
+- Stage 1 had left the 450 words out, so their senses were compared here for the first time. Where both drafts will do, the better one is used.
+- `added-words.tsv`: words that stage 1 had passed and that turned out later to lack a sense (`diverso`).
 
-`scripts/review.py settle` checks the answers and writes what is still open to `evidence/unsettled-words.tsv` (230: the 223 and the seven words above) and `evidence/unsettled-entities.tsv` (64). When the evidence is made again from the corrected annotations, it adds the entries without a draft.
+`scripts/review.py settle` checks the answers and writes what is still open to `evidence/unsettled-words.tsv` (160: the 152, the seven words that the reference lacks a sense of, and `diverso`) and `evidence/unsettled-entities.tsv` (64). When the evidence is made again from the corrected annotations, it adds the entries without a draft.
+
+## Whether a `false_friend` is right
+
+[false-friend/](false-friend/): done on 2026-12-23. That two commercial drafts agree does not make a `false_friend` right, and those of mistral-5-nano were only compared with the reference. So all 611 words to which any of the four drafts gives one are judged by the verses and by modern Italian. It is needed for a sense if
+
+1. the value is a main sense of the word in Italian today, not a rare one and not that of an English word that looks alike;
+2. a reader who takes the word in that sense misreads the verse, not just a nuance;
+3. the value is not already what the gloss of that sense says.
+
+`words.tsv` gives the senses of the open draft in use (244 of mistral-5-nano, 228 of muse-glimmer), or of the reference for the 139 words that are still open, and all the values without saying whose they are. The verdict is `yes` with the senses and all the values that are right (`1a, 3a`), `value` with the senses if one is needed but none of the values is right, or `no`. The result replaces the rule that a `false_friend` is required where the reference and the first draft both have one. Only a value of an open model goes into the tables.
+
+| Verdict | Words |
+|---|---:|
+| `yes` | 476 |
+| `no` | 132 |
+| `value` | 3 |
+
+- `words-judged-original.tsv`: the answers of claude-opus-5-6 on Claude Duet. `words-judged.tsv`: the same after claude-opus-5-6 read all the rows again. It changed one: `mora` keeps only "blackberry", since "delay" is a legal term.
+- An old form or spelling of a word that is still in use is judged by the sense of that word today: `strupo`, `labbia`, `noiare`, `dimane`. A value that belongs to another word is not right: "beach" is `spiaggia`, not `piaggia`.
+- Of the 268 words where both commercial drafts have one, 13 did not need it by the answers of the reviewer.
+- For 200 of the words whose senses are settled, no open draft has a right value: `evidence/unsettled-false-friends.tsv`. They need only the main modern sense of the word, not a new draft.
+
+This does not find the words that no draft marked.

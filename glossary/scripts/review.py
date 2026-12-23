@@ -35,7 +35,17 @@ open draft does not. That needs no reviewer.
   `none`, with a reason, if neither will do
 - settle: checks the answers and writes evidence/unsettled-words.tsv and
   unsettled-entities.tsv: `none`, the words of which the reference lacks a
-  sense, and the entries of dante-corpus without any draft
+  sense, those of review/2-redo/added-words.tsv, and the entries of dante-corpus
+  without any draft. Also evidence/unsettled-false-friends.tsv: the settled
+  words that need a `false_friend` for which no open draft has a right value
+- false-friend-table: every word to which any draft gives a `false_friend`, to
+  decide from the verses and modern Italian whether it needs one. Writes
+  review/false-friend/words.tsv with the senses of the open draft that is used
+  (of the reference if the word is still open) and all the values, without
+  saying whose they are. The verdict is `yes` with the senses and values in
+  `answer` (`1a, 1c, 3a`: all the values that are right), `value` with the
+  senses if none is right, or `no`
+- false-friend-check: checks the answers and counts the verdicts
 """
 
 import argparse
@@ -46,6 +56,7 @@ from pathlib import Path
 
 import build_entities
 import build_lexicon
+import harvest
 import llm
 from sources import EVIDENCE, GLOSSARY, cite, page, read_tsv, warnings, write_tsv
 
@@ -59,6 +70,8 @@ COLUMNS = ("id", "name", "class", "verses", "draft", "reference", "verdict", "re
 REFERENCE_COLUMNS = ("id", "name", "class", "verses", "entry", "other", "verdict", "reason")
 REDO = GLOSSARY / "review" / "2-redo"
 REDO_COLUMNS = ("id", "name", "class", "verses", "open", "redo", "reference", "required", "verdict", "reason")
+FALSE_FRIEND = GLOSSARY / "review" / "false-friend"
+FALSE_FRIEND_COLUMNS = ("id", "name", "class", "verses", "senses", "candidates", "verdict", "answer", "reason")
 REFERENCE_VERDICTS = {"words": ("wrong", "lacks"), "entities": ("wrong",)}
 # Words of a gloss that say nothing about its meaning
 EMPTY = set("to of the a an in and or be by from for with on who as his at is one".split())
@@ -215,6 +228,8 @@ def settle() -> None:
         lacking = {key for key, verdict in
                    judged(REFERENCE / f"{kind}.tsv", REFERENCE_COLUMNS, REFERENCE_VERDICTS[kind]).items()
                    if verdict == "lacks"}
+        if kind == "words":
+            lacking |= {(row["name"], row["class"]) for row in read_tsv(REDO / "added-words.tsv")}
         entries = module.load()
         none = {key for key, verdict in verdicts.items() if verdict == "none" and key in entries}
         missing = set(entries) - set(first) - set(redone)
@@ -222,6 +237,87 @@ def settle() -> None:
         print(f"{kind}: " + ", ".join(f"{n} {v}" for v, n in Counter(verdicts.values()).most_common())
               + f"; unsettled: {len(none | lacking | missing)}, with {len(lacking)} that lack a sense "
                 f"and {len(missing)} without a draft")
+        if kind == "words":
+            wanted = wanted_false_friends(first, redone, none | lacking | missing)
+            write_tsv(EVIDENCE / "unsettled-false-friends.tsv", columns, sorted(wanted))
+            print(f"settled words that need a value for their false friend: {len(wanted)}")
+
+
+def wanted_false_friends(first: dict, redone: dict, unsettled: set) -> set:
+    wanted = set()
+    for row in false_friend_check():
+        key = (row["name"], row["class"])
+        if row["verdict"] == "no" or key in unsettled:
+            continue
+        values = dict(re.findall(r"\(([a-h])\) ([^()]+)", row["candidates"]))
+        right = {values[part[-1]].strip().lower() for part in row["answer"].split(", ")} if row["verdict"] == "yes" else set()
+        found = {f.partition(":")[2].removeprefix("to ").lower()
+                 for draft in (first, redone) for f in false_friends(draft.get(key, {}))}
+        if not right & found:
+            wanted.add(key)
+    return wanted
+
+
+def settled(key: tuple, redone: dict, lacking: set) -> str:
+    """The draft whose senses stand for the word now."""
+    if key in lacking:
+        return "reference"
+    return {"redo": "redo", "none": "reference"}.get(redone.get(key), "open")
+
+
+def false_friend_table() -> None:
+    path = FALSE_FRIEND / "words.tsv"
+    if path.exists():
+        sys.exit(f"already there: {path}")
+    names = ("open", "reference", "draft", "redo")
+    found = dict(zip(names, drafts("lexicon", names)))
+    redone = judged(REDO / "words.tsv", REDO_COLUMNS, ("none",), ("redo", "open"))
+    lacking = {key for key, verdict in
+               judged(REFERENCE / "words.tsv", REFERENCE_COLUMNS, REFERENCE_VERDICTS["words"]).items()
+               if verdict == "lacks"}
+    rows, sources = [], Counter()
+    for lemma, pos, _, places, _ in harvest.lexicon():
+        key = (lemma, pos)
+        values = {}
+        for draft in found.values():
+            for flag in false_friends(draft.get(key, {})):
+                value = flag.partition(":")[2].removeprefix("to ")
+                values.setdefault(value.lower(), value)
+        if not values:
+            continue
+        source = settled(key, redone, lacking)
+        sources[source] += 1
+        senses = " ".join(f"({n}) {s['gloss_en']}" for n, s in enumerate(found[source][key]["senses"], 1))
+        candidates = " ".join(f"({letter}) {values[v]}" for letter, v in zip("abcdefgh", sorted(values), strict=False))
+        rows.append((len(rows) + 1, *key, quoted([build_lexicon.parse_cite(p) for p in places.split(", ")], 12),
+                     senses, candidates, "", "", ""))
+    write_tsv(path, FALSE_FRIEND_COLUMNS, rows)
+    print(f"{len(rows)} words; senses: " + ", ".join(f"{n} {s}" for s, n in sources.most_common()))
+
+
+def false_friend_check() -> list[dict]:
+    path = FALSE_FRIEND / "words.tsv"
+    asked, rows = read_tsv(path), read_tsv(path.with_name("words-judged.tsv"))
+    if len(asked) != len(rows):
+        sys.exit(f"{len(rows)} rows, not {len(asked)}")
+    bad = []
+    for before, after in zip(asked, rows):
+        senses = set(re.findall(r"\((\d+)\)", before["senses"]))
+        values = set(re.findall(r"\(([a-h])\)", before["candidates"]))
+        parts = after["answer"].split(", ") if after["answer"] else []
+        pattern = {"yes": r"(\d+)([a-h])", "value": r"(\d+)()"}.get(after["verdict"])
+        found = [re.fullmatch(pattern, part) for part in parts] if pattern else []
+        if [before[c] for c in FALSE_FRIEND_COLUMNS[:6]] != [after.get(c) for c in FALSE_FRIEND_COLUMNS[:6]]:
+            bad.append(f"{before['id']}: changed")
+        elif (after["verdict"] not in ("yes", "value", "no") or bool(parts) != bool(pattern)
+              or not all(m and m[1] in senses and (not m[2] or m[2] in values) for m in found)
+              or len(set(parts)) != len(parts)
+              or bool(after["reason"]) != (after["verdict"] != "yes")):
+            bad.append(f"{before['id']}: {after['verdict']!r}, {after['answer']!r}, {after['reason']!r}")
+    if bad:
+        sys.exit("\n".join(bad))
+    print("false friends: " + ", ".join(f"{n} {v}" for v, n in Counter(row["verdict"] for row in rows).most_common()))
+    return rows
 
 
 def main():
@@ -229,10 +325,11 @@ def main():
     modes = parser.add_subparsers(dest="mode", required=True)
     commands = {"tables": tables, "collect": collect,
                 "reference-tables": reference_tables, "reference-check": reference_check,
-                "redo-tables": redo_tables, "settle": settle}
+                "redo-tables": redo_tables, "settle": settle,
+                "false-friend-table": false_friend_table, "false-friend-check": false_friend_check}
     for name in commands:
         modes.add_parser(name)
-    return commands[parser.parse_args().mode]()
+    commands[parser.parse_args().mode]()
 
 
 if __name__ == "__main__":
