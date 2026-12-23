@@ -14,7 +14,7 @@ passages of the poem mean, to be copied to `resources/glossary/` of
 ## State
 
 - **[The whole glossary](#the-whole-glossary) is done**, and its tables are in
-  dante-corpus. What is left is a review by a person. The models were chosen in a
+  dante-corpus. The models were chosen in a
   [trial](trial/README.md); [review/README.md](review/README.md) says which drafts
   are used.
 - The tables in `build/` are made from the settled drafts of the open models only.

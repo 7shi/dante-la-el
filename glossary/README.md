@@ -1,8 +1,8 @@
 # Glossary
 
-**Status: complete, not reviewed by a person.** Every entry has a gloss, and the tables are in `resources/glossary/` of dante-corpus. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md). The terms of commercial models restrict the use of their output, so nothing of theirs is in the tables.
+**Status: complete.** Every entry has a gloss, and the tables are in `resources/glossary/` of dante-corpus. They are written by open models only, chosen in a [trial](trial/README.md): muse-glimmer-1.5 and, where its draft was wrong, mistral-5-nano. Which draft is used is decided in the [review](review/README.md). The terms of commercial models restrict the use of their output, so nothing of theirs is in the tables.
 
-No person has reviewed the glosses. The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
+The checks (`make check`) cover the format and that every entry is present, not whether a gloss is right.
 
 - Compared by a model with a reference by commercial models: see the [review](review/README.md).
 - The dates of persons have not been looked up in a reference work.

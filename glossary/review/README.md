@@ -2,7 +2,7 @@
 
 Which draft of the open models is used for each entry, and which entries are still open. Only the state that holds now is kept here; the tables of the single stages are in the history of the repository, up to commit `c7c5ff38`.
 
-No person has reviewed the glosses. All verdicts are by claude-opus-5-6.
+All verdicts are by claude-opus-5-6.
 
 ## Why the editions decide
 

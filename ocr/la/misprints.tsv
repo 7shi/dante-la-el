@@ -687,7 +687,7 @@ page	line	printed	fixed	applied	source	note
 1165	89	pere	pere-	yes	edition	The commentary (`pere` / `grini`), no hyphen printed at the line end; found by the read-through.
 1166	26	die	dic	yes	page	Gloss, `e` for `c`; the Latin verse (the commentary `in amorem`); the commentary (the verse `claritatem`); found by the read-through.
 1166	39	in amore	in amorem	yes	page	Gloss, `e` for `c`; the Latin verse (the commentary `in amorem`); the commentary (the verse `claritatem`); found by the read-through.
-1166	62	caritatem	claritatem	yes	page	Gloss, `e` for `c`; the Latin verse (the commentary `in amorem`); the commentary (the verse `claritatem`); found by the read-through.
+1166	62	caritatem	claritatem	no	page	May be Serravalle's word: the comment speaks of the favour shown to the three, and Dante has `carezza` (Par. 25:33); the Latin verse has `claritatem`; found by the read-through.
 1168	35	in aliis	in alios	yes	page	Italian verse XXV 74 (the Latin `tuum`); the Latin verse (the commentary `in alios`, `densus`); found by the read-through.
 1168	38	depressus	densus	yes	page	Italian verse XXV 74 (the Latin `tuum`); the Latin verse (the commentary `in alios`, `densus`); found by the read-through.
 1169	98	noritia	novitia	yes	page	Commentary, italic `r` for `v`; the commentary lemma (the verse `Misit se`); found by the read-through.
