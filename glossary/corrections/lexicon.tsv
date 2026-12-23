@@ -81,7 +81,7 @@ calere	noun	heat, ardour		muse-glimmer-1.5; Par. 31:140
 campo	noun	field, battlefield		muse-glimmer-1.5 (first draft)
 campo	noun	market-place, square		muse-glimmer-1.5 (first draft)
 campo	noun	camp		printed English; Inf. 22:1
-carezza	noun	beauty, brightness	false_friend:caress	muse-glimmer-1.5 (first draft); Par. 24:19; Par. 25:33 (Serravalle: “claritatis”)
+carezza	noun	intimacy, favour	false_friend:caress	muse-glimmer-1.5; Par. 24:19; Par. 25:33 (“beauty, brightness” renders the variants bellezza, chiarezza)
 caso	noun	chance, accident		muse-glimmer-1.5; Par. 14:4
 caso	noun	case, circumstance, occurrence		muse-glimmer-1.5; Par. 14:4
 caso	noun	drop		printed English; Par. 14:4
@@ -127,6 +127,9 @@ eterno	noun	the eternal self (the soul)	archaic	mistral-5-nano; Purg. 5:106
 etico	adjective	hectic	false_friend:ethical	printed English; Inf. 30:56
 fabbro	noun	smith, craftsman		muse-glimmer-1.5; Purg. 14:100 (Serravalle: “nomen proprium”)
 fabbro	noun	member of the Fabbro family		mistral-5-nano; Purg. 14:100 (Serravalle: “nomen proprium”)
+famiglia	noun	group, company		muse-glimmer-1.5 (first draft)
+famiglia	noun	household, family		muse-glimmer-1.5 (first draft)
+famiglia	noun	domestic		Temple Classics, Inf. 22:52 (Serravalle: “familiaris”)
 fante	noun	child, infant	archaic,false_friend	mistral-5-nano; Inf. 18:130; Purg. 25:61
 fante	noun	foot soldier	archaic	mistral-5-nano; Inf. 18:130; Purg. 25:61
 fante	noun	female servant	archaic,false_friend	muse-glimmer-1.5; Inf. 18:130; Purg. 25:61
@@ -369,6 +372,7 @@ scempio	noun	slaughter, carnage		muse-glimmer-1.5; Purg. 16:55
 scempio	noun	simple, uncompounded	archaic	muse-glimmer-1.5; Purg. 16:55
 scheggia	noun	splinter, chip, fragment		muse-glimmer-1.5; Inf. 18:71
 scheggia	noun	point, peak, jagged ridge	poetic	muse-glimmer-1.5; Inf. 18:71
+scuola	noun	school, group of followers		mistral-5-nano; without “shuttle”, which renders the variant spola in Purg. 31:96
 secca	noun	dry land, earth	false_friend:shoal	muse-glimmer-1.5; Inf. 34:113
 secolo	noun	world	false_friend:century	muse-glimmer-1.5; Par. 33:95
 secolo	noun	age, era	false_friend:century	muse-glimmer-1.5; Par. 33:95

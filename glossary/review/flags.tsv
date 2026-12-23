@@ -26,6 +26,7 @@ Peana	noun	1	Paean	poetic	drop
 Poluce	noun	1	Pollux	latinism	drop
 Poluce	noun	1	Pollux	poetic	drop
 Rife	adjective	1	Rhipean	poetic	drop
+Sipa	noun	1	yes	gallicism	drop
 Siringa	noun	1	Syrinx, a nymph	poetic	drop
 Stige	noun	1	Styx	poetic	drop
 Stige	noun	1	Styx	realm_term	add
@@ -55,6 +56,7 @@ alba	noun	1	dawn	poetic	drop
 albero	noun	2	mast	archaic	drop
 alchimia	noun	1	alchemy	latinism	drop
 alloro	noun	1	laurel	poetic	drop
+alluminare	noun	1	illuminating, manuscript illumination	gallicism	add
 alluminare	noun	1	illuminating, manuscript illumination	latinism	drop
 alpestre	adjective	1	alpine, rugged, mountainous	poetic	drop
 alterazione	noun	1	change, alteration	latinism	drop
@@ -63,6 +65,7 @@ alto	adjective	2	deep, profound	archaic	drop
 altrui	adjective	1	another's, someone else's	archaic	drop
 altura	noun	1	height, high place	archaic	drop
 altura	noun	1	height, high place	poetic	drop
+amanza	noun	1	love	gallicism	add
 ambo	adjective	1	both	archaic	drop
 ambrosia	noun	1	ambrosia	poetic	drop
 amen	noun	1	amen	latinism	drop
@@ -76,6 +79,7 @@ antivedere	noun	1	foresight, prophecy	latinism	drop
 apparenza	noun	1	appearance, show	poetic	drop
 appetibile	adjective	1	desirable, appetible	latinism	drop
 apprendere	verb	3	to catch, seize	poetic	drop
+approcciare	verb	1	to approach, draw near	gallicism	add
 arbitrio	noun	1	free will, will	latinism	drop
 arcanamente	adverb	1	secretly, mysteriously	latinism	drop
 arcanamente	adverb	1	secretly, mysteriously	poetic	drop
@@ -126,6 +130,7 @@ bellezza	noun	1	beauty, loveliness	poetic	drop
 bene	adverb	2	indeed, truly	archaic	drop
 benignità	noun	1	kindness, benevolence	latinism	drop
 benigno	adjective	1	kind, benevolent, gentle	poetic	drop
+beninanza	noun	1	benignity, goodness, kindness	gallicism	add
 benvoglienza	noun	1	goodwill, benevolence	latinism	drop
 bestemmia	noun	1	blasphemy	latinism	drop
 bestiale	adjective	1	bestial, brutal, animal-like	latinism	drop
@@ -176,6 +181,7 @@ celeste	adjective	1	celestial, heavenly	poetic	drop
 celestiale	adjective	1	celestial, heavenly	latinism	drop
 cencro	noun	1	mythical serpent	poetic	drop
 cennamella	noun	1	pipe, cornet	archaic	add
+cennamella	noun	1	pipe, cornet	gallicism	add
 centauro	noun	1	centaur	poetic	drop
 centesimo	noun	1	hundredth	archaic	drop
 centro	noun	1	centre	latinism	drop
@@ -259,6 +265,7 @@ cupidigia	noun	1	greed, covetousness	archaic	drop
 cupidigia	noun	1	greed, covetousness	latinism	drop
 cupidità	noun	1	desire, greed	latinism	drop
 cupo	noun	1	the deep, abyss	archaic	drop
+dannaggio	noun	1	damage, harm	gallicism	add
 dea	noun	1	goddess	poetic	drop
 decima	noun	1	tithe	latinism	drop
 decreto	adjective	1	appointed, decreed	latinism	drop
@@ -279,6 +286,7 @@ detto	adjective	1	said, aforesaid	poetic	drop
 devotamente	adverb	1	devoutly	latinism	drop
 devozione	noun	1	devotion	archaic	drop
 devozione	noun	1	devotion	latinism	drop
+difalta	noun	1	fault, default, trespass	gallicism	add
 difensione	noun	1	defence, protection	latinism	drop
 differenza	noun	1	difference	latinism	drop
 dimensione	noun	1	dimension, extent	latinism	drop
@@ -291,6 +299,7 @@ dischiudere	verb	3	to shut off, to exclude	latinism	drop
 discorrere	noun	1	outflow, course	archaic	add
 discosceso	adjective	1	steep, precipitous	poetic	drop
 diseguaglianza	noun	1	inequality, unevenness	archaic	drop
+disianza	noun	1	desire, longing	gallicism	add
 dispensa	noun	1	digestion	archaic	add
 dispensa	noun	2	dominion, dispensation	archaic	add
 disposizione	noun	1	disposition, state	latinism	drop
@@ -298,7 +307,9 @@ distinzione	noun	1	distinction, difference	latinism	drop
 diurno	adjective	1	diurnal, of the day	latinism	drop
 divino	adjective	1	divine, godly	latinism	drop
 divisione	noun	1	division, faction	latinism	drop
+dolzore	noun	1	sweetness	gallicism	add
 domanda	noun	1	question, request	archaic	drop
+donneare	verb	1	to hold converse, to be intimate with	gallicism	add
 dote	noun	2	endowment, gift, advantage	archaic	drop
 dottrina	noun	1	doctrine, teaching	latinism	drop
 dove	noun	1	place	poetic	drop
@@ -350,6 +361,7 @@ etico	adjective	1	hectic	archaic	add
 etternalmente	adverb	1	eternally, forever	archaic	drop
 excelsus	adjective	1	high, lofty	poetic	drop
 face	noun	1	torch, flame	archaic	drop
+fallanza	noun	1	fault, failure	gallicism	add
 falsificato	adjective	1	falsified, refuted	latinism	drop
 falsità	noun	1	falsehood, deceit	latinism	drop
 fato	noun	1	fate, destiny, decree	poetic	drop
@@ -392,6 +404,7 @@ forsennato	adjective	1	mad, furious	archaic	drop
 fortuna	noun	3	storm	archaic	add
 fortuna	noun	3	storm	poetic	drop
 fossato	noun	1	ditch, trench	latinism	drop
+francescamente	adverb	1	in French fashion	gallicism	drop
 franchezza	noun	1	freedom, boldness	archaic	add
 franco	adjective	1	free	archaic	drop
 frasca	noun	1	branch, twig, spray	poetic	drop
@@ -399,6 +412,7 @@ fratello	noun	1	brother	archaic	drop
 frusto	noun	1	crust, scrap	poetic	drop
 fumo	noun	1	smoke, vapour, mist	archaic	drop
 furia	noun	2	fury, panic, rout	poetic	drop
+gaggio	noun	1	reward, pay	gallicism	add
 gaio	adjective	1	joyful, glad	poetic	drop
 garofano	noun	1	clove (spice)	archaic	drop
 gaudioso	adjective	1	joyful, glad	latinism	drop
@@ -408,10 +422,12 @@ gentile	noun	1	noble, aristocrat	archaic	add
 geomante	noun	1	geomancer	latinism	drop
 ghermire	verb	1	to clutch, to seize	archaic	drop
 ghianda	noun	1	acorn	poetic	drop
+gibetto	noun	1	gibbet, gallows	gallicism	add
 gioia	noun	2	jewel, gem	poetic	drop
 giostra	noun	2	(figurative) struggle, conflict	poetic	drop
 giovinetto	noun	1	young man, youth	poetic	drop
 giubileo	noun	1	jubilee	latinism	drop
+giuggiare	verb	1	to judge	gallicism	add
 giunco	noun	1	rush	poetic	drop
 gloriare	verb	1	to boast, to glory	poetic	drop
 gorgo	noun	1	whirlpool, eddy	archaic	drop
@@ -427,6 +443,7 @@ greve	adjective	1	heavy, grievous	archaic	drop
 grifone	noun	1	griffin	poetic	drop
 grigio	adjective	1	grey	archaic	drop
 gromma	noun	1	crust	archaic	drop
+guasco	noun	1	a Gascon	gallicism	drop
 guercio	adjective	2	(figurative) biased, perverse	poetic	drop
 gustare	noun	1	tasting, taste	latinism	drop
 honne	adverb	1	thereof	archaic	add
@@ -532,6 +549,7 @@ litterato	noun	1	learned man, scholar	latinism	drop
 liuto	noun	1	lute	archaic	drop
 loico	noun	1	logician	latinism	drop
 lonza	noun	1	leopard, panther	archaic	add
+lonza	noun	1	leopard, panther	gallicism	add
 loquela	noun	1	speech, language	archaic	drop
 lunare	noun	1	moon	poetic	drop
 luogo	noun	1	place, spot	archaic	drop
@@ -553,6 +571,7 @@ mancia	noun	1	gift, offering	latinism	drop
 manifesto	adjective	1	manifest, evident, clear	latinism	drop
 manifesto	adjective	1	manifest, evident, clear	poetic	drop
 manto	noun	1	mantle, cloak	archaic	drop
+marescalco	noun	1	marshal, commander	gallicism	drop
 marina	noun	2	seashore, coast	archaic	drop
 martire	noun	1	torment, suffering	latinism	drop
 martirio	noun	1	torment, torture	latinism	drop
@@ -581,6 +600,7 @@ ministra	noun	1	minister, female minister	latinism	drop
 ministrare	verb	1	to serve, minister	latinism	drop
 mirabilmente	adverb	1	wondrously, marvellously	poetic	drop
 miracolo	noun	1	miracle	latinism	drop
+miraglio	noun	1	mirror	gallicism	add
 mirra	noun	1	myrrh	latinism	drop
 mobile	adjective	2	fickle, changeable	poetic	drop
 molle	adjective	2	yielding, effeminate, luxurious	archaic	drop
@@ -640,6 +660,7 @@ ondeggiare	noun	1	rippling, undulation	poetic	drop
 onoranza	noun	1	honour, renown	archaic	drop
 opposizione	noun	1	opposition	latinism	drop
 orazione	noun	1	prayer, oration	poetic	drop
+oriafiamma	noun	1	oriflame, golden standard	gallicism	add
 orientale	adjective	1	eastern, of the east	poetic	drop
 oriente	noun	1	east	latinism	drop
 orizzonte	noun	1	horizon	latinism	drop
@@ -647,7 +668,9 @@ ormai	adverb	1	now, already	archaic	drop
 orsa	noun	2	Ursa, the bear constellation	poetic	drop
 osanna	noun	1	hosanna	latinism	drop
 osare	verb	1	to dare, to venture	archaic	drop
+ostello	noun	1	dwelling, abode	gallicism	add
 ostello	noun	2	inn, lodging	archaic	drop
+ostello	noun	2	inn, lodging	gallicism	add
 ostendale	noun	1	banner, standard	poetic	drop
 ottuso	adjective	1	blunt, obtuse	latinism	drop
 ove	adverb	1	where	archaic	drop
@@ -736,6 +759,7 @@ proferta	noun	1	offer, proffer	latinism	drop
 progenie	noun	1	progeny, offspring, descendants	latinism	drop
 promessione	noun	1	promise	latinism	drop
 proporzione	noun	1	proportion	latinism	drop
+provenzale	noun	1	Provençal	gallicism	drop
 provvedimento	noun	1	provision, arrangement	archaic	drop
 prudenza	noun	1	prudence, wisdom	latinism	drop
 pruno	noun	1	thorn, thorn bush	archaic	drop
@@ -782,6 +806,7 @@ remunerare	noun	1	reward, recompense	latinism	drop
 renduto	adjective	1	given over, surrendered	archaic	add
 renduto	adjective	1	given over, surrendered	latinism	drop
 repentino	adverb	1	suddenly	archaic	drop
+respitto	noun	1	trust, confidence	gallicism	add
 resurrezione	noun	1	resurrection	latinism	drop
 retaggio	noun	1	inheritance, heritage	latinism	drop
 retto	noun	1	right angle	latinism	drop
@@ -943,6 +968,7 @@ supino	adjective	1	lying on the back, face upward	latinism	drop
 supplicare	verb	1	to implore, beg	latinism	drop
 sussistenza	noun	1	existence, being	poetic	drop
 sì	adverb	2	till, until	archaic	add
+tamburo	noun	1	drum	gallicism	drop
 tema	noun	1	fear, dread	archaic	drop
 temperare	noun	1	tempering, blending	archaic	drop
 teodia	noun	1	divine song, hymn	archaic	drop
@@ -971,6 +997,7 @@ trasmutabile	adjective	1	changeable, mutable	latinism	drop
 trasmutabile	adjective	1	changeable, mutable	poetic	drop
 trastullo	noun	1	recreation, amusement, play	poetic	drop
 tregua	noun	1	truce, ceasefire	archaic	drop
+tregua	noun	1	truce, ceasefire	gallicism	drop
 trescare	verb	1	to dance, skip, leap	archaic	add
 triangolo	noun	1	triangle	latinism	drop
 tricordo	adjective	1	three-stringed	poetic	drop
@@ -1006,6 +1033,7 @@ vangelo	noun	1	gospel	archaic	drop
 vapore	noun	3	effluence (figurative)	poetic	drop
 variare	noun	1	varying, change	archaic	drop
 variazione	noun	1	diversity, variety	latinism	drop
+veglio	noun	1	old man	gallicism	add
 veicolo	noun	1	vehicle, chariot	archaic	drop
 venerato	adjective	1	venerated, revered	latinism	drop
 verace	adjective	1	true, real	latinism	drop
@@ -1027,6 +1055,7 @@ vimine	noun	1	withy, wicker rod	archaic	drop
 vincastro	noun	1	shepherd's staff	archaic	drop
 violento	noun	1	violent person, violent offender	archaic	drop
 violenza	noun	1	violence, force	latinism	drop
+visaggio	noun	1	face, visage	gallicism	add
 visiera	noun	1	visor	archaic	drop
 visivo	adjective	1	visual, of sight	latinism	drop
 viso	noun	2	sight, eyes	archaic	add

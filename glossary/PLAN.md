@@ -98,10 +98,12 @@ mistral-5-nano. They were compared with a reference and with the verse
 ([review/README.md](review/README.md)). The editions of this repository, the reason
 why the glossary is made here, were hardly used for that. From here on they decide.
 
-1. **Settle the last four words.** `gesta` (Serravalle has a company of warriors, but
+1. **Settle the last words.** `gesta` (Serravalle has a company of warriors, but
    no English does), `rompere` (*Inf.* 5:55, given over to a vice), and `fonda` and
    `ibornio`, where Oelsner has another word (`variants.tsv`), need an English gloss
-   that the editions bear out.
+   that the editions bear out. So does `scola` in *Purg.* 31:96: a light boat
+   (Serravalle: “navicula valde levis”), for which no draft has a gloss; the sense is
+   missing under `scuola`. `carezza` “intimacy, favour” fits *Par.* 25:33, less 24:19.
 2. **Find the value of 48 `false_friend`s** (`evidence/unsettled-false-friends.tsv`).
    For some both open models were asked and gave no right one; the others, in
    `corrections/`, have not been asked yet (`scripts/false_friends.py draft`).
@@ -113,10 +115,10 @@ why the glossary is made here, were hardly used for that. From here on they deci
    Not found this way: a sense missing in a verse whose English has a word of the
    gloss by chance. Not looked at closely: the most frequent verbs (`essere`,
    `avere`).
-4. **Review the flags, variants, and homographs.** `archaic`, `poetic`, `latinism`,
-   and `realm_term` are done (`review/flags.tsv`). Not done: `false_friend` for the
-   senses added in step 3, `gallicism`, words in `variants.tsv`, and homographs such
-   as `Sesto` (person and place).
+4. **Review the flags, variants, and homographs.** Done (`review/flags.tsv`; three
+   words of `variants.tsv` had a gloss of the variant or lacked a sense; names that
+   several persons or places share are told apart, or their gloss names none), except
+   `false_friend` for the senses added in step 3.
 5. `make check` with nothing missing, then update README.md.
 6. After confirmation, copy the tables and run `make check` in dante-corpus.
 

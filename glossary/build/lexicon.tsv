@@ -519,7 +519,7 @@ Simone	noun	1	Simon Magus
 Simonide	noun	1	Greek lyric poet	
 Sinigaglia	noun	1	Senigallia (town)	
 Sinon	noun	1	Sinon	
-Sipa	noun	1	yes	gallicism
+Sipa	noun	1	yes	
 Siringa	noun	1	Syrinx, a nymph	
 Siviglia	noun	1	Seville	
 Soave	noun	1	Swabia	
@@ -817,7 +817,7 @@ allora	adverb	1	then, at that time
 alloro	noun	1	laurel	
 allotta	adverb	1	then, at that time	archaic
 allumare	verb	1	to kindle, light, illuminate	verb:light
-alluminare	noun	1	illuminating, manuscript illumination	
+alluminare	noun	1	illuminating, manuscript illumination	gallicism
 alluminare	verb	1	to illuminate, enlighten	verb:light
 allungare	verb	1	to lengthen, to extend	verb:change
 allungare	verb	2	to go away, to go off	verb:motion
@@ -851,7 +851,7 @@ alvo	noun	1	womb, belly, interior	poetic
 alzare	verb	1	to raise, to lift	verb:motion
 alzato	adjective	1	tucked up, girt up	
 amante	noun	1	lover	
-amanza	noun	1	love	archaic,poetic
+amanza	noun	1	love	archaic,poetic,gallicism
 amare	verb	1	to love	verb:emotion
 amaro	adjective	1	bitter, painful	
 amaro	noun	1	bitterness	
@@ -991,7 +991,7 @@ appresso	adverb	1	after, afterwards	archaic
 appresso	adverb	2	near, next	
 apprestare	verb	1	to prepare, make ready	verb:change
 apprezzare	verb	1	to value, to esteem, to prize	verb:cognition
-approcciare	verb	1	to approach, draw near	verb:motion
+approcciare	verb	1	to approach, draw near	gallicism,verb:motion
 approdare	verb	1	to benefit	archaic,false_friend:dock,verb:social
 appropinquare	verb	1	to draw near, to approach	verb:motion
 appropriare	verb	1	to appropriate, to annex to oneself	verb:possession
@@ -1319,7 +1319,7 @@ beneficio	noun	1	benefit, favour, good office
 benignamente	adverb	1	kindly, gently	
 benignità	noun	1	kindness, benevolence	
 benigno	adjective	1	kind, benevolent, gentle	
-beninanza	noun	1	benignity, goodness, kindness	poetic
+beninanza	noun	1	benignity, goodness, kindness	poetic,gallicism
 benvoglienza	noun	1	goodwill, benevolence	
 bere	noun	1	drinking, drink	
 bere	verb	1	to drink	verb:body
@@ -1540,7 +1540,7 @@ carcere	noun	1	prison
 carcere	noun	2	burden, load	archaic
 cardinale	noun	1	cardinal	
 cardine	noun	1	hinge, pivot	
-carezza	noun	1	beauty, brightness	false_friend:caress
+carezza	noun	1	intimacy, favour	false_friend:caress
 caribo	noun	1	round dance, ring dance	archaic
 caricare	verb	1	to load, burden	verb:contact
 caricato	adjective	1	laden, loaded	
@@ -1603,7 +1603,7 @@ cenare	verb	1	to sup, dine	verb:body
 cencro	noun	1	mythical serpent	latinism
 cenere	noun	1	ashes	
 cenit	noun	1	zenith	
-cennamella	noun	1	pipe, cornet	archaic
+cennamella	noun	1	pipe, cornet	archaic,gallicism
 cenno	noun	1	signal, sign, gesture	
 centauro	noun	1	centaur	
 centesimo	adjective	1	hundredth	
@@ -2133,7 +2133,7 @@ custodire	verb	1	to preserve, guard	verb:possession
 cuticagna	noun	1	scalp	archaic
 dallato	adverb	1	beside, at the side, aside	archaic
 damma	noun	1	hind	
-dannaggio	noun	1	damage, harm	archaic
+dannaggio	noun	1	damage, harm	archaic,gallicism
 dannare	verb	1	to condemn, damn	verb:social
 dannato	adjective	1	damned, condemned	
 danno	noun	1	harm, damage, loss	
@@ -2233,7 +2233,7 @@ dibattere	verb	2	to toss, wrench	verb:motion
 dichiarare	verb	1	to declare, explain, make clear	verb:speech
 dieta	noun	1	diet, abstinence	
 dietro	adverb	1	behind, at the back	
-difalta	noun	1	fault, default, trespass	archaic
+difalta	noun	1	fault, default, trespass	archaic,gallicism
 difendere	verb	1	to defend, protect	verb:conflict
 difendere	verb	2	to hinder, prevent	archaic,false_friend:defend,verb:conflict
 difensione	noun	1	defence, protection	
@@ -2381,7 +2381,7 @@ disfrenato	adjective	1	unbridled, unrestrained	poetic
 disgiunto	adjective	1	separated, severed	
 disgravare	verb	1	to relieve, unburden	verb:social
 disgrievare	verb	1	to unload, relieve	verb:change
-disianza	noun	1	desire, longing	archaic
+disianza	noun	1	desire, longing	archaic,gallicism
 disiato	adjective	1	desired, longed-for	archaic
 disigillare	verb	1	to melt, to dissolve	verb:change
 dislagare	verb	1	to rise, to spread out	verb:motion
@@ -2502,7 +2502,7 @@ dolere	verb	1	to grieve, to suffer pain, to lament	verb:emotion
 dolorare	verb	1	to grieve, suffer pain	archaic,verb:emotion
 dolore	noun	1	pain, grief, sorrow	
 doloroso	adjective	1	painful, sorrowful	
-dolzore	noun	1	sweetness	archaic
+dolzore	noun	1	sweetness	archaic,gallicism
 domanda	noun	1	question, request	
 domandare	noun	1	asking, request	
 domandare	verb	1	to ask, to request	verb:speech
@@ -2510,7 +2510,7 @@ domare	verb	1	to subdue, tame	verb:conflict
 dominazione	noun	1	Dominion	
 donare	verb	1	to give, bestow, grant	verb:possession
 donna	noun	1	woman, lady	
-donneare	verb	1	to hold converse, to be intimate with	archaic,verb:speech
+donneare	verb	1	to hold converse, to be intimate with	archaic,gallicism,verb:speech
 donnescamente	adverb	1	womanly, queenly	poetic
 donno	noun	1	lord, master	archaic
 dono	noun	1	gift, present	
@@ -2684,7 +2684,7 @@ falcone	noun	1	falcon
 falconiere	noun	1	falconer	
 falda	noun	1	flake, sheet	poetic
 fallace	adjective	1	deceptive, deceitful	
-fallanza	noun	1	fault, failure	archaic
+fallanza	noun	1	fault, failure	archaic,gallicism
 fallare	verb	1	to fail, be lacking, be wanting	verb:change
 fallare	verb	2	to err, sin, offend	verb:social
 fallire	verb	1	to fail, lack, fall short	verb:change
@@ -2703,6 +2703,7 @@ fama	noun	1	reputation, fame
 fame	noun	1	hunger	
 famiglia	noun	1	group, company	
 famiglia	noun	2	household, family	
+famiglia	noun	3	domestic	
 familiare	noun	1	familiar, attendant	
 famoso	adjective	1	famous, renowned	
 fanciulla	noun	1	maiden, young girl	
@@ -2963,7 +2964,7 @@ fossa	noun	2	grave
 fossato	noun	1	ditch, trench	
 fosso	noun	1	ditch, fosse, trench	
 fracasso	noun	1	crash, loud noise	
-francescamente	adverb	1	in French fashion	gallicism
+francescamente	adverb	1	in French fashion	
 francesco	adjective	1	French	
 francheggiare	verb	1	to fortify, strengthen	verb:change
 franchezza	noun	1	freedom, boldness	archaic,false_friend:candour
@@ -3039,7 +3040,7 @@ futuro	adjective	1	future, to come
 futuro	noun	1	the future	
 gabbo	noun	1	jest, mockery, sport	archaic
 gaetto	adjective	1	mottled, spotted	archaic
-gaggio	noun	1	reward, pay	archaic
+gaggio	noun	1	reward, pay	archaic,gallicism
 gaio	adjective	1	joyful, glad	
 galeotto	noun	1	steersman, pilot	archaic,false_friend:convict
 galla	noun	1	acorn	archaic
@@ -3096,7 +3097,7 @@ giallo	adjective	1	yellow
 giallo	noun	1	yellow	
 giardino	noun	1	garden	
 gibbo	noun	1	hump, hill	
-gibetto	noun	1	gibbet, gallows	archaic
+gibetto	noun	1	gibbet, gallows	archaic,gallicism
 giga	noun	1	viol, fiddle	gallicism
 gigante	noun	1	giant	
 giglio	noun	1	lily	
@@ -3138,7 +3139,7 @@ giudicare	verb	1	to judge	verb:cognition
 giudice	noun	1	judge	
 giudice	noun	2	judge of Gallura in Sardinia	
 giudizio	noun	1	judgment, decision	
-giuggiare	verb	1	to judge	archaic,verb:cognition
+giuggiare	verb	1	to judge	archaic,gallicism,verb:cognition
 giunco	noun	1	rush	
 giungere	verb	1	to arrive, to reach	verb:motion
 giungere	verb	2	to join, to add	verb:contact
@@ -3271,7 +3272,7 @@ guardia	noun	1	guard, guardian
 guardia	noun	2	protection, defence	
 guari	adverb	1	long, a while	archaic
 guarire	verb	1	to cure, heal	verb:body
-guasco	noun	1	a Gascon	gallicism
+guasco	noun	1	a Gascon	
 guastare	verb	1	to destroy, to ruin, to lay waste	archaic,verb:change
 guastatore	noun	1	destroyer, ravager	
 guasto	adjective	1	ruined, destroyed	
@@ -3831,7 +3832,7 @@ lontanare	verb	1	to move away, recede	verb:motion
 lontano	adjective	1	distant, far away	
 lontano	adverb	1	far, far away, at a distance	
 lontra	noun	1	otter	
-lonza	noun	1	leopard, panther	archaic,false_friend:loin
+lonza	noun	1	leopard, panther	archaic,gallicism,false_friend:loin
 loquela	noun	1	speech, language	latinism
 lordo	adjective	1	filthy, dirty, foul	
 lordura	noun	1	filth, foulness	
@@ -3962,7 +3963,7 @@ marcio	adjective	1	foul, rotten
 marcito	adjective	1	rotten, putrid	
 mare	noun	1	sea	
 mareggiare	verb	1	to rage like the sea, to be turbulent	verb:motion
-marescalco	noun	1	marshal, commander	gallicism
+marescalco	noun	1	marshal, commander	
 margarita	noun	1	pearl	latinism,poetic,false_friend:daisy
 margherita	noun	1	pearl	archaic,false_friend:daisy
 margine	noun	1	margin, edge, bank	
@@ -4112,7 +4113,7 @@ mio	adjective	1	my, mine
 mirabile	adjective	1	wondrous, marvellous	poetic
 mirabilmente	adverb	1	wondrously, marvellously	
 miracolo	noun	1	miracle	
-miraglio	noun	1	mirror	
+miraglio	noun	1	mirror	gallicism
 mirare	verb	1	to look at, gaze	verb:perception
 mirare	verb	2	to marvel	verb:emotion
 miro	adjective	1	wondrous, marvellous	poetic
@@ -4487,7 +4488,7 @@ organo	noun	1	organ, musical instrument
 organo	noun	2	organ, bodily part or faculty	
 orgoglio	noun	1	pride, arrogance	
 orgoglioso	adjective	1	proud, arrogant	
-oriafiamma	noun	1	oriflame, golden standard	
+oriafiamma	noun	1	oriflame, golden standard	gallicism
 orientale	adjective	1	eastern, of the east	
 oriente	noun	1	east	
 originare	verb	1	to originate, to derive	verb:being
@@ -4524,8 +4525,8 @@ ossame	noun	1	bones
 osservare	verb	1	to observe, watch	verb:perception
 osso	noun	1	bone	
 ostante	adjective	1	opposing, standing in the way	
-ostello	noun	1	dwelling, abode	archaic,false_friend:hostel
-ostello	noun	2	inn, lodging	
+ostello	noun	1	dwelling, abode	archaic,gallicism,false_friend:hostel
+ostello	noun	2	inn, lodging	gallicism
 ostendale	noun	1	banner, standard	
 otta	noun	1	hour	archaic
 ottava	noun	1	eighth	
@@ -5118,7 +5119,7 @@ prova	noun	5	vying with one another (a prova)
 provare	verb	1	to try, test, prove	verb:cognition
 provare	verb	2	to experience, undergo	verb:cognition
 provenzale	adjective	1	Provençal, of Provence	
-provenzale	noun	1	Provençal	gallicism
+provenzale	noun	1	Provençal	
 provincia	noun	1	province	
 provo	adverb	1	near, at hand	archaic
 provvedere	noun	1	providence, provision	
@@ -5375,7 +5376,7 @@ reprimere	verb	1	to repress, restrain	verb:change
 requiescere	verb	1	to rest, be at rest	archaic,verb:position
 resistenza	noun	1	resistance	
 respirare	verb	1	to breathe	verb:body
-respitto	noun	1	trust, confidence	archaic
+respitto	noun	1	trust, confidence	archaic,gallicism
 restare	verb	1	to remain, stay	verb:position
 restare	verb	2	to stop, halt	verb:position
 restringere	verb	1	to draw together, contract, restrain	verb:change
@@ -5932,7 +5933,6 @@ scudo	noun	2	(figurative) screen, protection
 scuffare	verb	1	to puff, snort	verb:sound
 scuoiare	verb	1	to flay, skin	verb:conflict
 scuola	noun	1	school, group of followers	
-scuola	noun	2	shuttle, bobbin	archaic,false_friend:school
 scuotere	verb	1	to shake	verb:motion
 scuotere	verb	2	to shake off, to cast off	verb:motion
 scuotere	verb	3	to start, to startle	verb:motion
@@ -6593,7 +6593,7 @@ talento	noun	1	wish, desire	false_friend:talent
 talora	adverb	1	sometimes, occasionally	
 talpa	noun	1	mole	
 talvolta	adverb	1	sometimes, occasionally	
-tamburo	noun	1	drum	gallicism
+tamburo	noun	1	drum	
 tan	adverb	1	so, so much	gallicism
 tana	noun	1	den, lair	
 tanaglia	noun	1	pincers, tongs	
@@ -6830,7 +6830,7 @@ traviare	verb	1	to lead astray, to divert	verb:guidance
 travolgere	verb	1	to distort, twist	false_friend:overwhelm,verb:change
 travolto	adjective	1	transposed	false_friend:swept away
 treccia	noun	1	tress, braid	
-tregua	noun	1	truce, ceasefire	gallicism
+tregua	noun	1	truce, ceasefire	
 tremante	adjective	1	trembling, shaking	
 tremare	noun	1	trembling, quaking	
 tremare	verb	1	to tremble, quake, shudder	verb:body
@@ -7024,7 +7024,7 @@ vedovo	adjective	1	widowed, bereft
 veduta	noun	1	sight, view	
 veggia	noun	1	cask, barrel	archaic
 vegliare	verb	1	to watch, keep awake, stay awake	verb:perception
-veglio	noun	1	old man	archaic
+veglio	noun	1	old man	archaic,gallicism
 veicolo	noun	1	vehicle, chariot	
 veire	verb	1	to see	gallicism,verb:perception
 vela	noun	1	sail	
@@ -7165,7 +7165,7 @@ virtualmente	adverb	1	potentially, in potential	latinism,false_friend:virtually
 virtù	noun	1	virtue, excellence, goodness	
 virtù	noun	2	power, strength, force	
 virum	noun	1	man	latinism
-visaggio	noun	1	face, visage	poetic
+visaggio	noun	1	face, visage	poetic,gallicism
 visibile	adjective	1	visible	
 visiera	noun	1	visor	
 visione	noun	1	vision, dream	
