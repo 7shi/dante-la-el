@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated translation (`verse/en/it/paradiso/*.txt`) and commentary (`commentary/en/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated translation (`verse/en/it/paradiso/*.txt`) and commentary (`commentary/en/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -20,6 +20,16 @@ Shared by the three languages:
 
 - **Closing quotation marks**: the full stop or comma stands outside the marks in some cantos (mostly 5, 8, 9, 17–19, 24, 26–28, 30), as in the base text, and inside in others (mostly 2–4, 21–23, 25, 31). Both occur in 7, 13–17, 26, 29 and 31.
 - **Spelling**: American in the verse, except Canto 31 ("splendour", "labour", "ardour") and once in 7. In the commentary British forms stand in 26, 31 and 32 ("centre", "fulfilment"), and beside American ones in 3, 5 and 31.
+
+### Status (2026-12-25)
+
+Not applied:
+
+- The closing quotation marks and the spelling (choices, left for the merge).
+
+Still open (`verse/` is not changed):
+
+- The Latin and Hebrew of the base text, translated in the verse.
 
 ## Canto 1
 
@@ -73,6 +83,16 @@ No major errors found.
 1. The hour (noon) and the sphere of fire (ll. 43–45, 79–81).
 2. Optional: the names of the four circles, the two peaks.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The hour of the ascent, noon (ll. 43–45), in §5; the sphere of fire (ll. 79–81) in §7; air and fire as the "light bodies" (l. 99) in §8.
+
+Not applied (optional):
+
+- The names of the four circles, the two peaks, Aristotle and the harmony of the heavens.
+
 ## Canto 2
 
 References:
@@ -117,6 +137,12 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues. The order of ll. 73–76 could be made easier.
+
+### Status (2026-12-25)
+
+Not applied:
+
+- Cain in the moon (*Inf.* xx. 126), optional; the order of ll. 73–76 (a matter of style).
 
 ## Canto 3
 
@@ -164,6 +190,16 @@ No major errors found.
 1. ll. 88–90 in the commentary.
 2. Optional: the qualification of ll. 101–102.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §6/§7 → 73–90, 91–99, and ll. 88–90 (every place in heaven is paradise) discussed at the end of §6.
+
+Not applied:
+
+- The qualification of ll. 101–102 (not every vow is accepted), optional.
+
 ## Canto 4
 
 References:
@@ -208,6 +244,17 @@ No major errors found.
 
 1. Alcmaeon (ll. 100–105).
 2. The ranges of §4–§6.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §4–§6 → 40–48, 49–63, 64–75.
+- Alcmaeon (ll. 100–105: Eriphyle, Amphiaraus, *Inf.* xx, *Purg.* xii) added in §8.
+
+Not applied:
+
+- The other readings of *argomento di fede* (optional); Tobit / Tobias (minor).
 
 ## Canto 5
 
@@ -255,6 +302,13 @@ No major errors found.
 1. The pardoners (ll. 79–81).
 2. The range of §6, and ll. 82–84.
 3. l. 87.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §6–§8 → 61–72, 73–84, 85–96.
+- The pardoners as the "evil greed" (ll. 79–81, with xxix. 118–126) and the lamb (ll. 82–84) added at the end of §7; l. 87 (the equator, the equinoctial point, the sun) in §8.
 
 ## Canto 6
 
@@ -310,6 +364,13 @@ No major errors found.
 1. ll. 19–21 and ll. 43–54 in the commentary.
 2. The range of §8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 97–111, 112–126.
+- ll. 19–21 (a truth of faith as plain as a contradiction, cf. ii. 43–45) in §3; the heroes of the Republic, the "Arabs" and Fiesole (ll. 43–54) in §4.
+
 ## Canto 7
 
 References:
@@ -358,6 +419,16 @@ No major errors found.
 1. The range of §4.
 2. Optional: the double light of l. 6.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §4/§5 → 34–51, 52–60.
+
+Not applied:
+
+- The double light of l. 6 and the difficulty of ll. 70–72, both optional.
+
 ## Canto 8
 
 References:
@@ -405,6 +476,20 @@ All line ranges are contiguous and fit the discussion.
 
 1. The change from Thrones to Principalities (ll. 34–37).
 2. l. 96 "as you now turn your back".
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The Thrones of the *Convivio* (ii. 6) and the later Principalities (xxviii) added to §3, with the reference's caution that "princes" may be general.
+
+Not applied:
+
+- The winds of ll. 22–23 and the generosity of Charles II (optional).
+
+Still open (`verse/` is not changed):
+
+- l. 96 "as you now turn your back".
 
 ## Canto 9
 
@@ -457,6 +542,21 @@ No major errors found.
 2. Lucifer (ll. 127–129) and Acre (l. 126).
 3. The quotation of ll. 34–36 in §7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 34–36 and its paragraphs moved from §7 to §3 (34–42).
+- Lucifer as the planter of Florence (ll. 127–129) in §9; the fall of Acre in 1291 (l. 126) in §8; the Mediterranean over a quarter of the globe (ll. 82–87) in §6; "bella Clemenza" now called disputed (§1).
+
+Not applied:
+
+- Cunizza's freeing of her family's slaves (optional).
+
+Still open (`verse/` is not changed):
+
+- l. 54 "Malta" in the translation.
+
 ## Canto 10
 
 References:
@@ -504,6 +604,21 @@ No variant that changes the sense. In l. 99 Oelsner reads *fu di Colonia* ("was 
 1. *gradir* (l. 57) in the three translations.
 2. Latona's daughter (ll. 67–69).
 3. The spring equinox (ll. 28–33).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §2/§3 → 4–21, 22–27.
+- The spring equinox (ll. 28–33) in §4; Latona's daughter, the Moon with her halo (ll. 67–69), in §7.
+
+Not applied:
+
+- Siger's death at Orvieto (optional).
+
+Still open (`verse/` is not changed):
+
+- *gradir* (l. 57).
 
 ## Canto 11
 
@@ -555,6 +670,21 @@ No major errors found.
 2. The geography of ll. 43–48.
 3. l. 70 "fierce".
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §2/§3 → 13–27, 28–39.
+- The geography of ll. 43–48 (Tupino, Chiascio and Ubaldo, Porta Sole, the "heavy yoke") in §4; Amyclas (ll. 67–69, Lucan) in §5.
+
+Not applied:
+
+- "in" or "for" the glory of heaven (ll. 94–96), optional.
+
+Still open (`verse/` is not changed):
+
+- l. 70 "fierce".
+
 ## Canto 12
 
 References:
@@ -604,6 +734,18 @@ No major errors found.
 2. "left-hand concern" in §10.
 3. The range of §1.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–21, 22–36.
+- Felice and Giovanna (ll. 79–81, Jerome) in §6.
+- §10: "left-hand concern" explained as the Italian *sinistra cura* behind the "worldly concerns" of the translation.
+
+Not applied:
+
+- The date of the papal sanction, 1216 (optional).
+
 ## Canto 13
 
 References:
@@ -652,6 +794,17 @@ No variant that changes the sense. Oelsner reads *e poscia e prima* (l. 41), *am
 1. The Chiana (ll. 22–24).
 2. The range of §4.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–24, 25–30; 49–66, 67–78; 85–111, 112–120.
+- The Chiana against the Primum Mobile (ll. 22–24) in §1.
+
+Not applied:
+
+- The nine "subsistences" as the heavens, and the premises of ll. 97–102 (optional).
+
 ## Canto 14
 
 References:
@@ -696,6 +849,20 @@ All line ranges are contiguous and fit the discussion.
 
 1. "Helios" (l. 96).
 2. l. 51.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- "O Helios" (l. 96) explained in §9 as a name of God (Greek *helios* and Hebrew *El*).
+
+Not applied:
+
+- *Conv.* ii. 15 for the Milky Way and the motes (optional).
+
+Still open (`verse/` is not changed):
+
+- l. 51 "from that increase".
 
 ## Canto 15
 
@@ -747,6 +914,17 @@ No major errors found.
 
 1. The ranges of §§3–6 and 9–10.
 2. Sardanapalus and Bellincion Berti.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 25–30, 31–63; 64–96, 97–105; 130–138, 139–148.
+- Sardanapalus (ll. 107–108) and Bellincion Berti, the Nerli and the Vecchietti (ll. 112–117) in §7.
+
+Not applied:
+
+- The numbers of ll. 55–57, and the date of Alighiero (ll. 92–93), both optional.
 
 ## Canto 16
 
@@ -804,6 +982,21 @@ All line ranges are contiguous and fit the discussion.
 2. The four riddles (ll. 56, 94–96, 103, 105).
 3. ll. 70–72, 112–114.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The four riddles: Baldo d'Aguglione and Fazio da Signa (l. 56) in §5; the gate of the Cerchi (ll. 94–96), the Pigli (l. 103) and the Chiaramontesi (l. 105) in §7.
+- The blind bull and the swords (ll. 70–72) in §6; the Visdomini and Tosinghi (ll. 112–114) in §8.
+
+Not applied:
+
+- The year of Buondelmonte's murder (1215 or 1216): both are found; one year for the three languages is left for the merge.
+
+Still open (`verse/` is not changed):
+
+- l. 69 "of yours".
+
 ## Canto 17
 
 References:
@@ -850,6 +1043,17 @@ No variant that changes the sense. Oelsner reads *corrente* (l. 42), *vita* (l. 
 1. The range of §7 in the three commentaries.
 2. ll. 85–93.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 76–93, 94–120.
+- The promise of Cangrande's greatness, kept silent (ll. 85–93), at the end of §7.
+
+Not applied:
+
+- The places of the "grave words" (ll. 22–24), the lamp of l. 6 and the warp and weft (ll. 100–102), all optional.
+
 ## Canto 18
 
 References:
@@ -893,6 +1097,20 @@ Targets:
 
 1. The Latin inscription (ll. 91, 93) in the three translations.
 2. The range of §7.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 94–114, 115–120.
+
+Not applied:
+
+- The omens from the sparks and the lily on the M (optional).
+
+Still open (`verse/` is not changed):
+
+- The Latin inscription (ll. 91, 93), translated in the verse.
 
 ## Canto 19
 
@@ -943,6 +1161,16 @@ All line ranges are contiguous and fit the discussion.
 1. ll. 91–99.
 2. ll. 121–126.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The stork and the eagle's summary of its answer (ll. 91–99) at the start of §8; the Scot and the Englishman, Spain and Bohemia (ll. 121–126) at the end of §9.
+
+Not applied:
+
+- The falcon (ll. 34–39) and the shortened letters (ll. 133–135), optional.
+
 ## Canto 20
 
 References:
@@ -990,6 +1218,17 @@ No variant that changes the sense. Oelsner reads *lucenti* in l. 11. Shared.
 1. The ranges of §§1–2 and 8–9.
 2. The lark (ll. 73–78).
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–30, 31–39; 100–117, 118–129.
+- The lark (ll. 73–78) in §6.
+
+Not applied:
+
+- The flutes of ll. 13–15 and the pierced feet of ll. 103–105 (optional).
+
 ## Canto 21
 
 References:
@@ -1035,6 +1274,16 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 1. ll. 118–120.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The barren cloister (ll. 118–120) at the start of §8; "The supplied wording" → "The wording of the text" (§8).
+
+Not applied:
+
+- The pastors of ll. 130–132 (optional).
 
 ## Canto 22
 
@@ -1084,6 +1333,16 @@ All line ranges are contiguous and fit the discussion.
 
 1. ll. 139–147.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The planets seen from above (ll. 139–147: the Moon without its shadow, Hyperion's son, Maia and Dione, Jupiter between Saturn and Mars) at the start of §10.
+
+Not applied:
+
+- Dante's birthday from the sun in Gemini (ll. 115–117) and "worse than usury" (ll. 79–81), optional.
+
 ## Canto 23
 
 References:
@@ -1122,6 +1381,12 @@ No major errors found.
 #### Priority
 
 1. The range of §9.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 88–111, 112–120; 121–129, 130–139.
 
 ## Canto 24
 
@@ -1173,6 +1438,13 @@ No major errors found.
 1. ll. 112–114 and 124–126.
 2. The range of §8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 97–111, 112–141.
+- The *Te Deum* (ll. 112–114) and the younger feet (ll. 124–126, *John* xx. 3–6) in §9.
+
 ## Canto 25
 
 References:
@@ -1220,6 +1492,21 @@ No major errors found.
 2. ll. 100–102.
 3. The range of §2.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §2/§3 → 10–27, 28–48.
+- The crystal in Cancer (ll. 100–102) in §8.
+
+Not applied:
+
+- *James* i. 12 and i. 5 for ll. 77 and 29 (optional).
+
+Still open (`verse/` is not changed):
+
+- l. 134 "before repeatedly striking the water".
+
 ## Canto 26
 
 References:
@@ -1266,6 +1553,21 @@ Targets:
 1. l. 134 "I was".
 2. l. 78.
 3. "the eagle of Christ" (l. 53).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–12, 13–18.
+- "The eagle of Christ" (l. 53) explained as John in §4.
+
+Not applied:
+
+- *Revelation* i. 8 for ll. 43–45, and the animal under a cover (ll. 97–102), optional.
+
+Still open (`verse/` is not changed):
+
+- l. 134 "I was", l. 78.
 
 ## Canto 27
 
@@ -1315,6 +1617,21 @@ No major errors found.
 2. ll. 136–138.
 3. The range of §2.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §2/§3 → 10–36, 37–54.
+- The arc of the first clime, six hours since Canto xxii (ll. 79–81), in §5; the white skin turned black and the daughter of the Sun (ll. 136–138) in §9.
+
+Not applied:
+
+- The eclipse at the Crucifixion (ll. 35–36), optional.
+
+Still open (`verse/` is not changed):
+
+- ll. 133–135 ("who" after "mother"); the commentary reads the lines rightly.
+
 ## Canto 28
 
 References:
@@ -1361,6 +1678,17 @@ No major errors found.
 
 1. Iris (ll. 31–33).
 2. The quotation of ll. 41–42.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 41–42 and its paragraphs moved from §2 to §3 (19–45).
+- Iris (ll. 31–33) in §3; Boreas from his gentler cheek (ll. 79–87) in §6.
+
+Not applied:
+
+- The halo of ll. 22–24 (optional).
 
 ## Canto 29
 
@@ -1411,6 +1739,21 @@ No major errors found.
 1. l. 33 "in which".
 2. The ranges of §§1–3 and 8–9.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–9, 10–21, 22–36; 97–117, 118–126.
+- Lapi and Bindi (ll. 103–105) in §8.
+
+Not applied:
+
+- What the fallen angels disturbed (ll. 49–51), optional.
+
+Still open (`verse/` is not changed):
+
+- l. 33 "in which".
+
 ## Canto 30
 
 References:
@@ -1452,6 +1795,20 @@ Targets:
 #### Priority
 
 1. l. 2 "for us".
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §5/§6 → 55–69, 70–81.
+
+Not applied:
+
+- The six thousand miles (ll. 1–3) and the ray of ll. 106–108, optional.
+
+Still open (`verse/` is not changed):
+
+- l. 2 "for us".
 
 ## Canto 31
 
@@ -1503,6 +1860,17 @@ No major errors found.
 1. The ranges of §§5–9.
 2. Helice and the Lateran.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 43–66, 67–78; 79–93, 94–102; 103–111, 112–142.
+- Helice and her son, and the Lateran (ll. 31–36), in §4; the pilgrim in the temple of his vow (ll. 43–48) at the start of §5.
+
+Not applied:
+
+- Phaethon's chariot-pole (ll. 118–126), optional.
+
 ## Canto 32
 
 References:
@@ -1549,6 +1917,17 @@ No major errors found.
 1. The ranges of §§2–5 and 7–9.
 2. ll. 70–72.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 7–27, 28–39, 40–51, 52–69; 85–99, 100–132, 133–138.
+- "The color of the hair" of grace (ll. 70–72: Esau, or the quality of grace) at the start of §6.
+
+Not applied:
+
+- The historical Bernard on unbaptized children (l. 84), optional.
+
 ## Canto 33
 
 References:
@@ -1593,3 +1972,13 @@ No major errors found.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §9/§10 → 127–138, 139–145.
+
+Not applied:
+
+- Bernard's homilies on Mary behind the prayer (optional).

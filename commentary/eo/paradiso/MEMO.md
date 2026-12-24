@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/paradiso/*.txt`) and commentary (`commentary/eo/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/paradiso/*.txt`) and commentary (`commentary/eo/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -17,6 +17,23 @@ Points that run through the whole canticle. For the Latin of the base text, see 
 - **Other names**: Piccarda (3, commentary on 4) / Pikarda (verse of 4), Karlo (8, 17, 19, 20) / Karolo (6, 9, 18), Raĥel (verse of 32) / Rakel (its commentary), Klemenco / Klemenzan (9).
 - **Quotation marks** in the commentary: “ ” in 6, 13, 17, 20 and 23 (18 has both), « » elsewhere.
 - **Bold type** for key words in the commentaries on 4, 5, 11, 12, 18, 19, 26, 28, 31 and 32 only.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The ninth heaven is «la Unua Moviĝanto», the name of the verse (30:107), in all the commentaries: «Unua Movanto» changed in 23, 27, 28 and 29, «Unua Movebla Ĉielo» in 30. «unua movanto» of God in 26 is kept.
+- Beatrice is «Beatrico» in all the commentaries («Beatrice» changed in 3, 15, 17 and 22, «Beatrica» in 4 and 14).
+- The pilgrim is «Dante» in all the commentaries («Danto» changed in 1, 4, 9, 11, 13, 21, 23–27 and 30).
+- «Kaĉagvida» (16) and «Kaĉagvido» (18) → «Cacciaguida»; «Karolo» → «Karlo» (9); «Rakel» → «Raĥel» (32); «Klemenzan» → «Klemencon» (9).
+
+Not applied:
+
+- The accusative «Danten» / «Danton», the other names (Piccarda / Pikarda, Karlo / Karolo in other cantos), the quotation marks and the bold type: left for the merge.
+
+Still open (`verse/` is not changed):
+
+- «Beatrice» / «Beatrica» in the verse of 3, 4, 5 and 33, «Pikarda» (4), and the Latin of the base text.
 
 ## Canto 1
 
@@ -52,6 +69,12 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Danto» → «Dante» (see the cross-canto points).
 
 ## Canto 2
 
@@ -90,6 +113,17 @@ See also the `## Canto 2` section of the English memo, [commentary/en/paradiso/M
 
 1. l. 69 «proporcie».
 2. The ranges of §4 and §7.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §4/§5 → 25–45, 46–57; §7/§8 → 73–93, 94–105.
+- The reversed order of the bolt's flight (ll. 23–24) added in §3.
+
+Still open (`verse/` is not changed):
+
+- l. 69 «proporcie».
 
 ## Canto 3
 
@@ -130,6 +164,17 @@ All line ranges are contiguous and fit the discussion.
 
 No urgent issues. The names «Piccarda» / «Pikarda» and «Beatrice» / «Beatrico».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Rosellino» → «Rossellino» (§8).
+- «Beatrice» → «Beatrico» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- «Beatrice» in the verse of this canto.
+
 ## Canto 4
 
 References:
@@ -167,6 +212,17 @@ See also the `## Canto 4` section of the English memo, [commentary/en/paradiso/M
 1. l. 60 «l ia».
 2. The ranges of §1, §4, §5 and §7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–12, 13–27; 40–48, 49–63, 64–69; 70–87, 88–111.
+- «Beatrica» → «Beatrico», «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 60 «l ia», and «Beatrica» in the verse.
+
 ## Canto 5
 
 References:
@@ -202,6 +258,17 @@ No major errors found.
 
 1. ll. 79–84.
 2. The range of §4.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 25–33, 34–60; 73–84, 85–96.
+- ll. 79–84 (the sellers of pardons, the lamb) at the end of §6; l. 87 in §7.
+
+Still open (`verse/` is not changed):
+
+- «Beatrica» in the verse (l. 85).
 
 ## Canto 6
 
@@ -243,6 +310,21 @@ See also the `## Canto 6` section of the English memo, [commentary/en/paradiso/M
 2. The range of §8.
 3. l. 110 «oni».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 97–111, 112–126.
+- ll. 19–21 in §3; the heroes of the Republic, the «araboj» and Fiesole (ll. 43–54) in §4.
+
+Not applied:
+
+- «Rajmondo Berengaro la Kvina» (§10): both numbers are in use; one number for the three languages is left for the merge.
+
+Still open (`verse/` is not changed):
+
+- l. 59 «Ero», l. 110 «oni ne kredu».
+
 ## Canto 7
 
 References:
@@ -276,6 +358,10 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues. l. 50 «justa puno» / l. 20 «justa venĝo».
+
+### Status (2026-12-25)
+
+Not applied: no findings on the commentary.
 
 ## Canto 8
 
@@ -316,6 +402,13 @@ No major errors found.
 
 1. The range of §6.
 2. Dione, Cupid and Dido (ll. 7–9).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §6/§7 → 76–84, 85–99.
+- Dione, Cupid and Dido (ll. 7–9) added in §2; the Thrones and the Princlandoj in §3.
 
 ## Canto 9
 
@@ -358,6 +451,19 @@ All line ranges are contiguous and fit the discussion.
 1. l. 99 «ĝis kiam».
 2. «ombroĵetata» in §8, «Malton» in l. 54.
 3. Phyllis and Iole (ll. 100–102), Lucifer (ll. 127–129).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «ombroĵetata» → «ombro ĵetata» (§8).
+- «Klemenzan» → «Klemencon» and «Karolo» → «Karlo», as in the verse; Clemenza now called disputed (§1).
+- Phyllis and Iole (ll. 100–102) in §6; the Mediterranean (ll. 82–87) in §6; Acre (l. 126) in §8; Lucifer (ll. 127–129) in §9.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 99 «ĝis kiam», l. 54 «Malton».
 
 ## Canto 10
 
@@ -404,6 +510,17 @@ No major errors found.
 2. ll. 82–93.
 3. l. 57 «dankemo».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 4–21, 22–27; 64–81, 82–99; 100–120, 121–138.
+- The "fourth family" (ll. 49–51) in §5; Thomas's reason for speaking (ll. 82–93) in §7.
+
+Still open (`verse/` is not changed):
+
+- l. 57 «dankemo».
+
 ## Canto 11
 
 References:
@@ -445,6 +562,22 @@ All line ranges are contiguous and fit the discussion.
 1. ll. 115–116 (double subject).
 2. «komercon» in §1.
 3. Amyclas (ll. 67–69).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- §1: «komercon» → «publikajn aferojn», and robbery (*rubare*) added to the list of ll. 4–9.
+- The geography of ll. 43–48 in §4; Amyclas (ll. 67–69) in §5.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Not applied:
+
+- The bold type in §§1–8 (minor, a choice of style).
+
+Still open (`verse/` is not changed):
+
+- ll. 115–116 (double subject).
 
 ## Canto 12
 
@@ -490,6 +623,17 @@ See also the `## Canto 12` section of the English memo, [commentary/en/paradiso/
 2. The companions (ll. 130–138).
 3. Felice and Giovanna (ll. 79–81), Echo, the dreams.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–21, 22–36; 88–105, 106–114.
+- Echo (ll. 14–15) in §1; the dreams (ll. 58–66) in §4; Felice and Giovanna (ll. 79–81) in §5; the three requests (ll. 91–93) in §6; the companions (ll. 130–138) in §9.
+
+Still open (`verse/` is not changed):
+
+- l. 29 «kudrilo».
+
 ## Canto 13
 
 References:
@@ -530,6 +674,14 @@ No major errors found.
 
 1. The Chiana (ll. 22–24).
 2. The range of §1.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–24, 25–27; 85–111, 112–120.
+- The Chiana (ll. 22–24) in §1.
+- «Danto» → «Dante» (see the cross-canto points).
 
 ## Canto 14
 
@@ -575,6 +727,18 @@ See also the `## Canto 14` section of the English memo, [commentary/en/paradiso/
 2. «Elioso» (l. 96).
 3. The coal (ll. 52–57).
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §4/§5 → 31–51, 52–66.
+- The coal in the flame (ll. 52–57) in §5; «Elioso» (l. 96) explained in §8.
+- «Beatrica» → «Beatrico» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 57 «ĉiutage».
+
 ## Canto 15
 
 References:
@@ -618,6 +782,14 @@ No major errors found.
 1. ll. 28–30.
 2. ll. 127–129.
 3. ll. 109–111.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §5/§6 → 64–84, 85–96.
+- The greeting of ll. 28–30 in §3; Sardanapalus, Monte Mario and the Uccellatoio (ll. 107–111) and Gualdrada in §8; the stories at the distaff, Cianghella, Lapo, Cincinnatus and Cornelia (ll. 124–129) in §9.
+- «Beatrice» → «Beatrico» (see the cross-canto points).
 
 ## Canto 16
 
@@ -664,6 +836,17 @@ All line ranges are contiguous and fit the discussion.
 1. l. 69 «la via», l. 103 «Vaio», l. 139 «parencoj».
 2. ll. 112–114 and 127–132.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Kaĉagvida» → «Cacciaguida», as in the verse.
+- The Visdomini and Tosinghi (ll. 112–114) in §8; Hugh of Tuscany and Giano della Bella (ll. 127–132) in §9.
+
+Still open (`verse/` is not changed):
+
+- l. 69 «la via», l. 103 «Vaio», l. 139 «parencoj».
+
 ## Canto 17
 
 References:
@@ -702,6 +885,13 @@ No major errors found.
 #### Priority
 
 1. The range of §7.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 76–93, 94–120.
+- «Beatrice» → «Beatrico» (see the cross-canto points).
 
 ## Canto 18
 
@@ -743,6 +933,17 @@ See also the `## Canto 18` section of the English memo, [commentary/en/paradiso/
 1. The Latin inscription (ll. 91, 93).
 2. The range of §2, and William and Rinoardo.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 22–48, 49–69; 97–114, 115–120.
+- William and Rinoardo (l. 46) in §2; «Gviskardo» → «Giskardo» and «Kaĉagvido» → «Cacciaguida», as in the verse.
+
+Still open (`verse/` is not changed):
+
+- The Latin inscription (ll. 91, 93).
+
 ## Canto 19
 
 References:
@@ -780,6 +981,13 @@ No major errors found.
 
 1. The rulers of ll. 115–117 and 130–140.
 2. The range of §8.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 100–111, 112–129.
+- Albert and Prague (ll. 115–117) and the kings of ll. 121–126 in §9; Frederick of Sicily, his uncle and brother, Denis and Haakon (ll. 130–138) at the start of §10.
 
 ## Canto 20
 
@@ -819,6 +1027,17 @@ No major errors found.
 
 1. The boundaries of §§1–2, 5–6 and 8–9.
 2. l. 96 «kiu venkas».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–12, 13–30; 55–66, 67–69; 100–117, 118–129.
+- The lark (ll. 73–78) in §7.
+
+Still open (`verse/` is not changed):
+
+- l. 96 «kiu venkas».
 
 ## Canto 21
 
@@ -862,6 +1081,14 @@ No major errors found.
 1. ll. 25–27.
 2. The range of §3.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Range §3/§4 → 16–42, 43–63.
+- The Golden Age of Saturn (ll. 25–27) in §3; the barren cloister (ll. 118–120) in §8.
+- «Danto» → «Dante» (see the cross-canto points).
+
 ## Canto 22
 
 References:
@@ -903,6 +1130,18 @@ See also the `## Canto 22` section of the English memo, [commentary/en/paradiso/
 2. ll. 142–147.
 3. The range of §8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 97–123, 124–150.
+- Hyperion's son, Maia and Dione, and Jupiter between Saturn and Mars (ll. 142–147) in §9.
+- «Beatrice» → «Beatrico» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 106 «Se mi iam revenu».
+
 ## Canto 23
 
 References:
@@ -942,6 +1181,19 @@ See also the `## Canto 23` section of the English memo, [commentary/en/paradiso/
 
 1. l. 106 «dum».
 2. «Unua Movanto» in §8.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «la Unua Movanto» → «la Unua Moviĝanto», the name of the verse (30:107), in §8 (see the cross-canto points).
+- Ranges §1/§2 → 1–15, 16–39.
+- Trivia among the nymphs (ll. 25–27) in §2.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 106 «dum».
 
 ## Canto 24
 
@@ -985,6 +1237,18 @@ No major errors found.
 1. ll. 46–51.
 2. ll. 112–114 and 124–126.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–9, 10–15, and the dew from the fountain (ll. 7–9) at the end of §1.
+- The bachelor and the master (ll. 46–51) in §4; the *Te Deum* (ll. 112–114) and the younger feet (ll. 124–126) in §8.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Not applied:
+
+- The pen that leaps (ll. 25–27), optional.
+
 ## Canto 25
 
 References:
@@ -1026,6 +1290,21 @@ No major errors found.
 1. The quotation of ll. 118–120 in §10.
 2. ll. 16–17.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 118–120 and its paragraphs moved from §10 to §9 (115–129).
+- «Danto» → «Dante» (see the cross-canto points).
+
+Not applied:
+
+- The doves (ll. 19–24), optional.
+
+Still open (`verse/` is not changed):
+
+- ll. 16–17 (the subject stands twice).
+
 ## Canto 26
 
 References:
@@ -1065,6 +1344,19 @@ See also the `## Canto 26` section of the English memo, [commentary/en/paradiso/
 
 1. l. 140 «malhonesta».
 2. The boundary of §§8–10.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 118–123, 124–132.
+- The quote of ll. 139–142 and its paragraphs moved from §8 to the end of §10 (133–142).
+- "The eagle of Christ" (l. 53) explained as John in §4.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 140 «malhonesta».
 
 ## Canto 27
 
@@ -1108,6 +1400,19 @@ See also the `## Canto 27` section of the English memo, [commentary/en/paradiso/
 2. «Unua Movanto».
 3. Scipio and the seal.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «la Unua Movanto» → «la Unua Moviĝanto» in the introduction and §§6–7 (see the cross-canto points).
+- Ranges → 10–36, 37–54, 55–66; 127–138, 139–148.
+- The seal (ll. 52–54) in §3; Scipio (ll. 61–63) in §4; the arc of the first clime (ll. 79–81) in §5; the daughter of the Sun (ll. 136–138) in §9.
+- «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- ll. 133–135 «kiu».
+
 ## Canto 28
 
 References:
@@ -1149,6 +1454,19 @@ See also the `## Canto 28` section of the English memo, [commentary/en/paradiso/
 2. «Unua Movanto».
 3. Iris (ll. 31–33).
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «la Unua Movanto» → «la Unua Moviĝanto» in the introduction and §§4–5 (see the cross-canto points).
+- The quote of l. 42 and its paragraphs moved from §2 to §4 (40–57).
+- Iris (ll. 31–33) in §3.
+- §10 no longer says that the order in the *Convivio* was close to Gregory's: by the reference it is that of Brunetto Latini, from Isidore.
+
+Still open (`verse/` is not changed):
+
+- l. 14 «volumeno», l. 125 «Princlandoj».
+
 ## Canto 29
 
 References:
@@ -1188,6 +1506,19 @@ See also the `## Canto 29` section of the English memo, [commentary/en/paradiso/
 
 1. l. 51 «nutraĵoj», in verse and commentary.
 2. «Unua Movanto».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «la Unua Movanto» → «la Unua Moviĝanto» in the introduction (see the cross-canto points).
+- Ranges → 1–9, 10–21, 22–45.
+- §4: the «bazo de viaj nutraĵoj» (l. 51) now explained from the Italian: the *alimenti* are the four elements.
+- Lapi and Bindi (ll. 103–105) in §7.
+
+Still open (`verse/` is not changed):
+
+- l. 51 «nutraĵoj».
 
 ## Canto 30
 
@@ -1229,6 +1560,17 @@ All line ranges are contiguous and fit the discussion.
 1. l. 2 «por ni».
 2. The name of the ninth heaven.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- §3: «la Unua Movebla Ĉielo» → «la Unua Moviĝanto», the name of the verse (l. 107) used now in all the commentaries (see the cross-canto points).
+- «Danto» → «Dante» (see the cross-canto points).
+
+Still open (`verse/` is not changed):
+
+- l. 2 «por ni».
+
 ## Canto 31
 
 References:
@@ -1266,6 +1608,21 @@ See also the `## Canto 31` section of the English memo, [commentary/en/paradiso/
 
 1. l. 46 «Sur».
 2. Helice and the Lateran.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 46–66, 67–93; 103–111, 112–142.
+- Helice and the Lateran (ll. 31–36) in §4.
+
+Not applied:
+
+- The accusative «Danten» beside «Danton» in Canto XXXIII: a choice, left for the merge.
+
+Still open (`verse/` is not changed):
+
+- l. 46 «Sur».
 
 ## Canto 32
 
@@ -1307,6 +1664,17 @@ No major errors found.
 
 1. l. 22 «Ĉiflanke».
 2. ll. 70–72.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Rakel» → «Raĥel», as in the verse (l. 8).
+- "The color of the hair" (ll. 70–72) at the start of §6.
+
+Still open (`verse/` is not changed):
+
+- l. 22 «Ĉiflanke».
 
 ## Canto 33
 
@@ -1352,3 +1720,18 @@ No major errors found.
 1. The Argo (ll. 94–96).
 2. ll. 121–126.
 3. l. 38 «Beatrican».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §9/§10 → 121–138, 139–145.
+- Substances and accidents (ll. 85–90) and the Argo (ll. 94–96) at the end of §7; the light that alone knows and loves itself (ll. 124–126) in §9.
+
+Not applied:
+
+- The noonday torch and the fountain of hope (ll. 10–12), optional; the accusative «Danton» (see Canto XXXI).
+
+Still open (`verse/` is not changed):
+
+- l. 38 «Beatrican».

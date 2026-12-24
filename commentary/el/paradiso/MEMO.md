@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Greek translation (`verse/el/it/paradiso/*.txt`) and commentary (`commentary/el/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Greek translation (`verse/el/it/paradiso/*.txt`) and commentary (`commentary/el/paradiso/*.md`), checked against an older scholarly edition, the Temple Classics *Paradiso* (Wicksteed's translation, Oelsner's text, notes by both). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -18,6 +18,20 @@ Points that run through the whole canticle. For the Latin of the base text, see 
 - **Lady**: *donna* is «κυρά» in most cantos, «δέσποινα» in 31 and 33. «κυρά» also for the Queen of Heaven (23:106, 32:29).
 - **Spelling of names**: Κατσιαγκουίντα (15–17) / Κατσαγκουίντα (18), Δομήνικος (10:95) / Δομίνικος (11, 12), Σολομών / Σολομώντας (both in 13), Γασκώνοι (27, verse) / Γασκόνοι (27, commentary), Εμπύρειο in most commentaries / Εμπύριο (9, 18, 30). The gender changes too: masculine («τον Εμπύρειο») in 1, 2, 4, 6, 14 and 32, neuter elsewhere.
 - **Bold type** for key words in the commentaries on 4, 12, 18 and 32 only.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The ninth heaven is «το Πρώτο Κινητό» in all the commentaries: «το Πρώτο Κινούν» changed in 2, 13, 23, 27 and 30, «Πρώτος Κινών / Κινούντα Ουρανό» in 29.
+
+Not applied:
+
+- The spelling of names, «Εμπύρειο» / «Εμπύριο», the apostrophes and the bold type: left for the merge.
+
+Still open (`verse/` is not changed):
+
+- The full stops before a small letter, the capital letters in mid-sentence, the missing full stops after «;»» and «!»», «κυρά» / «δέσποινα», and the Latin of the base text.
 
 ## Canto 1
 
@@ -52,6 +66,12 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues. Optional: the hour of the ascent (ll. 43–45).
+
+### Status (2026-12-25)
+
+Not applied:
+
+- The hour of the ascent (ll. 43–45), optional.
 
 ## Canto 2
 
@@ -92,6 +112,14 @@ No major errors found.
 1. «Πρώτο Κινούν» in §8.
 2. The ranges of §4 and §6.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «το Πρώτο Κινούν» → «το Πρώτο Κινητό» in §8 (see the cross-canto points).
+- Ranges §4–§7 → 31–45, 46–57, 58–72, 73–105.
+- The reversed order of the bolt's flight (ll. 23–24) added in §3.
+
 ## Canto 3
 
 References:
@@ -125,6 +153,10 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Not applied: no findings on the commentary.
 
 ## Canto 4
 
@@ -160,6 +192,12 @@ No major errors found.
 
 1. The ranges of §1, §4 and §5.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–12, 13–15; 40–48, 49–63, 64–69.
+
 ## Canto 5
 
 References:
@@ -192,6 +230,13 @@ No major errors found.
 #### Priority
 
 1. ll. 79–84.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 73–84, 85–96.
+- ll. 79–84 (the sellers of pardons, the lamb) at the end of §7; l. 87 in §8.
 
 ## Canto 6
 
@@ -228,6 +273,17 @@ See also the `## Canto 6` section of the English memo, [commentary/en/paradiso/M
 1. The range of §7.
 2. «Ρωμαίος» (l. 128).
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 97–111, 112–117.
+- ll. 19–21 in §3; the heroes of ll. 43–48 in §3; Scipio, Pompey and Fiesole (ll. 52–54) in §4.
+
+Still open (`verse/` is not changed):
+
+- l. 128 «Ρωμαίος».
+
 ## Canto 7
 
 References:
@@ -261,6 +317,10 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Not applied: no findings on the commentary.
 
 ## Canto 8
 
@@ -300,6 +360,12 @@ All line ranges are contiguous and fit the discussion.
 1. Dione, Cupid and Dido (ll. 7–9).
 2. Optional: Thrones and Principalities.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Dione, Cupid and Dido (ll. 7–9, *Aen.* i) added in §2; the Thrones and the Principalities in §3.
+
 ## Canto 9
 
 References:
@@ -336,6 +402,17 @@ No major errors found.
 
 1. The range of §8, and ll. 37–42.
 2. «Μάλτα» (l. 54).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 106–126, 127–132.
+- ll. 37–42 (Folco's fame, the second life) discussed at the start of §4; the Mediterranean (ll. 82–87) in §6; Acre (l. 126) in §8.
+
+Still open (`verse/` is not changed):
+
+- l. 54 «Μάλτα».
 
 ## Canto 10
 
@@ -381,6 +458,17 @@ See also the `## Canto 10` section of the English memo, [commentary/en/paradiso/
 2. l. 57 «ευγνωμοσύνη».
 3. The range of §8, and ll. 67–75.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 7–21, 22–27; 100–120, 121–138.
+- The spring equinox (ll. 28–33) in §4; the "fourth family" (ll. 49–51) in §5; Latona's daughter, the jewels of the court and the mute (ll. 67–75) in §6.
+
+Still open (`verse/` is not changed):
+
+- l. 112 «μέσα της», l. 57 «ευγνωμοσύνη».
+
 ## Canto 11
 
 References:
@@ -419,6 +507,18 @@ No major errors found.
 1. Amyclas (ll. 67–69).
 2. The ranges of §1 and §4.
 3. ll. 127–128.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–27, 28–39.
+- The quote of ll. 73–75 and its paragraphs moved from §4 to §6 (73–84).
+- The geography of ll. 43–48 in §3; Amyclas (ll. 67–69) in §5.
+
+Still open (`verse/` is not changed):
+
+- ll. 127–128.
 
 ## Canto 12
 
@@ -466,6 +566,22 @@ All line ranges are contiguous and fit the discussion.
 2. Felice and Giovanna (ll. 79–81).
 3. The dreams of ll. 58–66.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- §7 now explains l. 91 from the Italian (to pay two or three where six are due), not as usury.
+- §10: «αριστερή μέριμνα» explained as the Italian *sinistra cura* behind «την έγνοια για τα εγκόσμια»; «γενικός υπουργός» → «γενικός προϊστάμενος».
+- The dreams of the mother and the godmother (ll. 58–66) in §5; Felice and Giovanna (ll. 79–81) in §6.
+
+Not applied:
+
+- The names of the companions (optional); «Δομίνικος» / «Δομήνικος» (left for the merge).
+
+Still open (`verse/` is not changed):
+
+- l. 91 «όχι άδεια να δίνει δύο ή τρία και να παίρνει έξι».
+
 ## Canto 13
 
 References:
@@ -508,6 +624,18 @@ No major errors found.
 1. «Πρώτο Κινούν» in §1.
 2. l. 106 «αναδείχθηκε».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «το Πρώτο Κινούν» → «το Πρώτο Κινητό» in §1 (see the cross-canto points).
+- Ranges §7/§8 → 85–111, 112–120.
+- The descent of the light to the «ενδεχόμενα» (ll. 61–66) explained in §5.
+
+Still open (`verse/` is not changed):
+
+- l. 106 «αναδείχθηκε».
+
 ## Canto 14
 
 References:
@@ -547,6 +675,10 @@ No errors found.
 
 1. l. 3 (punctuation).
 2. ll. 80–81.
+
+### Status (2026-12-25)
+
+Not applied: no findings on the commentary.
 
 ## Canto 15
 
@@ -588,6 +720,12 @@ All line ranges are contiguous and fit the discussion.
 
 1. Monte Mario and the Uccellatoio (ll. 109–111).
 2. Sardanapalus and Bellincion Berti.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Sardanapalus, Monte Mario and the Uccellatoio, Bellincion Berti (ll. 107–117) in §9; the brothers and the wife from the valley of the Po (ll. 136–138) in §10.
 
 ## Canto 16
 
@@ -632,6 +770,16 @@ All line ranges are contiguous and fit the discussion.
 2. ll. 109–111 and 127–132.
 3. The punctuation of ll. 69 and 118.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The Uberti and the Lamberti (ll. 109–111) in §8; Hugh of Tuscany and Giano della Bella (ll. 127–132) in §9.
+
+Still open (`verse/` is not changed):
+
+- l. 105 «ξακρί»; the punctuation of ll. 69 and 118.
+
 ## Canto 17
 
 References:
@@ -666,6 +814,16 @@ See also the `## Canto 17` section of the English memo, [commentary/en/paradiso/
 
 1. l. 138 «ιδίως».
 2. The range of §7.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §7/§8 → 76–93, 94–120.
+
+Still open (`verse/` is not changed):
+
+- l. 138 «ιδίως».
 
 ## Canto 18
 
@@ -705,6 +863,20 @@ See also the `## Canto 18` section of the English memo, [commentary/en/paradiso/
 
 1. The Latin inscription (ll. 91, 93).
 2. l. 106 «καθεμιά».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 97–114, 115–123.
+
+Not applied:
+
+- «Κατσαγκουίντα» and «Εμπύριο»: spellings left for the merge.
+
+Still open (`verse/` is not changed):
+
+- The Latin inscription (ll. 91, 93); l. 106 «καθεμιά».
 
 ## Canto 19
 
@@ -747,6 +919,13 @@ No major errors found.
 1. The rulers of ll. 115–117 and 130–141.
 2. The range of §8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 100–111, 112–129.
+- Albert and Prague (ll. 115–117) and the kings of ll. 121–126 in §9; Frederick of Sicily, his uncle and brother, Denis, Haakon and Milutin (ll. 130–141) at the start of §10.
+
 ## Canto 20
 
 References:
@@ -787,6 +966,17 @@ See also the `## Canto 20` section of the English memo, [commentary/en/paradiso/
 
 1. The seven full stops.
 2. The four boundaries.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–30, 31–39; 40–48, 49–54; 61–66, 67–69; 70–117, 118–129.
+- What Trajan and William now know (ll. 46–48, 64–66) in §3 and §6; the lark (ll. 73–78) in §8.
+
+Still open (`verse/` is not changed):
+
+- The seven full stops before a small letter.
 
 ## Canto 21
 
@@ -829,6 +1019,14 @@ No major errors found.
 1. The boundary of §§7–8.
 2. The range of §3.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Range §3/§4 → 19–42, 43–72.
+- The quote of ll. 118–120 and its paragraphs moved from §8 to §7 (118–123), instead of joining the two sections.
+- §2: «έβδομος φωτεινός ουρανός» → «έβδομη λαμπρή σφαίρα», as in the verse (l. 13).
+
 ## Canto 22
 
 References:
@@ -867,6 +1065,13 @@ No major errors found.
 
 1. ll. 139–144.
 2. The ranges of §§4 and 8.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 52–67, 68–75; 97–111, 112–123.
+- The Moon, the Sun, Maia and Dione (ll. 139–144) in §10.
 
 ## Canto 23
 
@@ -909,6 +1114,17 @@ See also the `## Canto 23` section of the English memo, [commentary/en/paradiso/
 2. ll. 9 and 30, the full stops.
 3. The boundaries of §§1 and 8–10.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «το Πρώτο Κινούν» → «το Πρώτο Κινητό» in §9 (see the cross-canto points).
+- Ranges → 1–15, 16–21; 88–111, 112–129, 130–139.
+
+Still open (`verse/` is not changed):
+
+- The full stops of ll. 9 and 30.
+
 ## Canto 24
 
 References:
@@ -941,6 +1157,12 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 1. ll. 112–114 and 124–126.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The *Te Deum* (ll. 112–114) and the younger feet (ll. 124–126, John 20:3–6) in §9.
 
 ## Canto 25
 
@@ -982,6 +1204,17 @@ No major errors found.
 1. ll. 100–102.
 2. The quotation of ll. 118–120 in §10.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 118–120 and its paragraphs moved from §10 to §9 (115–129).
+- The crystal in Cancer (ll. 100–102) in §8; «Ιάκωβο τον Μεγαλύτερο» → «Ιάκωβο τον Πρεσβύτερο, τον γιο του Ζεβεδαίου» (§2).
+
+Not applied:
+
+- The doves (ll. 19–24), optional.
+
 ## Canto 26
 
 References:
@@ -1018,6 +1251,14 @@ No major errors found.
 
 1. The boundary of §§8–10.
 2. «του αετού του Χριστού» (l. 53).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §8/§9 → 118–123, 124–132.
+- The quote of ll. 139–142 (the hours in Eden) and its paragraphs moved from §8 to the end of §10 (133–142).
+- «του αετού του Χριστού» (l. 53) explained as John in §4.
 
 ## Canto 27
 
@@ -1063,6 +1304,18 @@ No major errors found.
 2. l. 86 «αλωνιού».
 3. The ranges of §§1–4 and 9.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Πρώτο Κινούν» → «Πρώτο Κινητό» in the introduction and §§6–7 (see the cross-canto points).
+- Ranges → 1–9, 10–36, 37–54, 55–66; 127–138, 139–148.
+- The arc of the first clime (ll. 79–81) in §5; the daughter of the Sun (ll. 136–138) in §9; «Γασκόνοι» → «Γασκώνοι», as in the verse (§4).
+
+Still open (`verse/` is not changed):
+
+- l. 86 «αλωνιού».
+
 ## Canto 28
 
 References:
@@ -1104,6 +1357,18 @@ See also the `## Canto 28` section of the English memo, [commentary/en/paradiso/
 1. ll. 32–33.
 2. l. 100 «του».
 3. Iris (ll. 31–33).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–12, 13–18.
+- The quote of ll. 41–42 and its paragraphs moved from §2 to §4 (40–57).
+- Iris (ll. 31–33) in §3; §10 no longer says that the *Convivio* followed Gregory's order.
+
+Still open (`verse/` is not changed):
+
+- ll. 32–33, l. 100 «του».
 
 ## Canto 29
 
@@ -1147,6 +1412,14 @@ No major errors found.
 1. «Πρώτο Κινούντα Ουρανό».
 2. The ranges of §§2–3 and 6–7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «στον Πρώτο Κινούντα Ουρανό» → «στον Πρώτο Κινητό Ουρανό» in the introduction (see the cross-canto points).
+- Ranges → 10–21, 22–45; 82–96, 97–102.
+- Lapi and Bindi (ll. 103–105) in §8.
+
 ## Canto 30
 
 References:
@@ -1187,6 +1460,14 @@ No major errors found.
 
 1. ll. 43–45.
 2. «Πρώτο Κινούν».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Πρώτο Κινούν» → «Πρώτο Κινητό» in §3, as in the verse (l. 107) (see the cross-canto points).
+- Ranges §5/§6 → 55–81, 82–96.
+- The two hosts, the blessed with the look of their risen bodies (ll. 43–45), at the start of §4.
 
 ## Canto 31
 
@@ -1231,6 +1512,18 @@ No major errors found.
 1. The oriflamme.
 2. «παλιά πείνα».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §9/§10 → 103–111, 112–142.
+- §9: «παλιά πείνα» → «παλιά του λαχτάρα», as in the verse (l. 105).
+- Helice and the Lateran (ll. 31–36) in §4; the dawn, Phaethon and the peaceful oriflamme (ll. 118–129) in §10.
+
+Not applied:
+
+- «Εμπύρειο» / «Εμπύριο»: left for the merge.
+
 ## Canto 32
 
 References:
@@ -1272,6 +1565,22 @@ See also the `## Canto 32` section of the English memo, [commentary/en/paradiso/
 1. l. 44 «έγιναν δεκτά».
 2. l. 54, full stop.
 3. The quotation in §3.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 37–39 and its paragraph moved from §3 to §5 (37–54).
+- Ranges §8/§9 → 85–99, 100–138.
+- "The color of the hair" (ll. 70–72) in §6; Gabriel's boldness and the palm (ll. 100–114) in §9.
+
+Not applied:
+
+- Anne (l. 133), optional.
+
+Still open (`verse/` is not changed):
+
+- l. 44 «έγιναν δεκτά», the full stop of l. 54.
 
 ## Canto 33
 
@@ -1315,3 +1624,14 @@ See also the `## Canto 33` section of the English memo, [commentary/en/paradiso/
 1. ll. 104–105 «μέσα της … αυτήν».
 2. ll. 121–126.
 3. l. 11, comma.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 37–51, 52–72; 121–138, 139–145.
+- The snow and the Sibyl's leaves (ll. 64–66) at the end of §5; the light that alone knows and loves itself (ll. 124–126) in §9.
+
+Still open (`verse/` is not changed):
+
+- ll. 104–105 «μέσα της … αυτήν», the comma of l. 11.
