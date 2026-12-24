@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated translation (`verse/en/it/inferno/*.txt`) and commentary (`commentary/en/inferno/*.md`), checked against older scholarly editions. These are notes only; nothing has been changed yet.
+Review notes on the AI-generated translation (`verse/en/it/inferno/*.txt`) and commentary (`commentary/en/inferno/*.md`), checked against older scholarly editions. The commentary was fixed by them on 2026-12-24: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
@@ -81,6 +81,19 @@ Targets:
 2. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
 3. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§2–5 (13–21, 22–27, 28–43, 44–60) and of §§9–10 (100–111, 112–136)
+- added: the lake of the heart (§2), ll. 28–30, Jeremiah v. 6 and the political reading of the beasts (§4), Can Grande and the other candidates, *umile Italia* and the figures of the *Aeneid*, *invidia prima* (§9), Virgil's offer and the gate of St Peter (§10)
+- Caesar as the first emperor for Dante (§6)
+
+Not applied:
+- the printed *Feltro e Feltro* (optional)
+
+Still open:
+- the translation points above (`verse/` is not changed)
+
 ## Canto 2
 
 References:
@@ -154,6 +167,18 @@ The translation points below are shared by the `el/` and `eo/` translations unle
 2. The commentary gaps: ll. 25–27, ll. 107–108 (death and the river), Rachel (l. 102).
 3. Lucia and Dante's eyes (*il tuo fedele*).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (10–27, 28–33)
+- added: ll. 25–27 (§3), Rachel and the reason for *il tuo fedele* (§9), ll. 107–108, 115–117 and 121–126 (§10)
+
+Not applied:
+- the three titles of l. 140 (minor)
+
+Still open:
+- the translation points above, first l. 18; l. 81 follows the base text
+
 ## Canto 3
 
 References:
@@ -220,6 +245,19 @@ The translation is solid overall. Points shared by `el/` and `eo/` are noted bel
 1. Fix the line-range boundaries: move ll. 25–30 into §3 and ll. 67–69 into §5.
 2. Additions to consider: ll. 7–8 ("eternal things" — Oelsner), l. 42 / l. 46, and ll. 67–69 (blood, tears, worms).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–6 (19–30, 31–51, 52–69, 70–81)
+- added: ll. 7–8 (§1), ll. 19–21 and 25–30 (§3), ll. 40–48 (§4), ll. 67–69 (§5)
+
+Not applied:
+- ll. 100–105 (minor)
+- the source of the neutral angels and the other candidates for l. 60 (optional)
+
+Still open:
+- the minor translation points above (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -270,6 +308,17 @@ All line ranges (`1-12` through `145-151`) are clean and contiguous.
 
 1. Optional additions: Eloquence for the stream (§7) and clarifying the "trembling air" (§10).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: the stream as eloquence (§7), Electra as the mother of Dardanus (§8), the trembling air of l. 150 as that of Limbo in l. 27 (§10)
+
+Not applied:
+- the names of the Roman figures of ll. 127–128 (minor)
+
+Still open:
+- l. 141 "Cicero" (minor; `verse/` is not changed)
+
 ## Canto 5
 
 References:
@@ -317,6 +366,15 @@ All line ranges (`1-12` through `139-142`) are clean and contiguous.
 
 1. Add Ravenna as Francesca's birthplace in §7.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: Ravenna and ll. 97–99 (§7)
+
+Not applied:
+- *la ruina* of l. 34 (minor)
+- the two Babylons of l. 60 (optional)
+
 ## Canto 6
 
 References:
@@ -363,6 +421,18 @@ Targets:
 1. Fix the missing subject in l. 111 ("expect" → "they expect").
 2. Fix the line-range/quote mismatch in §2 (quoting ll. 19–21 outside `lines 4-12`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the quote of ll. 19–21 and its discussion moved from §2 to §3, whose range holds the lines
+
+Not applied:
+- Christ for *la nimica podesta* (minor)
+- the guesses at the "two just" (optional)
+
+Still open:
+- l. 111, the missing subject (`verse/` is not changed)
+
 ## Canto 7
 
 References:
@@ -407,6 +477,14 @@ No major errors found.
 
 1. Adjust the §2/§3 line-range boundary (`4-15` / `16-30`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§2–3 (4–15, 16–30)
+
+Not applied:
+- ll. 98–99, the sinking stars, and l. 87 *gli altri dèi* (minor)
+
 ## Canto 8
 
 References:
@@ -448,6 +526,13 @@ All line ranges (`1-9` through `118-130`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 81 and 127 (minor; `verse/` is not changed)
+
 ## Canto 9
 
 References:
@@ -486,6 +571,11 @@ No errors found.
 #### Priority
 
 1. Minor line-range adjustment between §2 and §3 (`10-33` / `34-42`).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§2–4 (10–33, 34–51, 52–57), with a sentence on ll. 31–33; ll. 43–51 go with the Furies, as the `el/` and `eo/` memos advise
 
 ## Canto 10
 
@@ -530,6 +620,13 @@ All line ranges (`1-15` through `121-136`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 127–128 (minor; `verse/` is not changed)
+
 ## Canto 11
 
 References:
@@ -569,6 +666,16 @@ No major errors found.
 
 1. Fix the quote/line-range mismatch in §10 (ll. 92–93 quoted outside `lines 112-115`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§7–8 (58–66, 67–84)
+- the quote of ll. 92–93 and its discussion moved from §10 to the start of §9, whose range holds the lines
+- "Dis" for "Dite" (§7); *Coro* given as the Italian word (§10)
+
+Still open:
+- l. 103 "that that" (minor; `verse/` is not changed)
+
 ## Canto 12
 
 References:
@@ -605,6 +712,13 @@ All line ranges (`1-6` through `121-139`) are clean and contiguous.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 119 (minor; `verse/` is not changed)
 
 ## Canto 13
 
@@ -643,6 +757,14 @@ No major errors found.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–9, 10–12)
+
+Still open:
+- l. 104 (minor; `verse/` is not changed)
+
 ## Canto 14
 
 References:
@@ -676,6 +798,11 @@ No errors found.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (16–42, 43–60)
 
 ## Canto 15
 
@@ -716,6 +843,15 @@ No major errors found.
 
 1. Add identification of Bishop Andrea de' Mozzi (ll. 112–114) in §9/§10.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–30) and §§9–10 (97–114, 115–124)
+- added: Andrea de' Mozzi (§9)
+
+Still open:
+- ll. 110–112 (minor; `verse/` is not changed)
+
 ## Canto 16
 
 References:
@@ -752,6 +888,14 @@ All line ranges (`1-3` through `115-136`) are clean and contiguous.
 #### Priority
 
 1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: the two readings of l. 102 (§8)
+
+Still open:
+- ll. 26–27 (minor; `verse/` is not changed); the reading of l. 102 is a choice, now explained in §8
 
 ## Canto 17
 
@@ -792,6 +936,14 @@ Targets:
 
 1. Unify pronouns for Geryon (`he`/`his` or `it`/`its` throughout `17.txt`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§6–7 (67–75, 76–96)
+
+Still open:
+- the pronouns for Geryon and l. 130 (`verse/` is not changed)
+
 ## Canto 18
 
 References:
@@ -831,6 +983,13 @@ All line ranges (`1-9` through `127-136`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 82–83 and 134–135 (minor; `verse/` is not changed)
+
 ## Canto 19
 
 References:
@@ -869,6 +1028,14 @@ All line ranges (`1-6` through `115-133`) are clean and contiguous.
 #### Priority
 
 1. Optionally add a brief gloss on Charles I of Anjou (l. 99) in §8.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: Charles of Anjou, l. 99 (§8)
+
+Still open:
+- l. 93 (minor; `verse/` is not changed)
 
 ## Canto 20
 
@@ -910,6 +1077,17 @@ All line ranges (`1-9` through `124-130`) are clean and contiguous.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the title writes "Canto XX", as the others do
+
+Not applied:
+- Manto in *Purgatorio* xxii. 113 (not required)
+
+Still open:
+- ll. 124–126 (minor; `verse/` is not changed)
 
 ## Canto 21
 
@@ -953,6 +1131,16 @@ All line ranges (`1-3` through `124-139`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Not applied:
+- Martino Bottaio for the elder of Lucca (minor)
+
+Still open:
+- ll. 47–48 and 52–53 (minor; `verse/` is not changed)
+
 ## Canto 22
 
 References:
@@ -991,6 +1179,14 @@ All line ranges (`1-12` through `133-151`) are clean and contiguous.
 
 1. Fix capitalization in l. 10 (`Nor` → `nor`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the title writes "Canto XXII", as the others do
+
+Still open:
+- l. 10 "Nor" and ll. 40–41 (`verse/` is not changed)
+
 ## Canto 23
 
 References:
@@ -1025,6 +1221,13 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 #### Priority
 
 1. Decide l. 141: "here" / "on this side", following the base text.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 141 "over there" for the *di qua* of the base text (`verse/` is not changed)
 
 ## Canto 24
 
@@ -1062,6 +1265,13 @@ All line ranges (`1-18` through `142-151`) are clean and contiguous.
 
 1. Fix the stray period in l. 6.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the stop of l. 6 (`verse/` is not changed)
+
 ## Canto 25
 
 References:
@@ -1095,6 +1305,14 @@ All line ranges (`1-6` through `142-151`) are clean and contiguous.
 #### Priority
 
 1. Remove redundant `he` in l. 2.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the title writes "Canto XXV", as the others do
+
+Still open:
+- l. 2 "he" (`verse/` is not changed)
 
 ## Canto 26
 
@@ -1132,6 +1350,14 @@ All line ranges (`1-3` through `127-142`) are clean and contiguous.
 #### Priority
 
 1. Fix verb agreement in l. 55.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the title writes "Canto XXVI", as the others do
+
+Still open:
+- ll. 55–56 "is" (`verse/` is not changed)
 
 ## Canto 27
 
@@ -1172,6 +1398,12 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 
 1. Fix the mismatched quotation marks (ll. 100–127) and capitalization in l. 37.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the quotation marks of ll. 100–127 and l. 37 "Your" (`verse/` is not changed)
 
 ## Canto 28
 
@@ -1200,6 +1432,12 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - **Low**: Change nested double quotes in `28.txt` l. 107 to single quotes.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the nested quotes of l. 107 (`verse/` is not changed)
 
 ## Canto 29
 
@@ -1227,6 +1465,10 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - **High**: Correct "Holy Saturday morning" to early afternoon (~1 PM) in `29.md` §1.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the hour of l. 10: early afternoon, not morning (§1)
 
 ## Canto 30
 
@@ -1257,6 +1499,13 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - **Medium**: Resolve the out-of-range quote (ll. 88–90) in `30.md` §6 (`lines 70-75`).
 - **Low**: Optionally drop redundant `they` in `30.txt` l. 67.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §6 now says that ll. 88–90 come a little later (the quote refers forward to §8)
+
+Still open:
+- l. 67 "they" (minor; `verse/` is not changed)
 
 ## Canto 31
 
@@ -1287,6 +1536,12 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - **Low**: Smooth `with which` in `31.txt` l. 132 (and optionally ll. 42–44).
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 42–44 and 132 (minor; `verse/` is not changed)
 
 ## Canto 32
 
@@ -1315,6 +1570,9 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
 
 ## Canto 33
 
@@ -1344,6 +1602,13 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - **Low**: Change nested double quotes in `33.txt` ll. 51, 61–63, 69 to single quotes.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the title writes "Canto XXXIII", as the others do
+
+Still open:
+- the nested quotes of ll. 51, 61–63 and 69 (`verse/` is not changed)
 
 ## Canto 34
 
@@ -1373,3 +1638,11 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 5. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114 ("that which canopies/covers the great dry land").
 - **Low**: Drop redundant `he` in `34.txt` l. 79.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 113–114, the reversed subject and object (`verse/` is not changed; the commentary does not quote or paraphrase these lines)
+- l. 79 "he" (minor)

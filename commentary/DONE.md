@@ -27,3 +27,5 @@ On 2026-12-20 the sections of all 300 commentaries were given the lines they cov
 - Four commentaries had two sections in the order opposite to the lines they quote, and were swapped and numbered again: `eo/inferno/05` (6 and 7), `eo/inferno/10` (1 and 2), `eo/purgatorio/05` (4 and 5), and `el/inferno/30` (4 and 5).
 - 24 commentaries had a second title under the first (17 as `##` in `el/` and `eo/`, 7 as `###` in `el/`), which repeated the title; it was deleted.
 - The sections of `en/purgatorio/14` were numbered (1. to 10.), as in the others.
+
+In the fixes of the Inferno after the review (2026-12-24, see [PLAN.md](PLAN.md#review)) the ranges of some sections were moved by hand to where their discussion begins and ends; one more section starts inside a tercet, at a break of the sentence (`en/inferno/01` at 44).

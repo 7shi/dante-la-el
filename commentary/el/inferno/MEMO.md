@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Greek translation (`verse/el/it/inferno/*.txt`) and commentary (`commentary/el/inferno/*.md`), checked against older scholarly editions. These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Greek translation (`verse/el/it/inferno/*.txt`) and commentary (`commentary/el/inferno/*.md`), checked against older scholarly editions. The commentary was fixed by them on 2026-12-24: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
@@ -85,6 +85,19 @@ See also the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO
 3. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande, the neglect of Virgil's works.
 4. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§2–3 (13–30, 31–51) and of §§7–8 (100–111, 112–120)
+- the lion's air now trembles, as in the translation (§3)
+- added: ll. 25–30 (§2), Jeremiah v. 6, the political reading and the spring sky of ll. 37–43 (§3), the neglect of Virgil's works (§4), ll. 70–72 (§5), Can Grande and the other candidates, ll. 106–111 (§7), Virgil's offer (§8), the gate of St Peter (§10)
+
+Not applied:
+- the printed *Feltro e Feltro* (optional)
+
+Still open:
+- the translation points above, first l. 101 «περισσότεροι» (`verse/` is not changed)
+
 ## Canto 2
 
 References:
@@ -152,6 +165,16 @@ See also the `## Canto 2` section of the English memo, [commentary/en/inferno/ME
 3. The shared translation points in the English memo (l. 18, l. 81).
 4. The commentary gaps: ll. 25–27, 76–78, 102 (Rachel), 107–108.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (10–27, 28–33)
+- added: ll. 25–27 (§3), ll. 76–78 (§7), Rachel and the reason for *il tuo fedele* (§8), ll. 107–108 (§9)
+- the typo «κι των» in the closing section, against l. 139 of the translation
+
+Still open:
+- l. 139 «κι των δυο μας» and the other translation points above (`verse/` is not changed); «κάμπτει» in §8 follows l. 96 and changes with it
+
 ## Canto 3
 
 References:
@@ -206,6 +229,16 @@ See also the `## Canto 3` section of the English memo, [commentary/en/inferno/ME
 2. Fix the line-range/quote mismatches: §6 quoting ll. 52–53 outside its range, §3/§4 splitting the sentence at l. 27/28, ll. 67–69 in §7, and ll. 127–129 in §10.
 3. Additions to consider: ll. 7–8 ("eternal things"), ll. 40–51 (especially *non ragioniam di lor* and l. 42), ll. 67–69 (blood, tears, worms).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4, 6–7 and 9–10 (19–30, 31–39, 61–69, 70–93, 97–129, 130–136)
+- §6 now says that the banner of ll. 52–53 was seen a little earlier (the quote refers back to §5)
+- added: ll. 7–8 (§1), ll. 28–30 (§3), ll. 40–51 (§5), ll. 67–69 (§6), ll. 70–81 (§7), ll. 127–129 (§9)
+
+Still open:
+- l. 27 «χεριών.» and the other translation points above (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -251,6 +284,15 @@ See also the `## Canto 4` section of the English memo, [commentary/en/inferno/ME
 2. Fix the three punctuation typos (ll. 3, 36, 109).
 3. Adjust the §1/§2 line-range boundary (`1-12` / `13-21`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–21), with a sentence on ll. 4–9
+- added: the stream as eloquence (§7), the trembling air of l. 150 as that of Limbo in l. 27 (§10)
+
+Still open:
+- l. 118 «καθώς στεκόμουν όρθιος» and the stops of ll. 3, 36 and 109 (`verse/` is not changed)
+
 ## Canto 5
 
 References:
@@ -287,6 +329,16 @@ All line ranges (`1-12` through `139-142`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Not applied:
+- *la ruina* of l. 34 and the cranes of ll. 46–49 (minor)
+
+Still open:
+- l. 67 «Δες» (minor; `verse/` is not changed)
+
 ## Canto 6
 
 References:
@@ -321,6 +373,17 @@ All line ranges (`1-3` through `100-115`) are clean and contiguous.
 #### Priority
 
 1. Reconcile l. 68 («τρία χρόνια») with commentary §6 («τρεις ήλιοι»).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §6 explains *tre soli* from the Italian and no longer quotes «τρεις ήλιοι», which the translation does not have
+
+Not applied:
+- ll. 19–21, 34–36 and 96 (minor)
+
+Still open:
+- l. 68 «τρία χρόνια» loses the metaphor (`verse/` is not changed)
 
 ## Canto 7
 
@@ -360,6 +423,16 @@ All line ranges (`1-3` through `115-130`) are clean and contiguous.
 
 1. Fix the two punctuation typos (ll. 2, 93).
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Not applied:
+- ll. 98–99, the sinking stars, and l. 87 *gli altri dèi* (minor)
+
+Still open:
+- the stops of ll. 2 and 93, and l. 40 (`verse/` is not changed)
+
 ## Canto 8
 
 References:
@@ -397,6 +470,14 @@ No major errors found.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§7–8 (79–93, 94–105)
+
+Still open:
+- l. 91 (minor; `verse/` is not changed)
+
 ## Canto 9
 
 References:
@@ -430,6 +511,14 @@ See also the `## Canto 9` section of the English memo, [commentary/en/inferno/ME
 
 1. Fix l. 3 («μέσα μου» → «μέσα του»).
 2. Fix capitalization in l. 30 (`Ξέρω` → `ξέρω`).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (31–51, 52–57)
+
+Still open:
+- l. 3 «μέσα μου» and l. 30 «Ξέρω» (`verse/` is not changed)
 
 ## Canto 10
 
@@ -470,6 +559,15 @@ All line ranges (`1-3` through `109-136`) are clean and contiguous.
 1. Add discussion of Frederick II and the Cardinal (ll. 119–120) in §10.
 2. Unify «Δίτης» vs. «Ντίτε» across Cantos 8–10.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: Frederick II and the Cardinal (§10)
+- «του Δίτη», as in the translation, for «του Ντίτε» here and «της Δίτης» in Canto 9
+
+Still open:
+- ll. 127–128 (minor; `verse/` is not changed); l. 63 is an interpretation that §5 explains
+
 ## Canto 11
 
 References:
@@ -502,6 +600,15 @@ See also the `## Canto 11` section of the English memo, [commentary/en/inferno/M
 #### Priority
 
 1. Fix the accusative case agreement in ll. 82–83.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§7–8 (52–66, 67–84)
+- *Coro* given as the Italian word (§10)
+
+Still open:
+- the cases of ll. 82–83 (`verse/` is not changed)
 
 ## Canto 12
 
@@ -537,6 +644,15 @@ No major errors found.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (16–27, 28–45)
+- §8 gives the form «Ατζολίνο» of the translation beside «Ετσελίνο»
+
+Still open:
+- l. 39 «από τον Άδη» for *a Dite* (`verse/` is not changed)
 
 ## Canto 13
 
@@ -585,6 +701,14 @@ See also the `## Canto 13` section of the English memo, [commentary/en/inferno/M
 
 1. Fix the five punctuation typos (ll. 25, 37, 60, 66, 145) and the relative clause in l. 95.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–4 (1–9, 10–12, 13–48, 49–60) and §§7–8 (85–108, 109–129)
+
+Still open:
+- the stops of ll. 25, 37, 60, 66 and 145, and ll. 95 and 139–140 (`verse/` is not changed)
+
 ## Canto 14
 
 References:
@@ -616,6 +740,11 @@ No errors found.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§4–5 (31–42, 43–66)
 
 ## Canto 15
 
@@ -659,6 +788,15 @@ See also the `## Canto 15` section of the English memo, [commentary/en/inferno/M
 
 1. Fix the two punctuation typos (ll. 57, 85).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–30) and §§9–10 (97–114, 115–124)
+- «Μπακιλιόνε» as in the translation (§9)
+
+Still open:
+- the stops of ll. 57 and 85 (`verse/` is not changed)
+
 ## Canto 16
 
 References:
@@ -690,6 +828,14 @@ All line ranges (`1-9` through `121-136`) are clean and contiguous.
 #### Priority
 
 1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: the two readings of l. 102 (§8)
+
+Still open:
+- the reading of l. 102 is a choice, now explained in §8
 
 ## Canto 17
 
@@ -724,6 +870,13 @@ All line ranges (`1-3` through `127-136`) are clean and contiguous.
 
 1. Capitalize `Ύστερα` in l. 61.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 61 «ύστερα» and l. 3 «αυτή» (`verse/` is not changed)
+
 ## Canto 18
 
 References:
@@ -757,6 +910,15 @@ See also the `## Canto 18` section of the English memo, [commentary/en/inferno/M
 
 1. Remove the spurious line-final commas throughout `18.txt`.
 2. Unify «Βενέντικο Κατσιανέμικο» / «Βενέδικο Κατσανέμικο» and fix §4's line-range boundary for ll. 65–66.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Βενέντικο Κατσιανέμικο» as in the translation (§§4–5)
+- §4 now says that the blow of ll. 65–66 comes a little later (the quote refers forward to §6)
+
+Still open:
+- the line-final commas (`verse/` is not changed)
 
 ## Canto 19
 
@@ -796,6 +958,15 @@ All line ranges (`1-6` through `118-133`) are clean and contiguous.
 
 1. Fix the two punctuation typos (ll. 25, 108) and consider aligning gender in ll. 14–19.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§7–8 (85–105, 106–114)
+- added: ll. 94–99, with Charles of Anjou (§7)
+
+Still open:
+- the stops of ll. 25 and 108, and the genders of ll. 14–19 (`verse/` is not changed)
+
 ## Canto 20
 
 References:
@@ -828,6 +999,13 @@ All line ranges (`1-15` through `124-130`) are clean and contiguous.
 #### Priority
 
 1. Fix the capitalization typo in l. 55 (`Ήταν` → `ήταν`).
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 55 «Ήταν» and l. 54 (`verse/` is not changed)
 
 ## Canto 21
 
@@ -862,6 +1040,13 @@ All line ranges (`1-6` through `115-139`) are clean and contiguous.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 5 «των Κακών Τάφρων» (minor; `verse/` is not changed)
 
 ## Canto 22
 
@@ -899,6 +1084,14 @@ All line ranges (`1-15` through `133-151`) are clean and contiguous.
 #### Priority
 
 1. Fix the stray period in l. 28 and unify the name spellings.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Γκραφιακάνε», «Λογκοδόρο» and «Ναβαρρέζος» as in the translation
+
+Still open:
+- the stop of l. 28; «Μπαρμπαρίτσια» here against «Μπαρμπαρίτσα» in Canto 21 (`verse/` is not changed)
 
 ## Canto 23
 
@@ -938,6 +1131,13 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 2. Fix the two stray periods (ll. 6, 42).
 3. Decide l. 141: «εδώ» or similar, following the base text.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 42 «τόσο, που φορά …» (the commentary, §3, has the right sense), l. 141 «εκεί πέρα» and the stops of ll. 6 and 42 (`verse/` is not changed)
+
 ## Canto 24
 
 References:
@@ -971,6 +1171,13 @@ All line ranges (`1-15` through `142-151`) are clean and contiguous.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 37 «οι Κακόλακκοι» (minor; `verse/` is not changed)
 
 ## Canto 25
 
@@ -1006,6 +1213,13 @@ All line ranges (`1-3` through `136-151`) are clean and contiguous.
 
 1. Fix the stray period in l. 6.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the stops of ll. 6 and 43 (`verse/` is not changed)
+
 ## Canto 26
 
 References:
@@ -1037,6 +1251,13 @@ All line ranges (`1-3` through `127-142`) are clean and contiguous (minor: §3 q
 #### Priority
 
 1. Fix the mismatched closing quote in l. 120 (`γνώση».` → `γνώση”».` or `γνώση”`).
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the closing quote of l. 120 (`verse/` is not changed)
 
 ## Canto 27
 
@@ -1071,6 +1292,12 @@ All line ranges (`1-9` through `124-136`) are clean and contiguous.
 
 1. Fix the mismatched quotation marks (ll. 100–127) and capitalization in l. 37.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the quotation marks of ll. 100–127 and l. 37 «Η» (`verse/` is not changed)
 
 ## Canto 28
 
@@ -1096,6 +1323,12 @@ See also the `## Canto 28` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Normalize capitalization in `28.txt` l. 137 (`Ούτε`).
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 137 «Ούτε» (minor; `verse/` is not changed)
 
 ## Canto 29
 
@@ -1123,6 +1356,13 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 - **Medium**: Resolve the out-of-range quote (ll. 67–69) in `29.md` §5 (`lines 52-57`).
 - **Low**: Optionally refine `από στόμα σε στόμα` (l. 99) in `29.txt`.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §5 now says that the bodies of ll. 67–69 come a little later (the quote refers forward to §7)
+
+Still open:
+- l. 99 (minor; `verse/` is not changed)
 
 ## Canto 30
 
@@ -1149,6 +1389,10 @@ See also the `## Canto 30` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Medium**: Resolve the out-of-range quote (ll. 88–90) in `30.md` §5 (`lines 70-75`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §5 now says that ll. 88–90 come a little later (the quote refers forward to §7)
 
 ## Canto 31
 
@@ -1175,6 +1419,12 @@ See also the `## Canto 31` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Fix the full stops before lowercase continuations in `31.txt` ll. 3–4 and 13–14.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the stops of ll. 3 and 13 (`verse/` is not changed)
 
 ## Canto 32
 
@@ -1203,6 +1453,13 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Fix punctuation/capitalization in `32.txt` ll. 34, 60–61, 129–130, unify nested quote marks in ll. 115–118, and optionally harmonize proper-name spellings between `32.txt` and `32.md`.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- names as in the translation: «Μπόκα», «Μπιζέντσο», and «Τάναϊς» beside «Ντον»
+
+Still open:
+- l. 88 «Αντηνορίδα» for *Antenora*, where the commentary keeps the usual «Αντηνόρα»; the capital of l. 34, the stops of ll. 60 and 129, the quotation marks of ll. 115–118 (`verse/` is not changed)
 
 ## Canto 33
 
@@ -1229,6 +1486,12 @@ See also the `## Canto 33` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Fix the full stop before lowercase `εκείνα` in `33.txt` ll. 49–50 and unify nested quotation marks in ll. 51, 61–63, 69.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- the stop of l. 49 and the quotation marks of ll. 51, 61–63 and 69 (`verse/` is not changed)
 
 ## Canto 34
 
@@ -1253,3 +1516,10 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 113–114, the reversed subject and object (`verse/` is not changed; the commentary does not quote or paraphrase these lines)

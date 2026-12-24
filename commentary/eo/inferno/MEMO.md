@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/inferno/*.txt`) and commentary (`commentary/eo/inferno/*.md`), checked against older scholarly editions. These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/inferno/*.txt`) and commentary (`commentary/eo/inferno/*.md`), checked against older scholarly editions. The commentary was fixed by them on 2026-12-24: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
@@ -59,7 +59,7 @@ The section ranges are broad, but large parts of the canto receive no discussion
   - the "lake of the heart" (l. 20)
   - the whole shipwreck simile (ll. 22–27)
   - the "firm foot" (l. 30)
-  - the spring sky, Aries and the Creation (ll. 37–43). Both references note this, and the other language versions discuss it.
+  - the spring sky, Aries and the Creation (ll. 37–43). Both references note this, and the `en/` version discusses it.
 - **§5 `lines 61-75`**: Virgil's appearance and *fioco* (ll. 61–63) are not discussed. Both references explain *fioco* as the long neglect of Virgil's works. «kvankam estis malfrue» (l. 70) is not explained either.
 - **§8 `lines 100-111`**: *umile Italia* and Camilla, Euryalus, Turnus and Nisus (ll. 106–108) are not discussed.
 - **§9 `lines 112-123`**: the "second death" (l. 117) is not discussed.
@@ -97,6 +97,20 @@ The section ranges are broad, but large parts of the canto receive no discussion
 3. The commentary has many undiscussed passages (ll. 4–12, 19–43, 61–63, 106–108, 117, 124–135). The omission of Virgil's "rebellion" and of the spring/Creation passage is the most significant.
 4. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
 5. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–3 (1–12, 13–30, 31–48)
+- added: ll. 4–12 (§1), ll. 19–30 (§2), Jeremiah v. 6, the political reading and the spring sky (§3), *fioco* and l. 70 (§5), Can Grande and the other candidates, ll. 106–108 (§8), the second death (§9), the Emperor and his city, Virgil's "rebellion" and the gate of St Peter (§10)
+- the commentary writes «Kamila» for Camilla
+
+Not applied:
+- the heading of §3 («linkeca») follows the translation and stays with it
+- the printed *Feltro e Feltro* (optional)
+
+Still open:
+- the translation points above, first the pronoun of the she-wolf, «Virgilio», «Kamilo» and ll. 58–60, 97–98 (`verse/` is not changed)
 
 ## Canto 2
 
@@ -161,6 +175,17 @@ See also the `## Canto 2` section of the English memo, [commentary/en/inferno/ME
 2. l. 113 «honesta» (false friend).
 3. The commentary gaps: ll. 25–27, 76–78, 107–108; the *Vision of Paul*; Lucia and Dante's eyes.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: ll. 25–27 and the *Vision of Paul* (§3), ll. 76–78 (§7), the reason for *il tuo fedele* (§8), ll. 107–108 (§9), ll. 121–126 (§10)
+
+Not applied:
+- «noblaj paganaj animoj» for Limbo (§6, minor)
+
+Still open:
+- the translation points above, first l. 113 «honesta» (`verse/` is not changed)
+
 ## Canto 3
 
 References:
@@ -220,6 +245,16 @@ See also the `## Canto 3` section of the English memo, [commentary/en/inferno/ME
 2. Fix the line-range/quote mismatches: §6 quoting ll. 52–54 outside its range, and §3/§4 splitting the sentence at l. 27/28.
 3. Additions to consider: l. 18 (*il ben dello intelletto*), ll. 7–8 ("eternal things"), and ll. 40–48.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (22–30, 31–51)
+- §6 now says that the banner of ll. 52–54 was seen just before (the quote refers back to §5)
+- added: ll. 7–8 (§1), l. 18 (§2), ll. 28–30 (§3), ll. 40–48 (§4)
+
+Still open:
+- l. 130 «Finite ĉi tio» and the other translation points above (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -266,6 +301,17 @@ All line ranges (`1-12` through `145-151`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: the stream as eloquence (§7)
+
+Not applied:
+- Electra, Hector, Aeneas and Caesar in §8 (minor)
+
+Still open:
+- l. 68 (minor; `verse/` is not changed)
+
 ## Canto 5
 
 References:
@@ -306,6 +352,15 @@ See also the `## Canto 5` section of the English memo, [commentary/en/inferno/ME
 1. Fix the §4/§5 line-range mismatch (`40-57` / `58-84`).
 2. Reconsider «Kaino» for *Caina* in l. 107 (and §7).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§4–6 (40–72, 73–87, 88–105), so that the birds and the famous lovers stand with §4 and the simile of the doves (ll. 82–87) stays whole
+- added: ll. 40–49 and 70–72 (§4), ll. 88–99 (§6)
+
+Still open:
+- l. 107 «Kaino» for *Caina* (§7 explains the form and stays with it), ll. 72, 89 and 116 (`verse/` is not changed)
+
 ## Canto 6
 
 References:
@@ -342,6 +397,11 @@ No major errors found. The translation is clean and accurate, and the Florentine
 #### Priority
 
 1. Adjust the §8/§9 line-range boundary (`91-111` / `112-115`).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§8–9 (91–111, 112–115)
 
 ## Canto 7
 
@@ -381,6 +441,17 @@ All line ranges (`1-9` through `118-130`) are clean and contiguous.
 
 1. Fix the active/passive grammar clash in ll. 91–92.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the accusative «Danten»
+
+Not applied:
+- ll. 13–15 and 98–99 (minor)
+
+Still open:
+- ll. 91–92 «kiun oni … fare de tiuj» (`verse/` is not changed)
+
 ## Canto 8
 
 References:
@@ -414,6 +485,14 @@ Targets:
 
 1. Fix pronoun number in l. 74 («ĝin» → «ilin»).
 2. Remove redundant «li» in l. 104.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§8–9 (76–93, 94–117)
+
+Still open:
+- l. 74 «ĝin», ll. 103–104 «li» and the other translation points above (`verse/` is not changed)
 
 ## Canto 9
 
@@ -452,6 +531,15 @@ See also the `## Canto 9` section of the English memo, [commentary/en/inferno/ME
 
 1. Fix «korne vipurojn» in l. 41.
 2. Unify name spellings (Tizifono/Tesifono, Arlo/Arles, Polo/Pola, Dito/Diso).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§4–5 (34–51, 52–57)
+- names as in the translation: «Dito», «Tizifono», «Arlo», «Polo»; «Dante», accusative «Danten», in all cantos of the canticle, for «Danto» and «Danton»
+
+Still open:
+- l. 41 «korne vipurojn» and l. 115 (`verse/` is not changed)
 
 ## Canto 10
 
@@ -494,6 +582,15 @@ See also the `## Canto 10` section of the English memo, [commentary/en/inferno/M
 1. Fix the grammar errors in l. 11 (missing «ili») and l. 32 (missing accusative on «Farinata»).
 2. Add discussion of Frederick II and the Cardinal (ll. 119–120) in §10.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§9–10 (94–114, 115–136), so that Dante's request (ll. 109–114) stands with §9
+- added: Frederick II and the Cardinal (§10)
+
+Still open:
+- l. 11, the missing «ili»; l. 32 «Farinata»; ll. 104 and 127–128 (`verse/` is not changed)
+
 ## Canto 11
 
 References:
@@ -528,6 +625,14 @@ All line ranges (`1-6` through `112-115`) are clean and contiguous.
 #### Priority
 
 1. Reconsider «nekontinenteco» (ll. 82–83 and §8) and the passive in l. 115.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- *Coro* given as the Italian word (§10)
+
+Still open:
+- «nekontinenteco» (ll. 82–83, and §8 with them) and l. 115 (`verse/` is not changed)
 
 ## Canto 12
 
@@ -564,6 +669,14 @@ All line ranges (`1-11` through `121-139`) are clean and contiguous.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §8 gives the form «Azzolino» of the translation beside «Ezzelino»
+
+Not applied:
+- Attila, Pyrrhus and Sextus in §10 (minor)
 
 ## Canto 13
 
@@ -603,6 +716,15 @@ All line ranges (`1-6` through `130-151`) are clean and contiguous (minor: §7 `
 
 1. Remove redundant «li» in l. 121 and unify «Minoo/Minoso» and «Jakopo/Iacopo».
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§7–8 (70–78, 79–108)
+- «Jakopo de Santo Andrea» as in the translation, with the accusative «Jakopon» (§9)
+
+Still open:
+- l. 96 «Minoo» (Canto 5 and the commentary have «Minoso»), ll. 120–121 «li», ll. 139–140 (`verse/` is not changed)
+
 ## Canto 14
 
 References:
@@ -635,6 +757,14 @@ See also the `## Canto 14` section of the English memo, [commentary/en/inferno/M
 #### Priority
 
 1. Remove redundant «li» in l. 51 and fix «fulmofrapu» → «fulmofrapus» in l. 59.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§9–10 (112–120, 121–142)
+
+Still open:
+- ll. 50–51 «li» and l. 59 «fulmofrapu» (`verse/` is not changed)
 
 ## Canto 15
 
@@ -673,6 +803,16 @@ No major errors found.
 
 1. Add identification of Bishop Andrea de' Mozzi (ll. 112–114) in §8/§9.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–30) and §§8–9 (97–114, 115–124)
+- added: Andrea de' Mozzi (§8)
+- the accusative «Danten», here and in Cantos 1, 4, 5 and 7
+
+Still open:
+- ll. 9 and 26–27 (minor; `verse/` is not changed)
+
 ## Canto 16
 
 References:
@@ -704,6 +844,14 @@ All line ranges (`1-3` through `115-136`) are clean and contiguous.
 #### Priority
 
 1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- added: the two readings of l. 102 (§8)
+
+Still open:
+- the reading of l. 102 is a choice, now explained in §8
 
 ## Canto 17
 
@@ -738,6 +886,15 @@ No major errors found.
 #### Priority
 
 1. Align §2's line range with its quote of ll. 25–27.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§3–4 (13–27, 28–57), with a paragraph on ll. 19–24 (§3)
+- §2 now says that the tail of ll. 25–27 is described a little later (the quote refers forward to §3)
+
+Still open:
+- the pronouns for Geryon (minor; `verse/` is not changed)
 
 ## Canto 18
 
@@ -774,6 +931,14 @@ All line ranges (`1-9` through `127-136`) are clean and contiguous.
 #### Priority
 
 1. Fix the two broken-word typos: `kapkuk urbon` (`18.txt` l. 124) and `Tras ono` (`18.md` §10).
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the typo «Tras ono» (§10)
+
+Still open:
+- l. 124 «kapkuk urbon» and l. 3 (`verse/` is not changed)
 
 ## Canto 19
 
@@ -812,6 +977,16 @@ All line ranges (`1-6` through `115-133`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- ranges of §§8–9 (88–105, 106–114)
+- added: Charles of Anjou, l. 99 (§8)
+- the accusative «Danten» (§2)
+
+Still open:
+- ll. 113–114 (minor; `verse/` is not changed)
+
 ## Canto 20
 
 References:
@@ -849,6 +1024,14 @@ All line ranges (`1-9` through `124-130`) are clean and contiguous.
 1. Fix l. 55 (`Ŝi estis Manto` → `estis Manto`) and add accusative endings in l. 118.
 2. Unify «Minĉo/Mincio» and «Kalkanto/Kalĥaso».
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Minĉo» and «Kalkanto» as in the translation (§§6–7)
+
+Still open:
+- l. 55 «Ŝi estis» and l. 118 (`verse/` is not changed)
+
 ## Canto 21
 
 References:
@@ -882,6 +1065,15 @@ See also the `## Canto 21` section of the English memo, [commentary/en/inferno/M
 #### Priority
 
 1. Fix the Cyrillic `е` in `21.txt` l. 32, remove redundant `ili` in l. 48, and align §9's line range in `21.md`.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §9 now says that the roll call of ll. 118–123 came a little before (the quote refers back to §8)
+- the soft hyphen in «damnito» (§4)
+
+Still open:
+- l. 32 «laŭgeste» with a Cyrillic letter, ll. 47–48 «ili» and ll. 52–53 (`verse/` is not changed)
 
 ## Canto 22
 
@@ -920,6 +1112,14 @@ All line ranges (`1-12` through `133-151`) are clean and contiguous.
 
 1. Remove redundant `li` in l. 35.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the accusative «Alichinon» (§10)
+
+Still open:
+- ll. 34–35 «li» and ll. 55, 119 and 127 (`verse/` is not changed)
+
 ## Canto 23
 
 References:
@@ -956,6 +1156,13 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 #### Priority
 
 1. Clarify l. 42.
+
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- l. 42 «tiom, ke …» (the commentary, §3, has the right sense) and l. 124 «Virgilon» (`verse/` is not changed)
 
 ## Canto 24
 
@@ -994,6 +1201,14 @@ All line ranges (`1-18` through `142-151`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the accusative «Vanni-n» (§9)
+
+Still open:
+- l. 88 (minor; `verse/` is not changed)
+
 ## Canto 25
 
 References:
@@ -1027,6 +1242,14 @@ All line ranges (`1-6` through `142-151`) are clean and contiguous.
 #### Priority
 
 1. Add accusative ending to `Puccio Sciancato` in l. 148.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Vergilio» and «Dante» throughout, as in the other cantos
+
+Still open:
+- l. 148 «Puccio Sciancato» (`verse/` is not changed)
 
 ## Canto 26
 
@@ -1063,6 +1286,14 @@ All line ranges (`1-9` through `127-142`) are clean and contiguous.
 
 No urgent issues.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Deidamio» as in the translation (§4)
+
+Still open:
+- l. 91 «Circeo» (minor; `verse/` is not changed)
+
 ## Canto 27
 
 References:
@@ -1098,6 +1329,12 @@ All line ranges (`1-15` through `124-136`) are clean and contiguous.
 
 1. Add accusative endings in ll. 42, 102 and fix capitalization in l. 37.
 
+### Status (2026-12-24)
+
+Nothing in the commentary needed a fix.
+
+Still open:
+- ll. 42 «Cervia», 102 «Palestrina» and 37 «Via» (`verse/` is not changed)
 
 ## Canto 28
 
@@ -1125,6 +1362,13 @@ See also the `## Canto 28` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Drop redundant `li` in `28.txt` l. 106, and optionally harmonize `Giskardo` / `Gviskardo` and accusative endings in ll. 73, 106.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Giskardo» as in the translation (§1)
+
+Still open:
+- ll. 73, 103–106 (minor; `verse/` is not changed)
 
 ## Canto 29
 
@@ -1151,6 +1395,13 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Replace `aliojn` with `alion` / `aliajn aferojn` in `29.txt` l. 24; optionally add accusatives in ll. 125, 127.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the names «Dante» and «Vergilio», as in the other cantos
+
+Still open:
+- l. 24 «aliojn» and ll. 125, 127 (minor; `verse/` is not changed)
 
 ## Canto 30
 
@@ -1180,6 +1431,14 @@ See also the `## Canto 30` section of the English memo (`commentary/en/inferno/M
 - **Medium**: Resolve the out-of-range quote (ll. 89–90) in `30.md` §5 (`lines 70-75`).
 - **Low**: Drop redundant `ili` in `30.txt` l. 67, optionally smooth l. 115, and add accusative `-n` in `30.md` §2 (`Capocchio-n`).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- §5 now says that ll. 89–90 come a little later (the quote refers forward to §7)
+- the accusative «Capocchion» (§2)
+
+Still open:
+- l. 67 «ili» and l. 115 (minor; `verse/` is not changed)
 
 ## Canto 31
 
@@ -1207,6 +1466,13 @@ See also the `## Canto 31` section of the English memo (`commentary/en/inferno/M
 ### 4. Priority list
 - **Low**: Smooth `per kiuj` in `31.txt` l. 132 (and optionally ll. 4–5) and harmonize `Efialto` / `Fialto` between `31.txt` and `31.md`.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «Efialto» as in the translation, for «Fialto» (§§6–7 and the closing section)
+
+Still open:
+- ll. 4–5 and 132 (minor; `verse/` is not changed)
 
 ## Canto 32
 
@@ -1237,6 +1503,14 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 - **Medium**: Reconsider 1st-person `se mi estus viva` in `32.txt` l. 90 in favor of 2nd-person `se vi estus viva`; fix `kontraŭ la portanton` -> `kontraŭ la portanto` in `32.md` §6.
 - **Low**: Normalize accusative endings on proper names (`32.txt` l. 69, `32.md` §7).
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- «kontraŭ la portanto» (§6) and the accusatives «Bocca-n» (§7)
+- «Tanaiso», as in the translation, beside «Dono» (§2)
+
+Still open:
+- l. 90 «se mi estus viva» and l. 69 (`verse/` is not changed)
 
 ## Canto 33
 
@@ -1266,6 +1540,16 @@ See also the `## Canto 33` section of the English memo (`commentary/en/inferno/M
 - **Medium**: Resolve the out-of-range quote (ll. 115–117) in `33.md` §10 (`lines 142-157`).
 - **Low**: Optionally add the accusatives in `33.txt` l. 89; fix `surprizas Dante` in `33.md` §7 and tighten `33.txt` l. 146.
 
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the accusative «Danten» (§7)
+
+Not applied:
+- the quote of ll. 115–117 in §10 stays: the text already presents it as a reference back to §8
+
+Still open:
+- ll. 89 and 146 (minor; `verse/` is not changed)
 
 ## Canto 34
 
@@ -1290,3 +1574,11 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114.
+
+### Status (2026-12-24)
+
+Applied to the commentary:
+- the name «Dante», as in the other cantos
+
+Still open:
+- ll. 113–114, the reversed subject and object (`verse/` is not changed; the commentary does not quote or paraphrase these lines)
