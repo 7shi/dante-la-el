@@ -37,8 +37,41 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Canto | `en/` | `el/` | `eo/` |
   |---|---|---|---|
   | Inferno 1 | reviewed | reviewed | reviewed |
+  | Inferno 2 | reviewed | reviewed | reviewed |
+  | Inferno 3 | reviewed | reviewed | reviewed |
+  | Inferno 4 | reviewed | reviewed | reviewed |
+  | Inferno 5 | reviewed | reviewed | reviewed |
+  | Inferno 6 | reviewed | reviewed | reviewed |
+  | Inferno 7 | reviewed | reviewed | reviewed |
+  | Inferno 8 | reviewed | reviewed | reviewed |
+  | Inferno 9 | reviewed | reviewed | reviewed |
+  | Inferno 10 | reviewed | reviewed | reviewed |
+  | Inferno 11 | reviewed | reviewed | reviewed |
+  | Inferno 12 | reviewed | reviewed | reviewed |
+  | Inferno 13 | reviewed | reviewed | reviewed |
+  | Inferno 14 | reviewed | reviewed | reviewed |
+  | Inferno 15 | reviewed | reviewed | reviewed |
+  | Inferno 16 | reviewed | reviewed | reviewed |
+  | Inferno 17 | reviewed | reviewed | reviewed |
+  | Inferno 18 | reviewed | reviewed | reviewed |
+  | Inferno 19 | reviewed | reviewed | reviewed |
+  | Inferno 20 | reviewed | reviewed | reviewed |
+  | Inferno 21 | reviewed | reviewed | reviewed |
+  | Inferno 22 | reviewed | reviewed | reviewed |
+  | Inferno 23 | reviewed | reviewed | reviewed |
+  | Inferno 24 | reviewed | reviewed | reviewed |
+  | Inferno 25 | reviewed | reviewed | reviewed |
+  | Inferno 26 | reviewed | reviewed | reviewed |
+  | Inferno 27 | reviewed | reviewed | reviewed |
+  | Inferno 28 | reviewed | reviewed | reviewed |
+  | Inferno 29 | reviewed | reviewed | reviewed |
+  | Inferno 30 | reviewed | reviewed | reviewed |
+  | Inferno 31 | reviewed | reviewed | reviewed |
+  | Inferno 32 | reviewed | reviewed | reviewed |
+  | Inferno 33 | reviewed | reviewed | reviewed |
+  | Inferno 34 | reviewed | reviewed | reviewed |
 
-  The other cantos are not reviewed yet. No fixes have been made.
+  All 34 cantos of Inferno have been reviewed. Purgatorio and Paradiso are not reviewed yet. No fixes have been made.
 
 ## Open
 
