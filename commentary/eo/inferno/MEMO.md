@@ -4,6 +4,8 @@ Review notes on the AI-generated Esperanto translation (`verse/eo/it/inferno/*.t
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
+Base text: the translations are made from the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), not from the text printed in the references. Where the readings differ (see [glossary/variants.tsv](../../../glossary/variants.tsv)), the translation is judged by the base text. The following also come from the base text and are not listed as errors: a period or comma after `?` / `!` and a closing quotation mark (`?».`, `?”,`), a lowercase letter after `?` or `!` within a sentence, `!;` (Inf. xxxiv. 66), and `—:` (Inf. xxi. 15).
+
 ## Canto 1
 
 References:
@@ -20,8 +22,8 @@ See also the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO
 
 #### Issues
 
-- **l. 105 «inter feltro kaj feltro» (high priority)**: This is the same issue as in the English version. Both references print *Feltro e Feltro* with capitals; Oelsner prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande). The lowercase "felt" (humble cloth) reading is only a minority view reported by Carlyle (Ottimo, Boccaccio).
-  - The translation fixes the minority reading, while the commentary (§8) presents both readings as open.
+- **l. 105 «inter feltro kaj feltro»**: this follows the base text, which prints *tra feltro e feltro* in lowercase. Both references print *Feltro e Feltro* with capitals, and Oelsner prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande); Carlyle reports the "felt" (humble cloth) reading in a note (Ottimo, Boccaccio). Not an error.
+  - The commentary (§8) presents both readings as open. The translation has to choose one; whether to say so (e.g. that the capitals of the older editions point to place names) is optional.
 - **Name spelling: «Virgilio» (l. 79) vs. «Vergilio» (commentary §5, §6 and elsewhere)**: the translation and the commentary disagree. «Vergilio» is the usual Esperanto form (PIV).
 - **The pronoun for the she-wolf is inconsistent**:
   - ll. 53, 58–60 and 89–102 use «ĝi/ĝia/ĝin».
@@ -90,11 +92,11 @@ The section ranges are broad, but large parts of the canto receive no discussion
 
 #### Priority
 
-1. l. 105 «feltro kaj feltro»: it diverges from both references.
-2. Internal consistency of the translation: Virgilio/Vergilio, the ĝi/ŝi pronoun for the she-wolf, and «Kamilo».
-3. Grammar in ll. 58–60 (redundant «ĝi») and ll. 97–98 («kiu» → «ke ĝi»).
-4. The commentary has many undiscussed passages (ll. 4–12, 19–43, 61–63, 106–108, 117, 124–135). The omission of Virgil's "rebellion" and of the spring/Creation passage is the most significant.
-5. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
+1. Internal consistency of the translation: Virgilio/Vergilio, the ĝi/ŝi pronoun for the she-wolf, and «Kamilo».
+2. Grammar in ll. 58–60 (redundant «ĝi») and ll. 97–98 («kiu» → «ke ĝi»).
+3. The commentary has many undiscussed passages (ll. 4–12, 19–43, 61–63, 106–108, 117, 124–135). The omission of Virgil's "rebellion" and of the spring/Creation passage is the most significant.
+4. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
+5. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
 
 ## Canto 2
 
@@ -351,7 +353,7 @@ Targets:
 - [verse/eo/it/inferno/07.txt](../../../verse/eo/it/inferno/07.txt)
 - [commentary/eo/inferno/07.md](07.md)
 
-See also the `## Canto 7` section of the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md), for the shared variant readings (l. 6 *non ci terrà*, l. 12 *strupo*, l. 106 *In la palude va*).
+See also the `## Canto 7` section of the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md), for the shared variant readings (l. 6 *non ci torrà*, l. 12 *strupo*, l. 106 *In la palude va*).
 
 ### Translation (`07.txt`)
 
@@ -545,7 +547,6 @@ See also the `## Canto 12` section of the English memo, [commentary/en/inferno/M
 
 No major errors found.
 
-- **l. 43 «la mondon plurfoje en kaoson transformita»**: predicative participle «transformita» lacks accusative `-n` («transformitan»). Minor.
 - **l. 110 «Azzolino» vs. commentary §8 «Ezzelino la III-a da Romano»**: minor name form difference.
 
 ### Commentary (`12.md`)
@@ -688,7 +689,7 @@ See also the `## Canto 16` section of the English memo, [commentary/en/inferno/M
 
 #### Issues
 
-- **l. 102 «kie ĝi devus esti ricevata de mil» (mistranslation)**: misreads *ove dovea per mille esser ricetto* ("where there should/was to be refuge for a thousand [monks or villagers]"), treating the noun *ricetto* ("refuge/shelter") as a passive participle («ricevata») with the river as subject. Shared with `en/` and `el/`.
+- **l. 102 «kie ĝi devus esti ricevata de mil»**: «de mil» ("by a thousand") is hard to understand without a note. The line *ove dovea per mille esser recetto* is disputed. Both references take *recetto* as a noun, "where for a thousand there should be refuge" (the abbey, or a planned village); the other reading takes it of the water, which falls in one leap where it should be received in a thousand (falls). The translation follows the latter. Not an error, but the choice is worth confirming. Shared with `en/` and `el/`.
 
 ### Commentary (`16.md`)
 
@@ -702,7 +703,7 @@ All line ranges (`1-3` through `115-136`) are clean and contiguous.
 
 #### Priority
 
-1. Fix the mistranslation of *ricetto* in l. 102.
+1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
 
 ## Canto 17
 
@@ -935,9 +936,12 @@ See also the `## Canto 23` section of the English memo, [commentary/en/inferno/M
 
 #### Issues
 
-- **l. 141 «tiu, kiu ĉi-flanke hokas la pekulojn» (mistranslation / spatial reversal)**: «ĉi-flanke» ("on this side") reverses Italian *di là* ("over there / yonder" — referring to Malacoda in the previous ditch). Should be «tie» or «aliflanke».
 - **l. 42 «tiom, ke ŝi surhavu nur ĉemizon»**: loses the link with «ne haltas» ("does not pause *even long enough* to put on a single shift"), reading instead like "so much that she wears only a shirt". (Same slip in `el/`.)
 - **l. 124 «Virgilon»**: uses `Virgilo` here vs. `Vergilio` in commentary `23.md` (and earlier `eo/` cantos). Minor.
+
+#### Good points
+
+- l. 141 «ĉi-flanke» follows the base text, *di qua*. Both references read *di là* ("yonder"), and `en/` and `el/` follow them.
 
 ### Commentary (`23.md`)
 
@@ -951,7 +955,7 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 
 #### Priority
 
-1. Fix l. 141 (`ĉi-flanke` → `tie`/`aliflanke`) and clarify l. 42.
+1. Clarify l. 42.
 
 ## Canto 24
 
@@ -1042,7 +1046,6 @@ See also the `## Canto 26` section of the English memo, [commentary/en/inferno/M
 
 No major errors found.
 
-- **ll. 11–12**: lowercase `ĉar` after `!` (same minor typo as `en/` and `el/`).
 - **l. 91 «Circeo»** for *Circe*: unusual form (usually *Circe* or *Kirko*; *Circeo* is the promontory). Minor.
 - **Name inconsistency**: l. 62 «Deidamio» vs. commentary §4 «Dejdamio». Minor.
 
@@ -1111,7 +1114,6 @@ See also the `## Canto 28` section of the English memo (`commentary/en/inferno/M
 ### 1. Issues in `verse/eo/it/inferno/28.txt`
 - **ll. 73, 106 — missing accusative `-n` on proper names**: `memoru Pier da Medicina` (l. 73) and `Vi memoros ankaŭ Mosca` (l. 106) omit the accusative ending (minor; common with unadapted Italian names, though `28.md` adapts/declines others).
 - **ll. 103–106 — redundant pronoun**: `Kaj unu, ... / li kriis:` (resumptive `li`, minor).
-- **ll. 30–31 — capitalization**: Lowercase `vidu` after `!` (`disŝiras! / vidu`, minor; shared across all three languages).
 - **Name inconsistency with `28.md`**: `Roberto Giskardo` (`28.txt` l. 14) vs. `Roberto Gviskardo` (`28.md` §1).
 
 ### 2. Issues in `commentary/eo/inferno/28.md`
@@ -1121,7 +1123,7 @@ See also the `## Canto 28` section of the English memo (`commentary/en/inferno/M
 - Accurately covers Livy / Cannae, Robert Guiscard, Ceprano / Benevento (1266), Tagliacozzo / Alardo (1268), Muhammad and Ali (with appropriate historical nuance), Fra Dolcino, Pier da Medicina, Guido del Cassero and Angiolello / Malatestino, Curio, Mosca dei Lamberti / Buondelmonte, and Bertran de Born / Henry the Young King / Ahithophel / *contrapasso*.
 
 ### 4. Priority list
-- **Low**: Drop redundant `li` in `28.txt` l. 106, normalize capitalization in l. 31, and optionally harmonize `Giskardo` / `Gviskardo` and accusative endings in ll. 73, 106.
+- **Low**: Drop redundant `li` in `28.txt` l. 106, and optionally harmonize `Giskardo` / `Gviskardo` and accusative endings in ll. 73, 106.
 
 
 ## Canto 29
@@ -1139,7 +1141,6 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 ### 1. Issues in `verse/eo/it/inferno/29.txt`
 - **l. 24 — nonstandard plural**: `aliojn` ("other things"); `alio` is normally singular (`alion` or `aliajn aferojn`, minor).
 - **ll. 125, 127 — missing accusative `-n` on proper names**: `Esceptu ... Stricca, ... / kaj Niccolò` (minor).
-- **l. 131 — paraphrase**: Renders *la gran fronda* ("great woodland/forest") as `la grandan havaĵon` ("the great property/fortune", minor; shared across all three languages).
 
 ### 2. Issues in `commentary/eo/inferno/29.md`
 - No factual or structural errors found. Section line ranges (`1-3` through `127-139`) are contiguous and all quoted lines fall within their section ranges.
@@ -1148,7 +1149,7 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 - Accurately covers Geri del Bello, Valdichiana / Maremma / Sardinia, the plague of Aegina, Griffolino d'Arezzo and Albero of Siena, the Sienese *brigata spendereccia*, and Capocchio.
 
 ### 4. Priority list
-- **Low**: Replace `aliojn` with `alion` / `aliajn aferojn` in `29.txt` l. 24; optionally tighten l. 131 (`la grandan havaĵon`) and accusatives in ll. 125, 127.
+- **Low**: Replace `aliojn` with `alion` / `aliajn aferojn` in `29.txt` l. 24; optionally add accusatives in ll. 125, 127.
 
 
 ## Canto 30
@@ -1222,7 +1223,6 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 ### 1. Issues in `verse/eo/it/inferno/32.txt`
 - **l. 90 — grammatical person of *se fossi vivo***: Renders *se fossi vivo* as 1st person (`se mi estus viva`, "if I were alive") rather than 2nd person (`se vi estus viva`, "if you were alive"). Although Italian *fossi* is morphologically ambiguous and both readings exist in scholarship, Dante's immediate reply *"Vivo son io"* ("I am alive", l. 91) strongly favors 2nd person (as in Carlyle, Oelsner, `en/`, and `el/`).
 - **l. 69 — missing accusative `-n`**: `mi atendas Carlin` (`Carlin-on` / `Karlinon`, minor).
-- **ll. 79–80, 106–108 — capitalization**: Lowercase after `?` inside quoted speech (`piedpremas? / se`, `Bocca? / ĉu`, `bojas? kiu`, minor).
 - **Name inconsistency with `32.md`**: `Tanaiso` (`32.txt` l. 27) vs. `Dono` (`32.md` §2).
 
 ### 2. Issues in `commentary/eo/inferno/32.md`
@@ -1235,7 +1235,7 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Reconsider 1st-person `se mi estus viva` in `32.txt` l. 90 in favor of 2nd-person `se vi estus viva`; fix `kontraŭ la portanton` -> `kontraŭ la portanto` in `32.md` §6.
-- **Low**: Normalize capitalization in `32.txt` ll. 80, 107, 108 and accusative endings on proper names (`32.txt` l. 69, `32.md` §7).
+- **Low**: Normalize accusative endings on proper names (`32.txt` l. 69, `32.md` §7).
 
 
 ## Canto 33
@@ -1251,9 +1251,8 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 See also the `## Canto 33` section of the English memo (`commentary/en/inferno/MEMO.md`) for shared textual variants and cross-language notes.
 
 ### 1. Issues in `verse/eo/it/inferno/33.txt`
-- **ll. 88–90 — missing accusative `-n`**: `Senkulpaj igis la juna aĝo, / nova Tebo, Uguiccione kaj Brigata / kaj la aliajn du` omits `-n` on the predicate adjective `Senkulpaj` (should be `Senkulpajn`) and on `Uguiccione kaj Brigata` (whereas `la aliajn du` carries `-n`).
+- **l. 89 — missing accusative `-n`**: `Uguiccione kaj Brigata` has no `-n`, whereas `la aliajn du` (l. 90) does (minor; names left unadapted). `Senkulpaj` (l. 88) is a predicate of the object and rightly has no `-n`.
 - **l. 146 — slightly loose syntax**: Renders *e d'un suo prossimano* ("and [in the body] of one of his kinsmen") as `kaj unu lia parenco` (making the kinsman a second subject rather than the owner of the second body; meaning is almost the same, minor).
-- **ll. 51, 105 — capitalization**: Lowercase after `!` / `?` (`patro! kio`, `movas? / ĉu`, minor).
 
 ### 2. Issues in `commentary/eo/inferno/33.md`
 - **§10 (`lines 142-157`) — quote outside section range**: Quotes ll. 115–117 (`<!-- quote it 115-117 verse=eo/it -->`), which fall in §8 (`lines 106-120`), to cross-reference Dante's earlier promise when discussing his refusal in ll. 149–150.
@@ -1264,8 +1263,8 @@ See also the `## Canto 33` section of the English memo (`commentary/en/inferno/M
 - Accurately covers Ugolino and Archbishop Ruggieri (1288–1289), Monte Pisano, the Muda / Tower of Hunger, the two sons and two grandsons, the ambiguity of l. 75, Pisa, Tolomea (1 Maccabees), Fra Alberigo (1285), Atropos, Branca Doria and Michele Zanche, Dante's refusal, and the invective against Genoa.
 
 ### 4. Priority list
-- **Medium**: Fix `Senkulpaj` -> `Senkulpajn` (and optionally proper-name accusatives) in `33.txt` ll. 88–89; resolve the out-of-range quote (ll. 115–117) in `33.md` §10 (`lines 142-157`).
-- **Low**: Fix `surprizas Dante` in `33.md` §7, tighten `33.txt` l. 146, and normalize capitalization in ll. 51, 105.
+- **Medium**: Resolve the out-of-range quote (ll. 115–117) in `33.md` §10 (`lines 142-157`).
+- **Low**: Optionally add the accusatives in `33.txt` l. 89; fix `surprizas Dante` in `33.md` §7 and tighten `33.txt` l. 146.
 
 
 ## Canto 34
@@ -1282,9 +1281,6 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 1. Issues in `verse/eo/it/inferno/34.txt`
 - **ll. 113–114 — reversed subject and object (shared across all three languages)**: Renders *opposto a quel che la gran secca / coverchia* as `kontraŭan al tiu, kiun la granda seka tero / kovras` ("opposite to that which the great dry land covers"), reversing the Italian subject (*quel*, the northern celestial hemisphere) and direct object (*la gran secca*, the great dry land); see the English memo.
-- **l. 66 — punctuation**: Stray semicolon immediately after `!` (`vorton!;`).
-- **ll. 89, 90 — missing accusative `-n` on predicate adjectives**: `tia, kia mi lin lasis` (`tian`, l. 89) and `mi vidis liajn krurojn direktitaj supren` (`direktitajn`, l. 90, minor).
-- **ll. 103–104 — capitalization**: Lowercase `kaj` after `?` (`glacio? kaj kiel ... renverse? kaj kiel`, minor).
 
 ### 2. Issues in `commentary/eo/inferno/34.md`
 - No factual or structural errors found. Section line ranges (`1-3` through `127-139`) are contiguous and all quoted lines fall within their section ranges.
@@ -1294,4 +1290,3 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114.
-- **Low**: Remove stray `;` in `34.txt` l. 66, add accusative `-n` in ll. 89–90, and normalize capitalization in ll. 103–104.

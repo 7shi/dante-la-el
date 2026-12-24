@@ -4,6 +4,8 @@ Review notes on the AI-generated Greek translation (`verse/el/it/inferno/*.txt`)
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
+Base text: the translations are made from the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), not from the text printed in the references. Where the readings differ (see [glossary/variants.tsv](../../../glossary/variants.tsv)), the translation is judged by the base text. The following also come from the base text and are not listed as errors: a period or comma after `?` / `!` and a closing quotation mark (`?».`, `?”,`), a lowercase letter after `?` or `!` within a sentence, `!;` (Inf. xxxiv. 66), and `—:` (Inf. xxi. 15).
+
 ## Canto 1
 
 References:
@@ -20,8 +22,8 @@ See also the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO
 
 #### Issues
 
-- **l. 105 «ανάμεσα σε τσόχα και τσόχα» (high priority)**: This is the same issue as in the English version. Both references print *Feltro e Feltro* with capitals; Oelsner prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande). The "felt" (humble cloth) reading is only a minority view reported by Carlyle (Ottimo, Boccaccio).
-  - The translation fixes the minority reading in the text, while the commentary (§7) presents both readings as open.
+- **l. 105 «ανάμεσα σε τσόχα και τσόχα»**: this follows the base text, which prints *tra feltro e feltro* in lowercase. Both references print *Feltro e Feltro* with capitals, and Oelsner prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande); Carlyle reports the "felt" (humble cloth) reading in a note (Ottimo, Boccaccio). Not an error.
+  - The commentary (§7) presents both readings as open. The translation has to choose one; whether to say so (e.g. that the capitals of the older editions point to place names) is optional.
 - **l. 101 «και περισσότεροι ακόμη θα γίνουν»**: This is a grammatical agreement error. The subject is ζώα (neuter plural, l. 100), so it should be «περισσότερα».
 - **ll. 32–33**: «παρδαλό αιλουροειδές» (l. 32) and «κηλιδωτό τρίχωμα» (l. 33) are redundant: "spotted" is said twice. The Italian has "spotted" only in l. 33 (*pel maculato*).
   - The references translate *lonza* as "Leopard". The generic «αιλουροειδές» (feline) is defensible, since the zoological identity of *lonza* is debated, but it is worth reconsidering.
@@ -78,10 +80,10 @@ See also the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO
 
 #### Priority
 
-1. l. 105 «τσόχα και τσόχα»: it diverges from both references, and the translation and commentary are inconsistent with each other.
-2. The grammar error in l. 101 («περισσότεροι» → «περισσότερα»).
-3. The lion's air paraphrase (§3) and the commentary gaps (ll. 25–30, 70–72, 106–114, 134).
-4. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande, the neglect of Virgil's works.
+1. The grammar error in l. 101 («περισσότεροι» → «περισσότερα»).
+2. The lion's air paraphrase (§3) and the commentary gaps (ll. 25–30, 70–72, 106–114, 134).
+3. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande, the neglect of Virgil's works.
+4. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
 
 ## Canto 2
 
@@ -330,7 +332,7 @@ Targets:
 - [verse/el/it/inferno/07.txt](../../../verse/el/it/inferno/07.txt)
 - [commentary/el/inferno/07.md](07.md)
 
-See also the `## Canto 7` section of the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md), for the shared variant readings (l. 6 *non ci terrà*, l. 12 *strupo*, l. 106 *In la palude va*).
+See also the `## Canto 7` section of the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md), for the shared variant readings (l. 6 *non ci torrà*, l. 12 *strupo*, l. 106 *In la palude va*).
 
 ### Translation (`07.txt`)
 
@@ -673,7 +675,7 @@ See also the `## Canto 16` section of the English memo, [commentary/en/inferno/M
 
 #### Issues
 
-- **l. 102 «εκεί που θα έπρεπε να το δέχονται χίλιες κοίτες» (high priority mistranslation)**: misreads *ove dovea per mille esser ricetto* ("where there should/was to be refuge for a thousand [monks or villagers]"), turning the noun *ricetto* ("refuge/shelter") into a verb and inventing «χίλιες κοίτες» ("a thousand riverbeds") for *per mille*. (Related to the same *ricetto* misreading in `en/` and `eo/`.)
+- **l. 102 «εκεί που θα έπρεπε να το δέχονται χίλιες κοίτες»**: «κοίτες» ("beds") is added to make the sense clear. The line *ove dovea per mille esser recetto* is disputed. Both references take *recetto* as a noun, "where for a thousand there should be refuge" (the abbey, or a planned village); the other reading takes it of the water, which falls in one leap where it should be received in a thousand (falls). The translation follows the latter. Not an error, but the choice is worth confirming. Shared with `en/` and `eo/`.
 
 ### Commentary (`16.md`)
 
@@ -687,7 +689,7 @@ All line ranges (`1-9` through `121-136`) are clean and contiguous.
 
 #### Priority
 
-1. Fix the mistranslation of *ove dovea per mille esser ricetto* in l. 102.
+1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
 
 ## Canto 17
 
@@ -846,7 +848,6 @@ See also the `## Canto 21` section of the English memo, [commentary/en/inferno/M
 No major errors found.
 
 - **l. 5 «των Κακών Τάφρων»**: translates *Malebolge* here (Cantos 18–20 used «Μαλεμπόλτζε», Canto 24 uses «Κακόλακκοι»). Minor cross-canto inconsistency.
-- **l. 15 `—:`**: awkward em-dash followed by colon. Minor.
 
 ### Commentary (`21.md`)
 
@@ -916,6 +917,7 @@ See also the `## Canto 23` section of the English memo, [commentary/en/inferno/M
 #### Issues
 
 - **l. 42 «τόσο, που φορά μονάχα ένα πουκάμισο» (high priority mistranslation)**: reverses the sense of *non s'arresta ... tanto che solo una camicia vesta* ("does not pause *even long enough* to put on a single shift", i.e. flees without even putting on a shift), rendering it as "so much that she wears only a shirt". (Similar slip in `eo/`.)
+- **l. 141 «εκεί πέρα»**: the base text reads *di qua* ("here, on this side"); both references read *di là* ("yonder"). The translation follows the references, not its base text (same as `en/`).
 - **Punctuation errors (two stray periods before lowercase continuation)**:
   - ll. 6–7: `για τον βάτραχο και το ποντίκι.` / `γιατί δεν ταιριάζουν...`
   - ll. 42–43: `μονάχα ένα πουκάμισο.` / `κι από την κορυφή...`
@@ -934,6 +936,7 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 
 1. Fix the mistranslation of *non s'arresta ... tanto che solo una camicia vesta* in l. 42.
 2. Fix the two stray periods (ll. 6, 42).
+3. Decide l. 141: «εδώ» or similar, following the base text.
 
 ## Canto 24
 
@@ -1020,7 +1023,6 @@ See also the `## Canto 26` section of the English memo, [commentary/en/inferno/M
 #### Issues
 
 - **ll. 112–120 mismatched quotation marks**: opens Ulysses' inner speech with `“Αδελφοί μου”` (double quotes inside `«...»`), but closes it at l. 120 with a guillemet `γνώση».` instead of `”`, prematurely closing the outer quotation.
-- **ll. 11–12**: lowercase `γιατί` after `!` (same minor typo as `en/` and `eo/`).
 
 ### Commentary (`26.md`)
 
@@ -1083,7 +1085,6 @@ All line ranges (`1-9` through `124-136`) are clean and contiguous.
 See also the `## Canto 28` section of the English memo (`commentary/en/inferno/MEMO.md`) for shared textual variants and cross-language notes.
 
 ### 1. Issues in `verse/el/it/inferno/28.txt`
-- **ll. 30–31 — capitalization**: Lowercase `δες` after `!` (`ξεσκίζομαι! / δες`, minor; shared across all three languages).
 - **ll. 136–137 — capitalization**: Capital `Ούτε` after ano teleia (`·`) at the end of l. 136 (minor).
 
 ### 2. Issues in `commentary/el/inferno/28.md`
@@ -1093,7 +1094,7 @@ See also the `## Canto 28` section of the English memo (`commentary/en/inferno/M
 - Accurately covers Livy / Cannae, Robert Guiscard, Ceprano / Benevento (1266), Tagliacozzo / Alardo (1268), Muhammad and Ali (with appropriate historical nuance), Fra Dolcino, Pier da Medicina, Guido del Cassero and Angiolello / Malatestino, Curio, Mosca dei Lamberti / Buondelmonte, and Bertran de Born / Henry the Young King / Ahithophel / *contrapasso*.
 
 ### 4. Priority list
-- **Low**: Normalize capitalization in `28.txt` l. 31 (`δες`) and l. 137 (`Ούτε`).
+- **Low**: Normalize capitalization in `28.txt` l. 137 (`Ούτε`).
 
 
 ## Canto 29
@@ -1110,7 +1111,6 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 
 ### 1. Issues in `verse/el/it/inferno/29.txt`
 - **l. 99 — idiom**: Renders *di rimbalzo* ("indirectly / by rebound / overheard") as `από στόμα σε στόμα` ("from mouth to mouth"), which slightly shifts the image (minor).
-- **l. 131 — paraphrase**: Renders *la gran fronda* ("great woodland/forest") as `τη μεγάλη περιουσία του` ("his great property/fortune", minor; shared across all three languages).
 
 ### 2. Issues in `commentary/el/inferno/29.md`
 - **§5 (`lines 52-57`) — quote outside section range**: Quotes ll. 67–69 (`<!-- quote it 67-69 verse=el/it -->`), which fall in §7 (`lines 67-84`).
@@ -1121,7 +1121,7 @@ See also the `## Canto 29` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Resolve the out-of-range quote (ll. 67–69) in `29.md` §5 (`lines 52-57`).
-- **Low**: Optionally refine `από στόμα σε στόμα` (l. 99) and `τη μεγάλη περιουσία του` (l. 131) in `29.txt`.
+- **Low**: Optionally refine `από στόμα σε στόμα` (l. 99) in `29.txt`.
 
 
 ## Canto 30
@@ -1191,7 +1191,6 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 ### 1. Issues in `verse/el/it/inferno/32.txt`
 - **ll. 33–34 — capitalization**: Capital `Μελανιασμένες` after a comma at the end of l. 33 (`σταχολογά, / Μελανιασμένες`).
 - **ll. 60–61, 129–130 — punctuation/capitalization**: Lowercase `ούτε` (l. 61) and `δεν` (l. 130) after full stops (`.`) at the ends of ll. 60 and 129 (likely intended as ano teleia `·` or capitalized).
-- **l. 80 — capitalization**: Lowercase `αν` after `?` (`πατάς; / αν`, minor).
 - **ll. 115–118 — inconsistent nested quotation marks**: Uses nested guillemets (`«Είδα», ... «εκείνον...»`) in ll. 115–116 but curly double quotes (`“Ποιος άλλος ήταν εκεί;”`) in l. 118 inside the same speech.
 - **Name inconsistencies with `32.md`**: `Αντηνορίδα` (`32.txt` l. 88) vs. `Αντηνόρα` (`32.md` intro, §7); `Μπόκα` (`32.txt` l. 106) vs. `Μπόκκα` (`32.md` §§7–9); `Μπιζέντσο` (`32.txt` l. 56) vs. `Μπισέντσο` (`32.md` §5); `Τάναϊς` (`32.txt` l. 27) vs. `Ντον` (`32.md` §3).
 
@@ -1202,7 +1201,7 @@ See also the `## Canto 32` section of the English memo (`commentary/en/inferno/M
 - Accurately covers Amphion / Thebes, Cocytus, Caina, the Alberti brothers, Camiscion and Carlino de' Pazzi (1302), Antenora, Montaperti (1260) and Bocca degli Abati, Buoso da Duera, Soldanieri, Ganelon, Tebaldello, Ugolino and Ruggieri, and Tydeus and Menalippus.
 
 ### 4. Priority list
-- **Low**: Fix punctuation/capitalization in `32.txt` ll. 34, 60–61, 80, 129–130, unify nested quote marks in ll. 115–118, and optionally harmonize proper-name spellings between `32.txt` and `32.md`.
+- **Low**: Fix punctuation/capitalization in `32.txt` ll. 34, 60–61, 129–130, unify nested quote marks in ll. 115–118, and optionally harmonize proper-name spellings between `32.txt` and `32.md`.
 
 
 ## Canto 33
@@ -1245,7 +1244,6 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 1. Issues in `verse/el/it/inferno/34.txt`
 - **ll. 113–114 — reversed subject and object (shared across all three languages)**: Renders *opposto a quel che la gran secca / coverchia* as `το αντίθετο από εκείνο που η μεγάλη στεριά / σκεπάζει` ("opposite to that which the great dry land covers"), reversing the Italian subject (*quel*, the northern celestial hemisphere) and direct object (*la gran secca*, the great dry land); see the English memo.
-- **ll. 67, 103–104 — capitalization**: Lowercase `κι` / `και` after `!` or `;` (`λέξη! / κι ο άλλος`, `πάγος; και πώς ... ανάποδα; και πώς`, minor).
 
 ### 2. Issues in `commentary/el/inferno/34.md`
 - No factual or structural errors found. Section line ranges (`1-3` through `127-139`) are contiguous and all quoted lines fall within their section ranges.
@@ -1255,4 +1253,3 @@ See also the `## Canto 34` section of the English memo (`commentary/en/inferno/M
 
 ### 4. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114.
-- **Low**: Normalize capitalization in `34.txt` ll. 67, 103–104.

@@ -4,6 +4,8 @@ Review notes on the AI-generated translation (`verse/en/it/inferno/*.txt`) and c
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
+Base text: the translations are made from the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), not from the text printed in the references. Where the readings differ (see [glossary/variants.tsv](../../../glossary/variants.tsv)), the translation is judged by the base text. The following also come from the base text and are not listed as errors: a period or comma after `?` / `!` and a closing quotation mark (`?».`, `?”,`), a lowercase letter after `?` or `!` within a sentence, `!;` (Inf. xxxiv. 66), and `—:` (Inf. xxi. 15).
+
 ## Canto 1
 
 References:
@@ -18,9 +20,8 @@ Targets:
 
 #### Issues
 
-- **l. 105 "between felt and felt" (high priority)**: Both references print *Feltro e Feltro* with capitals and translate it "Feltro and Feltro". Oelsner's note prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande).
-  - The "felt" (humble cloth) reading is only a minority view that Carlyle reports in a note (Ottimo, Boccaccio).
-  - The translation adopts this minority reading in the text itself, while the commentary (§9) says both readings "remain interpretations". The translation and the commentary therefore disagree.
+- **l. 105 "between felt and felt"**: this follows the base text, which prints *tra feltro e feltro* in lowercase. Both references print *Feltro e Feltro* with capitals, and Oelsner prefers the geographical reading (Feltre and Montefeltro, i.e. Verona / Can Grande); Carlyle reports the "felt" (humble cloth) reading in a note (Ottimo, Boccaccio). Not an error.
+  - The commentary (§9) presents both readings as open. The translation has to choose one; whether to say so (e.g. that the capitals of the older editions point to place names) is optional.
 - **l. 103 "pewter"**: This renders *peltro* literally, but the word stands for money or wealth (Carlyle: "pelf"). It may puzzle English readers; the commentary does gloss it as "metal wealth".
 - **l. 117 "cries out for the second death"**: The line can mean either "longs for annihilation" or "bewails the second death (= damnation)". Oelsner cites Rev. xx. 14, which leans toward the latter. The current wording leans toward the former. It is not wrong, but the ambiguity is worth noting.
 - **l. 2 "found myself"**: Oelsner points out that the *ri-* of *ritrovai* ("came to myself") is missed by most translators. The current rendering is the kind he criticizes. Minor.
@@ -76,9 +77,9 @@ Targets:
 
 #### Priority
 
-1. l. 105 "felt and felt": it diverges from both references, and the translation and commentary are inconsistent with each other.
-2. The line-range comments and the missing discussion of ll. 106–113.
-3. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
+1. The line-range comments and the missing discussion of ll. 106–113.
+2. Additions to consider: Jeremiah v. 6, the political allegory, Can Grande.
+3. Optional: a word in the commentary on the printed *Feltro e Feltro* (l. 105).
 
 ## Canto 2
 
@@ -383,7 +384,7 @@ No major errors found.
 
 #### Variant readings (no problem; recorded for reference)
 
-- l. 6 "our descending": *non ci terrà* (Carlyle). Oelsner / Petrocchi read *non ti torrà* ("hinder thee"). Shared by `el/` and `eo/`.
+- l. 6 "he shall not prevent our descending": *non ci torrà* (base text / Petrocchi). Carlyle reads *non ci terrà*, Oelsner *non ti torrà* ("hinder thee"). Shared by `el/` and `eo/`.
 - l. 106 "Into the marsh that is named Styx goes": *In la palude va* (Petrocchi). Both references read *Una palude fa* ("makes a Marsh"). Shared by `el/` and `eo/`.
 
 ### Commentary (`07.md`)
@@ -729,7 +730,7 @@ Targets:
 
 #### Issues
 
-- **l. 102 `"where it should have been received by a thousand"` (mistranslation)**: misreads *ove dovea per mille esser ricetto* ("where there should/was to be refuge for a thousand [monks or villagers]"), treating the noun *ricetto* ("refuge/shelter") as a passive participle ("received") with the river as subject. Shared by `el/` and `eo/`.
+- **l. 102 `"where it should have been received by a thousand"`**: "by a thousand" is hard to understand without a note. The line *ove dovea per mille esser recetto* is disputed. Both references take *recetto* as a noun, "where for a thousand there should be refuge" (the abbey, or a planned village); the other reading takes it of the water, which falls in one leap where it should be received in a thousand (falls). The translation follows the latter. Not an error, but the choice is worth confirming. Shared by `el/` and `eo/`.
 - **ll. 26–27 `"so that his neck, contrary / made a continual journey to the feet."`**: awkward punctuation/syntax (missing closing comma or "in the contrary direction"). Minor.
 
 #### Variant readings (no problem; recorded for reference)
@@ -750,7 +751,7 @@ All line ranges (`1-3` through `115-136`) are clean and contiguous.
 
 #### Priority
 
-1. Fix the mistranslation of *ricetto* in l. 102 ("where there should be refuge for a thousand").
+1. Confirm the reading of l. 102 (*recetto*), and consider a note in the commentary.
 
 ## Canto 17
 
@@ -885,7 +886,6 @@ Targets:
 
 No major errors found.
 
-- **l. 34**: trailing period after question mark + closing single quote (`battle?’.`). Minor punctuation typo.
 - **ll. 124–126 `"for already it occupies the boundary / ... / below Seville, Cain and the thorns;"`**: very literal delayed subject with anticipatory `it`. Minor.
 
 #### Variant readings (no problem; recorded for reference)
@@ -909,7 +909,7 @@ All line ranges (`1-9` through `124-130`) are clean and contiguous.
 
 #### Priority
 
-1. Fix the punctuation typo in l. 34 (`battle?’.`).
+No urgent issues.
 
 ## Canto 21
 
@@ -929,7 +929,6 @@ No major errors found.
 
 - **ll. 47–48 `"but the demons who had the bridge for cover, / they shouted:"`**: redundant `they`. Minor.
 - **ll. 52–53 `"Then they bit into him..., / they said:"`**: comma splice. Minor.
-- **l. 15 `—:`**: awkward em-dash followed by colon. Minor.
 
 #### Variant readings (no problem; recorded for reference)
 
@@ -1006,7 +1005,7 @@ Targets:
 
 #### Issues
 
-No errors found.
+- **l. 141 "over there"**: the base text reads *di qua* ("here, on this side"); both references read *di là* ("yonder"). The translation follows the references, not its base text. Shared by `el/`; `eo/` has «ĉi-flanke».
 
 #### Variant readings (no problem; recorded for reference)
 
@@ -1025,7 +1024,7 @@ All line ranges (`1-6` through `139-148`) are clean and contiguous.
 
 #### Priority
 
-No urgent issues.
+1. Decide l. 141: "here" / "on this side", following the base text.
 
 ## Canto 24
 
@@ -1078,7 +1077,6 @@ Targets:
 #### Issues
 
 - **ll. 1–2 `"At the end of his words the thief / he raised his hands"`**: redundant `he`.
-- **ll. 3, 18 punctuation typos**: trailing periods after exclamation/question marks + closing quotes (`at you!”.`, `bitter one?”.`). Minor.
 
 #### Variant readings (no problem; recorded for reference)
 
@@ -1096,7 +1094,7 @@ All line ranges (`1-6` through `142-151`) are clean and contiguous.
 
 #### Priority
 
-1. Remove redundant `he` in l. 2 and fix the punctuation typos in ll. 3, 18.
+1. Remove redundant `he` in l. 2.
 
 ## Canto 26
 
@@ -1114,7 +1112,6 @@ Targets:
 
 No major errors found.
 
-- **ll. 11–12**: lowercase `for` after `!` (`must indeed be! / for it will weigh`). Minor typo (same in `el/` and `eo/`).
 - **ll. 55–56 `"Within there is tormented / Ulysses and Diomedes,"`**: singular verb `is` with plural subject. Minor.
 
 #### Variant readings (no problem; recorded for reference)
@@ -1134,7 +1131,7 @@ All line ranges (`1-3` through `127-142`) are clean and contiguous.
 
 #### Priority
 
-1. Fix capitalization in l. 12 and verb agreement in l. 55.
+1. Fix verb agreement in l. 55.
 
 ## Canto 27
 
@@ -1187,7 +1184,6 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - `commentary/en/inferno/28.md`
 
 ### 1. Issues in `verse/en/it/inferno/28.txt`
-- **ll. 30–31 — capitalization**: Lowercase `see` after an exclamation mark (`apart! / see how...`, minor; shared across all three languages).
 - **l. 107 — nested quotation marks**: Uses nested double quotes (`“A thing done has an end”`) inside Mosca's double-quoted speech; single quotes are standard for nested quotations in English.
 
 ### 2. Issues in `commentary/en/inferno/28.md`
@@ -1202,7 +1198,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - Accurately covers Livy and Cannae, Robert Guiscard, Ceprano / Benevento (1266), Tagliacozzo / Alardo (1268), Muhammad and Ali, Fra Dolcino (1307), Pier da Medicina, Guido del Cassero and Angiolello / Malatestino / Cattolica / Focara, Curio (Lucan), Mosca dei Lamberti / Buondelmonte (1215), and Bertran de Born / the Young King / Ahithophel / *contrapasso*.
 
 ### 5. Priority list
-- **Low**: Change nested double quotes in `28.txt` l. 107 to single quotes, and normalize capitalization after `!` in l. 31.
+- **Low**: Change nested double quotes in `28.txt` l. 107 to single quotes.
 
 
 ## Canto 29
@@ -1216,22 +1212,20 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - `commentary/en/inferno/29.md`
 
 ### 1. Issues in `verse/en/it/inferno/29.txt`
-- **ll. 4–5 — capitalization**: Lowercase `why` after a question mark (`what are you gazing at? / why does your sight...`, minor).
-- **l. 131 — paraphrase**: Renders *la gran fronda* ("the great woodland/forest" in both references) as `his great fortune` (minor; shared paraphrase across all three languages).
+- No errors found.
 
 ### 2. Issues in `commentary/en/inferno/29.md`
 - **§1 (`lines 1-12`) — time-of-day error**: States that l. 10 (*già è la luna sotto i nostri piedi*, "the moon is already beneath our feet") places the travelers on "Holy Saturday **morning**." Both Carlyle ("past mid-day") and Oelsner ("about one o'clock on the Saturday afternoon") place this in the early afternoon (~1 PM), since the full moon that had set at dawn (Canto 20) is now at the nadir beneath their feet.
 - Section line ranges (`1-12` through `130-139`) are contiguous and all quoted lines fall within their section ranges.
 
 ### 3. Textual variants and shared points (not errors)
-- **l. 131 (*la gran fronda*)**: All three translations paraphrase the woodland (*fronda*) as fortune/property (`his great fortune`, `τη μεγάλη περιουσία του`, `la grandan havaĵon`); literal "forest/woodland" is closer to the Italian.
+- **l. 131 (*la gran fonda*)**: The base text reads *fonda* (land, estate; also explained as "purse"), and all three translations follow it (`his great fortune`, `τη μεγάλη περιουσία του`, `la grandan havaĵon`). Both references read *fronda* ("woodland/forest").
 
 ### 4. Points consistent with the references
 - Accurately covers Geri del Bello (and Sacchetti's account), Valdichiana / Maremma / Sardinia, the plague of Aegina (Ovid, *Metamorphoses* VII), Griffolino d'Arezzo and Albero of Siena, the Sienese *brigata spendereccia* (Stricca, Niccolò, Caccia d'Asciano, Abbagliato), and Capocchio (burned in 1293, "good ape of nature").
 
 ### 5. Priority list
 - **High**: Correct "Holy Saturday morning" to early afternoon (~1 PM) in `29.md` §1.
-- **Low**: Capitalize `Why` in `29.txt` l. 5; optionally tighten `his great fortune` in l. 131 toward "his great woodland/forest."
 
 
 ## Canto 30
@@ -1246,7 +1240,6 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 
 ### 1. Issues in `verse/en/it/inferno/30.txt`
 - **l. 67 — redundant pronoun**: `The little streams ... / they are always before me` (minor; Italianate resumptive pronoun).
-- **ll. 93, 120, 123, 132 — punctuation**: Trailing period after `?` or `!` + closing quotation mark (`side?”.`, `knows it!”.`, `eyes!”.`, `you!”.`).
 
 ### 2. Issues in `commentary/en/inferno/30.md`
 - **§6 (`lines 70-75`) — quote outside section range**: Quotes ll. 88–90 (`<!-- quote it 88-90 verse=en/it -->`), which fall in §8 (`lines 85-99`).
@@ -1262,7 +1255,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 
 ### 5. Priority list
 - **Medium**: Resolve the out-of-range quote (ll. 88–90) in `30.md` §6 (`lines 70-75`).
-- **Low**: Remove trailing periods after `?` / `!` + closing quotes in `30.txt` ll. 93, 120, 123, 132, and optionally drop redundant `they` in l. 67.
+- **Low**: Optionally drop redundant `they` in `30.txt` l. 67.
 
 
 ## Canto 31
@@ -1276,7 +1269,6 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - `commentary/en/inferno/31.md`
 
 ### 1. Issues in `verse/en/it/inferno/31.txt`
-- **l. 21 — punctuation**: Trailing period after `?` + closing quotation mark (`what town is this?”.`).
 - **ll. 42–44 — awkward syntax**: `so the bank that surrounds the pit / they towered above with half their bodies, / the horrible giants` (very literal Italianate word order).
 - **l. 132 — awkward preposition**: `stretched out his hands and took my leader, / with which Hercules once felt a mighty grip` (`with which` for *ond'* is slightly unidiomatic; "from which Hercules once felt a mighty grip" is clearer).
 
@@ -1293,7 +1285,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - Accurately covers Achilles' spear / Telephus, Roland at Roncevaux, Monteriggioni, elephants and whales / *argomento della mente*, Nimrod and the Tower of Babel, Ephialtes and Briareus, Antaeus (Lucan, Scipio and Hannibal, Hercules), the Garisenda tower, and Lucifer with Judas.
 
 ### 5. Priority list
-- **Low**: Fix trailing period in `31.txt` l. 21 and smooth `with which` in l. 132 (and optionally ll. 42–44).
+- **Low**: Smooth `with which` in `31.txt` l. 132 (and optionally ll. 42–44).
 
 
 ## Canto 32
@@ -1307,8 +1299,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - `commentary/en/inferno/32.md`
 
 ### 1. Issues in `verse/en/it/inferno/32.txt`
-- **ll. 80, 107, 108 — capitalization**: Lowercase after `?` inside quoted speech (`trample me? / if you do not`, `Bocca? / is it not`, `as well? what devil`, minor).
-- **l. 118 — punctuation**: Comma after `?` + closing single quote (`‘Who else was there?’,`, minor).
+- No errors found.
 
 ### 2. Issues in `commentary/en/inferno/32.md`
 - No factual or structural errors found. Section line ranges (`1-9` through `124-139`) are contiguous and all quoted lines fall within their section ranges.
@@ -1322,7 +1313,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - Accurately covers Amphion and Thebes, Cocytus, Caina, the Alberti brothers (Bisenzio), Mordred, Focaccia, Sassol Mascheroni, Camiscion and Carlino de' Pazzi (1302), Antenora / Antenor, Montaperti (1260) and Bocca degli Abati, Buoso da Duera (1265), Beccheria, Gianni de' Soldanieri, Ganelon, Tebaldello (1280), Ugolino and Ruggieri, and Tydeus and Menalippus (Statius).
 
 ### 5. Priority list
-- **Low**: Normalize capitalization after `?` in `32.txt` ll. 80, 107, 108 and remove the comma after `?` in l. 118.
+- No urgent issues.
 
 
 ## Canto 33
@@ -1337,7 +1328,6 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 
 ### 1. Issues in `verse/en/it/inferno/33.txt`
 - **ll. 51, 61–63, 69 — nested quotation marks**: Uses double quotes inside Ugolino's double-quoted speech (`“You look so, father! What is wrong?”`, `“Father, ... strip it away.”`, `“My father, why do you not help me?”`); single quotes are standard for nested quotations in English.
-- **l. 105 — capitalization**: Lowercase `is` after `?` (`moves this? / is not every`, minor).
 
 ### 2. Issues in `commentary/en/inferno/33.md`
 - No factual or structural errors found. Section line ranges (`1-9` through `133-157`) are contiguous and all quoted lines fall within their section ranges.
@@ -1352,7 +1342,7 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 - Accurately covers Ugolino della Gherardesca and Archbishop Ruggieri (1288–1289), Monte Pisano, Gualandi / Sismondi / Lanfranchi, the Muda / Tower of Hunger, the two sons and two grandsons, Pisa as a "new Thebes," Capraia and Gorgona, Tolomea (1 Maccabees 16), Fra Alberigo (1285, Jovial Friars, "date for a fig"), Atropos, Branca Doria and Michele Zanche, Dante's evasive promise and refusal, and the invective against Genoa.
 
 ### 5. Priority list
-- **Low**: Change nested double quotes in `33.txt` ll. 51, 61–63, 69 to single quotes, and capitalize `Is` in l. 105.
+- **Low**: Change nested double quotes in `33.txt` ll. 51, 61–63, 69 to single quotes.
 
 
 ## Canto 34
@@ -1368,7 +1358,6 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 ### 1. Issues in `verse/en/it/inferno/34.txt`
 - **ll. 113–114 — reversed subject and object (shared across all three languages)**: Renders *opposto a quel che la gran secca / coverchia* as `opposite to that which the great dry land / covers`. In Italian, *quel* (the northern celestial hemisphere) is the subject of *coverchia* ("canopies/covers"), and *la gran secca* ("the great dry land") is the direct object — as both Carlyle and Oelsner translate ("opposed to that which canopies the great dry land"), which also matches *sotto 'l cui colmo* ("beneath whose zenith") in the next clause.
 - **ll. 78–79 — redundant pronoun**: `my guide, with effort and with anguish, / he turned his head` (minor).
-- **ll. 67, 103–104 — capitalization**: Lowercase `and` after `!` or `?` (`a word! / and the other`, `where is the ice? and how ... upside down? and how`, minor).
 
 ### 2. Issues in `commentary/en/inferno/34.md`
 - No factual or structural errors found. Section line ranges (`1-3` through `133-139`) are contiguous and all quoted lines fall within their section ranges.
@@ -1383,4 +1372,4 @@ All line ranges (`1-15` through `130-136`) are clean and contiguous.
 
 ### 5. Priority list
 - **Medium**: Correct the reversed subject/object in `34.txt` ll. 113–114 ("that which canopies/covers the great dry land").
-- **Low**: Drop redundant `he` in `34.txt` l. 79 and normalize capitalization in ll. 67, 103–104.
+- **Low**: Drop redundant `he` in `34.txt` l. 79.
