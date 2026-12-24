@@ -70,8 +70,41 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Inferno 32 | reviewed | reviewed | reviewed |
   | Inferno 33 | reviewed | reviewed | reviewed |
   | Inferno 34 | reviewed | reviewed | reviewed |
+  | Purgatorio 1 | reviewed | reviewed | reviewed |
+  | Purgatorio 2 | reviewed | reviewed | reviewed |
+  | Purgatorio 3 | reviewed | reviewed | reviewed |
+  | Purgatorio 4 | reviewed | reviewed | reviewed |
+  | Purgatorio 5 | reviewed | reviewed | reviewed |
+  | Purgatorio 6 | reviewed | reviewed | reviewed |
+  | Purgatorio 7 | reviewed | reviewed | reviewed |
+  | Purgatorio 8 | reviewed | reviewed | reviewed |
+  | Purgatorio 9 | reviewed | reviewed | reviewed |
+  | Purgatorio 10 | reviewed | reviewed | reviewed |
+  | Purgatorio 11 | reviewed | reviewed | reviewed |
+  | Purgatorio 12 | reviewed | reviewed | reviewed |
+  | Purgatorio 13 | reviewed | reviewed | reviewed |
+  | Purgatorio 14 | reviewed | reviewed | reviewed |
+  | Purgatorio 15 | reviewed | reviewed | reviewed |
+  | Purgatorio 16 | reviewed | reviewed | reviewed |
+  | Purgatorio 17 | reviewed | reviewed | reviewed |
+  | Purgatorio 18 | reviewed | reviewed | reviewed |
+  | Purgatorio 19 | reviewed | reviewed | reviewed |
+  | Purgatorio 20 | reviewed | reviewed | reviewed |
+  | Purgatorio 21 | reviewed | reviewed | reviewed |
+  | Purgatorio 22 | reviewed | reviewed | reviewed |
+  | Purgatorio 23 | reviewed | reviewed | reviewed |
+  | Purgatorio 24 | reviewed | reviewed | reviewed |
+  | Purgatorio 25 | reviewed | reviewed | reviewed |
+  | Purgatorio 26 | reviewed | reviewed | reviewed |
+  | Purgatorio 27 | reviewed | reviewed | reviewed |
+  | Purgatorio 28 | reviewed | reviewed | reviewed |
+  | Purgatorio 29 | reviewed | reviewed | reviewed |
+  | Purgatorio 30 | reviewed | reviewed | reviewed |
+  | Purgatorio 31 | reviewed | reviewed | reviewed |
+  | Purgatorio 32 | reviewed | reviewed | reviewed |
+  | Purgatorio 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno have been reviewed. Purgatorio and Paradiso are not reviewed yet. No fixes have been made.
+  All 34 cantos of Inferno and all 33 cantos of Purgatorio have been reviewed. Paradiso is not reviewed yet. No fixes have been made.
 
 ## Open
 
