@@ -35,7 +35,8 @@ Of the 5,995 words, 2,796 are nouns, 1,666 verbs, 1,287 adjectives, and 246
 adverbs; 2,674 occur once. Names are not among them: they are proper nouns in
 dante-corpus, and have their gloss as entities.
 
-`evidence/` and `build/` are up to date with dante-corpus `6c5d0c2`.
+`evidence/` and `build/` were up to date with dante-corpus `6c5d0c2` when the
+tables were copied; they are not kept up to date after that (see README.md).
 `make check` gives 0 errors, and nothing is pending.
 
 ## Settled
@@ -115,7 +116,7 @@ why the glossary is made here, were hardly used for that. From here on they deci
    `false_friend` was added to 61 senses.
 5. `make check` with nothing missing, then update README.md. Done.
 6. Copy the tables to `resources/glossary/` of dante-corpus and check them there.
-   Done; when a table changes here, copy it again.
+   Done. After that, the tables are maintained in dante-corpus and not copied again.
 
 The source (verse and edition) is recorded only for the entries in `corrections/`,
 which the editions decided, not for every settled sense: that would be too much

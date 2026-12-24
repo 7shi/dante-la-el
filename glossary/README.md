@@ -9,13 +9,15 @@ The checks (`make check`) cover the format and that every entry is present, not 
 
 A glossary of Dante's *Comedy* for [dante-corpus](https://github.com/7shi/dante-corpus): names, senses of words, and foreign passages, drawn from the editions and tables of this repository. The tables are static files, copied to `resources/glossary/` of dante-corpus, which does not depend on this repository. The plan is in [PLAN.md](PLAN.md).
 
+**No synchronization after the first build.** This directory records how the tables were first made: the drafts and evidence in `evidence/`, the corrections, and the scripts. Since the tables were copied (dante-corpus `2edf2fb`), they are maintained in dante-corpus, and nothing is carried back here or copied there again. `build/` is not committed; `make` writes it from the state of the first build, which is older than the tables in dante-corpus, so do not copy it over them.
+
 ## Tables
 
 | File | Rows | Columns |
 |---|---|---|
-| [build/entities.tsv](build/entities.tsv) | 1,257 entities | `canonical`, `category`, `en`, `gloss` |
-| [build/lexicon.tsv](build/lexicon.tsv) | 6,688 senses of 5,995 (lemma, part of speech) pairs | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
-| [build/foreign.tsv](build/foreign.tsv) | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
+| `build/entities.tsv` | 1,257 entities | `canonical`, `category`, `en`, `gloss` |
+| `build/lexicon.tsv` | 6,688 senses of 5,995 (lemma, part of speech) pairs | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` |
+| `build/foreign.tsv` | 69 passages | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` |
 
 What has to be covered is taken from `dante_corpus.glossary` (`Attested`, `content_lemmas`), not counted here.
 
