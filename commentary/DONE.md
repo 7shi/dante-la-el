@@ -29,3 +29,5 @@ On 2026-12-20 the sections of all 300 commentaries were given the lines they cov
 - The sections of `en/purgatorio/14` were numbered (1. to 10.), as in the others.
 
 In the fixes of the Inferno after the review (2026-12-24, see [PLAN.md](PLAN.md#review)) the ranges of some sections were moved by hand to where their discussion begins and ends; one more section starts inside a tercet, at a break of the sentence (`en/inferno/01` at 44).
+
+In the fixes of the Purgatorio (2026-12-25) the ranges were moved by hand in the same way; three more sections start inside a tercet, at a break of the sentence (`en/`, `el/` and `eo/purgatorio/28` at 134). `en/purgatorio/16` has a new section on ll. 127–132 (the sons of Levi), so that it has eleven.

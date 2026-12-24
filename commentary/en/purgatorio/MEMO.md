@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated translation (`verse/en/it/purgatorio/*.txt`) and commentary (`commentary/en/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated translation (`verse/en/it/purgatorio/*.txt`) and commentary (`commentary/en/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -74,6 +74,19 @@ Targets:
 2. The ranges of §5 and §6, and the missing Ulysses echo (ll. 130–132).
 3. Optional: *Aen.* viii. 670 and *Conv.* iv. 28.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (28–48, 49–54)
+- "rush" for "reed" (§§9–10 and the epilogue), against *giunco* and l. 102; *schietto* explained
+- added: Venus not in Pisces in 1300 (§3), the shore of ll. 130–132 and Ulysses (§10)
+
+Not applied:
+- the sources for Cato and Marcia (*Aen.* viii. 670, *Conv.* iv. 28; optional)
+
+Still open:
+- l. 95 "a plain reed" and the other translation points above (`verse/` is not changed)
+
 ## Canto 2
 
 References:
@@ -128,6 +141,17 @@ All line ranges are contiguous and fit the discussion.
 1. Dante's own exposition of the psalm (*Ep. ad Can Grande* § 7).
 2. Optional: a word on ll. 55–57.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the Scales of l. 6 (§1), Dante's own exposition of the psalm (letter to Can Grande § 7, *Convivio* II, 1; §3)
+
+Not applied:
+- ll. 13–18 and 55–57 (optional)
+
+Still open:
+- the minor translation points above (`verse/` is not changed)
+
 ## Canto 3
 
 References:
@@ -179,6 +203,18 @@ Targets:
 2. ll. 133–134 and 100–101 (word order).
 3. The range of §6, and ll. 124–126.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§6–7 (79–102, 103–114)
+- added: the "page in God" of ll. 124–126 (§9)
+
+Not applied:
+- Manfred's crown and excommunication (minor)
+
+Still open:
+- l. 37 "the that", ll. 100–101 and 133–134 (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -227,6 +263,18 @@ Targets:
 2. l. 46 "here" for "there".
 3. The range of §1, and the missing astronomy of ll. 73–84.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–18, 19–24)
+- added: Castor and Pollux and the sun as a "mirror" (§5), ll. 73–84 (§6)
+
+Not applied:
+- where the four places of ll. 25–26 lie (minor)
+
+Still open:
+- l. 37 *caggia*, l. 46 "here" and the other translation points above (`verse/` is not changed)
+
 ## Canto 5
 
 References:
@@ -269,6 +317,14 @@ All line ranges are contiguous and fit the discussion.
 
 1. l. 97 "becomes in vain".
 2. A note on the Antenori (l. 75).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the fiery vapors of ll. 37–40 (§4), the Antenori of l. 75 (§6)
+
+Still open:
+- l. 97 "becomes in vain", l. 24 and l. 48 (`verse/` is not changed)
 
 ## Canto 6
 
@@ -323,6 +379,17 @@ Targets:
 3. *terra* in ll. 75, 80.
 4. The ranges of §7 and §8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- "1202" → 1302 (§10)
+- ranges of §§7–8 (85–96, 97–114), with a sentence on ll. 94–96
+- added: the souls of ll. 13–21 (§2), Sordello's lament for Blacatz (§5), Albert's murder and Henry VII (§8), the four families of ll. 106–107 (§8), Marcellus (§10)
+- "a shared city" for "a shared homeland" (§5), as *terra* means here
+
+Still open:
+- *terra* in ll. 75, 80 (`verse/` is not changed); l. 15 is a choice
+
 ## Canto 7
 
 References:
@@ -369,6 +436,15 @@ Targets:
 1. l. 114.
 2. l. 96 *tardi*.
 3. The scents (ll. 79–81), and iii. 116.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (58–81, 82–90), with a sentence on the scents of ll. 79–81
+- added: *tardi* and Henry VII for "others" (§6), the difficulty with iii. 116 (§8)
+
+Still open:
+- l. 114, l. 96 "slowly" and the other translation points above (`verse/` is not changed); l. 97 is a choice
 
 ## Canto 8
 
@@ -418,6 +494,18 @@ Targets:
 2. The "guilty head" (l. 131).
 3. The ranges of §1 and §2.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–6, 7–15)
+- added: the lamp and the wax of ll. 112–114, with *sommo smalto* (§9), the "guilty head" of l. 131 (§10)
+
+Not applied:
+- the date of Beatrice d'Este's second marriage (minor)
+
+Still open:
+- l. 114 "the highest enamel", l. 13 and the British spellings (`verse/` is not changed)
+
 ## Canto 9
 
 References:
@@ -465,6 +553,15 @@ Targets:
 1. The ranges of §1/§2 and §5/§6.
 2. "Concubine", and the three dreams.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–33) and §§5–6 (64–93, 94–102)
+- added: why the "concubine" is the lunar dawn (§1), the swallow and Procne (§2), the first of the three dreams (§2)
+
+Still open:
+- l. 140 (minor; `verse/` is not changed)
+
 ## Canto 10
 
 References:
@@ -507,6 +604,18 @@ Targets:
 
 1. The ranges of §4 and §5 (Michal).
 2. The waning moon.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (46–69, 70–93) and §§9–10 (118–129, 130–139)
+- added: the setting moon of ll. 13–16 and the hour (§2)
+
+Not applied:
+- the eagles of ll. 80–81 (minor)
+
+Still open:
+- the Latin of ll. 40 and 44 (`verse/` is not changed)
 
 ## Canto 11
 
@@ -554,6 +663,18 @@ No major errors found.
 
 1. The ranges of §2–§5.
 2. The color of grass (ll. 115–117).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- the quote of ll. 34–36 and its discussion moved from §2 to §3, and ranges of §§3–5 (25–45, 46–72, 73–90): §3 also discusses Adam's flesh (ll. 43–45), so it ends at 45 rather than 36
+- added: ll. 109–117, Florence and the color of grass (§8)
+
+Not applied:
+- the other reading of the two Guidos (minor)
+
+Still open:
+- ll. 103 and 129 (`verse/` is not changed)
 
 ## Canto 12
 
@@ -603,6 +724,14 @@ Targets:
 2. l. 84 (capital).
 3. The ranges of §2–§5 and §9.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–5 (10–24, 25–36, 37–48, 49–63) and §§9–10 (100–114, 115–136)
+
+Still open:
+- l. 102 and l. 84 (`verse/` is not changed)
+
 ## Canto 13
 
 References:
@@ -650,6 +779,15 @@ No major errors found.
 1. The ranges of §3–§6.
 2. Colle and Provenzano Salvani.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§3–6 (22–42, 43–66, 67–75, 76–96)
+- added: Provenzano Salvani killed at Colle (§7), the old explanation of the admirals (§10)
+
+Still open:
+- the translation points above (`verse/` is not changed)
+
 ## Canto 14
 
 References:
@@ -696,6 +834,16 @@ Targets:
 2. The families of Romagna, above all Bertinoro and the Pagani.
 3. The "dismal forest", and the ranges of §5 and §6.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (4–30, 31–42) and §§5–6 (55–72, 73–87)
+- Fulcieri as Rinieri's grandson, with a word on *nepote* (§5)
+- added: the "dismal forest" as Florence (§5), Fabbro, Bernardino di Fosco, the Traversari and Anastagi and Bertinoro (§7), the Pagani and their "demon" (§8)
+
+Still open:
+- l. 58 "nephew" and l. 62 (`verse/` is not changed)
+
 ## Canto 15
 
 References:
@@ -739,6 +887,15 @@ Targets:
 1. l. 59.
 2. l. 45 (the word quoted from Canto XIV).
 3. The contest for Athens (ll. 97–98).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§9–10 (115–138, 139–145)
+- added: the Zodiac that "plays like a child" (§1), Minerva and Neptune for Athens (§7)
+
+Still open:
+- l. 59, l. 45 "sharing", l. 57 and l. 38 (`verse/` is not changed)
 
 ## Canto 16
 
@@ -786,6 +943,18 @@ No major errors found.
 1. The place of ll. 127–132 in the sections.
 2. The range of §7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- the quote of ll. 127–129 and the sons of Levi moved from §8 to a new §10 (127–132); the old §10 is now §11 (133–145)
+- ranges of §§7–8 (94–105, 106–114)
+
+Not applied:
+- l. 97 and vi. 88–90 (minor)
+
+Still open:
+- ll. 19, 68 and 101 (`verse/` is not changed)
+
 ## Canto 17
 
 References:
@@ -829,6 +998,17 @@ No major errors found.
 #### Priority
 
 1. The range of §5.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (61–75, 76–87)
+
+Not applied:
+- Procne and the swallow of ix. 13–15 (minor)
+
+Still open:
+- the translation points above (`verse/` is not changed)
 
 ## Canto 18
 
@@ -876,6 +1056,15 @@ Targets:
 1. l. 78 *tuttor*.
 2. Pietola (l. 83) and the "substantial form" (l. 49).
 3. The range of §5.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (61–75, 76–96)
+- added: the "substantial form" and its "specific power" (§4), the moon's path of ll. 79–81 and Pietola (§6)
+
+Still open:
+- l. 78 "all over" for *tuttor*, l. 83 and ll. 94–96 (`verse/` is not changed)
 
 ## Canto 19
 
@@ -930,6 +1119,19 @@ No major errors found.
 1. The place of the discussion of ll. 118–124 (§6 and §9).
 2. ll. 79–84: passing a terrace without the penalty.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §6 now says that its quotes of ll. 118–124 anticipate Adrian's words later in the canto (they lie in the range of §9)
+- ranges of §§5–6 (34–69, 70–75)
+- added: "if you come exempt from lying" as the first sign of passing a terrace without its penalty (§7)
+
+Not applied:
+- Cicero as the source of Ulysses and the Siren (minor)
+
+Still open:
+- ll. 84 and 116 and the Latin (`verse/` is not changed)
+
 ## Canto 20
 
 References:
@@ -983,6 +1185,15 @@ No major errors found.
 1. The ranges of §9 and §10.
 2. The Flemish towns and Delos.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§6–7 (70–78, 79–81) and §§9–10 (94–123, 124–151)
+- added: the Flemish towns and Courtrai (§4), *Senzaterra* in l. 76 (§6), Delos and Latona (§10)
+
+Still open:
+- ll. 73, 119 and 136 (`verse/` is not changed)
+
 ## Canto 21
 
 References:
@@ -1029,6 +1240,18 @@ Targets:
 1. l. 85 "Under".
 2. The name of poet (l. 85) and the *Convivio* (l. 1).
 3. The ranges of §4–§6.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–6 (31–57, 58–75, 76–93)
+- added: the *Convivio* and Aristotle for the natural thirst (§1), the name of poet (l. 85, §6)
+
+Not applied:
+- the marks of ll. 22–24 (minor); the British spellings of this canto are in the translation
+
+Still open:
+- l. 85 "Under", l. 11 (`verse/` is not changed)
 
 ## Canto 22
 
@@ -1081,6 +1304,15 @@ No major errors found.
 1. The place of the discussion of ll. 49–54.
 2. The shorn hair, the poets and the hour.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (10–24, 25–36); the quote of ll. 49–51 and its discussion moved from §3 to §5 (46–75)
+- added: the shorn hair of ll. 46–48 (§5), the Roman and Greek poets of ll. 97–108 and the conjecture *Vario* (§7), the hour past ten (§8)
+
+Still open:
+- ll. 6 and 66 (`verse/` is not changed)
+
 ## Canto 23
 
 References:
@@ -1130,6 +1362,15 @@ No major errors found.
 1. l. 34 "apple".
 2. The range of §9.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§9–10 (91–111, 112–133)
+- added: the full moon of ll. 119–121 and *Inf.* xx (§10)
+
+Still open:
+- l. 34 "apple" (`verse/` is not changed)
+
 ## Canto 24
 
 References:
@@ -1178,6 +1419,15 @@ Targets:
 1. **l. 8 "She" for Statius.**
 2. l. 59 "dictator".
 3. Ubaldino, Boniface and Marchese.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (46–63, 64–81)
+- added: Statius delaying for Virgil's sake (ll. 8–9, §2), Ubaldino della Pila, Boniface and the *rocco*, Messer Marchese (ll. 28–33, §4)
+
+Still open:
+- l. 8 "She" for Statius and l. 59 "dictator" (`verse/` is not changed); the commentary names Statius
 
 ## Canto 25
 
@@ -1231,6 +1481,15 @@ No major errors found.
 1. ll. 94–96.
 2. The title of the hymn.
 3. "Helice".
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§3–4 (16–33, 34–48)
+- the hymn named, *Summae Deus clementiae* (§10); "Helice" for "Elice" (§10)
+
+Still open:
+- ll. 94–96, l. 131 "Elice" and the Latin of ll. 121, 128 (`verse/` is not changed)
 
 ## Canto 26
 
@@ -1286,6 +1545,18 @@ No major errors found.
 2. The place of the passage on ll. 82–84.
 3. The quotation marks.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §4 now says that its quote of ll. 82–84 is taken from later in the canto (it lies in the range of §6)
+- added: Caesar called "Queen" and Nicomedes (ll. 76–78, §6)
+
+Not applied:
+- the cranes of ll. 43–48 and the other reading of the lady of l. 59 (minor)
+
+Still open:
+- ll. 75, 126 and 144 and the quotation marks (`verse/` is not changed)
+
 ## Canto 27
 
 References:
@@ -1338,6 +1609,17 @@ All line ranges are contiguous and fit the discussion.
 1. The reason for crown and mitre.
 2. The last P and the wall of fire.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the last P and the wall of fire around Eden (§2), the *De Monarchia* as the reason for crown and mitre (§10)
+
+Not applied:
+- Virgil's smile at ll. 43–45 (minor)
+
+Still open:
+- the Latin and ll. 74–75 (`verse/` is not changed)
+
 ## Canto 28
 
 References:
@@ -1388,6 +1670,15 @@ No major errors found.
 
 1. The ranges of §6–§9.
 2. Xerxes.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§6–9 (76–96, 97–120, 121–133, 134–144)
+- added: Countess Matilda as the early identification of the lady (§4), Xerxes at the Hellespont (§5)
+
+Still open:
+- l. 67 and the British spellings of the translation (`verse/` is not changed)
 
 ## Canto 29
 
@@ -1446,6 +1737,19 @@ No major errors found.
 1. The ranges of §2, §3 and §6–§10, with the quote of ll. 55–57.
 2. The "common object".
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (4–30, 31–42), §§6–8 (88–105, 106–120, 121–132) and §§9–10 (133–150, 151–154)
+- the quote of ll. 55–57 and Virgil's wonder moved from §3 to §4, whose range holds them
+- added: the "common object" after Aristotle (§4), the wings between the bands (§7)
+
+Not applied:
+- the green leaves of l. 93 (minor)
+
+Still open:
+- the Latin and l. 116 (`verse/` is not changed)
+
 ## Canto 30
 
 References:
@@ -1501,6 +1805,17 @@ All line ranges are contiguous and fit the discussion.
 1. The *donna gentile* and the dream.
 2. The two similes.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the last trump of ll. 13–15 (§2), the admiral of ll. 58–60 (§5), the *donna gentile* and the other readings of "another" (§8), the last vision of the *Vita Nuova* (§9)
+
+Not applied:
+- *Conv.* i. 2 for the name, Africa for l. 89, the ten years and the ninth year (minor)
+
+Still open:
+- the Latin of the canto (`verse/` is not changed)
+
 ## Canto 31
 
 References:
@@ -1553,6 +1868,13 @@ No major errors found.
 
 1. The quote of ll. 40–42.
 2. Iarbas, the angels, the emeralds.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 40–42 moved from §1 to §3 (37–57).
+- Iarbas (the Libyan king, the south wind) and the angels as the *prime creature* (l. 77) added in §6; the emeralds (l. 116, for their brightness) added in §9, and the words of Wisdom in Ecclus. xxiv as the source of ll. 128–129.
 
 ## Canto 32
 
@@ -1612,6 +1934,21 @@ No major errors found.
 2. The apple tree.
 3. The ranges of §1–§3 and §5–§8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–15, 16–36, 37–48; 61–93, 94–105; 106–123, 124–135.
+- The apple tree as Christ (Song of Songs 2:3) added in §5; spring under Aries, behind the Fishes (ll. 52–57) in §4; the later gifts of Pippin and Charlemagne (ll. 136–141) in §9.
+
+Not applied:
+
+- Virgil, *Georg.* ii for the trees of India (minor).
+
+Still open (`verse/` is not changed):
+
+- l. 105 "having returned to the world beyond"; the commentary does not use the phrase.
+
 ## Canto 33
 
 References:
@@ -1664,3 +2001,10 @@ No major errors found.
 
 1. The quote of ll. 52–54.
 2. "Twice despoiled".
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The quote of ll. 52–54 and its paragraphs moved from §3 to §6 (52–63).
+- "Twice despoiled" (l. 57: Adam, then the giant) added in §6; Frederick II as last emperor (*Conv.* iv. 3) in §4; the Greyhound of *Inferno* i in §5; the height and the inverted crown (ll. 64–66, like the tree in Canto xxii) in §7; noon and the pale shade (ll. 103–111), Boethius for the one source (l. 112) and the first naming of Matelda (l. 119) in §9.

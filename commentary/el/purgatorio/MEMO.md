@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Greek translation (`verse/el/it/purgatorio/*.txt`) and commentary (`commentary/el/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Greek translation (`verse/el/it/purgatorio/*.txt`) and commentary (`commentary/el/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -61,6 +61,19 @@ See also the `## Canto 1` section of the English memo, [commentary/en/purgatorio
 2. Add the Pierides (ll. 10–12).
 3. «μαζί του» in §7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–12, 13–21) and §§4–5 (28–48, 49–60)
+- added: the Pierides (§1), Venus not in Pisces in 1300 (§2)
+- «μαζί του» in §7 now says that Marcia is in Limbo with Virgil
+
+Not applied:
+- the sources for Cato and Marcia (optional; see the English memo)
+
+Still open:
+- l. 3 «σκληρή.» and the other translation points above (`verse/` is not changed)
+
 ## Canto 2
 
 References:
@@ -96,6 +109,17 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the Scales of l. 6 (§1), Dante's own exposition of the psalm (§4), the shared omissions of the English memo
+
+Not applied:
+- ll. 55–57 (optional; see the English memo)
+
+Still open:
+- l. 36 «δεν αλλάζουν» (minor; `verse/` is not changed)
 
 ## Canto 3
 
@@ -134,6 +158,19 @@ See also the `## Canto 3` section of the English memo, [commentary/en/purgatorio
 2. «Τουρμπία» / «Τουρμπί».
 3. The maxim of l. 78.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (46–63, 64–84)
+- «Τουρμπία» for «Τουρμπί» (§4), as in l. 49 of the translation
+- added: Virgil's address and the maxim of l. 78 (§5)
+
+Not applied:
+- Manfred's history (minor; see the English memo)
+
+Still open:
+- «εκεί πάνω» in ll. 105, 145 (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -170,6 +207,15 @@ See also the `## Canto 4` section of the English memo, [commentary/en/purgatorio
 1. Punctuation in l. 27.
 2. l. 37 (shared) and l. 46.
 3. The ranges of §2 and §3.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (7–18, 19–30)
+- added: Castor and Pollux and the sun as a "mirror" (§5), ll. 73–84 (§6)
+
+Still open:
+- l. 27 «να πετάξει.», l. 37, l. 46 «ως εδώ πάνω» and l. 104 (`verse/` is not changed)
 
 ## Canto 5
 
@@ -211,6 +257,12 @@ All line ranges are contiguous and fit the discussion.
 
 1. «Οριάκο» / «Οριάγκο».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Οριάκο» for «Οριάγκο» (§6), as in l. 80 of the translation
+- added: the fiery vapours of ll. 37–40 (§4), the Antenori of l. 75 (§6)
+
 ## Canto 6
 
 References:
@@ -247,6 +299,15 @@ See also the `## Canto 6` section of the English memo, [commentary/en/purgatorio
 1. Punctuation in ll. 3 and 39.
 2. The names of ll. 13–21.
 3. The ranges of §7 and §8.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§7–8 (85–96, 97–114), with a sentence on ll. 94–96
+- added: the souls of ll. 13–21 (§2), Sordello's lament for Blacatz (§5), the four families of ll. 106–107 (§8), Marcellus (§10)
+
+Still open:
+- the stops of ll. 3 and 39 (`verse/` is not changed); l. 15 is a choice
 
 ## Canto 7
 
@@ -286,6 +347,15 @@ All line ranges are contiguous and fit the discussion.
 
 1. «Σορδέλλος» / «Σορντέλλο», «Μάντοβα» / «Μάντουα» across Cantos 6–8.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Μάντουα» for «Μάντοβα» (the opening), as in l. 72 of Canto 6
+- added: Henry VII (§6), the difficulty with iii. 116 (§8)
+
+Still open:
+- «Σορδέλλος» in the translation of Cantos 7 and 9 against «Σορντέλλο» in Cantos 6 and 8; the commentary follows the translation of each canto (`verse/` is not changed)
+
 ## Canto 8
 
 References:
@@ -323,6 +393,14 @@ See also the `## Canto 8` section of the English memo, [commentary/en/purgatorio
 
 1. The comma in l. 101.
 2. The lamp and the wax (ll. 112–114).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the lamp and the wax of ll. 112–114, with *sommo smalto* (§9), the "guilty head" of l. 131 (§10)
+
+Still open:
+- the comma in l. 101 and l. 114 «ανθισμένο ουράνιο λειμώνα» for *sommo smalto* (`verse/` is not changed); «Σορντέλλο» follows the translation of this canto (see Canto 7)
 
 ## Canto 9
 
@@ -362,6 +440,16 @@ All line ranges are contiguous and fit the discussion.
 1. «Π» / «P».
 2. The names.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Αντικαθαρτήριο» for «Προκαθαρτήριο» (the opening), as in Cantos 3–6 and 11
+- §7 now says that the «Π» of the translation stands for the Latin P
+- added: why the «παλλακίδα» is the lunar dawn (§1), the first of the three dreams (§2)
+
+Still open:
+- l. 112 «Επτά Π» (also xii. 121) and l. 140 (`verse/` is not changed); «Σορδέλλος» follows the translation of this canto (see Canto 7)
+
 ## Canto 10
 
 References:
@@ -396,6 +484,18 @@ See also the `## Canto 10` section of the English memo, [commentary/en/purgatori
 
 1. l. 30, with a word in the commentary.
 2. The ranges of §5 and §6.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (46–69, 70–93)
+- added: the setting moon of ll. 13–16 and the hour, and a word on *manco* in l. 30 (§3)
+
+Not applied:
+- the eagles of ll. 80–81 (minor)
+
+Still open:
+- l. 30 is a choice; l. 120 «χτυπά τον εαυτό του» (minor; `verse/` is not changed)
 
 ## Canto 11
 
@@ -435,6 +535,19 @@ See also the `## Canto 11` section of the English memo, [commentary/en/purgatori
 
 1. The ranges of §7–§9.
 2. The names.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- the quote of ll. 118–119 and its discussion moved from §9 to §8, and ranges of §§7–9 (100–108, 109–126, 127–132); §9 has a new title for what is left in it, the wait of the late repentant
+- «Γκουλιέλμο» for «Γουλιέλμου» (§4), as in l. 59 of the translation
+- «Αντικαθαρτήριο» in Canto 7 as well (see Canto 9)
+
+Not applied:
+- the other reading of the two Guidos (minor; see the English memo)
+
+Still open:
+- «Γκουινιτσέλι» here against «Γκουινιτσέλλι» in Cantos 24 and 26; the commentary follows the translation of each canto (`verse/` is not changed)
 
 ## Canto 12
 
@@ -476,6 +589,17 @@ See also the `## Canto 12` section of the English memo, [commentary/en/purgatori
 1. The full stop in l. 6.
 2. The ranges of §4–§6.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (7–24, 25–36), §§5–6 (52–60, 61–72) and §§9–10 (100–114, 115–136)
+
+Not applied:
+- Saul and Rehoboam (ll. 40–48) stay in §5, which groups the kings: the quote of ll. 40–42 refers back to §4, whose range holds them
+
+Still open:
+- the full stop in l. 6 and the shared points of the English memo (`verse/` is not changed)
+
 ## Canto 13
 
 References:
@@ -508,6 +632,15 @@ See also the `## Canto 13` section of the English memo, [commentary/en/purgatori
 
 1. The ranges of §2 and §3.
 2. The missing full stops.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (10–21, 22–36)
+- added: Provenzano Salvani killed at Colle (§7), the old explanation of the admirals (§10)
+
+Still open:
+- the missing full stops and the shared points of the English memo (`verse/` is not changed)
 
 ## Canto 14
 
@@ -544,6 +677,16 @@ See also the `## Canto 14` section of the English memo, [commentary/en/purgatori
 1. l. 58.
 2. The families of Romagna.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–3 (1–15, 16–30, 31–42) and §§5–6 (55–72, 73–87)
+- Fulcieri as Rinieri's grandson, with a word on *nepote* (§5)
+- added: the "dismal forest" as Florence (§5), Fabbro, the Traversari and Anastagi, Bertinoro and the Pagani (§8)
+
+Still open:
+- l. 58 and l. 141 (`verse/` is not changed)
+
 ## Canto 15
 
 References:
@@ -579,6 +722,14 @@ All line ranges are contiguous and fit the discussion.
 
 1. l. 45.
 2. ll. 4 and 70 (capital, full stop).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the Zodiac that "plays like a child" (§1), Minerva and Neptune for Athens (§8)
+
+Still open:
+- l. 45 «συντροφιά», ll. 4 and 70 and the missing full stops (`verse/` is not changed)
 
 ## Canto 16
 
@@ -617,6 +768,17 @@ All other line ranges fit the discussion.
 1. l. 7 (full stop).
 2. The range of §6.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§6–7 (97–105, 106–114)
+
+Not applied:
+- the title of §5 «Η άπειρη ψυχή» (minor)
+
+Still open:
+- l. 7 (full stop) and the shared points of the English memo (`verse/` is not changed)
+
 ## Canto 17
 
 References:
@@ -648,6 +810,17 @@ No major errors found.
 #### Priority
 
 1. The ranges of §4 and §5.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (22–30, 31–39)
+
+Not applied:
+- Procne and the swallow of ix. 13–15 (minor; see the English memo)
+
+Still open:
+- ll. 68, 97, 107 and 111 (`verse/` is not changed)
 
 ## Canto 18
 
@@ -687,6 +860,15 @@ See also the `## Canto 18` section of the English memo, [commentary/en/purgatori
 1. l. 78 (reading and full stop).
 2. Pietola.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (49–75, 76–78)
+- added: the «ουσιώδης μορφή» and its «ιδιαίτερη δύναμη» (§5), the moon's path of ll. 79–81 and Pietola (§7)
+
+Still open:
+- l. 78 (reading and full stop), «Μάντοβα» in l. 83 against «Μάντουα» in Canto 6 (`verse/` is not changed)
+
 ## Canto 19
 
 References:
@@ -722,6 +904,15 @@ No major errors found.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (52–69, 70–75)
+- added: the second of the three dreams (§1), passing a terrace without its penalty (ll. 79–84, §7)
+
+Still open:
+- the shared points of the English memo (`verse/` is not changed)
 
 ## Canto 20
 
@@ -764,6 +955,15 @@ No major errors found.
 1. l. 1 (full stop) and «εκεί πάνω».
 2. The range of §2.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (4–15, 16–33)
+- added: *Senzaterra* in l. 76 (§6)
+
+Still open:
+- l. 1 (full stop), «εκεί πάνω» and the shared points of the English memo (`verse/` is not changed)
+
 ## Canto 21
 
 References:
@@ -803,6 +1003,19 @@ See also the `## Canto 21` section of the English memo, [commentary/en/purgatori
 
 1. l. 69 (full stop).
 2. The name of poet and Iris.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–7 (31–57, 58–66, 67–72, 73–93)
+- §10 now quotes «άυλοι», as in l. 135 of the translation, with the Italian *vanitate*
+- added: the *Convivio* (§1), Iris (§4), the name of poet (§7)
+
+Not applied:
+- the marks of ll. 22–24 (minor; see the English memo)
+
+Still open:
+- l. 69 (full stop), ll. 11 and 126 (`verse/` is not changed)
 
 ## Canto 22
 
@@ -844,6 +1057,19 @@ See also the `## Canto 22` section of the English memo, [commentary/en/purgatori
 1. Manto and Hypsipyle.
 2. Γιουβενάλης / Ιουβενάλης.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–4 (7–24, 25–54, 55–69) and §§7–8 (94–114, 115–129)
+- «Γιουβενάλη» for «Ιουβενάλη» (§2), as in l. 14 of the translation
+- added: the shorn hair (§3), the poets of ll. 97–108, Hypsipyle, Thetis, Deidamia and the problem of Manto (§7), the hour past ten (§8)
+
+Not applied:
+- «Στατίου» against «Στάτιου» in Canto 21 (minor)
+
+Still open:
+- ll. 6 and 66 (`verse/` is not changed)
+
 ## Canto 23
 
 References:
@@ -880,6 +1106,15 @@ See also the `## Canto 23` section of the English memo, [commentary/en/purgatori
 #### Priority
 
 1. The place of the passage on *omo*.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- the quote of ll. 31–33 and its discussion of *omo* moved from §3 to §5, whose range holds them; the titles of §3 and §5 follow the move
+- added: the full moon of ll. 119–121 and *Inf.* xx (§10)
+
+Still open:
+- ll. 11 and 74 (`verse/` is not changed)
 
 ## Canto 24
 
@@ -921,6 +1156,15 @@ All line ranges are contiguous and fit the discussion.
 
 No urgent issues.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (46–63, 64–81)
+- added: Statius delaying for Virgil's sake (ll. 8–9, §1), Ubaldino della Pila, Boniface and the *rocco*, Messer Marchese (ll. 28–33, §3)
+
+Still open:
+- l. 8 «Εκείνη» for Statius and l. 61 (`verse/` is not changed); «Γκουινιτσέλλι» against «Γκουινιτσέλι» in Canto 11 follows the translation of each canto
+
 ## Canto 25
 
 References:
@@ -954,6 +1198,15 @@ See also the `## Canto 25` section of the English memo, [commentary/en/purgatori
 
 1. ll. 3 and 123 (full stops).
 2. The ranges of §2–§5.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–5 (4–18, 19–33, 34–60, 61–75)
+- the hymn named, *Summae Deus clementiae* (§9)
+
+Still open:
+- ll. 3 and 123 (full stops), l. 56 (`verse/` is not changed)
 
 ## Canto 26
 
@@ -994,6 +1247,19 @@ All line ranges are contiguous and fit the discussion.
 1. l. 85 (capital).
 2. Hypsipyle and Caesar.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §4 now says that its quote of ll. 82–84 is taken from later in the canto (it lies in the range of §6)
+- «Γκουιττόνε» for «Γκουιτόνε», as in l. 124 of the translation
+- added: Caesar called "Queen" (§6), Hypsipyle and her sons (ll. 94–95, §7)
+
+Not applied:
+- the cranes and the lady of l. 59 (minor; see the English memo)
+
+Still open:
+- l. 85 (capital) and the shared points of the English memo (`verse/` is not changed)
+
 ## Canto 27
 
 References:
@@ -1031,6 +1297,18 @@ See also the `## Canto 27` section of the English memo, [commentary/en/purgatori
 #### Priority
 
 1. l. 12 (full stop).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§3–4 (34–45, 46–60)
+- added: the last P and the wall of fire around Eden (§1), the *De Monarchia* as the reason for crown and mitre (§10)
+
+Not applied:
+- Virgil's smile at ll. 43–45 (minor; see the English memo)
+
+Still open:
+- l. 12 (full stop) and the shared points of the English memo (`verse/` is not changed)
 
 ## Canto 28
 
@@ -1071,6 +1349,14 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§8–10 (97–120, 121–133, 134–148), as in the English memo
+
+Still open:
+- l. 67 (`verse/` is not changed)
 
 ## Canto 29
 
@@ -1119,6 +1405,19 @@ No major errors found.
 1. The ranges of §2 and §3.
 2. The red crowns.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (4–30, 31–42) and §§6–8 (88–105, 106–120, 121–132)
+- the quote of ll. 55–57 and Virgil's wonder moved from §3 to §4, whose range holds them
+- added: the "common object" after Aristotle (§4), the wings between the bands (§7), the red crowns of ll. 145–150 (§10)
+
+Not applied:
+- «ζώα» in the commentary against «ζωντανά πλάσματα» in l. 92: it is the word of the Greek Apocalypse (a choice)
+
+Still open:
+- the Latin and l. 116 (`verse/` is not changed)
+
 ## Canto 30
 
 References:
@@ -1160,6 +1459,15 @@ No major errors found.
 
 1. The ranges of §1 and §2.
 2. l. 73.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–9, 10–21)
+- added: the last trump (§2), the admiral (§6), the *donna gentile* and the other readings of "another" (§9), the last vision of the *Vita Nuova* (§10)
+
+Still open:
+- l. 73 and the Latin (`verse/` is not changed)
 
 ## Canto 31
 
@@ -1209,6 +1517,21 @@ See also the `## Canto 31` section of the English memo, [commentary/en/purgatori
 2. l. 77 «πρωτόπλαστα».
 3. The missing comparisons (birds, food).
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §4/§5 → 43–63, 64–69.
+- The birds of ll. 61–63 and Prov. 1:17 added; Iarbas and the angels (*prime creature*) added; the prose on ll. 86–87 now follows the Italian (what turned him most to love of it); the emeralds added in §9; the food that causes thirst (ll. 127–129) and its source in Sirach 24 added in §10.
+
+Not applied:
+
+- The crossbow (ll. 16–21), not in the Priority list; «θα με ραντίσεις» (l. 98) renders the Latin future and is kept.
+
+Still open (`verse/` is not changed):
+
+- ll. 86–87 «από την αγάπη της» and l. 77 «πρωτόπλαστα» in the translation.
+
 ## Canto 32
 
 References:
@@ -1256,6 +1579,17 @@ No major errors found.
 1. Argus and Syrinx.
 2. The capital letters of ll. 58 and 76.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1–§3 → 1–15, 16–36, 37–45.
+- Argus and Syrinx (ll. 64–66) added in §5; the apple tree as Christ (Song of Songs 2:3), spring under Aries and the gifts of Pippin and Charlemagne added.
+
+Still open (`verse/` is not changed):
+
+- The capital letters of ll. 58 and 76.
+
 ## Canto 33
 
 References:
@@ -1302,3 +1636,19 @@ See also the `## Canto 33` section of the English memo, [commentary/en/purgatori
 1. **l. 36 «σούπες».**
 2. l. 140 «άσμα».
 3. The bridle of art.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges §1/§2 → 1–6, 7–12.
+- The prose on l. 36 now says that *suppe* are pieces of bread dipped in wine, instead of calling the word strange.
+- Added: "twice despoiled" (l. 57), Frederick II and the *Convivio* (l. 37), the hound of *Inferno* I (l. 43), the height and the inverted crown (ll. 64–66), noon and the shade (ll. 103–111), Boethius (l. 112), the first naming of Matelda (l. 119), and the full pages and the bridle of art (ll. 136–141).
+
+Not applied:
+
+- The division of §10 (100–145) at l. 129/130: the section discusses its lines, and the length is a choice.
+
+Still open (`verse/` is not changed):
+
+- l. 36 «σούπες» and l. 140 «άσμα» in the translation.

@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/purgatorio/*.txt`) and commentary (`commentary/eo/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). These are notes only; nothing has been changed yet.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/purgatorio/*.txt`) and commentary (`commentary/eo/purgatorio/*.md`), checked against an older scholarly edition, the Temple Classics *Purgatorio* (Okey's translation, Oelsner's text and notes). The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`verse/`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -17,6 +17,22 @@ Points that run through the whole canticle. For the Latin and Occitan of the bas
 - **Other names**: Sordelo (6, 7, 9) / Sordello (7, 8), Mantovo / Mantuo (both in 6), Pado (16) / Po (14), Gvido (16) / Guido, Guinizelli (11) / Guinizzelli (26), Toskanujo (13) / Toskanio (11, 14), *Eneado* (1, 2, 6, 18, 20, 30) / *Eneido* (12, 17, 21, 22), Konstantino (32) / Konstanteno (33).
 - **Terms**: kornico / teraso for the terraces, kontrapaso (12, 23) / contrapasso (19).
 - **Quotation marks** in the commentary: “ ” in Cantos 5, 13, 14, 15, 17, 20 and 27, « » elsewhere.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- The pilgrim is «Dante» in all cantos («Danto» changed in 1, 2, 10, 17, 18, 25, 29 and 33).
+- Beatrice is «Beatrico» in the commentaries on 6, 19, 26 and 31. «Beatrice d’Este» (8) is another person and keeps her name.
+- «Virgilio» → «Vergilio» in the commentaries on 22 and 24, «Stazio» → «Stacio» in 24.
+
+Not applied:
+
+- The other variant names and terms, and the quotation marks: left for the merge.
+
+Still open (`verse/` is not changed):
+
+- «Virgilio» and «Beatrice» in the verse (see above).
 
 ## Canto 1
 
@@ -59,6 +75,19 @@ See also the `## Canto 1` section of the English memo, [commentary/en/purgatorio
 1. «reinterpretu» in §5.
 2. l. 28 «ilia rigardado».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «reinterpretu» → «reinterpretas» (§5)
+- added: Venus not in Pisces in 1300 (§3)
+
+Not applied:
+- ll. 106–120 (minor)
+- the sources for Cato and Marcia (optional; see the English memo)
+
+Still open:
+- l. 28 «ilia rigardado» (`verse/` is not changed)
+
 ## Canto 2
 
 References:
@@ -93,6 +122,18 @@ See also the `## Canto 2` section of the English memo, [commentary/en/purgatorio
 
 1. l. 81 «revenis per ili».
 2. The gap at ll. 67–75.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–6 (49–66, 67–81)
+- added: ll. 67–75 (§6), the Scales of l. 6 (§1), Dante's own exposition of the psalm (§4)
+
+Not applied:
+- ll. 55–57 (optional; see the English memo)
+
+Still open:
+- l. 81 «revenis per ili» and l. 65 «kruta» (`verse/` is not changed); §6 already says that the hands came back to the breast
 
 ## Canto 3
 
@@ -136,6 +177,18 @@ No major errors found.
 1. The gaps at ll. 25–27 and 78.
 2. «Kazelo» / «Casella».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Casella» for «Kazelo» (§1)
+- added: ll. 25–27 (§2), Lerici and Turbia (§4), Virgil's address and the maxim of l. 78 (§5)
+
+Not applied:
+- Manfred's history (minor; see the English memo)
+
+Still open:
+- ll. 105, 145 «tie» and ll. 100–101 (`verse/` is not changed)
+
 ## Canto 4
 
 References:
@@ -169,6 +222,14 @@ See also the `## Canto 4` section of the English memo, [commentary/en/purgatorio
 
 1. l. 37 (shared).
 2. The gap at ll. 40–51.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: ll. 40–51 (§5), Castor and Pollux and the sun as a "mirror" (§6), ll. 73–84 (§7)
+
+Still open:
+- l. 37 and ll. 71–73 (`verse/` is not changed)
 
 ## Canto 5
 
@@ -213,6 +274,15 @@ All line ranges are contiguous and fit the discussion.
 1. ll. 135–136.
 2. «Oriaco» / «Oriago».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Oriaco» for «Oriago» (§6), as in l. 80 of the translation
+- added: the fiery vapours of ll. 37–40 (§5), the Antenori of l. 75 (§6)
+
+Still open:
+- ll. 135–136, l. 60 and l. 74 (`verse/` is not changed); §11 paraphrases ll. 135–136 correctly
+
 ## Canto 6
 
 References:
@@ -251,6 +321,16 @@ See also the `## Canto 6` section of the English memo, [commentary/en/purgatorio
 1. «lando» → «urbo» (ll. 75, 80).
 2. «Mantovo» / «Mantuo».
 3. The ranges of §3–4 and §8–9.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§3–4 (25–42, 43–48) and §§8–9 (97–117, 118–123)
+- «Mantovo» for «Mantuo» (§5), as in l. 72 of the translation
+- added: the souls of ll. 13–21 (§2), Sordello's lament for Blacatz (§5), Albert's murder and Henry VII, the four families of ll. 106–107 (§8), Marcellus (§10)
+
+Still open:
+- «lando» in ll. 75, 80 (`verse/` is not changed)
 
 ## Canto 7
 
@@ -295,6 +375,16 @@ See also the `## Canto 7` section of the English memo, [commentary/en/purgatorio
 2. ll. 8 and 25 «pro» + infinitive.
 3. «Sordelo» / «Sordello».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (19–36, 37–57)
+- «Sordelo» for «Sordello», as in the translation
+- added: Henry VII (§6), the difficulty with iii. 116 (§8)
+
+Still open:
+- l. 91 «ŝajnigas», ll. 8 and 25 «pro» + infinitive, l. 117 (`verse/` is not changed); «Sordello» in the translation of Canto 8
+
 ## Canto 8
 
 References:
@@ -332,6 +422,18 @@ See also the `## Canto 8` section of the English memo, [commentary/en/purgatorio
 1. ll. 28–30.
 2. «Virgilio», «Sordello».
 3. The ranges of §5–7.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–6, 7–15) and §§5–7 (40–63, 64–81, 82–93)
+- added: the "guilty head" of l. 131 (§10)
+
+Not applied:
+- the widow's white headbands (ll. 74–75; minor)
+
+Still open:
+- ll. 28–30, «Virgilio» in l. 64 and «Sordello» against «Sordelo» in Cantos 6, 7 and 9 (`verse/` is not changed); the commentary follows the translation of this canto in «Sordello»
 
 ## Canto 9
 
@@ -374,6 +476,16 @@ See also the `## Canto 9` section of the English memo, [commentary/en/purgatorio
 2. l. 47.
 3. The ranges of §4 and §5.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (58–93, 94–102)
+- «Ĥirono» for «Kirono» (§3), as in l. 37 of the translation
+- added: why the «konkubino» is the lunar dawn, the swallow and Procne, the first of the three dreams (§1)
+
+Still open:
+- ll. 28–33 (mood and pronoun) and l. 47 «en bona stato» (`verse/` is not changed)
+
 ## Canto 10
 
 References:
@@ -411,6 +523,19 @@ See also the `## Canto 10` section of the English memo, [commentary/en/purgatori
 
 1. l. 100 «maloftajn».
 2. «Danto» / «Dante».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (46–69, 70–93)
+- «Dante» for «Danto», as in the other cantos (see the cross-canto status)
+- added: the setting moon of ll. 13–16 and the hour (§3)
+
+Not applied:
+- the eagles of ll. 80–81 (minor)
+
+Still open:
+- l. 100 «maloftajn» and ll. 107–108 (`verse/` is not changed)
 
 ## Canto 11
 
@@ -452,6 +577,18 @@ All line ranges are contiguous and fit the discussion.
 
 1. l. 105 «papon».
 2. The names.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- «Guiglielmo Aldobrandesco» (§4), as in l. 59 of the translation
+- added: ll. 109–114, Florence "now a whore" (§7)
+
+Not applied:
+- the other reading of the two Guidos (minor; see the English memo)
+
+Still open:
+- l. 105 «papon» and l. 117 «nematura» (`verse/` is not changed); «Guinizelli» here against «Guinizzelli» in Canto 26, as in the translation
 
 ## Canto 12
 
@@ -498,6 +635,16 @@ See also the `## Canto 12` section of the English memo, [commentary/en/purgatori
 2. The six examples that are missing.
 3. «Oderizo», «Rubakonto».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–3 (10–24, 25–36) and §§9–10 (100–114, 115–136)
+- added: Niobe and Saul (§4), Rehoboam, Alcmaeon and Sennacherib (§5), Holofernes (§6), the entrances of Hell (ll. 112–114, §9)
+- «Oderisi» for «Oderizo», as in Canto 11; «Rubakonto» for «Rubaconte» (§9), as in l. 102 of the translation
+
+Still open:
+- l. 3 «ĝis kiam» and the shared points of the English memo (`verse/` is not changed)
+
 ## Canto 13
 
 References:
@@ -535,6 +682,17 @@ All line ranges are contiguous and fit the discussion.
 
 1. «Toskanujo» / «Toskanio».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: Provenzano Salvani killed at Colle (§8), the old explanation of the admirals (§11)
+
+Not applied:
+- the blind beggars of ll. 61–66 discussed in §5 (minor)
+
+Still open:
+- «Toskanujo» (l. 149) against «Toskanio» in Canto 11 is a point of the translation; the commentary does not name the region (`verse/` is not changed)
+
 ## Canto 14
 
 References:
@@ -571,6 +729,16 @@ See also the `## Canto 14` section of the English memo, [commentary/en/purgatori
 1. l. 108 «senheredigita» and l. 118 «Paganoj».
 2. l. 58.
 3. The ranges of §7 and §8.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (55–72, 73–87) and §§7–8 (103–126, 127–141)
+- Fulcieri as Rinieri's grandson, with a word on *nepote* (§4)
+- added: the "dismal forest" as Florence (§4), Fabbro, the Traversari and Anastagi, Bertinoro, the Pagani, Ugolino de' Fantolini and Guido's farewell (§7)
+
+Still open:
+- l. 108 «senheredigita», l. 118 «Paganoj», l. 58 «nevon» and l. 62 (`verse/` is not changed)
 
 ## Canto 15
 
@@ -610,6 +778,17 @@ All line ranges are contiguous and fit the discussion.
 
 1. l. 108.
 2. l. 59.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the Zodiac that "plays like a child" (§1), Minerva and Neptune for Athens (§8)
+
+Not applied:
+- «Danton» in the opening: it is the accusative of «Dante», as in Cantos 3 and 21
+
+Still open:
+- l. 108 «Turmentu», l. 59 and l. 57 (`verse/` is not changed)
 
 ## Canto 16
 
@@ -651,6 +830,16 @@ All other line ranges fit the discussion.
 2. «ast rojn».
 3. «Pado» / «Po», «Gvido» / «Guido».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §3 now reads l. 48 by the Italian (*disteso l'arco*): the bow is unbent, virtue neglected, not attacked
+- ranges of §§6–7 (94–105, 106–114)
+- «la astrojn» for «la ast rojn» (epilogue)
+
+Still open:
+- l. 48 «streĉis la pafarkon», «Pado» against «Po» in xiv. 92, «Gvido» against «Guido» in Cantos 11 and 14 (`verse/` is not changed); the commentary follows the translation of this canto in «Gvido»
+
 ## Canto 17
 
 References:
@@ -689,6 +878,17 @@ See also the `## Canto 17` section of the English memo, [commentary/en/purgatori
 1. §3 on Ovid.
 2. The ranges of §4 and §5.
 3. One word for pride.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §3 no longer says that Ovid makes Procne a swallow; in the version that Dante follows the swallow is Philomela, as §1 of Canto 9 now says
+- ranges of §§4–5 (22–30, 31–39)
+- «fiereco», «fierulo» for «malhumilo», «malhumilulo» (§9), as in Cantos 9, 11 and 12
+- «Dante» for «Danto» (see the cross-canto status)
+
+Still open:
+- ll. 68, 97, 107 and 111 (`verse/` is not changed)
 
 ## Canto 18
 
@@ -730,6 +930,16 @@ All line ranges are contiguous and fit the discussion.
 1. **§8: Gherardo, not Joseph.**
 2. l. 102 «pikinstigis».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §8: the speaker is an abbot of San Zeno under Barbarossa, probably Gherardo II (d. 1187), not Joseph; Giuseppe is Alberto's son, as the section says
+- added: the «substanca formo» (§5), Beatrice's name for the power (ll. 73–75) and the moon's path of ll. 79–81 (§6), Pietola (§7)
+- «Dante» for «Danto» (see the cross-canto status)
+
+Still open:
+- l. 102 «pikinstigis» and l. 83 (`verse/` is not changed)
+
 ## Canto 19
 
 References:
@@ -761,6 +971,15 @@ See also the `## Canto 19` section of the English memo, [commentary/en/purgatori
 #### Priority
 
 1. l. 84 «la alian kaŝitan».
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§4–5 (34–69, 70–75)
+- added: the second of the three dreams (§1), passing a terrace without its penalty (ll. 79–84, §6)
+
+Still open:
+- l. 84 «la alian kaŝitan» (`verse/` is not changed)
 
 ## Canto 20
 
@@ -800,6 +1019,16 @@ See also the `## Canto 20` section of the English memo, [commentary/en/purgatori
 
 1. The two missing examples.
 2. The Flemish towns.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–15, 16–33)
+- why Hugh alone was heard (ll. 118–123) moved from §7 to §9, whose range holds it
+- added: the Flemish towns and Courtrai (§3), *Senzaterra* in l. 76 (§5), Pygmalion (§7), Achan (§8)
+
+Still open:
+- ll. 73, 119 and 136 (`verse/` is not changed)
 
 ## Canto 21
 
@@ -846,6 +1075,20 @@ See also the `## Canto 21` section of the English memo, [commentary/en/purgatori
 2. l. 11.
 3. The ranges.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §1: the living water "does not quench only a passing thirst", for the garbled «estingiĝos»
+- ranges of §§4–7 (19–33, 34–57, 58–75, 76–93)
+- §10 now quotes «senkorpeco», as in l. 135 of the translation, with the Italian *vanitate*
+- added: the *Convivio* (§1), Iris (§5), the name of poet (§7)
+
+Not applied:
+- the marks of ll. 22–24 (minor; see the English memo)
+
+Still open:
+- l. 11 and l. 126 (`verse/` is not changed)
+
 ## Canto 22
 
 References:
@@ -878,6 +1121,16 @@ See also the `## Canto 22` section of the English memo, [commentary/en/purgatori
 
 1. Vergilio / Virgilio.
 2. The range of §2–§5.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§2–4 (7–24, 25–36, 37–45); the quote of ll. 49–51 and its discussion moved from §3 to §5 (46–75)
+- «Vergilio» for «Virgilio», as in the other cantos
+- added: the shorn hair (§5), the poets of ll. 97–108 and the conjecture *Vario* (§7), the hour past ten (§8)
+
+Still open:
+- «Virgilio» in the translation of this canto, ll. 6 and 66 (`verse/` is not changed)
 
 ## Canto 23
 
@@ -919,6 +1172,18 @@ See also the `## Canto 23` section of the English memo, [commentary/en/purgatori
 2. l. 133 «forpelas».
 3. The ranges of §7–§9.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§7–9 (76–90, 91–111, 112–117)
+- added: Mary of Jerusalem after Josephus (ll. 28–30, §3), the full moon of ll. 119–121 and *Inf.* xx (§10)
+
+Not applied:
+- «*kontrapaso*» against «*contrapasso*» in Canto 19 (minor; Canto 12 has «*kontrapaso*» too)
+
+Still open:
+- l. 133 «forpelas» and l. 17 (`verse/` is not changed)
+
 ## Canto 24
 
 References:
@@ -957,6 +1222,16 @@ See also the `## Canto 24` section of the English memo, [commentary/en/purgatori
 1. **l. 8 «Ŝi».**
 2. l. 1 «lin».
 3. The names.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§5–8 (55–63, 64–90, 91–99, 100–117)
+- «Stacio» and «Vergilio» for «Stazio» and «Virgilio» (the opening), as elsewhere
+- added: Statius delaying for Virgil's sake (ll. 8–9, §2), Ubaldino della Pila, Boniface and the *rocco*, Messer Marchese (ll. 28–33, §3)
+
+Still open:
+- l. 8 «Ŝi», l. 1 «lin» and «Virgilio» in l. 119 (`verse/` is not changed)
 
 ## Canto 25
 
@@ -1005,6 +1280,17 @@ See also the `## Canto 25` section of the English memo, [commentary/en/purgatori
 2. l. 89 «forma» and the term as a whole.
 3. The two shores.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§3–4 (22–33, 34–51)
+- «formiga povo» throughout (§§4–5, 8), as in l. 41 of the translation, for «forma» and «formanta povo»
+- «Dante» for «Danto» (see the cross-canto status)
+- added: the two shores (Acheron and the Tiber) and the rainbow of ll. 85–93 (§8)
+
+Still open:
+- ll. 94–96, l. 89 «forma povo» and l. 81 (`verse/` is not changed)
+
 ## Canto 26
 
 References:
@@ -1041,6 +1327,18 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 1. Caesar (l. 78) and Hypsipyle (ll. 94–95).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §3 now says that its quote of ll. 82–84 is taken from later in the canto (it lies in the range of §5)
+- added: Caesar called "Queen" and Hypsipyle and her sons (ll. 76–78, 94–95, §5)
+
+Not applied:
+- the cranes and the lady of l. 59 (minor; see the English memo)
+
+Still open:
+- ll. 75 and 144 (`verse/` is not changed); «Guinizzelli» here against «Guinizelli» in Canto 11 follows the translation of each canto
 
 ## Canto 27
 
@@ -1084,6 +1382,19 @@ All line ranges are contiguous and fit the discussion.
 2. l. 4 «naŭa horo» and §1.
 3. The missing Beatitude.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §1: *nona* is noon here, so that the four places fit together
+- §6 now reads l. 106 by the Italian: Rachel longs to see her own eyes in the mirror
+- added: the Beatitude of l. 8, the last P and the wall of fire (§2), Geryon (l. 23, §2), the *De Monarchia* as the reason for crown and mitre (§10)
+
+Not applied:
+- Virgil's smile at ll. 43–45 (minor; see the English memo)
+
+Still open:
+- l. 106, l. 4 «naŭa horo» and «Virgilio» in ll. 20, 118, 126 (`verse/` is not changed)
+
 ## Canto 28
 
 References:
@@ -1122,6 +1433,16 @@ All line ranges are contiguous and fit the discussion.
 #### Priority
 
 No urgent issues.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§8–10 (97–120, 121–133, 134–148), as in the English memo
+- «Chiassi, hodiaŭ Classe» (§2), as in l. 20 of the translation
+- added: Countess Matilda as the early identification of the lady (§4)
+
+Still open:
+- l. 67 (`verse/` is not changed)
 
 ## Canto 29
 
@@ -1168,6 +1489,18 @@ All line ranges are contiguous and fit the discussion.
 1. Phaethon and the Roman triumphs.
 2. l. 60 «fianĉinoj».
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- added: the "common object" after Aristotle (§4), the wings between the bands (§8), the Roman triumphs and Phaethon (ll. 115–120, §9)
+- «Dante» for «Danto» (see the cross-canto status)
+
+Not applied:
+- «estaĵoj» in the commentary against «bestoj» in l. 92 (a choice; «estaĵoj» is the closer word for the creatures of the Apocalypse)
+
+Still open:
+- l. 60 «fianĉinoj», l. 116 and the Latin (`verse/` is not changed)
+
 ## Canto 30
 
 References:
@@ -1212,6 +1545,17 @@ No major errors found.
 
 1. l. 55 «kvankam».
 2. The ranges of §1 and §2.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- ranges of §§1–2 (1–9, 10–21)
+- «kandelabroj» for «kandelingoj» (§1), as in Canto 29
+- §6 gives the sense of l. 55 by the Italian (Virgil's going is the cause of the tears)
+- added: the last trump (§2), the admiral (§6), the *donna gentile* and the other readings of "another" (§9), the last vision of the *Vita Nuova* (§10)
+
+Still open:
+- l. 55 «kvankam» and l. 76 (`verse/` is not changed)
 
 ## Canto 31
 
@@ -1259,6 +1603,22 @@ See also the `## Canto 31` section of the English memo, [commentary/en/purgatori
 1. **l. 22 «miaj deziroj».**
 2. The quote of ll. 80–81.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Beatrice» → «Beatrico», as in the verse and in Cantos 29–30.
+- The quote of ll. 80–81 and its paragraphs moved from §8 to §5 (64–87).
+- Iarbas and the angels (l. 77) added in §5, the emeralds (l. 116) in §8, and Sirach (Ecclesiasticus) 24 as the source of ll. 128–129 in §9.
+
+Not applied:
+
+- The bold type in §5 and §7 (a choice of style).
+
+Still open (`verse/` is not changed):
+
+- l. 22 «Inter miaj deziroj» (Dante's desires for her are meant); the commentary does not discuss the line.
+
 ## Canto 32
 
 References:
@@ -1305,6 +1665,17 @@ No major errors found.
 
 1. The ranges of §1, §2 and §4–§7.
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Ranges → 1–36, 37–45; 61–93, 94–105; 106–123, 124–129.
+- The apple tree as Christ (*Alta Kanto* 2:3), spring under the Ram (ll. 52–57) and the gifts of Pipino and Karolo la Granda (ll. 136–141) added.
+
+Not applied:
+
+- The blinding (ll. 10–15, minor); the names «Konstantino»/«Konstanteno» and «malĉastulino»/«prostituitino» between Cantos 32 and 33 are left for the merge.
+
 ## Canto 33
 
 References:
@@ -1347,3 +1718,19 @@ All line ranges are contiguous and fit the discussion.
 
 1. **l. 36 «supojn» and §3.**
 2. The spelling of the names.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- «Danto» → «Dante», as in the verse and in Cantos 30–32.
+- §3 now says that *suppe* are pieces of bread dipped in wine, and the custom is described with them.
+- Added: Frederiko la Dua and the *Convivio* (l. 37), the leporhundo of *Infero* I (l. 43), "twice despoiled" (l. 57), the height and the inverted crown (ll. 64–66), noon and the shade (ll. 103–111), Boecio (l. 112), the first naming of Matelda (l. 119).
+
+Not applied:
+
+- «Konstanteno» here and «Konstantino» in Canto 32 are left for the merge.
+
+Still open (`verse/` is not changed):
+
+- l. 36 «supojn».
