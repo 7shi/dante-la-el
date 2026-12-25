@@ -32,12 +32,13 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   - a short priority list.
 
   Points shared by the languages are written fully in the `en/` memo, and the other memos refer to it. The files are not changed during the review. The fixes are made later, when the user decides.
-- **Fixes**: the findings on the commentaries of the Inferno were applied on 2026-12-24, those of the Purgatorio and the Paradiso on 2026-12-25, to each language on its own; the end of each canto in the memos says what was applied and what is open. In the end the three commentaries are to be merged into the same content, each a translation of the others; the translations in `verse/` are fixed after that, so that they agree with the merged commentaries (the user, 2026-12-24). Neither has been started.
+- **Fixes**: the findings on the commentaries of the Inferno were applied on 2026-12-24, those of the Purgatorio and the Paradiso on 2026-12-25, to each language on its own; the end of each canto in the memos says what was applied and what is open.
+- **Merge**: the three commentaries here (`en/`, `el/`, `eo/`) and the Japanese commentary of `dante-commentary/astra/` (also reviewed and fixed in the same way on 2026-12-25) are being merged canto by canto into the same content, synthesizing the best points of all four in `en/` as the master and translating it into `el/`, `eo/`, and `dante-commentary/astra/` with the same section ranges (`<!-- lines ... -->`), quote references (`<!-- quote it ... -->`), and paragraphs (the user, 2026-12-25). The translations in `verse/` (and `*.txt` in `dante-commentary/astra/`) are fixed after that, so that they agree with the merged commentaries.
 - **Progress**:
 
   | Canto | `en/` | `el/` | `eo/` |
   |---|---|---|---|
-  | Inferno 1 | reviewed | reviewed | reviewed |
+  | Inferno 1 | merged | merged | merged |
   | Inferno 2 | reviewed | reviewed | reviewed |
   | Inferno 3 | reviewed | reviewed | reviewed |
   | Inferno 4 | reviewed | reviewed | reviewed |
@@ -138,7 +139,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 32 | reviewed | reviewed | reviewed |
 | Paradiso 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed. The commentaries of all three canticles have been fixed; no fixes have been made to the translations.
+  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1 has been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`; no fixes have been made to the translations.
 
 ## Open
 
