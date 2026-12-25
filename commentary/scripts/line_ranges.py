@@ -32,7 +32,7 @@ from pathlib import Path
 # The scripts of the line translations
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verse" / "scripts"))
 
-from quote_refs import REF_RE, canto_of, originals, parse_spec  # noqa: E402
+from quote_refs import PATH_RE, REF_RE, canto_of, originals, parse_spec  # noqa: E402
 from translate import LANGUAGES  # noqa: E402
 
 LINES_RE = re.compile(r"^<!-- lines (\d+)(?:-(\d+))? -->$")
@@ -154,6 +154,8 @@ def main():
     ok = True
     for directory in args.dir:
         for path in sorted(directory.glob("*/*.md")):
+            if not PATH_RE.search(path.as_posix()):
+                continue
             name = path.as_posix()
             ok &= (check if args.command == "check" else write)(path, name)
     sys.exit(0 if ok else 1)

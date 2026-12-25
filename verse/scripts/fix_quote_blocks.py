@@ -286,6 +286,7 @@ def main():
             for dir in args.dirs
             for canticle in CANTICLES
             for path in sorted((dir / canticle).glob("*.md"))
+            if PATH_RE.search(path.as_posix())
         ]
     if not paths:
         parser.error("no commentaries found under the given directories")
