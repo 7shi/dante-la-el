@@ -48,16 +48,16 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Inferno 8 | merged | merged | merged |
   | Inferno 9 | merged | merged | merged |
   | Inferno 10 | merged | merged | merged |
-  | Inferno 11 | reviewed | reviewed | reviewed |
-  | Inferno 12 | reviewed | reviewed | reviewed |
-  | Inferno 13 | reviewed | reviewed | reviewed |
-  | Inferno 14 | reviewed | reviewed | reviewed |
-  | Inferno 15 | reviewed | reviewed | reviewed |
-  | Inferno 16 | reviewed | reviewed | reviewed |
-  | Inferno 17 | reviewed | reviewed | reviewed |
-  | Inferno 18 | reviewed | reviewed | reviewed |
-  | Inferno 19 | reviewed | reviewed | reviewed |
-  | Inferno 20 | reviewed | reviewed | reviewed |
+  | Inferno 11 | merged | merged | merged |
+  | Inferno 12 | merged | merged | merged |
+  | Inferno 13 | merged | merged | merged |
+  | Inferno 14 | merged | merged | merged |
+  | Inferno 15 | merged | merged | merged |
+  | Inferno 16 | merged | merged | merged |
+  | Inferno 17 | merged | merged | merged |
+  | Inferno 18 | merged | merged | merged |
+  | Inferno 19 | merged | merged | merged |
+  | Inferno 20 | merged | merged | merged |
   | Inferno 21 | reviewed | reviewed | reviewed |
   | Inferno 22 | reviewed | reviewed | reviewed |
   | Inferno 23 | reviewed | reviewed | reviewed |
@@ -139,7 +139,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 32 | reviewed | reviewed | reviewed |
 | Paradiso 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–10, Purgatorio 1–2 and Paradiso 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
+  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–20, Purgatorio 1–2 and Paradiso 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
 
 ## Open
 
