@@ -72,8 +72,8 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Inferno 32 | reviewed | reviewed | reviewed |
   | Inferno 33 | reviewed | reviewed | reviewed |
   | Inferno 34 | reviewed | reviewed | reviewed |
-  | Purgatorio 1 | reviewed | reviewed | reviewed |
-  | Purgatorio 2 | reviewed | reviewed | reviewed |
+  | Purgatorio 1 | merged | merged | merged |
+  | Purgatorio 2 | merged | merged | merged |
   | Purgatorio 3 | reviewed | reviewed | reviewed |
   | Purgatorio 4 | reviewed | reviewed | reviewed |
   | Purgatorio 5 | reviewed | reviewed | reviewed |
@@ -139,7 +139,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 32 | reviewed | reviewed | reviewed |
 | Paradiso 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`; no fixes have been made to the translations.
+  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–2 and Purgatorio 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
 
 ## Open
 
