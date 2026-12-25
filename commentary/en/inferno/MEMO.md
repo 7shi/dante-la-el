@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated English translation (`verse/en/it/inferno/*.txt`) and commentary (`commentary/en/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing found here has been fixed yet.
+Review notes on the AI-generated English translation (`verse/en/it/inferno/*.txt`) and commentary (`commentary/en/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-26: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared by the languages are written fully here, and the memos of the other languages ([el](../../el/inferno/MEMO.md), [eo](../../eo/inferno/MEMO.md), and `astra/inferno/MEMO.md` in `dante-commentary`) refer to this one. A point that does not concern the English is written in the memo of each language it concerns.
 
@@ -33,6 +33,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 56**: with the clause “some older commentators take the ‘firm’ foot to be the right one, so that Dante would be climbing slantwise to the left”.
 
 ## Canto 2
 
@@ -78,6 +83,11 @@ Targets:
 
 1. High: ll. 134–135. After the merge the wind, not the light, overwhelms Dante
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 134, l. 135.
+
 ## Canto 4
 
 References:
@@ -100,6 +110,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 94.
+
 ## Canto 5
 
 References:
@@ -121,6 +136,11 @@ Targets:
 ### Priority
 
 1. Medium: `05.md` line 98. In l. 105 the love is hers, not Paolo's
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 98.
 
 ## Canto 6
 
@@ -188,6 +208,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 56.
+
 ## Canto 9
 
 References:
@@ -209,6 +234,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 91.
 
 ## Canto 10
 
@@ -232,6 +262,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 63**: Beatrice was chosen for all four languages. The quotation in line 53 was changed to match.
+
 ## Canto 11
 
 References:
@@ -253,6 +288,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 108.
 
 ## Canto 12
 
@@ -298,6 +338,11 @@ Targets:
 
 - Nothing to do.
 
+### Status (2026-12-26)
+
+Also changed:
+- line 92 now gives both readings of *molesta* (l. 108), “its suffering shade” and “the shade that was its enemy” (Lombardi, in Carlyle's note), because of the point in the Greek and the Japanese memos.
+
 ## Canto 14
 
 References:
@@ -319,6 +364,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 75**: as “its stone bed and banks provide a safe corridor…, while the stream itself quenches…”.
 
 ## Canto 15
 
@@ -364,6 +414,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 59, line 1, line 55**: American spelling in the whole canticle (here ll. 59, 63, 67, 129 and the commentary; also ll. 6 and 82 of canto 21 and line 20 of the commentary of canto 22).
+
 ## Canto 17
 
 References:
@@ -386,6 +441,11 @@ Targets:
 
 1. Medium: l. 130. The falcon comes down “from” the place it left
 2. Medium: `17.md` line 149. *cocca* is glossed as the string
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 130; line 149.
 
 ## Canto 18
 
@@ -410,6 +470,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 127, l. 128.
+
+Not applied:
+- **ll. 42, 51, 63, 66, 78, 99, 119, 123, 126, 136**: the order of the quotation mark and the stop is a question for the whole canticle (about half of the cantos have the one and half the other), and the present order here follows the base text. Left for the pass across cantos.
+
 ## Canto 19
 
 References:
@@ -432,6 +500,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 131**: as “gently, for the crag was rugged and steep / and would be a difficult passage for goats” (ll. 131–132). All four languages now read *per* as cause.
+
 ## Canto 20
 
 References:
@@ -453,6 +526,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 133**: as “marks sunrise on Saturday”.
 
 ## Canto 21
 
@@ -498,6 +576,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 49, l. 50.
+
 ## Canto 23
 
 References:
@@ -519,6 +602,11 @@ Targets:
 ### Priority
 
 1. Medium: l. 66. Frederick seems to wear the cloaks himself
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 66**: as “that the ones Frederick imposed would seem made of straw”.
 
 ## Canto 24
 
@@ -564,6 +652,15 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 142.
+- **line 1**: for the canto numbers in the body, which are now Roman here and in canto 26.
+
+Not applied:
+- **line 1**: the title was left as it is: cantos 1–14 and 26–34 have this form, so the choice belongs to the pass across cantos.
+
 ## Canto 26
 
 References:
@@ -585,6 +682,15 @@ Targets:
 ### Priority
 
 1. Medium: l. 129. “Ocean floor” means the sea bed
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 129.
+- **line 88**: the two cities are named after the strait, Seville on the right and Ceuta on the left.
+
+Also changed:
+- line 116 has “folly” in place of “mad” for the words of canto 2, l. 35, as in the translation there.
 
 ## Canto 27
 
@@ -631,6 +737,11 @@ Targets:
 
 1. Medium: `28.md` line 5. “The last line of the poem”
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 22; line 5; line 23.
+
 ## Canto 29
 
 References:
@@ -675,6 +786,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 35**: as “may the other not sink / its teeth into you” (ll. 34–35).
+
 ## Canto 31
 
 References:
@@ -697,6 +813,12 @@ Targets:
 
 1. High: ll. 131–132. After the merge the mighty grip seems to be Virgil's
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 131, l. 132.
+- **line 94**: the figure was replaced by “a long measure used for cloth”.
+
 ## Canto 32
 
 References:
@@ -718,6 +840,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 47, l. 48**: as “gushed over their lids”.
+- **line 61**: with “who murdered his kinsman Ubertino”.
 
 ## Canto 33
 
@@ -742,6 +870,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 115; line 106.
+- **line 80**: in l. 87: “you should not have put the children on such a cross”.
 
 ## Canto 34
 
@@ -776,6 +910,6 @@ Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves th
 - **Order of quotation mark and full stop or comma in the translation**: outside the quotation mark (`”.`, `”,`) in cantos 2, 3, 7, 8, 11, 13, 18, 21 and 27; inside (`.”`, `,”`) in cantos 1, 4–6, 9, 10, 12, 14–16, 19, 20, 23, 24, 26 and 32–34; both within one canto in cantos 17, 22, 25 and 28–31.
 - **Nested quotations**: 7:121 and 10:68 have the same mark inside as outside. The other cantos have ‘…’ inside “…”.
 - **Titles**: cantos 15–24 have the form “Inferno XV — …”; cantos 1–14 and 25–34 have “… in Dante's *Inferno*, Canto XXV”.
-- **Canto numbers in the body**: cantos 25 and 26 have Arabic numerals (“Canto 24”), the others Roman ones.
-- **British and American spelling**: British in canto 16 (*honour*, *valour*, *favour*, *centre*), in the translation of canto 21 (*marvellously*, l. 6; *favourable*, l. 82) and in the commentary of canto 22 (*travelling*); American elsewhere.
+- **Canto numbers in the body**: cantos 25 and 26 have Arabic numerals (“Canto 24”), the others Roman ones. Resolved 2026-12-26: Roman numerals in all cantos.
+- **British and American spelling**: British in canto 16 (*honour*, *valour*, *favour*, *centre*), in the translation of canto 21 (*marvellously*, l. 6; *favourable*, l. 82) and in the commentary of canto 22 (*travelling*); American elsewhere. Resolved 2026-12-26: American spelling in all cantos.
 - **Dates before Christ**: BC in the commentary of canto 4, BCE in those of cantos 1 and 28.

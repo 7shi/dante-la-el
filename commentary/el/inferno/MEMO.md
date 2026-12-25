@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Greek translation (`verse/el/it/inferno/*.txt`) and commentary (`commentary/el/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing found here has been fixed yet.
+Review notes on the AI-generated Greek translation (`verse/el/it/inferno/*.txt`) and commentary (`commentary/el/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-26: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md); “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
@@ -36,6 +36,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 63**: as «βραχνός», with the quotation in line 93.
+- **l. 32, l. 33**: «παρδαλό» was dropped, also in the quotation in line 63.
+- **line 114**: also in line 77 of the commentary of canto 6.
+- **line 56**: with the same clause as the English.
+
 ## Canto 2
 
 References:
@@ -59,6 +67,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 126.
+- **l. 35, line 53**: applied. The words of this line quoted in the commentary of canto 26 (line 116) were changed to match.
+
 ## Canto 3
 
 References:
@@ -80,6 +94,11 @@ Targets:
 ### Priority
 
 1. Medium: `03.md` line 38. The section title reads “is the same choice”
+
+### Status (2026-12-26)
+
+Applied:
+- **line 38**: as «…είναι κι αυτή επιλογή».
 
 ## Canto 4
 
@@ -104,6 +123,11 @@ Targets:
 
 1. Medium: `04.md` line 130. “Islamic scholars” reads as “Islamists”
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 130; line 14.
+
 ## Canto 5
 
 References:
@@ -125,6 +149,12 @@ Targets:
 ### Priority
 
 1. Medium: `05.md` line 98. In l. 105 the love is hers, not Paolo's
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 98.
+- **l. 34, line 42**: as «στην κατολίσθηση», the word for *ruina* in canto 12 (ll. 4 and 32).
 
 ## Canto 6
 
@@ -170,6 +200,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 54**: as «σκοτεινούς απέναντι σε κάθε αναγνώριση», the words of the commentary.
+
 ## Canto 8
 
 References:
@@ -214,6 +249,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 115.
+
 ## Canto 10
 
 References:
@@ -235,6 +275,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 63**: kept, since Beatrice was chosen for all four; English and Esperanto were changed.
+- **line 73**: «Περσεφόνη» in both cantos.
 
 ## Canto 11
 
@@ -258,6 +304,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 108.
+
 ## Canto 12
 
 References:
@@ -279,6 +330,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 106**: as «για τα ανελέητα κακά που έκαναν».
 
 ## Canto 13
 
@@ -305,6 +361,13 @@ Targets:
 
 1. Medium: l. 108. Translation and commentary read *molesta* in opposite ways
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 99, line 81; ll. 33, 118, 121, 135, 138; line 94.
+- **l. 108, line 92**: in the commentary: line 92 now has the reading of the translation and gives “its tormented shade” beside it, as all four commentaries do. The translation was kept.
+- **l. 121, line 103**: as «Τόππο» in both files.
+
 ## Canto 14
 
 References:
@@ -328,6 +391,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 75; line 88.
+- **line 21**: «ζώνη» for the ring in the translation and the commentary here, and also in cantos 13, 15, 16 and 17.
 
 ## Canto 15
 
@@ -373,6 +442,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 134.
+
 ## Canto 17
 
 References:
@@ -398,6 +472,12 @@ Targets:
 1. Medium: l. 130. The falcon comes down “from” the place it left
 2. Medium: `17.md` line 149. *cocca* is glossed as the string
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 149; line 80; line 112.
+- **l. 130**: with the verb kept: «εκεί απ’ όπου ορμά γοργό».
+
 ## Canto 18
 
 References:
@@ -420,6 +500,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 141.
+- **line 137**: as «ο Δάντης … δέχεται την υπενθύμιση ότι», because the participle at the head of the sentence needs Dante as the subject.
 
 ## Canto 19
 
@@ -467,6 +553,13 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 128, line 139; l. 2.
+- **line 70**: as «μια αβλεψία».
+- **line 133**: as «σηματοδοτεί την ανατολή του ήλιου του Σαββάτου».
+
 ## Canto 21
 
 References:
@@ -489,6 +582,13 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 5.
+- **l. 46**: as «αλειμμένος με πίσσα», the reading of the English and the Japanese. The commentary still gives both readings.
+- **line 35**: kept: «Λούκκα» was chosen (Purgatorio 24 has it too), and cantos 18 and 33 were changed to it.
 
 ## Canto 22
 
@@ -514,6 +614,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 28; l. 87, l. 136; l. 29, l. 59, l. 145, lines 14, 33, 57, 59, 87, 111, 130.
+
 ## Canto 23
 
 References:
@@ -535,6 +640,11 @@ Targets:
 ### Priority
 
 1. High: l. 42. The mother does not stop even to put on a shift
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 42.
 
 ## Canto 24
 
@@ -560,6 +670,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 149, l. 150; l. 37.
+- **l. 2**: as «απαλύνει τα μαλλιά του».
+
 ## Canto 25
 
 References:
@@ -582,6 +698,14 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 3**: *contrapasso*, the spelling of the base text, in all cantos.
+
+Not applied:
+- **line 1**: the title was left as it is: cantos 1–14 and 26–34 have this form, so the choice belongs to the pass across cantos.
 
 ## Canto 26
 
@@ -606,6 +730,16 @@ Targets:
 
 1. High: `26.md` line 40. Wrong book of the Bible
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 57.
+- **line 40**: as «Δ΄ Βασιλειών 2».
+- **line 88**: as in the English.
+
+Also changed:
+- line 116 quotes the new word of canto 2, l. 35, «αποκοτιά».
+
 ## Canto 27
 
 References:
@@ -627,6 +761,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 1.
 
 ## Canto 28
 
@@ -650,6 +789,12 @@ Targets:
 
 1. Medium: `28.md` line 5. “The last line of the poem”
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 5.
+- **l. 22**: as «μεσαία ή πλαϊνή σανίδα του πυθμένα».
+
 ## Canto 29
 
 References:
@@ -671,6 +816,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 16, l. 17.
 
 ## Canto 30
 
@@ -716,6 +866,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 10.
+- **line 94**: the figure was replaced by «μεγάλη μονάδα μέτρησης υφασμάτων».
+
 ## Canto 32
 
 References:
@@ -737,6 +893,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 47, l. 48; line 61.
 
 ## Canto 33
 
@@ -760,6 +921,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 115**: as «που έχει ήδη κατονομαστεί ανάμεσα σε όσους βρίσκονται…».
+- **line 80**: in l. 87: «να ανεβάσεις τα παιδιά του σε τέτοιο σταυρό».
 
 ## Canto 34
 
@@ -786,16 +953,21 @@ Checked, no issue:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 97.
+
 ## Cross-canto points
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. The first point goes against the format rules of `PLAN.md`; the others are differences between cantos.
 
 - **Dashes in the commentary**: the rule is ` — ` with spaces. In cantos 4–34 many parentheses are written closed up, `—…—` (about 315 closed dashes). If closed dashes are to be allowed for parentheses in Greek, the rule should say so.
-- ***contrapasso***: *contrapasso* in cantos 6–10, 12, 13, 17–24 and 28; *contrappasso* in cantos 3, 5, 25–27 and 29–34.
-- **Ring (*girone*)**: `ζώνη` in cantos 11, 12, 14 and 17, `διάζωμα` in canto 13, `γύρος` in the translation of canto 14, `δακτύλιος` in the commentaries of cantos 15 and 16. Suggested: `κύκλος` for the circle and `ζώνη` for the ring in all cantos, as in canto 11.
-- **Malebolge**: `Μαλεμπόλτζε`, except `Κακών Τάφρων` (21:5) and `Κακόλακκοι` (24:37).
-- **Names**: Lucca is `Λούκκα` in the commentary of canto 21 and `Λούκα` in cantos 18 and 33. Proserpina is `Περσεφόνη` in the commentary of canto 9 and `Προσερπίνα` in that of canto 10.
-- **Full stop after `;»` and `!»` in the translation**: 65 lines keep it after the base text (`?».`), and 20 drop it: 2:126, 13:33, 118, 121, 135, 138, 15:24, 30, 48, 17:3, 23:90, 99, 24:151, 25:3, 18, 30:93, 117, 120, 123, 132. In three more lines a comma or semicolon after the quotation mark is dropped: 17:111, 129 and 25:37.
+- ***contrapasso***: *contrapasso* in cantos 6–10, 12, 13, 17–24 and 28; *contrappasso* in cantos 3, 5, 25–27 and 29–34. Resolved 2026-12-26: *contrapasso* in all cantos.
+- **Ring (*girone*)**: `ζώνη` in cantos 11, 12, 14 and 17, `διάζωμα` in canto 13, `γύρος` in the translation of canto 14, `δακτύλιος` in the commentaries of cantos 15 and 16. Suggested: `κύκλος` for the circle and `ζώνη` for the ring in all cantos, as in canto 11. Resolved 2026-12-26: `ζώνη` for the ring in all cantos.
+- **Malebolge**: `Μαλεμπόλτζε`, except `Κακών Τάφρων` (21:5) and `Κακόλακκοι` (24:37). Resolved 2026-12-26: `Μαλεμπόλτζε` in all cantos.
+- **Names**: Lucca is `Λούκκα` in the commentary of canto 21 and `Λούκα` in cantos 18 and 33. Proserpina is `Περσεφόνη` in the commentary of canto 9 and `Προσερπίνα` in that of canto 10. Resolved 2026-12-26: `Λούκκα` and `Περσεφόνη` in all cantos.
+- **Full stop after `;»` and `!»` in the translation**: 65 lines keep it after the base text (`?».`), and 20 drop it: 2:126, 13:33, 118, 121, 135, 138, 15:24, 30, 48, 17:3, 23:90, 99, 24:151, 25:3, 18, 30:93, 117, 120, 123, 132. In three more lines a comma or semicolon after the quotation mark is dropped: 17:111, 129 and 25:37. On 2026-12-26 the stop was put back in 2:126 and in the five lines of canto 13; the other places are open.
 - **Nested quotations**: 7:121, 15:119, 16:84 and 18:61 have the same mark inside as outside. The other cantos have “…” inside «…».
 - **Apostrophe**: straight `'` in the translation of cantos 23, 24, 26, 29 and 30, mixed in canto 33, and `’` elsewhere. The numeral sign after canto numbers is `’` in the commentaries of cantos 4–14 and `΄` elsewhere.
 - **Titles**: cantos 15–24 have the numbered form (“Inferno XV — …” in English); cantos 1–14 and 25–34 have the other.

@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/inferno/*.txt`) and commentary (`commentary/eo/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing found here has been fixed yet.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/inferno/*.txt`) and commentary (`commentary/eo/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-26: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, [commentary/en/inferno/MEMO.md](../../en/inferno/MEMO.md); “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
@@ -34,6 +34,12 @@ Targets:
 
 1. Medium: ll. 53, 89–90, 96–98, 102, 109–111. The she-wolf changes from *ĝi* to *ŝi* partway through
 
+### Status (2026-12-26)
+
+Applied:
+- **ll. 53, 89–90, 96–98, 102, 109–111**: *ŝi* / *ŝin* in ll. 89–102, l. 100 included.
+- **line 56**: with the same clause as the English.
+
 ## Canto 2
 
 References:
@@ -56,6 +62,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 35, line 53**: as «temerara». The words of this line quoted in the commentary of canto 26 (line 116) were changed to match.
+- **l. 120**: as «kiu baris al vi».
 
 ## Canto 3
 
@@ -80,6 +92,11 @@ Targets:
 
 1. High: ll. 134–135. After the merge the wind, not the light, overwhelms Dante
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 134, l. 135; l. 62.
+
 ## Canto 4
 
 References:
@@ -101,6 +118,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 129**: as «kaj solan, aparte, mi vidis Saladinon».
+- **line 33, line 46, line 74, line 130, line 141, line 143**: in all six places.
 
 ## Canto 5
 
@@ -124,6 +147,11 @@ Targets:
 
 1. Medium: `05.md` line 98. In l. 105 the love is hers, not Paolo's
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 98.
+
 ## Canto 6
 
 References:
@@ -146,6 +174,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 42.
+- **l. 109**: as «ĉi tiuj malbenitaj homoj», with the plural in l. 111.
+
 ## Canto 7
 
 References:
@@ -167,6 +201,11 @@ Targets:
 ### Priority
 
 1. Medium: ll. 91–92. An active verb with a passive agent
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 91, l. 92**: as «kiun tiel krucumas / ĝuste tiuj».
 
 ## Canto 8
 
@@ -191,6 +230,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 129, line 3**: kept: *cirklo* was chosen for the circle in all cantos, and cantos 4, 6, 7, 9, 10, 12, 13, 16 and 28 were changed to it.
+- **l. 127, line 115**: as «la mortan skribon».
+
 ## Canto 9
 
 References:
@@ -213,6 +258,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 67; line 91.
 
 ## Canto 10
 
@@ -238,6 +288,14 @@ Targets:
 
 1. High: l. 82. The *se* of a wish is rendered “if”
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 82**: as «Kaj ke vi iam revenu en la dolĉan mondon,», the turn of l. 94.
+- **l. 63**: as «eble al tiu, kiun via Guido havis en malŝato», also in the quotation in line 53.
+- **l. 32, line 104**: names take *-n* without a hyphen, in all cantos (*Danten* in `PLAN.md`).
+- **line 73**: «Prozerpino», the form of the commentary of Purgatorio 28, in both cantos.
+
 ## Canto 11
 
 References:
@@ -259,6 +317,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 108.
 
 ## Canto 12
 
@@ -282,6 +345,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **line 3**: *cirklo* for the circle and *ringo* for the ring, as in canto 11, in all cantos.
+
 ## Canto 13
 
 References:
@@ -304,6 +372,15 @@ Targets:
 
 1. Medium: l. 17. “The second ring” reads as “the second circle”
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 77.
+- **l. 17, line 3, line 25, line 101**: *cirklo* for the circle and *ringo* for the ring, as in canto 11, in all cantos.
+
+Also changed:
+- line 92 now gives both readings of *molesta* (l. 108), as in the other languages.
+
 ## Canto 14
 
 References:
@@ -325,6 +402,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 75.
+- **l. 5, line 3**: *cirklo* for the circle and *ringo* for the ring, as in canto 11, in all cantos (here l. 5 of the translation).
 
 ## Canto 15
 
@@ -349,6 +432,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 76.
+- **l. 65, line 81**: as «sorparboj».
+
 ## Canto 16
 
 References:
@@ -370,6 +459,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 20.
+- **l. 30**: as «senhaŭtigita».
 
 ## Canto 17
 
@@ -395,6 +490,11 @@ Targets:
 1. Medium: l. 130. The falcon comes down “from” the place it left
 2. Medium: `17.md` line 149. *cocca* is glossed as the string
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 130; line 149; line 123.
+
 ## Canto 18
 
 References:
@@ -418,6 +518,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 66.
+- **l. 55**: names take *-n* without a hyphen, in all cantos (*Danten* in `PLAN.md`).
+
 ## Canto 19
 
 References:
@@ -440,6 +546,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 128.
+
 ## Canto 20
 
 References:
@@ -461,6 +572,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 133**: as «markas la sabatan sunleviĝon».
 
 ## Canto 21
 
@@ -486,6 +602,13 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 32; l. 39, l. 56.
+- **l. 46**: as «kovrita de peĉo», the reading of the English and the Japanese. The commentary still gives both readings.
+- **line 35**: «Luko», the form of the other cantos.
+
 ## Canto 22
 
 References:
@@ -509,6 +632,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 119; l. 55.
+- **l. 87, l. 136, line 3**: *koruptulo* / *ofica korupto* in the commentaries of cantos 21, 22 and 23 and in the translation of canto 21 (l. 41).
 
 ## Canto 23
 
@@ -535,6 +664,12 @@ Targets:
 1. High: l. 42. The mother does not stop even to put on a shift
 2. Medium: l. 66. Frederick seems to wear the cloaks himself
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 42; l. 124.
+- **l. 66**: with «estus» in place of «estis».
+
 ## Canto 24
 
 References:
@@ -557,6 +692,12 @@ Targets:
 ### Priority
 
 1. Medium: l. 46. “Shake off the lazy man”
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 88; line 5.
+- **l. 46**: as «maldiligentecon».
 
 ## Canto 25
 
@@ -582,6 +723,16 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 142.
+- **l. 148, line 38**: names take *-n* without a hyphen, in all cantos (*Danten* in `PLAN.md`) («Sciancaton», «Fuccin»).
+- **line 3, line 12**: *kontrapaso* also in cantos 25–34, except where the commentary of canto 28 (lines 5 and 121) speaks of the Italian word itself; «Pistojo» also in canto 24.
+
+Not applied:
+- **line 1**: the title was left as it is: cantos 1–14 and 26–34 have this form, so the choice belongs to the pass across cantos. The numbers in the body were left for the same reason: cantos 25–34 all have the form «XXIV-a kanto».
+
 ## Canto 26
 
 References:
@@ -603,6 +754,15 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 108, line 83**: «Heraklo» also in canto 25.
+- **line 88**: as in the English.
+
+Also changed:
+- line 116 quotes the new word of canto 2, l. 35, «temerara».
 
 ## Canto 27
 
@@ -627,6 +787,12 @@ Targets:
 
 1. High: l. 57. The *se* of a wish has become a condition
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 57.
+- **l. 42, l. 102, line 107, line 135, line 44**: names take *-n* without a hyphen, in all cantos (*Danten* in `PLAN.md`); «kovanta Ravennan kaj Cervian» in line 44.
+
 ## Canto 28
 
 References:
@@ -648,6 +814,11 @@ Targets:
 ### Priority
 
 1. Medium: `28.md` line 5. “The last line of the poem”
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 5.
 
 ## Canto 29
 
@@ -674,6 +845,13 @@ Targets:
 1. High: ll. 103, 105. The *Se* of a wish has become a condition
 2. High: ll. 116–117. “Had me burned” is turned round
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 103, l. 105; l. 48.
+- **l. 116, l. 117, line 105**: as «li igis, ke min / bruligu iu, kiu…», and in the commentary «igis, ke tiun bruligu influa protektanto».
+- **line 27**: as «Gerin».
+
 ## Canto 30
 
 References:
@@ -695,6 +873,11 @@ Targets:
 ### Priority
 
 1. High: l. 34. The *se* of a wish has become a condition
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 34**: as «ke la alia ne enpiku al vi».
 
 ## Canto 31
 
@@ -719,6 +902,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 66.
+- **line 94**: the figure was replaced by «longa mezurunuo por ŝtofoj».
+
 ## Canto 32
 
 References:
@@ -742,6 +931,11 @@ Targets:
 
 1. Medium: l. 70. “Dark blue” in the translation, “doglike” in the commentary
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 70, line 70; l. 47, l. 48; line 61.
+
 ## Canto 33
 
 References:
@@ -763,6 +957,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **line 115**: as «jam menciita inter tiuj en la bolanta peĉo».
 
 ## Canto 34
 
@@ -790,15 +989,20 @@ Checked, no issue:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 61; l. 6.
+
 ## Cross-canto points
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. The first point goes against the format rules of `PLAN.md`; the others are differences between cantos.
 
 - **Dashes in the commentary**: the rule is ` — ` with spaces. In cantos 4–14 many parentheses are written closed up, `—…—` (about 105 closed dashes).
-- ***contrapasso***: *kontrapaso* wherever the word occurs in cantos 3–24, *contrapasso* in cantos 25–34.
-- **Circle and ring (*cerchio*, *girone*)**: *rondo* and *cirklo* for the circle, *ringo*, *rondo* and *zono* for the ring. In cantos 13 and 14 the translation has `la dua rondo` where the commentary has *cirklo*, *zono* or *ringo*. Suggested: *cirklo* for the circle and *ringo* for the ring in all cantos, as in canto 11.
-- **Grafters (*barattieri*)**: *baratisto* / *baratado* in the commentaries of cantos 21–23, *koruptulo* / *koruptaj* in the translations of cantos 11 and 22.
-- **Names**: `Herkulo` (25) and `Heraklo` (9, 12, 17, 26, 31); `Lucca` (commentary of 21) and `Luko` (8, 18, 33); `Pistoia` (24) and `Pistojo` (25, 32); `Akerono` (commentary of 4) and `Aĥerono` (3, 14); `Persefono` (commentary of 9) and `Proserpino` (commentary of 10); `Faenza` (commentaries of 27 and 32) and `Faenco` (commentary of 33); *Convivio* (1, 2, 21) and *Konvivio* (7, 27); `Virgilon` (23:124) and `Vergilio` elsewhere. In the commentary of canto 33 Francesca appears as `Franciskan`, the form that Saint Francis has in canto 27.
-- **Accusative of names**: with a hyphen (`Mosca-n`, `Capocchio-n`, `Ugolino-n`, `Farinata-n`) and without (`Farinatan`, `Carlinon`, `Alichinon`, `Gerion`). Farinata has both.
+- ***contrapasso***: *kontrapaso* wherever the word occurs in cantos 3–24, *contrapasso* in cantos 25–34. Resolved 2026-12-26: *kontrapaso* in all cantos, except for the Italian word itself in canto 28.
+- **Circle and ring (*cerchio*, *girone*)**: *rondo* and *cirklo* for the circle, *ringo*, *rondo* and *zono* for the ring. In cantos 13 and 14 the translation has `la dua rondo` where the commentary has *cirklo*, *zono* or *ringo*. Suggested: *cirklo* for the circle and *ringo* for the ring in all cantos, as in canto 11. Resolved 2026-12-26: *cirklo* and *ringo* in all cantos.
+- **Grafters (*barattieri*)**: *baratisto* / *baratado* in the commentaries of cantos 21–23, *koruptulo* / *koruptaj* in the translations of cantos 11 and 22. Resolved 2026-12-26: *koruptulo* / *ofica korupto* in all cantos.
+- **Names**: `Herkulo` (25) and `Heraklo` (9, 12, 17, 26, 31); `Lucca` (commentary of 21) and `Luko` (8, 18, 33); `Pistoia` (24) and `Pistojo` (25, 32); `Akerono` (commentary of 4) and `Aĥerono` (3, 14); `Persefono` (commentary of 9) and `Proserpino` (commentary of 10); `Faenza` (commentaries of 27 and 32) and `Faenco` (commentary of 33); *Convivio* (1, 2, 21) and *Konvivio* (7, 27); `Virgilon` (23:124) and `Vergilio` elsewhere. In the commentary of canto 33 Francesca appears as `Franciskan`, the form that Saint Francis has in canto 27. Of these, Hercules (`Heraklo`), Lucca (`Luko`), Pistoia (`Pistojo`), Proserpina (`Prozerpino`) and `Vergilio` were made the same in all cantos on 2026-12-26; the others are open.
+- **Accusative of names**: with a hyphen (`Mosca-n`, `Capocchio-n`, `Ugolino-n`, `Farinata-n`) and without (`Farinatan`, `Carlinon`, `Alichinon`, `Gerion`). Farinata has both. Resolved 2026-12-26: without a hyphen in all cantos.
 - **Nested quotations**: 18:61 has the same mark inside as outside. The other cantos have “…” inside «…».
 - **Titles and canto numbers**: cantos 15–24 have the numbered form (“Inferno XV — …” in English); cantos 1–14 and 25–34 have the other. In the body there are both the type `dudek-kvara kanto` and the type `XXVI-a kanto`.
