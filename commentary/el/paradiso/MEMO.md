@@ -805,7 +805,7 @@ Targets:
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. All are low.
 
-- **Latin and Hebrew in the translation**: see the English memo for the list. Greek keeps 18:91–93 and 25:98 and translates the rest, 23:128 too.
+- **Latin and Hebrew in the translation**: see the English memo for the list. Greek keeps 18:91–93 and 25:98 and translates the rest, 23:128 too. Resolved 2026-12-27: `25:98` translated to `«Ας ελπίζουν σ’ εσένα»` to echo l. 73; `18:91–93` kept in Latin across all four languages.
 - **The Empyrean**: «Εμπύρειο» in the commentaries of cantos 1, 2, 22, 23 and 27–33 and in the *Inferno*, «Εμπύριο» in cantos 3–6, 8, 9, 18 and 21. The gender changes too: masculine («τον Εμπύρ…») in cantos 1 and 3–6, neuter («το Εμπύρ…») in the others. Suggested: «το Εμπύρειο».
 - **Contemplation**: «στοχαστικός» and «ενατένιση» in cantos 10 and 21 (the title of 21 too), «θεωρητικός» and «θεωρία» in cantos 22, 29 and 31–33, for the same “contemplative life” and “contemplation”. Cantos 21 and 22 are about the same souls.
 - **Word for “canto” with a number**: «άσμα Ζ΄» with a small letter in cantos 1–7, «Άσμα Η΄» with a capital from canto 8. Resolved 2026-12-27: unified to Arabic numerals, `άσμα N` in body text and `Άσμα N` in titles/sentence starts across all three canticles.
