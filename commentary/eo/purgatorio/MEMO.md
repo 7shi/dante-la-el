@@ -1,12 +1,14 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/purgatorio/*.txt`) and commentary (`commentary/eo/purgatorio/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 6419d0e, `dante-commentary` 344c1ca). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Okey's translation and Oelsner's notes (Temple Classics). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/purgatorio/*.txt`) and commentary (`commentary/eo/purgatorio/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 6419d0e, `dante-commentary` 344c1ca). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Okey's translation and Oelsner's notes (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, [commentary/en/purgatorio/MEMO.md](../../en/purgatorio/MEMO.md); “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
 This memo has 49 points: 5 medium (likely to mislead, or the translation and the commentary contradict each other), and 44 low (wording, spelling, punctuation, or a choice between possible readings). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type. The cross-canto points at the end are not counted. A few points still open in the old memo are carried over and marked so; its other open points are resolved by the merge or are accepted choices.
 
-Not verified: Esperanto usage was not checked in a dictionary, so the suggestions need a look from the point of view of the language. The translation of all cantos was read twice, line by line, against the base text; the commentary was read twice in full only for cantos 1–6, and once for cantos 7–33. Dante's *Convivio* was not opened (see canto 16).
+The fixes are complete: 46 of the 49 points are settled, and 3 are left as they are on purpose, with the reason in the status of the canto (canto 15, l. 59; canto 22, l. 6; canto 30, l. 115). The points across cantos at the end stay open until the check across all 100 cantos.
+
+Not verified: Esperanto usage was not checked in a dictionary, so the suggestions need a look from the point of view of the language. The translation of all cantos was read twice, line by line, against the base text; the commentary was read twice in full only for cantos 1–6, and once for cantos 7–33. Dante's *Convivio* itself was not opened (see canto 16).
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -32,6 +34,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- **l. 106**: as «ne estu laŭ ĉi tiu vojo».
 
 ## Canto 2
 
@@ -77,6 +84,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 14, 59, 74, 81 and 155, line 104, line 141.
+
 ## Canto 4
 
 References:
@@ -97,6 +109,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 107.
 
 ## Canto 5
 
@@ -121,6 +138,11 @@ Targets:
 
 1. Medium: ll. 4–5. The light seems to come from the left
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 4–5, l. 12, l. 122.
+
 ## Canto 6
 
 References:
@@ -143,6 +165,13 @@ Targets:
 ### Priority
 
 1. Medium: `06.md` line 29. Marzucco's father seems to be the one who forgave
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 46, line 135.
+- **l. 15**: as «kurante en la persekutado». The four translations now have the same wording, which leaves open, as the Italian does, who was chasing whom; the commentary gives both accounts.
+- **line 29**: as «Scornigiani; la patro, laŭ la reganta rakonto, pruvis…», since «kiu» could also be the son.
 
 ## Canto 7
 
@@ -167,6 +196,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 42, line 75, line 127.
+
 ## Canto 8
 
 References:
@@ -189,6 +223,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 94, line 100.
+
 ## Canto 9
 
 References:
@@ -209,6 +248,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 128.
+- **line 18**: as «tie, kie ĉiuj kvin sidas en la valo — li mem, Vergilio, …».
 
 ## Canto 10
 
@@ -231,6 +276,11 @@ Targets:
 
 1. Medium: l. 30. The upright wall is lost
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 30.
+
 ## Canto 11
 
 References:
@@ -251,6 +301,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 94–95.
 
 ## Canto 12
 
@@ -317,6 +372,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 90, lines 101 and 131.
+- **line 38**: no change in Esperanto; “Capo Peloro” in all four languages, which is close to the *Peloro* of the text.
+
 ## Canto 15
 
 References:
@@ -339,6 +400,17 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 23.
+
+Not applied:
+- **l. 59**: the verse. The four translations have the same accepted reading, which the merge chose, and the commentary gives the other one.
+
+Also changed:
+- line 66 no longer says that this reading is the literal one; it says that the other, with *fosse* as an old first person, is the more usual.
+
 ## Canto 16
 
 References:
@@ -360,6 +432,12 @@ Targets:
 ### Priority
 
 1. Medium: `16.md` line 132. *Convivio* does not praise his generosity
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 135, line 44.
+- **line 132**: with the clause that Dante names him there where he distinguishes true nobility from mere renown. The passage (*Convivio* IV.xvi.6) was checked in Toynbee's dictionary (Princeton Dante Project).
 
 ## Canto 17
 
@@ -403,6 +481,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **l. 83**: as «pli ol iu ajn mantova vilaĝo»; “village” in the four translations.
+
 ## Canto 19
 
 References:
@@ -423,6 +506,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 105.
 
 ## Canto 20
 
@@ -445,6 +533,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 100.
+
 ## Canto 21
 
 References:
@@ -465,6 +558,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 63, line 75.
 
 ## Canto 22
 
@@ -488,6 +586,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 85.
+
+Not applied:
+- **l. 6**: whether to keep the Latin words of the text is one decision for the canticle; left for the pass across cantos (see the point on Latin at the end).
+
 ## Canto 23
 
 References:
@@ -508,6 +614,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 74 and line 85.
 
 ## Canto 24
 
@@ -530,6 +641,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 29, l. 141.
 
 ## Canto 25
 
@@ -573,6 +689,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **l. 126**: as «ĝis la vero, kun pluraj poetoj, lin venkis», the reading of the other three languages.
+
 ## Canto 27
 
 References:
@@ -593,6 +714,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 3.
 
 ## Canto 28
 
@@ -615,6 +741,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **ll. 7–8**: as «sen ŝanĝo / en si mem».
+
 ## Canto 29
 
 References:
@@ -635,6 +766,14 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 115–116.
+
+Also changed:
+- l. 117 has «sed eĉ tiu de la Suno», to go with «Ne nur».
 
 ## Canto 30
 
@@ -657,6 +796,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Not applied:
+- **l. 115**: the four translations agree with the commentary, which takes *vita nova* as the youthful life and points to the title of the book.
+
 ## Canto 31
 
 References:
@@ -677,6 +821,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 91, line 42.
 
 ## Canto 32
 
@@ -700,6 +849,12 @@ Targets:
 
 1. Medium: `32.md` line 97. “Eventual” has become “possible”
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 97.
+- **lines 131, 148**: line 131 now speaks of “such feathers” and not of the gift, so that it agrees with line 148, which stays as it was.
+
 ## Canto 33
 
 References:
@@ -721,6 +876,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 170.
+
 ## Cross-canto points
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. All are low.
@@ -729,7 +889,7 @@ Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves th
 - **Quotation marks for sung or quoted words in the translation**: ‘…’ in cantos 1–24, as in the base text (except «Agnus Dei» in 16:19 and «soifas» in 22:6), but «…» in cantos 25–33 (25:121, 128; 27:8, 58; 29:3, 21, 51; 30:11, 19, 21, 46, 83, 84, 96; 31:98; 32:14; 33:1, 10). The base text has ‘…’ to the end and keeps «…» for speech. Suggested: ‘…’ in cantos 25–33 too.
 - **Accusative of *Dante***: `Danten` in cantos 1–13 and in the *Inferno*, `Danton` in cantos 14–29, uninflected `Dante` in cantos 30–33 (for example canto 30, lines 73, 115 and 160; canto 31, lines 91, 119, 129 and 138). `PLAN.md` of `dante-commentary` gives `Danten`.
 - **Eve**: `Eva` in cantos 1, 7, 8, 12, 24, 28 and 29; `Evo` in the commentaries of cantos 11, 30 (line 94) and 33 (line 97). Suggested: `Eva`.
-- **Beatrice**: `Beatrico`, except `Beatrice` twice in the commentary of canto 8 and `Beatrica` in 6:46 (see canto 6).
+- **Beatrice**: `Beatrico`, except `Beatrice` twice in the commentary of canto 8 and `Beatrica` in 6:46 (fixed 2026-12-27, see canto 6).
 - **Earthly Paradise**: `Surtera Paradizo` in cantos 24 and 26–29, `Tera Paradizo` or `tera Paradizo` in cantos 1 and 8 and in *Inferno* 26, `tera paradizo` in cantos 30–33. Suggested: `Surtera Paradizo`, since `tera` can also be “of soil”.
 - **Pride**: `malhumileco` in canto 10, `fiero` in cantos 9, 11 and 20, `fiereco` in cantos 1, 2, 7, 8, 12 and 13, both in canto 17. The *Inferno* has mostly `fiero`. Suggested: `fiero`.
 - **Gluttony**: `glutemo` in cantos 9, 23 and 24 and in *Inferno* 6, `manĝavido` in cantos 22 and 25, `manĝegemo` in cantos 17, 19 and 33. Suggested: `glutemo`.
