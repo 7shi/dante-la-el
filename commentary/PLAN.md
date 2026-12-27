@@ -107,15 +107,15 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Purgatorio 33 | merged | merged | merged |
 | Paradiso 1 | merged | merged | merged |
 | Paradiso 2 | merged | merged | merged |
-| Paradiso 3 | reviewed | reviewed | reviewed |
-| Paradiso 4 | reviewed | reviewed | reviewed |
-| Paradiso 5 | reviewed | reviewed | reviewed |
-| Paradiso 6 | reviewed | reviewed | reviewed |
-| Paradiso 7 | reviewed | reviewed | reviewed |
-| Paradiso 8 | reviewed | reviewed | reviewed |
-| Paradiso 9 | reviewed | reviewed | reviewed |
-| Paradiso 10 | reviewed | reviewed | reviewed |
-| Paradiso 11 | reviewed | reviewed | reviewed |
+| Paradiso 3 | merged | merged | merged |
+| Paradiso 4 | merged | merged | merged |
+| Paradiso 5 | merged | merged | merged |
+| Paradiso 6 | merged | merged | merged |
+| Paradiso 7 | merged | merged | merged |
+| Paradiso 8 | merged | merged | merged |
+| Paradiso 9 | merged | merged | merged |
+| Paradiso 10 | merged | merged | merged |
+| Paradiso 11 | merged | merged | merged |
 | Paradiso 12 | reviewed | reviewed | reviewed |
 | Paradiso 13 | reviewed | reviewed | reviewed |
 | Paradiso 14 | reviewed | reviewed | reviewed |
@@ -139,7 +139,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 32 | reviewed | reviewed | reviewed |
 | Paradiso 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–34 (complete), Purgatorio 1–33 (complete) and Paradiso 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
+  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–34 (complete), Purgatorio 1–33 (complete) and Paradiso 1–11 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
 
 ## Open
 
