@@ -19,7 +19,7 @@ For each canto, `<lang>/<source>/<canticle>/<NN>.txt`: one line of the target la
 - `grc`: Musurus's Greek verse translation of the Inferno ([`texts/grc/`](../texts/grc/))
 - `la-la`, `la-it`: Serravalle's Latin verse translation ([`texts/la/`](../texts/la/), all three canticles) and the Italian of Bartolommeo da Colle's manuscript printed beside it, read as two sources named after the edition and the language
 
-`el/it/`, `eo/it/`, and `en/it/` hold the translations of the Italian in Modern Greek, Esperanto, and English, all three canticles. They were generated together with the commentaries of `commentary/`, whose quotes seeded them, and then checked line by line; the commentaries quote them.
+`el/it/`, `eo/it/`, and `en/it/` hold the translations of the Italian in Modern Greek, Esperanto, and English, all three canticles. They were generated together with the commentaries of `commentary/`, whose quotes seeded them, and then checked line by line; later they were aligned and revised alongside the four-language commentary merge, per-canto review, and cross-canto consistency pass (see [DONE.md](DONE.md#revisions-to-enit-elit-and-eoit)). The commentaries quote them.
 
 `el/grc/inferno/<NN>.txt` holds a literal Modern Greek translation of Musurus's Greek, one line per line of the Greek, which renders the Italian line for line. It is generated with `make generate CANTICLE=inferno SOURCE=grc`. Every target takes `SOURCE=grc` for it, and the checks save their answers in `check/el/grc/`.
 

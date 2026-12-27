@@ -28,12 +28,40 @@ On 2026-12-20 the sections of all 300 commentaries were given the lines they cov
 - 24 commentaries had a second title under the first (17 as `##` in `el/` and `eo/`, 7 as `###` in `el/`), which repeated the title; it was deleted.
 - The sections of `en/purgatorio/14` were numbered (1. to 10.), as in the others.
 
-In the fixes of the Inferno after the review (2026-12-24, see [PLAN.md](PLAN.md#review)) the ranges of some sections were moved by hand to where their discussion begins and ends; one more section starts inside a tercet, at a break of the sentence (`en/inferno/01` at 44).
+In the fixes of the Inferno after the review (see [below](#review-against-the-printed-commentaries)) the ranges of some sections were moved by hand to where their discussion begins and ends; one more section starts inside a tercet, at a break of the sentence (`en/inferno/01` at 44).
 
-In the fixes of the Purgatorio (2026-12-25) the ranges were moved by hand in the same way; three more sections start inside a tercet, at a break of the sentence (`en/`, `el/` and `eo/purgatorio/28` at 134). `en/purgatorio/16` has a new section on ll. 127–132 (the sons of Levi), so that it has eleven.
+In the fixes of the Purgatorio the ranges were moved by hand in the same way; three more sections start inside a tercet, at a break of the sentence (`en/`, `el/` and `eo/purgatorio/28` at 134). `en/purgatorio/16` has a new section on ll. 127–132 (the sons of Levi), so that it has eleven.
 
-In the fixes of the Paradiso (2026-12-25) the ranges were moved by hand in the same way; one more section starts inside a tercet, at a break of the sentence (`el/paradiso/22` at 68). Quotes that stood outside their section were moved into the section of their lines.
+In the fixes of the Paradiso the ranges were moved by hand in the same way; one more section starts inside a tercet, at a break of the sentence (`el/paradiso/22` at 68). Quotes that stood outside their section were moved into the section of their lines.
 
 ## Review against the printed commentaries
 
-On 2026-12-24–25 all 100 cantos of `en/`, `el/`, and `eo/` (both the translations in `verse/<code>/it/` and the commentaries) were checked with LLM agents against the printed commentaries in [`texts/`](../texts/) (Carlyle and Oelsner for the *Inferno*, the Temple Classics for the *Purgatorio* and the *Paradiso*) and the base Italian of dante-corpus, with the findings recorded canto by canto in `<code>/<canticle>/MEMO.md` (see [PLAN.md](PLAN.md#review)). The commentaries of all three canticles were then revised by those findings in each language on its own: omitted lines and allusions were explained, errors of fact and reading were corrected (including the name of the ninth heaven in `el/` and `eo/`), misplaced quotes and section ranges were moved to what each section discusses, and proper names were aligned with the translations. The translations in `verse/` were left unchanged, to be fixed after the commentaries are merged.
+All 100 cantos of `en/`, `el/`, and `eo/` (both the translations in `verse/<code>/it/` and the commentaries) were checked against the printed commentaries in [`texts/`](../texts/) (Carlyle and Oelsner for the *Inferno*, the Temple Classics for the *Purgatorio* and the *Paradiso*) and the base Italian of dante-corpus, with the findings recorded canto by canto in `<code>/<canticle>/MEMO.md`:
+
+- **Memos**: Inferno 1 was reviewed with Claude Opus 5.5 (`6ac989c3`) and Inferno 2–34 with Gemini 4 Neon (`a78d8012`); Claude Opus 5.6 corrected the Inferno memos against the base text (`f5748468`) and wrote the memos for Purgatorio 1–33 (`bb4faef2`) and Paradiso 1–33 (`102e4526`).
+- **Per-language fixes**: Claude Opus 5.6 revised the commentaries of all three canticles in each language on its own (`2b641e87`, `736217f0`, `a8ac0514`): omitted lines and allusions were explained, errors of fact and reading were corrected (including the name of the ninth heaven in `el/` and `eo/`), misplaced quotes and section ranges were moved to what each section discusses, and proper names were aligned with the translations. Gemini 4 Carbon updated `line_ranges.py` and `fix_quote_blocks.py` to skip non-canto files (`6259b4ae`) and added the revision notes to the site and READMEs (`c896b25e`).
+
+## Four-language merge
+
+After the Japanese commentary of [dante-commentary](https://github.com/7shi/dante-commentary) (`astra/`) was reviewed and revised against the same printed commentaries, all 100 cantos were merged across the four languages (`en/`, `el/`, `eo/`, and `dante-commentary/astra/`): the best points of all four were synthesized in `en/` as the master and translated into `el/`, `eo/`, and Japanese with identical section ranges (`<!-- lines ... -->`), quote references (`<!-- quote it ... -->`), and paragraph structure. At the same time, the paired verse translations in `verse/<code>/it/` (see [verse/DONE.md](../verse/DONE.md#revisions-to-enit-elit-and-eoit)) and `dante-commentary/astra/*.txt` were aligned for proper names and fixed wherever they contradicted the commentary or had clear errors:
+
+- **Inferno 1–2**: merged by Gemini 4 Carbon (`cbe65b09`, `d59ff6fe`); proper-name rule and paired verse alignment by Gemini 4 Neon (`6d09daa2`, `28d3210c`).
+- **Inferno 3–34**: merged and aligned by Gemini 4 Neon (`74dbc63c`, `1b80435b`, `6adcb83c`, `b1f5236e`).
+- **Purgatorio 1–33**: merged and aligned by Gemini 4 Neon (`9f737ada`, `61072265`, `32424de9`, `f39f5d3e`, `6419d0e9`).
+- **Paradiso 1–33**: merged and aligned by Gemini 4 Neon (`2d1b2b65`, `77868aac`, `fa53ca4f`, `66ca1a22`).
+
+## Per-canto review of the merged text
+
+After each canticle was merged, Claude Opus 5.6 reviewed all 100 cantos of the merged commentaries and paired verse translations canto by canto across all four languages, replacing each canticle's `MEMO.md` files with the review of the merged text and applying the fixes to both commentaries and translations:
+
+- **Inferno**: review memos (`8e7e49ee`) and fixes (`96fb3fdf`).
+- **Purgatorio**: review memos (`2fe7ee8a`) and fixes (`9ee48fee`).
+- **Paradiso**: review memos (`9e5b1df9`) and fixes (`d7841ee6`).
+
+## Cross-canto consistency pass
+
+Following the `Cross-canto points` recorded by Claude Opus 5.6 in the twelve `MEMO.md` files (9 here and 3 in `dante-commentary`), Gemini 4 Neon carried out a cross-canto pass across all 100 cantos (checking Greek and Esperanto forms against Wiktionary) and recorded the resolution of every item in the memos:
+
+- Titles, Arabic canto/book numerals, punctuation, and capitalization rules (`497f2eaf`).
+- Latin and Hebrew handling in `verse/{en,el,eo}/it/` against the base Italian (`0226acaa`).
+- Greek and Esperanto terminology, proper names, and inflection across all three canticles (`172018ad`).

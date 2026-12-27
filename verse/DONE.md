@@ -2,7 +2,7 @@
 
 The translations of [PLAN.md](PLAN.md) that are done.
 
-These records were written in `commentary/` and keep its paths: `en-grc/`, `en-la-la/`, and `en-la-it/` are now `en/grc/`, `en/la-la/`, and `en/la-it/`, and the scripts are in `scripts/` of this directory (moved 2026-12-10; see [commentary/DONE.md](../commentary/DONE.md#the-split-into-verse)). The translations of the Italian (`el/it/`, `eo/it/`, `en/it/`) were made with the commentaries; see that file.
+These records were written in `commentary/` and keep its paths: `en-grc/`, `en-la-la/`, and `en-la-it/` are now `en/grc/`, `en/la-la/`, and `en/la-it/`, and the scripts are in `scripts/` of this directory (moved 2026-12-10; see [commentary/DONE.md](../commentary/DONE.md#the-split-into-verse)). The translations of the Italian (`el/it/`, `eo/it/`, `en/it/`) were originally made with the commentaries (see that file) and later revised alongside them (see [below](#revisions-to-enit-elit-and-eoit)).
 
 ## en-grc
 
@@ -36,3 +36,12 @@ The Japanese of Musurus's Greek, one line per line of the Greek: the verse of `t
 ## References instead of copies
 
 On 2026-12-10 the copies of these translations in the other directories were replaced by references to their lines: the quote blocks of `commentary/` and `grammar/` (`scripts/quote_refs.py`), and the verse of the cantos of `translations/{en,ja}/grc/` and `translations/{en,ja}/la/` (`translations/scripts/verse_refs.py`). Every file expands back to what it was, except the trial `008` of `translations/{en,ja}/la/`, whose verse is now that of `en/la-la/` and `ja/la-la/`. `scripts/extract_verse.py` and `make extract`, `make check-sync` were removed: there is nothing left to sync.
+
+## Revisions to en/it, el/it, and eo/it
+
+The line-by-line translations of Dante's Italian (`en/it/`, `el/it/`, `eo/it/`), originally generated with `gpt-6-astra` alongside the commentaries, were reviewed against the printed editions in [`texts/`](../texts/) and the base Italian of dante-corpus, and revised together with the commentaries (see [commentary/DONE.md](../commentary/DONE.md) and each canticle's `MEMO.md` under `commentary/`):
+
+- **Initial review memos**: findings on `en/it/`, `el/it/`, and `eo/it/` were recorded alongside the commentaries in `commentary/<code>/<canticle>/MEMO.md` — Inferno 1 by Claude Opus 5.5 (`6ac989c3`), Inferno 2–34 by Gemini 4 Neon (`a78d8012`), and base-text verification plus Purgatorio and Paradiso by Claude Opus 5.6 (`f5748468`, `bb4faef2`, `102e4526`). The `.txt` files were left unchanged during the initial per-language commentary fixes.
+- **Alignment during the four-language merge** (Gemini 4 Neon): as the commentaries were merged across `en/`, `el/`, `eo/`, and `dante-commentary/astra/`, proper names in `en/it/`, `el/it/`, and `eo/it/` were aligned with the commentaries and clear errors or contradictions with the base text were fixed — Inferno 1–2 (`28d3210c`), Inferno 3–34 (`74dbc63c`, `1b80435b`, `6adcb83c`, `b1f5236e`), Purgatorio 1–33 (`9f737ada`, `61072265`, `32424de9`, `f39f5d3e`, `6419d0e9`), and Paradiso 1–33 (`2d1b2b65`, `77868aac`, `fa53ca4f`, `66ca1a22`).
+- **Per-canto review fixes** (Claude Opus 5.6): all 100 cantos of the merged commentaries and paired verse translations were reviewed canto by canto, and the translation fixes were applied across Inferno (`8e7e49ee`, `96fb3fdf`), Purgatorio (`2fe7ee8a`, `9ee48fee`), and Paradiso (`9e5b1df9`, `d7841ee6`).
+- **Cross-canto consistency pass** (Gemini 4 Neon): following the `Cross-canto points` from Claude Opus 5.6's review, punctuation and quotation marks (`497f2eaf`), Latin and Hebrew handling (`0226acaa`), and Greek and Esperanto terminology, proper names, and inflection (`172018ad`) were unified across all 100 cantos.
