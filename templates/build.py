@@ -147,6 +147,7 @@ UI = {
         "language": "Language",
         "lang_names": {"en": "English", "ja": "Japanese"},
         "footer": "Transcriptions of public-domain books, checked against the page images.",
+        "commentary_footer": 'LLM-generated commentaries and translations (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>); Italian text from <a href="https://github.com/7shi/dante-corpus">dante-corpus</a>.',
         "github": "Source on GitHub",
         # The tabs of a text page: "" by the language of the book.
         "variants": {
