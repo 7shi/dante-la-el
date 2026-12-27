@@ -1111,39 +1111,44 @@ def render_grammar(tf: TextFile, variant: str) -> str:
         """A quote of lines with their translation (Musurus's Greek,
         Serravalle's Latin and the Italian with it), as a table of the lines
         and their translations, as on the pages of the translations.  A
-        quote with the Modern Greek (el-grc) is a table of the Greek and the
-        Modern Greek, with a table of the translations of the Greek below it
-        (.verse-gloss, verse/LANG/grc/): the English, and on the Japanese
-        pages the English and the Japanese."""
+        quote with the Modern Greek (el-grc) is a table of the Greek and its
+        English (verse/en/grc/), with a table of the Modern Greek below it
+        (.verse-modern), so that the two stand one under the other, as the
+        Italian and the Latin do; beside the Modern Greek is the Japanese of
+        the Greek (verse/ja/grc/) on the Japanese pages, and nothing on the
+        English ones."""
         source, spec, verse = m.groups()
         if not verse:
             return m.group(0)
         canticle, canto = canto_of(src, source)
-        lines, texts = originals(source, canticle, canto), translations(verse, canticle, canto)
+        lines = originals(source, canticle, canto)
         lang = {"la-it": "it", "la-la": "la"}.get(source, source)
         vlang, vsource = verse.split("/", 1)
         numbers = parse_spec(spec)
-        rows = "".join(
-            f'<tr><td class="pair-num">{n}</td>'
-            f'<td class="pair-original" lang="{lang}">{inline(lines[n], src, out)}</td>'
-            f'<td class="pair-translation" lang="{vlang}">{inline(texts[n - 1], src, out)}</td></tr>'
-            for n in numbers
-        )
-        html = f'<table class="verse-pair">{rows}</table>'
-        if vlang == "el":
-            glangs = ["en", "ja"] if variant.startswith("ja-") else ["en"]
-            glosses = {g: translations(f"{g}/{vsource}", canticle, canto) for g in glangs}
-            classes = ["pair-original", "pair-translation"] if len(glangs) > 1 else ["pair-gloss"]
+
+        def table(
+            left: list[str], llang: str, right: list[str] | None, rlang: str, cls: str = ""
+        ) -> str:
             rows = "".join(
                 f'<tr><td class="pair-num">{n}</td>'
-                + "".join(
-                    f'<td class="{c}" lang="{g}">{inline(glosses[g][n - 1], src, out)}</td>'
-                    for c, g in zip(classes, glangs)
-                )
-                + "</tr>"
-                for n in numbers
+                f'<td class="pair-original" lang="{llang}">{inline(a, src, out)}</td>'
+                + (f'<td class="pair-translation" lang="{rlang}">{inline(b, src, out)}</td></tr>'
+                   if right else '<td class="pair-translation"></td></tr>')
+                for n, a, b in zip(numbers, left, right or left)
             )
-            html += f'\n<table class="verse-pair verse-gloss">{rows}</table>'
+            return f'<table class="verse-pair{cls}">{rows}</table>'
+
+        def translated(code: str) -> list[str]:
+            texts = translations(f"{code}/{vsource}", canticle, canto)
+            return [texts[n - 1] for n in numbers]
+
+        original = [lines[n] for n in numbers]
+        if vlang == "el":
+            ja = translated("ja") if variant.startswith("ja-") else None
+            html = (table(original, lang, translated("en"), "en") + "\n"
+                    + table(translated("el"), "el", ja, "ja", " verse-modern"))
+        else:
+            html = table(original, lang, translated(vlang), vlang)
         key = f"VERSE{len(stash)}X"
         stash[key] = html
         return key
