@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Purgatorio 1 — Komentarioj en Esperanto — Dante in English, Greek and Latin</title>
+<link rel="alternate" hreflang="en" href="../../../commentary/en/purgatorio/01.html">
+<link rel="alternate" hreflang="el" href="../../../commentary/el/purgatorio/01.html">
+<link rel="alternate" hreflang="eo" href="../../../commentary/eo/purgatorio/01.html">
+<link rel="alternate" hreflang="ja" href="https://7shi.github.io/dante-commentary/purgatorio/01.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600&display=swap">
@@ -26,15 +30,8 @@
     <section class="sidebar-book">
         <h2><a href="../../../texts/la/index.html">Serravalle&#39;s Translation and Commentary (1891)</a></h2>
     </section>
-    <p class="sidebar-group">Appendix (commentaries)</p>
-    <section class="sidebar-book">
-        <h2><a href="../../../commentary/en/index.html">English</a></h2>
-    </section>
-    <section class="sidebar-book">
-        <h2><a href="../../../commentary/el/index.html">Modern Greek</a></h2>
-    </section>
     <section class="sidebar-book current">
-        <h2><a href="../../../commentary/eo/index.html">Esperanto</a></h2>
+        <h2><a href="../../../commentary/eo/index.html">Appendix (commentaries)</a></h2>
         <ul class="sidebar-volumes">
             <li>
                 <h3 lang="eo">Infero</h3>
@@ -170,7 +167,8 @@
     <p class="eyebrow"><a href="../../../commentary/eo/index.html">Komentarioj en Esperanto</a></p>
     <h1>Purgatorio · Kanto 1</h1>
     <p class="canto-subtitle"><em>Purgatorio</em>, Kanto 1 — De la kruela maro al la bordo de libereco</p>
-    <p class="draft-note">Komentario kaj laŭversa traduko generitaj de LLM el la itala teksto de dante-corpus, kun la komentario poste kontrolita kaj reviziita laŭ presitaj komentarioj (registritaj en <a href="https://github.com/7shi/dante-la-el/blob/main/commentary/DONE.md">DONE.md</a>); ili ne havas presitan fonton kaj ne estis reviziitaj de tradukistoj aŭ fakuloj.</p>
+<nav class="variant-tabs" aria-label="Lingvo">
+<a href="../../../commentary/en/purgatorio/01.html" hreflang="en" lang="en">English</a><a href="../../../commentary/el/purgatorio/01.html" hreflang="el" lang="el">Νέα ελληνικά</a><span aria-current="page">Esperanto</span><a href="https://7shi.github.io/dante-commentary/purgatorio/01.html" hreflang="ja" lang="ja">日本語</a></nav>    <p class="draft-note">Komentario kaj laŭversa traduko generitaj de LLM el la itala teksto de dante-corpus, kun la komentario poste kontrolita kaj reviziita laŭ presitaj komentarioj (registritaj en <a href="https://github.com/7shi/dante-la-el/blob/main/commentary/DONE.md">DONE.md</a>); ili ne havas presitan fonton kaj ne estis reviziitaj de tradukistoj aŭ fakuloj.</p>
 </header>
 <article class="transcription commentary-page">
     <div class="canto-intro"><p>Kanto 1 de <em>Purgatorio</em> de Dante malfermiĝas en la paska tagiĝo de 1300, post kiam Dante kaj Vergilio eskapis el Infero. Ili staras sur la bordo de montinsulo en la suda hemisfero, rekte kontraŭflanke de Jerusalemo, sub ĉielo denove klara post la subtera mallumo.</p>
@@ -1045,6 +1043,18 @@
 </article>
 <nav class="pager">
 <a class="prev" href="../../../commentary/eo/inferno/34.html">&larr; Infero 34</a><a class="next" href="../../../commentary/eo/purgatorio/02.html">Purgatorio 2 &rarr;</a></nav>
+<script>
+// Carry the line of the URL (#v5, or #s4 of a section, by its first line)
+// over to the other languages; dante-commentary (Japanese) names it #L5.
+function carryLine() {
+    var m = /^#[vs](\d+)$/.exec(location.hash);
+    document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+        a.hash = m ? (a.hreflang === "ja" ? "L" : "v") + m[1] : "";
+    });
+}
+carryLine();
+addEventListener("hashchange", carryLine);
+</script>
             <footer class="page-footer" lang="en">
                 <p>LLM-generated commentaries and translations (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>); Italian text from <a href="https://github.com/7shi/dante-corpus">dante-corpus</a>. <a href="https://github.com/7shi/dante-la-el">Source on GitHub</a>.</p>
             </footer>

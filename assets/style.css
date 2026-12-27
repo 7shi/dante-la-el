@@ -347,6 +347,8 @@ a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
 .variant-tabs a { color: var(--link-soft); }
 .variant-tabs a:hover { color: var(--accent); }
 .variant-tabs span { color: var(--ink); font-weight: 600; background: var(--paper); border-color: var(--rule); }
+/* a tab to another site (the Japanese of dante-commentary); \FE0E: not as an emoji */
+.variant-tabs a[href^="https:"]::after { content: " \2197\FE0E"; font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; font-size: 0.8em; }
 .draft-note { margin: 0.75rem 0 0; font-family: var(--font-ui); font-size: 0.875rem; color: var(--ink-soft); }
 
 /* The Japanese pages; on those of the English books, the Japanese of the
@@ -368,10 +370,9 @@ html[lang="ja"] .sidebar-title a { font-style: normal; }
 .verse-pair td { padding: 0 0.75rem 0 0; border: none; line-height: 1.6; }
 .verse-pair td.pair-num { width: 2.5rem; padding-right: 0.5rem; text-align: right; }
 .verse-pair td.pair-original, .verse-pair td.pair-translation { width: 50%; }
-/* Under a table of the Greek and the Modern Greek (el-grc), the table of the
-   translations of the Greek. */
-.transcription table.verse-pair + table.verse-gloss { margin-top: -0.75rem; }
-.verse-gloss td.pair-gloss { width: 100%; }
+/* Under a table of the Greek and its English (el-grc), the table of the
+   Modern Greek, in the same columns. */
+.transcription table.verse-pair + table.verse-modern { margin-top: -0.75rem; }
 .verse-pair tr.tercet:not(:first-child) td { padding-top: 0.8rem; }
 .commentary-list { padding-left: 0; list-style: none; }
 .commentary-list li { margin: 0 0 0.3rem; }

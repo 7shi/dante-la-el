@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Καθαρτήριο 6 — Σχόλια στα νέα ελληνικά — Dante in English, Greek and Latin</title>
+<link rel="alternate" hreflang="en" href="../../../commentary/en/purgatorio/06.html">
+<link rel="alternate" hreflang="el" href="../../../commentary/el/purgatorio/06.html">
+<link rel="alternate" hreflang="eo" href="../../../commentary/eo/purgatorio/06.html">
+<link rel="alternate" hreflang="ja" href="https://7shi.github.io/dante-commentary/purgatorio/06.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600&display=swap">
@@ -26,12 +30,8 @@
     <section class="sidebar-book">
         <h2><a href="../../../texts/la/index.html">Serravalle&#39;s Translation and Commentary (1891)</a></h2>
     </section>
-    <p class="sidebar-group">Appendix (commentaries)</p>
-    <section class="sidebar-book">
-        <h2><a href="../../../commentary/en/index.html">English</a></h2>
-    </section>
     <section class="sidebar-book current">
-        <h2><a href="../../../commentary/el/index.html">Modern Greek</a></h2>
+        <h2><a href="../../../commentary/el/index.html">Appendix (commentaries)</a></h2>
         <ul class="sidebar-volumes">
             <li>
                 <h3 lang="el">Κόλαση</h3>
@@ -162,15 +162,13 @@
             </li>
         </ul>
     </section>
-    <section class="sidebar-book">
-        <h2><a href="../../../commentary/eo/index.html">Esperanto</a></h2>
-    </section>
 </nav>        <main class="content">
 <header class="page-header">
     <p class="eyebrow"><a href="../../../commentary/el/index.html">Σχόλια στα νέα ελληνικά</a></p>
     <h1>Καθαρτήριο · Άσμα 6</h1>
     <p class="canto-subtitle"><em>Καθαρτήριο</em>, Άσμα 6 — Από την αλληλεγγύη της προσευχής στη διχασμένη Ιταλία</p>
-    <p class="draft-note">Σχόλια και μετάφραση στίχο προς στίχο από LLM, με βάση το ιταλικό κείμενο του dante-corpus, με τα σχόλια κατόπιν ελεγμένα και αναθεωρημένα με βάση έντυπα υπομνήματα (καταγράφονται στο <a href="https://github.com/7shi/dante-la-el/blob/main/commentary/DONE.md">DONE.md</a>)· δεν έχουν έντυπη πηγή και δεν έχουν ελεγχθεί από μεταφραστές ή φιλολόγους.</p>
+<nav class="variant-tabs" aria-label="Γλώσσα">
+<a href="../../../commentary/en/purgatorio/06.html" hreflang="en" lang="en">English</a><span aria-current="page">Νέα ελληνικά</span><a href="../../../commentary/eo/purgatorio/06.html" hreflang="eo" lang="eo">Esperanto</a><a href="https://7shi.github.io/dante-commentary/purgatorio/06.html" hreflang="ja" lang="ja">日本語</a></nav>    <p class="draft-note">Σχόλια και μετάφραση στίχο προς στίχο από LLM, με βάση το ιταλικό κείμενο του dante-corpus, με τα σχόλια κατόπιν ελεγμένα και αναθεωρημένα με βάση έντυπα υπομνήματα (καταγράφονται στο <a href="https://github.com/7shi/dante-la-el/blob/main/commentary/DONE.md">DONE.md</a>)· δεν έχουν έντυπη πηγή και δεν έχουν ελεγχθεί από μεταφραστές ή φιλολόγους.</p>
 </header>
 <article class="transcription commentary-page">
     <div class="canto-intro"><p>Το έκτο άσμα αρχίζει με ψυχές που συνωστίζονται γύρω από τον Δάντη ζητώντας προσευχές και καταλήγει σε μια δριμύτατη καταγγελία της ιταλικής και φλωρεντινής πολιτικής. Ανάμεσα σε αυτούς τους φαινομενικά διαφορετικούς κόσμους στέκεται μια μοναδική, αξέχαστη χειρονομία: δύο συμπατριώτες — ο Βιργίλιος και ο Σορντέλλο — που αγκαλιάζονται στο απλό άκουσμα του ονόματος της γενέτειράς τους.</p>
@@ -1130,6 +1128,18 @@
 </article>
 <nav class="pager">
 <a class="prev" href="../../../commentary/el/purgatorio/05.html">&larr; Καθαρτήριο 5</a><a class="next" href="../../../commentary/el/purgatorio/07.html">Καθαρτήριο 7 &rarr;</a></nav>
+<script>
+// Carry the line of the URL (#v5, or #s4 of a section, by its first line)
+// over to the other languages; dante-commentary (Japanese) names it #L5.
+function carryLine() {
+    var m = /^#[vs](\d+)$/.exec(location.hash);
+    document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+        a.hash = m ? (a.hreflang === "ja" ? "L" : "v") + m[1] : "";
+    });
+}
+carryLine();
+addEventListener("hashchange", carryLine);
+</script>
             <footer class="page-footer" lang="en">
                 <p>LLM-generated commentaries and translations (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>); Italian text from <a href="https://github.com/7shi/dante-corpus">dante-corpus</a>. <a href="https://github.com/7shi/dante-la-el">Source on GitHub</a>.</p>
             </footer>
