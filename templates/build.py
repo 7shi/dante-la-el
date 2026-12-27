@@ -1446,10 +1446,13 @@ COMMENTARIES = {
 }
 
 # The pages of a commentary (its contents page and the cantos) are worded in
-# its own language, with no translation; only its name and title on the
-# landing page and in the sidebar are in the language of the site (UI).
+# its own language, with no translation; only its title on the landing page
+# and the name of the appendix in the sidebar are in the language of the site
+# (UI).  "name" is that of the language on its tab.
 COMMENTARY_UI = {
     "en": {
+        "name": "English",
+        "language": "Language",
         "appendix": "Appendix (commentaries)",
         "title": "Commentary in English",
         "intro": (
@@ -1476,6 +1479,8 @@ COMMENTARY_UI = {
         "line": "line {n}",
     },
     "el": {
+        "name": "Νέα ελληνικά",
+        "language": "Γλώσσα",
         "appendix": "Παράρτημα (σχόλια)",
         "title": "Σχόλια στα νέα ελληνικά",
         "intro": (
@@ -1503,6 +1508,8 @@ COMMENTARY_UI = {
         "line": "στίχος {n}",
     },
     "eo": {
+        "name": "Esperanto",
+        "language": "Lingvo",
         "appendix": "Apendico (komentarioj)",
         "title": "Komentarioj en Esperanto",
         "intro": (
@@ -1856,7 +1863,11 @@ def main(parts: set[str] | None = None) -> None:
                         current_file=tf.stem,
                     )
     # The pages of the appendix: the sidebar and the footer in English, the
-    # rest in the language of the commentary (page_lang).
+    # rest in the language of the commentary (page_lang); `alternates` are the
+    # same page in every language, its tabs.
+    def languages(page) -> list[dict]:
+        return [{"lang": c.key, "name": c.ui["name"], "href": page(c)} for c in commentaries]
+
     for c in commentaries:
         if wanted("home") or wanted("commentary"):
             write(
@@ -1864,8 +1875,8 @@ def main(parts: set[str] | None = None) -> None:
                 "commentary_index.html",
                 lang="en",
                 page_lang=c.key,
+                alternates=languages(lambda o: o.index),
                 commentary=c,
-                current_commentary=c.key,
             )
         if not wanted("commentary"):
             continue
@@ -1876,6 +1887,7 @@ def main(parts: set[str] | None = None) -> None:
                 "commentary.html",
                 lang="en",
                 page_lang=c.key,
+                alternates=languages(lambda o: o.out(canticle, canto)),
                 commentary=c,
                 canticle=canticle,
                 canto=canto,
@@ -1883,7 +1895,6 @@ def main(parts: set[str] | None = None) -> None:
                 page=render_commentary(c, canticle, canto),
                 prev=pages[i - 1] if i > 0 else None,
                 next=pages[i + 1] if i + 1 < len(pages) else None,
-                current_commentary=c.key,
                 current_canticle=canticle,
                 current_canto=canto,
             )

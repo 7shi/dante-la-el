@@ -1,12 +1,14 @@
 {% extends "base.html" %}
 {% set cui = commentary.ui %}
 {% block title %}{{ cui.canticles[canticle] }} {{ canto }} — {{ cui.title }} — {{ site_title }}{% endblock %}
+{% block meta %}{% include "_alternates.html" %}{% endblock %}
 {% block footer_note %}{{ ui.commentary_footer|safe }}{% endblock %}
 {% block content %}
 <header class="page-header">
     <p class="eyebrow"><a href="{{ base }}{{ commentary.index }}">{{ cui.title }}</a></p>
     <h1>{{ cui.canticles[canticle] }} · {{ cui.canto.format(n=canto) }}</h1>
     <p class="canto-subtitle">{{ title|safe }}</p>
+    {% include "_commentary_tabs.html" %}
     <p class="draft-note">{{ cui.note.format(url=repo_url)|safe }}</p>
 </header>
 <article class="transcription commentary-page">
@@ -52,4 +54,19 @@
     {% if prev %}<a class="prev" href="{{ base }}{{ commentary.out(prev[0], prev[1]) }}">&larr; {{ cui.canticles[prev[0]] }} {{ prev[1] }}</a>{% else %}<span></span>{% endif %}
     {% if next %}<a class="next" href="{{ base }}{{ commentary.out(next[0], next[1]) }}">{{ cui.canticles[next[0]] }} {{ next[1] }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
+<script>
+// Carry the line in view over to the other languages: they share the anchors
+// of the lines (#v5).
+document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+    a.addEventListener("click", function () {
+        var lines = document.querySelectorAll(".bilingual .line"), id = "";
+        for (var i = 0; i < lines.length; i++) {
+            // a line gone to by its anchor stands at 1.5rem (scroll-padding-top)
+            if (lines[i].getBoundingClientRect().top > 30) break;
+            id = lines[i].id;
+        }
+        a.hash = id;
+    });
+});
+</script>
 {% endblock %}

@@ -1,11 +1,13 @@
 {% extends "base.html" %}
 {% set cui = commentary.ui %}
 {% block title %}{{ cui.title }} — {{ site_title }}{% endblock %}
+{% block meta %}{% include "_alternates.html" %}{% endblock %}
 {% block footer_note %}{{ ui.commentary_footer|safe }}{% endblock %}
 {% block content %}
 <header class="page-header">
     <p class="eyebrow">{{ cui.appendix }}</p>
     <h1>{{ cui.title }}</h1>
+    {% include "_commentary_tabs.html" %}
 </header>
 <section class="prose">
     <p>{{ cui.intro }}</p>

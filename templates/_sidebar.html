@@ -60,11 +60,12 @@
         {% endif %}
     </section>
     {% endfor %}
-    <p class="sidebar-group">{{ ui.commentaries }}</p>
-    {% for c in commentaries %}
-    {% set current = current_commentary is defined and current_commentary == c.key %}
+    {# The appendix, one entry after the books: its languages are tabs on its
+       pages, and its links stay in the language of the page. #}
+    {% set current = commentary is defined %}
+    {% set c = commentary if current else commentaries[0] %}
     <section class="sidebar-book{% if current %} current{% endif %}">
-        <h2><a href="{{ base }}{{ c.index }}"{% if current and current_canto is not defined %} class="active" aria-current="page"{% endif %}>{{ c.names[lang] }}</a></h2>
+        <h2><a href="{{ base }}{{ c.index }}"{% if current and current_canto is not defined %} class="active" aria-current="page"{% endif %}>{{ ui.commentaries }}</a></h2>
         {% if current %}
         <ul class="sidebar-volumes">
             {% for canticle in canticles %}
@@ -85,5 +86,4 @@
         </ul>
         {% endif %}
     </section>
-    {% endfor %}
 </nav>
