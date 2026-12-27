@@ -96,15 +96,15 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
   | Purgatorio 22 | merged | merged | merged |
   | Purgatorio 23 | merged | merged | merged |
   | Purgatorio 24 | merged | merged | merged |
-  | Purgatorio 25 | reviewed | reviewed | reviewed |
-  | Purgatorio 26 | reviewed | reviewed | reviewed |
-  | Purgatorio 27 | reviewed | reviewed | reviewed |
-  | Purgatorio 28 | reviewed | reviewed | reviewed |
-  | Purgatorio 29 | reviewed | reviewed | reviewed |
-  | Purgatorio 30 | reviewed | reviewed | reviewed |
-  | Purgatorio 31 | reviewed | reviewed | reviewed |
-  | Purgatorio 32 | reviewed | reviewed | reviewed |
-  | Purgatorio 33 | reviewed | reviewed | reviewed |
+  | Purgatorio 25 | merged | merged | merged |
+  | Purgatorio 26 | merged | merged | merged |
+  | Purgatorio 27 | merged | merged | merged |
+  | Purgatorio 28 | merged | merged | merged |
+  | Purgatorio 29 | merged | merged | merged |
+  | Purgatorio 30 | merged | merged | merged |
+  | Purgatorio 31 | merged | merged | merged |
+  | Purgatorio 32 | merged | merged | merged |
+  | Purgatorio 33 | merged | merged | merged |
 | Paradiso 1 | merged | merged | merged |
 | Paradiso 2 | merged | merged | merged |
 | Paradiso 3 | reviewed | reviewed | reviewed |
@@ -139,7 +139,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 32 | reviewed | reviewed | reviewed |
 | Paradiso 33 | reviewed | reviewed | reviewed |
 
-  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–34 (complete), Purgatorio 1–24 and Paradiso 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
+  All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. Inferno 1–34 (complete), Purgatorio 1–33 (complete) and Paradiso 1–2 have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
 
 ## Open
 
