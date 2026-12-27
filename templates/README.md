@@ -16,10 +16,10 @@ are worded in the language of their commentary.
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
-[_commentary_tabs.html](_commentary_tabs.html) | the tabs of the appendix (English, Modern Greek, Esperanto), which link each of its pages to the same page in the other languages
+[_commentary_tabs.html](_commentary_tabs.html) | the tabs of the appendix (English, Modern Greek, Esperanto, Japanese), which link each of its pages to the same page in the other languages, the Japanese being on the site of dante-commentary (marked ↗)
 [_lang_tabs.html](_lang_tabs.html), [_alternates.html](_alternates.html) | the tabs (English, Japanese) and the `hreflang` alternates of the landing page, the Temple Classics and the volumes, which link each page to the other language
 [_sidebar.html](_sidebar.html) | sidebar, in the language of the page, linking to the pages in it: the four books and then the appendix (the commentaries) as one entry, always shown; under the appendix, on its pages, the cantos of each canticle as tiles, in the language of the page; under the current book its files, grouped by the parts of its README (the volumes first for the Temple Classics): the cantos as tiles of their numbers in Arabic numerals (the title of each in the tooltip), the other files by name, and the printed pages of the current file under its name, or under the tiles for a canto
-[index.html](index.html) | landing page (`index.html`, `index-ja.html`): a subtitle naming the appendix, the three opening paragraphs of the root [README.md](../README.md), the books, the commentaries of the appendix (with a link to dante-commentary, the Japanese commentary in the same format), and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions and translations
+[index.html](index.html) | landing page (`index.html`, `index-ja.html`): a subtitle naming the appendix, the three opening paragraphs of the root [README.md](../README.md), the books, the commentaries of the appendix (the last in the list being dante-commentary, the Japanese commentary in the same format, an external site), and the license (CC0 1.0, as in [../LICENSE](../LICENSE)), which places no restriction on the transcriptions and translations
 [book.html](book.html) | the Temple Classics (`texts/temple/index.html`, `index-ja.html`): their part of the Source section of the root README without its list, and their three volumes
 [volume.html](volume.html) | a book, or a volume of the Temple Classics (`texts/en/index.html`, `texts/temple/inferno/index.html`): the first paragraph of its README (the book), its source (its part of the Source section of the root README; for a volume of the Temple Classics, its item of their list), the other sections of the README but the notes on the files, and its contents, which link to the transcriptions (a line above them says that each file has translations, linked from its tabs)
 [text.html](text.html) | a section file (`texts/en/007-canto-01.html`), or a translation of it (`texts/grc/004-canto-01-en.html`, `texts/grc/004-canto-01-ja.html`, `texts/en/007-canto-01-ja.html`), or the grammar commentary of a canto (`texts/grc/004-canto-01-en-grammar.html`), with the pager to the previous and next files of its volume in the same variant
@@ -195,7 +195,11 @@ file|description
   source, are an appendix after the books (`COMMENTARIES` in build.py),
   one entry at the end of the books in the sidebar.  Its languages are
   tabs on its pages, each named in itself, which link the same canto and
-  carry the line in view over as the anchor (`#v5`); the sidebar links to
+  carry the line of the URL over as the anchor (`#v5`).  The last tab,
+  Japanese, goes to the same canto of dante-commentary
+  (`COMMENTARY_JA_URL`; its lines are `#L5`), whose tabs link back to
+  these pages, so the paths and the anchors here (also `#inferno` on the
+  contents pages) are to be kept.  The sidebar links to
   the cantos in the language of the page.  The pages are set
   with the design of dante-commentary: each canto is a page
   (`commentary/LANG/CANTICLE/NN.html`) that sets the whole canto, line by

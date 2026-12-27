@@ -55,18 +55,15 @@
     {% if next %}<a class="next" href="{{ base }}{{ commentary.out(next[0], next[1]) }}">{{ cui.canticles[next[0]] }} {{ next[1] }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
 <script>
-// Carry the line in view over to the other languages: they share the anchors
-// of the lines (#v5).
-document.querySelectorAll(".variant-tabs a").forEach(function (a) {
-    a.addEventListener("click", function () {
-        var lines = document.querySelectorAll(".bilingual .line"), id = "";
-        for (var i = 0; i < lines.length; i++) {
-            // a line gone to by its anchor stands at 1.5rem (scroll-padding-top)
-            if (lines[i].getBoundingClientRect().top > 30) break;
-            id = lines[i].id;
-        }
-        a.hash = id;
+// Carry the line of the URL (#v5, or #s4 of a section, by its first line)
+// over to the other languages; dante-commentary (Japanese) names it #L5.
+function carryLine() {
+    var m = /^#[vs](\d+)$/.exec(location.hash);
+    document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+        a.hash = m ? (a.hreflang === "ja" ? "L" : "v") + m[1] : "";
     });
-});
+}
+carryLine();
+addEventListener("hashchange", carryLine);
 </script>
 {% endblock %}
