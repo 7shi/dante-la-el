@@ -140,6 +140,7 @@ The model-made translations (`verse/<code>/it/`) and commentaries are checked ca
 | Paradiso 33 | merged | merged | merged |
 
   All 34 cantos of Inferno, all 33 cantos of Purgatorio and all 33 cantos of Paradiso have been reviewed, and the commentaries of all three canticles have been fixed. All 100 cantos — Inferno 1–34, Purgatorio 1–33 and Paradiso 1–33 — have been merged across `en/`, `el/`, `eo/` and `dante-commentary/astra/`, with their paired verse translations aligned.
+- **Cross-canto pass**: after the per-canto reviews of all three canticles were applied (`d7841ee6` / `1867b1c`), a cross-canto consistency pass across all 100 cantos began on 2026-12-27 (unifying titles, Arabic canto/book numerals, punctuation, Latin rendering, terminology, and Japanese speaker register; see each canticle's `MEMO.md` and `dante-commentary/PLAN.md`).
 
 ## Open
 

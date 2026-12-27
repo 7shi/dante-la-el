@@ -906,10 +906,10 @@ Checked, no issue:
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. The first point goes against the format rules of `PLAN.md`; the others are differences between cantos.
 
-- **Quotation marks in the commentary**: the rule is curly quotes (`“...”`). Cantos 1–3 follow it; cantos 4–34 have straight `"..."` and `'`.
-- **Order of quotation mark and full stop or comma in the translation**: outside the quotation mark (`”.`, `”,`) in cantos 2, 3, 7, 8, 11, 13, 18, 21 and 27; inside (`.”`, `,”`) in cantos 1, 4–6, 9, 10, 12, 14–16, 19, 20, 23, 24, 26 and 32–34; both within one canto in cantos 17, 22, 25 and 28–31.
-- **Nested quotations**: 7:121 and 10:68 have the same mark inside as outside. The other cantos have ‘…’ inside “…”.
-- **Titles**: cantos 15–24 have the form “Inferno XV — …”; cantos 1–14 and 25–34 have “… in Dante's *Inferno*, Canto XXV”.
-- **Canto numbers in the body**: cantos 25 and 26 have Arabic numerals (“Canto 24”), the others Roman ones. Resolved 2026-12-26: Roman numerals in all cantos.
-- **British and American spelling**: British in canto 16 (*honour*, *valour*, *favour*, *centre*), in the translation of canto 21 (*marvellously*, l. 6; *favourable*, l. 82) and in the commentary of canto 22 (*travelling*); American elsewhere. Resolved 2026-12-26: American spelling in all cantos.
-- **Dates before Christ**: BC in the commentary of canto 4, BCE in those of cantos 1 and 28.
+- **Quotation marks in the commentary**: the rule is curly quotes (`“...”`). Cantos 1–3 follow it; cantos 4–34 have straight `"..."` and `'`. Resolved 2026-12-27: curly quotation marks (`“...”`, nested `‘...’`) and curly apostrophes (`’`) in all cantos (both commentary and translation).
+- **Order of quotation mark and full stop or comma in the translation**: outside the quotation mark (`”.`, `”,`) in cantos 2, 3, 7, 8, 11, 13, 18, 21 and 27; inside (`.”`, `,”`) in cantos 1, 4–6, 9, 10, 12, 14–16, 19, 20, 23, 24, 26 and 32–34; both within one canto in cantos 17, 22, 25 and 28–31. Resolved 2026-12-27: US order (`.` and `,` inside closing `”` and `’`; redundant `.` after `?”`/`!”` dropped) across all three canticles.
+- **Nested quotations**: 7:121 and 10:68 have the same mark inside as outside. The other cantos have ‘…’ inside “…”. Resolved 2026-12-27: `‘…’` inside `“…”` in all cantos.
+- **Titles**: cantos 15–24 have the form “Inferno XV — …”; cantos 1–14 and 25–34 have “… in Dante's *Inferno*, Canto XXV”. Resolved 2026-12-27: unified to `# *Inferno*, Canto N — <Subtitle>` with Arabic canto numbers across all three canticles.
+- **Canto numbers in the body**: cantos 25 and 26 have Arabic numerals (“Canto 24”), the others Roman ones. Resolved 2026-12-26: Roman numerals in all cantos. Updated 2026-12-27: unified to Arabic numerals for canto and book numbers across all three canticles (keeping Roman numerals for rulers and popes).
+- **British and American spelling**: British in canto 16 (*honour*, *valour*, *favour*, *centre*), in the translation of canto 21 (*marvellously*, l. 6; *favourable*, l. 82) and in the commentary of canto 22 (*travelling*); American elsewhere. Resolved 2026-12-26: American spelling in all cantos. Updated 2026-12-27: remaining *catalogue* (cantos 27, 28, 32) changed to *catalog*.
+- **Dates before Christ**: BC in the commentary of canto 4, BCE in those of cantos 1 and 28. Resolved 2026-12-27: `BCE` / `CE` in all three canticles.

@@ -8,7 +8,7 @@ haltis senmove: la verodira gento,
 veninta antaŭe inter la grifo kaj ĝi,
 turnis sin al la ĉaro kiel al sia paco;
 kaj unu el ili, kvazaŭ el la ĉielo sendita,
-«Venu, novedzino, el Libano» kantante
+‘Venu, novedzino, el Libano’ kantante
 li kriis trifoje, kaj ĉiuj aliaj post li.
 Kiel la beatuloj ĉe la lasta alvoko
 leviĝos pretaj, ĉiu el sia kaverno,
@@ -16,9 +16,9 @@ per la revestita voĉo halelujante,
 tiel sur la dia portilo
 leviĝis cent, je la voĉo de tiel granda maljunulo,
 servantoj kaj mesaĝistoj de eterna vivo.
-Ĉiuj diradis: «Benata vi, kiu venas!»,
+Ĉiuj diradis: ‘Benata vi, kiu venas!’,
 kaj florojn ĵetante kaj superen kaj ĉirkaŭen,
-«Per plenaj manoj, ho, donu liliojn!».
+‘Per plenaj manoj, ho, donu liliojn!’.
 Mi jam vidis ĉe la komenco de la tago
 la orientan parton tute rozkolora,
 kaj la ceteran ĉielon ornamita per bela sereno;
@@ -43,9 +43,9 @@ antaŭ ol mi eliris el la infanaĝo,
 mi turnis min maldekstren kun la fido,
 kun kiu la infaneto kuras al la panjo
 kiam ĝi timas aŭ kiam ĝi estas afliktita,
-por diri al Vergilio: «Malpli ol drakmo
+por diri al Vergilio: ‘Malpli ol drakmo
 da sango restis al mi, kiu ne tremas:
-mi rekonas la signojn de la iama flamo».
+mi rekonas la signojn de la iama flamo’.
 Sed Vergilio jam lasis nin senigitaj
 je si, Vergilio, plej dolĉa patro,
 Vergilio, al kiu por mia savo mi min donis;
@@ -80,8 +80,8 @@ Tiel la patrino ŝajnas severa al la filo,
 kiel ŝi ŝajnis al mi; ĉar amara
 estas la gusto de severa kompato.
 Ŝi silentis; kaj la anĝeloj ekkantis
-subite «Je vi, Sinjoro, mi esperis»;
-sed preter «miajn piedojn» ili ne iris.
+subite ‘Je vi, Sinjoro, mi esperis’;
+sed preter ‘miajn piedojn’ ili ne iris.
 Kiel neĝo inter la vivantaj traboj
 sur la dorso de Italio glaciiĝas,
 blovata kaj premata de la slavaj ventoj,
@@ -93,7 +93,7 @@ antaŭ la kanto de tiuj, kiuj ĉiam kantas
 laŭ la notoj de la eternaj rondiroj;
 sed kiam mi aŭdis en la dolĉaj harmonioj
 ilian kompaton al mi, kvazaŭ ili dirintaj
-estus: «Sinjorino, kial vi tiel lin turmentas?»,
+estus: ‘Sinjorino, kial vi tiel lin turmentas?’,
 la glacio, kiu ĉirkaŭ mia koro kuntiriĝis,
 fariĝis spiro kaj akvo, kaj kun angoro
 el la buŝo kaj el la okuloj eliris el la brusto.

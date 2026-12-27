@@ -869,10 +869,10 @@ Targets:
 
 Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves the check across cantos until all 100 are merged, so they are only listed here. All are low.
 
-- **Titles**: cantos 14–21 have the numbered form without italics («Καθαρτήριο ΙΔ΄: …»); cantos 1–13 and 22–33 have *Καθαρτήριο* in italics, and the number is «άσμα Ε΄», «στο ΙΓ΄ άσμα του» or «ΛΓ΄». Shared by the three languages; see the English memo.
-- **Apostrophe in the translation**: straight `'` in cantos 3, 4, 8, 9 and 10 (18 lines), `’` elsewhere.
-- **Final *-ν* of the article**: `τη ντροπή` in the commentaries of cantos 6 (line 94) and 31 (line 5), `στη ντροπή` in canto 30 (line 5). Canto 1, line 90, and canto 32, line 120, were fixed on 2026-12-27. Suggested: `την ντροπή`, `στην ντροπή`.
-- **Dashes in the commentary**: the rule is ` — ` with spaces. In cantos 3–8 most parentheses are written closed up, `—…—` (90 dashes); the other cantos follow the rule. The *Inferno* has the same.
+- **Titles**: cantos 14–21 have the numbered form without italics («Καθαρτήριο ΙΔ΄: …»); cantos 1–13 and 22–33 have *Καθαρτήριο* in italics, and the number is «άσμα Ε΄», «στο ΙΓ΄ άσμα του» or «ΛΓ΄». Shared by the three languages; see the English memo. Resolved 2026-12-27: unified to `# *Καθαρτήριο*, Άσμα N — <Υπότιτλος>` with Arabic canto and book numbers across all three canticles.
+- **Apostrophe in the translation**: straight `'` in cantos 3, 4, 8, 9 and 10 (18 lines), `’` elsewhere. Resolved 2026-12-27: curly `’` in all cantos (both commentary and translation), and U+00B7 middle dots normalized to `·` (U+0387).
+- **Final *-ν* of the article**: `τη ντροπή` in the commentaries of cantos 6 (line 94) and 31 (line 5), `στη ντροπή` in canto 30 (line 5). Canto 1, line 90, and canto 32, line 120, were fixed on 2026-12-27. Suggested: `την ντροπή`, `στην ντροπή`. Resolved 2026-12-27: fixed across all three canticles (9 places total, including `Inf` 18, 30, 31 and `Par` 21).
+- **Dashes in the commentary**: the rule is ` — ` with spaces. In cantos 3–8 most parentheses are written closed up, `—…—` (90 dashes); the other cantos follow the rule. The *Inferno* has the same. Resolved 2026-12-27: spaced ` — ` in all cantos.
 - **The terraces**: `αναβαθμίδα` in cantos 9–13 and 22–27, `βαθμίδα` in cantos 4 and 15–21, `αναβαθμός` in cantos 14–16; in the translation also `διάζωμα` (10–12, 15) and `εξώστης` (13). Suggested: `αναβαθμίδα` in the commentary; the translation may need shorter words.
 - **Ante-Purgatory**: `Αντικαθαρτήριο`, except `Προκαθαρτήριο` in canto 23. Suggested: `Αντικαθαρτήριο`.
 - **The cardinal virtues**: `θεμελιώδεις αρετές` in canto 29 (but `κύριες ηθικές αρετές` in line 127), `κύριες αρετές` in cantos 31–33. Temperance is `εγκράτεια` in cantos 22 and 29 and `σωφροσύνη` in cantos 1, 7, 8, 31 and 33.
@@ -882,6 +882,6 @@ Matters of consistency between cantos. `PLAN.md` of `dante-commentary` leaves th
 - **Naples**: `Νάπολη` in cantos 3, 5 and 20, `Νεάπολη` in canto 21.
 - **Mantua**: `Μάντουα` in the *Purgatorio* (cantos 6, 7 and 18), `Μάντοβα` in the *Inferno* (cantos 1, 2 and 20).
 - **Titles of Dante's works**: `Μοναρχία` in cantos 1 and 16 and in the *Inferno*, `Monarchia` in canto 27. `Συμπόσιο` in cantos 1, 2, 16, 30 and 33; the Italian *Convivio* is given only in cantos 21, 30 and 33.
-- **Earthly Paradise**: `Επίγειος Παράδεισος` with capitals everywhere except in the commentary of canto 32 (lines 3 and 23). Shared by English and Greek.
-- **Books of the Bible**: in italics in cantos 10, 12–14, 17–21 and 30, in roman type in cantos 8, 9, 15, 23 and 25, both in cantos 27, 29, 32 and 33. English and Esperanto are mixed too.
+- **Earthly Paradise**: `Επίγειος Παράδεισος` with capitals everywhere except in the commentary of canto 32 (lines 3 and 23). Shared by English and Greek. Resolved 2026-12-27: capitalized in all cantos.
+- **Books of the Bible**: in italics in cantos 10, 12–14, 17–21 and 30, in roman type in cantos 8, 9, 15, 23 and 25, both in cantos 27, 29, 32 and 33. English and Esperanto are mixed too. Resolved 2026-12-27: canonical books of the Bible set in roman type across all three canticles.
 - **Latin**: most of the Latin of the base text is translated in the verse, and some words are kept, not in the same places in the four languages. Greek keeps *Te Deum laudamus* (9:140), *Vinum non habent* (13:29) and *Agnus Dei* (16:19), and translates *Miserere* (5:24), *Salve, Regina* (7:82) and *Te lucis ante* (8:13), which the others keep, as well as *sitiunt* (22:6), *Labia mea* (23:11) and *Delectasti* (28:80). Open since the old memo; see the English memo.
