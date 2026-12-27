@@ -1,10 +1,12 @@
 # Review Memo
 
-Review notes on the AI-generated English translation (`verse/en/it/paradiso/*.txt`) and commentary (`commentary/en/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated English translation (`verse/en/it/paradiso/*.txt`) and commentary (`commentary/en/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied. The findings describe the text before the fixes.
 
 Points shared by the languages are written fully here, and the memos of the other languages ([el](../../el/paradiso/MEMO.md), [eo](../../eo/paradiso/MEMO.md), and `astra/paradiso/MEMO.md` in `dante-commentary`) refer to this one. A point that does not concern the English is written in the memo of each language it concerns.
 
 This memo has 15 points: 2 high (the meaning is wrong or reversed), 3 medium (likely to mislead, or the translation and the commentary contradict each other), and 10 low (wording, spelling, punctuation, or a choice between possible readings). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type, with “/” for a line break. A point that runs through several cantos is written once, in the first of them or in the one where it stands most often, with all its places. The cross-canto points at the end are not counted. Two points still open in the old memo are carried over and marked so; its other open points are resolved by the merge or are accepted choices.
+
+The fixes are complete: all 15 points are applied, some of them in another wording than the suggested one, as the status of the canto says. The points across cantos at the end stay open until the check across all 100 cantos.
 
 Not verified: The translation of all cantos was read twice, line by line, against the base text; the commentary was read once in full. Works that the commentaries cite but `dante-la-el` does not contain (the Vulgate, Dante's *Convivio*) were not opened.
 
@@ -54,6 +56,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **line 57**: as “not demonstrated,” but “known in itself,”.
+
 ## Canto 3
 
 References:
@@ -95,6 +102,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 48.
 
 ## Canto 5
 
@@ -201,6 +213,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **l. 54**: as “so greatly that none entered the prison called Malta for its like.”, since “Malta's prison” could still be a prison on the island.
+
 ## Canto 10
 
 References:
@@ -222,6 +239,11 @@ Targets:
 
 1. ll. 125–126 (high): the English says the opposite: that the world reveals the soul.
 
+### Status (2026-12-27)
+
+Applied:
+- **ll. 125–126**: as “the holy soul that makes the deceitful world / manifest to whoever listens well to it.”, since the lines after it go on with “it” for the soul.
+
 ## Canto 11
 
 References:
@@ -242,6 +264,11 @@ Targets:
 ### Priority
 
 1. l. 35 (medium): “She” reads as the bride.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 35.
 
 ## Canto 12
 
@@ -306,6 +333,11 @@ Targets:
 
 1. l. 26 (medium): “Here” for *quive* turns the sense round.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 26.
+
 ## Canto 15
 
 References:
@@ -327,6 +359,11 @@ Targets:
 
 1. ll. 110–111 (medium): the relative goes with the wrong hill.
 
+### Status (2026-12-27)
+
+Applied:
+- **ll. 110–111**: as “by your Uccellatoio; and as Montemalo is surpassed / in rising, so it will be in falling.”
+
 ## Canto 16
 
 References:
@@ -347,6 +384,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 69.
 
 ## Canto 17
 
@@ -410,6 +452,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 95–96, line 162.
 
 ## Canto 20
 
@@ -516,6 +563,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 132.
+
 ## Canto 25
 
 References:
@@ -557,6 +609,11 @@ Targets:
 ### Priority
 
 1. ll. 19–20 (high): the English says the opposite: that fear took the voice away.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 19–20.
 
 ## Canto 27
 
@@ -663,6 +720,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 49.
+
 ## Canto 32
 
 References:
@@ -704,6 +766,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 4–5, line 181.
 
 ## Cross-canto points
 

@@ -1,10 +1,12 @@
 # Review Memo
 
-Review notes on the AI-generated Greek translation (`verse/el/it/paradiso/*.txt`) and commentary (`commentary/el/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated Greek translation (`verse/el/it/paradiso/*.txt`) and commentary (`commentary/el/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, [commentary/en/paradiso/MEMO.md](../../en/paradiso/MEMO.md); “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
 This memo has 17 points: 4 medium (likely to mislead, or the translation and the commentary contradict each other), and 13 low (wording, spelling, punctuation, or a choice between possible readings). None is high (the meaning is wrong or reversed). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type, with “/” for a line break. A point that runs through several cantos is written once, in the first of them or in the one where it stands most often, with all its places. The cross-canto points at the end are not counted. Three points still open in the old memo are carried over and marked so; its other open points are resolved by the merge or are accepted choices.
+
+The fixes are complete: all 17 points are applied, some of them in another wording than the suggested one, as the status of the canto says. The points across cantos at the end stay open until the check across all 100 cantos.
 
 Not verified: Greek usage was not checked in a dictionary, so the suggestions need a look from the point of view of the language. The translation of all cantos was read twice, line by line, against the base text; the commentary was read once in full. Works that the commentaries cite but `dante-la-el` does not contain (the Vulgate, Dante's *Convivio*) were not opened.
 
@@ -54,6 +56,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 74.
+
+Also changed:
+- line 57 quotes only words of l. 44 now, «όχι με απόδειξη», μα «αυτονόητα» (see canto 2 of the English memo).
+
 ## Canto 3
 
 References:
@@ -96,6 +106,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 48, with «Τωβίτ» in the commentary too (line 69, for the one who is healed).
+
 ## Canto 5
 
 References:
@@ -137,6 +152,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 138; the commentary keeps “twelve”.
 
 ## Canto 7
 
@@ -203,6 +223,13 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 85.
+- **l. 54**: as «δεν μπήκε κανείς στη φυλακή Μάλτα.», since «της Μάλτας» could still be the island.
+- **l. 89**: the verse stays; the commentary (line 107) says now that the river is the Ebro of Spain, the ancient «Ίβηρ», and not the one of Thrace.
+
 ## Canto 10
 
 References:
@@ -266,6 +293,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 70.
+
 ## Canto 13
 
 References:
@@ -288,6 +320,13 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 24 (canto 27).
+- **ll. 79–80**: as «αν η θερμή αγάπη την καθαρή όραση / της πρώτης δύναμης ετοιμάζει και σφραγίζει»; «διαθέτει» would be read as “has at its disposal”.
+- **l. 130**: as «Επίσης, ας μην είναι οι άνθρωποι υπερβολικά βέβαιοι».
+
 ## Canto 14
 
 References:
@@ -308,6 +347,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 121.
 
 ## Canto 15
 
@@ -415,6 +459,12 @@ Targets:
 
 1. line 162 (medium): the reproach falls on both kings.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 123.
+- **line 162**: as «· τον δεύτερο τον επιπλήττει ήδη το *Καθαρτήριο* Ζ΄, 101–102».
+
 ## Canto 20
 
 References:
@@ -499,6 +549,11 @@ Targets:
 
 - Nothing to do beyond the point named above.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 121 (canto 27).
+
 ## Canto 24
 
 References:
@@ -540,6 +595,11 @@ Targets:
 ### Priority
 
 1. line 99 (medium): “Instead” has become “in contrast to”.
+
+### Status (2026-12-27)
+
+Applied:
+- **line 99**: as «αποδίδεται γενικά όχι σε αυτόν αλλά στον Ιάκωβο, τον αδελφό του Ιησού».
 
 ## Canto 26
 
@@ -585,6 +645,11 @@ Targets:
 1. l. 145 (medium): the verse and the commentary contradict each other.
 2. line 5 (medium): the ninth heaven has the name of God.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 145, lines 5, 101, 108, 125 and 133 («Πρώτο Κινητό», in all twelve places), line 71 (canto 14).
+
 ## Canto 28
 
 References:
@@ -605,6 +670,11 @@ Targets:
 ### Priority
 
 - Nothing to do beyond the point named above.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 5, 59 and 72 (canto 27).
 
 ## Canto 29
 
@@ -627,6 +697,11 @@ Targets:
 
 - Nothing to do beyond the point named above.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 5 (canto 27).
+
 ## Canto 30
 
 References:
@@ -647,6 +722,11 @@ Targets:
 ### Priority
 
 - Nothing to do beyond the point named above.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 40 (canto 27).
 
 ## Canto 31
 
@@ -669,6 +749,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 161.
+
 ## Canto 32
 
 References:
@@ -689,6 +774,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 121.
 
 ## Canto 33
 

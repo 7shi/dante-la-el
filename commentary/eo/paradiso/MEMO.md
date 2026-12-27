@@ -1,10 +1,12 @@
 # Review Memo
 
-Review notes on the AI-generated Esperanto translation (`verse/eo/it/paradiso/*.txt`) and commentary (`commentary/eo/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated Esperanto translation (`verse/eo/it/paradiso/*.txt`) and commentary (`commentary/eo/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, [commentary/en/paradiso/MEMO.md](../../en/paradiso/MEMO.md); “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
 This memo has 15 points: 2 medium (likely to mislead, or the translation and the commentary contradict each other), and 13 low (wording, spelling, punctuation, or a choice between possible readings). None is high (the meaning is wrong or reversed). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type, with “/” for a line break. A point that runs through several cantos is written once, in the first of them or in the one where it stands most often, with all its places. The cross-canto points at the end are not counted. Two points still open in the old memo are carried over and marked so; its other open points are resolved by the merge or are accepted choices.
+
+The fixes are complete: all 15 points are applied, some of them in another wording than the suggested one, as the status of the canto says. The points across cantos at the end stay open until the check across all 100 cantos.
 
 Not verified: Esperanto usage was not checked in a dictionary (PIV), so the suggestions need a look from the point of view of the language. The translation of all cantos was read twice, line by line, against the base text; the commentary was read once in full. Works that the commentaries cite but `dante-la-el` does not contain (the Vulgate, Dante's *Convivio*) were not opened.
 
@@ -54,6 +56,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 74.
+
+Also changed:
+- line 57 quotes only words of l. 44 now, «ne pruvita», sed «per si mem konata» (see canto 2 of the English memo).
+
 ## Canto 3
 
 References:
@@ -95,6 +105,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 48.
 
 ## Canto 5
 
@@ -138,6 +153,11 @@ Targets:
 
 - Nothing to do beyond the point named above.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 16 and 46 (canto 33).
+
 ## Canto 7
 
 References:
@@ -180,6 +200,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 44 and 46.
+
 ## Canto 9
 
 References:
@@ -201,6 +226,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 54.
+
 ## Canto 10
 
 References:
@@ -221,6 +251,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 104.
 
 ## Canto 11
 
@@ -285,6 +320,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 24.
+
 ## Canto 14
 
 References:
@@ -327,6 +367,12 @@ Targets:
 ### Priority
 
 1. ll. 110–111 (medium): the relative goes with the wrong hill.
+
+### Status (2026-12-27)
+
+Applied:
+- **ll. 110–111**: as «de via Uccellatoio; kaj kiel Montemalo estas superita / en la supreniro, tiel ĝi estos en la falo.»
+- **l. 25**: «Anĥizo» in the whole of the *Paradiso* (19:132 and line 169 of canto 19 were changed). The «Ankizo» of the *Purgatorio* (18:137 and the commentaries of cantos 18 and 21) is left for the pass across cantos.
 
 ## Canto 16
 
@@ -412,6 +458,11 @@ Targets:
 ### Priority
 
 1. line 162 (medium): the reproach falls on both kings.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 162, l. 132 and line 169 (canto 15).
 
 ## Canto 20
 
@@ -560,6 +611,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 118, lines 131 and 137.
+
 ## Canto 27
 
 References:
@@ -580,6 +636,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 185.
 
 ## Canto 28
 
@@ -623,6 +684,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 82.
+
 ## Canto 30
 
 References:
@@ -665,6 +731,11 @@ Targets:
 
 - Nothing to do beyond the point named above.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 100 (canto 26).
+
 ## Canto 32
 
 References:
@@ -685,6 +756,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 65, line 35.
 
 ## Canto 33
 
@@ -707,6 +783,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 84 and 86 (canto 26).
+- **line 84**: «Eneido» in the whole of the *Paradiso* (cantos 6 and 33 were changed). The «Eneado» of the two other canticles is left for the pass across cantos.
 
 ## Cross-canto points
 
