@@ -1,5 +1,5 @@
 <nav class="variant-tabs" aria-label="{{ cui.language }}">
     {% for alt in alternates %}
-    {% if alt.lang == commentary.key %}<span aria-current="page">{{ alt.name }}</span>{% else %}<a href="{{ alt.href if alt.external else base ~ alt.href }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}">{{ alt.name }}</a>{% endif %}
+    {% if alt.lang == commentary.key %}<span aria-current="page">{{ alt.name }}</span>{% else %}<a{% if alt.external %} class="external"{% endif %} href="{{ alt.href if alt.external else base ~ alt.href }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}">{{ alt.name }}</a>{% endif %}
     {% endfor %}
 </nav>

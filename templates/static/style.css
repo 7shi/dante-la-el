@@ -348,7 +348,7 @@ a.vnum-lead:hover, .vnum-lead:target { color: var(--accent); }
 .variant-tabs a:hover { color: var(--accent); }
 .variant-tabs span { color: var(--ink); font-weight: 600; background: var(--paper); border-color: var(--rule); }
 /* a tab to another site (the Japanese of dante-commentary); \FE0E: not as an emoji */
-.variant-tabs a[href^="https:"]::after { content: " \2197\FE0E"; font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; font-size: 0.8em; }
+.variant-tabs a.external::after { content: " \2197\FE0E"; font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; font-size: 0.8em; }
 .draft-note { margin: 0.75rem 0 0; font-family: var(--font-ui); font-size: 0.875rem; color: var(--ink-soft); }
 
 /* The Japanese pages; on those of the English books, the Japanese of the
